@@ -377,21 +377,31 @@ jobs:
             const fs = require("node:fs");
             const file = process.argv[1];
             let src = fs.readFileSync(file, "utf8");
-            if (src.includes("Array.isArray(unpack)")) { console.log("already patched"); process.exit(0); }
+            if (src.includes("PATCHED-BY-WIN81")) { console.log("already patched"); process.exit(0); }
             const needle = "shouldUnpack = (0, minimatch_1.default)(filename, unpack, { matchBase: true });";
             if (!src.includes(needle)) {
-              console.error("needle not found; first 400 chars of shouldUnpackPath region:");
+              console.error("needle not found; region:");
               const i = src.indexOf("shouldUnpackPath");
-              console.error(src.slice(Math.max(0, i - 200), i + 400));
+              console.error(src.slice(Math.max(0, i - 200), i + 500));
               process.exit(1);
             }
-            const replacement =
-              "shouldUnpack = Array.isArray(unpack) ? unpack.some(p => (0, minimatch_1.default)(filename, p, { matchBase: true })) : (0, minimatch_1.default)(filename, unpack, { matchBase: true });";
+            // Two fixes here:
+            //  1. `unpack` may be a list (electron-builder passes asarUnpack as an
+            //     array of globs); minimatch@3 rejects arrays, so iterate.
+            //  2. `filename` is NOT path-relative-to-src: asar.js passes the value
+            //     produced by crawl(src + "/**/*"), which on Windows looks like
+            //     "<abs>\\.asar-root\\dsh\\...". A literal leading dot directory
+            //     makes "**/..." fail, so set dot:true the same way asar already
+            //     does for its own glob crawl (asar.js:68).
+            const replacement = [
+              "const __unpackList = Array.isArray(unpack) ? unpack : (unpack === undefined ? [] : [unpack]); /* PATCHED-BY-WIN81 */",
+              "shouldUnpack = __unpackList.some(p => (0, minimatch_1.default)(filename, p, { matchBase: true, dot: true }));",
+            ].join(" ");
             src = src.replace(needle, replacement);
             fs.writeFileSync(file, src);
-            console.log("patched shouldUnpackPath for array unpack");
+            console.log("patched shouldUnpackPath: array support + dot:true");
           ' "$ASAR_LIB"
-          echo "patch markers: $(grep -c 'Array.isArray(unpack)' "$ASAR_LIB")"
+          echo "patch markers: $(grep -c 'PATCHED-BY-WIN81' "$ASAR_LIB")"
 
       # Mirrors electron-builder-config.mjs asarUnpack (82-87). These are the exact
       # globs upstream feeds to electron-builder; passing them as a list keeps the
