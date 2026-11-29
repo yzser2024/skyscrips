@@ -106,6 +106,31 @@ for name in (
 TESTS.write_text(t, encoding="utf-8")
 print("patched", TESTS)
 
+# ---- 5) glossary extraction throttle ------------------------------------
+CFG = Path('packages/core/wenyi_core/config.py')
+TRANS = Path('packages/core/wenyi_core/pipeline/translate/translation.py')
+
+NEW_CFG_BLOCK = '    # Note generation requires an opted-in workflow runner.\n    glossary_note_workers: int = Field(default=0, ge=0, le=16)\n    # Minimum newly translated source tokens before another batch glossary extraction runs.\n    # 0 keeps the historical behaviour (extract after every batch). A shared account pool\n    # bills one request per extraction, so raising this trades term latency for far fewer\n    # calls: 1800-token batches against a 0 threshold issue one extraction per batch, which\n    # dominates wall time on long books. Chapter-end extraction still runs regardless.\n    glossary_extract_every_tokens: int = Field(default=0, ge=0)'
+OLD_CFG_BLOCK = '    # Note generation requires an opted-in workflow runner.\n    glossary_note_workers: int = Field(default=0, ge=0, le=16)'
+NEW_IMPORT_BLOCK = 'from ...glossary.store import GlossaryStore\nfrom ...ingest.tokens import count_tokens\nfrom ...markup.contexts import annotation_contexts_for_segments'
+OLD_IMPORT_BLOCK = 'from ...glossary.store import GlossaryStore\nfrom ...markup.contexts import annotation_contexts_for_segments'
+NEW_COUNTER = "        seg_base = 0  # Chapter-local index of this batch's first paragraph, used to map local issue indices.\n        # Glossary extraction is billed per call, so it is throttled by newly translated\n        # source volume. A chapter-end extraction always runs, so skipping mid-chapter\n        # rounds cannot leave a chapter without terms.\n        glossary_pending_tokens = 0\n        glossary_every = self._runtime.config.pipeline.glossary_extract_every_tokens\n        for b in batches:"
+OLD_COUNTER = "        seg_base = 0  # Chapter-local index of this batch's first paragraph, used to map local issue indices.\n        for b in batches:"
+NEW_CALL = '            done += len(b)\n            seg_base += len(b)\n            report_progress()\n            # Persist targets before glossary extraction so interruption cannot leave terms ahead of text.\n            # Count this batch against the extraction budget; refresh the term snapshot only\n            # when extraction actually ran, so a skipped round cannot make later batches read\n            # a stale snapshot they believe is fresh.\n            glossary_pending_tokens += count_tokens("\\n".join(s.source for s in b))\n            if glossary_every <= 0 or glossary_pending_tokens >= glossary_every:\n                self.extract_batch_glossary(\n                    glossary,\n                    store,\n                    ci,\n                    batch_start,\n                    b,\n                    translation_history,\n                    source_corpus,\n                    admission=notes,\n                )\n                glossary_pending_tokens = 0\n                # The glossary may have changed; refresh before the next real translation.\n                term_snapshot_stale = True\n            else:\n                store.log_event(\n                    "batch_glossary_deferred",\n                    chapter=ci,\n                    start_index=batch_start,\n                    count=len(b),\n                    pending_tokens=glossary_pending_tokens,\n                    threshold=glossary_every,\n                )\n            if notes is not None:\n                covered_notes.update(notes.maintain(ci, batch_start, b))\n            self.update_translation_history(translation_history, ci, batch_start, b)\n            glossary_checkpoints.add(glossary_key)\n            # Persist each batch\'s usage immediately so a crash between batches keeps completed work billed.\n            self._runtime.usage.flush(store, scope="batch")'
+OLD_CALL = '            done += len(b)\n            seg_base += len(b)\n            report_progress()\n            # Persist targets before glossary extraction so interruption cannot leave terms ahead of text.\n            self.extract_batch_glossary(\n                glossary,\n                store,\n                ci,\n                batch_start,\n                b,\n                translation_history,\n                source_corpus,\n                admission=notes,\n            )\n            if notes is not None:\n                covered_notes.update(notes.maintain(ci, batch_start, b))\n            self.update_translation_history(translation_history, ci, batch_start, b)\n            glossary_checkpoints.add(glossary_key)\n            # The glossary may have changed; refresh before the next real translation, not after the final batch.\n            term_snapshot_stale = True\n            # Persist each batch\'s usage immediately so a crash between batches keeps completed work billed.\n            self._runtime.usage.flush(store, scope="batch")'
+
+cfg = CFG.read_text(encoding="utf-8")
+cfg = rep(cfg, OLD_CFG_BLOCK, NEW_CFG_BLOCK, "config field")
+CFG.write_text(cfg, encoding="utf-8")
+print("patched", CFG)
+
+tr = TRANS.read_text(encoding="utf-8")
+tr = rep(tr, OLD_IMPORT_BLOCK, NEW_IMPORT_BLOCK, "translation import")
+tr = rep(tr, OLD_COUNTER, NEW_COUNTER, "translation counter")
+tr = rep(tr, OLD_CALL, NEW_CALL, "translation extraction call")
+TRANS.write_text(tr, encoding="utf-8")
+print("patched", TRANS)
+
 if errors:
     print("PATCH ANCHOR FAILURES:", file=sys.stderr)
     for e in errors:
