@@ -246,9 +246,14 @@ jobs:
 
           # Top-level node_modules: the desktop app's own production deps
           # (electron-updater etc). A real package ships one (8.1 MB / 1129 files).
-          # apps/desktop/node_modules is a pnpm link farm, so a plain `tar` copy
-          # breaks every symlink (they point ../../node_modules/.pnpm/...).
-          # Dereference into real files instead, and skip build-only packages.
+          #
+          # apps/desktop/node_modules is a pnpm link farm: each entry is a symlink
+          # into ../../node_modules/.pnpm/<pkg>/node_modules/<pkg>. fs.cpSync with
+          # dereference:true still leaves dangling links when the SOURCE itself is
+          # a symlink, so resolve each entry with realpathSync first and copy the
+          # real directory. Anything left as a link after this becomes an asar
+          # `link` entry that cannot resolve, and the main process dies on the
+          # first ESM import.
           if [ -d node_modules ]; then
             node -e '
               const fs = require("node:fs");
@@ -259,25 +264,46 @@ jobs:
                 "builder-util-runtime","electron-winstaller","@electron","electron-publish",
                 "@electron/notarize","@electron/universal","@electron/asar","node-gyp","pnpm",
                 "react","react-dom","vite","typescript","@types"]);
+
+              let copied = 0, links = 0, broken = 0;
+              function copyPkg(fromRel) {
+                const from = path.join(src, fromRel);
+                const to = path.join(dst, fromRel);
+                let real;
+                try {
+                  real = fs.realpathSync(from);
+                } catch {
+                  try { fs.lstatSync(from); } catch { return; }
+                  broken++;
+                  console.log("  broken link: " + fromRel);
+                  return;
+                }
+                const st = fs.statSync(real);
+                if (!st.isDirectory()) return;
+                fs.mkdirSync(path.dirname(to), { recursive: true });
+                fs.cpSync(real, to, { recursive: true, dereference: true });
+                copied++;
+              }
+
               fs.mkdirSync(dst, { recursive: true });
-              let copied = 0;
               for (const name of fs.readdirSync(src)) {
-                const base = name.startsWith("@") ? null : name;
-                if (base && skip.has(base)) continue;
-                const from = path.join(src, name);
+                if (name === ".bin" || name === ".pnpm" || name === ".modules.yaml") continue;
+                let st;
+                try { st = fs.lstatSync(path.join(src, name)); } catch { continue; }
+                if (st.isSymbolicLink()) links++;
                 if (name.startsWith("@")) {
-                  fs.mkdirSync(path.join(dst, name), { recursive: true });
-                  for (const sub of fs.readdirSync(from)) {
+                  let subs;
+                  try { subs = fs.readdirSync(path.join(src, name)); } catch { continue; }
+                  for (const sub of subs) {
                     if (skip.has(name + "/" + sub)) continue;
-                    fs.cpSync(path.join(from, sub), path.join(dst, name, sub), { recursive: true, dereference: true });
-                    copied++;
+                    copyPkg(name + "/" + sub);
                   }
                 } else {
-                  fs.cpSync(from, path.join(dst, name), { recursive: true, dereference: true });
-                  copied++;
+                  if (skip.has(name)) continue;
+                  copyPkg(name);
                 }
               }
-              console.log("top-level node_modules packages copied:", copied);
+              console.log("top-level node_modules: copied=" + copied + " symlink-entries=" + links + " broken=" + broken);
             '
           fi
 
