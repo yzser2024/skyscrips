@@ -525,10 +525,14 @@ jobs:
           tar -czf app-asar.tar.gz app.asar app.asar.unpacked
           ls -la app-asar.tar.gz
           sha256sum app-asar.tar.gz
-          echo "=== archive contents (first 10) ==="
-          tar -tzf app-asar.tar.gz | head -10
-          echo "=== archive entry count ==="
-          tar -tzf app-asar.tar.gz | wc -l
+          # NOTE: never pipe `tar -t` into `head`. head closes the pipe early,
+          # tar then dies with SIGPIPE and `set -o pipefail` turns the whole step
+          # into exit 141. Buffer the listing instead.
+          LIST=$(tar -tzf app-asar.tar.gz)
+          COUNT=$(printf '%s\n' "$LIST" | wc -l)
+          echo "archive entry count: $COUNT"
+          printf '%s\n' "$LIST" | sed -n '1,10p'
+          test "$COUNT" -gt 100 || { echo "::error::archive looks truncated ($COUNT entries)"; exit 1; }
 
       - name: Upload asar
         uses: actions/upload-artifact@v4
