@@ -153,11 +153,51 @@ jobs:
             --from "$PACKED_DIR/landlock" 2>&1 | tee prepare-packages.log
           cat prepare-packages.log
 
-      - name: Prepare dsh closure
+      # prepare-dsh materialises the dsh/ closure: pnpm install --prod (~1 min),
+      # node-gyp conpty rebuild (180 s cap), then cpSync of the whole node_modules
+      # tree with dereference (pure disk I/O). On a loaded hosted runner that last
+      # copy has been observed to stall for 45 min until the runner lost contact
+      # with the server, so:
+      #   - free disk first (the 940 MB dsh/ plus staging trees compete for space)
+      #   - cap the step so a stalled runner fails fast instead of hanging
+      #   - retry once, since the failure is environmental rather than logical
+      - name: Free runner disk before closure
         shell: bash
         run: |
+          echo "=== disk before ==="
+          df -h "$PWD" || true
+          du -sh apps/desktop/.desktop-build/* 2>/dev/null | sort -h || true
+          # The electron host download and pnpm store are re-derivable.
+          rm -rf node_modules/.cache 2>/dev/null || true
+          echo "=== disk after ==="
+          df -h "$PWD" || true
+
+      - name: Prepare dsh closure
+        shell: bash
+        timeout-minutes: 40
+        run: |
           set -o pipefail
-          pnpm exec tsx apps/desktop/scripts/prepare-dsh.ts --defer-runtime-smoke 2>&1 | tee prepare-dsh.log
+          for attempt in 1 2; do
+            echo "=== prepare:dsh attempt $attempt ==="
+            START=$(date +%s)
+            if pnpm exec tsx apps/desktop/scripts/prepare-dsh.ts --defer-runtime-smoke 2>&1 | tee "prepare-dsh-$attempt.log"; then
+              END=$(date +%s)
+              cp "prepare-dsh-$attempt.log" prepare-dsh.log
+              echo "prepare:dsh finished in $((END - START))s"
+              exit 0
+            fi
+            END=$(date +%s)
+            echo "=== attempt $attempt failed after $((END - START))s ==="
+            tail -40 "prepare-dsh-$attempt.log" || true
+            if [ "$attempt" -lt 2 ]; then
+              echo "retrying; freeing disk first"
+              rm -rf apps/desktop/.desktop-build/targets/win-x64/dsh 2>/dev/null || true
+              df -h "$PWD" || true
+              sleep 15
+            fi
+          done
+          echo "::error::prepare:dsh failed after 2 attempts"
+          exit 1
 
       - name: Inspect prepared tree
         shell: bash
