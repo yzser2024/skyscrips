@@ -105,7 +105,20 @@ jobs:
       - name: Install frontend deps
         shell: bash
         working-directory: ${{ env.SRC }}
-        run: pnpm install --frozen-lockfile
+        run: |
+          set -euo pipefail
+          pnpm install --frozen-lockfile
+          echo "=== how @wenyi/ui resolves ==="
+          ls -la apps/desktop/frontend/node_modules/@wenyi/ 2>/dev/null || true
+          echo "=== is it the workspace source? ==="
+          UI=apps/desktop/frontend/node_modules/@wenyi/ui
+          if [ -e "$UI" ]; then
+            readlink -f "$UI" || true
+            grep -c "ApplySuggestion" "$UI/src/features/review/ReviewItemDetails.tsx" || true
+          else
+            echo "::error::@wenyi/ui not installed in the frontend workspace"
+            exit 1
+          fi
 
       - name: Sync workspace (sidecar build toolchain)
         shell: bash
@@ -125,6 +138,9 @@ jobs:
           C=packages/core/wenyi_core/llm/connectivity.py
           P=packages/core/wenyi_core/llm/providers/_openai_compatible.py
           Z=packages/core/wenyi_core/i18n/data/languages/zh.json
+          G=packages/core/wenyi_core/config.py
+          R=packages/ui/src/features/review/ReviewItemDetails.tsx
+          L=packages/ui/src/i18n/locales/zh-CN.ts
           grep -n "^MAX_PROBE_WORKERS = 1$" "$C"
           grep -n "^PROBE_MAX_RETRIES = 3$" "$C"
           grep -n "bounded_sleep" "$C"
@@ -133,14 +149,41 @@ jobs:
           grep -n "trust_env=False" "$P"
           grep -n "only when the source paragraph itself contains a dash" "$Z"
           grep -n "long-vowel mark" "$Z"
-          echo "Confirmed: sequential probes + retry + loopback proxy bypass + punctuation rule"
+          grep -n "glossary_extract_every_tokens" "$G"
+          grep -n "function ConflictDecision" "$R"
+          grep -n "function ApplySuggestion" "$R"
+          grep -n "<ApplySuggestion" "$R"
+          grep -n "review.applySuggestion" "$L"
+          echo "Confirmed: all core + UI patches present in source"
 
       - name: Build Windows NSIS installer
         shell: bash
         working-directory: ${{ env.SRC }}
         env:
           WENYI_UPDATE_REPO: ${{ github.repository }}
-        run: pnpm desktop:build --bundles nsis
+        run: |
+          set -euo pipefail
+          # tsc -b and vite both keep incremental caches. A stale .tsbuildinfo or a
+          # pre-existing dist would let the UI changes in packages/ui be skipped, which
+          # silently ships the old interface inside the installer.
+          rm -rf apps/desktop/frontend/dist
+          find . -name '*.tsbuildinfo' -not -path './node_modules/*' -delete 2>/dev/null || true
+          rm -rf apps/desktop/frontend/node_modules/.vite node_modules/.vite 2>/dev/null || true
+          pnpm desktop:build --bundles nsis
+
+          echo "=== verify the UI actually compiled into dist ==="
+          if grep -rq "applySuggestion" apps/desktop/frontend/dist 2>/dev/null; then
+            echo "OK: review apply-suggestion button present in built frontend"
+          else
+            echo "::error::UI patch missing from built frontend; the bundle did not pick up packages/ui"
+            exit 1
+          fi
+          if grep -rq "terminologyDecision" apps/desktop/frontend/dist 2>/dev/null; then
+            echo "OK: terminology decision UI present in built frontend"
+          else
+            echo "::error::terminology decision UI missing from built frontend"
+            exit 1
+          fi
 
       - name: List bundle output
         shell: bash
