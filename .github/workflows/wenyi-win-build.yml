@@ -44,21 +44,22 @@ jobs:
         shell: bash
         working-directory: ${{ env.SRC }}
         env:
-          # Kept above the installed 1.8.1-dev build; bump when that machine moves on.
-          BASE_VERSION: "1.8.2"
+          BASE_VERSION: "1.8"
+          # Monotonic per build, so every installer upgrades the previous one instead of
+          # being skipped as a same-version reinstall. Windows accepts 255.255.65535.
+          BUILD_NUMBER: ${{ github.run_number }}
         run: |
           set -euo pipefail
           git config user.email "build@local"
           git config user.name "Build"
 
-          BASE="${BASE_VERSION}"
-          echo "base version: $BASE"
-          # Upstream needs a clean tree before the tag can be considered valid.
-          git status --porcelain --untracked-files=no || true
-          git tag -a "v${BASE}" -m "automated local build"
-          echo "tagged: v${BASE}"
+          MAJOR="${BASE_VERSION%%.*}"
+          MINOR="${BASE_VERSION#*.}"
+          PATCH=$(( BUILD_NUMBER % 60000 + 1 ))
+          TAG="v${MAJOR}.${MINOR}.${PATCH}"
+          echo "build tag: $TAG (run $BUILD_NUMBER)"
+          git tag -a "$TAG" -m "automated local build $BUILD_NUMBER"
           git describe --tags --always
-          git rev-parse HEAD
 
       - name: Apply 5xx probe fix
         shell: bash
@@ -163,12 +164,20 @@ jobs:
           WENYI_UPDATE_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          # tsc -b and vite both keep incremental caches. A stale .tsbuildinfo or a
-          # pre-existing dist would let the UI changes in packages/ui be skipped, which
-          # silently ships the old interface inside the installer.
+          # tsc -b and vite both keep incremental caches, and Tauri embeds
+          # frontendDist into the Rust binary at compile time. A warm target/ tree can
+          # therefore skip re-embedding the rebuilt assets, shipping the old interface
+          # inside a new installer. Clear the JS caches and the compiled desktop crate.
           rm -rf apps/desktop/frontend/dist
           find . -name '*.tsbuildinfo' -not -path './node_modules/*' -delete 2>/dev/null || true
           rm -rf apps/desktop/frontend/node_modules/.vite node_modules/.vite 2>/dev/null || true
+
+          # Drop the compiled app crate so the embedded resources are rebuilt from dist.
+          rm -rf target/release/.fingerprint/wenyi-desktop-* 2>/dev/null || true
+          rm -rf target/release/wenyi-desktop* 2>/dev/null || true
+          rm -rf target/release/bundle 2>/dev/null || true
+          rm -rf apps/desktop/target 2>/dev/null || true
+
           pnpm desktop:build --bundles nsis
 
           echo "=== verify the UI actually compiled into dist ==="
@@ -182,6 +191,23 @@ jobs:
             echo "OK: terminology decision UI present in built frontend"
           else
             echo "::error::terminology decision UI missing from built frontend"
+            exit 1
+          fi
+
+      - name: Verify the embedded bundle carries the UI patch
+        shell: bash
+        working-directory: ${{ env.SRC }}
+        run: |
+          set -euo pipefail
+          EXE=target/release/wenyi-desktop.exe
+          test -f "$EXE" || { echo "::error::desktop binary missing"; exit 1; }
+          SIZE=$(stat -c%s "$EXE")
+          echo "binary size: $SIZE bytes"
+          # The rebuilt assets must be embedded in the binary itself.
+          if grep -aq "applySuggestion" "$EXE"; then
+            echo "OK: apply-suggestion code embedded in the desktop binary"
+          else
+            echo "::error::UI patch is still missing from the desktop binary; Tauri reused stale resources"
             exit 1
           fi
 
