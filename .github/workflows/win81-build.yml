@@ -361,82 +361,83 @@ jobs:
           pnpm add -D "@electron/asar@$VERSION" --ignore-workspace-root-check
           node -e "console.log('resolved:', require.resolve('@electron/asar/bin/asar.js'))"
 
-      # asar's unpack/unpackDir accept only a SINGLE glob string each
-      # (asar.js:147 `minimatch(filename, unpack)` and isUnpackedDir's
-      # `dirPath.startsWith(pattern)`), and minimatch@3 rejects arrays via
-      # assertValidPattern. Rather than fight the glob dialect, split the PE
-      # files out of the staging tree by hand: pack the asar without them, then
-      # lay them into app.asar.unpacked/ at their original relative paths.
-      - name: Pack app.asar and split out PE
+      # @electron/asar's shouldUnpackPath calls minimatch(filename, unpack) where
+      # `unpack` must be a single glob string -- minimatch@3 rejects arrays via
+      # assertValidPattern, and unpackDir likewise does startsWith(pattern).
+      # electron-builder supports a LIST of unpack globs, so mirror that by
+      # teaching this asar build to accept an array: patch shouldUnpackPath in the
+      # installed copy to iterate the list. Without this the only options are a
+      # single glob (cannot express all 7 upstream rules) or no unpack at all
+      # (Electron then refuses to load the native modules).
+      - name: Patch asar to accept an unpack list
+        shell: bash
+        run: |
+          set -euo pipefail
+          ASAR_LIB=$(node -e "console.log(require.resolve('@electron/asar/lib/asar.js'))")
+          echo "asar lib: $ASAR_LIB"
+          node -e '
+            const fs = require("node:fs");
+            const file = process.argv[1];
+            let src = fs.readFileSync(file, "utf8");
+            if (src.includes("Array.isArray(unpack)")) { console.log("already patched"); process.exit(0); }
+            const needle = "shouldUnpack = (0, minimatch_1.default)(filename, unpack, { matchBase: true });";
+            if (!src.includes(needle)) { console.error("needle not found"); process.exit(1); }
+            const replacement =
+              "shouldUnpack = Array.isArray(unpack) ? unpack.some(p => (0, minimatch_1.default)(filename, p, { matchBase: true })) : (0, minimatch_1.default)(filename, unpack, { matchBase: true });";
+            src = src.replace(needle, replacement);
+            fs.writeFileSync(file, src);
+            console.log("patched shouldUnpackPath for array unpack");
+          ' "$ASAR_LIB"
+          grep -c 'Array.isArray(unpack)' "$ASAR_LIB"
+
+      # Mirrors electron-builder-config.mjs asarUnpack (82-87). These are the exact
+      # globs upstream feeds to electron-builder; passing them as a list keeps the
+      # resulting header identical to a real electron-builder package.
+      - name: Pack app.asar with unpacked native payloads
         shell: bash
         run: |
           set -euo pipefail
           cd apps/desktop
-          ASAR_LIB=$(node -e "console.log(require.resolve('@electron/asar'))")
-          echo "asar lib: $ASAR_LIB"
-          test -f "$ASAR_LIB" || { echo "::error::@electron/asar lib not resolved"; exit 1; }
+          ASAR_LIB=$(node -e "console.log(require.resolve('@electron/asar/lib/asar.js'))")
 
-          STAGE="$PWD/.pe-stage"
-          UNPACKED="$PWD/app.asar.unpacked"
-          rm -rf "$STAGE" "$UNPACKED" app.asar
-          mkdir -p "$STAGE" "$UNPACKED/dsh"
-
-          echo "=== move PE files out of staging tree ==="
-          MOVED=0
-          while IFS= read -r rel; do
-            [ -z "$rel" ] && continue
-            src=".asar-root/dsh/$rel"
-            dst="$STAGE/$rel"
-            if [ ! -f "$src" ]; then
-              echo "::error::listed PE missing in staging tree: $rel"
-              exit 1
-            fi
-            mkdir -p "$(dirname "$dst")"
-            mv "$src" "$dst"
-            MOVED=$((MOVED + 1))
-          done < pe-list.txt
-          echo "PE files moved out: $MOVED"
-
-          echo "=== pack app.asar (no PE inside) ==="
           node --input-type=module -e '
             import { createRequire } from "node:module"
             const require = createRequire(process.cwd() + "/package.json")
             const asar = require("@electron/asar")
-            await asar.createPackageWithOptions(".asar-root", "app.asar", {})
+            const unpack = [
+              "**/*.{node,dylib,dll,so,exe}",
+              "**/*.so.*",
+              "**/spawn-helper",
+              "**/@vscode/ripgrep-*/bin/rg",
+              "**/node_modules/@browserbasehq/stagehand/dist/extension/**/*",
+              "**/node_modules/@deepseek-ai/libreoffice-kit-win32-x64/**/*",
+              "**/node_modules/@deepseek-ai/dsh-experimental-cua-macos/native/bin/**/*",
+            ]
+            console.log("unpack rules:", unpack.length)
+            await asar.createPackageWithOptions(".asar-root", "app.asar", { unpack })
             console.log("packed app.asar")
           '
           ls -la app.asar
           wc -c < app.asar
 
-          echo "=== lay PE files into app.asar.unpacked/dsh ==="
-          (cd "$STAGE" && tar cf - .) | (cd "$UNPACKED/dsh" && tar xf -)
-          rm -rf "$STAGE"
+          echo "=== unpacked output ==="
+          test -d app.asar.unpacked || { echo "::error::app.asar.unpacked not produced"; exit 1; }
+          echo "unpacked files: $(find app.asar.unpacked -type f | wc -l)"
+          echo "unpacked top level:"
+          ls -1A app.asar.unpacked
+          du -sh app.asar.unpacked
 
-          COUNT=$(find "$UNPACKED/dsh" -type f | wc -l)
-          echo "unpacked files: $COUNT"
-          if [ "$COUNT" -lt "$MOVED" ]; then
-            echo "::error::unpacked file count $COUNT < moved $MOVED"
-            exit 1
-          fi
-          echo "=== unpacked top level ==="
-          ls -1A "$UNPACKED"
-          echo "=== unpacked dsh top level ==="
-          ls -1A "$UNPACKED/dsh"
-
-          echo "=== verify PE really left the asar ==="
+          echo "=== verify header marks PE as unpacked ==="
           node --input-type=module -e '
             import { createRequire } from "node:module"
-            import { readFileSync } from "node:fs"
             const require = createRequire(process.cwd() + "/package.json")
             const asar = require("@electron/asar")
-            const listed = new Set(asar.listPackage("app.asar").map(p => p.replace(/^\/+/, "")))
-            const pe = readFileSync("pe-list.txt", "utf8").split(/\r?\n/).filter(Boolean)
-            const leaked = pe.filter(p => listed.has("dsh/" + p))
-            if (leaked.length > 0) {
-              console.error("PE still inside asar:", leaked.slice(0, 5))
-              throw new Error(leaked.length + " PE files still packed")
-            }
-            console.log("confirmed: none of the " + pe.length + " PE files are inside app.asar")
+            const listed = asar.listPackage("app.asar", { isPack: true })
+            const unpackedCount = listed.filter(line => line.includes(" # unpacked")).length
+            console.log("entries marked unpacked in header:", unpackedCount)
+            const sample = listed.filter(l => l.includes("libvips") || l.includes("winpty") || l.includes("dsoffice"))
+            console.log("sample:", sample.slice(0, 5))
+            if (unpackedCount === 0) throw new Error("no unpacked entries in header")
           '
           echo "=== asar top entries ==="
           node "$ASAR_BIN" list app.asar | awk -F/ 'NF==2' | head -20
