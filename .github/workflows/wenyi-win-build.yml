@@ -34,33 +34,31 @@ jobs:
         shell: bash
         run: git clone --depth 1 "$UPSTREAM_REPO" "$SRC"
 
-      # A shallow clone has no tags, so hatch-vcs falls back to 0.1.0.devN, which is
+      # A shallow clone has no tags, so hatch-vcs would resolve 0.1.0.devN, which is
       # LOWER than the installed 1.8.1 build and would be rejected by the installer
-      # (tauri.windows.conf.json sets allowDowngrades: false). Derive a tag from the
-      # upstream version in pyproject and point it at HEAD, which is the only tag
-      # path release_version.py accepts (it forbids SETUPTOOLS_SCM_PRETEND_*).
-      - name: Tag the checkout with an upstream-derived version
+      # (tauri.windows.conf.json sets allowDowngrades: false). release_version.py
+      # forbids SETUPTOOLS_SCM_PRETEND_*, so the only supported override is a real
+      # annotated tag on HEAD. The upstream pyproject carries no fallback-version,
+      # so the base is pinned here and must stay ahead of the installed build.
+      - name: Tag the checkout so the installer version is an upgrade
         shell: bash
         working-directory: ${{ env.SRC }}
+        env:
+          # Kept above the installed 1.8.1-dev build; bump when that machine moves on.
+          BASE_VERSION: "1.8.2"
         run: |
           set -euo pipefail
-          python - <<'PY' > /tmp/ver.txt
-          import re, pathlib
-          text = pathlib.Path("pyproject.toml").read_text(encoding="utf-8")
-          fallback = pathlib.Path("packages/core/pyproject.toml").read_text(encoding="utf-8")
-          m = re.search(r'fallback-version\s*=\s*"([^"]+)"', fallback) or \
-              re.search(r'fallback_version\s*=\s*"([^"]+)"', fallback)
-          print(m.group(1) if m else "1.8.1")
-          PY
-          BASE="$(cat /tmp/ver.txt)"
-          echo "upstream base version: $BASE"
-          # Bump the patch so this build is always an upgrade over the installed one.
-          MAJOR="${BASE%%.*}"; REST="${BASE#*.}"; MINOR="${REST%%.*}"; PATCH="${REST#*.}"
-          PATCH="${PATCH%%.*}"
-          NEW="$MAJOR.$MINOR.$((PATCH + 1))"
-          echo "build tag: v$NEW"
-          git tag -a "v$NEW" -m "automated local build" HEAD
+          git config user.email "build@local"
+          git config user.name "Build"
+
+          BASE="${BASE_VERSION}"
+          echo "base version: $BASE"
+          # Upstream needs a clean tree before the tag can be considered valid.
+          git status --porcelain --untracked-files=no || true
+          git tag -a "v${BASE}" -m "automated local build"
+          echo "tagged: v${BASE}"
           git describe --tags --always
+          git rev-parse HEAD
 
       - name: Apply 5xx probe fix
         shell: bash
@@ -126,13 +124,16 @@ jobs:
           set -euo pipefail
           C=packages/core/wenyi_core/llm/connectivity.py
           P=packages/core/wenyi_core/llm/providers/_openai_compatible.py
+          Z=packages/core/wenyi_core/i18n/data/languages/zh.json
           grep -n "^MAX_PROBE_WORKERS = 1$" "$C"
           grep -n "^PROBE_MAX_RETRIES = 3$" "$C"
           grep -n "bounded_sleep" "$C"
           grep -n "provider_retry(" "$C"
           grep -n "_is_loopback_endpoint" "$P"
           grep -n "trust_env=False" "$P"
-          echo "Confirmed: sequential probes + retry + loopback proxy bypass all present"
+          grep -n "only when the source paragraph itself contains a dash" "$Z"
+          grep -n "long-vowel mark" "$Z"
+          echo "Confirmed: sequential probes + retry + loopback proxy bypass + punctuation rule"
 
       - name: Build Windows NSIS installer
         shell: bash
