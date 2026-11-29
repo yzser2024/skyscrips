@@ -471,20 +471,30 @@ jobs:
 
       # Upload as a single tar.gz: upload-artifact drops empty directories, and
       # the unpacked LibreOffice payload relies on its directory structure.
+      # Note: do NOT interpolate $GITHUB_WORKSPACE into the tar output path --
+      # Git Bash on Windows yields "D:\a\..." and tar parses the drive colon as
+      # a remote host ("Cannot write: Broken pipe"). Write it relative instead.
       - name: Archive asar payload
         shell: bash
         run: |
           set -euo pipefail
           cd apps/desktop
-          tar -czf "$GITHUB_WORKSPACE/app-asar.tar.gz" app.asar app.asar.unpacked
-          ls -la "$GITHUB_WORKSPACE/app-asar.tar.gz"
-          sha256sum "$GITHUB_WORKSPACE/app-asar.tar.gz"
+          ls -la app.asar
+          test -d app.asar.unpacked || { echo "::error::app.asar.unpacked missing"; exit 1; }
+          rm -f app-asar.tar.gz
+          tar -czf app-asar.tar.gz app.asar app.asar.unpacked
+          ls -la app-asar.tar.gz
+          sha256sum app-asar.tar.gz
+          echo "=== archive contents (first 10) ==="
+          tar -tzf app-asar.tar.gz | head -10
+          echo "=== archive entry count ==="
+          tar -tzf app-asar.tar.gz | wc -l
 
       - name: Upload asar
         uses: actions/upload-artifact@v4
         with:
           name: dshu-app-asar
-          path: app-asar.tar.gz
+          path: apps/desktop/app-asar.tar.gz
           if-no-files-found: error
           compression-level: 0
           retention-days: 30
