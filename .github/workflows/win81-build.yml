@@ -440,20 +440,34 @@ jobs:
           ls -1A app.asar.unpacked
           du -sh app.asar.unpacked
 
-          echo "=== verify header marks PE as unpacked ==="
+          echo "=== verify header marks native payloads as unpacked ==="
           node --input-type=module -e '
             import { createRequire } from "node:module"
             const require = createRequire(process.cwd() + "/package.json")
             const asar = require("@electron/asar")
+            // listPackage with isPack prints "pack   : <path>" / "unpack : <path>"
             const listed = asar.listPackage("app.asar", { isPack: true })
-            const unpackedCount = listed.filter(line => line.includes(" # unpacked")).length
-            console.log("entries marked unpacked in header:", unpackedCount)
-            const sample = listed.filter(l => l.includes("libvips") || l.includes("winpty") || l.includes("dsoffice"))
+            const unpackedCount = listed.filter(line => /^unpack\s*:/.test(line)).length
+            const packedCount = listed.filter(line => /^pack\s*:/.test(line)).length
+            console.log("unpacked entries:", unpackedCount)
+            console.log("packed entries  :", packedCount)
+            const sample = listed.filter(l => /libvips|winpty|dsoffice/.test(l))
             console.log("sample:", sample.slice(0, 5))
             if (unpackedCount === 0) throw new Error("no unpacked entries in header")
+            if (packedCount === 0) throw new Error("no packed entries in header")
           '
           echo "=== asar top entries ==="
-          node "$ASAR_BIN" list app.asar | awk -F/ 'NF==2' | head -20
+          node --input-type=module -e '
+            import { createRequire } from "node:module"
+            const require = createRequire(process.cwd() + "/package.json")
+            const asar = require("@electron/asar")
+            const top = new Set()
+            for (const p of asar.listPackage("app.asar")) {
+              const seg = p.replace(/^\\+/, "").split(/[\\/]/)[0]
+              if (seg) top.add(seg)
+            }
+            console.log([...top].sort().join("\n"))
+          '
 
       # Upload as a single tar.gz: upload-artifact drops empty directories, and
       # the unpacked LibreOffice payload relies on its directory structure.
