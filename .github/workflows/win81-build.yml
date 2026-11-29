@@ -283,6 +283,52 @@ jobs:
 
           find "$ROOT/dsh" -type f \( -name '*.js.map' -o -name '*.cjs.map' -o -name '*.mjs.map' -o -name '*.tsbuildinfo' \) -delete || true
 
+          # CRITICAL: replace every remaining symlink with a real copy.
+          # pnpm links packages to node_modules/.pnpm/<pkg>/node_modules/<pkg>, and
+          # those targets are outside .asar-root. asar would store them as `link`
+          # entries that resolve to nothing, so the first ESM import fails with
+          #   ERR_MODULE_NOT_FOUND: Cannot find package '@deepseek-ai/cosmokit'
+          # in the main process. Walk the tree and dereference in place.
+          echo "=== dereference symlinks in .asar-root ==="
+          node -e '
+            const fs = require("node:fs");
+            const path = require("node:path");
+            const root = ".asar-root";
+            let replaced = 0, broken = 0, seen = 0;
+            function walk(dir) {
+              let items;
+              try { items = fs.readdirSync(dir); } catch { return; }
+              for (const name of items) {
+                const full = path.join(dir, name);
+                let st;
+                try { st = fs.lstatSync(full); } catch { continue; }
+                if (st.isSymbolicLink()) {
+                  seen++;
+                  let real;
+                  try { real = fs.realpathSync(full); } catch { broken++; continue; }
+                  let target;
+                  try { target = fs.statSync(full); } catch { broken++; continue; }
+                  fs.rmSync(full, { recursive: true, force: true });
+                  fs.cpSync(real, full, { recursive: true, dereference: true, verbatimSymlinks: false });
+                  replaced++;
+                  continue;
+                }
+                if (st.isDirectory()) walk(full);
+              }
+            }
+            walk(root);
+            console.log("symlinks seen=" + seen + " replaced=" + replaced + " broken=" + broken);
+            if (broken > 0) { console.error("::error::" + broken + " broken symlinks cannot be dereferenced"); process.exit(1); }
+          '
+
+          LEFTOVER=$(find "$ROOT" -type l 2>/dev/null | wc -l)
+          echo "symlinks remaining after dereference: $LEFTOVER"
+          if [ "$LEFTOVER" -gt 0 ]; then
+            echo "::error::.asar-root still contains $LEFTOVER symlinks"
+            find "$ROOT" -type l 2>/dev/null | head -10
+            exit 1
+          fi
+
           echo "=== layout ==="
           ls -1A "$ROOT"
           du -sh "$ROOT" "$ROOT/dsh" "$ROOT/node_modules" 2>/dev/null || true
