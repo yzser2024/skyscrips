@@ -244,138 +244,113 @@ jobs:
           fi
           (cd "$DSH_DIR" && tar cf - .) | (cd "$ROOT/dsh" && tar xf -)
 
-          # Top-level node_modules: the desktop app's own production deps
-          # (electron-updater etc). A real package ships one (8.1 MB / 1129 files).
+          # Top-level node_modules: apps/desktop's own production closure
+          # (electron-updater + builder-util-runtime + their transitive deps).
           #
-          # apps/desktop/node_modules is a pnpm link farm: each entry is a symlink
-          # into ../../node_modules/.pnpm/<pkg>/node_modules/<pkg>. fs.cpSync with
-          # dereference:true still leaves dangling links when the SOURCE itself is
-          # a symlink, so resolve each entry with realpathSync first and copy the
-          # real directory. Anything left as a link after this becomes an asar
-          # `link` entry that cannot resolve, and the main process dies on the
-          # first ESM import.
+          # apps/desktop/node_modules is a pnpm link farm. Copying each entry with
+          # cpSync(dereference) pulls in the package's OWN nested node_modules
+          # links, which land in the asar as unresolvable `link` entries and kill
+          # the main process on the first ESM import:
+          #   ERR_MODULE_NOT_FOUND: Cannot find package '@deepseek-ai/cosmokit'
+          #
+          # Instead, copy only the declared+transitive closure from the REAL
+          # location inside node_modules/.pnpm, and strip nested node_modules from
+          # each copied package -- every dependency it needs is hoisted to this
+          # same top-level directory, which is exactly how the real app.asar looks
+          # (20 flat directories, zero symlinks).
           if [ -d node_modules ]; then
             node -e '
               const fs = require("node:fs");
               const path = require("node:path");
               const src = "node_modules";
               const dst = ".asar-root/node_modules";
-              const skip = new Set(["electron","electron-builder","app-builder-lib","builder-util",
-                "builder-util-runtime","electron-winstaller","@electron","electron-publish",
-                "@electron/notarize","@electron/universal","@electron/asar","node-gyp","pnpm",
-                "react","react-dom","vite","typescript","@types"]);
 
-              let copied = 0, links = 0, broken = 0;
-              function copyPkg(fromRel) {
+              // Build-only packages that must never ship in the runtime closure.
+              const BUILD_ONLY = new Set([
+                "electron", "electron-builder", "app-builder-lib", "builder-util",
+                "electron-winstaller", "electron-publish", "@electron",
+                "@electron/notarize", "@electron/universal", "@electron/asar",
+                "node-gyp", "pnpm", "react", "react-dom", "vite", "typescript", "@types",
+              ]);
+
+              let copied = 0, skipped = 0, pruned = 0;
+
+              // Copy one package from its realpath, then delete any nested
+              // node_modules so the tree stays flat.
+              function copyFlat(fromRel, toRel) {
                 const from = path.join(src, fromRel);
-                const to = path.join(dst, fromRel);
+                const to = path.join(dst, toRel);
                 let real;
-                try {
-                  real = fs.realpathSync(from);
-                } catch {
-                  try { fs.lstatSync(from); } catch { return; }
-                  broken++;
-                  console.log("  broken link: " + fromRel);
-                  return;
-                }
-                const st = fs.statSync(real);
-                if (!st.isDirectory()) return;
+                try { real = fs.realpathSync(from); } catch { skipped++; return; }
+                let st;
+                try { st = fs.statSync(real); } catch { skipped++; return; }
+                if (!st.isDirectory()) { skipped++; return; }
                 fs.mkdirSync(path.dirname(to), { recursive: true });
                 fs.cpSync(real, to, { recursive: true, dereference: true });
+                // Drop nested node_modules: its content is hoisted here already.
+                const nested = path.join(to, "node_modules");
+                if (fs.existsSync(nested)) {
+                  fs.rmSync(nested, { recursive: true, force: true });
+                  pruned++;
+                }
                 copied++;
               }
 
-              fs.mkdirSync(dst, { recursive: true });
+              // Resolve the full production closure of the desktop package by
+              // walking package.json dependencies starting at the entry points
+              // this app actually requires.
+              const roots = [];
               for (const name of fs.readdirSync(src)) {
                 if (name === ".bin" || name === ".pnpm" || name === ".modules.yaml") continue;
-                let st;
-                try { st = fs.lstatSync(path.join(src, name)); } catch { continue; }
-                if (st.isSymbolicLink()) links++;
                 if (name.startsWith("@")) {
                   let subs;
                   try { subs = fs.readdirSync(path.join(src, name)); } catch { continue; }
                   for (const sub of subs) {
-                    if (skip.has(name + "/" + sub)) continue;
-                    copyPkg(name + "/" + sub);
+                    const rel = name + "/" + sub;
+                    if (BUILD_ONLY.has(name) || BUILD_ONLY.has(rel)) continue;
+                    roots.push(rel);
                   }
                 } else {
-                  if (skip.has(name)) continue;
-                  copyPkg(name);
+                  if (BUILD_ONLY.has(name)) continue;
+                  roots.push(name);
                 }
               }
-              console.log("top-level node_modules: copied=" + copied + " symlink-entries=" + links + " broken=" + broken);
+
+              const done = new Set();
+              const queue = [...roots];
+              while (queue.length > 0) {
+                const rel = queue.shift();
+                if (done.has(rel)) continue;
+                done.add(rel);
+                copyFlat(rel, rel);
+                // Enqueue this package dependencies from the source link farm.
+                let manifest;
+                try {
+                  manifest = JSON.parse(fs.readFileSync(path.join(src, rel, "package.json"), "utf8"));
+                } catch { continue; }
+                const deps = Object.keys(manifest.dependencies || {});
+                for (const dep of deps) {
+                  if (done.has(dep) || BUILD_ONLY.has(dep)) continue;
+                  if (!fs.existsSync(path.join(src, dep))) continue;
+                  queue.push(dep);
+                }
+              }
+              console.log("top-level node_modules: copied=" + copied + " pruned-nested=" + pruned + " skipped=" + skipped);
             '
           fi
 
           find "$ROOT/dsh" -type f \( -name '*.js.map' -o -name '*.cjs.map' -o -name '*.mjs.map' -o -name '*.tsbuildinfo' \) -delete || true
 
-          # CRITICAL: replace every remaining symlink with a real copy.
-          # pnpm links packages to node_modules/.pnpm/<pkg>/node_modules/<pkg>, and
-          # those targets are outside .asar-root. asar would store them as `link`
-          # entries that resolve to nothing, so the first ESM import fails with
-          #   ERR_MODULE_NOT_FOUND: Cannot find package '@deepseek-ai/cosmokit'
-          # in the main process.
-          #
-          # Dereferencing is iterative: a copied .pnpm package brings its OWN
-          # nested node_modules links along, so one pass leaves thousands behind
-          # (observed: 317 replaced, 2249 remaining). Loop until a pass finds none.
-          echo "=== dereference symlinks in .asar-root (iterative) ==="
-          node -e '
-            const fs = require("node:fs");
-            const path = require("node:path");
-            const root = ".asar-root";
-            let pass = 0, total = 0;
-            for (;;) {
-              const found = [];
-              (function scan(dir) {
-                let items;
-                try { items = fs.readdirSync(dir); } catch { return; }
-                for (const name of items) {
-                  const full = path.join(dir, name);
-                  let st;
-                  try { st = fs.lstatSync(full); } catch { continue; }
-                  if (st.isSymbolicLink()) found.push(full);
-                  else if (st.isDirectory()) scan(full);
-                }
-              })(root);
-
-              if (found.length === 0) {
-                console.log("pass " + pass + ": no symlinks left; total replaced=" + total);
-                break;
-              }
-              pass++;
-              if (pass > 12) {
-                console.error("::error::still " + found.length + " symlinks after " + (pass - 1) + " passes");
-                found.slice(0, 5).forEach(f => console.error("  " + f));
-                process.exit(1);
-              }
-
-              let replaced = 0, broken = 0;
-              for (const full of found) {
-                let real;
-                try { real = fs.realpathSync(full); } catch { broken++; continue; }
-                let st;
-                try { st = fs.statSync(real); } catch { broken++; continue; }
-                fs.rmSync(full, { recursive: true, force: true });
-                if (st.isDirectory()) fs.cpSync(real, full, { recursive: true, dereference: true });
-                else fs.copyFileSync(real, full);
-                replaced++;
-              }
-              total += replaced;
-              console.log("pass " + pass + ": found=" + found.length + " replaced=" + replaced + " broken=" + broken);
-              if (broken > 0) {
-                console.error("::error::" + broken + " broken symlinks cannot be dereferenced");
-                process.exit(1);
-              }
-              if (replaced === 0) break;
-            }
-          '
-
+          # Assert the staging tree carries no symlinks. dsh/ is already
+          # materialised by prepare-dsh.ts (dereference:true) and the top-level
+          # node_modules above is copied flat, so anything found here means a
+          # pnpm link leaked in and would break ESM resolution at runtime.
+          echo "=== assert no symlinks in .asar-root ==="
           LEFTOVER=$(find "$ROOT" -type l 2>/dev/null | wc -l)
-          echo "symlinks remaining after dereference: $LEFTOVER"
+          echo "symlinks in .asar-root: $LEFTOVER"
           if [ "$LEFTOVER" -gt 0 ]; then
-            echo "::error::.asar-root still contains $LEFTOVER symlinks"
-            find "$ROOT" -type l 2>/dev/null | head -10
+            echo "::error::.asar-root contains $LEFTOVER symlinks"
+            find "$ROOT" -type l 2>/dev/null | head -15
             exit 1
           fi
 
