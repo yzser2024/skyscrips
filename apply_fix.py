@@ -131,6 +131,43 @@ tr = rep(tr, OLD_CALL, NEW_CALL, "translation extraction call")
 TRANS.write_text(tr, encoding="utf-8")
 print("patched", TRANS)
 
+# ---- 6) review page: inline terminology arbitration ----------------------
+REVIEW = Path('packages/ui/src/features/review/ReviewItemDetails.tsx')
+ZH_LOCALE = Path('packages/ui/src/i18n/locales/zh-CN.ts')
+EN_LOCALE = Path('packages/ui/src/i18n/locales/en.ts')
+
+REVIEW_OLD_HEAD = 'import { Link } from "react-router-dom";\nimport { useI18n } from "../../i18n";\nimport type { ReviewItem, ReviewLocation } from "../../api/types";\nimport { Badge } from "../../components/ui/badge";\nimport { StructuredData } from "../../components/ui/data";\nimport { text } from "./reviewData";\n\n'
+REVIEW_NEW_HEAD = 'import { Link } from "react-router-dom";\nimport { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";\nimport { useI18n } from "../../i18n";\nimport type { Conflict, ReviewItem, ReviewLocation } from "../../api/types";\nimport { api } from "../../api/client";\nimport { Badge } from "../../components/ui/badge";\nimport { Button } from "../../components/ui/button";\nimport { StructuredData } from "../../components/ui/data";\nimport { errorMessage } from "../../lib/error-codes";\nimport { toast } from "../../lib/toast";\nimport { text } from "./reviewData";\n\n/** A terminology issue names a term; find the unresolved glossary conflict for it. */\nfunction conflictFor(item: ReviewItem, conflicts: Conflict[]): Conflict | undefined {\n  if (!conflicts.length) return undefined;\n  // The issue payload carries the source term under one of these keys.\n  const issue = item.issue || {};\n  const candidates = ["source", "term", "source_term", "existing", "source_text"]\n    .map((key) => issue[key])\n    .filter((value): value is string => typeof value === "string" && !!value.trim());\n  if (!candidates.length) return undefined;\n  for (const candidate of candidates) {\n    const hit = conflicts.find((conflict) => conflict.source === candidate);\n    if (hit) return hit;\n  }\n  return undefined;\n}\n\n/** Inline glossary-conflict arbitration, so evidence and decision live together. */\nfunction ConflictDecision({\n  pid,\n  conflict,\n  onResolved,\n}: {\n  pid: string;\n  conflict: Conflict;\n  onResolved?: () => void;\n}) {\n  const { t } = useI18n();\n  const qc = useQueryClient();\n  const resolve = useMutation({\n    mutationFn: (decision: "current" | "proposed") =>\n      api.resolveConflict(pid, conflict.id, { decision }),\n    onSuccess: () => {\n      toast.success(t("glossary.conflictResolved"));\n      void qc.invalidateQueries({ queryKey: ["review-runs", pid] });\n      void qc.invalidateQueries({ queryKey: ["conflicts", pid] });\n      onResolved?.();\n    },\n    onError: (error) => toast.error(errorMessage(error, t)),\n  });\n  return (\n    <div className="space-y-2 rounded-md border border-warning/40 bg-warning/10 p-3">\n      <p className="text-xs text-muted-foreground">{t("review.terminologyDecision")}</p>\n      <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">\n        <span className="font-medium select-text">{conflict.source}</span>\n        <span className="text-muted-foreground">\n          {t("glossary.current")}\n          <span className="ml-1 select-text text-foreground">\n            {conflict.existing_target || "—"}\n          </span>\n        </span>\n        <span className="text-muted-foreground">\n          {t("glossary.aiSuggestion")}\n          <span className="ml-1 select-text text-foreground">\n            {conflict.proposed_target || "—"}\n          </span>\n        </span>\n        <span className="ml-auto flex gap-2">\n          <Button\n            size="sm"\n            variant="outline"\n            disabled={resolve.isPending}\n            onClick={() => resolve.mutate("current")}\n          >\n            {t("glossary.keepCurrent")}\n          </Button>\n          <Button\n            size="sm"\n            variant="outline"\n            disabled={resolve.isPending}\n            onClick={() => resolve.mutate("proposed")}\n          >\n            {t("glossary.acceptSuggestion")}\n          </Button>\n        </span>\n      </div>\n    </div>\n  );\n}\n\n'
+REVIEW_OLD_SIG_BLOCK = 'export function ReviewItemDetails({\n  pid,\n  item,\n}: {\n  pid: string;\n  item: ReviewItem;\n}) {\n  const { t } = useI18n();\n'
+REVIEW_NEW_SIG_BLOCK = 'export function ReviewItemDetails({\n  pid,\n  item,\n}: {\n  pid: string;\n  item: ReviewItem;\n}) {\n  const { t } = useI18n();\n  const conflicts = useQuery({\n    queryKey: ["conflicts", pid],\n    queryFn: () => api.listConflicts(pid),\n    enabled: (item.type || "").toLowerCase() === "terminology",\n  });\n  const conflict = conflictFor(item, conflicts.data || []);\n'
+REVIEW_OLD_MOUNT = '  return (\n    <div className="mt-4 space-y-5 text-sm">\n      {item.location && ('
+REVIEW_NEW_MOUNT = '  return (\n    <div className="mt-4 space-y-5 text-sm">\n      {conflict && <ConflictDecision pid={pid} conflict={conflict} />}\n      {item.location && ('
+ZH_LOCALE_ANCHOR = '  "review.pending": "待处理",'
+ZH_LOCALE_LINE = '  "review.pending": "待处理",\n  "review.terminologyDecision": "这个词有冲突译法，选择后全书统一：",'
+EN_LOCALE_ANCHOR = '  "review.pending": "Needs attention",'
+EN_LOCALE_LINE = '  "review.pending": "Needs attention",\n  "review.terminologyDecision": "This term has conflicting translations. Pick one to unify the book:",'
+
+rv = REVIEW.read_text(encoding="utf-8")
+rv = rep(rv, REVIEW_OLD_HEAD, REVIEW_NEW_HEAD, "review imports and helpers")
+rv = rep(rv, REVIEW_OLD_SIG_BLOCK, REVIEW_NEW_SIG_BLOCK, "review hooks")
+rv = rep(rv, REVIEW_OLD_MOUNT, REVIEW_NEW_MOUNT, "review decision mount")
+REVIEW.write_text(rv, encoding="utf-8")
+print("patched", REVIEW)
+
+for path, anchor, line, label in (
+    (ZH_LOCALE, ZH_LOCALE_ANCHOR, ZH_LOCALE_LINE, "zh locale"),
+    (EN_LOCALE, EN_LOCALE_ANCHOR, EN_LOCALE_LINE, "en locale"),
+):
+    txt = path.read_text(encoding="utf-8")
+    if "review.terminologyDecision" in txt:
+        print("already present", path)
+        continue
+    if anchor not in txt:
+        errors.append(f"[{label}] anchor missing")
+        continue
+    path.write_text(txt.replace(anchor, line, 1), encoding="utf-8")
+    print("patched", path)
+
 if errors:
     print("PATCH ANCHOR FAILURES:", file=sys.stderr)
     for e in errors:
