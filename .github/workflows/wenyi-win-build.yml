@@ -34,6 +34,34 @@ jobs:
         shell: bash
         run: git clone --depth 1 "$UPSTREAM_REPO" "$SRC"
 
+      # A shallow clone has no tags, so hatch-vcs falls back to 0.1.0.devN, which is
+      # LOWER than the installed 1.8.1 build and would be rejected by the installer
+      # (tauri.windows.conf.json sets allowDowngrades: false). Derive a tag from the
+      # upstream version in pyproject and point it at HEAD, which is the only tag
+      # path release_version.py accepts (it forbids SETUPTOOLS_SCM_PRETEND_*).
+      - name: Tag the checkout with an upstream-derived version
+        shell: bash
+        working-directory: ${{ env.SRC }}
+        run: |
+          set -euo pipefail
+          python - <<'PY' > /tmp/ver.txt
+          import re, pathlib
+          text = pathlib.Path("pyproject.toml").read_text(encoding="utf-8")
+          fallback = pathlib.Path("packages/core/pyproject.toml").read_text(encoding="utf-8")
+          m = re.search(r'fallback-version\s*=\s*"([^"]+)"', fallback) or \
+              re.search(r'fallback_version\s*=\s*"([^"]+)"', fallback)
+          print(m.group(1) if m else "1.8.1")
+          PY
+          BASE="$(cat /tmp/ver.txt)"
+          echo "upstream base version: $BASE"
+          # Bump the patch so this build is always an upgrade over the installed one.
+          MAJOR="${BASE%%.*}"; REST="${BASE#*.}"; MINOR="${REST%%.*}"; PATCH="${REST#*.}"
+          PATCH="${PATCH%%.*}"
+          NEW="$MAJOR.$MINOR.$((PATCH + 1))"
+          echo "build tag: v$NEW"
+          git tag -a "v$NEW" -m "automated local build" HEAD
+          git describe --tags --always
+
       - name: Apply 5xx probe fix
         shell: bash
         working-directory: ${{ env.SRC }}
