@@ -314,37 +314,61 @@ jobs:
           # those targets are outside .asar-root. asar would store them as `link`
           # entries that resolve to nothing, so the first ESM import fails with
           #   ERR_MODULE_NOT_FOUND: Cannot find package '@deepseek-ai/cosmokit'
-          # in the main process. Walk the tree and dereference in place.
-          echo "=== dereference symlinks in .asar-root ==="
+          # in the main process.
+          #
+          # Dereferencing is iterative: a copied .pnpm package brings its OWN
+          # nested node_modules links along, so one pass leaves thousands behind
+          # (observed: 317 replaced, 2249 remaining). Loop until a pass finds none.
+          echo "=== dereference symlinks in .asar-root (iterative) ==="
           node -e '
             const fs = require("node:fs");
             const path = require("node:path");
             const root = ".asar-root";
-            let replaced = 0, broken = 0, seen = 0;
-            function walk(dir) {
-              let items;
-              try { items = fs.readdirSync(dir); } catch { return; }
-              for (const name of items) {
-                const full = path.join(dir, name);
-                let st;
-                try { st = fs.lstatSync(full); } catch { continue; }
-                if (st.isSymbolicLink()) {
-                  seen++;
-                  let real;
-                  try { real = fs.realpathSync(full); } catch { broken++; continue; }
-                  let target;
-                  try { target = fs.statSync(full); } catch { broken++; continue; }
-                  fs.rmSync(full, { recursive: true, force: true });
-                  fs.cpSync(real, full, { recursive: true, dereference: true, verbatimSymlinks: false });
-                  replaced++;
-                  continue;
+            let pass = 0, total = 0;
+            for (;;) {
+              const found = [];
+              (function scan(dir) {
+                let items;
+                try { items = fs.readdirSync(dir); } catch { return; }
+                for (const name of items) {
+                  const full = path.join(dir, name);
+                  let st;
+                  try { st = fs.lstatSync(full); } catch { continue; }
+                  if (st.isSymbolicLink()) found.push(full);
+                  else if (st.isDirectory()) scan(full);
                 }
-                if (st.isDirectory()) walk(full);
+              })(root);
+
+              if (found.length === 0) {
+                console.log("pass " + pass + ": no symlinks left; total replaced=" + total);
+                break;
               }
+              pass++;
+              if (pass > 12) {
+                console.error("::error::still " + found.length + " symlinks after " + (pass - 1) + " passes");
+                found.slice(0, 5).forEach(f => console.error("  " + f));
+                process.exit(1);
+              }
+
+              let replaced = 0, broken = 0;
+              for (const full of found) {
+                let real;
+                try { real = fs.realpathSync(full); } catch { broken++; continue; }
+                let st;
+                try { st = fs.statSync(real); } catch { broken++; continue; }
+                fs.rmSync(full, { recursive: true, force: true });
+                if (st.isDirectory()) fs.cpSync(real, full, { recursive: true, dereference: true });
+                else fs.copyFileSync(real, full);
+                replaced++;
+              }
+              total += replaced;
+              console.log("pass " + pass + ": found=" + found.length + " replaced=" + replaced + " broken=" + broken);
+              if (broken > 0) {
+                console.error("::error::" + broken + " broken symlinks cannot be dereferenced");
+                process.exit(1);
+              }
+              if (replaced === 0) break;
             }
-            walk(root);
-            console.log("symlinks seen=" + seen + " replaced=" + replaced + " broken=" + broken);
-            if (broken > 0) { console.error("::error::" + broken + " broken symlinks cannot be dereferenced"); process.exit(1); }
           '
 
           LEFTOVER=$(find "$ROOT" -type l 2>/dev/null | wc -l)
