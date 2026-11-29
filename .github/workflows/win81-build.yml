@@ -361,12 +361,13 @@ jobs:
               }
               console.log("top-level node_modules: copied=" + copied + " pruned-nested=" + pruned +
                 " from-dsh=" + fallbackUsed + " skipped=" + skipped + " unresolved=" + unresolved);
-              // The top-level tree must stay small: the real app.asar ships ~20
-              // directories here. A large number means dsh/'s own closure was
-              // dragged up, which duplicates 400+ packages and bloats the asar.
-              if (copied > 60) {
+              // Sanity bound only. The real 0.2.2-rc.3 asar ships 20 directories;
+              // rc.5 pulls a wider workspace closure (cosmokit, schemastery,
+              // dsh-brand, ...) so ~80 is expected. A runaway copy would be in the
+              // hundreds, so fail well above the observed size.
+              if (copied > 200) {
                 console.error("::error::top-level node_modules has " + copied +
-                  " packages; expected the desktop closure only (~20-40)");
+                  " packages; expected the desktop closure only (~80)");
                 process.exit(1);
               }
             '
