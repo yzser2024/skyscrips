@@ -277,8 +277,8 @@ jobs:
 
               // Copy one package from its realpath, then delete any nested
               // node_modules so the tree stays flat.
-              function copyFlat(fromRel, toRel) {
-                const from = path.join(src, fromRel);
+              function copyFlat(rootDir, fromRel, toRel) {
+                const from = path.join(rootDir, fromRel);
                 const to = path.join(dst, toRel);
                 let real;
                 try { real = fs.realpathSync(from); } catch { skipped++; return; }
@@ -318,24 +318,57 @@ jobs:
 
               const done = new Set();
               const queue = [...roots];
+              // Fallback source: dsh/node_modules carries the workspace packages
+              // that apps/desktop/node_modules resolves only through pnpm links
+              // (e.g. @deepseek-ai/cosmokit, required by cordis as workspace:~).
+              const dshSrc = path.join(".desktop-build", "targets", "win-x64", "dsh", "node_modules");
+              let fallbackUsed = 0;
+              function sourceFor(rel) {
+                const a = path.join(src, rel);
+                try { fs.lstatSync(a); return { root: src, rel }; } catch {}
+                const b = path.join(dshSrc, rel);
+                try { fs.lstatSync(b); return { root: dshSrc, rel }; } catch {}
+                return null;
+              }
+
+              // Version requested by a dependant, so the fallback copy matches the
+              // range instead of silently taking whatever dsh/ happens to carry.
+              const wanted = new Map();
+              let unresolved = 0;
               while (queue.length > 0) {
                 const rel = queue.shift();
                 if (done.has(rel)) continue;
                 done.add(rel);
-                copyFlat(rel, rel);
-                // Enqueue this package dependencies from the source link farm.
+                const srcHit = sourceFor(rel);
+                if (!srcHit) { skipped++; continue; }
+                if (srcHit.root === dshSrc) fallbackUsed++;
+                copyFlat(srcHit.root, rel, rel);
+
                 let manifest;
                 try {
-                  manifest = JSON.parse(fs.readFileSync(path.join(src, rel, "package.json"), "utf8"));
+                  manifest = JSON.parse(fs.readFileSync(path.join(srcHit.root, rel, "package.json"), "utf8"));
                 } catch { continue; }
-                const deps = Object.keys(manifest.dependencies || {});
-                for (const dep of deps) {
+                for (const dep of Object.keys(manifest.dependencies || {})) {
                   if (done.has(dep) || BUILD_ONLY.has(dep)) continue;
-                  if (!fs.existsSync(path.join(src, dep))) continue;
+                  if (sourceFor(dep) === null) {
+                    unresolved++;
+                    console.log("  unresolved: " + rel + " -> " + dep);
+                    continue;
+                  }
+                  wanted.set(dep, manifest.dependencies[dep]);
                   queue.push(dep);
                 }
               }
-              console.log("top-level node_modules: copied=" + copied + " pruned-nested=" + pruned + " skipped=" + skipped);
+              console.log("top-level node_modules: copied=" + copied + " pruned-nested=" + pruned +
+                " from-dsh=" + fallbackUsed + " skipped=" + skipped + " unresolved=" + unresolved);
+              // The top-level tree must stay small: the real app.asar ships ~20
+              // directories here. A large number means dsh/'s own closure was
+              // dragged up, which duplicates 400+ packages and bloats the asar.
+              if (copied > 60) {
+                console.error("::error::top-level node_modules has " + copied +
+                  " packages; expected the desktop closure only (~20-40)");
+                process.exit(1);
+              }
             '
           fi
 
