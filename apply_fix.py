@@ -168,6 +168,22 @@ for path, anchor, block, label in (
     path.write_text(txt.replace(anchor, anchor + "\n" + block, 1), encoding="utf-8")
     print("patched", path)
 
+# ---- 7) build.rs: re-embed frontend assets when dist changes -------------
+BUILD_RS = Path('apps/desktop/build.rs')
+BUILD_RS_OLD = '    for file in String::from_utf8_lossy(&tracked.stdout).split(\'\\0\') {\n        if !file.is_empty() {\n            println!("cargo:rerun-if-changed={}", root.join(file).display());\n        }\n    }'
+BUILD_RS_NEW = '    for file in String::from_utf8_lossy(&tracked.stdout).split(\'\\0\') {\n        if !file.is_empty() {\n            println!("cargo:rerun-if-changed={}", root.join(file).display());\n        }\n    }\n    // `generate_context!` embeds frontendDist at compile time, but the directory is\n    // not tracked by git (dist/ is ignored). Without an explicit watch, a warm target\n    // tree reuses the previous embedded bundle and ships a stale interface even though\n    // the freshly built assets are correct. Watch the directory so any rebuilt asset\n    // forces tauri-build to re-embed it.\n    println!(\n        "cargo:rerun-if-changed={}",\n        root.join("apps/desktop/frontend/dist").display()\n    );'
+
+if BUILD_RS.exists():
+    rs = BUILD_RS.read_text(encoding="utf-8")
+    if "apps/desktop/frontend/dist" in rs:
+        print("already patched", BUILD_RS)
+    else:
+        rs = rep(rs, BUILD_RS_OLD, BUILD_RS_NEW, "build.rs dist watch")
+        BUILD_RS.write_text(rs, encoding="utf-8")
+        print("patched", BUILD_RS)
+else:
+    errors.append("[build.rs] file missing")
+
 if errors:
     print("PATCH ANCHOR FAILURES:", file=sys.stderr)
     for e in errors:
