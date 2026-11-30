@@ -97,7 +97,7 @@ suggestion so the reviewer can adjust it first. Both go through the manual-edit
 endpoint, which keeps revision history and requires the expected current text so
 a concurrent change cannot be overwritten.
 */
-function ApplySuggestion({
+export function ApplySuggestion({
   pid,
   item,
 }: {
@@ -107,7 +107,13 @@ function ApplySuggestion({
   const { t } = useI18n();
   const qc = useQueryClient();
   const [editing, setEditing] = useState(false);
-  const suggestion = text(item.changes?.[0]?.suggested_target);
+  // Issue items carry their suggestion in `suggestion` (a plain string) and their
+  // position in `location`; only kind="change" items fill `changes[].suggested_target`.
+  // Prefer the change payload when present, otherwise fall back to the issue text so
+  // one component serves every kind.
+  const suggestion = (
+    text(item.changes?.[0]?.suggested_target) || text(item.suggestion)
+  ).trim();
   const [draft, setDraft] = useState(suggestion);
   const chapter = item.location?.chapter;
   const segmentIndex = item.location?.segment_index;
@@ -208,7 +214,6 @@ export function ReviewItemDetails({
   return (
     <div className="mt-4 space-y-5 text-sm">
       {conflict && <ConflictDecision pid={pid} conflict={conflict} />}
-      <ApplySuggestion pid={pid} item={item} />
       {item.location && (
         <section className="space-y-2">
           <h4 className="font-medium">{t("review.currentTexts")}</h4>
