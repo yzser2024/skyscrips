@@ -135,23 +135,26 @@ jobs:
           rm -rf apps/desktop/frontend/node_modules/.vite node_modules/.vite 2>/dev/null || true
           pnpm desktop:build --bundles nsis
 
-          echo "=== dist must carry the UI patch ==="
-          echo "--- which chunk has applySuggestion ---"
-          grep -rl "applySuggestion" apps/desktop/frontend/dist || echo "NOT FOUND IN ANY CHUNK"
-          echo "--- which chunk has ApplySuggestion (component render) ---"
-          grep -rl "ApplySuggestion" apps/desktop/frontend/dist || echo "component name not in dist"
-          echo "--- review chunk size on disk ---"
-          ls -l apps/desktop/frontend/dist/assets/ReviewPage-*.js || true
-          echo "--- does the review chunk contain the new component? ---"
-          if grep -q "applySuggestion" apps/desktop/frontend/dist/assets/ReviewPage-*.js 2>/dev/null; then
-            echo "YES: review chunk carries the patch"
-          else
-            echo "NO: review chunk does NOT carry the patch"
-            echo "--- listing what the review chunk does contain ---"
-            grep -o "review\.[a-zA-Z]*" apps/desktop/frontend/dist/assets/ReviewPage-*.js | sort -u | head -20
+          echo "=== dist must carry the review action ==="
+          # `applySuggestion` is an i18n key that also lives in the locale bundle, so it
+          # proves nothing on its own. Assert on the component's own logic markers that
+          # only exist in the compiled ReviewItemDetails module.
+          REVIEW_CHUNK=$(ls apps/desktop/frontend/dist/assets/ReviewPage-*.js 2>/dev/null | head -1)
+          echo "review chunk: $REVIEW_CHUNK"
+          missing=0
+          for marker in "setEditing" "applyEditSave" "review.applySuggestionHint" "invalidateQueries"; do
+            if grep -q "$marker" "$REVIEW_CHUNK" 2>/dev/null; then
+              echo "  OK   $marker"
+            else
+              echo "  MISS $marker"
+              missing=$((missing + 1))
+            fi
+          done
+          if [ "$missing" -gt 0 ]; then
+            echo "::error::review action missing from the compiled chunk ($missing markers absent)"
+            exit 1
           fi
-          grep -rq "applySuggestion" apps/desktop/frontend/dist || {
-            echo "::error::UI patch missing from dist"; exit 1; }
+          echo "Confirmed: review action compiled into the review chunk"
 
           echo "=== the desktop binary must embed it ==="
           EXE=target/release/wenyi-desktop.exe
