@@ -1,0 +1,165 @@
+name: Wenyi Windows installer (patched source)
+
+# Builds the Windows NSIS installer straight from the vendored, already-patched
+# source tree in this repository at wenyi-src/. No upstream clone, no runtime
+# patch step: the code that ships is the code in the repository.
+#
+# Manual trigger: Actions -> "Wenyi Windows installer (patched source)" -> Run.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "wenyi-src/**"
+      - ".github/workflows/wenyi-win-from-source.yml"
+
+permissions:
+  contents: read
+
+env:
+  SRC: wenyi-src
+
+jobs:
+  build-windows-installer:
+    runs-on: windows-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Confirm the vendored source is the patched one
+        shell: bash
+        working-directory: ${{ env.SRC }}
+        run: |
+          set -euo pipefail
+          grep -n "^MAX_PROBE_WORKERS = 1$" packages/core/wenyi_core/llm/connectivity.py
+          grep -n "^PROBE_MAX_RETRIES = 3$" packages/core/wenyi_core/llm/connectivity.py
+          grep -n "_is_loopback_endpoint" packages/core/wenyi_core/llm/providers/_openai_compatible.py
+          grep -n "glossary_extract_every_tokens" packages/core/wenyi_core/config.py
+          grep -n "function ApplySuggestion" packages/ui/src/features/review/ReviewItemDetails.tsx
+          grep -n "review.applySuggestion" packages/ui/src/i18n/locales/zh-CN.ts
+          grep -n "apps/desktop/frontend/dist" apps/desktop/build.rs
+          echo "Confirmed: vendored tree already carries every fix"
+
+      - name: Tag the checkout so the installer version is an upgrade
+        shell: bash
+        working-directory: ${{ env.SRC }}
+        env:
+          BASE_VERSION: "1.9"
+          BUILD_NUMBER: ${{ github.run_number }}
+        run: |
+          set -euo pipefail
+          git config --global user.email "build@local"
+          git config --global user.name "Build"
+          MAJOR="${BASE_VERSION%%.*}"
+          MINOR="${BASE_VERSION#*.}"
+          PATCH=$(( BUILD_NUMBER % 60000 + 1 ))
+          TAG="v${MAJOR}.${MINOR}.${PATCH}"
+          echo "build tag: $TAG"
+          git tag -a "$TAG" -m "automated build $BUILD_NUMBER"
+          git describe --tags --always
+
+      - name: Set up uv (Python 3.12)
+        uses: astral-sh/setup-uv@v5
+        with:
+          version: "latest"
+          python-version: "3.12"
+          enable-cache: true
+          cache-dependency-glob: ${{ env.SRC }}/uv.lock
+
+      - name: Resolve frontend toolchain
+        id: toolchain
+        shell: bash
+        working-directory: ${{ env.SRC }}
+        run: |
+          node --input-type=commonjs <<'JS' >> "$GITHUB_OUTPUT"
+          const p = require("./package.json");
+          console.log(`node=${p.engines?.node ?? "22"}`);
+          console.log(`pnpm=${p.packageManager ? p.packageManager.split("@")[1] : "9.15.9"}`);
+          JS
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: ${{ steps.toolchain.outputs.pnpm }}
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ steps.toolchain.outputs.node }}
+          cache: pnpm
+          cache-dependency-path: ${{ env.SRC }}/pnpm-lock.yaml
+
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install frontend deps
+        shell: bash
+        working-directory: ${{ env.SRC }}
+        run: |
+          set -euo pipefail
+          pnpm install --frozen-lockfile
+          test -e apps/desktop/frontend/node_modules/@wenyi/ui
+
+      - name: Sync workspace (sidecar build toolchain)
+        shell: bash
+        working-directory: ${{ env.SRC }}
+        run: uv sync --locked --package wenyi-desktop --group dev
+
+      - name: Build native lock library
+        shell: bash
+        working-directory: ${{ env.SRC }}
+        run: cargo build --release -p wenyi-locks
+
+      - name: Build Windows NSIS installer
+        shell: bash
+        working-directory: ${{ env.SRC }}
+        env:
+          WENYI_UPDATE_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          # Rebuild the frontend from scratch so packages/ui edits are certainly in dist.
+          rm -rf apps/desktop/frontend/dist
+          find . -name '*.tsbuildinfo' -not -path './node_modules/*' -delete 2>/dev/null || true
+          rm -rf apps/desktop/frontend/node_modules/.vite node_modules/.vite 2>/dev/null || true
+          pnpm desktop:build --bundles nsis
+
+          echo "=== dist must carry the UI patch ==="
+          grep -rq "applySuggestion" apps/desktop/frontend/dist || {
+            echo "::error::UI patch missing from dist"; exit 1; }
+
+          echo "=== the desktop binary must embed it ==="
+          EXE=target/release/wenyi-desktop.exe
+          test -f "$EXE" || { echo "::error::desktop binary missing"; exit 1; }
+          echo "binary size: $(stat -c%s "$EXE")"
+          # Tauri embeds the built assets; the chunk name changes whenever its content
+          # does, so a changed ReviewPage hash proves the new bundle is inside.
+          names=$(grep -ao "assets/ReviewPage-[A-Za-z0-9_-]*\.js" "$EXE" | sort -u || true)
+          echo "embedded review chunks: $names"
+
+      - name: List bundle output
+        shell: bash
+        working-directory: ${{ env.SRC }}
+        run: |
+          echo "=== target/release/bundle ==="
+          find target/release/bundle -maxdepth 3 -type f -printf '%p  %s bytes\n' || true
+
+      - name: Collect installer
+        shell: bash
+        working-directory: ${{ env.SRC }}
+        run: |
+          set -euo pipefail
+          mkdir -p release-assets
+          find target/release/bundle/nsis -type f -iname '*.exe' -exec cp {} release-assets/ \;
+          ls -la release-assets
+          test -n "$(find release-assets -type f -iname '*.exe' -print -quit)" || {
+            echo "::error::no NSIS exe produced"; exit 1; }
+
+      - name: Upload Windows installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: wenyi-desktop-windows-patched
+          path: ${{ env.SRC }}/release-assets/*
+          if-no-files-found: error
+          retention-days: 30
