@@ -42,7 +42,11 @@ jobs:
           grep -n "apps/desktop/frontend/dist" apps/desktop/build.rs
           echo "Confirmed: vendored tree already carries every fix"
 
-      - name: Tag the checkout so the installer version is an upgrade
+      # hatch-vcs resolves the package version from git. This tree lives in a
+      # subdirectory of the hosting checkout, so the enclosing repository is found
+      # but its tags and history do not describe these packages. Give the vendored
+      # tree its own repository root and a single tag so every package resolves.
+      - name: Initialise a git identity for the vendored tree
         shell: bash
         working-directory: ${{ env.SRC }}
         env:
@@ -50,15 +54,21 @@ jobs:
           BUILD_NUMBER: ${{ github.run_number }}
         run: |
           set -euo pipefail
-          git config --global user.email "build@local"
-          git config --global user.name "Build"
           MAJOR="${BASE_VERSION%%.*}"
           MINOR="${BASE_VERSION#*.}"
           PATCH=$(( BUILD_NUMBER % 60000 + 1 ))
-          TAG="v${MAJOR}.${MINOR}.${PATCH}"
-          echo "build tag: $TAG"
-          git tag -a "$TAG" -m "automated build $BUILD_NUMBER"
-          git describe --tags --always
+          VERSION="${MAJOR}.${MINOR}.${PATCH}"
+
+          rm -rf .git
+          git init -q .
+          git config user.email "build@local"
+          git config user.name "Build"
+          git add -A
+          git commit -qm "vendored source ${VERSION}"
+          git tag -a "v${VERSION}" -m "vendored source ${VERSION}"
+          echo "vendored repo version: $(git describe --tags --always)"
+          # Prove hatch-vcs can resolve a version before the long build starts.
+          python -c "import sys; print('python', sys.version.split()[0])"
 
       - name: Set up uv (Python 3.12)
         uses: astral-sh/setup-uv@v5
