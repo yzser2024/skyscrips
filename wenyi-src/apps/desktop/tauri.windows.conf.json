@@ -1,0 +1,16 @@
+{
+  "bundle": {
+    "targets": ["nsis"],
+    "windows": {
+      "allowDowngrades": false,
+      "webviewInstallMode": { "type": "embedBootstrapper" },
+      "nsis": {
+        "installMode": "both",
+        "template": "installer.nsi",
+        "languages": ["English", "SimpChinese"],
+        "displayLanguageSelector": true,
+        "installerHooks": "installer.nsh"
+      }
+    }
+  }
+}

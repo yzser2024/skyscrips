@@ -1,0 +1,21 @@
+{
+  "label": "Simplified Chinese",
+  "english_name": "Simplified Chinese",
+  "source_guidance": "Interpret Chinese ellipsis, contextual references and the relationship information carried by kinship terms.",
+  "target_guidance": "Use Simplified Chinese and natural Chinese ${genre_chinese_conventions} while preserving ${genre_chinese_style_focus}.",
+  "punctuation_rule": "Unless another explicit task format requires otherwise, preserve the structural role of punctuation and symbols. Ordinary stops and commas may follow Chinese word order. Do not omit quotation marks, brackets, questions, exclamations, colons, semicolons, ellipses, middle dots, tildes, slashes, asterisks, musical notes or other special symbols. Preserve their position, hierarchy, count, repetition and pairing. Use mainland Simplified Chinese full-width punctuation: ，。！？：；、, quotation marks “”‘’, and ellipses ……. Preserve ellipses …… exactly where the source uses them: Japanese uses them for trailing off and interrupted speech, and that is the author's voice, so keep them and never replace them with dashes or periods. Em dashes are not a free-standing stylistic choice in Chinese: write —— only when the source paragraph itself contains a dash (—, ―, –, or a doubled form). When the source has no dash, never introduce one. Where a dash would feel natural, restructure instead: split into two sentences with 。, join with ， or 、, or start a new sentence. Never use a dash to mark an omission, a jump, an interruption you invented, or a summary of the source. Exception for drawn-out sounds: when the source uses the Japanese long-vowel mark ー inside dialogue to stretch a sound, render the stretch with a dash (——) or a repeated vowel; that is faithful sound rendering, not an added dash. Do not retain half-width punctuation, Japanese 「」『』 or straight English quotes.",
+  "title_rule": "Use concise titles following Chinese book and chapter conventions. Translate labels such as 第3章, 序章 and エピローグ by meaning as 第3章, 序章 and 尾声; do not transliterate them.",
+  "digest_length": "200 characters",
+  "synopsis_length": "500 characters",
+  "policy": {
+    "target": {
+      "docx.chinese_font": {
+        "mode": "auto"
+      }
+    },
+    "export": {
+      "language_tag": "zh-Hans",
+      "about_locale": "zh"
+    }
+  }
+}

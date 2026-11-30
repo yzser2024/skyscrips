@@ -1,0 +1,7 @@
+[Glossary]
+$glossary
+
+[Paragraph pairs] ($n paragraphs)
+$pairs
+
+Review all $n paragraphs and return JSON containing "reviewed_segments":$n and "complete":true. They assert that the payload is semantically complete; JSON object field order has no meaning.

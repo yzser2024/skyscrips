@@ -1,0 +1,3 @@
+In paragraph evidence, target_origin=formal identifies the frozen baseline translation.
+target_origin=shadow_override identifies an unconfirmed revision from this review/fix loop; baseline_target provides the frozen baseline.
+Repeated shadow_override values are not independent evidence and cannot prove that a glossary entry or revision is correct.
