@@ -155,6 +155,7 @@ jobs:
           grep -n "function ApplySuggestion" "$R"
           grep -n "<ApplySuggestion" "$R"
           grep -n "review.applySuggestion" "$L"
+          grep -n "apps/desktop/frontend/dist" apps/desktop/build.rs
           echo "Confirmed: all core + UI patches present in source"
 
       - name: Build Windows NSIS installer
