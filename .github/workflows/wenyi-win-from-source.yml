@@ -136,6 +136,20 @@ jobs:
           pnpm desktop:build --bundles nsis
 
           echo "=== dist must carry the UI patch ==="
+          echo "--- which chunk has applySuggestion ---"
+          grep -rl "applySuggestion" apps/desktop/frontend/dist || echo "NOT FOUND IN ANY CHUNK"
+          echo "--- which chunk has ApplySuggestion (component render) ---"
+          grep -rl "ApplySuggestion" apps/desktop/frontend/dist || echo "component name not in dist"
+          echo "--- review chunk size on disk ---"
+          ls -l apps/desktop/frontend/dist/assets/ReviewPage-*.js || true
+          echo "--- does the review chunk contain the new component? ---"
+          if grep -q "applySuggestion" apps/desktop/frontend/dist/assets/ReviewPage-*.js 2>/dev/null; then
+            echo "YES: review chunk carries the patch"
+          else
+            echo "NO: review chunk does NOT carry the patch"
+            echo "--- listing what the review chunk does contain ---"
+            grep -o "review\.[a-zA-Z]*" apps/desktop/frontend/dist/assets/ReviewPage-*.js | sort -u | head -20
+          fi
           grep -rq "applySuggestion" apps/desktop/frontend/dist || {
             echo "::error::UI patch missing from dist"; exit 1; }
 
