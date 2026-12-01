@@ -9,9 +9,11 @@ import { itemStatuses, itemType } from "./reviewData";
 
 export function ReviewIssues({
   pid,
+  rid,
   items,
 }: {
   pid: string;
+  rid: string;
   items: ReviewItem[];
 }) {
   const { t } = useI18n();
@@ -108,7 +110,7 @@ export function ReviewIssues({
               {/* Acting on a suggestion is the primary action here, so it sits above the
                   collapsible evidence: reviewers should not have to expand a disclosure
                   to reach the button. */}
-              <ApplySuggestion pid={pid} item={item} />
+              <ApplySuggestion pid={pid} rid={rid} item={item} />
               <details>
                 <summary className="w-fit cursor-pointer text-sm text-muted-foreground">
                   {t("review.issueDetails")}

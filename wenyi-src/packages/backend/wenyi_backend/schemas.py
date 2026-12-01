@@ -327,6 +327,27 @@ class DigestUpdate(RequestModel):
 class SegmentEdit(RequestModel):
     target: str
     expected_target: str | None
+    # Review issues this edit resolves, so the review list can show the paragraph as
+    # hand-edited instead of leaving those issues pending forever.
+    issue_ids: list[str] = []
+
+
+class IssueFixRequest(RequestModel):
+    """Rewrite one reviewed paragraph from its review issues.
+
+    ``instructions`` is optional reviewer guidance; empty means "apply the issues
+    as stated". The response carries the whole rewritten paragraph so the caller can
+    show a diff and write it with the ordinary segment edit endpoint.
+    """
+
+    instructions: str = ""
+
+
+class IssueFixResult(BaseModel):
+    before: str
+    after: str
+    chapter: int
+    index: int
 
 
 class SegmentRevision(BaseModel):

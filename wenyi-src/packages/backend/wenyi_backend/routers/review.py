@@ -14,6 +14,8 @@ from ..errors import CHAPTER_NOT_FOUND, SEGMENT_NOT_FOUND, ApiError
 from ..review_presentation import review_items
 from ..schemas import (
     ChapterSegments,
+    IssueFixRequest,
+    IssueFixResult,
     JobEnqueued,
     ReviewRun,
     ReviewRunRequest,
@@ -21,7 +23,14 @@ from ..schemas import (
     SegmentRevision,
 )
 from .chapters import chapter_payload
-from .dependencies import project_write, read_storage_for, require_project, start_job, storage_for
+from .dependencies import (
+    effective_config,
+    project_write,
+    read_storage_for,
+    require_project,
+    start_job,
+    storage_for,
+)
 
 router = APIRouter(prefix="/projects/{pid}/review", tags=["review"])
 
@@ -162,6 +171,7 @@ def edit_segment(pid: str, ci: int, seg_idx: int, body: SegmentEdit) -> dict:
                 before=before,
                 after=body.target,
                 history_recorded=True,
+                issue_ids=list(body.issue_ids),
             )
     return {"ok": True, "index": seg_idx}
 
@@ -198,3 +208,83 @@ def mark_reviewed(pid: str, ci: int) -> dict:
             storage.set_chapter_review_status(ci, "completed")
             storage.log_event("manual_review_completed", chapter=ci)
     return {"ok": True, "chapter": ci, "review_passed": True}
+
+
+@router.post("/runs/{rid}/issues/{issue_key}/fix", response_model=IssueFixResult)
+def fix_issue(
+    pid: str,
+    rid: str,
+    issue_key: str,
+    body: IssueFixRequest | None = None,
+) -> dict:
+    """Rewrite one paragraph so its review issues are addressed.
+
+    A review issue carries a prose ``suggestion`` describing what to change; that text is
+    not a translation and must never be written back. This endpoint asks the model for a
+    complete replacement paragraph, which the caller shows as a diff and then saves
+    through the ordinary segment edit endpoint.
+    """
+    require_project(pid)
+    guidance = (body.instructions if body else "").strip()
+    with closing(storage_for(pid)) as storage, storage.state_lock():
+        run = _review_run(storage, rid)
+        items = review_items(storage, rid, run["result"], run["autofix"])
+        target = next((item for item in items if item.get("id") == issue_key), None)
+        if target is None:
+            raise ApiError(SEGMENT_NOT_FOUND, 404, "review issue not found")
+        location = target.get("location") or {}
+        chapter_index = location.get("chapter")
+        segment_index = location.get("segment_index")
+        if not isinstance(chapter_index, int) or not isinstance(segment_index, int):
+            raise HTTPException(409, "This issue is not attached to a paragraph")
+        try:
+            chapter = storage.load_chapter(chapter_index)
+        except (KeyError, FileNotFoundError):
+            raise ApiError(CHAPTER_NOT_FOUND, 404, "chapter not found") from None
+        segment = next(
+            (item for item in chapter.text_segments if item.index == segment_index), None
+        )
+        if segment is None:
+            raise ApiError(SEGMENT_NOT_FOUND, 404, "segment not found")
+        before = segment.target or ""
+        source = segment.source
+        detail = str(target.get("detail") or "")
+        suggestion = str(target.get("suggestion") or "")
+        issue_type = str(target.get("type") or "")
+
+    config = effective_config(require_project(pid))
+    client = current_context().build_client(config)
+    system = (
+        "You are a meticulous bilingual editor revising one translated paragraph.\n"
+        "Rules:\n"
+        "1. Return the COMPLETE revised translation of this single paragraph.\n"
+        "2. Never return an explanation, a diff, a summary, or ellipses standing in for text.\n"
+        "3. Make only the edits the issue requires; keep unaffected wording unchanged.\n"
+        "4. Do not merge or split paragraphs, and do not add or remove information.\n"
+        "5. Keep the terminology of the current translation unless the issue corrects it.\n"
+        "6. Do not introduce em dashes that the source paragraph does not contain.\n"
+        "Reply with the revised paragraph only, as plain text."
+    )
+    user = f"Source paragraph:\n{source}\n\nCurrent translation:\n{before}\n\n"
+    user += f"Review issue ({issue_type or 'issue'}):\n{detail}\n"
+    if suggestion:
+        user += f"The reviewer suggested:\n{suggestion}\n"
+    if guidance:
+        user += f"\nAdditional reviewer guidance:\n{guidance}\n"
+    user += "\nReturn the complete revised translation of the paragraph."
+
+    after = client.complete(
+        [
+            {"role": "system", "content": system},
+            {"role": "user", "content": user},
+        ],
+        operation="review.fix",
+    ).strip()
+    if not after:
+        raise HTTPException(502, "The model returned an empty revision")
+    return {
+        "before": before,
+        "after": after,
+        "chapter": chapter_index,
+        "index": segment_index,
+    }

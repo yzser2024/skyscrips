@@ -202,13 +202,24 @@ export const api = {
     segIdx: number,
     target: string,
     expectedTarget: string | null,
+    issueIds: string[] = [],
   ) =>
     request<{ ok: boolean }>(
       `/projects/${pid}/review/${ci}/segments/${segIdx}`,
       {
         method: "PUT",
-        body: JSON.stringify({ target, expected_target: expectedTarget }),
+        body: JSON.stringify({
+          target,
+          expected_target: expectedTarget,
+          issue_ids: issueIds,
+        }),
       },
+    ),
+  fixIssue: (pid: string, rid: string, issueKey: string, instructions: string) =>
+    request<{ before: string; after: string; chapter: number; index: number }>(
+      `/projects/${encodeURIComponent(pid)}/review/runs/${encodeURIComponent(rid)}`
+        + `/issues/${encodeURIComponent(issueKey)}/fix`,
+      { method: "POST", body: JSON.stringify({ instructions }) },
     ),
   runAiReview: (pid: string) =>
     request<JobEnqueued>(`/projects/${pid}/review/run`, {

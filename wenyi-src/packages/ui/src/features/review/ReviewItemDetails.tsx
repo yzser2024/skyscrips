@@ -90,42 +90,55 @@ function ConflictDecision({
   );
 }
 
-/** Apply a review item's suggested translation back into the formal chapter text.
+/** Generate a full replacement paragraph from the review issues, then apply it.
 
-One click writes the suggestion verbatim; the editable path pre-fills the same
-suggestion so the reviewer can adjust it first. Both go through the manual-edit
-endpoint, which keeps revision history and requires the expected current text so
-a concurrent change cannot be overwritten.
+A review issue's `suggestion` is prose guidance ("change A to B"), never a translation,
+so it cannot be written back verbatim. This asks the backend to rewrite the paragraph,
+shows the result for review, and only then saves it through the manual-edit endpoint,
+which keeps revision history and guards against a concurrent change.
 */
 export function ApplySuggestion({
   pid,
+  rid,
   item,
 }: {
   pid: string;
+  rid: string;
   item: ReviewItem;
 }) {
   const { t } = useI18n();
   const qc = useQueryClient();
   const [editing, setEditing] = useState(false);
-  // Issue items carry their suggestion in `suggestion` (a plain string) and their
-  // position in `location`; only kind="change" items fill `changes[].suggested_target`.
-  // Prefer the change payload when present, otherwise fall back to the issue text so
-  // one component serves every kind.
-  const suggestion = (
-    text(item.changes?.[0]?.suggested_target) || text(item.suggestion)
-  ).trim();
-  const [draft, setDraft] = useState(suggestion);
+  const [draft, setDraft] = useState("");
+  // Keep the model output so Restore returns to the generated revision instead of
+  // discarding it and forcing another (billable) generation.
+  const [generated, setGenerated] = useState("");
   const chapter = item.location?.chapter;
   const segmentIndex = item.location?.segment_index;
   const current = text(item.location?.current_target);
   const applicable =
-    !!suggestion &&
     typeof chapter === "number" &&
     typeof segmentIndex === "number" &&
     item.status !== "fixed";
-  const apply = useMutation({
+  const generate = useMutation({
+    mutationFn: (instructions: string) => api.fixIssue(pid, rid, item.id, instructions),
+    onSuccess: (result) => {
+      setDraft(result.after);
+      setGenerated(result.after);
+      setEditing(true);
+    },
+    onError: (error) => toast.error(errorMessage(error, t)),
+  });
+  const save = useMutation({
     mutationFn: (target: string) =>
-      api.editSegment(pid, chapter as number, segmentIndex as number, target, current || null),
+      api.editSegment(
+        pid,
+        chapter as number,
+        segmentIndex as number,
+        target,
+        current || null,
+        [item.id],
+      ),
     onSuccess: () => {
       toast.success(t("review.applySucceeded"));
       setEditing(false);
@@ -136,33 +149,34 @@ export function ApplySuggestion({
     onError: (error) => toast.error(errorMessage(error, t)),
   });
   if (!applicable) return null;
+  const busy = generate.isPending || save.isPending;
   return (
     <div className="space-y-2 rounded-md border border-subtle bg-surface p-3">
       <p className="text-xs text-muted-foreground">{t("review.applySuggestionHint")}</p>
       <div className="flex flex-wrap items-center gap-2">
         <Button
           size="sm"
-          disabled={apply.isPending || !suggestion}
-          onClick={() => apply.mutate(suggestion)}
+          disabled={busy}
+          onClick={() => generate.mutate("")}
         >
-          {t("review.applySuggestion")}
+          {generate.isPending ? t("review.applyGenerating") : t("review.applyGenerate")}
         </Button>
-        <Button
-          size="sm"
-          variant="outline"
-          disabled={apply.isPending}
-          onClick={() => {
-            setDraft(suggestion);
-            setEditing((open) => !open);
-          }}
-        >
-          {editing ? t("review.applyEditCancel") : t("review.applyEdit")}
-        </Button>
+        {editing && (
+          <Button
+            size="sm"
+            variant="outline"
+            disabled={busy}
+            onClick={() => setEditing(false)}
+          >
+            {t("review.applyEditCancel")}
+          </Button>
+        )}
       </div>
       {editing && (
         <div className="space-y-2">
+          <p className="text-xs text-muted-foreground">{t("review.applyReviewHint")}</p>
           <textarea
-            className="min-h-24 w-full resize-y rounded-md border border-subtle bg-background p-2 text-sm [overflow-wrap:anywhere]"
+            className="min-h-32 w-full resize-y rounded-md border border-subtle bg-background p-2 text-sm [overflow-wrap:anywhere]"
             value={draft}
             onChange={(event) => setDraft(event.target.value)}
             aria-label={t("review.applyEditLabel")}
@@ -170,18 +184,16 @@ export function ApplySuggestion({
           <div className="flex flex-wrap gap-2">
             <Button
               size="sm"
-              disabled={apply.isPending || !draft.trim() || draft === current}
-              onClick={() => apply.mutate(draft)}
+              disabled={busy || !draft.trim()}
+              onClick={() => save.mutate(draft)}
             >
               {t("review.applyEditSave")}
             </Button>
             <Button
               size="sm"
               variant="outline"
-              disabled={apply.isPending}
-              onClick={() => {
-                setDraft(suggestion);
-              }}
+              disabled={busy}
+              onClick={() => setDraft(generated)}
             >
               {t("review.applyEditReset")}
             </Button>
@@ -191,6 +203,7 @@ export function ApplySuggestion({
     </div>
   );
 }
+
 
 export function ReviewItemDetails({
   pid,

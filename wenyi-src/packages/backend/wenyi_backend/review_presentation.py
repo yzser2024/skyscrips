@@ -20,6 +20,26 @@ def _keys(item: dict) -> set[str]:
     return {value for value in values if isinstance(value, str) and value}
 
 
+def _manual_locations(storage) -> set[tuple[int, int]]:
+    """Paragraphs a human saved through the review editor.
+
+    A hand-edited paragraph resolved its issues by definition; without this the review
+    list would keep reporting them as pending because no publication record exists.
+    """
+    locations: set[tuple[int, int]] = set()
+    try:
+        events = storage.list_events(event_type="manual_translation_edited", limit=0)
+    except Exception:
+        return locations
+    for event in events:
+        attrs = event.get("attributes") or {}
+        chapter = attrs.get("chapter")
+        index = attrs.get("index")
+        if isinstance(chapter, int) and isinstance(index, int):
+            locations.add((chapter, index))
+    return locations
+
+
 def _status(records: list[dict]) -> str:
     statuses = [record.get("status") for record in records]
     if any(status in {"failed", "not_applied"} for status in statuses):
@@ -61,6 +81,7 @@ def review_items(storage, rid: str, result: dict, autofix: dict) -> list[dict[st
         records.append(record)
     used_changes: set[int] = set()
     used_records: set[int] = set()
+    manual = _manual_locations(storage)
     chapters = {}
 
     def location(chapter_index, text_index, expected_segment=None):
@@ -103,13 +124,21 @@ def review_items(storage, rid: str, result: dict, autofix: dict) -> list[dict[st
             match = re.fullmatch(r"ch(\d+):text(\d+):seg(\d+)", ref)
             if match and (resolved := location(*(int(part) for part in match.groups()))):
                 evidence.append(resolved)
+        resolved = location(value.get("chapter"), value.get("index"))
+        status = _status(publications)
+        if (
+            status == "pending"
+            and resolved is not None
+            and (resolved["chapter"], resolved["segment_index"]) in manual
+        ):
+            status = "manual"
         return {
             "id": key,
             "kind": kind,
             "type": str(value.get("type") or ""),
             "detail": str(value.get("detail") or value.get("explanation") or ""),
             "suggestion": str(value.get("suggestion") or ""),
-            "status": _status(publications),
+            "status": status,
             "location": location(value.get("chapter"), value.get("index")),
             "evidence": evidence,
             "issue": value if kind == "issue" else {},

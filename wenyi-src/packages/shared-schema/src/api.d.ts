@@ -1732,7 +1732,7 @@ export interface components {
              * Status
              * @enum {string}
              */
-            status: "pending" | "fixed" | "failed" | "unchanged";
+            status: "pending" | "manual" | "fixed" | "failed" | "unchanged";
             location?: components["schemas"]["ReviewLocation"] | null;
             /** Evidence */
             evidence?: components["schemas"]["ReviewLocation"][];
