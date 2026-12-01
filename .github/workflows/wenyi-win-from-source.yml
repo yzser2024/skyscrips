@@ -137,12 +137,13 @@ jobs:
 
           echo "=== dist must carry the review action ==="
           # `applySuggestion` is an i18n key that also lives in the locale bundle, so it
-          # proves nothing on its own. Assert on the component's own logic markers that
-          # only exist in the compiled ReviewItemDetails module.
+          # proves nothing alone. Assert on markers that survive minification: string
+          # literals and API calls from the compiled component. Local variable names like
+          # `setEditing` are renamed by the minifier and must not be used here.
           REVIEW_CHUNK=$(ls apps/desktop/frontend/dist/assets/ReviewPage-*.js 2>/dev/null | head -1)
           echo "review chunk: $REVIEW_CHUNK"
           missing=0
-          for marker in "setEditing" "applyEditSave" "review.applySuggestionHint" "invalidateQueries"; do
+          for marker in "applyEditSave" "applyEditReset" "review.applySuggestionHint" "review.applySucceeded"; do
             if grep -q "$marker" "$REVIEW_CHUNK" 2>/dev/null; then
               echo "  OK   $marker"
             else
@@ -154,7 +155,7 @@ jobs:
             echo "::error::review action missing from the compiled chunk ($missing markers absent)"
             exit 1
           fi
-          echo "Confirmed: review action compiled into the review chunk"
+          echo "Confirmed: review action compiled into $REVIEW_CHUNK"
 
           echo "=== the desktop binary must embed it ==="
           EXE=target/release/wenyi-desktop.exe
