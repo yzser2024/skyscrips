@@ -377,7 +377,7 @@ class ReviewItem(BaseModel):
     type: str = ""
     detail: str = ""
     suggestion: str = ""
-    status: Literal["pending", "fixed", "failed", "unchanged"]
+    status: Literal["pending", "manual", "fixed", "failed", "unchanged"]
     location: ReviewLocation | None = None
     evidence: list[ReviewLocation] = Field(default_factory=list)
     issue: dict[str, Any] = Field(default_factory=dict)

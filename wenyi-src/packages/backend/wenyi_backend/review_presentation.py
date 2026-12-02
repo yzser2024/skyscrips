@@ -20,50 +20,33 @@ def _keys(item: dict) -> set[str]:
     return {value for value in values if isinstance(value, str) and value}
 
 
-def _manual_locations(storage) -> set[tuple[int, int]]:
-    """Paragraphs a human saved through the review editor.
+def _manual_edits(storage) -> dict[tuple[int, int], dict]:
+    """Paragraphs a human saved through the review editor, newest edit wins.
 
-    A hand-edited paragraph resolved its issues by definition; without this the review
-    list would keep reporting them as pending because no publication record exists.
+    A hand-edited paragraph resolved its issues by definition, and the review row renders
+    its before/after panel from ``publications``; a manual save produces neither an
+    applied autofix record nor a non-pending status, so both facts are derived here from
+    a single scan of the event log.
     """
-    locations: set[tuple[int, int]] = set()
+    edits: dict[tuple[int, int], dict] = {}
     try:
         events = storage.list_events(event_type="manual_translation_edited", limit=0)
     except Exception:
-        return locations
+        return edits
     for event in events:
         # log_event() writes its keyword arguments at the top level of the record.
         chapter = event.get("chapter")
         index = event.get("index")
-        if isinstance(chapter, int) and isinstance(index, int):
-            locations.add((chapter, index))
-    return locations
-
-
-def _manual_records(storage) -> dict[tuple[int, int], dict]:
-    """Latest hand edit per paragraph, shaped like an applied autofix record.
-
-    The review row renders its 修改前 / 已写回的译文 panel from ``publications``; a
-    manual save produces no such record, so without this the panel stays empty even
-    though the paragraph was rewritten.
-    """
-    records: dict[tuple[int, int], dict] = {}
-    try:
-        events = storage.list_events(event_type="manual_translation_edited", limit=0)
-    except Exception:
-        return records
-    for event in events:
-        chapter = event.get("chapter")
-        index = event.get("index")
         if not isinstance(chapter, int) or not isinstance(index, int):
             continue
-        records[(chapter, index)] = {
+        # list_events returns oldest first, so the final assignment is the latest edit.
+        edits[(chapter, index)] = {
             "status": "applied",
             "before": event.get("before"),
             "target": event.get("after"),
             "reason": "manual_edit",
         }
-    return records
+    return edits
 
 
 def _status(records: list[dict]) -> str:
@@ -107,8 +90,7 @@ def review_items(storage, rid: str, result: dict, autofix: dict) -> list[dict[st
         records.append(record)
     used_changes: set[int] = set()
     used_records: set[int] = set()
-    manual = _manual_locations(storage)
-    manual_records = _manual_records(storage)
+    manual_edits = _manual_edits(storage)
     chapters = {}
 
     def location(chapter_index, text_index, expected_segment=None):
@@ -153,11 +135,12 @@ def review_items(storage, rid: str, result: dict, autofix: dict) -> list[dict[st
                 evidence.append(resolved)
         resolved = location(value.get("chapter"), value.get("index"))
         status = _status(publications)
-        if (
-            status == "pending"
-            and resolved is not None
-            and (resolved["chapter"], resolved["segment_index"]) in manual
-        ):
+        manual_record = None
+        if resolved is not None:
+            manual_record = manual_edits.get(
+                (resolved["chapter"], resolved["segment_index"])
+            )
+        if status == "pending" and manual_record is not None:
             status = "manual"
         return {
             "id": key,
@@ -170,13 +153,7 @@ def review_items(storage, rid: str, result: dict, autofix: dict) -> list[dict[st
             "evidence": evidence,
             "issue": value if kind == "issue" else {},
             "changes": suggestions,
-            "publications": (
-                publications
-                or ([manual_records[(resolved["chapter"], resolved["segment_index"])]]
-                    if resolved is not None
-                    and (resolved["chapter"], resolved["segment_index"]) in manual_records
-                    else [])
-            ),
+            "publications": publications or ([manual_record] if manual_record else []),
         }
 
     items = []
