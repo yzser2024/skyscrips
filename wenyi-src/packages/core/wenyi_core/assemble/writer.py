@@ -16,7 +16,6 @@ from ..i18n.policy.models import PolicyContext, PolicyPlan
 from ..i18n.policy.resolver import resolve_policy
 from ..ingest.pdf_reader import cached_epub_source, pdf_cache_epub_path
 from ..models.document import MINERU_EPUB_DIGEST, uses_epub_template
-from .about import AboutPage
 from .docx_writer import _assemble_docx
 from .epub_writer import (
     _assemble_epub,
@@ -69,7 +68,7 @@ def assemble(
     bilingual: bool = False,
     order: Literal["target_first", "source_first"] = "target_first",
     preserve_source_style: bool = False,
-    about_page: bool = True,
+    about_page: bool = False,
     babeldoc_timeout: float = 600.0,
     language_policy: PolicyPlan | None = None,
     warnings: list[str] | None = None,
@@ -82,7 +81,9 @@ def assemble(
     With bilingual=True, include source text in the requested order. PDF pairs matching pages
     left to right in that order. preserve_source_style reuses
     original styles instead of muted CSS in EPUB/HTML or plain source text in DOCX.
-    about_page appends the translation about page.
+    about_page is retained for configuration compatibility; the About This
+    Translation page is no longer emitted, because readers expect the export to end
+    with the book's own back matter.
     warnings collects href resolution failures encountered while building EPUB output; when
     any are recorded they are logged and written to '<out>.warnings.json' beside the artifact.
     """
@@ -185,11 +186,10 @@ def assemble(
         source_path, "epub", "", bilingual=bilingual, target_lang=target_lang
     )
     _ensure_parent_dir(out_path)
-    about = (
-        AboutPage(language_policy.export.language_tag, language_policy.export.about_locale)
-        if about_page
-        else None
-    )
+    # The About This Translation page is intentionally not generated: it is tool
+    # boilerplate rather than book content, and readers expect the export to end with
+    # the book's own back matter.
+    about = None
     if uses_epub_template(m["fmt"], meta):
         writer = _assemble_epub
     elif m["fmt"] == "html":

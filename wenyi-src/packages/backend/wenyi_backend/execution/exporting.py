@@ -45,7 +45,7 @@ def render_export(
     parsed_source_sha256: str | None = None,
     bilingual: bool = False,
     order: Literal["target_first", "source_first"] = "target_first",
-    about_page: bool = True,
+    about_page: bool = False,
     preserve_source_style: bool = False,
 ) -> str:
     """Return a complete private output; only the coordinator may publish it."""

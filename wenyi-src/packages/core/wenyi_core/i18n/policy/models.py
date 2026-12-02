@@ -112,7 +112,7 @@ class PolicyContext:
     bilingual: bool = False
     order: Literal["target_first", "source_first"] = "target_first"
     preserve_source_style: bool = False
-    about_page: bool = True
+    about_page: bool = False
     genre: Genre = DEFAULT_GENRE
 
 

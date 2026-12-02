@@ -271,7 +271,7 @@ class ExportRequest(RequestModel):
     format: Literal["epub", "txt", "html", "markdown", "pdf", "docx"] | None = None
     bilingual: bool = False
     order: Literal["target_first", "source_first"] = "target_first"
-    about_page: bool = True
+    about_page: bool = False
     preserve_source_style: bool = False
 
 

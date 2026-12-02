@@ -89,7 +89,7 @@ output:
   # PDF places the first version on the left; other formats use paragraph order.
   # true=preserve source styles; false=muted source in EPUB/HTML, normal body text in DOCX
   bilingual_preserve_source_style: false
-  about_page: true # Append an About This Translation page
+  about_page: false # Append an About This Translation page
 """
 
 
@@ -201,7 +201,9 @@ class OutputConfig(BaseModel):
         "target_first"  # target_first=translation first (default); source_first=source first
     )
     bilingual_preserve_source_style: bool = False  # EPUB/HTML styling and DOCX source metadata
-    about_page: bool = True  # Append the project about page
+    # Deprecated: the About This Translation page is no longer generated. Kept so
+    # existing configuration files still parse.
+    about_page: bool = False
 
 
 class LanguageConfig(BaseModel):
