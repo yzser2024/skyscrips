@@ -348,6 +348,9 @@ class IssueFixResult(BaseModel):
     after: str
     chapter: int
     index: int
+    # First machine translation of the paragraph, used as the diff baseline so a later
+    # manual save does not turn the comparison into a self-referential one.
+    original: str = ""
 
 
 class SegmentRevision(BaseModel):

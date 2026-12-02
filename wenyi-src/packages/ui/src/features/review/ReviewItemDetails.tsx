@@ -114,6 +114,9 @@ export function ApplySuggestion({
   // Keep the model output so Restore returns to the generated revision instead of
   // discarding it and forcing another (billable) generation.
   const [generated, setGenerated] = useState("");
+  // Baseline for the comparison: the first machine translation, so a paragraph that was
+  // already hand-edited still shows what this revision changes relative to the original.
+  const [baseline, setBaseline] = useState("");
   const chapter = item.location?.chapter;
   const segmentIndex = item.location?.segment_index;
   const current = text(item.location?.current_target);
@@ -126,6 +129,7 @@ export function ApplySuggestion({
     onSuccess: (result) => {
       setDraft(result.after);
       setGenerated(result.after);
+      setBaseline(result.original || current);
       setEditing(true);
     },
     onError: (error) => toast.error(errorMessage(error, t)),
@@ -176,8 +180,8 @@ export function ApplySuggestion({
       {editing && (
         <div className="space-y-2">
           <p className="text-xs text-muted-foreground">{t("review.applyReviewHint")}</p>
-          {draft && draft !== current && (
-            <TranslationDiff before={current} after={draft} />
+          {draft && (
+            <TranslationDiff before={baseline || current} after={draft} />
           )}
           <textarea
             className="min-h-32 w-full resize-y rounded-md border border-subtle bg-background p-2 text-sm [overflow-wrap:anywhere]"
@@ -196,10 +200,18 @@ export function ApplySuggestion({
             <Button
               size="sm"
               variant="outline"
-              disabled={busy}
+              disabled={busy || !generated}
               onClick={() => setDraft(generated)}
             >
-              {t("review.applyEditReset")}
+              {t("review.applyRestoreGenerated")}
+            </Button>
+            <Button
+              size="sm"
+              variant="outline"
+              disabled={busy || !(baseline || current)}
+              onClick={() => setDraft(baseline || current)}
+            >
+              {t("review.applyRestoreOriginal")}
             </Button>
           </div>
         </div>

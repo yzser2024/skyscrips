@@ -251,6 +251,21 @@ def fix_issue(
         before = segment.target or ""
         source = segment.source
 
+        # The revision chain is newest-first, so the last translation entry is the
+        # untouched machine output and the honest diff baseline. Comparing against the
+        # current text would hide every change made by an earlier manual save.
+        original = ""
+        try:
+            history = storage.load_segment_history(chapter_index, segment_index)
+        except Exception:
+            history = []
+        for record in history:
+            if str(record.get("kind") or "") != "translation":
+                continue
+            candidate = record.get("after")
+            if isinstance(candidate, str) and candidate.strip():
+                original = candidate
+
         # Surrounding paragraphs tell the model who is present and what was just said.
         # A single neighbouring pair still loses the speaker of a dialogue exchange, so
         # mirror upstream's window of four paragraphs on each side.
@@ -362,4 +377,5 @@ def fix_issue(
         "after": after,
         "chapter": chapter_index,
         "index": segment_index,
+        "original": original or before,
     }

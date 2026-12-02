@@ -216,7 +216,13 @@ export const api = {
       },
     ),
   fixIssue: (pid: string, rid: string, issueKey: string, instructions: string) =>
-    request<{ before: string; after: string; chapter: number; index: number }>(
+    request<{
+      before: string;
+      after: string;
+      chapter: number;
+      index: number;
+      original: string;
+    }>(
       `/projects/${encodeURIComponent(pid)}/review/runs/${encodeURIComponent(rid)}`
         + `/issues/${encodeURIComponent(issueKey)}/fix`,
       { method: "POST", body: JSON.stringify({ instructions }) },
