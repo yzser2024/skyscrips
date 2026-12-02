@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { TranslationDiff } from "../proofreading/TranslationDiff";
 import { useI18n } from "../../i18n";
 import type { Conflict, ReviewItem, ReviewLocation } from "../../api/types";
 import { api } from "../../api/client";
@@ -175,6 +176,9 @@ export function ApplySuggestion({
       {editing && (
         <div className="space-y-2">
           <p className="text-xs text-muted-foreground">{t("review.applyReviewHint")}</p>
+          {draft && draft !== current && (
+            <TranslationDiff before={current} after={draft} />
+          )}
           <textarea
             className="min-h-32 w-full resize-y rounded-md border border-subtle bg-background p-2 text-sm [overflow-wrap:anywhere]"
             value={draft}
