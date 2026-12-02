@@ -392,6 +392,7 @@ const en = {
   "review.filterStatus": "Filter by handling status",
   "review.allItems": "All",
   "review.pending": "Needs attention",
+  "review.applyIdentical": "Identical to the original translation — nothing changed.",
   "review.applyRestoreGenerated": "Restore generated revision",
   "review.applyRestoreOriginal": "Restore original translation",
   "review.diffLegend": "Red is removed, green is added:",

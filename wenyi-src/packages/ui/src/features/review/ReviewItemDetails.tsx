@@ -180,6 +180,11 @@ export function ApplySuggestion({
       {editing && (
         <div className="space-y-2">
           <p className="text-xs text-muted-foreground">{t("review.applyReviewHint")}</p>
+          {draft && (baseline || current) === draft && (
+            <p className="rounded-md border border-status-warning-border bg-status-warning px-2 py-1 text-xs text-status-warning-foreground">
+              {t("review.applyIdentical")}
+            </p>
+          )}
           {draft && (
             <TranslationDiff before={baseline || current} after={draft} />
           )}

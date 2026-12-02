@@ -377,6 +377,7 @@ const zhCN = {
   "review.filterStatus": "按处理状态筛选",
   "review.allItems": "全部",
   "review.pending": "待处理",
+  "review.applyIdentical": "该译文与原译文相同，未产生改动。",
   "review.applyRestoreGenerated": "恢复生成的译文",
   "review.applyRestoreOriginal": "恢复最初译文",
   "review.diffLegend": "红色为删除，绿色为新增：",
