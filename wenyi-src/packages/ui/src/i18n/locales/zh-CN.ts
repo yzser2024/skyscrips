@@ -377,6 +377,7 @@ const zhCN = {
   "review.filterStatus": "按处理状态筛选",
   "review.allItems": "全部",
   "review.pending": "待处理",
+  "review.manual": "人工修改",
   "review.applyGenerate": "生成修正译文",
   "review.applyGenerating": "生成中…",
   "review.applyReviewHint": "下面是按审校意见重写的整段译文，确认或修改后再保存：",

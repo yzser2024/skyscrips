@@ -392,6 +392,7 @@ const en = {
   "review.filterStatus": "Filter by handling status",
   "review.allItems": "All",
   "review.pending": "Needs attention",
+  "review.manual": "Edited manually",
   "review.applyGenerate": "Generate revision",
   "review.applyGenerating": "Generating…",
   "review.applyReviewHint": "Full paragraph rewritten from the review issues. Edit before saving if needed:",
