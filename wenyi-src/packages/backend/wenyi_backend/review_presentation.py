@@ -32,12 +32,38 @@ def _manual_locations(storage) -> set[tuple[int, int]]:
     except Exception:
         return locations
     for event in events:
-        attrs = event.get("attributes") or {}
-        chapter = attrs.get("chapter")
-        index = attrs.get("index")
+        # log_event() writes its keyword arguments at the top level of the record.
+        chapter = event.get("chapter")
+        index = event.get("index")
         if isinstance(chapter, int) and isinstance(index, int):
             locations.add((chapter, index))
     return locations
+
+
+def _manual_records(storage) -> dict[tuple[int, int], dict]:
+    """Latest hand edit per paragraph, shaped like an applied autofix record.
+
+    The review row renders its 修改前 / 已写回的译文 panel from ``publications``; a
+    manual save produces no such record, so without this the panel stays empty even
+    though the paragraph was rewritten.
+    """
+    records: dict[tuple[int, int], dict] = {}
+    try:
+        events = storage.list_events(event_type="manual_translation_edited", limit=0)
+    except Exception:
+        return records
+    for event in events:
+        chapter = event.get("chapter")
+        index = event.get("index")
+        if not isinstance(chapter, int) or not isinstance(index, int):
+            continue
+        records[(chapter, index)] = {
+            "status": "applied",
+            "before": event.get("before"),
+            "target": event.get("after"),
+            "reason": "manual_edit",
+        }
+    return records
 
 
 def _status(records: list[dict]) -> str:
@@ -82,6 +108,7 @@ def review_items(storage, rid: str, result: dict, autofix: dict) -> list[dict[st
     used_changes: set[int] = set()
     used_records: set[int] = set()
     manual = _manual_locations(storage)
+    manual_records = _manual_records(storage)
     chapters = {}
 
     def location(chapter_index, text_index, expected_segment=None):
@@ -143,7 +170,13 @@ def review_items(storage, rid: str, result: dict, autofix: dict) -> list[dict[st
             "evidence": evidence,
             "issue": value if kind == "issue" else {},
             "changes": suggestions,
-            "publications": publications,
+            "publications": (
+                publications
+                or ([manual_records[(resolved["chapter"], resolved["segment_index"])]]
+                    if resolved is not None
+                    and (resolved["chapter"], resolved["segment_index"]) in manual_records
+                    else [])
+            ),
         }
 
     items = []
