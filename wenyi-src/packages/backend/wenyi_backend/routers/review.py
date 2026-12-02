@@ -35,6 +35,30 @@ from .dependencies import (
 router = APIRouter(prefix="/projects/{pid}/review", tags=["review"])
 
 
+_DASH = "\u2014"
+
+
+def _drop_unsourced_dashes(source: str, target: str) -> str:
+    """Remove em dashes from a revision when the source paragraph has none.
+
+    Models treat the dash as a stylistic pause even when told not to. Normalising the
+    result keeps the book's punctuation consistent with the source, which the review
+    rules require; a dash that stands in for a pause becomes a comma.
+    """
+    if _DASH in source or "--" in source or _DASH not in target:
+        return target
+    cleaned = target.replace(_DASH * 2, "\u0000").replace(_DASH, "\u0000")
+    parts = [part for part in cleaned.split("\u0000")]
+    rebuilt = ""
+    for index, part in enumerate(parts):
+        if index == 0:
+            rebuilt = part
+            continue
+        # A leading dash for interrupted speech reads best as a comma.
+        rebuilt = rebuilt.rstrip() + "\uff0c" + part.lstrip()
+    return rebuilt
+
+
 def _review_run(storage, rid: str) -> dict:
     if not re.fullmatch(r"review-[A-Za-z0-9_-]+", rid):
         raise HTTPException(404, "review run not found")
@@ -315,7 +339,11 @@ def fix_issue(
         "3. Make only the edits the issue requires; keep unaffected wording unchanged.\n"
         "4. Do not merge or split paragraphs, and do not add or remove information.\n"
         "5. Keep the terminology of the current translation unless the issue corrects it.\n"
-        "6. Do not introduce em dashes that the source paragraph does not contain.\n"
+        "6. PUNCTUATION CONSTRAINT: the em dash (U+2014, also written as the doubled "
+        "Chinese form) may appear ONLY if the source paragraph itself contains one. "
+        "If the source has no em dash, the output must contain none. Use a comma, a "
+        "colon or a sentence break instead. This is a hard constraint, not a style "
+        "preference.\n"
         "7. Nearby paragraphs, the synopsis and the chapter digest are reference material. "
         "Use them to stay with the same scene, speaker and tone, but never translate, "
         "merge or restate them.\n"
@@ -355,6 +383,12 @@ def fix_issue(
         "===BEGIN TARGET PARAGRAPH===\n"
         f"Source:\n{source}\n\nCurrent translation:\n{before}\n"
         "===END TARGET PARAGRAPH===\n\n"
+        + (
+            "The source paragraph above contains no em dash. Your reply must therefore "
+            "contain none either; do not replace a comma or a full stop with one.\n\n"
+            if "\u2014" not in source and "--" not in source
+            else "Keep the em dashes where the source has them, and do not add more.\n\n"
+        )
     )
     user += f"Review issue ({issue_type or 'issue'}):\n{detail}\n"
     if suggestion:
@@ -372,6 +406,7 @@ def fix_issue(
     ).strip()
     if not after:
         raise HTTPException(502, "The model returned an empty revision")
+    after = _drop_unsourced_dashes(source, after)
     return {
         "before": before,
         "after": after,
