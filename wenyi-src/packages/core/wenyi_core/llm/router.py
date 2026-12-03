@@ -99,12 +99,14 @@ class RoutedLLMClient(LLMClient):
                 connections.add(fallback.provider)
                 self._validate_token_reservation(fallback)
             # The moderation route is only used after a refusal, which is the worst moment
-            # to discover that its credentials were never configured.
-            if route.moderation_fallback is not None:
+            # to discover that its credentials were never configured. The setting lives on
+            # the route configuration, not on the resolved route.
+            configured = self.config.routes[operation].moderation_fallback
+            if configured is not None:
                 moderation = model_route(
                     self.config,
                     operation,
-                    route.moderation_fallback,
+                    configured,
                     origin="moderation fallback",
                 )
                 connections.add(moderation.provider)
