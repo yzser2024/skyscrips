@@ -39,6 +39,9 @@ class ResolvedRoute:
     provider_identity: str
     model_identity: str
     fingerprint: str
+    # Profile names only, unlike RouteConfig.fallbacks which holds ModelRef objects. A field
+    # that lives on the configuration (such as moderation_fallback) must be read from
+    # config.routes[operation], never from a ResolvedRoute.
     fallbacks: tuple[str, ...] = ()
 
     def request_model(self) -> ResolvedModel:
@@ -172,14 +175,27 @@ def resolve_routes(config: LLMConfig) -> Mapping[str, ResolvedRoute]:
 
 
 def inference_snapshot(config: LLMConfig, operations: Iterable[str]) -> dict[str, Any]:
+    """Fingerprint every route that can produce output for these operations.
+
+    The moderation replacement is included when configured: changing it changes which model
+    may produce a paragraph, so finished work keyed on the old snapshot has to be redone. The
+    key is omitted when unset so that adding this feature does not invalidate snapshots for
+    projects that never configure it.
+    """
     routes = resolve_routes(config)
-    return {
-        operation: {
+    snapshot: dict[str, Any] = {}
+    for operation in sorted(operations):
+        entry: dict[str, Any] = {
             "primary": routes[operation].fingerprint,
             "fallbacks": [
                 model_route(config, operation, profile, origin="fallback").fingerprint
                 for profile in routes[operation].fallbacks
             ],
         }
-        for operation in sorted(operations)
-    }
+        configured = config.routes[operation].moderation_fallback
+        if configured is not None:
+            entry["moderation"] = model_route(
+                config, operation, configured, origin="moderation fallback"
+            ).fingerprint
+        snapshot[operation] = entry
+    return snapshot

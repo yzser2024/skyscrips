@@ -250,6 +250,19 @@ class LLMConfig(BaseModel):
                     ValueError(f"llm.routes.{operation}: duplicate fallback model"),
                     ("routes", operation, "fallbacks"),
                 )
+            # The moderation replacement must exist too; otherwise the typo only surfaces
+            # at the moment a refusal needs it, which is the worst possible time. It is
+            # excluded from the duplicate check because naming the primary model is legal
+            # (it simply cannot help) and is not a configuration mistake.
+            moderation = route.moderation_fallback
+            if moderation is not None and moderation not in self.models:
+                raise _located_error(
+                    ValueError(
+                        f"llm.routes.{operation}.moderation_fallback: "
+                        f"unknown model profile {moderation!r}"
+                    ),
+                    ("routes", operation, "moderation_fallback"),
+                )
         if missing := set(OPERATION_NAMES) - self.routes.keys():
             raise ValidationError.from_exception_data(
                 "LLMConfig",
