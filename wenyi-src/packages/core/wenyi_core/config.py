@@ -63,6 +63,9 @@ pipeline:
   annotation_alignment: true # Align translated annotations; EPUB uses fallback markers, PDF omits failed items
   annotation_alignment_concurrency: 4 # Maximum concurrent per-annotation requests for a logical paragraph with multiple annotations
   review_concurrency: 4 # Concurrent review blocks over a read-only translation/glossary snapshot; 1 runs serially
+  concurrency_limit: 3 # Simultaneous model requests while the upstream keeps up
+  concurrency_throttled: 2 # Simultaneous requests after a 503/429 until the hold expires
+  throttle_hold_seconds: 300 # Seconds at the reduced width before restoring the ceiling
   review_output_retries: 2 # Additional retries for malformed single-paragraph review output; 2 allows 3 attempts total
   review_agent_loop: true # Use evidence-based verification after the initial review identifies candidates
   review_agent_max_evidence_rounds: 2 # At most two rounds of selective evidence requests before a final decision
@@ -149,7 +152,7 @@ class PipelineConfig(BaseModel):
     # Prescan for a synopsis and chapter digests; disable to save prescan cost.
     book_understanding: bool = True
     prescan_concurrency: int = (
-        4  # Concurrent chapter-digest workers; chapters are independent, 1 runs serially
+        4  # Concurrent chapter-digest workers; capped by concurrency_limit
     )
     # Prescan content budgets in cl100k_base tokens, excluding prompt/context overhead.
     synopsis_source_tokens: int = Field(default=8000, gt=0)
@@ -161,8 +164,26 @@ class PipelineConfig(BaseModel):
     # This limit bounds concurrency and avoids all markers falling back after one bad response.
     annotation_alignment_concurrency: int = 4
     review_concurrency: int = (
-        4  # Concurrent review blocks; merge in original order, 1 runs serially
+        4  # Concurrent review blocks; capped by concurrency_limit
     )
+    # Global ceiling on simultaneous model requests. Every provider call passes this gate,
+    # so it bounds prescan_concurrency and review_concurrency from above rather than adding
+    # to them: raising a per-stage worker count above this value only creates waiters.
+    concurrency_limit: int = Field(default=3, ge=1, le=16)
+    # Width used after the upstream answers 503/429, held for throttle_hold_seconds and then
+    # restored. Must not exceed concurrency_limit, otherwise the reduction does nothing.
+    concurrency_throttled: int = Field(default=2, ge=1, le=16)
+    # How long to stay at the reduced width before trying the ceiling again.
+    throttle_hold_seconds: int = Field(default=300, ge=10, le=3600)
+
+    @model_validator(mode="after")
+    def validate_concurrency(self) -> "PipelineConfig":
+        """A reduced width above the ceiling would silently disable throttling."""
+        if self.concurrency_throttled > self.concurrency_limit:
+            raise ValueError(
+                "pipeline.concurrency_throttled must not exceed pipeline.concurrency_limit"
+            )
+        return self
     review_output_retries: int = Field(
         default=2,
         ge=0,

@@ -15,9 +15,10 @@ from .base import LLMClient, Messages
 from .configuration import LLMConfig
 from .credentials import CredentialRedactor, validate_credential
 from .errors import describe_provider_failure
-from .limits import RequestLimits
+from .limits import RequestLimits, RequestStopped
 from .moderation import status_of, verdict_for_error, verdict_for_text
 from .moderation_chunking import can_split, join_pieces, split_for_retry
+from .throttle import AdaptiveConcurrency
 from .operations import require_operation
 from .registry import provider_spec
 from .retrying import is_retryable_provider_error, safe_provider_error
@@ -60,6 +61,14 @@ class RoutedLLMClient(LLMClient):
             self._redact = CredentialRedactor(self._credentials.values())
         self.routes = resolve_routes(self.config)
         self.limits = RequestLimits(self.config)
+        # Shared width across every concurrent caller of this client: the relay throttles by
+        # total in-flight requests, not by operation. Widths come from the project settings.
+        pipeline_config = getattr(config, "pipeline", None)
+        self.throttle = AdaptiveConcurrency(
+            normal=getattr(pipeline_config, "concurrency_limit", 3),
+            throttled=getattr(pipeline_config, "concurrency_throttled", 2),
+            hold_seconds=float(getattr(pipeline_config, "throttle_hold_seconds", 300)),
+        )
         self._adapters: dict[str, ProviderAdapter] = {}
         self._adapter_lock = Lock()
         # Per-operation downgrade state. One client serves the whole run and the pipeline
@@ -549,14 +558,32 @@ class RoutedLLMClient(LLMClient):
                 payload = len(json.dumps(messages, ensure_ascii=False).encode("utf-8"))
                 divisor = self.config.budget.token_estimate_divisor
                 estimate = int(payload / divisor) + 256 + (route.max_output_tokens or 0)
-                with self.limits.attempt(route.provider, estimate, emit) as reservation:
-                    active_reservation = reservation
-                    attempt_number += 1
-                    emit("llm_request_started", estimated_tokens=estimate)
-                    try:
-                        yield
-                    finally:
-                        active_reservation = None
+                # Gate on the shared width before reserving: a permit held while waiting
+                # would deadlock the other callers behind an idle request.
+                held = self.throttle.acquire(self.limits.cancelled)
+                try:
+                    if not held:
+                        # Cancelled while queued: nothing was taken, so run nothing and let
+                        # the limiter surface the cancellation on its own check.
+                        self.limits.check()
+                        raise RequestStopped("Model request cancelled while waiting for a slot")
+                    with self.limits.attempt(route.provider, estimate, emit) as reservation:
+                        active_reservation = reservation
+                        attempt_number += 1
+                        emit(
+                            "llm_request_started",
+                            estimated_tokens=estimate,
+                            concurrency_width=self.throttle.width,
+                        )
+                        try:
+                            yield
+                        finally:
+                            active_reservation = None
+                finally:
+                    # Release only what was taken, so a cancelled waiter cannot push the
+                    # active count below zero.
+                    if held:
+                        self.throttle.release()
 
             context = RequestContext(
                 operation,
@@ -583,6 +610,16 @@ class RoutedLLMClient(LLMClient):
                     error_type=type(error).__name__,
                     **describe_provider_failure(error).log_fields(),
                 )
+                # 503/429 is capacity, not content: shrink the window instead of changing
+                # model, and do not let it count as a moderation refusal.
+                if status_of(error) in (429, 503):
+                    changed = self.throttle.report_throttled()
+                    emit(
+                        "llm_throttled",
+                        status_code=status_of(error),
+                        width=self.throttle.width,
+                        reduced=changed,
+                    )
                 blocked = verdict_for_error(error)
                 if blocked.detected:
                     # Same reasoning as the success branch: surface the verdict and let

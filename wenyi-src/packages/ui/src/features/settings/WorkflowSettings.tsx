@@ -1,6 +1,6 @@
 import { useI18n } from "../../i18n";
-import { Label, Switch } from "../../components/ui/form";
-import { SettingsRow } from "./SettingsRow";
+import { Input, Label, Switch } from "../../components/ui/form";
+import { SETTINGS_CONTROL_CLASSNAME, SettingsRow } from "./SettingsRow";
 import { cardSurface } from "../../components/ui/card";
 import { cn } from "../../lib/utils";
 
@@ -49,6 +49,13 @@ export function WorkflowSettings({
     ["review", tr("common.wholeBookReview")],
     ["review_autofix", tr("settings.applyAutofixesToTheSavedTranslation")],
   ];
+  // Numeric pipeline settings share one bounded input. The minimum width is 1 because a
+  // concurrency of zero would stall every request instead of limiting it.
+  const NUMBERS: [string, string, number, number][] = [
+    ["concurrency_limit", tr("settings.concurrencyLimit"), 1, 16],
+    ["concurrency_throttled", tr("settings.concurrencyThrottled"), 1, 16],
+    ["throttle_hold_seconds", tr("settings.throttleHoldSeconds"), 10, 3600],
+  ];
 
   return (
     <fieldset disabled={disabled} className="min-w-0 space-y-4 disabled:opacity-50">
@@ -90,6 +97,32 @@ export function WorkflowSettings({
                 disabled={disabled || (key === "polish" && precision)}
                 checked={Boolean(section(config, "pipeline")[key])}
                 onCheckedChange={(checked) => onField("pipeline", key, checked)}
+              />
+            }
+          />
+        ))}
+        {NUMBERS.map(([key, label, min, max]) => (
+          <SettingsRow
+            key={key}
+            label={label}
+            description={
+              key === "concurrency_limit" ? tr("settings.concurrencyLimitHint") : undefined
+            }
+            htmlFor={`pipeline-${key}`}
+            control={
+              <Input
+                id={`pipeline-${key}`}
+                type="number"
+                min={min}
+                max={max}
+                className={SETTINGS_CONTROL_CLASSNAME}
+                value={String(section(config, "pipeline")[key] ?? "")}
+                onChange={(event) => {
+                  const next = Number(event.target.value);
+                  // Ignore an empty or out-of-range entry so a half-typed value is not saved.
+                  if (!Number.isFinite(next) || next < min || next > max) return;
+                  onField("pipeline", key, next);
+                }}
               />
             }
           />

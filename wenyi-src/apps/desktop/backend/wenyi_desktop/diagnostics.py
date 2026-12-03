@@ -56,7 +56,20 @@ EVENTS = frozenset(
         "logger_dropped",
     }
 )
-COUNTS = frozenset({"duration_ms", "status_code", "attempt", "wait_ms", "tokens", "count", "line"})
+COUNTS = frozenset(
+    {
+        "duration_ms",
+        "status_code",
+        "attempt",
+        "wait_ms",
+        "tokens",
+        "count",
+        "line",
+        # The effective request width, kept so a throttling incident is readable from a
+        # diagnostics export without the session log.
+        "concurrency_width",
+    }
+)
 REFERENCES = frozenset({"project_ref", "run_ref", "call_ref"})
 IDENTITIES = frozenset({"request_id", "error_id"})
 CATEGORIES = frozenset(
