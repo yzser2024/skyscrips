@@ -373,50 +373,58 @@ class RoutedLLMClient(LLMClient):
             profile=route.profile,
         )
         answers: list[str] = []
+        failed: list[int] = []
         for index, piece in enumerate(pieces):
             single = [dict(message) for message in messages]
             single[position] = {**single[position], "content": piece}
+            stage = ""
+            evidence = ""
             try:
                 answer = self._complete(
                     single, route, json_mode=json_mode, max_tokens=max_tokens
                 )
             except _ModerationRefused:
-                self._emit_event(
-                    "llm_moderation_chunk_blocked",
-                    operation=route.operation,
-                    piece=index,
-                    stage="interface",
-                    evidence="status",
-                )
-                rescued = self._rescue_piece(
-                    single, route.operation, index, json_mode=json_mode, max_tokens=max_tokens
-                )
-                if rescued is None:
-                    return None
-                answers.append(rescued)
+                stage, evidence = "interface", "status"
+            else:
+                verdict = verdict_for_text(answer)
+                if not verdict.detected:
+                    answers.append(answer)
+                    continue
+                stage, evidence = verdict.stage, verdict.evidence
+
+            self._emit_event(
+                "llm_moderation_chunk_blocked",
+                operation=route.operation,
+                piece=index,
+                stage=stage,
+                evidence=evidence,
+            )
+            # Layer 2 for this piece only; the remaining pieces keep using this route.
+            rescued = self._rescue_piece(
+                single,
+                route.operation,
+                index,
+                json_mode=json_mode,
+                max_tokens=max_tokens,
+                current=route,
+            )
+            if rescued is None:
+                failed.append(index)
+                answers.append("")
                 continue
-            verdict = verdict_for_text(answer)
-            if verdict.detected:
-                self._emit_event(
-                    "llm_moderation_chunk_blocked",
-                    operation=route.operation,
-                    piece=index,
-                    stage=verdict.stage,
-                    evidence=verdict.evidence,
-                )
-                # Layer 2 for this piece only: the rest already succeeded.
-                rescued = self._rescue_piece(
-                    single,
-                    route.operation,
-                    index,
-                    json_mode=json_mode,
-                    max_tokens=max_tokens,
-                )
-                if rescued is None:
-                    return None
-                answers.append(rescued)
-                continue
-            answers.append(answer)
+            answers.append(rescued)
+
+        if failed:
+            # A piece with no answer cannot be papered over: report how much was recovered
+            # and let the caller fall through to the whole-request retry.
+            self._emit_event(
+                "llm_moderation_chunk_partial",
+                operation=route.operation,
+                pieces=len(pieces),
+                failed=len(failed),
+                failed_pieces=failed[:20],
+            )
+            return None
 
         self._emit_event(
             "llm_moderation_chunked", operation=route.operation, pieces=len(pieces)
@@ -431,6 +439,7 @@ class RoutedLLMClient(LLMClient):
         *,
         json_mode: bool,
         max_tokens: int | None,
+        current: ResolvedRoute | None = None,
     ) -> str | None:
         """Send one refused piece to the moderation model; None when unavailable or refused."""
         route_config = self.config.routes[operation]
@@ -443,6 +452,9 @@ class RoutedLLMClient(LLMClient):
             origin="moderation fallback",
             output_hint=max_tokens,
         )
+        if current is not None and route.fingerprint == current.fingerprint:
+            # Same inference identity as the route that just refused: it would refuse again.
+            return None
         try:
             answer = self._complete(
                 messages, route, json_mode=json_mode, max_tokens=max_tokens

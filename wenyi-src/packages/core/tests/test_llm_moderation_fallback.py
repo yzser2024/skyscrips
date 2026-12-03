@@ -34,12 +34,15 @@ class _Provider:
         return self.rule(body)
 
 
-def _client(primary_rule, fallback_rule, *, fallback: bool = True):
+def _client(primary_rule, fallback_rule, *, fallback: bool = True, same_model: bool = False):
     routes: dict[str, dict[str, object]] = {
         op: {"model": "p1/a"} for op in OPERATION_NAMES
     }
     if fallback:
-        routes["translation.body"] = {"model": "p1/a", "moderation_fallback": "p2/b"}
+        routes["translation.body"] = {
+            "model": "p1/a",
+            "moderation_fallback": "p1/a" if same_model else "p2/b",
+        }
     config = LLMConfig.model_validate(
         {
             "providers": {
@@ -201,3 +204,34 @@ def test_chunking_is_lossless() -> None:
 def test_can_split_respects_the_floor() -> None:
     assert not can_split("x" * 100)
     assert can_split("x" * 500)
+
+
+def test_join_pieces_trims_only_the_outer_edges() -> None:
+    """Inner spacing belongs to the text: two English sentences must keep their space."""
+    assert join_pieces(["A. ", "B."]) == "A. B."
+    assert join_pieces(["  A. ", " B. "]) == "A.  B."
+    assert join_pieces(["single"]) == "single"
+    assert join_pieces([]) == ""
+
+
+def test_a_failed_piece_does_not_discard_the_others() -> None:
+    """Every piece is attempted; the split is reported rather than abandoned silently."""
+    body = "\u3042" * 1100 + "BAD" + "\u3044" * 2500
+    client, _primary, _replacement, events = _client(
+        lambda b: REFUSAL if (len(b) > 4000 or "BAD" in b) else f"[p1:{len(b)}]",
+        lambda b: REFUSAL if "BAD" in b else f"[p2:{len(b)}]",
+    )
+    client.complete([{"role": "user", "content": body}], operation="translation.body")
+    names = _names(events)
+    assert "llm_moderation_chunk_partial" in names
+    attempted = sum(1 for name in names if name == "llm_request_scheduled")
+    assert attempted >= 4, f"only {attempted} requests were attempted"
+
+
+def test_rescue_is_skipped_when_it_targets_the_same_model() -> None:
+    """A replacement with the same inference identity would refuse identically."""
+    client, _primary, _replacement, events = _client(
+        lambda b: REFUSAL, lambda b: REFUSAL, same_model=True
+    )
+    client.complete([{"role": "user", "content": LONG}], operation="translation.body")
+    assert "llm_moderation_piece_rescued" not in _names(events)

@@ -70,7 +70,14 @@ def can_split(text: str) -> bool:
 def join_pieces(pieces: list[str]) -> str:
     """Reassemble split pieces in order without inventing separators.
 
-    Pieces were cut on sentence boundaries, so plain concatenation restores the original
-    text; adding a separator would insert characters the source never had.
+    Pieces were cut on sentence boundaries, so concatenation restores the original text;
+    adding a separator would insert characters the source never had. Only the outermost
+    whitespace is trimmed: stripping every piece would delete the space that separates two
+    English sentences, and that space belongs to the text.
     """
-    return "".join(pieces)
+    if not pieces:
+        return ""
+    if len(pieces) == 1:
+        return pieces[0].strip()
+    return pieces[0].lstrip() + "".join(pieces[1:-1]) + pieces[-1].rstrip()
+
