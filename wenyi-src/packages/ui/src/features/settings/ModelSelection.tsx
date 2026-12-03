@@ -53,6 +53,23 @@ export function ModelSelection({
   const hasThinking = Object.values(routes).some(route => thinkingChoices(String(object(route).model ?? "")).length > 0);
   const changeRoute = (operation: string, route: Document) =>
     onChange({ ...llm, routes: { ...routes, [operation]: route } });
+  // The replacement for a content refusal applies to every route: the refusal comes from
+  // the upstream, not from one operation, so writing it everywhere keeps them consistent.
+  const moderationModel = String(object(Object.values(routes)[0]).moderation_fallback ?? "");
+  const setModerationModel = (model: string) =>
+    onChange({
+      ...llm,
+      routes: Object.fromEntries(
+        Object.entries(routes).map(([operation, raw]) => {
+          const route = object(raw);
+          if (!model) {
+            const { moderation_fallback: _drop, ...rest } = route;
+            return [operation, rest];
+          }
+          return [operation, { ...route, moderation_fallback: model }];
+        }),
+      ),
+    });
   const selectModel = (operation: string, model: string) => {
     const route: Document = { ...object(routes[operation]), model };
     // Promoting a fallback to primary must not leave it in the fallback list.
@@ -119,6 +136,24 @@ export function ModelSelection({
             />
           );
         })}
+        <SettingsRow
+          label={t("settings.moderationFallback")}
+          hint={t("settings.moderationFallbackHint")}
+          htmlFor="route-moderation-fallback"
+          control={
+            <Select
+              id="route-moderation-fallback"
+              className={SETTINGS_CONTROL_CLASSNAME}
+              disabled={disabled}
+              value={moderationModel || "__none__"}
+              valueLabel={moderationModel ? labels.get(moderationModel) : t("settings.moderationFallbackNone")}
+              onValueChange={value => setModerationModel(value === "__none__" ? "" : value)}
+            >
+              <SelectItem value="__none__">{t("settings.moderationFallbackNone")}</SelectItem>
+              {options}
+            </Select>
+          }
+        />
         {footer && <div className="border-t border-border px-4 py-3">{footer}</div>}
       </div>
     </div>

@@ -16,6 +16,7 @@ from .configuration import LLMConfig
 from .credentials import CredentialRedactor, validate_credential
 from .errors import describe_provider_failure
 from .limits import RequestLimits
+from .moderation import verdict_for_error, verdict_for_text
 from .operations import require_operation
 from .registry import provider_spec
 from .retrying import is_retryable_provider_error, safe_provider_error
@@ -73,6 +74,17 @@ class RoutedLLMClient(LLMClient):
                 fallback = model_route(self.config, operation, profile, origin="fallback")
                 connections.add(fallback.provider)
                 self._validate_token_reservation(fallback)
+            # The moderation route is only used after a refusal, which is the worst moment
+            # to discover that its credentials were never configured.
+            if route.moderation_fallback is not None:
+                moderation = model_route(
+                    self.config,
+                    operation,
+                    route.moderation_fallback,
+                    origin="moderation fallback",
+                )
+                connections.add(moderation.provider)
+                self._validate_token_reservation(moderation)
         for connection in sorted(connections):
             self.adapter(connection).validate_credentials()
 
@@ -157,6 +169,21 @@ class RoutedLLMClient(LLMClient):
                 for profile in primary.fallbacks
             ),
         ]
+        moderation_profile = self.config.routes[operation].moderation_fallback
+        moderation_position = None
+        if moderation_profile:
+            moderation_route = model_route(
+                self.config,
+                operation,
+                moderation_profile,
+                origin="moderation fallback",
+                output_hint=max_tokens,
+            )
+            # Skip a fallback that resolves to the same inference identity: it would be
+            # refused for exactly the same reason.
+            if all(route.fingerprint != moderation_route.fingerprint for route in routes):
+                moderation_position = len(routes)
+                routes.append(moderation_route)
         call_id = uuid4().hex
         attempt_number = 0
         for position, route in enumerate(routes):
@@ -246,6 +273,20 @@ class RoutedLLMClient(LLMClient):
                     error_type=type(error).__name__,
                     **describe_provider_failure(error).log_fields(),
                 )
+                blocked = verdict_for_error(error)
+                if (
+                    blocked.detected
+                    and moderation_position is not None
+                    and position < moderation_position
+                ):
+                    emit(
+                        "llm_moderation_refused",
+                        stage=blocked.stage,
+                        evidence=blocked.evidence,
+                    )
+                    routes[position + 1:moderation_position] = []
+                    moderation_position = position + 1
+                    continue
                 if position == len(routes) - 1 or not is_retryable_provider_error(
                     error, operation=operation
                 ):
@@ -257,6 +298,30 @@ class RoutedLLMClient(LLMClient):
                 else:
                     emit("llm_model_failover", next_profile=routes[position + 1].profile)
             else:
+                verdict = verdict_for_text(result)
+                if verdict.detected:
+                    emit(
+                        "llm_moderation_refused",
+                        stage=verdict.stage,
+                        evidence=verdict.evidence,
+                    )
+                    if (
+                        moderation_position is not None
+                        and position < moderation_position
+                    ):
+                        # Jump straight to the moderation route; the ordinary failover
+                        # chain shares the same upstream and would refuse identically.
+                        routes[position + 1:moderation_position] = []
+                        moderation_position = position + 1
+                        emit(
+                            "llm_moderation_failover",
+                            next_profile=routes[position + 1].profile,
+                        )
+                        continue
+                    # No moderation route to try: hand the refusal back as the answer so
+                    # the caller can decide, rather than losing it in the loop.
+                    emit("llm_request_completed")
+                    return result
                 emit("llm_request_completed")
                 return result
             # Raise outside the handler: do not retain even a suppressed SDK context.
