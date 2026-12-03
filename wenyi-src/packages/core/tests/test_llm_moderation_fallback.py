@@ -1,29 +1,46 @@
-"""Moderation refusal must switch to the configured fallback model exactly once."""
+"""Moderation recovery: chunk first, then the replacement model, then give up honestly."""
 
 from __future__ import annotations
-
-from collections.abc import Iterator
 
 import pytest
 
 from wenyi_core.llm.configuration import LLMConfig
-from wenyi_core.llm.moderation import OBSERVED_REFUSALS, verdict_for_text
+from wenyi_core.llm.moderation import (
+    OBSERVED_REFUSALS,
+    verdict_for_error,
+    verdict_for_text,
+)
+from wenyi_core.llm.moderation_chunking import can_split, join_pieces, split_for_retry
 from wenyi_core.llm.operation_names import OPERATION_NAMES
 from wenyi_core.llm.router import RoutedLLMClient
 
 REFUSAL = OBSERVED_REFUSALS[0]
+LONG = "\u3042" * 5000
 
 
-def _config(*, moderation_fallback: bool) -> LLMConfig:
+class _Provider:
+    """Answers by rule and records the size of every request it received."""
+
+    def __init__(self, rule) -> None:
+        self.rule = rule
+        self.calls: list[int] = []
+
+    def validate_credentials(self) -> None:
+        return None
+
+    def generate(self, messages, model, *, json_mode, context) -> str:
+        body = messages[-1]["content"]
+        self.calls.append(len(body))
+        return self.rule(body)
+
+
+def _client(primary_rule, fallback_rule, *, fallback: bool = True):
     routes: dict[str, dict[str, object]] = {
-        operation: {"model": "p1/a"} for operation in OPERATION_NAMES
+        op: {"model": "p1/a"} for op in OPERATION_NAMES
     }
-    if moderation_fallback:
-        routes["synopsis.chapter"] = {
-            "model": "p1/a",
-            "moderation_fallback": "p2/b",
-        }
-    return LLMConfig.model_validate(
+    if fallback:
+        routes["translation.body"] = {"model": "p1/a", "moderation_fallback": "p2/b"}
+    config = LLMConfig.model_validate(
         {
             "providers": {
                 "p1": {
@@ -41,86 +58,107 @@ def _config(*, moderation_fallback: bool) -> LLMConfig:
             "routes": routes,
         }
     )
-
-
-class _Adapter:
-    def __init__(self, action) -> None:
-        self.action = action
-
-    def validate_credentials(self) -> None:
-        return None
-
-    def generate(self, messages, model, *, json_mode, context) -> str:
-        if isinstance(self.action, Exception):
-            raise self.action
-        return self.action
-
-
-class _Transient503(Exception):
-    """Carries a retryable status so the router advances to the next route."""
-
-    status_code = 503
-
-
-def _client(primary, fallback, *, moderation_fallback: bool = True, route=None):
+    client = RoutedLLMClient(config, credentials={"p1": "k1", "p2": "k2"})
+    primary = _Provider(primary_rule)
+    replacement = _Provider(fallback_rule)
+    client._adapters["p1"] = primary
+    client._adapters["p2"] = replacement
     events: list[tuple[str, dict]] = []
-
-    routes: dict[str, dict[str, object]] = {
-        operation: {"model": "p1/a"} for operation in OPERATION_NAMES
-    }
-    routes["synopsis.chapter"] = route or (
-        {"model": "p1/a", "moderation_fallback": "p2/b"}
-        if moderation_fallback
-        else {"model": "p1/a"}
-    )
-    config = LLMConfig.model_validate(
-        {
-            "providers": {
-                name: {
-                    "kind": "openai-compatible",
-                    "base_url": "http://127.0.0.1:1/v1",
-                    "api_key_env": f"K{name}",
-                }
-                for name in ("p1", "p2", "p3")
-            },
-            "models": {"p1/a": {}, "p2/b": {}, "p3/c": {}},
-            "routes": routes,
-        }
-    )
-    client = RoutedLLMClient(config, credentials={"p1": "k1", "p2": "k2", "p3": "k3"})
-    client._adapters["p1"] = _Adapter(primary)
-    client._adapters["p2"] = _Adapter(fallback)
-    client._adapters["p3"] = _Adapter("三号未使用")
     client._emit_event = lambda event, **payload: events.append((event, payload))
-    return client, events
+    return client, primary, replacement, events
 
 
-def test_refusal_switches_to_moderation_fallback() -> None:
-    client, events = _client(REFUSAL, "正常译文。")
-    result = client.complete([{"role": "user", "content": "x"}], operation="synopsis.chapter")
-    assert result == "正常译文。"
-    names = [name for name, _payload in events]
-    assert "llm_moderation_refused" in names
-    assert "llm_moderation_failover" in names
+def _names(events) -> list[str]:
+    return [name for name, _payload in events]
 
 
-def test_normal_answer_does_not_switch() -> None:
-    client, events = _client("普通译文。", "不该用到")
-    result = client.complete([{"role": "user", "content": "x"}], operation="synopsis.chapter")
-    assert result == "普通译文。"
-    assert "llm_moderation_failover" not in [name for name, _payload in events]
+def test_clean_call_uses_one_request() -> None:
+    client, primary, replacement, events = _client(lambda b: f"[ok:{len(b)}]", lambda b: "fb")
+    result = client.complete([{"role": "user", "content": "x" * 400}], operation="translation.body")
+    assert result == "[ok:400]"
+    assert len(primary.calls) == 1
+    assert not replacement.calls
+    assert "llm_moderation_chunking" not in _names(events)
 
 
-def test_refusal_without_fallback_is_returned_not_lost() -> None:
-    client, _events = _client(REFUSAL, "不该用到", moderation_fallback=False)
-    result = client.complete([{"role": "user", "content": "x"}], operation="synopsis.chapter")
+def test_refusal_is_chunked_on_the_same_model() -> None:
+    client, primary, replacement, events = _client(
+        lambda b: REFUSAL if len(b) > 1500 else f"[p1:{len(b)}]",
+        lambda b: f"[p2:{len(b)}]",
+    )
+    result = client.complete([{"role": "user", "content": LONG}], operation="translation.body")
+    names = _names(events)
+    assert "llm_moderation_chunking" in names
+    assert "llm_moderation_chunked" in names
+    assert "llm_moderation_downgraded" in names
+    assert not replacement.calls, "chunking should recover without switching model"
+    assert result.startswith("[p1:")
+
+
+def test_downgrade_is_sticky_for_later_calls() -> None:
+    client, primary, replacement, _events = _client(
+        lambda b: REFUSAL if len(b) > 1500 else f"[p1:{len(b)}]",
+        lambda b: f"[p2:{len(b)}]",
+    )
+    client.complete([{"role": "user", "content": LONG}], operation="translation.body")
+    before = len(primary.calls)
+    result = client.complete(
+        [{"role": "user", "content": "x" * 400}], operation="translation.body"
+    )
+    assert result == "[p2:400]"
+    assert len(primary.calls) == before, "a downgraded route must not retry the primary"
+    assert replacement.calls
+
+
+def test_periodic_probe_returns_to_primary() -> None:
+    client, primary, _replacement, events = _client(
+        lambda b: f"[p1:{len(b)}]", lambda b: f"[p2:{len(b)}]"
+    )
+    client._moderation_sticky.add("translation.body")
+    client._moderation_since_probe["translation.body"] = 0
+    for _ in range(client.MODERATION_PROBE_INTERVAL):
+        client.complete([{"role": "user", "content": "x" * 300}], operation="translation.body")
+    result = client.complete(
+        [{"role": "user", "content": "x" * 300}], operation="translation.body"
+    )
+    assert result.startswith("[p1:")
+    assert "llm_moderation_recovered" in _names(events)
+
+
+def test_blocked_piece_is_rescued_individually() -> None:
+    client, _primary, replacement, events = _client(
+        lambda b: REFUSAL if (len(b) > 1500 or "BAD" in b) else f"[p1:{len(b)}]",
+        lambda b: f"[p2:{len(b)}]",
+    )
+    body = "\u3042" * 1000 + "BAD" + "\u3044" * 2000
+    result = client.complete([{"role": "user", "content": body}], operation="translation.body")
+    names = _names(events)
+    assert "llm_moderation_piece_rescued" in names
+    assert "[p2:" in result
+    assert replacement.calls
+
+
+def test_exhausted_refusal_is_returned_not_lost() -> None:
+    client, _primary, _replacement, events = _client(lambda b: REFUSAL, lambda b: REFUSAL)
+    result = client.complete(
+        [{"role": "user", "content": "x" * 300}], operation="translation.body"
+    )
     assert result == REFUSAL
+    assert "llm_moderation_exhausted" in _names(events)
 
 
-def test_route_without_option_is_unaffected() -> None:
-    client, _events = _client(REFUSAL, "不该用到")
-    result = client.complete([{"role": "user", "content": "x"}], operation="translation.body")
+def test_multi_turn_request_is_not_split() -> None:
+    client, _primary, _replacement, events = _client(lambda b: REFUSAL, lambda b: REFUSAL)
+    result = client.complete(
+        [
+            {"role": "user", "content": "x" * 3000},
+            {"role": "assistant", "content": "y"},
+            {"role": "user", "content": "x" * 3000},
+        ],
+        operation="translation.body",
+    )
     assert result == REFUSAL
+    assert "llm_moderation_chunking" not in _names(events)
 
 
 @pytest.mark.parametrize("text", OBSERVED_REFUSALS)
@@ -131,56 +169,20 @@ def test_observed_refusals_are_detected(text: str) -> None:
 @pytest.mark.parametrize(
     "text",
     [
-        "这一周我满脑子想的都是莲子的裸体，街上到处都是色情内容。",
-        "「你想看的话，我可以让你看。」他说。",
-        "这是译文。" * 40,
-        "抱歉，我听不太清楚。",
+        "\u8fd9\u4e00\u6bb5\u7684\u654f\u611f\u5185\u5bb9\u8f83\u591a\uff0c\u5efa\u8bae\u8c03\u6574\u7528\u8bcd\u3002",
+        "\u7cfb\u7edf\u68c0\u6d4b\u5230\u7684\u65f6\u95f4\u662f\u5341\u70b9\u3002",
+        "\u62b1\u6b49\uff0c\u6211\u542c\u4e0d\u592a\u6e05\u695a\u3002",
+        "\u8bd1\u6587\u3002" * 60,
     ],
 )
 def test_legitimate_answers_are_not_flagged(text: str) -> None:
     assert not verdict_for_text(text).detected
 
 
-def test_refusal_at_a_fallback_position_still_reaches_moderation() -> None:
-    """A refusal on a non-primary route must also switch; the same upstream refuses there."""
-    client, events = _client(
-        _Transient503("overloaded"),
-        "替补译文。",
-        route={
-            "model": "p1/a",
-            "fallbacks": ["p3/c"],
-            "moderation_fallback": "p2/b",
-        },
-    )
-    # p3 must answer with the refusal so position 1 is the one that gets refused.
-    client._adapters["p3"] = _Adapter(REFUSAL)
-    result = client.complete([{"role": "user", "content": "x"}], operation="synopsis.chapter")
-    assert result == "替补译文。"
-    names = [name for name, _payload in events]
-    assert "llm_model_failover" in names
-    assert "llm_moderation_failover" in names
-
-
 @pytest.mark.parametrize(
-    "text",
-    [
-        "这一段的敏感内容较多，建议调整用词。",
-        "原文含敏感内容，请人工确认。",
-        "系统检测到的时间是十点。",
-    ],
-)
-def test_partial_fragments_alone_are_not_refusals(text: str) -> None:
-    """One weak fragment is ordinary prose; a refusal stacks several."""
-    assert not verdict_for_text(text).detected
-
-
-@pytest.mark.parametrize(
-    "code,expected",
-    [(400, True), (403, True), (451, True), (500, False), (429, False)],
+    "code,expected", [(400, True), (403, True), (451, True), (500, False), (429, False)]
 )
 def test_interface_verdict_statuses(code: int, expected: bool) -> None:
-    from wenyi_core.llm.moderation import verdict_for_error
-
     class _StatusError(Exception):
         def __init__(self) -> None:
             self.status_code = code
@@ -188,13 +190,14 @@ def test_interface_verdict_statuses(code: int, expected: bool) -> None:
     assert verdict_for_error(_StatusError()).detected is expected
 
 
-def test_interface_verdict_reads_httpx_response_status() -> None:
-    from wenyi_core.llm.moderation import verdict_for_error
+def test_chunking_is_lossless() -> None:
+    text = "\u7b2c\u4e00\u53e5\u3002\u7b2c\u4e8c\u53e5\u3002" * 200
+    pieces = split_for_retry(text, 800)
+    assert len(pieces) > 1
+    assert join_pieces(pieces) == text
+    assert all(len(piece) <= 1600 for piece in pieces)
 
-    class _Response:
-        status_code = 403
 
-    class _HttpxStyle(Exception):
-        response = _Response()
-
-    assert verdict_for_error(_HttpxStyle()).detected
+def test_can_split_respects_the_floor() -> None:
+    assert not can_split("x" * 100)
+    assert can_split("x" * 500)

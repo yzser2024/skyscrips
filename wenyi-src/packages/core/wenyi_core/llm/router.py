@@ -17,6 +17,7 @@ from .credentials import CredentialRedactor, validate_credential
 from .errors import describe_provider_failure
 from .limits import RequestLimits
 from .moderation import verdict_for_error, verdict_for_text
+from .moderation_chunking import can_split, join_pieces, split_for_retry
 from .operations import require_operation
 from .registry import provider_spec
 from .retrying import is_retryable_provider_error, safe_provider_error
@@ -43,6 +44,11 @@ class RoutedLLMClient(LLMClient):
         self.limits = RequestLimits(self.config)
         self._adapters: dict[str, ProviderAdapter] = {}
         self._adapter_lock = Lock()
+        # Per-operation downgrade state. One client serves the whole run and the pipeline
+        # calls it from worker threads, so this is guarded rather than a bare dict.
+        self._moderation_lock = Lock()
+        self._moderation_sticky: set[str] = set()
+        self._moderation_since_probe: dict[str, int] = {}
 
     def _log_event_sink_error(self, event: str) -> None:
         if self._redact is None:
@@ -133,6 +139,14 @@ class RoutedLLMClient(LLMClient):
             "adapter_protocols": protocols,
         }
 
+    # One piece of a refused request. Probing put a whole chapter over the gateway limit
+    # while 1200-character sentence-aligned pieces passed almost everywhere, so this size
+    # trades a few extra calls for a high recovery rate.
+    MODERATION_CHUNK_CHARS = 1200
+    # Successful calls on the moderation route before retrying the primary once, so a
+    # temporary gateway hiccup does not pin the whole run to the replacement model.
+    MODERATION_PROBE_INTERVAL = 8
+
     def complete(
         self,
         messages: Messages,
@@ -143,7 +157,207 @@ class RoutedLLMClient(LLMClient):
     ) -> str:
         require_operation(operation)
         primary = self.routes[operation]
-        return self._complete(messages, primary, json_mode=json_mode, max_tokens=max_tokens)
+        route_config = self.config.routes[operation]
+
+        # A refusal earlier in this run means this book will be refused again, so start on
+        # the moderation route instead of spending a request per paragraph to find out.
+        if route_config.moderation_fallback and self._is_downgraded(operation):
+            if self._claim_probe_slot(operation):
+                # Enough calls have passed; check whether the primary accepts this book now.
+                answer = self._complete(
+                    messages, primary, json_mode=json_mode, max_tokens=max_tokens
+                )
+                if not verdict_for_text(answer).detected:
+                    self._clear_downgrade(operation)
+                    self._emit_event("llm_moderation_recovered", operation=operation)
+                    return answer
+                return self._on_moderation(
+                    messages, operation, json_mode=json_mode, max_tokens=max_tokens
+                )
+            return self._on_moderation(
+                messages, operation, json_mode=json_mode, max_tokens=max_tokens
+            )
+
+        result = self._complete(messages, primary, json_mode=json_mode, max_tokens=max_tokens)
+        if not verdict_for_text(result).detected:
+            return result
+
+        # Layer 1: resend in sentence-aligned pieces on the same model. Most pieces pass,
+        # which recovers the paragraph without changing model at all.
+        recovered = self._chunked(
+            messages, primary, json_mode=json_mode, max_tokens=max_tokens
+        )
+        if recovered is not None:
+            self._downgrade(operation, route_config)
+            return recovered
+
+        # Layer 2: the same request on the moderation model.
+        answer = self._on_moderation(
+            messages, operation, json_mode=json_mode, max_tokens=max_tokens
+        )
+        if not verdict_for_text(answer).detected:
+            self._downgrade(operation, route_config)
+            return answer
+
+        # Layer 3: nothing worked; return the refusal so the caller sees it.
+        self._emit_event("llm_moderation_exhausted", operation=operation)
+        return result
+
+    def _is_downgraded(self, operation: str) -> bool:
+        with self._moderation_lock:
+            return operation in self._moderation_sticky
+
+    def _claim_probe_slot(self, operation: str) -> bool:
+        """True when this call should probe the primary instead of using the replacement.
+
+        Counts successful replacement calls per operation so a downgrade in one stage does
+        not spend another stage's probe budget.
+        """
+        with self._moderation_lock:
+            count = self._moderation_since_probe.get(operation, 0) + 1
+            if count < self.MODERATION_PROBE_INTERVAL:
+                self._moderation_since_probe[operation] = count
+                return False
+            self._moderation_since_probe[operation] = 0
+            return True
+
+    def _clear_downgrade(self, operation: str) -> None:
+        with self._moderation_lock:
+            self._moderation_sticky.discard(operation)
+            self._moderation_since_probe.pop(operation, None)
+
+    def _downgrade(self, operation: str, route_config) -> None:
+        if route_config.moderation_fallback:
+            with self._moderation_lock:
+                already = operation in self._moderation_sticky
+                self._moderation_sticky.add(operation)
+                self._moderation_since_probe[operation] = 0
+            if not already:
+                self._emit_event("llm_moderation_downgraded", operation=operation)
+
+    def _on_moderation(
+        self,
+        messages: Messages,
+        operation: str,
+        *,
+        json_mode: bool,
+        max_tokens: int | None,
+    ) -> str:
+        """Run the call on the moderation model only, with chunking as a second chance."""
+        route_config = self.config.routes[operation]
+        if not route_config.moderation_fallback:
+            return self._complete(
+                messages, self.routes[operation], json_mode=json_mode, max_tokens=max_tokens
+            )
+        route = model_route(
+            self.config,
+            operation,
+            route_config.moderation_fallback,
+            origin="moderation fallback",
+            output_hint=max_tokens,
+        )
+        answer = self._complete(messages, route, json_mode=json_mode, max_tokens=max_tokens)
+        if verdict_for_text(answer).detected:
+            chunked = self._chunked(
+                messages, route, json_mode=json_mode, max_tokens=max_tokens
+            )
+            if chunked is not None:
+                return chunked
+        return answer
+
+    def _chunked(
+        self,
+        messages: Messages,
+        route: ResolvedRoute,
+        *,
+        json_mode: bool,
+        max_tokens: int | None,
+    ) -> str | None:
+        """Retry a refused call as sentence-aligned pieces, or None when not applicable.
+
+        Only a single user turn is split: a request carrying tool results or several turns
+        cannot be cut without destroying its meaning.
+        """
+        positions = [
+            index for index, message in enumerate(messages) if message.get("role") == "user"
+        ]
+        if len(positions) != 1:
+            return None
+        position = positions[0]
+        body = str(messages[position].get("content") or "")
+        if not can_split(body):
+            return None
+        pieces = split_for_retry(body, self.MODERATION_CHUNK_CHARS)
+        if len(pieces) < 2:
+            return None
+
+        self._emit_event(
+            "llm_moderation_chunking",
+            operation=route.operation,
+            pieces=len(pieces),
+            chars=len(body),
+            profile=route.profile,
+        )
+        answers: list[str] = []
+        for index, piece in enumerate(pieces):
+            single = [dict(message) for message in messages]
+            single[position] = {**single[position], "content": piece}
+            answer = self._complete(single, route, json_mode=json_mode, max_tokens=max_tokens)
+            verdict = verdict_for_text(answer)
+            if verdict.detected:
+                self._emit_event(
+                    "llm_moderation_chunk_blocked",
+                    operation=route.operation,
+                    piece=index,
+                    stage=verdict.stage,
+                    evidence=verdict.evidence,
+                )
+                # Layer 2 for this piece only: the rest already succeeded.
+                rescued = self._rescue_piece(
+                    single,
+                    route.operation,
+                    index,
+                    json_mode=json_mode,
+                    max_tokens=max_tokens,
+                )
+                if rescued is None:
+                    return None
+                answers.append(rescued)
+                continue
+            answers.append(answer)
+
+        self._emit_event(
+            "llm_moderation_chunked", operation=route.operation, pieces=len(pieces)
+        )
+        return join_pieces(answers)
+
+    def _rescue_piece(
+        self,
+        messages: Messages,
+        operation: str,
+        index: int,
+        *,
+        json_mode: bool,
+        max_tokens: int | None,
+    ) -> str | None:
+        """Send one refused piece to the moderation model; None when unavailable or refused."""
+        route_config = self.config.routes[operation]
+        if not route_config.moderation_fallback:
+            return None
+        route = model_route(
+            self.config,
+            operation,
+            route_config.moderation_fallback,
+            origin="moderation fallback",
+            output_hint=max_tokens,
+        )
+        answer = self._complete(messages, route, json_mode=json_mode, max_tokens=max_tokens)
+        if verdict_for_text(answer).detected:
+            return None
+        self._emit_event(
+            "llm_moderation_piece_rescued", operation=operation, piece=index
+        )
+        return answer
 
     def _complete(
         self,
@@ -169,21 +383,6 @@ class RoutedLLMClient(LLMClient):
                 for profile in primary.fallbacks
             ),
         ]
-        moderation_profile = self.config.routes[operation].moderation_fallback
-        moderation_position = None
-        if moderation_profile:
-            moderation_route = model_route(
-                self.config,
-                operation,
-                moderation_profile,
-                origin="moderation fallback",
-                output_hint=max_tokens,
-            )
-            # Skip a fallback that resolves to the same inference identity: it would be
-            # refused for exactly the same reason.
-            if all(route.fingerprint != moderation_route.fingerprint for route in routes):
-                moderation_position = len(routes)
-                routes.append(moderation_route)
         call_id = uuid4().hex
         attempt_number = 0
         for position, route in enumerate(routes):
@@ -274,21 +473,18 @@ class RoutedLLMClient(LLMClient):
                     **describe_provider_failure(error).log_fields(),
                 )
                 blocked = verdict_for_error(error)
-                if (
-                    blocked.detected
-                    and moderation_position is not None
-                    and position < moderation_position
-                ):
+                if blocked.detected:
+                    # Same reasoning as the success branch: surface the verdict and let
+                    # complete() apply the layered recovery.
                     emit(
                         "llm_moderation_refused",
                         stage=blocked.stage,
                         evidence=blocked.evidence,
                     )
-                    routes[position + 1:moderation_position] = []
-                    moderation_position = position + 1
-                    continue
-                if position == len(routes) - 1 or not is_retryable_provider_error(
-                    error, operation=operation
+                if (
+                    blocked.detected
+                    or position == len(routes) - 1
+                    or not is_retryable_provider_error(error, operation=operation)
                 ):
                     if self._credentials is None:
                         raise
@@ -298,30 +494,8 @@ class RoutedLLMClient(LLMClient):
                 else:
                     emit("llm_model_failover", next_profile=routes[position + 1].profile)
             else:
-                verdict = verdict_for_text(result)
-                if verdict.detected:
-                    emit(
-                        "llm_moderation_refused",
-                        stage=verdict.stage,
-                        evidence=verdict.evidence,
-                    )
-                    if (
-                        moderation_position is not None
-                        and position < moderation_position
-                    ):
-                        # Jump straight to the moderation route; the ordinary failover
-                        # chain shares the same upstream and would refuse identically.
-                        routes[position + 1:moderation_position] = []
-                        moderation_position = position + 1
-                        emit(
-                            "llm_moderation_failover",
-                            next_profile=routes[position + 1].profile,
-                        )
-                        continue
-                    # No moderation route to try: hand the refusal back as the answer so
-                    # the caller can decide, rather than losing it in the loop.
-                    emit("llm_request_completed")
-                    return result
+                # A refusal is returned as-is; complete() decides whether to chunk it or
+                # move to the moderation model, because only it can see the whole call.
                 emit("llm_request_completed")
                 return result
             # Raise outside the handler: do not retain even a suppressed SDK context.

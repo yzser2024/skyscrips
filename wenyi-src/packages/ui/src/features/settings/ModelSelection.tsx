@@ -138,7 +138,7 @@ export function ModelSelection({
         })}
         <SettingsRow
           label={t("settings.moderationFallback")}
-          hint={t("settings.moderationFallbackHint")}
+          description={t("settings.moderationFallbackHint")}
           htmlFor="route-moderation-fallback"
           control={
             <Select
