@@ -143,7 +143,7 @@ jobs:
           REVIEW_CHUNK=$(ls apps/desktop/frontend/dist/assets/ReviewPage-*.js 2>/dev/null | head -1)
           echo "review chunk: $REVIEW_CHUNK"
           missing=0
-          for marker in "applyEditSave" "applyEditReset" "review.applySuggestionHint" "review.applySucceeded"; do
+          for marker in "applyEditSave" "applyRestoreGenerated" "review.applySuggestionHint" "review.applySucceeded"; do
             if grep -q "$marker" "$REVIEW_CHUNK" 2>/dev/null; then
               echo "  OK   $marker"
             else
