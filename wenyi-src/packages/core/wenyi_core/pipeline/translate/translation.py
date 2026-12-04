@@ -22,7 +22,7 @@ from wenyi_core.glossary import GlossaryStore
 from wenyi_core.models import Chapter, GlossaryTerm, Segment
 from wenyi_core.models.contexts import annotation_contexts_for_segments
 from wenyi_core.storage import STATUS_DONE, Storage
-from wenyi_core.text.tokens import render_recent_translations
+from wenyi_core.text.tokens import count_tokens, render_recent_translations
 
 from ..annotate.docx_styles import DocxStyleService
 from .babeldoc_context import BabeldocContext
@@ -56,6 +56,8 @@ class _ChapterRun:
     done: int
     total: int
     extracted: set[str] = field(default_factory=set)
+    # Source tokens seen since the last batch glossary extraction.
+    glossary_pending_tokens: int = 0
     noted: set[str] = field(default_factory=set)
     terms: list[GlossaryTerm] = field(default_factory=list)
     terms_changed: bool = False
@@ -320,6 +322,20 @@ class TranslationService:
             return references
         return [[item for item in items if "marker" in item] for items in references]
 
+    def _glossary_due(self, run: "_ChapterRun", batch: list[Segment]) -> bool:
+        """True when enough new source tokens have accumulated to extract terms again.
+
+        Extraction is the expensive part of a batch, so it is throttled: with a positive
+        threshold most batches skip it and the chapter-end pass still covers what was
+        deferred.
+        """
+        every = self._runtime.config.pipeline.glossary_extract_every_tokens
+        run.glossary_pending_tokens += count_tokens("\n".join(s.source for s in batch))
+        if every <= 0 or run.glossary_pending_tokens >= every:
+            run.glossary_pending_tokens = 0
+            return True
+        return False
+
     def _resume_batch(self, run: _ChapterRun, start: int, batch: list[Segment]) -> None:
         """Reuse saved targets, catching up on alignment and terms an interruption skipped."""
         store, ci = run.store, run.chapter.index
@@ -381,21 +397,31 @@ class TranslationService:
         run.done += len(batch)
         run.report()
         # Targets are saved before extraction, so terms can never be ahead of the text.
-        self.extract_batch_glossary(
-            run.glossary,
-            store,
-            ci,
-            start,
-            batch,
-            run.history,
-            run.source_corpus,
-            admission=run.notes,
-        )
+        if self._glossary_due(run, batch):
+            self.extract_batch_glossary(
+                run.glossary,
+                store,
+                ci,
+                start,
+                batch,
+                run.history,
+                run.source_corpus,
+                admission=run.notes,
+            )
+            run.extracted.add(store.batch_glossary_key(start, len(batch)))
+            run.terms_changed = True
+        else:
+            store.log_event(
+                "batch_glossary_deferred",
+                chapter=ci,
+                start_index=start,
+                count=len(batch),
+                pending_tokens=run.glossary_pending_tokens,
+                threshold=self._runtime.config.pipeline.glossary_extract_every_tokens,
+            )
         if run.notes is not None:
             run.noted.update(run.notes.maintain(ci, start, batch))
         self.update_translation_history(run.history, ci, start, batch)
-        run.extracted.add(store.batch_glossary_key(start, len(batch)))
-        run.terms_changed = True
 
     def _plan_batch(self, run: _ChapterRun, start: int, batch: list[Segment]) -> BatchPlan:
         """Freeze everything one batch may see: terms, context, summaries and references."""

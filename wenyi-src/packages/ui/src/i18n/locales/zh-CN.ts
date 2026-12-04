@@ -708,6 +708,18 @@ const zhCN = {
   "error.sourceTooLarge": "文件超过 512 MiB 的上传上限。",
   "error.validationFailed": "部分取值未被接受，请检查输入后重试。",
   "error.requestTimeout": "服务器未在规定时间内响应，请重试。",
+  "review.applyEditCancel": "取消编辑",
+  "review.applyEditLabel": "修改后的译文",
+  "review.applyEditSave": "保存并采用",
+  "review.applyGenerate": "生成修正译文",
+  "review.applyGenerating": "生成中…",
+  "review.applyIdentical": "该译文与原译文相同，未产生改动。",
+  "review.applyRestoreGenerated": "恢复生成的译文",
+  "review.applyRestoreOriginal": "恢复最初译文",
+  "review.applyReviewHint": "下面是按审校意见重写的整段译文，确认或修改后再保存：",
+  "review.applySucceeded": "译文已更新",
+  "review.applySuggestionHint": "把建议译文写入该段落，保留修订历史。",
+  "review.terminologyDecision": "这个词有冲突译法，选择后全书统一：",
 } satisfies Messages;
 
 export default zhCN;

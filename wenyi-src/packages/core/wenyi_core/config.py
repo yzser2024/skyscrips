@@ -164,6 +164,10 @@ class PipelineConfig(BaseModel):
     rolling_context_tokens: int = Field(default=512, ge=0)
     # Note generation requires an opted-in workflow runner.
     glossary_note_workers: int = Field(default=0, ge=0, le=16)
+    # Only run batch glossary extraction once this many source tokens have
+    # accumulated. 0 keeps the old behaviour of extracting after every batch;
+    # a positive value trades a few terms per batch for far fewer model calls.
+    glossary_extract_every_tokens: int = Field(default=0, ge=0)
 
     @property
     def use_glossary_notes(self) -> bool:

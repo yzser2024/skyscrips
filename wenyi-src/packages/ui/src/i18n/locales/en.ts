@@ -730,6 +730,18 @@ const en = {
   "error.sourceTooLarge": "That file is larger than the 512 MiB upload limit.",
   "error.validationFailed": "Some values were rejected. Check the input and try again.",
   "error.requestTimeout": "The server did not answer in time. Try again.",
+  "review.applyEditCancel": "Cancel editing",
+  "review.applyEditLabel": "Edited translation",
+  "review.applyEditSave": "Save and apply",
+  "review.applyGenerate": "Generate revision",
+  "review.applyGenerating": "Generating…",
+  "review.applyIdentical": "Identical to the original translation — nothing changed.",
+  "review.applyRestoreGenerated": "Restore generated revision",
+  "review.applyRestoreOriginal": "Restore original translation",
+  "review.applyReviewHint": "Full paragraph rewritten from the review issues. Edit before saving if needed:",
+  "review.applySucceeded": "Translation updated",
+  "review.applySuggestionHint": "Write the suggested translation into this paragraph, keeping revision history.",
+  "review.terminologyDecision": "This term has conflicting translations. Pick one to unify the book:",
 } as const;
 
 export default en;
