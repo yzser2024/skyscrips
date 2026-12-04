@@ -727,6 +727,13 @@ const zhCN = {
   "settings.moderationFallbackHint": "上游以内容审核拒绝时，改用该模型重试同一环节。",
   "settings.moderationFallbackNone": "不启用",
   "settings.throttleHoldSeconds": "降速保持时间（秒，300 = 5 分钟）",
+  "review.applyEdit": "编辑后采用",
+  "review.applyEditReset": "恢复建议原文",
+  "review.applySuggestion": "一键采用此修正",
+  "review.diffLegend": "红色为删除，绿色为新增：",
+  "review.manual": "人工修改",
+  "export.currentChoice": "已选：{format} · {edition}",
+  "export.editionFromSettings": "跟随项目设置",
 } satisfies Messages;
 
 export default zhCN;

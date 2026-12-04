@@ -95,58 +95,75 @@ function ProjectExport({ pid }: { pid: string }) {
             <div>
               <Label>{tr("export.outputFormat")}</Label>
               <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 mt-2">
-                <button
-                  onClick={() => setFormat("")}
-                  aria-pressed={!fmt}
-                  className={cn(
-                    "rounded-lg border p-3 text-left text-sm transition-[background-color,border-color,box-shadow] duration-motion-fast ease-standard focus-visible:outline-none",
-                    !fmt
-                      ? "border-primary/50 bg-accent"
-                      : "border-border hover:border-muted-foreground/40 hover:bg-hover",
-                  )}
-                >
-                  {tr("export.automatic")}
-                </button>
-                {formats.map((f) => (
-                  <button
-                    key={f}
-                    onClick={() => setFormat(f)}
-                    aria-pressed={fmt === f}
-                    className={cn(
-                      "rounded-lg border p-3 text-left text-sm transition-[background-color,border-color,box-shadow] duration-motion-fast ease-standard focus-visible:outline-none",
-                      fmt === f
-                        ? "border-primary/50 bg-accent"
-                        : "border-border hover:border-muted-foreground/40 hover:bg-hover",
-                    )}
-                  >
-                    {f.toUpperCase()}
-                  </button>
-                ))}
+                {[{ key: "", label: tr("export.automatic") }]
+                  .concat(formats.map((f) => ({ key: f, label: f.toUpperCase() })))
+                  .map((option) => {
+                    const selected = fmt === option.key;
+                    return (
+                      <button
+                        key={option.key || "auto"}
+                        onClick={() => setFormat(option.key as ExportFormat | "")}
+                        aria-pressed={selected}
+                        className={cn(
+                          "relative rounded-lg border-2 px-3 py-2.5 text-left text-sm transition-[background-color,border-color,box-shadow] duration-motion-fast ease-standard focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                          // A solid, high-contrast selected state: the earlier 50%-alpha
+                          // border and faint accent were indistinguishable on this WebView.
+                          selected
+                            ? "border-primary bg-primary/10 font-semibold shadow-[inset_0_0_0_1px_oklch(var(--primary))]"
+                            : "border-border hover:border-muted-foreground/50 hover:bg-hover",
+                        )}
+                      >
+                        <span className="flex items-center justify-between gap-2">
+                          {option.label}
+                          {selected && (
+                            <span aria-hidden="true" className="text-primary">
+                              ✓
+                            </span>
+                          )}
+                        </span>
+                      </button>
+                    );
+                  })}
               </div>
             </div>
-            <fieldset className="flex flex-wrap gap-5 items-center">
-              <legend className="text-sm font-medium mb-2">
-                {tr("export.edition")}
-              </legend>
-              <label className="text-sm leading-5 flex items-center gap-2">
-                <input
-                  type="radio"
-                  name="edition"
-                  checked={bilingual === false}
-                  onChange={() => setEditionOverride(false)}
-                />
-                {tr("export.monolingual")}
-              </label>
-              <label className="text-sm leading-5 flex items-center gap-2">
-                <input
-                  type="radio"
-                  name="edition"
-                  checked={bilingual === true}
-                  onChange={() => setEditionOverride(true)}
-                />
-                {tr("export.bilingual")}
-              </label>
-            </fieldset>
+            <div>
+              <Label id="export-edition-label">{tr("export.edition")}</Label>
+              <div
+                role="radiogroup"
+                aria-labelledby="export-edition-label"
+                className="grid grid-cols-2 gap-2 mt-2 sm:max-w-md"
+              >
+                {[
+                  { value: false, label: tr("export.monolingual") },
+                  { value: true, label: tr("export.bilingual") },
+                ].map((option) => {
+                  const selected = bilingual === option.value;
+                  return (
+                    <button
+                      key={String(option.value)}
+                      role="radio"
+                      aria-checked={selected}
+                      onClick={() => setEditionOverride(option.value)}
+                      className={cn(
+                        "rounded-lg border-2 px-3 py-2.5 text-left text-sm transition-[background-color,border-color,box-shadow] duration-motion-fast ease-standard focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                        selected
+                          ? "border-primary bg-primary/10 font-semibold shadow-[inset_0_0_0_1px_oklch(var(--primary))]"
+                          : "border-border hover:border-muted-foreground/50 hover:bg-hover",
+                      )}
+                    >
+                      <span className="flex items-center justify-between gap-2">
+                        {option.label}
+                        {selected && (
+                          <span aria-hidden="true" className="text-primary">
+                            ✓
+                          </span>
+                        )}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
             {bilingual && pdf && (
               <p className="text-sm text-muted-foreground">{tr("export.pdfBilingualLayout")}</p>
             )}
@@ -158,6 +175,17 @@ function ProjectExport({ pid }: { pid: string }) {
                 </Link>
               </p>
             )}
+            <p className="text-sm text-muted-foreground" data-slot="export-summary">
+              {tr("export.currentChoice", {
+                format: fmt ? fmt.toUpperCase() : tr("export.automatic"),
+                edition:
+                  bilingual === undefined
+                    ? tr("export.editionFromSettings")
+                    : bilingual
+                      ? tr("export.bilingual")
+                      : tr("export.monolingual"),
+              })}
+            </p>
             <Button
               onClick={() => create.mutate()}
               disabled={

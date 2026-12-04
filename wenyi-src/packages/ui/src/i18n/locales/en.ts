@@ -749,6 +749,13 @@ const en = {
   "settings.moderationFallbackHint": "Used to retry the same step when the upstream refuses for content reasons.",
   "settings.moderationFallbackNone": "Disabled",
   "settings.throttleHoldSeconds": "Time at reduced speed (seconds, 300 = 5 min)",
+  "review.applyEdit": "Edit then apply",
+  "review.applyEditReset": "Restore suggestion",
+  "review.applySuggestion": "Apply this fix",
+  "review.diffLegend": "Red is removed, green is added:",
+  "review.manual": "Edited manually",
+  "export.currentChoice": "Selected: {format} · {edition}",
+  "export.editionFromSettings": "from project settings",
 } as const;
 
 export default en;
