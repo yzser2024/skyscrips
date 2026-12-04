@@ -348,3 +348,16 @@ export const api = {
       { method: "POST" },
     ),
 };
+
+export const ACTIVE_STATUSES = [
+  "parsing",
+  "queued",
+  "preparing",
+  "translating",
+  "reviewing",
+  "autofixing",
+  "annotating",
+];
+
+export const isProjectBusy = (status?: string) =>
+  ACTIVE_STATUSES.includes(status || "");
