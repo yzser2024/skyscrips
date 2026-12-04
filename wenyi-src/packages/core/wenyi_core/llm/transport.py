@@ -43,6 +43,9 @@ class RequestContext:
     sleep: Callable[[float], None] | None = None
     redact_diagnostic: Callable[[str], str] | None = None
     should_cancel: Callable[[], bool] | None = None
+    # Reports each failed attempt's HTTP status so the caller can reduce concurrency while the
+    # upstream is saturated, instead of discovering it after the retry budget is spent.
+    throttle_hint: Callable[[int | None], None] | None = None
 
 
 class ProviderAdapter(ABC):
@@ -112,6 +115,7 @@ class ProviderAdapter(ABC):
             max_attempts=self.cfg.max_retries + 1,
             emit=context.emit,
             redact=context.redact_diagnostic,
+            throttle_hint=context.throttle_hint,
         )
 
         return provider_retry(

@@ -321,6 +321,10 @@ class RetryReporter:
     max_attempts: int
     emit: Callable[..., None]
     redact: Callable[[str], str] | None = None
+    # Called with the HTTP status of each failed attempt. The caller's concurrency controller
+    # uses it to shrink its window the moment the upstream asks for less, rather than waiting
+    # until the retries are exhausted and the request has already failed.
+    throttle_hint: Callable[[int | None], None] | None = None
 
     def _error_fields(self, error: Any) -> dict[str, Any]:
         """Build safe error fields excluding request bodies, response bodies and credentials."""
@@ -357,6 +361,8 @@ class RetryReporter:
             ),
             **fields,
         }
+        if self.throttle_hint is not None:
+            self.throttle_hint(fields.get("status_code"))
         self.emit("llm_retry_wait", **payload)
         _LOGGER.warning(
             "LLM request retrying: provider=%s stage=%s profile=%s attempt=%s/%s "

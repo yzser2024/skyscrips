@@ -71,6 +71,7 @@ export const routeEntries: RouteEntry[] = [
   { path: "/projects/:pid/style", element: <StylePage /> },
   { path: "/projects/:pid/contents", element: <ContentsPage /> },
   { path: "/projects/:pid/review", element: <ReviewPage /> },
+  { path: "/projects/:pid/annotations", element: <AnnotationPage /> },
   { path: "/projects/:pid/proofreading", element: <ProofreadingPage /> },
   { path: "/projects/:pid/proofreading/:ci", element: <ProofreadingPage /> },
   { path: "/projects/:pid/settings", element: <SettingsPage /> },
