@@ -6,7 +6,7 @@ import json
 import logging
 from collections.abc import Iterable, Mapping
 from contextlib import contextmanager
-from dataclasses import asdict
+from dataclasses import asdict, replace
 from threading import Lock
 from typing import Any
 from uuid import uuid4
@@ -49,9 +49,19 @@ class RoutedLLMClient(LLMClient):
     """Freeze one routing plan per invocation; adapters never own cumulative usage."""
 
     def __init__(
-        self, config: LLMConfig, *, credentials: Mapping[str, str | None] | None = None
+        self,
+        config: LLMConfig,
+        *,
+        credentials: Mapping[str, str | None] | None = None,
+        adapters: Mapping[str, ProviderAdapter] | None = None,
+        custom_steps_like: str | None = None,
     ) -> None:
+        """Route registered operations; unregistered ones are errors unless
+        ``custom_steps_like`` names the operation whose model serves a caller's own steps.
+        ``adapters`` supplies connections that configuration alone cannot construct.
+        """
         super().__init__()
+        self._custom_steps_like = custom_steps_like
         self.config = LLMConfig.model_validate(config.model_dump())
         self._credentials = dict(credentials) if credentials is not None else None
         self._redact = None
@@ -61,21 +71,19 @@ class RoutedLLMClient(LLMClient):
             self._redact = CredentialRedactor(self._credentials.values())
         self.routes = resolve_routes(self.config)
         self.limits = RequestLimits(self.config)
-        # Shared width across every concurrent caller of this client: the relay throttles by
-        # total in-flight requests, not by operation. Widths come from the project settings.
-        pipeline_config = getattr(config, "pipeline", None)
+        # Shared width across every concurrent caller of this client: the relay throttles
+        # by total in-flight requests, not by operation.
+        pipeline_config = getattr(self.config, "pipeline", None)
         self.throttle = AdaptiveConcurrency(
             normal=getattr(pipeline_config, "concurrency_limit", 3),
             throttled=getattr(pipeline_config, "concurrency_throttled", 2),
             hold_seconds=float(getattr(pipeline_config, "throttle_hold_seconds", 300)),
         )
-        self._adapters: dict[str, ProviderAdapter] = {}
-        self._adapter_lock = Lock()
-        # Per-operation downgrade state. One client serves the whole run and the pipeline
-        # calls it from worker threads, so this is guarded rather than a bare dict.
         self._moderation_lock = Lock()
         self._moderation_sticky: set[str] = set()
         self._moderation_since_probe: dict[str, int] = {}
+        self._adapters: dict[str, ProviderAdapter] = dict(adapters or {})
+        self._adapter_lock = Lock()
 
     def _log_event_sink_error(self, event: str) -> None:
         if self._redact is None:
@@ -107,24 +115,19 @@ class RoutedLLMClient(LLMClient):
                 fallback = model_route(self.config, operation, profile, origin="fallback")
                 connections.add(fallback.provider)
                 self._validate_token_reservation(fallback)
-            # The moderation route is only used after a refusal, which is the worst moment
-            # to discover that its credentials were never configured. The setting lives on
-            # the route configuration, not on the resolved route.
-            configured = self.config.routes[operation].moderation_fallback
-            if configured is not None:
-                moderation = model_route(
-                    self.config,
-                    operation,
-                    configured,
-                    origin="moderation fallback",
-                )
-                connections.add(moderation.provider)
-                self._validate_token_reservation(moderation)
         for connection in sorted(connections):
             self.adapter(connection).validate_credentials()
 
     def cancel(self) -> None:
         self.limits.cancel()
+
+    def model_names(self) -> dict[str, str]:
+        """Return the ``connection/model`` behind each identity in the usage summary."""
+        operation = next(iter(self.routes))
+        return {
+            model_route(self.config, operation, name, origin="name").model_identity: name
+            for name in self.config.models
+        }
 
     def probe_profiles(
         self, profiles: Iterable[str] | None = None, *, timeout: float | None = None
@@ -168,14 +171,6 @@ class RoutedLLMClient(LLMClient):
             "adapter_protocols": protocols,
         }
 
-    # One piece of a refused request. Probing put a whole chapter over the gateway limit
-    # while 1200-character sentence-aligned pieces passed almost everywhere, so this size
-    # trades a few extra calls for a high recovery rate.
-    MODERATION_CHUNK_CHARS = 1200
-    # Successful calls on the moderation route before retrying the primary once, so a
-    # temporary gateway hiccup does not pin the whole run to the replacement model.
-    MODERATION_PROBE_INTERVAL = 8
-
     def complete(
         self,
         messages: Messages,
@@ -184,6 +179,51 @@ class RoutedLLMClient(LLMClient):
         json_mode: bool = False,
         max_tokens: int | None = None,
     ) -> str:
+        if self._custom_steps_like is not None and operation not in self.routes:
+            # A caller's own label: same model, its own line in the usage report.
+            route = (
+                self.routes[self._custom_steps_like]
+                if max_tokens is None
+                else operation_route(self.config, self._custom_steps_like, output_hint=max_tokens)
+            )
+            primary = replace(route, operation=operation, origin="custom step", fallbacks=())
+            # A custom label has no route configuration of its own, so borrow the source
+            # operation's moderation setting; otherwise a refusal here would surface as a
+            # private exception instead of being recovered.
+            try:
+                result = self._complete(
+                    messages, primary, json_mode=json_mode, max_tokens=max_tokens
+                )
+            except _ModerationRefused:
+                recovered = self._chunked(
+                    messages, primary, json_mode=json_mode, max_tokens=max_tokens
+                )
+                if recovered is not None:
+                    return recovered
+                borrowed = self._custom_steps_like or "translation.body"
+                try:
+                    answer = self._on_moderation(
+                        messages, borrowed, json_mode=json_mode, max_tokens=max_tokens
+                    )
+                except _ModerationRefused as refusal:
+                    raise self._public_refusal(refusal, primary) from None
+                if not verdict_for_text(answer).detected:
+                    return answer
+                raise self._public_refusal(None, primary)
+            if not verdict_for_text(result).detected:
+                return result
+            recovered = self._chunked(
+                messages, primary, json_mode=json_mode, max_tokens=max_tokens
+            )
+            if recovered is not None:
+                return recovered
+            borrowed = self._custom_steps_like or "translation.body"
+            answer = self._on_moderation(
+                messages, borrowed, json_mode=json_mode, max_tokens=max_tokens
+            )
+            if not verdict_for_text(answer).detected:
+                return answer
+            return result
         require_operation(operation)
         primary = self.routes[operation]
         route_config = self.config.routes[operation]
@@ -192,7 +232,6 @@ class RoutedLLMClient(LLMClient):
         # the moderation route instead of spending a request per paragraph to find out.
         if route_config.moderation_fallback and self._is_downgraded(operation):
             if self._claim_probe_slot(operation):
-                # Enough calls have passed; check whether the primary accepts this book now.
                 answer = self._complete(
                     messages, primary, json_mode=json_mode, max_tokens=max_tokens
                 )
@@ -212,8 +251,6 @@ class RoutedLLMClient(LLMClient):
                 messages, primary, json_mode=json_mode, max_tokens=max_tokens
             )
         except _ModerationRefused:
-            # An interface-level refusal surfaces as an exception, so it rejoins the same
-            # recovery path instead of escaping to the caller.
             recovered = self._chunked(
                 messages, primary, json_mode=json_mode, max_tokens=max_tokens
             )
@@ -225,8 +262,6 @@ class RoutedLLMClient(LLMClient):
                     messages, operation, json_mode=json_mode, max_tokens=max_tokens
                 )
             except _ModerationRefused as refusal:
-                # The replacement refused too; report exhaustion, then raise an error the
-                # caller can handle instead of the private sentinel.
                 self._emit_event("llm_moderation_exhausted", operation=operation)
                 raise self._public_refusal(refusal, primary) from None
             if not verdict_for_text(answer).detected:
@@ -238,8 +273,7 @@ class RoutedLLMClient(LLMClient):
         if not verdict_for_text(result).detected:
             return result
 
-        # Layer 1: resend in sentence-aligned pieces on the same model. Most pieces pass,
-        # which recovers the paragraph without changing model at all.
+        # Layer 1: resend in sentence-aligned pieces on the same model.
         recovered = self._chunked(
             messages, primary, json_mode=json_mode, max_tokens=max_tokens
         )
@@ -255,35 +289,16 @@ class RoutedLLMClient(LLMClient):
             self._downgrade(operation, route_config)
             return answer
 
-        # Layer 3: nothing worked; return the refusal so the caller sees it.
+        # Layer 3: nothing worked; hand the refusal back rather than losing the content.
         self._emit_event("llm_moderation_exhausted", operation=operation)
         return result
-
-    def _public_refusal(
-        self, refusal: "_ModerationRefused | None", route: ResolvedRoute
-    ) -> Exception:
-        """Convert the internal sentinel into the error a caller already handles."""
-        from .retrying import ProviderRequestError
-
-        return ProviderRequestError(
-            provider=route.provider_kind,
-            operation=route.operation,
-            error_type="moderation_refused",
-            status_code=refusal.status if refusal is not None else None,
-            reason="the provider refused this request for content reasons",
-            resumable=False,
-        )
 
     def _is_downgraded(self, operation: str) -> bool:
         with self._moderation_lock:
             return operation in self._moderation_sticky
 
     def _claim_probe_slot(self, operation: str) -> bool:
-        """True when this call should probe the primary instead of using the replacement.
-
-        Counts successful replacement calls per operation so a downgrade in one stage does
-        not spend another stage's probe budget.
-        """
+        """True when this call should probe the primary instead of the replacement."""
         with self._moderation_lock:
             count = self._moderation_since_probe.get(operation, 0) + 1
             if count < self.MODERATION_PROBE_INTERVAL:
@@ -298,13 +313,27 @@ class RoutedLLMClient(LLMClient):
             self._moderation_since_probe.pop(operation, None)
 
     def _downgrade(self, operation: str, route_config) -> None:
-        if route_config.moderation_fallback:
-            with self._moderation_lock:
-                already = operation in self._moderation_sticky
-                self._moderation_sticky.add(operation)
-                self._moderation_since_probe[operation] = 0
-            if not already:
-                self._emit_event("llm_moderation_downgraded", operation=operation)
+        if not route_config.moderation_fallback:
+            return
+        with self._moderation_lock:
+            already = operation in self._moderation_sticky
+            self._moderation_sticky.add(operation)
+            self._moderation_since_probe[operation] = 0
+        if not already:
+            self._emit_event("llm_moderation_downgraded", operation=operation)
+
+    def _public_refusal(self, refusal, route: ResolvedRoute) -> Exception:
+        """Convert the internal sentinel into the error a caller already handles."""
+        from .retrying import ProviderRequestError
+
+        return ProviderRequestError(
+            provider=route.provider_kind,
+            operation=route.operation,
+            error_type="moderation_refused",
+            status_code=getattr(refusal, "status", None),
+            reason="the provider refused this request for content reasons",
+            resumable=False,
+        )
 
     def _on_moderation(
         self,
@@ -354,13 +383,7 @@ class RoutedLLMClient(LLMClient):
         json_mode: bool,
         max_tokens: int | None,
     ) -> str | None:
-        """Retry a refused call as sentence-aligned pieces, or None when not applicable.
-
-        Only a single user turn is split: a request carrying tool results or several turns
-        cannot be cut without destroying its meaning.
-        """
-        # Per-piece JSON documents cannot be concatenated back into one, so a structured
-        # response skips chunking and goes straight to the replacement model.
+        """Retry a refused call as sentence-aligned pieces, or None when not applicable."""
         if json_mode:
             return None
         positions = [
@@ -410,7 +433,6 @@ class RoutedLLMClient(LLMClient):
                 stage=stage,
                 evidence=evidence,
             )
-            # Layer 2 for this piece only; the remaining pieces keep using this route.
             rescued = self._rescue_piece(
                 single,
                 route.operation,
@@ -426,8 +448,6 @@ class RoutedLLMClient(LLMClient):
             answers.append(rescued)
 
         if failed:
-            # A piece with no answer cannot be papered over: report how much was recovered
-            # and let the caller fall through to the whole-request retry.
             self._emit_event(
                 "llm_moderation_chunk_partial",
                 operation=route.operation,
@@ -478,6 +498,9 @@ class RoutedLLMClient(LLMClient):
             "llm_moderation_piece_rescued", operation=operation, piece=index
         )
         return answer
+
+    MODERATION_CHUNK_CHARS = 1200
+    MODERATION_PROBE_INTERVAL = 8
 
     def _complete(
         self,
@@ -558,13 +581,9 @@ class RoutedLLMClient(LLMClient):
                 payload = len(json.dumps(messages, ensure_ascii=False).encode("utf-8"))
                 divisor = self.config.budget.token_estimate_divisor
                 estimate = int(payload / divisor) + 256 + (route.max_output_tokens or 0)
-                # Gate on the shared width before reserving: a permit held while waiting
-                # would deadlock the other callers behind an idle request.
                 held = self.throttle.acquire(self.limits.cancelled)
                 try:
                     if not held:
-                        # Cancelled while queued: nothing was taken, so run nothing and let
-                        # the limiter surface the cancellation on its own check.
                         self.limits.check()
                         raise RequestStopped("Model request cancelled while waiting for a slot")
                     with self.limits.attempt(route.provider, estimate, emit) as reservation:
@@ -580,8 +599,6 @@ class RoutedLLMClient(LLMClient):
                         finally:
                             active_reservation = None
                 finally:
-                    # Release only what was taken, so a cancelled waiter cannot push the
-                    # active count below zero.
                     if held:
                         self.throttle.release()
 
@@ -611,7 +628,7 @@ class RoutedLLMClient(LLMClient):
                     **describe_provider_failure(error).log_fields(),
                 )
                 # 503/429 is capacity, not content: shrink the window instead of changing
-                # model, and do not let it count as a moderation refusal.
+                # model, and never treat it as a moderation refusal.
                 if status_of(error) in (429, 503):
                     changed = self.throttle.report_throttled()
                     emit(
@@ -622,18 +639,13 @@ class RoutedLLMClient(LLMClient):
                     )
                 blocked = verdict_for_error(error)
                 if blocked.detected:
-                    # Same reasoning as the success branch: surface the verdict and let
-                    # complete() apply the layered recovery.
                     emit(
                         "llm_moderation_refused",
                         stage=blocked.stage,
                         evidence=blocked.evidence,
                     )
-                if blocked.detected:
-                    # A refusal is not a transport failure: hand it to complete(), which
-                    # owns chunking and the replacement model.
                     raise _ModerationRefused(
-                        verdict_status(error), blocked.stage
+                        status_of(error), blocked.stage
                     ) from None
                 if position == len(routes) - 1 or not is_retryable_provider_error(
                     error, operation=operation
@@ -646,8 +658,6 @@ class RoutedLLMClient(LLMClient):
                 else:
                     emit("llm_model_failover", next_profile=routes[position + 1].profile)
             else:
-                # A refusal is returned as-is; complete() decides whether to chunk it or
-                # move to the moderation model, because only it can see the whole call.
                 emit("llm_request_completed")
                 return result
             # Raise outside the handler: do not retain even a suppressed SDK context.

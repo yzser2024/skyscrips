@@ -223,8 +223,8 @@ def test_all_model_call_sites_use_operations():
 
     root = Path(__file__).parents[1] / "wenyi_core"
     literal_operations = set()
-    for directory in ("agents", "pipeline", "glossary"):
-        for path in (root / directory).glob("*.py"):
+    for directory in ("steps", "pipeline", "glossary"):
+        for path in (root / directory).rglob("*.py"):
             for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):
                 if not isinstance(node, ast.Call) or not isinstance(node.func, ast.Attribute):
                     continue
@@ -485,7 +485,7 @@ def test_token_preflight_checks_fallback_caps():
 def test_http402_emits_one_safe_failure_without_retry_or_fallback(monkeypatch, caplog):
     import json
 
-    import httpx
+    import httpx2
     from openai import APIStatusError
     from wenyi_core.llm.retrying import is_retryable_provider_error
 
@@ -499,7 +499,7 @@ def test_http402_emits_one_safe_failure_without_retry_or_fallback(monkeypatch, c
     client.set_event_sink(lambda event, **data: events.append({"event": event, **data}))
     error = APIStatusError(
         "PRIVATE_PLACEHOLDER",
-        response=httpx.Response(402, request=httpx.Request("POST", "https://example.invalid")),
+        response=httpx2.Response(402, request=httpx2.Request("POST", "https://example.invalid")),
         body={"prompt": "PRIVATE_PLACEHOLDER", "api_key": "PRIVATE_PLACEHOLDER"},
     )
 

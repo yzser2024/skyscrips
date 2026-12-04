@@ -82,13 +82,17 @@ class ProviderSpec:
         _check_options(model.options)
         return self.options_type().model_validate(model.options if options is None else options)
 
-    def preset(self) -> dict[str, Any]:
+    def preset_model(self):
+        """Return the adapter's recommended model, or None when it does not name one."""
         factory = getattr(self._module(), "preset_model", None)
-        if factory is None:
+        return factory() if factory else None
+
+    def preset(self) -> dict[str, Any]:
+        model = self.preset_model()
+        if model is None:
             raise ValueError(
                 f"Provider {self.kind!r} has no preset; configure explicit model profiles"
             )
-        model = factory()
         reference = f"{self.kind}/{model.model}"
         return {
             "providers": {self.kind: {"kind": self.kind}},
@@ -135,7 +139,13 @@ PROVIDERS = register_providers(
 )
 
 
+# Only a Python program can supply the function this needs, so settings never offer it.
+FUNCTION_PROVIDER = ProviderSpec("function", "function", "FunctionProvider", "FunctionOptions")
+
+
 def provider_spec(kind: str) -> ProviderSpec:
+    if kind == FUNCTION_PROVIDER.kind:
+        return FUNCTION_PROVIDER
     try:
         return PROVIDERS[kind]
     except KeyError:

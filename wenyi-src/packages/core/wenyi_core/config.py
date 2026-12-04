@@ -2,8 +2,9 @@
 
 from __future__ import annotations
 
+from collections.abc import Callable, Mapping
 from pathlib import Path
-from typing import Any, Literal
+from typing import Any, Literal, Protocol
 
 import yaml
 from pydantic import BaseModel, ConfigDict, Field, PrivateAttr, field_validator, model_validator
@@ -11,8 +12,33 @@ from pydantic import BaseModel, ConfigDict, Field, PrivateAttr, field_validator,
 from .i18n.genres import DEFAULT_GENRE, Genre, require_genre
 from .i18n.languages import require_language
 from .i18n.policy.models import Phase, PolicyContext, PolicyPlan, content_hash
+from .i18n.policy.overrides import PromptOverride, apply_overrides
 from .i18n.policy.resolver import resolve_policy
 from .llm.configuration import LLMConfig
+
+# Prompts about a translation whose requests quote source text, where a caller decides how the
+# pronunciation printed above words appears. Summaries and terms are learned from the marked
+# hints instead: a glossary entry takes its reading from them.
+READING_TEMPLATES = (
+    "translator_system",
+    "precision_generation_system",
+    "polisher_system",
+    "polisher_continue_user",
+    "reviewer_system",
+    "review_agent_system",
+    "review_arbiter_system",
+    "review_fixer_system",
+)
+
+
+class ReadingsPolicy(Protocol):
+    """How readings are shown to the model, and what it is told about them."""
+
+    @property
+    def show(self) -> Callable[[str], str]: ...
+
+    @property
+    def instructions(self) -> str: ...
 
 
 def parse_config_yaml(text: str) -> Any:
@@ -138,12 +164,6 @@ class PipelineConfig(BaseModel):
     rolling_context_tokens: int = Field(default=512, ge=0)
     # Note generation requires an opted-in workflow runner.
     glossary_note_workers: int = Field(default=0, ge=0, le=16)
-    # Minimum newly translated source tokens before another batch glossary extraction runs.
-    # 0 keeps the historical behaviour (extract after every batch). A shared account pool
-    # bills one request per extraction, so raising this trades term latency for far fewer
-    # calls: 1800-token batches against a 0 threshold issue one extraction per batch, which
-    # dominates wall time on long books. Chapter-end extraction still runs regardless.
-    glossary_extract_every_tokens: int = Field(default=0, ge=0)
 
     @property
     def use_glossary_notes(self) -> bool:
@@ -152,7 +172,7 @@ class PipelineConfig(BaseModel):
     # Prescan for a synopsis and chapter digests; disable to save prescan cost.
     book_understanding: bool = True
     prescan_concurrency: int = (
-        4  # Concurrent chapter-digest workers; capped by concurrency_limit
+        4  # Concurrent chapter-digest workers; chapters are independent, 1 runs serially
     )
     # Prescan content budgets in cl100k_base tokens, excluding prompt/context overhead.
     synopsis_source_tokens: int = Field(default=8000, gt=0)
@@ -167,13 +187,10 @@ class PipelineConfig(BaseModel):
         4  # Concurrent review blocks; capped by concurrency_limit
     )
     # Global ceiling on simultaneous model requests. Every provider call passes this gate,
-    # so it bounds prescan_concurrency and review_concurrency from above rather than adding
-    # to them: raising a per-stage worker count above this value only creates waiters.
+    # so it bounds the per-stage worker counts from above rather than adding to them.
     concurrency_limit: int = Field(default=3, ge=1, le=16)
-    # Width used after the upstream answers 503/429, held for throttle_hold_seconds and then
-    # restored. Must not exceed concurrency_limit, otherwise the reduction does nothing.
+    # Width used after the upstream answers 503/429, restored after throttle_hold_seconds.
     concurrency_throttled: int = Field(default=2, ge=1, le=16)
-    # How long to stay at the reduced width before trying the ceiling again.
     throttle_hold_seconds: int = Field(default=300, ge=10, le=3600)
 
     @model_validator(mode="after")
@@ -222,8 +239,7 @@ class OutputConfig(BaseModel):
         "target_first"  # target_first=translation first (default); source_first=source first
     )
     bilingual_preserve_source_style: bool = False  # EPUB/HTML styling and DOCX source metadata
-    # Deprecated: the About This Translation page is no longer generated. Kept so
-    # existing configuration files still parse.
+    # Deprecated: the About This Translation page is no longer generated.
     about_page: bool = False
 
 
@@ -267,6 +283,8 @@ class Config(BaseModel):
     target_lang: str = "zh"
     _language_plans: dict[str, PolicyPlan] = PrivateAttr(default_factory=dict)
     _prompt_genre: Genre = PrivateAttr(default=DEFAULT_GENRE)
+    _prompt_overrides: dict[str, PromptOverride] = PrivateAttr(default_factory=dict)
+    _show_reading: Callable[[str], str] | None = PrivateAttr(default=None)
     llm: LLMConfig = Field(default_factory=LLMConfig)
     segment: SegmentConfig = Field(default_factory=SegmentConfig)
     pipeline: PipelineConfig = Field(default_factory=PipelineConfig)
@@ -287,6 +305,32 @@ class Config(BaseModel):
         """Select a runtime prompt family before constructing agents; keep Core YAML unchanged."""
         self._prompt_genre = require_genre(genre)
         self._language_plans.clear()
+
+    def customize(
+        self, prompts: Mapping[str, PromptOverride], readings: ReadingsPolicy | None = None
+    ) -> None:
+        """Change prompt wording for this process only; Core YAML has no such settings.
+
+        The wording becomes part of every plan, so caches and saved policies identify it.
+        """
+        overrides = dict(prompts)
+        if readings is not None:
+            notice = PromptOverride((readings.instructions,))
+            for name in READING_TEMPLATES:
+                overrides[name] = overrides.get(name, PromptOverride()).merged(notice)
+        self._prompt_overrides = overrides
+        self._show_reading = None if readings is None else readings.show
+        self._language_plans.clear()
+
+    def replaces_prompt(self, template: str) -> bool:
+        """Return True when a caller's own system prompt stands in for this template."""
+        override = self._prompt_overrides.get(template)
+        return override is not None and override.system is not None
+
+    @property
+    def show_reading(self) -> Callable[[str], str] | None:
+        """Return how readings are shown to the model, or None for the marked hints."""
+        return self._show_reading
 
     def set_experimental_prompt_genre(self, genre: str) -> None:
         """Keep the original experimental API as an alias for existing callers."""
@@ -318,7 +362,7 @@ class Config(BaseModel):
             about_page=self.output.about_page,
             genre=self._prompt_genre,
         )
-        return resolve_policy(context)
+        return apply_overrides(resolve_policy(context), self._prompt_overrides)
 
     def _policy_tasks(self, phase: Phase) -> tuple[str, ...]:
         if phase == "analysis":

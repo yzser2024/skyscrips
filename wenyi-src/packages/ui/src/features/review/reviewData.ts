@@ -4,7 +4,6 @@ import { isTextProgressLabel, type ProgressMessage } from "../../lib/ws";
 
 export const itemStatuses = {
   pending: { key: "review.pending", tone: "secondary" },
-  manual: { key: "review.manual", tone: "success" },
   fixed: { key: "review.fixed", tone: "success" },
   failed: { key: "review.failed", tone: "destructive" },
   unchanged: { key: "review.unchanged", tone: "secondary" },

@@ -333,12 +333,7 @@ class SegmentEdit(RequestModel):
 
 
 class IssueFixRequest(RequestModel):
-    """Rewrite one reviewed paragraph from its review issues.
-
-    ``instructions`` is optional reviewer guidance; empty means "apply the issues
-    as stated". The response carries the whole rewritten paragraph so the caller can
-    show a diff and write it with the ordinary segment edit endpoint.
-    """
+    """Rewrite one reviewed paragraph from its review issues."""
 
     instructions: str = ""
 
@@ -348,8 +343,7 @@ class IssueFixResult(BaseModel):
     after: str
     chapter: int
     index: int
-    # First machine translation of the paragraph, used as the diff baseline so a later
-    # manual save does not turn the comparison into a self-referential one.
+    # First machine translation of the paragraph, used as the diff baseline.
     original: str = ""
 
 
@@ -380,7 +374,7 @@ class ReviewItem(BaseModel):
     type: str = ""
     detail: str = ""
     suggestion: str = ""
-    status: Literal["pending", "manual", "fixed", "failed", "unchanged"]
+    status: Literal["pending", "fixed", "failed", "unchanged"]
     location: ReviewLocation | None = None
     evidence: list[ReviewLocation] = Field(default_factory=list)
     issue: dict[str, Any] = Field(default_factory=dict)
@@ -417,6 +411,8 @@ class Capabilities(BaseModel):
     output_formats: list[str]
     pdf: PDFCapabilities
     providers: list[str]
+    # Recommended model per provider kind; kinds without one are absent.
+    default_models: dict[str, str]
     operations: list[OperationSpec]
 
 

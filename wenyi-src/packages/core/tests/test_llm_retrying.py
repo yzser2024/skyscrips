@@ -10,10 +10,9 @@ from typing import Any
 from unittest.mock import patch
 
 import httpx
+import httpx2
 import pytest
-from openai import APIConnectionError, APITimeoutError
-from wenyi_core.agents.synopsis import Synopsizer
-from wenyi_core.agents.translator import Translator
+from openai import APIConnectionError, APITimeoutError, OpenAI
 from wenyi_core.config import Config, LLMConfig
 from wenyi_core.llm.limits import RequestCancelled
 from wenyi_core.llm.providers.deepseek import DeepSeekClient
@@ -27,6 +26,8 @@ from wenyi_core.llm.retrying import (
 )
 from wenyi_core.llm.router import RoutedLLMClient
 from wenyi_core.pipeline.orchestrator import Orchestrator
+from wenyi_core.steps.agents.synopsis import Synopsizer
+from wenyi_core.steps.agents.translator import Translator
 from wenyi_core.storage.file import FileStorage
 
 from tests.model_fixtures import model_config
@@ -108,15 +109,31 @@ def test_server_retry_override_takes_precedence_over_status():
 
 
 def test_only_transient_transport_errors_are_retryable():
-    request = httpx.Request("POST", "https://example.invalid/v1")
+    request = httpx2.Request("POST", "https://example.invalid/v1")
     assert retry_reason(TimeoutError()) == "timeout"
     assert retry_reason(APITimeoutError(request)) == "timeout"
     assert retry_reason(ConnectionError()) == "connection"
     assert retry_reason(APIConnectionError(request=request)) == "connection"
-    assert retry_reason(httpx.RemoteProtocolError("remote closed")) == "connection"
-    assert retry_reason(httpx.UnsupportedProtocol("bad scheme")) is None
-    assert retry_reason(httpx.InvalidURL("bad url")) is None
     assert retry_reason(RuntimeError("application failure")) is None
+
+
+@pytest.mark.parametrize("transport", [httpx, httpx2])
+def test_both_sdk_transports_classify_errors_alike(transport):
+    assert retry_reason(transport.ReadTimeout("slow")) == "timeout"
+    assert retry_reason(transport.ConnectError("refused")) == "connection"
+    assert retry_reason(transport.ProxyError("proxy")) == "connection"
+    assert retry_reason(transport.RemoteProtocolError("remote closed")) == "connection"
+    assert retry_reason(transport.LocalProtocolError("bad header")) is None
+    assert retry_reason(transport.UnsupportedProtocol("bad scheme")) is None
+    assert retry_reason(transport.InvalidURL("bad url")) is None
+
+
+def test_openai_sdk_reports_a_malformed_endpoint_without_retrying():
+    """The SDK wraps the transport error, so only its cause shows the failure is permanent."""
+    sdk = OpenAI(api_key="test", base_url="htp://example.invalid/v1", max_retries=0)
+    with pytest.raises(APIConnectionError) as failure:
+        sdk.models.list()
+    assert retry_reason(failure.value) is None
 
 
 def test_empty_model_response_is_retryable():
@@ -191,9 +208,10 @@ def test_translation_truncation_uses_alignment_retry_and_paragraph_fallback(trun
     cfg.pipeline.align_retry_limit = 1
     translator = Translator(client, cfg)
 
-    assert translator.translate_batch(["First source.", "Second source."]) == ["First.", "Second."]
+    targets, conversation, _ = translator.draft_batch(["First source.", "Second source."])
+    assert targets == ["First.", "Second."]
     assert stub.completions.calls == truncated_attempts + len(successes)
-    assert (translator.last_batch_turn is None) == (truncated_attempts == 2)
+    assert (conversation is None) == (truncated_attempts == 2)
 
 
 def test_openai_sdk_retry_is_disabled():

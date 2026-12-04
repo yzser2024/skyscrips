@@ -1032,6 +1032,10 @@ export interface components {
             pdf: components["schemas"]["PDFCapabilities"];
             /** Providers */
             providers: string[];
+            /** Default Models */
+            default_models: {
+                [key: string]: string;
+            };
             /** Operations */
             operations: components["schemas"]["OperationSpec"][];
         };
@@ -1732,7 +1736,7 @@ export interface components {
              * Status
              * @enum {string}
              */
-            status: "pending" | "manual" | "fixed" | "failed" | "unchanged";
+            status: "pending" | "fixed" | "failed" | "unchanged";
             location?: components["schemas"]["ReviewLocation"] | null;
             /** Evidence */
             evidence?: components["schemas"]["ReviewLocation"][];
