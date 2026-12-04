@@ -346,7 +346,7 @@ class TranslationService:
             and self._glossary_checkpoint_covers(run.extracted, start, len(batch))
         ):
             summary = {"inserted": 0, "conflict": 0, "unchanged": 0, "updated": 0, "skipped": 1}
-        else:
+        elif self._glossary_due(run, batch):
             summary = self.extract_batch_glossary(
                 run.glossary,
                 store,
@@ -359,6 +359,25 @@ class TranslationService:
             )
             run.extracted.add(key)
             run.terms_changed = True
+        else:
+            # Deferred by the same threshold the live path uses. Without this, every skipped
+            # batch re-extracts on resume and the throttle saves nothing.
+            summary = {
+                "inserted": 0,
+                "conflict": 0,
+                "unchanged": 0,
+                "updated": 0,
+                "skipped": 1,
+                "deferred": 1,
+            }
+            store.log_event(
+                "batch_glossary_deferred",
+                chapter=ci,
+                start_index=start,
+                count=len(batch),
+                pending_tokens=run.glossary_pending_tokens,
+                threshold=self._runtime.config.pipeline.glossary_extract_every_tokens,
+            )
         if run.notes is not None:
             run.noted.update(run.notes.maintain(ci, start, batch))
             run.terms_changed = True
@@ -398,18 +417,30 @@ class TranslationService:
         run.report()
         # Targets are saved before extraction, so terms can never be ahead of the text.
         if self._glossary_due(run, batch):
-            self.extract_batch_glossary(
-                run.glossary,
-                store,
-                ci,
-                start,
-                batch,
-                run.history,
-                run.source_corpus,
-                admission=run.notes,
-            )
-            run.extracted.add(store.batch_glossary_key(start, len(batch)))
-            run.terms_changed = True
+            try:
+                self.extract_batch_glossary(
+                    run.glossary,
+                    store,
+                    ci,
+                    start,
+                    batch,
+                    run.history,
+                    run.source_corpus,
+                    admission=run.notes,
+                )
+            except Exception as error:
+                # Terms improve later batches; losing them must not lose translated text.
+                # The chapter-end pass still extracts what was missed.
+                store.log_event(
+                    "batch_glossary_failed",
+                    chapter=ci,
+                    start_index=start,
+                    count=len(batch),
+                    reason=type(error).__name__,
+                )
+            else:
+                run.extracted.add(store.batch_glossary_key(start, len(batch)))
+                run.terms_changed = True
         else:
             store.log_event(
                 "batch_glossary_deferred",

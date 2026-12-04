@@ -32,7 +32,10 @@ function ProjectExport({ pid }: { pid: string }) {
   const [format, setFormat] = useState<ExportFormat | "">("");
   const [editionOverride, setEditionOverride] = useState<boolean>();
   const output = (config?.effective.output || {}) as Record<string, unknown>;
-  const bilingual = editionOverride ?? (config ? Boolean(output.bilingual) : undefined);
+  // While the config loads the effective value is unknown. Falling back to the monolingual
+  // card keeps one option visibly selected instead of rendering an empty control, which
+  // reads as a missing button rather than a pending state.
+  const bilingual = editionOverride ?? (config ? Boolean(output.bilingual) : false);
   const { data: project, error: projectError } = useProjectQuery(pid);
   const { data: exports, error: exportsError } = useQuery({
     queryKey: ["exports", pid],
@@ -178,12 +181,7 @@ function ProjectExport({ pid }: { pid: string }) {
             <p className="text-sm text-muted-foreground" data-slot="export-summary">
               {tr("export.currentChoice", {
                 format: fmt ? fmt.toUpperCase() : tr("export.automatic"),
-                edition:
-                  bilingual === undefined
-                    ? tr("export.editionFromSettings")
-                    : bilingual
-                      ? tr("export.bilingual")
-                      : tr("export.monolingual"),
+                edition: bilingual ? tr("export.bilingual") : tr("export.monolingual"),
               })}
             </p>
             <Button

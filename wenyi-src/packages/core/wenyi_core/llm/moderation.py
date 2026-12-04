@@ -54,29 +54,86 @@ class ModerationVerdict:
 # A real refusal stacks several of these, so require at least this many distinct matches.
 MIN_FRAGMENT_HITS = 2
 
+# Below this length a response cannot be a refusal; above MAX_REFUSAL_LENGTH it is a
+# translation that happens to quote one. The observed refusals are 42 and 13 characters.
+MIN_REFUSAL_LENGTH = 6
+
+# How much of the response the matched fragments must cover. A genuine refusal is built almost
+# entirely from these phrases; a translated sentence merely contains one or two of them.
+MIN_FRAGMENT_COVERAGE = 0.45
+
+# A refusal reads as a sentence about the request, so it ends with the refusal's own closing
+# punctuation and never with dialogue or narration marks.
+REFUSAL_TERMINALS = "。！"
+
+# A refusal apologises or states that it cannot comply. Either marker anywhere in the response
+# is what a translated scene usually lacks; the object-word list below closes the remaining gap.
+REFUSAL_OPENERS: tuple[str, ...] = ("抱歉", "对不起", "无法", "不能")
+
+# Concrete nouns a scene mentions but a moderation notice never does. Their presence means the
+# sentence is describing something in the story, not declining a request.
+OBJECT_WORDS: tuple[str, ...] = (
+    "密码", "账号", "账户", "手机", "邮箱", "验证码", "表格", "表单", "字段",
+    "按钮", "文件", "网线", "键盘", "鼠标", "屏幕",
+)
+
 
 def verdict_for_text(text: str) -> ModerationVerdict:
-    """Text stage: does this successful response actually carry a refusal?"""
+    """Text stage: does this successful response actually consist of a refusal?"""
     if not text:
         return ModerationVerdict(False, "", "")
     stripped = text.strip()
     if not stripped or len(stripped) > MAX_REFUSAL_LENGTH:
         return ModerationVerdict(False, "", "")
+
+    # An observed string is proof on its own.
     for exact in OBSERVED_REFUSALS:
         if exact in stripped:
             return ModerationVerdict(True, "text", exact[:24])
+
+    # Otherwise the response must read like a refusal end to end. A translated sentence that
+    # merely mentions 系统检测到 has other content around it, which the coverage test rejects.
+    if len(stripped) < MIN_REFUSAL_LENGTH:
+        return ModerationVerdict(False, "", "")
+    if stripped[-1] not in REFUSAL_TERMINALS:
+        # Dialogue, quoted speech or narration: this is content, not a rejection.
+        return ModerationVerdict(False, "", "")
+
+    # A scene describes something the characters operate; a notice about the request does
+    # not name such an object. This separates a translated in-scene message
+    #   系统检测到异常，请检查后重新输入密码。
+    # from a reworded refusal
+    #   系统检测到敏感内容，请检查后重新输入。
+    if any(word in stripped for word in OBJECT_WORDS):
+        return ModerationVerdict(False, "", "")
+
     matched = [fragment for fragment in REFUSAL_FRAGMENTS if fragment in stripped]
-    if len(matched) >= MIN_FRAGMENT_HITS:
-        return ModerationVerdict(True, "text", "+".join(matched[:2]))
-    return ModerationVerdict(False, "", "")
+    if len(matched) < MIN_FRAGMENT_HITS:
+        return ModerationVerdict(False, "", "")
+
+    covered = sum(len(fragment) for fragment in matched)
+    if covered / len(stripped) < MIN_FRAGMENT_COVERAGE:
+        return ModerationVerdict(False, "", "")
+
+    return ModerationVerdict(True, "text", "+".join(matched[:2]))
 
 
 def status_of(error: BaseException) -> int | None:
     """Best-effort HTTP status from an SDK exception, without importing it.
 
-    Providers expose it as ``status_code`` or ``status``; the cause chain is walked because
-    httpx wraps transport failures.
+    Providers expose it as ``status_code``, ``status`` or ``code``; the cause chain is walked
+    because httpx wraps transport failures. The shared extractor is preferred because it also
+    accepts numeric strings, which a provider SDK may return after a proxy hop.
     """
+    try:
+        from .retrying import error_status_code as shared
+    except Exception:  # pragma: no cover - module always present in practice
+        shared = None
+    if shared is not None:
+        value = shared(error)
+        if value is not None:
+            return value
+
     current: BaseException | None = error
     seen: set[int] = set()
     while current is not None and id(current) not in seen:

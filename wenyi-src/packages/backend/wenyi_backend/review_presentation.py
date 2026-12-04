@@ -46,6 +46,26 @@ def _manual_edits(storage) -> dict[tuple[int, int], dict]:
             "target": event.get("after"),
             "reason": "manual_edit",
         }
+
+    # Keep an entry only while the paragraph still holds what that edit wrote. A paragraph
+    # restored to the machine text, or rewritten by a later pass, is no longer hand-edited and
+    # its before/after panel would misdescribe the saved text.
+    stored: dict[int, list | None] = {}
+    for (chapter, index), edit in list(edits.items()):
+        if chapter not in stored:
+            try:
+                loaded = storage.load_chapter(chapter)
+                stored[chapter] = (
+                    list(loaded.text_segments) if loaded is not None else None
+                )
+            except (KeyError, FileNotFoundError):
+                stored[chapter] = None
+        segments = stored[chapter]
+        if segments is None or index >= len(segments):
+            # Cannot verify: keeping the entry is the safer default, since the edit did happen.
+            continue
+        if segments[index].target != edit["target"]:
+            del edits[(chapter, index)]
     return edits
 
 

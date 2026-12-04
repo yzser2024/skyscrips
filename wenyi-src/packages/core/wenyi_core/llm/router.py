@@ -223,7 +223,8 @@ class RoutedLLMClient(LLMClient):
             )
             if not verdict_for_text(answer).detected:
                 return answer
-            return result
+            self._emit_event("llm_moderation_exhausted", operation=operation)
+            raise self._public_refusal(None, primary)
         require_operation(operation)
         primary = self.routes[operation]
         route_config = self.config.routes[operation]
@@ -289,9 +290,11 @@ class RoutedLLMClient(LLMClient):
             self._downgrade(operation, route_config)
             return answer
 
-        # Layer 3: nothing worked; hand the refusal back rather than losing the content.
+        # Layer 3: nothing worked. Raise rather than return the refusal: the caller stores
+        # whatever it receives as the paragraph's translation, and a refusal saved as text
+        # would be far worse than a paragraph left untranslated and resumed later.
         self._emit_event("llm_moderation_exhausted", operation=operation)
-        return result
+        raise self._public_refusal(None, primary)
 
     def _is_downgraded(self, operation: str) -> bool:
         with self._moderation_lock:
@@ -581,26 +584,29 @@ class RoutedLLMClient(LLMClient):
                 payload = len(json.dumps(messages, ensure_ascii=False).encode("utf-8"))
                 divisor = self.config.budget.token_estimate_divisor
                 estimate = int(payload / divisor) + 256 + (route.max_output_tokens or 0)
-                held = self.throttle.acquire(self.limits.cancelled)
-                try:
-                    if not held:
-                        self.limits.check()
-                        raise RequestStopped("Model request cancelled while waiting for a slot")
-                    with self.limits.attempt(route.provider, estimate, emit) as reservation:
-                        active_reservation = reservation
+                # Reserve the connection slot first, then the shared width: a global permit
+                # held while queueing for one provider would consume width another provider
+                # needs, and with a low per-connection limit that stalls the whole client.
+                with self.limits.attempt(route.provider, estimate, emit) as reservation:
+                    active_reservation = reservation
+                    held = self.throttle.acquire(self.limits.cancelled)
+                    try:
+                        if not held:
+                            self.limits.check()
+                            raise RequestStopped(
+                                "Model request cancelled while waiting for a slot"
+                            )
                         attempt_number += 1
                         emit(
                             "llm_request_started",
                             estimated_tokens=estimate,
                             concurrency_width=self.throttle.width,
                         )
-                        try:
-                            yield
-                        finally:
-                            active_reservation = None
-                finally:
-                    if held:
-                        self.throttle.release()
+                        yield
+                    finally:
+                        if held:
+                            self.throttle.release()
+                        active_reservation = None
 
             context = RequestContext(
                 operation,
@@ -629,7 +635,7 @@ class RoutedLLMClient(LLMClient):
                 )
                 # 503/429 is capacity, not content: shrink the window instead of changing
                 # model, and never treat it as a moderation refusal.
-                if status_of(error) in (429, 503):
+                if status_of(error) in (429, 502, 503, 504):
                     changed = self.throttle.report_throttled()
                     emit(
                         "llm_throttled",
