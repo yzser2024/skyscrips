@@ -356,6 +356,8 @@ export const ACTIVE_STATUSES = [
   "translating",
   "reviewing",
   "autofixing",
+  "postprocessing",
+  "pausing",
   "annotating",
 ];
 

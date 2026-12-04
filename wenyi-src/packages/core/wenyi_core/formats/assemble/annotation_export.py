@@ -46,44 +46,46 @@ def insert_markers(
     *,
     chapter_key: str,
 ) -> tuple[str, list[Annotation]]:
-    """Add a superscript marker to each paragraph containing an anchor.
+    """Add superscript markers, grouping notes that share a paragraph.
 
-    Returns the new document and the annotations that were actually placed. A note whose anchor
-    is not in this document is returned in neither list: the caller decides what to do with it.
+    Running one substitution per note produced back-to-back markers (``¹²``) whenever two notes
+    pointed into the same paragraph, because the stripped text still matched after the first
+    insertion. Walking the paragraphs once and emitting every marker for a paragraph together
+    keeps the markers in note order and readable.
     """
+    by_paragraph: dict[str, list[Annotation]] = {}
+    for annotation in annotations:
+        needle = squash(annotation.anchor)
+        if not needle or not annotation.number:
+            continue
+        by_paragraph.setdefault(needle, []).append(annotation)
+
     placed: list[Annotation] = []
     used: set[str] = set()
 
-    for annotation in annotations:
-        needle = squash(annotation.anchor)
-        if not needle:
-            continue
-        number = annotation.number
-        if not number:
-            continue
-        # The same anchor may repeat across passages; only the first placement is real, since a
-        # second marker on the same paragraph would show two numbers for one note.
-        if needle in used:
-            continue
-        uid = f"{chapter_key}-{number}"
+    def repl(match: re.Match[str]) -> str:
+        inner = match.group(1)
+        text_only = _paragraph_text(inner)
+        hits: list[Annotation] = []
+        for needle, group in by_paragraph.items():
+            if needle in text_only and needle not in used:
+                hits.extend(group)
+                used.add(needle)
+        if not hits:
+            return match.group(0)
+        hits.sort(key=lambda a: a.number)
+        # A thin separator keeps adjacent markers legible as two numbers rather than one.
+        markers = "".join(
+            f'<sup><a class="{MARKER_CLASS}" href="#note-{chapter_key}-{a.number}" '
+            f'id="ref-{chapter_key}-{a.number}">{a.number}</a></sup>'
+            + (f'<span class="marker-gap"> </span>' if i < len(hits) - 1 else '')
+            for i, a in enumerate(hits)
+        )
+        placed.extend(hits)
+        return f"<p>{inner}{markers}</p>"
 
-        def repl(match: re.Match[str], needle: str = needle, number: int = number, uid: str = uid):
-            inner = match.group(1)
-            if needle not in _paragraph_text(inner):
-                return match.group(0)
-            marker = (
-                f'<a class="{MARKER_CLASS}" href="#note-{uid}" '
-                f'id="ref-{uid}">{number}</a>'
-            )
-            return f"<p>{inner}<sup>{marker}</sup></p>"
-
-        updated = re.sub(r"<p>(.*?)</p>", repl, document, flags=re.S)
-        if updated != document:
-            placed.append(annotation)
-            used.add(needle)
-            document = updated
-
-    return document, placed
+    updated = re.sub(r"<p>(.*?)</p>", repl, document, flags=re.S)
+    return updated, placed
 
 
 def build_notes_page(

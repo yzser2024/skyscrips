@@ -118,16 +118,12 @@ def _load_annotations(store, chapter_index: int):
     """
     from wenyi_core.review.annotations import AnnotationSet, artifact_key
 
-    payload = None
-    for candidate in (store, getattr(store, "_store", None)):
-        if candidate is None or not hasattr(candidate, "read_artifact"):
-            continue
-        try:
-            payload = candidate.read_artifact(artifact_key(chapter_index))
-        except Exception:  # noqa: BLE001 - missing artifacts are the normal case
-            payload = None
-        if payload is not None:
-            break
+    # Storage, ExportViewStore and ExportSnapshotStore all provide read_artifact, so no unwrapping
+    # is needed: the export view forwards to its store, and the snapshot reads its own copy.
+    try:
+        payload = store.read_artifact(artifact_key(chapter_index))
+    except Exception:  # noqa: BLE001 - a project without annotations is the normal case
+        payload = None
     if payload is None:
         return AnnotationSet(chapter=chapter_index)
     if isinstance(payload, str):

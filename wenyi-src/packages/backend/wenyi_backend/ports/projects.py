@@ -2,9 +2,7 @@
 
 from typing import Any, Literal, Protocol
 
-RUNNING_PROJECT_STATUSES = frozenset(
-    {"preparing", "translating", "reviewing", "parsing", "pausing"}
-)
+RUNNING_PROJECT_STATUSES = frozenset({"preparing", "translating", "reviewing", "parsing", "pausing", "annotating"})
 
 
 class ProjectReader(Protocol):
