@@ -40,6 +40,7 @@ TASK_NAMES = frozenset(
         "run_translation",
         "run_chapter_translation",
         "run_review",
+        "run_annotation",
         "run_export",
     }
 )

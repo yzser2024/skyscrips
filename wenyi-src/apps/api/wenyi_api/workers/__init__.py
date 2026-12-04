@@ -17,6 +17,7 @@ from wenyi_backend.workers.tasks import (
     run_parse,
     run_prepare,
     run_review,
+    run_annotation,
     run_translation,
 )
 
@@ -86,6 +87,7 @@ class WorkerSettings:
         run_translation,
         run_chapter_translation,
         run_review,
+        run_annotation,
     ]
     on_startup = workflow_startup
     on_shutdown = shutdown

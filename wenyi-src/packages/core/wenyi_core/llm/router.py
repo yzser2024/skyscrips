@@ -55,7 +55,7 @@ class RoutedLLMClient(LLMClient):
         credentials: Mapping[str, str | None] | None = None,
         adapters: Mapping[str, ProviderAdapter] | None = None,
         custom_steps_like: str | None = None,
-    ) -> None:
+        pipeline_config: Any | None = None,) -> None:
         """Route registered operations; unregistered ones are errors unless
         ``custom_steps_like`` names the operation whose model serves a caller's own steps.
         ``adapters`` supplies connections that configuration alone cannot construct.
@@ -73,11 +73,16 @@ class RoutedLLMClient(LLMClient):
         self.limits = RequestLimits(self.config)
         # Shared width across every concurrent caller of this client: the relay throttles
         # by total in-flight requests, not by operation.
-        pipeline_config = getattr(self.config, "pipeline", None)
+        # The widths live on PipelineConfig, which LLMConfig does not carry: reading them off
+        # self.config silently yielded None and pinned the gate to the defaults, ignoring every
+        # configured value. Use the injected pipeline config, and fall back only when absent
+        # (tests and CLI callers that build a client from LLMConfig alone).
+        gate = pipeline_config
         self.throttle = AdaptiveConcurrency(
-            normal=getattr(pipeline_config, "concurrency_limit", 3),
-            throttled=getattr(pipeline_config, "concurrency_throttled", 2),
-            hold_seconds=float(getattr(pipeline_config, "throttle_hold_seconds", 300)),
+            normal=getattr(gate, "concurrency_limit", None) if gate is not None else None or 3,
+            throttled=getattr(gate, "concurrency_throttled", None) if gate is not None else None or 2,
+            hold_seconds=float(getattr(gate, "throttle_hold_seconds", None) or 300)
+            if gate is not None else 300.0,
         )
         self._moderation_lock = Lock()
         self._moderation_sticky: set[str] = set()

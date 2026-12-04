@@ -72,7 +72,11 @@ def book_operation(
         orch.run_review(source, progress=progress)
         return "reviewed"
     if request.kind == "annotation":
-        orch.run_annotations(source, progress=progress)
+        orch.run_annotations(
+            source,
+            only_chapter=request.params.get("chapter_index"),
+            progress=progress,
+        )
         return "annotated"
     steps = {"translate"}
     if config.pipeline.review:

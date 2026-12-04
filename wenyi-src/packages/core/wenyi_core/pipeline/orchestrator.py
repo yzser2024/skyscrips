@@ -194,6 +194,7 @@ class Orchestrator:
         self,
         input_path: str,
         *,
+        only_chapter: int | None = None,
         progress: ProgressFn | None = None,
     ) -> dict[str, Any]:
         """Write reader notes for every translated chapter.
@@ -203,15 +204,23 @@ class Orchestrator:
         """
         with self._runtime.track_workflow("annotation"):
             store = self._preparation.locate_existing(input_path, progress=progress)
-            with store.lock():
-                self._preparation.activate(store)
-                summary = self._annotate_locked(store, progress=progress)
+            try:
+                with store.lock():
+                    self._preparation.activate(store)
+                    summary = self._annotate_locked(
+                        store, only_chapter=only_chapter, progress=progress
+                    )
+            finally:
+                # Notes cost model requests like any other step; without this the ledger would
+                # under-report them, the opposite of the double-count the other workflows guard.
+                self._runtime.usage.flush(store, scope="annotation")
             return {"store": store, **summary}
 
     def _annotate_locked(
         self,
         store: Storage,
         *,
+        only_chapter: int | None = None,
         progress: ProgressFn | None,
     ) -> dict[str, Any]:
         """Annotate each chapter in turn, merging with whatever an editor already curated."""
@@ -223,6 +232,12 @@ class Orchestrator:
 
         manifest = store.load_manifest()
         chapters = [c for c in manifest.get("chapters") or [] if isinstance(c, dict)]
+        if only_chapter is not None:
+            # The endpoint is per chapter; honouring it also keeps a rerun from touching notes
+            # belonging to other chapters.
+            chapters = [c for c in chapters if c.get("index") == only_chapter]
+            if not chapters:
+                raise ValueError(f"Chapter {only_chapter} does not exist")
         if not chapters:
             return {"chapters": 0, "accepted": 0, "rejected": 0}
 
@@ -230,7 +245,7 @@ class Orchestrator:
         try:
             analysis = store.read_artifact("analysis.json")
             if isinstance(analysis, dict):
-                synopsis = str(analysis.get("synopsis") or analysis.get("summary") or "")
+                synopsis = str(analysis.get("book_synopsis") or "")
         except Exception:  # noqa: BLE001 - context is optional
             synopsis = ""
 

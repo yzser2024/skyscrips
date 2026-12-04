@@ -82,8 +82,15 @@ class AnnotationIssueSummary(BaseModel):
 
 # ----------------------------------------------------------------- helpers
 def _chapter_paragraphs(storage, chapter_index: int) -> list[str]:
-    """Read one chapter's translated paragraphs, in order."""
-    chapter = storage.load_chapter(chapter_index)
+    """Read one chapter's translated paragraphs, in order.
+
+    load_chapter reports a missing chapter by raising, not by returning None, so both shapes are
+    handled here; an unknown chapter yields an empty list rather than a 500.
+    """
+    try:
+        chapter = storage.load_chapter(chapter_index)
+    except (KeyError, FileNotFoundError):
+        return []
     if chapter is None:
         return []
     return [segment.target or "" for segment in chapter.text_segments]
@@ -250,62 +257,77 @@ def list_annotations(pid: str, ci: int) -> dict:
 @router.post("/{ci}", response_model=AnnotationPayload)
 def create_annotation(pid: str, ci: int, body: AnnotationWrite) -> dict:
     """Add a note. Re-adding the same anchor replaces it rather than duplicating."""
-    with project_write(pid) as (_project, storage):
+    require_project(pid)
+    storage = read_storage_for(pid)
+    try:
         if not storage.exists():
             raise HTTPException(409, "Prepare the book before writing annotations")
-        if not body.note.strip():
-            raise HTTPException(422, "A note needs text")
-        value = _load(storage, ci)
-        annotation = Annotation(
-            chapter=ci,
-            anchor=body.anchor,
-            note=body.note,
-            kind=body.kind,
-            excerpt=body.excerpt,
-            issue=body.issue,
-        )
-        value.add(annotation)
-        value.renumber(_chapter_paragraphs(storage, ci))
-        _save(storage, value)
-        return _to_payload(annotation)
+        with storage.state_lock():
+            if not body.note.strip():
+                raise HTTPException(422, "A note needs text")
+            value = _load(storage, ci)
+            annotation = Annotation(
+                chapter=ci,
+                anchor=body.anchor,
+                note=body.note,
+                kind=body.kind,
+                excerpt=body.excerpt,
+                issue=body.issue,
+            )
+            value.add(annotation)
+            value.renumber(_chapter_paragraphs(storage, ci))
+            _save(storage, value)
+            return _to_payload(annotation)
 
+    finally:
+        storage.close()
 
 @router.patch("/{ci}/{annotation_id}", response_model=AnnotationPayload)
 def patch_annotation(
     pid: str, ci: int, annotation_id: str, body: AnnotationPatch
 ) -> dict:
     """Edit the wording or the category of an existing note."""
-    with project_write(pid) as (_project, storage):
+    require_project(pid)
+    storage = read_storage_for(pid)
+    try:
         if not storage.exists():
             raise HTTPException(409, "Prepare the book before editing annotations")
-        value = _load(storage, ci)
-        for annotation in value.annotations:
-            if annotation.id != annotation_id:
-                continue
-            if body.note is not None and body.note.strip() != annotation.note:
-                annotation.note = body.note.strip()
-                # Marks the wording as human-authored, so regeneration preserves it.
-                annotation.edited = True
-            if body.kind is not None:
-                annotation.kind = body.kind
-            value.renumber(_chapter_paragraphs(storage, ci))
-            _save(storage, value)
-            return _to_payload(annotation)
-        raise HTTPException(404, "Annotation not found")
+        with storage.state_lock():
+            value = _load(storage, ci)
+            for annotation in value.annotations:
+                if annotation.id != annotation_id:
+                    continue
+                if body.note is not None and body.note.strip() != annotation.note:
+                    annotation.note = body.note.strip()
+                    # Marks the wording as human-authored, so regeneration preserves it.
+                    annotation.edited = True
+                if body.kind is not None:
+                    annotation.kind = body.kind
+                value.renumber(_chapter_paragraphs(storage, ci))
+                _save(storage, value)
+                return _to_payload(annotation)
+            raise HTTPException(404, "Annotation not found")
+    finally:
+        storage.close()
 
 
 @router.delete("/{ci}/{annotation_id}")
 def delete_annotation(pid: str, ci: int, annotation_id: str) -> dict:
     """Remove a note the editor does not want in the book."""
-    with project_write(pid) as (_project, storage):
+    require_project(pid)
+    storage = read_storage_for(pid)
+    try:
         if not storage.exists():
             raise HTTPException(409, "Prepare the book before editing annotations")
-        value = _load(storage, ci)
-        if not value.remove(annotation_id):
-            raise HTTPException(404, "Annotation not found")
-        value.renumber(_chapter_paragraphs(storage, ci))
-        _save(storage, value)
-        return {"removed": annotation_id}
+        with storage.state_lock():
+            value = _load(storage, ci)
+            if not value.remove(annotation_id):
+                raise HTTPException(404, "Annotation not found")
+            value.renumber(_chapter_paragraphs(storage, ci))
+            _save(storage, value)
+            return {"removed": annotation_id}
+    finally:
+        storage.close()
 
 
 def _note_text(storage, annotation_id: str) -> str:
@@ -327,13 +349,16 @@ def _note_text(storage, annotation_id: str) -> str:
 
 # ---------------------------------------------------------------- generation
 class AnnotationGenerateResult(BaseModel):
-    """What one generation run produced and discarded."""
+    """The handle returned when an annotation run is queued.
 
-    chapter: int
-    accepted: int
-    passages: int
-    rejected: list[dict[str, Any]]
-    failed_passages: list[int]
+    Generation is asynchronous: one chapter can take minutes, longer than a browser request. The
+    per-chapter outcome is reported through the task channel, so this only carries the handle.
+    """
+
+    job_id: str | None = None
+    project_id: str | None = None
+    kind: str = "annotation"
+    status: str = "queued"
 
 
 @router.post("/{ci}/generate", response_model=AnnotationGenerateResult)
@@ -348,7 +373,10 @@ async def generate_for_chapter(pid: str, ci: int) -> dict:
     try:
         if not storage.exists():
             raise HTTPException(409, "Prepare the book before writing annotations")
-        chapter = storage.load_chapter(ci)
+        try:
+            chapter = storage.load_chapter(ci)
+        except (KeyError, FileNotFoundError):
+            raise HTTPException(404, "Chapter not found") from None
         if chapter is None:
             raise HTTPException(404, "Chapter not found")
         if not any(segment.target for segment in chapter.text_segments):
@@ -359,8 +387,10 @@ async def generate_for_chapter(pid: str, ci: int) -> dict:
     from .dependencies import start_job
 
     job = await start_job(pid, "annotation", params={"chapter_index": ci})
+    job_id = job.get("job_id") if isinstance(job, dict) else None
     return {
-        "job_id": job.get("id") if isinstance(job, dict) else None,
+        "job_id": str(job_id) if job_id is not None else None,
+        "project_id": pid,
         "kind": "annotation",
         "status": "queued",
     }
