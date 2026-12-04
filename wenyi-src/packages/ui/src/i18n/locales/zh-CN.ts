@@ -720,6 +720,13 @@ const zhCN = {
   "review.applySucceeded": "译文已更新",
   "review.applySuggestionHint": "把建议译文写入该段落，保留修订历史。",
   "review.terminologyDecision": "这个词有冲突译法，选择后全书统一：",
+  "settings.concurrencyLimit": "并发上限（正常速度）",
+  "settings.concurrencyLimitHint": "全局生效，各阶段的并发设置都受此上限约束。",
+  "settings.concurrencyThrottled": "并发下限（被限流时）",
+  "settings.moderationFallback": "敏感拦截替补模型",
+  "settings.moderationFallbackHint": "上游以内容审核拒绝时，改用该模型重试同一环节。",
+  "settings.moderationFallbackNone": "不启用",
+  "settings.throttleHoldSeconds": "降速保持时间（秒，300 = 5 分钟）",
 } satisfies Messages;
 
 export default zhCN;

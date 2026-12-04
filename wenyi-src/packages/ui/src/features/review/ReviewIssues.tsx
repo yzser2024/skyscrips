@@ -4,14 +4,16 @@ import type { ReviewItem } from "../../api/types";
 import { Input, Label } from "../../components/ui/form";
 import { Select, SelectItem } from "../../components/ui/select";
 import { Badge } from "../../components/ui/badge";
-import { ReviewItemDetails } from "./ReviewItemDetails";
+import { ApplySuggestion, ReviewItemDetails } from "./ReviewItemDetails";
 import { itemStatuses, itemType } from "./reviewData";
 
 export function ReviewIssues({
   pid,
+  rid,
   items,
 }: {
   pid: string;
+  rid: string;
   items: ReviewItem[];
 }) {
   const { t } = useI18n();
@@ -105,6 +107,10 @@ export function ReviewIssues({
               <p className="select-text text-sm whitespace-pre-wrap [overflow-wrap:anywhere]">
                 {item.detail || t(itemType(item))}
               </p>
+              {/* Acting on a suggestion is the primary action here, so it sits above the
+                  collapsible evidence: reviewers should not have to expand a disclosure
+                  to reach the button. */}
+              <ApplySuggestion pid={pid} rid={rid} item={item} />
               <details>
                 <summary className="w-fit cursor-pointer text-sm text-muted-foreground">
                   {t("review.issueDetails")}

@@ -742,6 +742,13 @@ const en = {
   "review.applySucceeded": "Translation updated",
   "review.applySuggestionHint": "Write the suggested translation into this paragraph, keeping revision history.",
   "review.terminologyDecision": "This term has conflicting translations. Pick one to unify the book:",
+  "settings.concurrencyLimit": "Concurrency limit (normal speed)",
+  "settings.concurrencyLimitHint": "Applies globally; per-stage concurrency is bounded by it.",
+  "settings.concurrencyThrottled": "Reduced concurrency (when throttled)",
+  "settings.moderationFallback": "Moderation fallback model",
+  "settings.moderationFallbackHint": "Used to retry the same step when the upstream refuses for content reasons.",
+  "settings.moderationFallbackNone": "Disabled",
+  "settings.throttleHoldSeconds": "Time at reduced speed (seconds, 300 = 5 min)",
 } as const;
 
 export default en;

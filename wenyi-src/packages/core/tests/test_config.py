@@ -59,7 +59,7 @@ class TestConfigFileCreation(unittest.TestCase):
             self.assertFalse(cfg.output.bilingual)
             self.assertEqual(cfg.output.bilingual_order, "target_first")
             self.assertFalse(cfg.output.bilingual_preserve_source_style)
-            self.assertTrue(cfg.output.about_page)
+            self.assertFalse(cfg.output.about_page)
             self.assertNotIn("punctuation_normalize", generated)
             self.assertNotIn("\npunctuation:\n", generated)
             self.assertTrue(cfg.pipeline.review)

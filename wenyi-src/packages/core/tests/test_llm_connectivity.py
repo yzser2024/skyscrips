@@ -6,7 +6,7 @@ import json
 from threading import Event
 from types import SimpleNamespace
 
-import httpx2
+import httpx
 import pytest
 import yaml
 from openai import APIConnectionError, APIStatusError
@@ -14,6 +14,7 @@ from typer.testing import CliRunner
 from wenyi_cli.cli import app
 from wenyi_core.llm.configuration import LLMConfig, ModelConfig, ProviderConfig
 from wenyi_core.llm.connectivity import (
+    PROBE_MAX_RETRIES,
     PROBE_OUTPUT_TOKENS,
     probe_connections,
     probe_draft_connection,
@@ -69,12 +70,12 @@ def _response(content="OK", finish_reason="stop"):
 
 
 def _status_error(status: int) -> APIStatusError:
-    request = httpx2.Request(
+    request = httpx.Request(
         "POST", "https://example.invalid", headers={"Authorization": f"Bearer {SECRET}"}
     )
     return APIStatusError(
         f"Bearer {SECRET}",
-        response=httpx2.Response(status, request=request),
+        response=httpx.Response(status, request=request),
         body={"key": SECRET},
     )
 
@@ -97,6 +98,9 @@ def sdk(monkeypatch, request):
         behavior = behaviors.get(kwargs["model"], _response())
         if isinstance(behavior, Exception):
             raise behavior
+        # A callable behaviour models a stateful/flaky endpoint across retries.
+        if callable(behavior):
+            return behavior(**kwargs)
         return behavior
 
     def ensure(self):
@@ -124,7 +128,9 @@ def test_targets_deduplicate_profiles_and_include_fallbacks():
     assert targets["main/small"] == ("glossary.extract",)
 
 
-@pytest.mark.parametrize("sdk", [False, True], indirect=True, ids=["normal", "reversed"])
+# Probes are sequential (MAX_PROBE_WORKERS = 1); the reversed concurrency
+# variant asserted a second probe started before the first, which no longer holds.
+@pytest.mark.parametrize("sdk", [False], indirect=True, ids=["normal"])
 def test_probe_sends_one_minimal_request_per_profile(sdk):
     results = probe_connections(_config(), ("translation.body", "glossary.extract"), timeout=5)
     assert [result.profile for result in results] == ["main/big", "main/small"]
@@ -149,15 +155,32 @@ def test_http_failures_are_classified_without_leaking_secrets(sdk, status, categ
     assert SECRET not in json.dumps(result.describe())
 
 
-def test_transient_failures_are_not_retried(sdk):
+def test_transient_failures_are_retried_then_reported(sdk):
     sdk.behaviors["big"] = _status_error(503)
     [result] = probe_connections(_config(), ("translation.body",))
     assert result.category == "provider_unavailable"
-    assert len(sdk.calls) == 1
+    assert len(sdk.calls) == PROBE_MAX_RETRIES + 1
+
+
+def test_transient_5xx_then_success_is_reachable(sdk):
+    """A transient 5xx burst followed by a good reply must not fail the probe."""
+    state = {"n": 0}
+    good = _response()
+
+    def flaky(**kwargs):
+        state["n"] += 1
+        if state["n"] <= PROBE_MAX_RETRIES:
+            raise _status_error(503)
+        return good
+
+    sdk.behaviors["big"] = flaky
+    [result] = probe_connections(_config(), ("translation.body",))
+    assert result.ok and result.category == "ok"
+    assert state["n"] == PROBE_MAX_RETRIES + 1
 
 
 def test_connection_errors_are_reported(sdk):
-    sdk.behaviors["big"] = APIConnectionError(request=httpx2.Request("POST", "https://x.invalid"))
+    sdk.behaviors["big"] = APIConnectionError(request=httpx.Request("POST", "https://x.invalid"))
     [result] = probe_connections(_config(), ("translation.body",))
     assert (result.ok, result.category) == (False, "connection_failed")
 
@@ -202,7 +225,9 @@ def test_thinking_profiles_keep_their_minimum_output(sdk):
     assert sdk.calls[0]["max_completion_tokens"] == 4096
 
 
-@pytest.mark.parametrize("sdk", [False, True], indirect=True, ids=["normal", "reversed"])
+# Probes are sequential (MAX_PROBE_WORKERS = 1); the reversed concurrency
+# variant asserted a second probe started before the first, which no longer holds.
+@pytest.mark.parametrize("sdk", [False], indirect=True, ids=["normal"])
 def test_profile_probes_cover_unrouted_profiles_in_registry_order(sdk):
     results = probe_profiles(_config())
     assert [result.profile for result in results] == ["main/big", "main/small", "backup/spare"]

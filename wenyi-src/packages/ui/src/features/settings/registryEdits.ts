@@ -20,7 +20,12 @@ export function renameSelections(llm: Document, renames: Renames): Document {
     routes: Object.fromEntries(Object.entries(object(llm.routes)).map(([id, raw]) => {
       const route = object(raw);
       return [id, { ...route, model: renamed(route.model),
-        ...(Array.isArray(route.fallbacks) ? { fallbacks: route.fallbacks.map(renamed) } : {}) }];
+        ...(Array.isArray(route.fallbacks) ? { fallbacks: route.fallbacks.map(renamed) } : {}),
+        // A renamed connection must be followed everywhere it is referenced, including the
+        // moderation replacement, or the saved route points at a model that no longer exists.
+        ...(typeof route.moderation_fallback === "string"
+          ? { moderation_fallback: renamed(route.moderation_fallback) }
+          : {}) }];
     })),
   };
 }
@@ -29,6 +34,7 @@ export function isModelReferenced(llm: Document, id: string): boolean {
   return Object.values(object(llm.routes)).some(raw => {
     const route = object(raw);
     return route.model === id ||
+      route.moderation_fallback === id ||
       (Array.isArray(route.fallbacks) && route.fallbacks.includes(id));
   });
 }
