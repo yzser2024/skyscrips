@@ -17,6 +17,7 @@ from .context import BackendContext, ContextMiddleware
 from .errors import ApiError, api_error_handler, http_exception_handler
 from .request_context import RequestContextMiddleware
 from .routers import (
+    annotations,
     chapters,
     configuration,
     events,
@@ -92,6 +93,7 @@ def create_app(
         chapters,
         glossary,
         review,
+        annotations,
         style,
         export,
         events,

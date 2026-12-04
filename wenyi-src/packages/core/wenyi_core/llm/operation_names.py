@@ -24,6 +24,7 @@ OPERATION_NAMES = (
     "glossary.align_history",
     "glossary.note",
     "annotation.align",
+    "annotation.generate",
     "review.scan",
     "review.verify",
     "review.arbitrate",

@@ -1,24 +1,5 @@
 import { lazy, type ReactNode } from "react";
-import {
-  Activity,
-  BookOpenCheck,
-  Code,
-  FileOutput,
-  FileScan,
-  Info,
-  Languages,
-  LayoutDashboard,
-  Library,
-  ListChecks,
-  ListTree,
-  Plug,
-  ScrollText,
-  Settings,
-  Settings2,
-  Sparkles,
-  Workflow,
-  type LucideIcon,
-} from "lucide-react";
+import { Activity, BookOpenCheck, Code, FileOutput, FileScan, Info, Languages, LayoutDashboard, Library, ListChecks, ListTree, NotebookPen, Plug, ScrollText, Settings, Settings2, Sparkles, Workflow, type LucideIcon } from "lucide-react";
 import type { MessageKey } from "../i18n";
 import { platform } from "../platform";
 
@@ -31,6 +12,7 @@ const loadProgressPage = () => import("../features/progress/ProgressPage");
 const loadGlossaryPage = () => import("../features/glossary/GlossaryPage");
 const loadStylePage = () => import("../features/style/StylePage");
 const loadReviewPage = () => import("../features/review/ReviewPage");
+const loadAnnotationPage = () => import("../features/annotations/AnnotationPage");
 const loadProofreadingPage = () =>
   import("../features/proofreading/ProofreadingPage");
 const loadExportPage = () => import("../features/export/ExportPage");
@@ -46,6 +28,7 @@ const ProgressPage = lazy(loadProgressPage);
 const GlossaryPage = lazy(loadGlossaryPage);
 const StylePage = lazy(loadStylePage);
 const ReviewPage = lazy(loadReviewPage);
+const AnnotationPage = lazy(loadAnnotationPage);
 const ProofreadingPage = lazy(loadProofreadingPage);
 const ExportPage = lazy(loadExportPage);
 const EventsPage = lazy(loadEventsPage);
@@ -167,6 +150,7 @@ export const navEntries: NavEntry[] = [
   { to: "/projects/:pid", label: "common.translationOverview", icon: Sparkles, end: true, group: "project", order: 10, audience: "all", loader: loadProgressPage },
   { to: "/projects/:pid/proofreading", label: "progress.manualProofreading", icon: BookOpenCheck, group: "project", order: 20, audience: "book", loader: loadProofreadingPage },
   { to: "/projects/:pid/review", label: "common.wholeBookReview", icon: ListChecks, group: "project", order: 30, audience: "book", loader: loadReviewPage },
+    { to: "/projects/:pid/annotations", label: "annotations.title", icon: NotebookPen, group: "project", order: 35, audience: "book", loader: loadAnnotationPage },
   { to: "/projects/:pid/glossary", label: "common.glossary", icon: Library, group: "project", order: 50, audience: "book", loader: loadGlossaryPage },
   { to: "/projects/:pid/style", label: "common.styleSynopsis", icon: Languages, group: "project", order: 60, audience: "book", loader: loadStylePage },
   { to: "/projects/:pid/contents", label: "contents.title", icon: ListTree, group: "project", order: 70, audience: "book", loader: loadContentsPage },

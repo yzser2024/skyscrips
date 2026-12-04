@@ -58,6 +58,8 @@ if TYPE_CHECKING:
 
 __all__ = [
     "Aligner",
+    "Annotation",
+    "AnnotationSet",
     "Analyst",
     "Batch",
     "BookResult",
@@ -66,6 +68,7 @@ __all__ = [
     "Engine",
     "EvidenceReviewer",
     "Glossary",
+    "generate_chapter",
     "Issue",
     "Model",
     "ModelStep",
@@ -107,6 +110,8 @@ __all__ = [
 # that use only a few of them from loading model clients at startup.
 _EXPORTS = {
     "Aligner": "steps.aligner",
+    "Annotation": "review.annotations",
+    "AnnotationSet": "review.annotations",
     "Analyst": "steps.analyst",
     "Batch": "project",
     "BookResult": "pipeline.workflow",
@@ -117,6 +122,7 @@ _EXPORTS = {
     "Glossary": "steps.terms",
     "Issue": "steps.reviewer",
     "Model": "llm.connection",
+    "generate_chapter": "review.annotation_generator",
     "ModelStep": "steps.base",
     "NoteWindow": "steps.terms",
     "OBJECT_CHAR": "text.richtext",

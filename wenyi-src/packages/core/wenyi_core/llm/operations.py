@@ -102,6 +102,12 @@ OPERATIONS = register_operations(
             flags=("annotation_alignment",),
         ),
         OperationSpec(
+            "annotation.generate",
+            "Write reader notes for a chapter",
+            workflows=("translate", "review"),
+            protocol_version=2,
+        ),
+        OperationSpec(
             "review.scan",
             "Review and blindly re-review translated text",
             workflows=("translate", "review"),

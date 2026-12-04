@@ -1,0 +1,16 @@
+Book synopsis:
+{synopsis}
+
+This chapter:
+{chapter_title}
+{chapter_digest}
+
+Established translations of names and terms (use these spellings in your notes):
+{glossary}
+
+Read the following passage. The Chinese is the translation; the Japanese is the source, given so
+you can tell a translation problem from a deliberate choice.
+
+{passage}
+
+Return the JSON described in your instructions.

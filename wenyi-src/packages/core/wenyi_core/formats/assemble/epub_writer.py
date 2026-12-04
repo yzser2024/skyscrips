@@ -110,6 +110,78 @@ def _fb2_image_div(href: str, alt: str) -> str:
     )
 
 
+def _load_annotations(store, chapter_index: int):
+    """Read one chapter's notes, or an empty set when none were written.
+
+    Annotations are optional: a project that never ran the annotation pass has no artifact under
+    ``annotations/``, and export must behave exactly as before.
+    """
+    from wenyi_core.review.annotations import AnnotationSet, artifact_key
+
+    payload = None
+    for candidate in (store, getattr(store, "_store", None)):
+        if candidate is None or not hasattr(candidate, "read_artifact"):
+            continue
+        try:
+            payload = candidate.read_artifact(artifact_key(chapter_index))
+        except Exception:  # noqa: BLE001 - missing artifacts are the normal case
+            payload = None
+        if payload is not None:
+            break
+    if payload is None:
+        return AnnotationSet(chapter=chapter_index)
+    if isinstance(payload, str):
+        import json as _json
+
+        try:
+            payload = _json.loads(payload)
+        except ValueError:
+            payload = None
+    if not isinstance(payload, dict):
+        return AnnotationSet(chapter=chapter_index)
+    value = AnnotationSet.from_dict(payload)
+    value.chapter = chapter_index
+    return value
+
+
+def _annotate_chapter(
+    store,
+    chapter_index: int,
+    fname: str,
+    title: str,
+    content: str,
+    segments: list[str],
+) -> tuple[str, object | None, str | None]:
+    """Insert markers into a chapter and build its notes page.
+
+    Returns the updated chapter markup, the notes page content (or None), and the file name the
+    notes page should use. Numbering is per chapter, and identifiers carry the chapter prefix so
+    each page's note 1 is distinct.
+    """
+    from wenyi_core.formats.assemble.annotation_export import (
+        build_notes_page,
+        insert_markers,
+        renumber_for,
+    )
+
+    value = _load_annotations(store, chapter_index)
+    if not value.annotations:
+        return content, None, None
+
+    ordered = renumber_for(segments, value)
+    if not ordered:
+        return content, None, None
+
+    chapter_key = f"ch{chapter_index}"
+    updated, placed = insert_markers(content, ordered, chapter_key=chapter_key)
+    if not placed:
+        return content, None, None
+
+    page = build_notes_page(title=title, annotations=placed, chapter_key=chapter_key)
+    notes_name = f"notes-ch{chapter_index}.xhtml"
+    return updated, page, notes_name
+
+
 def _build_epub_from_chapters(
     store: AssembleStore,
     source_path: str,
@@ -210,6 +282,12 @@ def _build_epub_from_chapters(
             f"<body>{''.join(body_parts)}</body></html>"
         )
         chapters.append(EpubChapter(fname, ch_title, content))
+        _markup, _notes, _notes_name = _annotate_chapter(
+            store, c['index'], fname, ch_title, content, [segment.target or "" for segment in ch.segments]
+        )
+        if _notes:
+            chapters[-1] = EpubChapter(fname, ch_title, _markup)
+            chapters.append(EpubChapter(_notes_name, f"{ch_title} · 注释", _notes))
         heading = next(
             (
                 segment
@@ -220,6 +298,12 @@ def _build_epub_from_chapters(
         )
         level = None if heading is None else _heading_level(ch, heading)
         _push_toc_entry(toc, toc_stack, EpubTocEntry(fname, ch_title), level)
+        if _notes:
+            _push_toc_entry(
+                toc, toc_stack,
+                EpubTocEntry(_notes_name, f"{ch_title} · 注释"),
+                min((level or 0) + 1, 6),
+            )
 
     write_epub(
         out_path,
@@ -320,10 +404,29 @@ def _build_epub_from_html_templates(
             html_open + f"<head><title>{escape(chapter_title)}</title>{head_html}</head>"
             f"{body_open}{rendered}</body></html>"
         )
-        chapters.append(EpubChapter(filename, chapter_title, content))
-        _push_toc_entry(
-            toc, toc_stack, EpubTocEntry(filename, chapter_title), _rendered_toc_level(rendered)
+        _markup, _notes, _notes_name = _annotate_chapter(
+            store,
+            chapter.index,
+            filename,
+            chapter_title,
+            content,
+            [segment.target or "" for segment in getattr(chapter, "segments", [])],
         )
+        if _notes:
+            content = _markup
+        chapters.append(EpubChapter(filename, chapter_title, content))
+        _level = _rendered_toc_level(rendered)
+        _push_toc_entry(
+            toc, toc_stack, EpubTocEntry(filename, chapter_title), _level
+        )
+        if _notes:
+            chapters.append(EpubChapter(_notes_name, f"{chapter_title} · 注释", _notes))
+            _push_toc_entry(
+                toc,
+                toc_stack,
+                EpubTocEntry(_notes_name, f"{chapter_title} · 注释"),
+                min((_level or 0) + 1, 6),
+            )
 
     resources = [
         EpubResource(href, media_type, payload)

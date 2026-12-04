@@ -190,6 +190,162 @@ class Orchestrator:
             return outcome
         return self._review_autofix.run(store, outcome, terms, progress=progress)
 
+    def run_annotations(
+        self,
+        input_path: str,
+        *,
+        progress: ProgressFn | None = None,
+    ) -> dict[str, Any]:
+        """Write reader notes for every translated chapter.
+
+        Notes are an editor's aid, not part of the book, so this pass only reads the translation
+        and writes ``annotations/`` artifacts. Export decides later which notes reach a reader.
+        """
+        with self._runtime.track_workflow("annotation"):
+            store = self._preparation.locate_existing(input_path, progress=progress)
+            with store.lock():
+                self._preparation.activate(store)
+                summary = self._annotate_locked(store, progress=progress)
+            return {"store": store, **summary}
+
+    def _annotate_locked(
+        self,
+        store: Storage,
+        *,
+        progress: ProgressFn | None,
+    ) -> dict[str, Any]:
+        """Annotate each chapter in turn, merging with whatever an editor already curated."""
+        # Public building blocks: pipeline imports the package, not review internals.
+        from wenyi_core import AnnotationSet, generate_chapter
+
+        from wenyi_core.review.annotation_client import make_complete
+        from wenyi_core.review.annotations import artifact_key
+
+        manifest = store.load_manifest()
+        chapters = [c for c in manifest.get("chapters") or [] if isinstance(c, dict)]
+        if not chapters:
+            return {"chapters": 0, "accepted": 0, "rejected": 0}
+
+        synopsis = ""
+        try:
+            analysis = store.read_artifact("analysis.json")
+            if isinstance(analysis, dict):
+                synopsis = str(analysis.get("synopsis") or analysis.get("summary") or "")
+        except Exception:  # noqa: BLE001 - context is optional
+            synopsis = ""
+
+        glossary_terms: list[dict[str, str]] = []
+        try:
+            glossary_terms = [
+                {"source": term.source, "target": term.target} for term in store.all_terms()
+            ]
+        except Exception:  # noqa: BLE001 - notes are still useful without the glossary
+            glossary_terms = []
+
+        complete = make_complete(self._runtime.client)
+        system_template, user_template = self._annotation_templates()
+
+        total_accepted = 0
+        total_rejected = 0
+        for done, entry in enumerate(chapters, 1):
+            index = entry.get("index")
+            if not isinstance(index, int):
+                continue
+            chapter = store.load_chapter(index)
+            if chapter is None:
+                continue
+            paragraphs = [segment.target or "" for segment in chapter.text_segments]
+            if not any(paragraphs):
+                continue
+
+            result, stats = generate_chapter(
+                chapter=index,
+                paragraphs=paragraphs,
+                sources=[segment.source or "" for segment in chapter.text_segments],
+                complete=complete,
+                system_template=system_template,
+                user_template=user_template,
+                synopsis=synopsis,
+                chapter_title=str(
+                    chapter.meta.get("title_translated") or chapter.title or f"第 {index} 章"
+                ),
+                chapter_digest=str(chapter.meta.get("source_digest") or ""),
+                glossary=glossary_terms,
+            )
+
+            merged = self._merge_annotations(store, index, result, paragraphs, artifact_key)
+            merged.renumber(paragraphs)
+            store.write_artifact(artifact_key(index), merged.to_dict())
+
+            total_accepted += stats.accepted
+            total_rejected += len(stats.rejected)
+            if progress is not None:
+                progress(done, len(chapters), "progress.stage.annotation")
+
+        return {
+            "chapters": len(chapters),
+            "accepted": total_accepted,
+            "rejected": total_rejected,
+        }
+
+    def _merge_annotations(
+        self,
+        store: Storage,
+        chapter: int,
+        fresh: Any,
+        paragraphs: list[str],
+        artifact_key: Any,
+    ) -> Any:
+        """Keep what an editor already decided, add what the model newly found.
+
+        Two things must survive a rerun: a note the editor accepted (otherwise the Touhou notes
+        they chose would vanish), and a note whose wording they changed. Everything else is
+        replaced by the fresh pass, which is the point of rerunning.
+        """
+        from wenyi_core.review.annotations import AnnotationSet
+
+        existing = AnnotationSet(chapter=chapter)
+        try:
+            payload = store.read_artifact(artifact_key(chapter))
+        except Exception:  # noqa: BLE001 - first run has nothing stored
+            payload = None
+        if isinstance(payload, dict):
+            existing = AnnotationSet.from_dict(payload)
+            existing.chapter = chapter
+
+        kept = {a.id: a for a in existing.annotations}
+        for annotation in fresh.annotations:
+            previous = kept.get(annotation.id)
+            if previous is None:
+                continue
+            # An editor's decisions outrank a regenerated note; a previous model output does not.
+            annotation.accepted = previous.accepted or annotation.accepted
+            annotation.optional = previous.optional or annotation.optional
+            if previous.edited:
+                annotation.note = previous.note
+                annotation.edited = True
+            kept.pop(annotation.id)
+
+        merged = AnnotationSet(chapter=chapter)
+        for annotation in fresh.annotations:
+            merged.add(annotation)
+        # Notes the fresh pass no longer produced but the editor accepted stay in the book.
+        for annotation in kept.values():
+            if annotation.accepted:
+                merged.add(annotation)
+
+        return merged
+
+    def _annotation_templates(self) -> tuple[str, str]:
+        """Read the two prompt files shipped with the core package."""
+        from importlib.resources import files
+
+        base = files("wenyi_core.i18n.data").joinpath("tasks")
+        return (
+            base.joinpath("annotation_system.txt").read_text(encoding="utf-8"),
+            base.joinpath("annotation_user.txt").read_text(encoding="utf-8"),
+        )
+
     def run_assemble(
         self,
         input_path: str,

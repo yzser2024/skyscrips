@@ -273,17 +273,78 @@ export const api = {
   },
 
   listTemplates: () => request<StrategyTemplate[]>("/strategies/templates"),
-};
+  // ------------------------------------------------------------ annotations
+  listAnnotations: (pid: string, chapter: number) =>
+    request<{
+      chapter: number;
+      annotations: {
+        id: string;
+        chapter: number;
+        anchor: string;
+        excerpt: string;
+        kind: string;
+        note: string;
+        number: number;
+        issue: Record<string, unknown> | null;
+      }[];
+    }>(`/projects/${pid}/annotations/${chapter}`),
+  createAnnotation: (
+    pid: string,
+    chapter: number,
+    body: { anchor: string; note: string; kind?: string; excerpt?: string },
+  ) =>
+    request(`/projects/${pid}/annotations/${chapter}`, {
+      method: "POST",
+      body: JSON.stringify(body),
+    }),
+  patchAnnotation: (
+    pid: string,
+    chapter: number,
+    id: string,
+    body: { note?: string; kind?: string },
+  ) =>
+    request(`/projects/${pid}/annotations/${chapter}/${id}`, {
+      method: "PATCH",
+      body: JSON.stringify(body),
+    }),
+  deleteAnnotation: (pid: string, chapter: number, id: string) =>
+    request(`/projects/${pid}/annotations/${chapter}/${id}`, { method: "DELETE" }),
+  listAnnotationIssues: (pid: string) =>
+    request<
+      {
+        annotation_id: string;
+        chapter: number;
+        anchor: string;
+        detail: string;
+        suggestion: string;
+        note: string;
+      }[]
+    >(`/projects/${pid}/annotations/issues`),
+  listAnnotationReview: (pid: string, chapters?: number[]) =>
+    request<{
+      total: number;
+      by_chapter: { chapter: number; count: number }[];
+      items: {
+        issue_key: string;
+        chapter: number;
+        index: number;
+        annotation_id: string;
+        anchor: string;
+        detail: string;
+        suggestion: string;
+        note: string;
+        source: string;
+        current_target: string;
+      }[];
+    }>(
+      `/projects/${pid}/annotations/review/items${
+        chapters?.length ? `?chapters=${chapters.join(",")}` : ""
+      }`,
+    ),
 
-export const ACTIVE_STATUSES = [
-  "parsing",
-  "queued",
-  "preparing",
-  "translating",
-  "reviewing",
-  "autofixing",
-  "postprocessing",
-  "pausing",
-];
-export const isProjectBusy = (status?: string) =>
-  ACTIVE_STATUSES.includes(status || "");
+  generateAnnotations: (pid: string, chapter: number) =>
+    request<{ job_id: number | null; kind: string; status: string }>(
+      `/projects/${pid}/annotations/${chapter}/generate`,
+      { method: "POST" },
+    ),
+};

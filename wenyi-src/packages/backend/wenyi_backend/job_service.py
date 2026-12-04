@@ -22,6 +22,7 @@ TASK_FUNCTIONS = {
     "translation": "run_translation",
     "chapter_translation": "run_chapter_translation",
     "review": "run_review",
+    "annotation": "run_annotation",
 }
 TASK_STATUSES = {
     "parse": "parsing",
@@ -29,6 +30,7 @@ TASK_STATUSES = {
     "translation": "translating",
     "chapter_translation": "translating",
     "review": "reviewing",
+    "annotation": "annotating",
 }
 
 

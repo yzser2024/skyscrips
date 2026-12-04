@@ -14,7 +14,9 @@ from ..metrics import Metrics
 from ..ports.jobs import JobRepository
 from ..ports.projects import ProjectRepository
 
-WorkflowKind = Literal["parse", "prepare", "translation", "chapter_translation", "review"]
+WorkflowKind = Literal[
+    "parse", "prepare", "translation", "chapter_translation", "review", "annotation"
+]
 
 
 @dataclass(frozen=True)
