@@ -781,6 +781,8 @@ const en = {
   "annotations.finished": "Notes are ready",
   "annotations.failed": "Writing notes failed; see the event log",
   "progress.stage.annotation": "Writing notes, chapter {count}",
+  "api.annotating": "Annotating",
+  "api.annotated": "Annotated",
 } as const;
 
 export default en;

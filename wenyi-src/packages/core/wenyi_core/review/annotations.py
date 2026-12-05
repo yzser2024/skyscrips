@@ -59,25 +59,35 @@ def squash(text: str) -> str:
 
 
 def anchor_of(paragraph: str, excerpt: str) -> str:
-    """Return the text an annotation is pinned to.
+    """Return the short text an annotation is pinned to.
 
-    The excerpt is what the model or the editor selected; if it is missing, fall back to the head
-    of the paragraph so the note still points somewhere findable.
+    The model supplies two strings: ``anchor`` (short, copied verbatim, unique) and ``excerpt`` (the
+    whole sentence, for display). Pinning on the excerpt would collapse every note about a
+    many-term sentence onto one identity, so the short anchor wins and the excerpt is only a
+    fallback when the anchor is unusable.
     """
-    excerpt = squash(excerpt)
-    if len(excerpt) >= MIN_ANCHOR_CHARS:
-        return excerpt
+    short = squash(excerpt).strip()
+    if len(short) >= MIN_ANCHOR_CHARS:
+        return short
     return squash(paragraph)[: max(MIN_ANCHOR_CHARS, 24)]
 
 
 def locate(paragraphs: list[str], anchor: str) -> int | None:
     """Find the paragraph index whose text contains the anchor."""
+    hit = locate_with_offset(paragraphs, anchor)
+    return hit[0] if hit else None
+
+
+def locate_with_offset(paragraphs: list[str], anchor: str) -> tuple[int, int] | None:
+    """Find the paragraph and the anchor's offset inside it."""
     needle = squash(anchor)
     if not needle:
         return None
     for index, paragraph in enumerate(paragraphs):
-        if needle in squash(paragraph):
-            return index
+        flat = squash(paragraph)
+        at = flat.find(needle)
+        if at >= 0:
+            return index, at
     return None
 
 
@@ -110,6 +120,9 @@ class Annotation:
     # Set when a human changed the wording. Only such notes keep their text across regeneration;
     # a note the model wrote can always be improved by running it again.
     edited: bool = False
+    # Character offset of the anchor inside its paragraph. Numbering and marker placement follow
+    # the text order, which is not the order the model returned.
+    anchor_offset: int = -1
 
     def __post_init__(self) -> None:
         if not self.id:
@@ -140,6 +153,8 @@ class Annotation:
             payload["accepted"] = True
         if self.edited:
             payload["edited"] = True
+        if self.anchor_offset >= 0:
+            payload["anchor_offset"] = self.anchor_offset
         if self.number:
             payload["number"] = self.number
         if self.issue:
@@ -166,6 +181,9 @@ class Annotation:
             optional=bool(value.get("optional")),
             accepted=bool(value.get("accepted")),
             edited=bool(value.get("edited")),
+            anchor_offset=value.get("anchor_offset")
+            if isinstance(value.get("anchor_offset"), int)
+            else -1,
         )
 
 
@@ -175,6 +193,9 @@ class AnnotationSet:
 
     chapter: int
     annotations: list[Annotation] = field(default_factory=list)
+    # Anchors the editor deleted. A rerun must not resurrect them: deletion is a decision, and
+    # without this record the merge cannot tell it apart from "this run produced nothing".
+    suppressed: list[str] = field(default_factory=list)
 
     def add(self, annotation: Annotation) -> None:
         """Add or replace by identity, so regeneration is idempotent."""
@@ -185,9 +206,17 @@ class AnnotationSet:
         self.annotations.append(annotation)
 
     def remove(self, annotation_id_value: str) -> bool:
-        before = len(self.annotations)
-        self.annotations = [a for a in self.annotations if a.id != annotation_id_value]
-        return len(self.annotations) != before
+        """Drop a note and remember its anchor so regeneration leaves it out."""
+        kept, dropped = [], []
+        for annotation in self.annotations:
+            (kept if annotation.id != annotation_id_value else dropped).append(annotation)
+        if not dropped:
+            return False
+        self.annotations = kept
+        for annotation in dropped:
+            if annotation.anchor not in self.suppressed:
+                self.suppressed.append(annotation.anchor)
+        return True
 
     def reader_notes(self) -> list[Annotation]:
         """Notes that belong in the book, in reading order.
@@ -218,16 +247,23 @@ class AnnotationSet:
             if index is None:
                 continue
             located.append((index, annotation))
-        located.sort(key=lambda pair: pair[0])
-        for number, (_, annotation) in enumerate(located, 1):
+        # Paragraph order first, then the anchor's position inside the paragraph: the reader
+        # numbers from top to bottom, not in the order the model happened to answer.
+        located.sort(key=lambda pair: (pair[0], pair[1].anchor_offset))
+        for number, (index, annotation) in enumerate(located, 1):
             annotation.number = number
+            hit = locate_with_offset(paragraphs, annotation.anchor)
+            annotation.anchor_offset = hit[1] if hit and hit[0] == index else -1
         return [annotation for _, annotation in located]
 
     def to_dict(self) -> dict[str, Any]:
-        return {
+        payload: dict[str, Any] = {
             "chapter": self.chapter,
             "annotations": [a.to_dict() for a in self.annotations],
         }
+        if self.suppressed:
+            payload["suppressed"] = list(self.suppressed)
+        return payload
 
     @classmethod
     def from_dict(cls, value: dict[str, Any]) -> "AnnotationSet":
@@ -240,6 +276,9 @@ class AnnotationSet:
                     annotation = Annotation.from_dict(item)
                     if annotation is not None:
                         result.annotations.append(annotation)
+        suppressed = value.get("suppressed")
+        if isinstance(suppressed, list):
+            result.suppressed = [s for s in suppressed if isinstance(s, str)]
         return result
 
 

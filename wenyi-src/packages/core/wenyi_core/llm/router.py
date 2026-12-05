@@ -74,15 +74,19 @@ class RoutedLLMClient(LLMClient):
         # Shared width across every concurrent caller of this client: the relay throttles
         # by total in-flight requests, not by operation.
         # The widths live on PipelineConfig, which LLMConfig does not carry: reading them off
-        # self.config silently yielded None and pinned the gate to the defaults, ignoring every
-        # configured value. Use the injected pipeline config, and fall back only when absent
-        # (tests and CLI callers that build a client from LLMConfig alone).
-        gate = pipeline_config
+        # self.config silently yielded None and pinned the gate to the defaults. A missing field
+        # must fall back to its default too, not become None, or the first request raises
+        # TypeError when the controller compares an int with None.
+        def gate_value(name, default):
+            if pipeline_config is None:
+                return default
+            value = getattr(pipeline_config, name, None)
+            return default if value is None else value
+
         self.throttle = AdaptiveConcurrency(
-            normal=getattr(gate, "concurrency_limit", None) if gate is not None else None or 3,
-            throttled=getattr(gate, "concurrency_throttled", None) if gate is not None else None or 2,
-            hold_seconds=float(getattr(gate, "throttle_hold_seconds", None) or 300)
-            if gate is not None else 300.0,
+            normal=gate_value("concurrency_limit", 3),
+            throttled=gate_value("concurrency_throttled", 2),
+            hold_seconds=float(gate_value("throttle_hold_seconds", 300)),
         )
         self._moderation_lock = Lock()
         self._moderation_sticky: set[str] = set()

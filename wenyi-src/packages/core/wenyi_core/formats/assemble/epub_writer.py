@@ -41,6 +41,122 @@ from wenyi_core.models.document import KIND_HEADING
 from .export_view import AssembleStore, ExportViewStore
 
 
+def _annotate_exported_archive(
+    store: ExportViewStore,
+    archive_path: str,
+    manifest: dict,
+) -> None:
+    """Inject note markers and note pages into the archive the native engine just wrote.
+
+    The template path delegates packaging to the Rust engine, which knows nothing about notes. The
+    archive is rewritten in place after export: each chapter's XHTML gains superscripts, a notes
+    page joins the spine, and the TOC gains a child entry. Writing after export keeps one code
+    path for layout and numbering, and leaves the engine untouched.
+    """
+    import zipfile
+
+    chapters = [c for c in manifest.get("chapters") or [] if isinstance(c, dict)]
+    if not chapters:
+        return
+
+    with zipfile.ZipFile(archive_path) as source:
+        names = source.namelist()
+        files = {name: source.read(name) for name in names}
+        order = [info.filename for info in source.infolist()]
+
+    opf_name = next((n for n in names if n.endswith(".opf")), None)
+    if opf_name is None:
+        return
+    opf = files[opf_name].decode("utf-8")
+    opf_dir = opf_name.rsplit("/", 1)[0] + "/" if "/" in opf_name else ""
+
+    added: dict[str, bytes] = {}
+    toc_titles: list[tuple[str, str]] = []
+    changed = False
+
+    for chapter in chapters:
+        index = chapter.get("index")
+        if not isinstance(index, int):
+            continue
+        href = chapter.get("href") or chapter.get("path")
+        if not isinstance(href, str):
+            continue
+        doc_name = f"{opf_dir}{href}" if not href.startswith(opf_dir) else href
+        if doc_name not in files:
+            continue
+        title = str(
+            chapter.get("title_translated") or chapter.get("title") or f"第 {index} 章"
+        ).strip() or f"第 {index} 章"
+        body = files[doc_name].decode("utf-8")
+        markup, notes, notes_name = _annotate_chapter(
+            store, index, doc_name, title, body, _archive_segments(store, index)
+        )
+        if notes is None:
+            continue
+        files[doc_name] = markup.encode("utf-8")
+        notes_href = notes_name.rsplit("/", 1)[-1]
+        added[f"{opf_dir}{notes_href}"] = notes.encode("utf-8")
+        toc_titles.append((notes_href, f"{title} · 注释"))
+        changed = True
+
+    if not changed:
+        return
+
+    # register the new note pages as manifest items and spine entries
+    media = "application/xhtml+xml"
+    manifest_items = []
+    spine_items = []
+    for n, (href, _) in enumerate(toc_titles, 1):
+        item_id = f"notes-{n}"
+        manifest_items.append(
+            f'<item id="{item_id}" href="{href}" media-type="{media}"/>'
+        )
+        spine_items.append(f'<itemref idref="{item_id}"/>')
+    if manifest_items:
+        added_items = "\n    ".join([""] + manifest_items) + "\n  "
+        added_spine = "\n    ".join([""] + spine_items) + "\n  "
+        opf = opf.replace("</manifest>", added_items + "</manifest>", 1)
+        opf = opf.replace("</spine>", added_spine + "</spine>", 1)
+        files[opf_name] = opf.encode("utf-8")
+        order.append(opf_name)
+        for name in added:
+            if name not in order:
+                order.append(name)
+
+    # a TOC entry per note page, best effort: nav.xhtml and toc.ncx differ in shape
+    nav_name = next((n for n in names if n.endswith("nav.xhtml")), None)
+    if nav_name is not None:
+        nav = files[nav_name].decode("utf-8")
+        links = "".join(
+            f'<li><a href="{href}">{title}</a></li>' for href, title in toc_titles
+        )
+        nav = nav.replace("</ol>", links + "</ol>", 1)
+        files[nav_name] = nav.encode("utf-8")
+
+    tmp = f"{archive_path}.tmp"
+    with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as out:
+        out.writestr("mimetype", b"application/epub+zip", zipfile.ZIP_STORED)
+        for name in order:
+            if name == "mimetype" or name not in files:
+                continue
+            out.writestr(name, files[name])
+    import os
+
+    os.replace(tmp, archive_path)
+
+
+def _archive_segments(store: ExportViewStore, index: int) -> list[str]:
+    """Read the translated paragraphs the marker matcher needs for this chapter."""
+    try:
+        chapter = store.load_chapter(index)
+    except Exception:  # noqa: BLE001 - a chapter without notes simply gets none
+        return []
+    segments = getattr(chapter, "text_segments", None)
+    if segments is None:
+        return []
+    return [segment.target or "" for segment in segments]
+
+
 def _assemble_epub(
     store: ExportViewStore,
     source_path: str,
@@ -100,6 +216,9 @@ def _assemble_epub(
     )
     with publish_target(out_path) as temp_out:
         epub_native.export(source_path, temp_out, state)
+        # The engine packages the book; notes are added afterwards, because its options carry no
+        # notes input. Without this the template path — every EPUB and MinerU PDF — lost them.
+        _annotate_exported_archive(store, temp_out, m)
     return out_path
 
 

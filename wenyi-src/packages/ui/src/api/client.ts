@@ -343,7 +343,12 @@ export const api = {
     ),
 
   generateAnnotations: (pid: string, chapter: number) =>
-    request<{ job_id: number | null; kind: string; status: string }>(
+    request<{
+      job_id: string | null;
+      project_id: string | null;
+      kind: string;
+      status: string;
+    }>(
       `/projects/${pid}/annotations/${chapter}/generate`,
       { method: "POST" },
     ),

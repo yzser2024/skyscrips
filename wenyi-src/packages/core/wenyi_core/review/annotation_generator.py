@@ -185,10 +185,13 @@ def validate(
 
         # reader notes must be locatable; analysis may float free
         if kind not in ANALYSIS_KINDS:
-            resolved = anchor_of(excerpt or anchor, anchor)
-            haystack = "".join(squash(paragraphs[i]) for i in indices)
-            if squash(resolved) not in haystack:
-                stats.reject(passage_number, "anchor_not_found", anchor)
+            # The short anchor is the identity; the excerpt is only a description. Falling back to
+            # the excerpt here made every note about one sentence share an anchor and collide.
+            resolved = anchor_of(paragraphs[indices[0]] if indices else "", anchor or excerpt)
+            # Validate against a single paragraph, the same way locate() searches. Joining the
+            # passage let an anchor that spans two paragraphs pass and then vanish at export.
+            if not any(squash(resolved) in squash(paragraphs[i]) for i in indices):
+                stats.reject(passage_number, "anchor_not_found", anchor or excerpt)
                 continue
             anchor = resolved
         else:

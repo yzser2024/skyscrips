@@ -56,7 +56,15 @@ async def start_job(
             (
                 row
                 for row in jobs.list_jobs(pid)
-                if row.get("kind") == kind and row.get("status") in {"queued", "running"}
+                if row.get("kind") == kind
+                and row.get("status") in {"queued", "running"}
+                # Annotation jobs are per chapter. Without the chapter in the key, asking for a
+                # second chapter reuses the first chapter's job and silently queues nothing.
+                and (
+                    kind != "annotation"
+                    or (row.get("params") or {}).get("chapter_index")
+                    == (params or {}).get("chapter_index")
+                )
             ),
             None,
         )

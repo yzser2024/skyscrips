@@ -295,7 +295,7 @@ class Orchestrator:
             total_accepted += stats.accepted
             total_rejected += len(stats.rejected)
             if progress is not None:
-                progress(done, len(chapters), "progress.stage.annotation")
+                progress(done, len(chapters), f"progress.stage.annotation:{index + 1}")
 
         return {
             "chapters": len(chapters),
@@ -328,8 +328,12 @@ class Orchestrator:
             existing = AnnotationSet.from_dict(payload)
             existing.chapter = chapter
 
+        suppressed = {s for s in existing.suppressed}
         kept = {a.id: a for a in existing.annotations}
         for annotation in fresh.annotations:
+            # A note the editor deleted stays deleted; regenerating it would override them.
+            if annotation.anchor in suppressed:
+                continue
             previous = kept.get(annotation.id)
             if previous is None:
                 continue
@@ -346,7 +350,9 @@ class Orchestrator:
             merged.add(annotation)
         # Notes the fresh pass no longer produced but the editor accepted stay in the book.
         for annotation in kept.values():
-            if annotation.accepted:
+            # Required categories are kept unless explicitly deleted; only optional ones need an
+            # explicit accept, which is what makes Touhou notes opt-in.
+            if annotation.accepted or annotation.edited or not annotation.optional:
                 merged.add(annotation)
 
         return merged

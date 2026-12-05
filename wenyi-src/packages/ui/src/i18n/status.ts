@@ -17,6 +17,8 @@ const statuses: Record<string, [MessageKey, Tone]> = {
   preparing: ["api.preparing", "info"],
   translating: ["api.translating", "info"],
   reviewing: ["api.reviewingBook", "info"],
+  annotating: ["api.annotating", "info"],
+  annotated: ["api.annotated", "success"],
   autofixing: ["api.applyingAutofixes", "info"],
   postprocessing: ["api.postprocessing", "info"],
   pausing: ["api.pausing", "warning"],

@@ -759,6 +759,8 @@ const zhCN = {
   "annotations.finished": "注释已生成",
   "annotations.failed": "注释生成失败，请查看事件日志",
   "progress.stage.annotation": "正在生成注释，第 {count} 章",
+  "api.annotating": "生成注释中",
+  "api.annotated": "注释已生成",
 } satisfies Messages;
 
 export default zhCN;
