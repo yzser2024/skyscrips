@@ -91,7 +91,17 @@ MODULES = frozenset(
         "retrying",
         "translation",
         "sqlite",
-    }
+        "annotations",
+        "chapters",
+        "configuration",
+        "epub_writer",
+        "orchestrator",
+        "project_service",
+        "review",
+        "review_presentation",
+        "run_store",
+        "source_view",
+        "writer"}
 )
 STAGES = frozenset(
     {"bootstrap", "application", "runtime", "plugins", "listen", "running", "shutdown"}
@@ -207,6 +217,20 @@ def deliver(reporter: Reporter | None, event: str, **data: Any) -> None:
         reporter.emit(event, **data)
     elif local_diagnostics_enabled():
         record_local_event(event, data)
+
+
+def _route_module(template: str) -> str:
+    """Map a route template onto a module name the diagnostics schema accepts.
+
+    The attribute is restricted to MODULES, so this returns one of those names; the mapping keeps
+    the value informative without inventing a new field.
+    """
+    parts = [p for p in template.split("/") if p and not p.startswith("{")]
+    if not parts:
+        return "main"
+    if parts[0] == "projects" and len(parts) > 2:
+        return parts[2] if parts[2] in MODULES else "main"
+    return parts[0] if parts[0] in MODULES else "main"
 
 
 def failure_attributes(error: BaseException) -> dict:
@@ -516,6 +540,12 @@ class DiagnosticsMiddleware:
                 await self.app(asgi_scope, receive, observe)
         except Exception as error:
             fields.update(failure_attributes(error))
+            # Name the route so a failing endpoint is identifiable: the raw URL may carry user
+            # text, the route template never does.
+            route = asgi_scope.get("route")
+            template = getattr(route, "path", None)
+            if isinstance(template, str):
+                fields["module"] = _route_module(template)
             error_id = request_id
             if response_started:
                 raise
