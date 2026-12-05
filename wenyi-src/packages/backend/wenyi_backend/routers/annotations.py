@@ -232,6 +232,18 @@ def review_items_from_annotations(pid: str, chapters: str | None = None) -> dict
         storage.close()
 
 
+class AnnotationGenerateResult(BaseModel):
+    """The handle returned when an annotation run is queued.
+
+    Generation is asynchronous: one chapter can take minutes, longer than a browser request. The
+    per-chapter outcome is reported through the task channel, so this only carries the handle.
+    """
+
+    job_id: str | None = None
+    project_id: str | None = None
+    kind: str = "annotation"
+    status: str = "queued"
+
 @router.post("/generate", response_model=AnnotationGenerateResult)
 async def generate_annotations(pid: str) -> dict:
     """Queue the annotation pass for the whole book.
@@ -428,14 +440,3 @@ def _note_text(storage, annotation_id: str) -> str:
     return ""
 
 # ---------------------------------------------------------------- generation
-class AnnotationGenerateResult(BaseModel):
-    """The handle returned when an annotation run is queued.
-
-    Generation is asynchronous: one chapter can take minutes, longer than a browser request. The
-    per-chapter outcome is reported through the task channel, so this only carries the handle.
-    """
-
-    job_id: str | None = None
-    project_id: str | None = None
-    kind: str = "annotation"
-    status: str = "queued"

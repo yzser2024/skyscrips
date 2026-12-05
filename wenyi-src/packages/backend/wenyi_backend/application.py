@@ -108,6 +108,11 @@ def create_app(
         from .routers import annotations
 
         app.include_router(annotations.router)
-    except Exception:  # noqa: BLE001 - optional feature, never fatal at start-up
-        LOGGER.warning("Annotation routes unavailable; export and translation are unaffected")
+    except Exception as error:  # noqa: BLE001 - optional feature, never fatal at start-up
+        # Name the failure: a bare message turns any import-time bug into a silent 404 in the UI.
+        LOGGER.warning(
+            "Annotation routes unavailable (%s: %s); export and translation are unaffected",
+            type(error).__name__,
+            error,
+        )
     return app
