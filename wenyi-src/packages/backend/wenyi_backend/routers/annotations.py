@@ -232,6 +232,51 @@ def review_items_from_annotations(pid: str, chapters: str | None = None) -> dict
         storage.close()
 
 
+@router.post("/generate", response_model=AnnotationGenerateResult)
+async def generate_annotations(pid: str) -> dict:
+    """Queue the annotation pass for the whole book.
+
+    Notes describe the book as a whole, so the run always covers every translated chapter; asking
+    for one chapter would produce notes that cannot see the rest. Returns as soon as the job is
+    accepted, because a book takes far longer than an HTTP request.
+    """
+    require_project(pid)
+    storage = read_storage_for(pid)
+    try:
+        if not storage.exists():
+            raise HTTPException(409, "Prepare the book before writing annotations")
+        manifest = storage.load_manifest()
+        chapters = [c for c in manifest.get("chapters") or [] if isinstance(c, dict)]
+        if not chapters:
+            raise HTTPException(409, "Prepare the book before writing annotations")
+        translated = 0
+        for entry in chapters:
+            index = entry.get("index")
+            if not isinstance(index, int):
+                continue
+            try:
+                chapter = storage.load_chapter(index)
+            except (KeyError, FileNotFoundError):
+                continue
+            if chapter is not None and any(s.target for s in chapter.text_segments):
+                translated += 1
+        if not translated:
+            raise HTTPException(409, "Translate the book before annotating it")
+    finally:
+        storage.close()
+
+    from .dependencies import start_job
+
+    job = await start_job(pid, "annotation", params={})
+    job_id = job.get("job_id") if isinstance(job, dict) else None
+    return {
+        "job_id": str(job_id) if job_id is not None else None,
+        "project_id": pid,
+        "kind": "annotation",
+        "status": "queued",
+    }
+
+
 @router.get("/{ci}", response_model=AnnotationList)
 def list_annotations(pid: str, ci: int) -> dict:
     """Every note for one chapter, renumbered against the current translation."""
@@ -359,48 +404,3 @@ class AnnotationGenerateResult(BaseModel):
     project_id: str | None = None
     kind: str = "annotation"
     status: str = "queued"
-
-
-@router.post("/generate", response_model=AnnotationGenerateResult)
-async def generate_annotations(pid: str) -> dict:
-    """Queue the annotation pass for the whole book.
-
-    Notes describe the book as a whole, so the run always covers every translated chapter; asking
-    for one chapter would produce notes that cannot see the rest. Returns as soon as the job is
-    accepted, because a book takes far longer than an HTTP request.
-    """
-    require_project(pid)
-    storage = read_storage_for(pid)
-    try:
-        if not storage.exists():
-            raise HTTPException(409, "Prepare the book before writing annotations")
-        manifest = storage.load_manifest()
-        chapters = [c for c in manifest.get("chapters") or [] if isinstance(c, dict)]
-        if not chapters:
-            raise HTTPException(409, "Prepare the book before writing annotations")
-        translated = 0
-        for entry in chapters:
-            index = entry.get("index")
-            if not isinstance(index, int):
-                continue
-            try:
-                chapter = storage.load_chapter(index)
-            except (KeyError, FileNotFoundError):
-                continue
-            if chapter is not None and any(s.target for s in chapter.text_segments):
-                translated += 1
-        if not translated:
-            raise HTTPException(409, "Translate the book before annotating it")
-    finally:
-        storage.close()
-
-    from .dependencies import start_job
-
-    job = await start_job(pid, "annotation", params={})
-    job_id = job.get("job_id") if isinstance(job, dict) else None
-    return {
-        "job_id": str(job_id) if job_id is not None else None,
-        "project_id": pid,
-        "kind": "annotation",
-        "status": "queued",
-    }
