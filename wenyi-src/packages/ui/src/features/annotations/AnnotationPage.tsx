@@ -54,7 +54,7 @@ function ProjectAnnotations({ pid }: { pid: string }) {
     queryFn: () => api.listAnnotationIssues(pid),
   });
 
-  const items = useMemo<Note[]>(() => notes.data?.annotations ?? [], [notes.data]);
+  const items = useMemo<Note[]>(() => notes.data ?? [], [notes.data]);
   const current = items.find((item) => item.id === selected);
 
   const save = useMutation({
