@@ -50,6 +50,21 @@ const KINDS = [
 /** Kinds that explain the work rather than the world. */
 const ANALYSIS_KINDS = new Set(["plot", "character", "theme", "translation"]);
 
+/** Literal message keys per kind: `tr` accepts the key union, not a template string. */
+const KIND_KEYS = {
+  reference: "annotations.kind.reference",
+  institution: "annotations.kind.institution",
+  term: "annotations.kind.term",
+  language: "annotations.kind.language",
+  touhou: "annotations.kind.touhou",
+  plot: "annotations.kind.plot",
+  character: "annotations.kind.character",
+  theme: "annotations.kind.theme",
+  translation: "annotations.kind.translation",
+} as const;
+
+type KindKey = keyof typeof KIND_KEYS;
+
 export default function AnnotationPage() {
   const { pid = "" } = useParams();
   return <ProjectAnnotations key={pid} pid={pid} />;
@@ -252,7 +267,7 @@ function ProjectAnnotations({ pid }: { pid: string }) {
                     <option value="all">{tr("annotations.filterAll")}</option>
                     {KINDS.map((kind) => (
                       <option key={kind} value={kind}>
-                        {tr(`annotations.kind.${kind}`)}
+                        {tr(KIND_KEYS[kind as KindKey] ?? "annotations.kind.reference")}
                       </option>
                     ))}
                   </select>
@@ -479,7 +494,7 @@ function ProjectAnnotations({ pid }: { pid: string }) {
                     >
                       {KINDS.map((kind) => (
                         <option key={kind} value={kind}>
-                          {tr(`annotations.kind.${kind}`)}
+                          {tr(KIND_KEYS[kind as KindKey] ?? "annotations.kind.reference")}
                         </option>
                       ))}
                     </select>
