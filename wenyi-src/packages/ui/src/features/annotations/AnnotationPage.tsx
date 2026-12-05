@@ -41,8 +41,8 @@ function ProjectAnnotations({ pid }: { pid: string }) {
   const [chapter, setChapter] = useState(1);
   const [selected, setSelected] = useState<string>();
   const [draft, setDraft] = useState("");
-  // Chapter whose generation is still running; undefined when idle.
-  const [pendingChapter, setPendingChapter] = useState<number | undefined>();
+  // True while a whole-book run is outstanding.
+  const [pending, setPending] = useState(false);
 
   // A selection from the previous chapter would leave the right panel empty.
   useEffect(() => {
@@ -74,26 +74,26 @@ function ProjectAnnotations({ pid }: { pid: string }) {
 
   // Generation is a queued job: the POST only accepts it. The chapter travels with the request so
   // a later refresh targets the chapter that was queued, not whichever is on screen now.
+  // One job annotates the whole book: notes see every chapter, so there is no chapter to pick.
   const generate = useMutation({
-    mutationFn: (target: number) => api.generateAnnotations(pid, target),
-    onSuccess: (_accepted, target) => {
+    mutationFn: () => api.generateAnnotations(pid),
+    onSuccess: () => {
       toast.success(tr("annotations.queued"));
-      setPendingChapter(target);
+      setPending(true);
     },
   });
 
   // The project's own busy signal drives refreshes, the same way translation and review do. It
-  // clears whether the job succeeded or failed, so the indicator cannot get stuck the way a
-  // note-list poll would when a chapter legitimately ends with zero notes.
+  // clears whether the job succeeded or failed, so the indicator cannot stick.
   const project = useProjectQuery(pid);
 
   useEffect(() => {
-    if (pendingChapter === undefined) return;
+    if (!pending) return;
     if (isProjectBusy(project.data?.status)) return;
-    qc.invalidateQueries({ queryKey: ["annotations", pid, pendingChapter] });
+    qc.invalidateQueries({ queryKey: ["annotations", pid, chapter] });
     qc.invalidateQueries({ queryKey: ["annotationIssues", pid] });
-    setPendingChapter(undefined);
-  }, [project.data, pendingChapter, pid, qc]);
+    setPending(false);
+  }, [project.data, pending, pid, chapter, qc]);
 
   const remove = useMutation({
     mutationFn: (id: string) => api.deleteAnnotation(pid, chapter, id),
@@ -139,13 +139,11 @@ function ProjectAnnotations({ pid }: { pid: string }) {
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-3">
-              <Button onClick={() => generate.mutate(chapter)} disabled={generate.isPending}>
+              <Button onClick={() => generate.mutate()} disabled={generate.isPending}>
                 {generate.isPending ? tr("annotations.generating") : tr("annotations.generate")}
               </Button>
-              {pendingChapter !== undefined ? (
-                <p className="text-xs text-muted-foreground">
-                  {tr("annotations.running", { chapter: pendingChapter })}
-                </p>
+              {pending ? (
+                <p className="text-xs text-muted-foreground">{tr("annotations.runningBook")}</p>
               ) : null}
             </div>
             <p className="text-xs text-muted-foreground">{tr("annotations.hint")}</p>

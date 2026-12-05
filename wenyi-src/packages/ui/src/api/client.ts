@@ -342,16 +342,13 @@ export const api = {
       }`,
     ),
 
-  generateAnnotations: (pid: string, chapter: number) =>
+  generateAnnotations: (pid: string) =>
     request<{
       job_id: string | null;
       project_id: string | null;
       kind: string;
       status: string;
-    }>(
-      `/projects/${pid}/annotations/${chapter}/generate`,
-      { method: "POST" },
-    ),
+    }>(`/projects/${pid}/annotations/generate`, { method: "POST" }),
 };
 
 export const ACTIVE_STATUSES = [

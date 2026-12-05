@@ -749,7 +749,7 @@ const zhCN = {
   "annotations.reviewTitle": "注释修正",
   "annotations.reviewHint": "写注释时发现的翻译问题，逐条走与全文审校相同的写回流程。",
   "annotations.noIssues": "注释环节没有发现翻译问题。",
-  "annotations.generate": "生成本章注释",
+  "annotations.generate": "生成全书注释",
   "annotations.generating": "生成中…",
   "annotations.generated": "保留 {accepted} 条，丢弃 {rejected} 条",
   "annotations.generateResult": "{passages} 段共生成 {accepted} 条，丢弃 {rejected} 条",
@@ -761,6 +761,7 @@ const zhCN = {
   "progress.stage.annotation": "正在生成注释，第 {count} 章",
   "api.annotating": "生成注释中",
   "api.annotated": "注释已生成",
+  "annotations.runningBook": "正在生成全书注释…",
 } satisfies Messages;
 
 export default zhCN;

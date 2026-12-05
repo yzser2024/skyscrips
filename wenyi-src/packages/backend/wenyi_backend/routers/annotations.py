@@ -361,32 +361,42 @@ class AnnotationGenerateResult(BaseModel):
     status: str = "queued"
 
 
-@router.post("/{ci}/generate", response_model=AnnotationGenerateResult)
-async def generate_for_chapter(pid: str, ci: int) -> dict:
-    """Queue the annotation pass for one chapter.
+@router.post("/generate", response_model=AnnotationGenerateResult)
+async def generate_annotations(pid: str) -> dict:
+    """Queue the annotation pass for the whole book.
 
-    Returns as soon as the job is accepted: a chapter takes minutes, which outlives an HTTP
-    request. Progress arrives through the task channel the other workflows already use.
+    Notes describe the book as a whole, so the run always covers every translated chapter; asking
+    for one chapter would produce notes that cannot see the rest. Returns as soon as the job is
+    accepted, because a book takes far longer than an HTTP request.
     """
     require_project(pid)
     storage = read_storage_for(pid)
     try:
         if not storage.exists():
             raise HTTPException(409, "Prepare the book before writing annotations")
-        try:
-            chapter = storage.load_chapter(ci)
-        except (KeyError, FileNotFoundError):
-            raise HTTPException(404, "Chapter not found") from None
-        if chapter is None:
-            raise HTTPException(404, "Chapter not found")
-        if not any(segment.target for segment in chapter.text_segments):
-            raise HTTPException(409, "Translate the chapter before annotating it")
+        manifest = storage.load_manifest()
+        chapters = [c for c in manifest.get("chapters") or [] if isinstance(c, dict)]
+        if not chapters:
+            raise HTTPException(409, "Prepare the book before writing annotations")
+        translated = 0
+        for entry in chapters:
+            index = entry.get("index")
+            if not isinstance(index, int):
+                continue
+            try:
+                chapter = storage.load_chapter(index)
+            except (KeyError, FileNotFoundError):
+                continue
+            if chapter is not None and any(s.target for s in chapter.text_segments):
+                translated += 1
+        if not translated:
+            raise HTTPException(409, "Translate the book before annotating it")
     finally:
         storage.close()
 
     from .dependencies import start_job
 
-    job = await start_job(pid, "annotation", params={"chapter_index": ci})
+    job = await start_job(pid, "annotation", params={})
     job_id = job.get("job_id") if isinstance(job, dict) else None
     return {
         "job_id": str(job_id) if job_id is not None else None,

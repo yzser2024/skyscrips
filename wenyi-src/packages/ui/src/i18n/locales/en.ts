@@ -771,7 +771,7 @@ const en = {
   "annotations.reviewTitle": "Annotation review",
   "annotations.reviewHint": "Translation problems raised by the annotation pass. Each is fixed through the same review path.",
   "annotations.noIssues": "No translation problems reported by annotations.",
-  "annotations.generate": "Write notes for this chapter",
+  "annotations.generate": "Write notes for the whole book",
   "annotations.generating": "Writing…",
   "annotations.generated": "{accepted} notes kept, {rejected} discarded",
   "annotations.generateResult": "{accepted} notes from {passages} passages, {rejected} discarded",
@@ -783,6 +783,7 @@ const en = {
   "progress.stage.annotation": "Writing notes, chapter {count}",
   "api.annotating": "Annotating",
   "api.annotated": "Annotated",
+  "annotations.runningBook": "Writing notes for the whole book…",
 } as const;
 
 export default en;

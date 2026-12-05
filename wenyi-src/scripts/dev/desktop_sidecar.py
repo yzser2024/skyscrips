@@ -306,6 +306,10 @@ def build() -> None:
             # ``from wenyi_core import Translator`` resolves the step when it is first used.
             "--collect-submodules",
             "wenyi_core.steps",
+            # The annotation generator is imported inside a function, so static analysis misses
+            # it; collecting the package keeps it in the bundle.
+            "--collect-submodules",
+            "wenyi_core.review",
             "--collect-submodules",
             "uvicorn",
             "--collect-submodules",
