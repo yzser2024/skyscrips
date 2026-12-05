@@ -7,7 +7,7 @@ import { PageContainer, PageHeader } from "../../components/layout/AppLayout";
 import { Button } from "../../components/ui/button";
 import { Card, CardContent } from "../../components/ui/card";
 import { ErrorNotice } from "../../components/ui/data";
-import { Input, Label } from "../../components/ui/form";
+import { Label } from "../../components/ui/form";
 import { useI18n } from "../../i18n";
 import { cn } from "../../lib/utils";
 import { toast } from "../../lib/toast";
@@ -38,21 +38,15 @@ export default function AnnotationPage() {
 function ProjectAnnotations({ pid }: { pid: string }) {
   const tr = useI18n().t;
   const qc = useQueryClient();
-  const [chapter, setChapter] = useState(1);
   const [selected, setSelected] = useState<string>();
   const [draft, setDraft] = useState("");
   // True while a whole-book run is outstanding.
   const [pending, setPending] = useState(false);
 
-  // A selection from the previous chapter would leave the right panel empty.
-  useEffect(() => {
-    setSelected(undefined);
-    setDraft("");
-  }, [chapter]);
-
+  // One call spans the book: notes describe the whole work, so there is no chapter to choose.
   const notes = useQuery({
-    queryKey: ["annotations", pid, chapter],
-    queryFn: () => api.listAnnotations(pid, chapter),
+    queryKey: ["annotations", pid],
+    queryFn: () => api.listAllAnnotations(pid),
   });
 
   const issues = useQuery({
@@ -64,17 +58,15 @@ function ProjectAnnotations({ pid }: { pid: string }) {
   const current = items.find((item) => item.id === selected);
 
   const save = useMutation({
-    mutationFn: (payload: { id: string; note: string }) =>
-      api.patchAnnotation(pid, chapter, payload.id, { note: payload.note }),
+    mutationFn: (payload: { id: string; note: string; chapter: number }) =>
+      api.patchAnnotation(pid, payload.chapter, payload.id, { note: payload.note }),
     onSuccess: () => {
       toast.success(tr("annotations.saved"));
-      qc.invalidateQueries({ queryKey: ["annotations", pid, chapter] });
+      qc.invalidateQueries({ queryKey: ["annotations", pid] });
     },
   });
 
-  // Generation is a queued job: the POST only accepts it. The chapter travels with the request so
-  // a later refresh targets the chapter that was queued, not whichever is on screen now.
-  // One job annotates the whole book: notes see every chapter, so there is no chapter to pick.
+  // One job annotates the whole book; the project's busy state reports when it finishes.
   const generate = useMutation({
     mutationFn: () => api.generateAnnotations(pid),
     onSuccess: () => {
@@ -90,17 +82,18 @@ function ProjectAnnotations({ pid }: { pid: string }) {
   useEffect(() => {
     if (!pending) return;
     if (isProjectBusy(project.data?.status)) return;
-    qc.invalidateQueries({ queryKey: ["annotations", pid, chapter] });
+    qc.invalidateQueries({ queryKey: ["annotations", pid] });
     qc.invalidateQueries({ queryKey: ["annotationIssues", pid] });
     setPending(false);
-  }, [project.data, pending, pid, chapter, qc]);
+  }, [project.data, pending, pid, qc]);
 
   const remove = useMutation({
-    mutationFn: (id: string) => api.deleteAnnotation(pid, chapter, id),
+    mutationFn: (target: { id: string; chapter: number }) =>
+      api.deleteAnnotation(pid, target.chapter, target.id),
     onSuccess: () => {
       toast.success(tr("annotations.removed"));
       setSelected(undefined);
-      qc.invalidateQueries({ queryKey: ["annotations", pid, chapter] });
+      qc.invalidateQueries({ queryKey: ["annotations", pid] });
     },
   });
 
@@ -115,21 +108,6 @@ function ProjectAnnotations({ pid }: { pid: string }) {
         <Card>
           <CardContent className="p-4 space-y-3">
             <div className="flex flex-wrap items-end gap-3">
-              <div>
-                <Label htmlFor="annotation-chapter">{tr("annotations.chapter")}</Label>
-                <Input
-                  id="annotation-chapter"
-                  type="number"
-                  min={0}
-                  className="mt-1 w-24"
-                  value={chapter}
-                  onChange={(event) => {
-                    // Clearing the box would otherwise request chapter 0, which has no meaning.
-                    const next = Number(event.target.value);
-                    if (Number.isFinite(next) && next >= 1) setChapter(next);
-                  }}
-                />
-              </div>
               <p className="text-sm text-muted-foreground">
                 {tr("annotations.summary", {
                   total: items.length,
@@ -175,7 +153,9 @@ function ProjectAnnotations({ pid }: { pid: string }) {
                             {" "}
                             {item.excerpt || item.anchor.slice(0, 24)}
                           </span>
-                          <span className="text-xs text-muted-foreground">{item.kind}</span>
+                          <span className="text-xs text-muted-foreground">
+                            {tr("annotations.chapterShort", { chapter: item.chapter })} · {item.kind}
+                          </span>
                         </span>
                         <span className="mt-1 block text-xs text-muted-foreground line-clamp-2">
                           {item.note}
@@ -219,14 +199,16 @@ function ProjectAnnotations({ pid }: { pid: string }) {
                   ) : null}
                   <div className="flex flex-wrap gap-2">
                     <Button
-                      onClick={() => save.mutate({ id: current.id, note: draft })}
+                      onClick={() =>
+                      save.mutate({ id: current.id, note: draft, chapter: current.chapter })
+                    }
                       disabled={save.isPending || draft.trim() === current.note}
                     >
                       {tr("common.save")}
                     </Button>
                     <Button
                       variant="outline"
-                      onClick={() => remove.mutate(current.id)}
+                      onClick={() => remove.mutate({ id: current.id, chapter: current.chapter })}
                       disabled={remove.isPending}
                     >
                       {tr("annotations.remove")}

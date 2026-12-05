@@ -762,6 +762,7 @@ const zhCN = {
   "api.annotating": "生成注释中",
   "api.annotated": "注释已生成",
   "annotations.runningBook": "正在生成全书注释…",
+  "annotations.chapterShort": "第 {chapter} 章",
 } satisfies Messages;
 
 export default zhCN;

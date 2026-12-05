@@ -348,7 +348,22 @@ export const api = {
       project_id: string | null;
       kind: string;
       status: string;
-    }>(`/projects/${pid}/annotations/generate`, { method: "POST" }),
+    }>(`/projects/${pid}/annotations/generate`, { method: "POST" }),  listAllAnnotations: (pid: string) =>
+    request<
+      {
+        id: string;
+        chapter: number;
+        kind: string;
+        anchor: string;
+        excerpt: string;
+        note: string;
+        number: number;
+        optional: boolean;
+        accepted: boolean;
+        issue: { detail: string; suggestion: string } | null;
+      }[]
+    >(`/projects/${pid}/annotations/all`),
+
 };
 
 export const ACTIVE_STATUSES = [

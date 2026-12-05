@@ -277,6 +277,41 @@ async def generate_annotations(pid: str) -> dict:
     }
 
 
+@router.get("/all", response_model=list[AnnotationPayload])
+def list_all_annotations(pid: str) -> list[dict]:
+    """Every note in the book, each carrying its chapter.
+
+    The page no longer picks a chapter, so it needs one call that spans the book. Ordering is by
+    chapter then by the note's position, which is also the order the export numbers them.
+    """
+    require_project(pid)
+    storage = read_storage_for(pid)
+    payload: list[dict] = []
+    try:
+        if not storage.exists():
+            return payload
+        manifest = storage.load_manifest()
+        chapters = [c for c in manifest.get("chapters") or [] if isinstance(c, dict)]
+        for entry in chapters:
+            index = entry.get("index")
+            if not isinstance(index, int):
+                continue
+            try:
+                value = _load(storage, index)
+            except Exception:  # noqa: BLE001 - a chapter without notes is normal
+                continue
+            paragraphs = _chapter_paragraphs(storage, index)
+            order = {a.id: a for a in value.renumber(paragraphs)}
+            for annotation in value.annotations:
+                if annotation.is_analysis or annotation.id in order:
+                    item = _to_payload(order.get(annotation.id, annotation))
+                    item["chapter"] = index
+                    payload.append(item)
+    finally:
+        storage.close()
+    return payload
+
+
 @router.get("/{ci}", response_model=AnnotationList)
 def list_annotations(pid: str, ci: int) -> dict:
     """Every note for one chapter, renumbered against the current translation."""

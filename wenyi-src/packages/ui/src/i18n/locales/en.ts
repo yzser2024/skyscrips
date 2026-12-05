@@ -784,6 +784,7 @@ const en = {
   "api.annotating": "Annotating",
   "api.annotated": "Annotated",
   "annotations.runningBook": "Writing notes for the whole book…",
+  "annotations.chapterShort": "Ch. {chapter}",
 } as const;
 
 export default en;
