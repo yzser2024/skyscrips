@@ -89,8 +89,7 @@ def render_export(
                 about_page=about_page,
             )
             persist_plan(storage, plan)
-            assemble(
-                snapshot,
+            assemble(                snapshot,
                 source,
                 out_path=out_path,
                 out_format=fmt,
@@ -100,7 +99,9 @@ def render_export(
                 preserve_source_style=preserve_source_style,
                 babeldoc_timeout=config.pipeline.babeldoc_timeout,
                 language_policy=plan,
-            )
+        include_plot=config.pipeline.annotation_include_plot,
+        include_optional=config.pipeline.annotation_include_optional,
+    )
         if source_sha256(source) != source_digest:
             raise ValueError("Source changed during export; ensure the file is stable and retry")
         return out_path

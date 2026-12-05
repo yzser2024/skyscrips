@@ -45,6 +45,8 @@ def _annotate_exported_archive(
     store: ExportViewStore,
     archive_path: str,
     manifest: dict,
+    include_plot: bool = False,
+    include_optional: bool = False,
 ) -> None:
     """Inject note markers and note pages into the archive the native engine just wrote.
 
@@ -89,7 +91,14 @@ def _annotate_exported_archive(
         ).strip() or f"第 {index} 章"
         body = files[doc_name].decode("utf-8")
         markup, notes, notes_name = _annotate_chapter(
-            store, index, doc_name, title, body, _archive_segments(store, index)
+            store,
+            index,
+            doc_name,
+            title,
+            body,
+            _archive_segments(store, index),
+            include_plot=include_plot,
+            include_optional=include_optional,
         )
         if notes is None:
             continue
@@ -167,6 +176,8 @@ def _assemble_epub(
     preserve_source_style: bool = False,
     about: AboutPage | None = None,
     warnings: list[str] | None = None,
+    include_plot: bool = False,
+    include_optional: bool = False,
 ) -> str:
     """Copy the EPUB and replace physical body resources, exact TOC titles and target-language
     metadata.
@@ -218,7 +229,9 @@ def _assemble_epub(
         epub_native.export(source_path, temp_out, state)
         # The engine packages the book; notes are added afterwards, because its options carry no
         # notes input. Without this the template path — every EPUB and MinerU PDF — lost them.
-        _annotate_exported_archive(store, temp_out, m)
+        _annotate_exported_archive(
+            store, temp_out, m, include_plot=include_plot, include_optional=include_optional
+        )
     return out_path
 
 
@@ -271,6 +284,9 @@ def _annotate_chapter(
     title: str,
     content: str,
     segments: list[str],
+    *,
+    include_plot: bool = False,
+    include_optional: bool = False,
 ) -> tuple[str, object | None, str | None]:
     """Insert markers into a chapter and build its notes page.
 
@@ -290,6 +306,14 @@ def _annotate_chapter(
     value = _load_annotations(store, chapter_index)
     if value is None or not value.annotations:
         return content, None, None
+
+    # Apply the two switches the page exposes, so the book matches what the switches say.
+    chosen = value.exportable(
+        include_plot=include_plot, include_optional=include_optional
+    )
+    if not chosen:
+        return content, None, None
+    value.annotations = chosen
 
     ordered = renumber_for(segments, value)
     if not ordered:
@@ -315,6 +339,8 @@ def _build_epub_from_chapters(
     preserve_source_style: bool = False,
     about: AboutPage | None = None,
     warnings: list[str] | None = None,
+    include_plot: bool = False,
+    include_optional: bool = False,
 ) -> str:
     """Build a standard EPUB3 from chapters when no original EPUB template exists."""
     m = store.load_manifest()
@@ -406,7 +432,14 @@ def _build_epub_from_chapters(
         )
         chapters.append(EpubChapter(fname, ch_title, content))
         _markup, _notes, _notes_name = _annotate_chapter(
-            store, c['index'], fname, ch_title, content, [segment.target or "" for segment in ch.segments]
+            store,
+            c['index'],
+            fname,
+            ch_title,
+            content,
+            [segment.target or "" for segment in ch.segments],
+            include_plot=include_plot,
+            include_optional=include_optional,
         )
         if _notes:
             chapters[-1] = EpubChapter(fname, ch_title, _markup)
@@ -476,6 +509,8 @@ def _build_epub_from_html_templates(
     preserve_source_style: bool = False,
     about: AboutPage | None = None,
     warnings: list[str] | None = None,
+    include_plot: bool = False,
+    include_optional: bool = False,
 ) -> str:
     """Build EPUB from rendered HTML templates and package their media resources."""
     manifest = store.load_manifest()
@@ -534,6 +569,8 @@ def _build_epub_from_html_templates(
             chapter_title,
             content,
             [segment.target or "" for segment in getattr(chapter, "segments", [])],
+            include_plot=include_plot,
+            include_optional=include_optional,
         )
         if _notes:
             content = _markup

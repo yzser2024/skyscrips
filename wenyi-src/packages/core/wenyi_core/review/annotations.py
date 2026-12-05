@@ -218,6 +218,30 @@ class AnnotationSet:
                 self.suppressed.append(annotation.anchor)
         return True
 
+    def exportable(
+        self, *, include_plot: bool = False, include_optional: bool = False
+    ) -> list[Annotation]:
+        """The notes that belong in the exported book, under the caller's two settings.
+
+        The switches are the whole decision: a note is included because its class is switched on,
+        not because someone had accepted it earlier. A translation problem is never a note about
+        the book — it is fixed in the issue section — so no switch can put it in the export.
+        """
+        chosen: list[Annotation] = []
+        for annotation in self.annotations:
+            if annotation.kind == "translation":
+                continue
+            if annotation.kind in OPTIONAL_KINDS:
+                if include_optional:
+                    chosen.append(annotation)
+                continue
+            if annotation.is_analysis:
+                if include_plot:
+                    chosen.append(annotation)
+                continue
+            chosen.append(annotation)
+        return chosen
+
     def reader_notes(self) -> list[Annotation]:
         """Notes that belong in the book, in reading order.
 
@@ -299,3 +323,17 @@ def annotation_issue(annotation: Annotation, *, detail: str, suggestion: str) ->
 def artifact_key(chapter: int) -> str:
     """Storage path for one chapter's notes."""
     return f"annotations/chapter-{chapter}.json"
+
+
+def run_artifact_key(run_id: str, chapter: int) -> str:
+    """Storage path for one chapter's notes inside a specific run.
+
+    Every generation writes its own copy here before touching the live artifacts, so a rerun can
+    never destroy the previous result and the page can show past runs.
+    """
+    return f"annotations/runs/{run_id}/chapter-{chapter}.json"
+
+
+def run_index_key(run_id: str) -> str:
+    """Storage path for the summary a run directory carries."""
+    return f"annotations/runs/{run_id}/run.json"

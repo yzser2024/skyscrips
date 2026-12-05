@@ -72,6 +72,8 @@ def assemble(
     babeldoc_timeout: float = 600.0,
     language_policy: PolicyPlan | None = None,
     warnings: list[str] | None = None,
+    include_plot: bool = False,
+    include_optional: bool = False,
 ) -> str:
     """Generate translated output, defaulting to PDF for BabelDOC state and EPUB otherwise.
     EPUB input reuses the original layout and resources; template-free input produces a
@@ -189,6 +191,9 @@ def assemble(
     # boilerplate rather than book content, and readers expect the export to end with the
     # book's own back matter.
     about = None
+    # The annotation page's switches decide which notes belong in the book; export must read the
+    # same settings or the switches only change the page.
+    # Read as parameters: this module has no Config in scope, and formats must not import it.
     if uses_epub_template(m["fmt"], meta):
         writer = _assemble_epub
     elif m["fmt"] == "html":
@@ -205,6 +210,8 @@ def assemble(
         preserve_source_style=preserve_source_style,
         about=about,
         warnings=collected_warnings,
+        include_plot=include_plot,
+        include_optional=include_optional,
     )
     if collected_warnings:
         for message in collected_warnings:

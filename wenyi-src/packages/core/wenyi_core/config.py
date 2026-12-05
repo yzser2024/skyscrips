@@ -88,6 +88,9 @@ pipeline:
   synopsis_reduce_tokens: 12000 # Maximum joined digest tokens per merge and per generated summary
   annotation_alignment: true # Align translated annotations; EPUB uses fallback markers, PDF omits failed items
   annotation_alignment_concurrency: 4 # Maximum concurrent per-annotation requests for a logical paragraph with multiple annotations
+  annotation_include_plot: false # Include plot/character/theme notes in the exported book; they are analysis, not reader notes
+  annotation_include_optional: false # Include derivative-work notes (Touhou references and the like) in the exported book
+  annotation_fandom: "" # Name of the derivative work this book belongs to, used to label optional notes
   review_concurrency: 4 # Concurrent review blocks over a read-only translation/glossary snapshot; 1 runs serially
   concurrency_limit: 3 # Simultaneous model requests while the upstream keeps up
   concurrency_throttled: 2 # Simultaneous requests after a 503/429 until the hold expires
@@ -187,6 +190,13 @@ class PipelineConfig(BaseModel):
     # For multiple annotations in a logical paragraph, align each with a concurrent request.
     # This limit bounds concurrency and avoids all markers falling back after one bad response.
     annotation_alignment_concurrency: int = 4
+    # Notes that explain the work rather than the world are analysis; they stay out of the book
+    # unless asked for. This is what the annotation page's two switches write.
+    annotation_include_plot: bool = False
+    # Derivative-work notes (Touhou references and the like) are opt-in for the same reason.
+    annotation_include_optional: bool = False
+    # Which derivative work this book belongs to, so the optional class can name it.
+    annotation_fandom: str = ""
     review_concurrency: int = (
         4  # Concurrent review blocks; capped by concurrency_limit
     )

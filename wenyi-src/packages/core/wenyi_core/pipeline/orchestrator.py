@@ -11,6 +11,7 @@ agents/ingest/glossary/assemble/RunStore. Lower layers must never import this mo
 """
 
 from __future__ import annotations
+from datetime import datetime, timezone
 
 from collections.abc import Callable
 from typing import Any
@@ -228,8 +229,13 @@ class Orchestrator:
         from wenyi_core import AnnotationSet, generate_chapter
 
         from wenyi_core.review.annotation_client import make_complete
-        from wenyi_core.review.annotations import artifact_key
+        from wenyi_core.review.annotations import (
+            artifact_key,
+            run_artifact_key,
+            run_index_key,
+        )
 
+        run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
         manifest = store.load_manifest()
         chapters = [c for c in manifest.get("chapters") or [] if isinstance(c, dict)]
         if only_chapter is not None:
@@ -262,6 +268,7 @@ class Orchestrator:
 
         total_accepted = 0
         total_rejected = 0
+        total_notes = 0
         for done, entry in enumerate(chapters, 1):
             index = entry.get("index")
             if not isinstance(index, int):
@@ -290,17 +297,34 @@ class Orchestrator:
 
             merged = self._merge_annotations(store, index, result, paragraphs, artifact_key)
             merged.renumber(paragraphs)
-            store.write_artifact(artifact_key(index), merged.to_dict())
+            payload = merged.to_dict()
+            store.write_artifact(artifact_key(index), payload)
+            # Snapshot before the next run can overwrite it, and keep the run list discoverable.
+            store.write_artifact(run_artifact_key(run_id, index), payload)
+            total_notes += len(payload.get("annotations") or [])
 
             total_accepted += stats.accepted
             total_rejected += len(stats.rejected)
             if progress is not None:
                 progress(done, len(chapters), f"progress.stage.annotation:{index + 1}")
 
+        store.write_artifact(
+            run_index_key(run_id),
+            {
+                "run_id": run_id,
+                "created_at": datetime.now(timezone.utc).isoformat(),
+                "chapters": len(chapters),
+                "accepted": total_accepted,
+                "rejected": total_rejected,
+                "notes": total_notes,
+                "synopsis_used": bool(synopsis),
+            },
+        )
         return {
             "chapters": len(chapters),
             "accepted": total_accepted,
             "rejected": total_rejected,
+            "run_id": run_id,
         }
 
     def _merge_annotations(

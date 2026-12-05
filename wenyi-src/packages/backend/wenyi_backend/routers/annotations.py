@@ -315,13 +315,179 @@ def list_all_annotations(pid: str) -> list[dict]:
             paragraphs = _chapter_paragraphs(storage, index)
             order = {a.id: a for a in value.renumber(paragraphs)}
             for annotation in value.annotations:
-                if annotation.is_analysis or annotation.id in order:
-                    item = _to_payload(order.get(annotation.id, annotation))
-                    item["chapter"] = index
-                    payload.append(item)
+                # Every note is listed, including one whose anchor no longer locates: the reader
+                # can still see and edit it, and dropping it would make the list disagree with the
+                # artifact on disk.
+                item = _to_payload(order.get(annotation.id, annotation))
+                item["chapter"] = index
+                payload.append(item)
     finally:
         storage.close()
     return payload
+
+
+# ---------------------------------------------------------------- settings and runs
+class AnnotationSettings(BaseModel):
+    """What the page's switches control."""
+
+    include_plot: bool = False
+    include_optional: bool = False
+    fandom: str = ""
+
+
+class AnnotationSettingsPatch(BaseModel):
+    include_plot: bool | None = None
+    include_optional: bool | None = None
+    fandom: str | None = None
+
+
+def _pipeline_config(project: dict) -> Any:
+    """This project's pipeline settings, already merged with the global defaults."""
+    from .dependencies import effective_config
+
+    return effective_config(project).pipeline
+
+
+def _save_pipeline_config(pid: str, updates: dict[str, Any]) -> None:
+    """Persist pipeline settings for one project, leaving every other field untouched.
+
+    The document is built from the effective config and written whole, which is the contract
+    `repository.set_project_config` expects; only the keys in `updates` change.
+    """
+    from ..config_documents import project_document
+    from ..context import current_context
+    from .dependencies import effective_config
+
+    context = current_context()
+    project = require_project(pid)
+    document = project_document(effective_config(project))
+    pipeline = dict(document.get("pipeline") or {})
+    pipeline.update(updates)
+    document["pipeline"] = pipeline
+    # The Web adapter exposes set_project_config but not transaction(); it opens and commits its
+    # own connection when none is passed, which both platforms support.
+    context.repository.set_project_config(pid, document)
+
+
+@router.get("/settings", response_model=AnnotationSettings)
+def get_annotation_settings(pid: str) -> dict:
+    """Read the switches that decide what export includes."""
+    project = require_project(pid)
+    pipeline = _pipeline_config(project)
+    return {
+        "include_plot": bool(getattr(pipeline, "annotation_include_plot", False)),
+        "include_optional": bool(getattr(pipeline, "annotation_include_optional", False)),
+        "fandom": str(getattr(pipeline, "annotation_fandom", "") or ""),
+    }
+
+
+@router.patch("/settings", response_model=AnnotationSettings)
+def patch_annotation_settings(pid: str, body: AnnotationSettingsPatch) -> dict:
+    """Save the switches, so export and the page agree on what belongs in the book."""
+    updates: dict[str, Any] = {}
+    if body.include_plot is not None:
+        updates["annotation_include_plot"] = body.include_plot
+    if body.include_optional is not None:
+        updates["annotation_include_optional"] = body.include_optional
+    if body.fandom is not None:
+        updates["annotation_fandom"] = body.fandom.strip()
+    if updates:
+        _save_pipeline_config(pid, updates)
+    return get_annotation_settings(pid)
+
+
+class AnnotationRun(BaseModel):
+    run_id: str
+    created_at: str = ""
+    chapters: int = 0
+    accepted: int = 0
+    rejected: int = 0
+    notes: int = 0
+
+
+@router.get("/runs", response_model=list[AnnotationRun])
+def list_annotation_runs(pid: str) -> list[dict]:
+    """Past generation runs, newest first, the way review lists its runs."""
+    require_project(pid)
+    storage = read_storage_for(pid)
+    runs: list[dict] = []
+    try:
+        if not storage.exists():
+            return runs
+        for key in storage.list_artifacts("annotations/runs/"):
+            if not key.endswith("/run.json"):
+                continue
+            try:
+                payload = storage.read_artifact(key)
+            except Exception:  # noqa: BLE001 - a damaged snapshot should not hide the rest
+                continue
+            if isinstance(payload, str):
+                try:
+                    payload = json.loads(payload)
+                except ValueError:
+                    continue
+            if isinstance(payload, dict):
+                runs.append(payload)
+    finally:
+        storage.close()
+    runs.sort(key=lambda item: str(item.get("created_at") or ""), reverse=True)
+    return runs
+
+
+class AnnotationRework(BaseModel):
+    ids: list[str]
+    instruction: str
+
+
+@router.post("/rework", response_model=list[AnnotationPayload])
+def rework_annotations(pid: str, body: AnnotationRework) -> list[dict]:
+    """Send selected notes back to the model with a short instruction.
+
+    Returns the proposed rewrites without saving them: the editor compares them against the
+    current text and decides, which is the same contract the review applying flow uses.
+    """
+    require_project(pid)
+    if not body.ids:
+        raise HTTPException(400, "Select at least one note")
+    instruction = body.instruction.strip()
+    if not instruction:
+        raise HTTPException(400, "Describe what should change")
+
+    storage = read_storage_for(pid)
+    try:
+        if not storage.exists():
+            raise HTTPException(409, "Prepare the book before working on annotations")
+        wanted = set(body.ids)
+        targets: list[tuple[int, Any]] = []
+        manifest = storage.load_manifest()
+        for entry in manifest.get("chapters") or []:
+            index = entry.get("index") if isinstance(entry, dict) else None
+            if not isinstance(index, int):
+                continue
+            for annotation in _load(storage, index).annotations:
+                if annotation.id in wanted:
+                    targets.append((index, annotation))
+        if not targets:
+            raise HTTPException(404, "No matching notes")
+    finally:
+        storage.close()
+
+    from ..context import current_context
+    from .dependencies import effective_config
+
+    from wenyi_core.review.annotation_client import make_complete
+    from wenyi_core.review.annotation_rework import propose_rewrites
+
+    config = effective_config(require_project(pid))
+    complete = make_complete(current_context().build_client(config))
+
+    proposed = propose_rewrites(
+        targets,
+        instruction=instruction,
+        complete=complete,
+        fandom=getattr(config.pipeline, "annotation_fandom", "") or "",
+    )
+    return [_to_payload(annotation) for annotation in proposed]
 
 
 @router.get("/{ci}", response_model=AnnotationList)

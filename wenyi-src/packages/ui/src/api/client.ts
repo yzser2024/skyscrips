@@ -363,6 +363,68 @@ export const api = {
         issue: { detail: string; suggestion: string } | null;
       }[]
     >(`/projects/${pid}/annotations/all`),
+  getAnnotationSettings: (pid: string) =>
+    request<{ include_plot: boolean; include_optional: boolean; fandom: string }>(
+      `/projects/${pid}/annotations/settings`,
+    ),
+
+  patchAnnotationSettings: (
+    pid: string,
+    body: { include_plot?: boolean; include_optional?: boolean; fandom?: string },
+  ) =>
+    request<{ include_plot: boolean; include_optional: boolean; fandom: string }>(
+      `/projects/${pid}/annotations/settings`,
+      { method: "PATCH", body: JSON.stringify(body) },
+    ),
+
+  listAnnotationRuns: (pid: string) =>
+    request<
+      {
+        run_id: string;
+        created_at: string;
+        chapters: number;
+        accepted: number;
+        rejected: number;
+        notes: number;
+      }[]
+    >(`/projects/${pid}/annotations/runs`),
+
+  reworkAnnotations: (pid: string, ids: string[], instruction: string) =>
+    request<
+      {
+        id: string;
+        chapter: number;
+        kind: string;
+        anchor: string;
+        excerpt: string;
+        note: string;
+        number: number;
+        optional: boolean;
+        accepted: boolean;
+        issue: { detail: string; suggestion: string } | null;
+      }[]
+    >(`/projects/${pid}/annotations/rework`, {
+      method: "POST",
+      body: JSON.stringify({ ids, instruction }),
+    }),
+
+  setAnnotationKind: (pid: string, chapter: number, id: string, kind: string) =>
+    request<{
+      id: string;
+      chapter: number;
+      kind: string;
+      anchor: string;
+      excerpt: string;
+      note: string;
+      number: number;
+      optional: boolean;
+      accepted: boolean;
+      issue: { detail: string; suggestion: string } | null;
+    }>(`/projects/${pid}/annotations/${chapter}/${id}`, {
+      method: "PATCH",
+      body: JSON.stringify({ kind }),
+    }),
+
 
 };
 
