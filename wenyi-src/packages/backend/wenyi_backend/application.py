@@ -3,6 +3,9 @@
 from __future__ import annotations
 
 import hmac
+import logging
+
+LOGGER = logging.getLogger(__name__)
 from typing import Final, cast
 
 from fastapi import FastAPI, Request
@@ -17,7 +20,6 @@ from .context import BackendContext, ContextMiddleware
 from .errors import ApiError, api_error_handler, http_exception_handler
 from .request_context import RequestContextMiddleware
 from .routers import (
-    annotations,
     chapters,
     configuration,
     events,
@@ -93,7 +95,6 @@ def create_app(
         chapters,
         glossary,
         review,
-        annotations,
         style,
         export,
         events,
@@ -101,4 +102,12 @@ def create_app(
         metrics,
     ):
         app.include_router(module.router)
+    # Notes are an optional feature. A build that ships without the annotation modules must still
+    # start: failing to register the router is a missing capability, not a broken engine.
+    try:
+        from .routers import annotations
+
+        app.include_router(annotations.router)
+    except Exception:  # noqa: BLE001 - optional feature, never fatal at start-up
+        LOGGER.warning("Annotation routes unavailable; export and translation are unaffected")
     return app

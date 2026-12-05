@@ -235,7 +235,12 @@ def _load_annotations(store, chapter_index: int):
     Annotations are optional: a project that never ran the annotation pass has no artifact under
     ``annotations/``, and export must behave exactly as before.
     """
-    from wenyi_core.review.annotations import AnnotationSet, artifact_key
+    # Notes are optional: a build without the annotation modules, or a project that never ran the
+    # pass, must export exactly as before rather than fail. Keep the import inside the guard.
+    try:
+        from wenyi_core.review.annotations import AnnotationSet, artifact_key
+    except Exception:  # noqa: BLE001 - optional feature, never fatal
+        return None
 
     # Storage, ExportViewStore and ExportSnapshotStore all provide read_artifact, so no unwrapping
     # is needed: the export view forwards to its store, and the snapshot reads its own copy.
@@ -273,14 +278,17 @@ def _annotate_chapter(
     notes page should use. Numbering is per chapter, and identifiers carry the chapter prefix so
     each page's note 1 is distinct.
     """
-    from wenyi_core.formats.assemble.annotation_export import (
-        build_notes_page,
-        insert_markers,
-        renumber_for,
-    )
+    try:
+        from wenyi_core.formats.assemble.annotation_export import (
+            build_notes_page,
+            insert_markers,
+            renumber_for,
+        )
+    except Exception:  # noqa: BLE001 - optional feature, never fatal for export
+        return content, None, None
 
     value = _load_annotations(store, chapter_index)
-    if not value.annotations:
+    if value is None or not value.annotations:
         return content, None, None
 
     ordered = renumber_for(segments, value)
