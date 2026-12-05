@@ -306,10 +306,19 @@ def build() -> None:
             # ``from wenyi_core import Translator`` resolves the step when it is first used.
             "--collect-submodules",
             "wenyi_core.steps",
-            # The annotation generator is imported inside a function, so static analysis misses
-            # it; collecting the package keeps it in the bundle.
-            "--collect-submodules",
-            "wenyi_core.review",
+            # The annotation pass imports these inside a function, so static analysis misses them.
+            # Name them individually: collecting the whole review package drags glossary, llm and
+            # storage into the frozen start-up path, which breaks the engine handshake.
+            "--hidden-import",
+            "wenyi_core.review.annotation_generator",
+            "--hidden-import",
+            "wenyi_core.review.annotation_client",
+            "--hidden-import",
+            "wenyi_core.review.annotations",
+            "--hidden-import",
+            "wenyi_core.review.annotation_review",
+            "--hidden-import",
+            "wenyi_core.formats.assemble.annotation_export",
             "--collect-submodules",
             "uvicorn",
             "--collect-submodules",
