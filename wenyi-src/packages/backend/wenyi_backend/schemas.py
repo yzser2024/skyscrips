@@ -374,7 +374,9 @@ class ReviewItem(BaseModel):
     type: str = ""
     detail: str = ""
     suggestion: str = ""
-    status: Literal["pending", "fixed", "failed", "unchanged"]
+    # `manual` marks an issue whose paragraph the editor has already changed by hand, so the
+    # workbench can show it as handled rather than pending. review_presentation already emits it.
+    status: Literal["pending", "fixed", "failed", "unchanged", "manual"]
     location: ReviewLocation | None = None
     evidence: list[ReviewLocation] = Field(default_factory=list)
     issue: dict[str, Any] = Field(default_factory=dict)
