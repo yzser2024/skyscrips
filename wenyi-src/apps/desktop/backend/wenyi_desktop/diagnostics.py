@@ -18,6 +18,7 @@ import secrets
 import sqlite3
 import threading
 import time
+import traceback
 from contextlib import contextmanager
 from contextvars import ContextVar
 from enum import Enum
@@ -146,7 +147,6 @@ EXCEPTIONS = (
     KeyboardInterrupt,
     asyncio.CancelledError,
 )
-EXCEPTION_NAMES = frozenset(cls.__name__ for cls in EXCEPTIONS) | {"BaseException"}
 PHASES = frozenset(
     {
         "language",
@@ -168,9 +168,12 @@ _scope: ContextVar[tuple[Reporter | None, dict[str, str]]] = ContextVar(
 
 
 def project_attributes(data: dict[str, Any]) -> dict:
-    """Allow only fixed classifications, bounded integers and opaque identities."""
+    """Keep fixed field names and bound their sizes, without hiding their content."""
     result = {}
     for key, value in data.items():
+        if key in DETAIL_FIELDS and isinstance(value, str):
+            result[key] = value[:MAX_DETAIL_CHARS]
+            continue
         if key in COUNTS and type(value) is int and 0 <= value <= 2**53 - 1:
             result[key] = value
         elif key in {"exit_code", "os_error", "win_error", "sqlite_error"}:
@@ -194,8 +197,8 @@ def project_attributes(data: dict[str, Any]) -> dict:
         elif key == "reason" and isinstance(value, str) and value in REASONS:
             result[key] = value
         elif key in {"exception", "cause_exception"} and isinstance(value, str):
-            if value in EXCEPTION_NAMES:
-                result[key] = value
+            # Any exception class name: the point of the log is to say what actually failed.
+            result[key] = value[:200]
     return result
 
 
@@ -270,8 +273,18 @@ def _local_log_directory() -> Path | None:
     return None
 
 
+# Free-text fields the log keeps verbatim. A local log read by the operator needs the real
+# failure, so messages and tracebacks are recorded; only the length is bounded.
+DETAIL_FIELDS = frozenset({"error_message", "traceback", "request_path", "request_method"})
+MAX_DETAIL_CHARS = 20000
+
+
 def failure_attributes(error: BaseException) -> dict:
-    """Never stringify an exception or retain its traceback/locals."""
+    """Describe the failure in full: type, message and traceback.
+
+    This log is written to the operator's own machine, so hiding the cause only made faults
+    undiagnosable. The field names stay fixed and the sizes bounded; the content is real.
+    """
     category = (
         "timeout"
         if isinstance(error, TimeoutError)
@@ -311,6 +324,12 @@ def failure_attributes(error: BaseException) -> dict:
             if module in MODULES:
                 result.update(module=module, line=tb.tb_lineno)
         tb = tb.tb_next
+    result["error_message"] = str(error)[:MAX_DETAIL_CHARS]
+    result["exception"] = type(error).__name__
+    formatted = "".join(
+        traceback.format_exception(type(error), error, error.__traceback__)
+    )
+    result["traceback"] = formatted[-MAX_DETAIL_CHARS:]
     return result
 
 
@@ -578,12 +597,16 @@ class DiagnosticsMiddleware:
         except Exception as error:
             fields.update(failure_attributes(error))
             _write_failure_trace(error, request_id)
-            # Name the route so a failing endpoint is identifiable: the raw URL may carry user
-            # text, the route template never does.
+            # Record the route and method: without them a 500 cannot be attributed to an endpoint.
             route = asgi_scope.get("route")
             template = getattr(route, "path", None)
             if isinstance(template, str):
                 fields["module"] = _route_module(template)
+                fields["request_path"] = template
+            fields["request_method"] = str(asgi_scope.get("method") or "")
+            fields["request_path"] = fields.get(
+                "request_path", str(asgi_scope.get("path") or "")
+            )
             error_id = request_id
             if response_started:
                 raise
