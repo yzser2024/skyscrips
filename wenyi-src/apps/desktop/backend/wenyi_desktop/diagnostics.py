@@ -13,6 +13,7 @@ import json
 import logging
 import os
 import queue
+from pathlib import Path
 import secrets
 import sqlite3
 import threading
@@ -231,6 +232,42 @@ def _route_module(template: str) -> str:
     if parts[0] == "projects" and len(parts) > 2:
         return parts[2] if parts[2] in MODULES else "main"
     return parts[0] if parts[0] in MODULES else "main"
+
+
+
+def _write_failure_trace(error: BaseException, error_id: str) -> None:
+    """Keep one traceback per failure beside the session log.
+
+    Diagnostics events stay content-free by design, which leaves a 500 unattributable. The
+    traceback goes to its own file so the frame can be found without widening the event schema.
+    """
+    try:
+        import traceback
+
+        directory = _local_log_directory()
+        if directory is None:
+            return
+        directory.mkdir(parents=True, exist_ok=True)
+        target = directory / f"failure-{error_id[:12]}.txt"
+        target.write_text(
+            "".join(traceback.format_exception(type(error), error, error.__traceback__)),
+            encoding="utf-8",
+        )
+    except Exception:  # noqa: BLE001 - diagnostics must never break the response
+        pass
+
+
+def _local_log_directory() -> Path | None:
+    """Where the session log lives, or None when this build is not the desktop engine."""
+    import os
+
+    value = os.environ.get("WENYI_LOG_DIR")
+    if value:
+        return Path(value)
+    base = os.environ.get("LOCALAPPDATA")
+    if base:
+        return Path(base) / "Wenyi" / "Desktop" / "logs"
+    return None
 
 
 def failure_attributes(error: BaseException) -> dict:
@@ -540,6 +577,7 @@ class DiagnosticsMiddleware:
                 await self.app(asgi_scope, receive, observe)
         except Exception as error:
             fields.update(failure_attributes(error))
+            _write_failure_trace(error, request_id)
             # Name the route so a failing endpoint is identifiable: the raw URL may carry user
             # text, the route template never does.
             route = asgi_scope.get("route")
