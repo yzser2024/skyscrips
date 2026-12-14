@@ -10,10 +10,6 @@ name: Wenyi 5xx probe fix - build
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - "apply_fix.py"
-      - ".github/workflows/wenyi-build.yml"
 
 permissions:
   contents: read
