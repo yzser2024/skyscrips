@@ -6,12 +6,11 @@ name: Wenyi Windows installer (patched source)
 #
 # Manual trigger: Actions -> "Wenyi Windows installer (patched source)" -> Run.
 
+# Manual only. A push to wenyi-src/ used to start a build as well, which meant every
+# source upload began one build by itself and a following dispatch began a second on the
+# same commit. Remove this comment and the trigger stays manual.
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - "wenyi-src/**"
-      - ".github/workflows/wenyi-win-from-source.yml"
 
 permissions:
   contents: read
