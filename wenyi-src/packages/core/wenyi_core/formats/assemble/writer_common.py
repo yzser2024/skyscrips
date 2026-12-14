@@ -144,13 +144,16 @@ def _resolve_export_title(
 ) -> tuple[str, str]:
     """Return ``(export_title, original_title)``.
 
-    Only native EPUB projects have translated package titles. Other inputs keep the
-    standard ``<source>-wenyi-<lang>`` title, even if their first chapter has the same name.
+    A project whose own text names the book uses that name, whether or not it came from an EPUB.
+    Only inputs without a usable title fall back to the ``<source>-wenyi-<lang>`` form, which
+    otherwise replaced a readable title with the source digest.
     """
     raw_title = manifest.get("title")
     source_title = raw_title.strip() if isinstance(raw_title, str) else ""
     if manifest.get("fmt") == "epub" and (translated := _translated_book_title(manifest)):
         return translated, source_title
+    if source_title:
+        return source_title, ""
     return _export_book_title(source_title or "translated", target_lang, bilingual=bilingual), ""
 
 

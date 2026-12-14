@@ -39,9 +39,6 @@ class ResolvedRoute:
     provider_identity: str
     model_identity: str
     fingerprint: str
-    # Profile names only, unlike RouteConfig.fallbacks which holds ModelRef objects. A field
-    # that lives on the configuration (such as moderation_fallback) must be read from
-    # config.routes[operation], never from a ResolvedRoute.
     fallbacks: tuple[str, ...] = ()
 
     def request_model(self) -> ResolvedModel:

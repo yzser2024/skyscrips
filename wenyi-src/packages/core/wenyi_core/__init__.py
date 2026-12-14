@@ -26,6 +26,7 @@ if TYPE_CHECKING:
     from .concurrency import parallel
     from .engine import Engine
     from .formats.documents import read, write
+    from .formats.pdf_bridge.settings import PdfBridge
     from .llm.connection import Model, Reply
     from .pipeline.workflow import BookResult, BookWorkflow
     from .project import Batch, Project
@@ -58,9 +59,9 @@ if TYPE_CHECKING:
 
 __all__ = [
     "Aligner",
+    "Analyst",
     "Annotation",
     "AnnotationSet",
-    "Analyst",
     "Batch",
     "BookResult",
     "BookWorkflow",
@@ -68,12 +69,12 @@ __all__ = [
     "Engine",
     "EvidenceReviewer",
     "Glossary",
-    "generate_chapter",
     "Issue",
     "Model",
     "ModelStep",
     "NoteWindow",
     "OBJECT_CHAR",
+    "PdfBridge",
     "Placeholder",
     "Polisher",
     "PrecisionError",
@@ -100,6 +101,7 @@ __all__ = [
     "Translator",
     "Unit",
     "detect_language",
+    "generate_chapter",
     "parallel",
     "protect",
     "read",
@@ -110,9 +112,10 @@ __all__ = [
 # that use only a few of them from loading model clients at startup.
 _EXPORTS = {
     "Aligner": "steps.aligner",
+    "Analyst": "steps.analyst",
+    # Reader notes are our own addition; the pipeline imports them through this public name.
     "Annotation": "review.annotations",
     "AnnotationSet": "review.annotations",
-    "Analyst": "steps.analyst",
     "Batch": "project",
     "BookResult": "pipeline.workflow",
     "BookWorkflow": "pipeline.workflow",
@@ -120,12 +123,13 @@ _EXPORTS = {
     "Engine": "engine",
     "EvidenceReviewer": "steps.reviewer",
     "Glossary": "steps.terms",
+    "generate_chapter": "review.annotation_generator",
     "Issue": "steps.reviewer",
     "Model": "llm.connection",
-    "generate_chapter": "review.annotation_generator",
     "ModelStep": "steps.base",
     "NoteWindow": "steps.terms",
     "OBJECT_CHAR": "text.richtext",
+    "PdfBridge": "formats.pdf_bridge.settings",
     "Placeholder": "text.richtext",
     "Polisher": "steps.polisher",
     "PrecisionError": "steps.precision",

@@ -41,6 +41,10 @@ OPTIONAL_KINDS: tuple[str, ...] = ("touhou",)
 # the analysis document and are not placed in the book.
 ANALYSIS_KINDS: tuple[str, ...] = ("plot", "character", "theme", "translation")
 
+# Never placed in the book, whatever the switches say: setting notes assume canon the reader may not
+# have, and plot notes retell the story the reader is already reading.
+DROPPED_KINDS: tuple[str, ...] = ("touhou", "plot")
+
 # Hard ceiling, generous enough for a note that must list several allusions at once.
 MAX_NOTE_CHARS = 200
 # What the prompt asks for. Most notes are far shorter; this is the comfortable target.
@@ -223,13 +227,17 @@ class AnnotationSet:
     ) -> list[Annotation]:
         """The notes that belong in the exported book, under the caller's two settings.
 
-        The switches are the whole decision: a note is included because its class is switched on,
-        not because someone had accepted it earlier. A translation problem is never a note about
-        the book — it is fixed in the issue section — so no switch can put it in the export.
+        Two categories are always left out, because they interpret the story rather than explain
+        the text: ``touhou`` (setting) and ``plot`` (what happens next). Everything else is a
+        reader-facing note — terminology, translation choices, references, institutions, language
+        points — and is included.
+
+        ``include_plot`` widens this to the remaining analysis kinds (character, theme) and
+        ``include_optional`` to the optional categories, so the two switches still work.
         """
         chosen: list[Annotation] = []
         for annotation in self.annotations:
-            if annotation.kind == "translation":
+            if annotation.kind in DROPPED_KINDS:
                 continue
             if annotation.kind in OPTIONAL_KINDS:
                 if include_optional:
@@ -262,11 +270,15 @@ class AnnotationSet:
 
         Existing numbers are cleared first: a note whose anchor disappeared must not keep a stale
         number, or a re-export could print it against the wrong paragraph.
+
+        Every note in the set is numbered. The caller has already chosen which notes belong in the
+        book, so filtering by category here would undo that choice — the analysis kinds that
+        ``include_plot`` admits are exactly the ones this filter would drop.
         """
         for annotation in self.annotations:
             annotation.number = 0
         located: list[tuple[int, Annotation]] = []
-        for annotation in self.reader_notes():
+        for annotation in self.annotations:
             index = locate(paragraphs, annotation.anchor)
             if index is None:
                 continue

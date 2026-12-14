@@ -1,4 +1,11 @@
-"""Load config.yaml with typed defaults using Pydantic v2."""
+"""Load config.yaml with typed defaults using Pydantic v2.
+
+Local fork: this file carries the annotation settings (annotation_include_plot,
+annotation_include_optional, annotation_fandom) and the concurrency throttling fields. Do not sync
+it wholesale with upstream — dropping those keys breaks the annotation page's export switches and
+the model gate, and PipelineConfig uses extra="forbid", so a document written with them will fail
+to load against a version without them.
+"""
 
 from __future__ import annotations
 

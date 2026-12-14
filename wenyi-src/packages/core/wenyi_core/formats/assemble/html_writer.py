@@ -135,7 +135,14 @@ def _assemble_html(
                 level = min(level, 6)
                 target_html = f"<h{level}>{escape(target)}</h{level}>"
             else:
-                target_html = f"<p>{escape(target)}</p>"
+                if "\n" in target:
+                    # A line that must stand alone (a spell-card name) keeps a <br/> so the break
+                    # shows, while the paragraph stays one block for anchor matching.
+                    target_html = "<p>" + "<br/>".join(
+                        escape(line) for line in target.split("\n") if line.strip()
+                    ) + "</p>"
+                else:
+                    target_html = f"<p>{escape(target)}</p>"
             src = _bilingual_source(source, target) if (bilingual and kind != KIND_HEADING) else ""
             if not src:
                 body_parts.append(target_html)

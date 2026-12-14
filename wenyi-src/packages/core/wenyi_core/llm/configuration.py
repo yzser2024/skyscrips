@@ -119,9 +119,9 @@ class RouteConfig(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True, hide_input_in_errors=True)
     model: ModelRef
     fallbacks: list[ModelRef] = Field(default_factory=list)
-    # Used only when the primary provider refuses the request for content reasons. A
-    # moderation refusal is a property of the provider, not of the task, so retrying the
-    # same provider is pointless while a different upstream may accept the text.
+    # Moderation refusal is a property of the provider, not of the task, so retrying the same
+    # provider is pointless while a different upstream may accept the text. Kept locally: the
+    # annotation feature relies on it to recover when a provider refuses a paragraph.
     moderation_fallback: ModelRef | None = None
     thinking: str | None = None
 
@@ -177,17 +177,7 @@ class LLMConfig(BaseModel):
                 supplied = raw.get(section, {})
                 if not isinstance(supplied, dict):
                     raise _located_error(ValueError(f"llm.{section} must be a mapping"), (section,))
-                merged = dict(defaults[section])
-                for key, value in supplied.items():
-                    base = merged.get(key)
-                    # Merge one level down so a layer can override a single field of an
-                    # entry without discarding its siblings (for example adding a
-                    # moderation_fallback to a preset route must keep its model).
-                    if isinstance(base, dict) and isinstance(value, dict):
-                        merged[key] = {**base, **value}
-                    else:
-                        merged[key] = value
-                raw[section] = merged
+                raw[section] = {**defaults[section], **supplied}
         return raw
 
     @model_validator(mode="after")
@@ -250,10 +240,8 @@ class LLMConfig(BaseModel):
                     ValueError(f"llm.routes.{operation}: duplicate fallback model"),
                     ("routes", operation, "fallbacks"),
                 )
-            # The moderation replacement must exist too; otherwise the typo only surfaces
-            # at the moment a refusal needs it, which is the worst possible time. It is
-            # excluded from the duplicate check because naming the primary model is legal
-            # (it simply cannot help) and is not a configuration mistake.
+            # The moderation replacement must exist too; otherwise the typo only surfaces at the
+            # moment a refusal needs it, which is the worst possible time.
             moderation = route.moderation_fallback
             if moderation is not None and moderation not in self.models:
                 raise _located_error(

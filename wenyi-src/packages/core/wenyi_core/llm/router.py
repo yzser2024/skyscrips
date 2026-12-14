@@ -1,4 +1,10 @@
-"""Route registered operations through reusable adapters and one usage ledger."""
+"""Route registered operations through reusable adapters and one usage ledger.
+
+Local fork: this router keeps the adaptive concurrency gate (llm/throttle.py) and the moderation
+fallback path (llm/moderation.py, llm/moderation_chunking.py), which the annotation feature needs.
+Upstream removed the retry-time throttle hint, so the gate now reacts only after a retry budget is
+spent. Do not sync this file wholesale with upstream.
+"""
 
 from __future__ import annotations
 
@@ -334,22 +340,6 @@ class RoutedLLMClient(LLMClient):
         if not already:
             self._emit_event("llm_moderation_downgraded", operation=operation)
 
-    def _throttle_hint(self, status: int | None) -> None:
-        """Note a capacity failure from the retry layer.
-
-        The adapter retries 429/5xx internally, so without this the controller would only see the
-        failure after the budget was spent, which is precisely when reducing width no longer helps.
-        """
-        if status in (429, 502, 503, 504):
-            changed = self.throttle.report_throttled()
-            self._emit_event(
-                "llm_throttled",
-                status_code=status,
-                width=self.throttle.width,
-                reduced=changed,
-                source="retry",
-            )
-
     def _public_refusal(self, refusal, route: ResolvedRoute) -> Exception:
         """Convert the internal sentinel into the error a caller already handles."""
         from .retrying import ProviderRequestError
@@ -643,7 +633,6 @@ class RoutedLLMClient(LLMClient):
                 self.limits.wait_for_retry,
                 self._redact,
                 self.limits.cancelled.is_set,
-                throttle_hint=self._throttle_hint,
             )
             safe_error = None
             try:

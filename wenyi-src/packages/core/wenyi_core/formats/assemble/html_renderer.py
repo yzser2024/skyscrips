@@ -60,6 +60,14 @@ def _render_paragraph_html(
     if kind == KIND_HEADING:
         level = heading_level if heading_level is not None else 1
         target_html = f"<h{level}>{escape(target)}</h{level}>"
+    elif "\n" in target:
+        # A spell-card name is stored on its own line above the effect text. XHTML collapses a
+        # newline inside <p> to a space, which merged the two. A <br/> keeps the visible line break
+        # while leaving one paragraph, so an annotation whose anchor spans the break still matches
+        # the paragraph text instead of losing its marker.
+        target_html = "<p>" + "<br/>".join(
+            escape(line) for line in target.split("\n") if line.strip()
+        ) + "</p>"
     else:
         target_html = f"<p>{escape(target)}</p>"
     src = _bilingual_source(source, target) if (bilingual and kind != KIND_HEADING) else ""
@@ -70,7 +78,12 @@ def _render_paragraph_html(
         if preserve_source_style
         else "tn-source ibooks-dark-theme-use-custom-text-color"
     )
-    src_html = f'<p class="{source_class}">{escape(src)}</p>'
+    if "\n" in src:
+        src_html = f'<p class="{source_class}">' + "<br/>".join(
+            escape(line) for line in src.split("\n") if line.strip()
+        ) + "</p>"
+    else:
+        src_html = f'<p class="{source_class}">{escape(src)}</p>'
     first, second = _ordered_pair(src_html, target_html, order)
     return [first, second]
 

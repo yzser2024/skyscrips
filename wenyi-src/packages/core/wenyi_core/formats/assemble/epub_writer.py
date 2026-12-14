@@ -48,12 +48,12 @@ def _annotate_exported_archive(
     include_plot: bool = False,
     include_optional: bool = False,
 ) -> None:
-    """Inject note markers and note pages into the archive the native engine just wrote.
+    """Inject note markers and end-of-chapter notes into the archive the native engine just wrote.
 
     The template path delegates packaging to the Rust engine, which knows nothing about notes. The
-    archive is rewritten in place after export: each chapter's XHTML gains superscripts, a notes
-    page joins the spine, and the TOC gains a child entry. Writing after export keeps one code
-    path for layout and numbering, and leaves the engine untouched.
+    archive is rewritten in place after export: each chapter's XHTML gains superscripts and its
+    notes block, so nothing is added to the spine. Writing after export keeps one code path for
+    layout and numbering, and leaves the engine untouched.
     """
     import zipfile
 
@@ -72,8 +72,6 @@ def _annotate_exported_archive(
     opf = files[opf_name].decode("utf-8")
     opf_dir = opf_name.rsplit("/", 1)[0] + "/" if "/" in opf_name else ""
 
-    added: dict[str, bytes] = {}
-    toc_titles: list[tuple[str, str]] = []
     changed = False
 
     for chapter in chapters:
@@ -100,47 +98,15 @@ def _annotate_exported_archive(
             include_plot=include_plot,
             include_optional=include_optional,
         )
-        if notes is None:
+        # The notes now live inside the chapter markup, so an unchanged document and a document
+        # without notes look the same here: notes and notes_name stay None either way.
+        if markup == body:
             continue
         files[doc_name] = markup.encode("utf-8")
-        notes_href = notes_name.rsplit("/", 1)[-1]
-        added[f"{opf_dir}{notes_href}"] = notes.encode("utf-8")
-        toc_titles.append((notes_href, f"{title} · 注释"))
         changed = True
 
     if not changed:
         return
-
-    # register the new note pages as manifest items and spine entries
-    media = "application/xhtml+xml"
-    manifest_items = []
-    spine_items = []
-    for n, (href, _) in enumerate(toc_titles, 1):
-        item_id = f"notes-{n}"
-        manifest_items.append(
-            f'<item id="{item_id}" href="{href}" media-type="{media}"/>'
-        )
-        spine_items.append(f'<itemref idref="{item_id}"/>')
-    if manifest_items:
-        added_items = "\n    ".join([""] + manifest_items) + "\n  "
-        added_spine = "\n    ".join([""] + spine_items) + "\n  "
-        opf = opf.replace("</manifest>", added_items + "</manifest>", 1)
-        opf = opf.replace("</spine>", added_spine + "</spine>", 1)
-        files[opf_name] = opf.encode("utf-8")
-        order.append(opf_name)
-        for name in added:
-            if name not in order:
-                order.append(name)
-
-    # a TOC entry per note page, best effort: nav.xhtml and toc.ncx differ in shape
-    nav_name = next((n for n in names if n.endswith("nav.xhtml")), None)
-    if nav_name is not None:
-        nav = files[nav_name].decode("utf-8")
-        links = "".join(
-            f'<li><a href="{href}">{title}</a></li>' for href, title in toc_titles
-        )
-        nav = nav.replace("</ol>", links + "</ol>", 1)
-        files[nav_name] = nav.encode("utf-8")
 
     tmp = f"{archive_path}.tmp"
     with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as out:
@@ -288,15 +254,18 @@ def _annotate_chapter(
     include_plot: bool = False,
     include_optional: bool = False,
 ) -> tuple[str, object | None, str | None]:
-    """Insert markers into a chapter and build its notes page.
+    """Insert superscript markers and append the chapter's notes as a block.
 
-    Returns the updated chapter markup, the notes page content (or None), and the file name the
-    notes page should use. Numbering is per chapter, and identifiers carry the chapter prefix so
-    each page's note 1 is distinct.
+    Notes belong at the end of the chapter they explain, before the next chapter starts: the reader
+    meets them in the same document, in reading order, instead of jumping to a separate page.
+
+    Returns the updated chapter markup, ``None`` and ``None`` for the page slot. The notes are now
+    part of the chapter, so no separate notes page is produced and the caller has nothing to add to
+    the spine.
     """
     try:
         from wenyi_core.formats.assemble.annotation_export import (
-            build_notes_page,
+            build_chapter_notes,
             insert_markers,
             renumber_for,
         )
@@ -324,9 +293,12 @@ def _annotate_chapter(
     if not placed:
         return content, None, None
 
-    page = build_notes_page(title=title, annotations=placed, chapter_key=chapter_key)
-    notes_name = f"notes-ch{chapter_index}.xhtml"
-    return updated, page, notes_name
+    block = build_chapter_notes(title=title, annotations=placed, chapter_key=chapter_key)
+    if "</body>" in updated:
+        updated = updated.replace("</body>", f"{block}</body>", 1)
+    else:
+        updated = updated + block
+    return updated, None, None
 
 
 def _build_epub_from_chapters(
@@ -441,9 +413,10 @@ def _build_epub_from_chapters(
             include_plot=include_plot,
             include_optional=include_optional,
         )
-        if _notes:
+        # The notes are appended inside the chapter, so the chapter is simply replaced when they
+        # were added; no separate notes page joins the spine any more.
+        if _notes is None and _notes_name is None and _markup != content:
             chapters[-1] = EpubChapter(fname, ch_title, _markup)
-            chapters.append(EpubChapter(_notes_name, f"{ch_title} · 注释", _notes))
         heading = next(
             (
                 segment
@@ -454,12 +427,6 @@ def _build_epub_from_chapters(
         )
         level = None if heading is None else _heading_level(ch, heading)
         _push_toc_entry(toc, toc_stack, EpubTocEntry(fname, ch_title), level)
-        if _notes:
-            _push_toc_entry(
-                toc, toc_stack,
-                EpubTocEntry(_notes_name, f"{ch_title} · 注释"),
-                min((level or 0) + 1, 6),
-            )
 
     write_epub(
         out_path,
@@ -572,21 +539,14 @@ def _build_epub_from_html_templates(
             include_plot=include_plot,
             include_optional=include_optional,
         )
-        if _notes:
+        # Notes are appended to the chapter itself, so only the content changes.
+        if _markup != content:
             content = _markup
         chapters.append(EpubChapter(filename, chapter_title, content))
         _level = _rendered_toc_level(rendered)
         _push_toc_entry(
             toc, toc_stack, EpubTocEntry(filename, chapter_title), _level
         )
-        if _notes:
-            chapters.append(EpubChapter(_notes_name, f"{chapter_title} · 注释", _notes))
-            _push_toc_entry(
-                toc,
-                toc_stack,
-                EpubTocEntry(_notes_name, f"{chapter_title} · 注释"),
-                min((_level or 0) + 1, 6),
-            )
 
     resources = [
         EpubResource(href, media_type, payload)
