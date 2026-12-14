@@ -9,10 +9,6 @@ name: Wenyi Windows installer (5xx fix)
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - "apply_fix.py"
-      - ".github/workflows/wenyi-win-build.yml"
 
 permissions:
   contents: read
