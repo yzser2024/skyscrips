@@ -5,9 +5,12 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 env:
   EXPECTED_SHA256: 6E195591835C2ADC3EFB7336869C18B9FAF7D409090D1771C1EE029496352313
+  GHIDRA_VERSION: ghidra_11.0.3_PUBLIC_20240410
+  GHIDRA_SHA256: 2462A2D0AB11E30F9E907CD3B4AA6B48DD2642F325617E3D922C28E752BE6761
 
 jobs:
   analyze:
@@ -41,7 +44,15 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      - name: Cache Ghidra distribution
+        id: ghidra-cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/ghidra
+          key: ghidra-11.0.3-${{ env.GHIDRA_SHA256 }}
+
       - name: Download Ghidra 11.0.3
+        if: steps.ghidra-cache.outputs.cache-hit != 'true'
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
@@ -49,13 +60,29 @@ jobs:
           $zip = Join-Path $env:RUNNER_TEMP 'ghidra.zip'
           Invoke-WebRequest -Uri $url -OutFile $zip -UseBasicParsing
           $hash = (Get-FileHash $zip -Algorithm SHA256).Hash
-          if ($hash -ne '2462A2D0AB11E30F9E907CD3B4AA6B48DD2642F325617E3D922C28E752BE6761') { throw "ghidra sha mismatch: $hash" }
+          if ($hash -ne $env:GHIDRA_SHA256) { throw "ghidra sha mismatch: $hash" }
           $dst = Join-Path $env:RUNNER_TEMP 'ghidra'
+          if (Test-Path $dst) { Remove-Item $dst -Recurse -Force }
           Expand-Archive $zip -DestinationPath $dst -Force
-          $gh = Get-ChildItem $dst -Directory | Where-Object { $_.Name -like 'ghidra_11*' } | Select-Object -First 1
-          if (-not $gh) { throw 'ghidra dir not found' }
-          "GHIDRA=$($gh.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
-          Test-Path "$($gh.FullName)\support\analyzeHeadless.bat"
+          Remove-Item $zip -Force
+          Test-Path (Join-Path $dst "$env:GHIDRA_VERSION\support\analyzeHeadless.bat")
+
+      - name: Resolve Ghidra path
+        shell: pwsh
+        run: |
+          $gh = Join-Path $env:RUNNER_TEMP "ghidra\$env:GHIDRA_VERSION"
+          if (-not (Test-Path "$gh\support\analyzeHeadless.bat")) { throw "ghidra not found at $gh" }
+          "GHIDRA=$gh" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          Write-Host "GHIDRA=$gh"
+
+      - name: Restore analyzed Ghidra project (if cached)
+        id: proj-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: proj
+          key: keysteam-proj-${{ env.EXPECTED_SHA256 }}-${{ env.GHIDRA_VERSION }}
+          restore-keys: |
+            keysteam-proj-${{ env.EXPECTED_SHA256 }}-
 
       - name: Run Ghidra headless analysis
         shell: pwsh
@@ -65,21 +92,34 @@ jobs:
           $out = Join-Path $env:GITHUB_WORKSPACE 'out'
           New-Item -ItemType Directory -Force -Path $proj, $out | Out-Null
           $log = Join-Path $env:GITHUB_WORKSPACE 'ghidra-import.log'
-          $script = Join-Path $env:GITHUB_WORKSPACE 'scripts\FindKeywords.py'
           $env:_JAVA_OPTIONS = ''
-          & "$env:GHIDRA\support\analyzeHeadless.bat" $proj KeySteam `
-            -import (Join-Path $env:GITHUB_WORKSPACE 'keysteam.exe') `
-            -processor x86:LE:64:default -cspec windows `
-            -max-cpu 4 -analysisTimeoutPerFile 7200 `
-            -log $log `
-            -scriptPath (Join-Path $env:GITHUB_WORKSPACE 'scripts') `
-            -postScript FindKeywords.py $out 2>&1 | Tee-Object -FilePath (Join-Path $env:GITHUB_WORKSPACE 'headless-stdout.log') | Select-Object -Last 40
+          $projectExists = (Test-Path "$proj\KeySteam.gpr") -and (Test-Path "$proj\KeySteam.rep")
+          Write-Host "project cached: $projectExists"
+          if ($projectExists) {
+            & "$env:GHIDRA\support\analyzeHeadless.bat" $proj KeySteam `
+              -process keysteam.exe -noanalysis `
+              -scriptPath (Join-Path $env:GITHUB_WORKSPACE 'scripts') `
+              -postScript FindKeywords.py $out 2>&1 | Tee-Object -FilePath (Join-Path $env:GITHUB_WORKSPACE 'headless-stdout.log') | Select-Object -Last 40
+          } else {
+            & "$env:GHIDRA\support\analyzeHeadless.bat" $proj KeySteam `
+              -import (Join-Path $env:GITHUB_WORKSPACE 'keysteam.exe') `
+              -processor x86:LE:64:default -cspec windows `
+              -max-cpu 4 -analysisTimeoutPerFile 7200 `
+              -log $log `
+              -scriptPath (Join-Path $env:GITHUB_WORKSPACE 'scripts') `
+              -postScript FindKeywords.py $out 2>&1 | Tee-Object -FilePath (Join-Path $env:GITHUB_WORKSPACE 'headless-stdout.log') | Select-Object -Last 40
+          }
           Write-Host "HEADLESS_EXIT=$LASTEXITCODE"
-          Write-Host "out files:"
           Get-ChildItem $out -Recurse -File -ErrorAction SilentlyContinue | Select-Object -First 20 FullName, Length
-          Write-Host "project files:"
-          Get-ChildItem $proj -Recurse -File -ErrorAction SilentlyContinue | Measure-Object Length -Sum | ForEach-Object { "count=$($_.Count) totalMB=$([math]::Round($_.Sum/1MB,1))" }
+          Get-ChildItem $proj -Recurse -File -ErrorAction SilentlyContinue | Measure-Object Length -Sum | ForEach-Object { "project count=$($_.Count) totalMB=$([math]::Round($_.Sum/1MB,1))" }
           if (-not (Test-Path (Join-Path $out 'verify_funcs.json'))) { throw 'verify_funcs.json was not produced' }
+
+      - name: Save analyzed Ghidra project to cache
+        if: steps.proj-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: proj
+          key: keysteam-proj-${{ env.EXPECTED_SHA256 }}-${{ env.GHIDRA_VERSION }}
 
       - name: Upload analysis outputs
         if: always()
