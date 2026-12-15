@@ -60,7 +60,7 @@ hits = {}
 for kw in KEYWORDS:
     pat = kw.encode("utf-8")
     found = []
-    bit = mem.getBlocks().iterator()
+    bit = mem.getBlocks()
     while bit.hasNext():
         block = bit.next()
         if not block.isInitialized():
@@ -93,9 +93,11 @@ for kw in KEYWORDS:
         for off in range(hit - 160, hit + kwlen + 17):
             addr = defaultSpace.getAddress(off)
             try:
-                rit = refMgr.getReferencesTo(addr).iterator()
-                while rit.hasNext():
-                    r = rit.next()
+                rarr = refMgr.getReferencesTo(addr)
+                ri = 0
+                while ri < len(rarr):
+                    r = rarr[ri]
+                    ri += 1
                     frm = r.getFromAddress()
                     if frm is None:
                         continue
