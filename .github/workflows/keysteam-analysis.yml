@@ -1,0 +1,94 @@
+name: KeySteam static analysis (Ghidra 11.0.3)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  EXPECTED_SHA256: 6E195591835C2ADC3EFB7336869C18B9FAF7D409090D1771C1EE029496352313
+
+jobs:
+  analyze:
+    runs-on: windows-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout analysis branch
+        uses: actions/checkout@v4
+        with:
+          ref: keysteam-analysis
+          fetch-depth: 1
+
+      - name: Reassemble keysteam.exe
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $out = 'keysteam.exe'
+          $fs = [IO.File]::Open($out, [IO.FileMode]::Create)
+          foreach ($p in Get-ChildItem 'src' -Filter 'part-*.bin' | Sort-Object Name) {
+            $b = [IO.File]::ReadAllBytes($p.FullName)
+            $fs.Write($b, 0, $b.Length)
+          }
+          $fs.Close()
+          $hash = (Get-FileHash $out -Algorithm SHA256).Hash
+          Write-Host "sha256=$hash size=$((Get-Item $out).Length)"
+          if ($hash -ne $env:EXPECTED_SHA256) { throw "sha256 mismatch: $hash" }
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Download Ghidra 11.0.3
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $url = 'https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_11.0.3_build/ghidra_11.0.3_PUBLIC_20240410.zip'
+          $zip = Join-Path $env:RUNNER_TEMP 'ghidra.zip'
+          Invoke-WebRequest -Uri $url -OutFile $zip -UseBasicParsing
+          $hash = (Get-FileHash $zip -Algorithm SHA256).Hash
+          if ($hash -ne '2462A2D0AB11E30F9E907CD3B4AA6B48DD2642F325617E3D922C28E752BE6761') { throw "ghidra sha mismatch: $hash" }
+          $dst = Join-Path $env:RUNNER_TEMP 'ghidra'
+          Expand-Archive $zip -DestinationPath $dst -Force
+          $gh = Get-ChildItem $dst -Directory | Where-Object { $_.Name -like 'ghidra_11*' } | Select-Object -First 1
+          if (-not $gh) { throw 'ghidra dir not found' }
+          "GHIDRA=$($gh.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          Test-Path "$($gh.FullName)\support\analyzeHeadless.bat"
+
+      - name: Run Ghidra headless analysis
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Continue'
+          $proj = Join-Path $env:GITHUB_WORKSPACE 'proj'
+          $out = Join-Path $env:GITHUB_WORKSPACE 'out'
+          New-Item -ItemType Directory -Force -Path $proj, $out | Out-Null
+          $log = Join-Path $env:GITHUB_WORKSPACE 'ghidra-import.log'
+          $script = Join-Path $env:GITHUB_WORKSPACE 'scripts\FindKeywords.py'
+          $env:_JAVA_OPTIONS = ''
+          & "$env:GHIDRA\support\analyzeHeadless.bat" $proj KeySteam `
+            -import (Join-Path $env:GITHUB_WORKSPACE 'keysteam.exe') `
+            -processor x86:LE:64:default -cspec windows `
+            -max-cpu 4 -analysisTimeoutPerFile 7200 `
+            -log $log `
+            -scriptPath (Join-Path $env:GITHUB_WORKSPACE 'scripts') `
+            -postScript FindKeywords.py $out 2>&1 | Tee-Object -FilePath (Join-Path $env:GITHUB_WORKSPACE 'headless-stdout.log') | Select-Object -Last 40
+          Write-Host "HEADLESS_EXIT=$LASTEXITCODE"
+          Write-Host "out files:"
+          Get-ChildItem $out -Recurse -File -ErrorAction SilentlyContinue | Select-Object -First 20 FullName, Length
+          Write-Host "project files:"
+          Get-ChildItem $proj -Recurse -File -ErrorAction SilentlyContinue | Measure-Object Length -Sum | ForEach-Object { "count=$($_.Count) totalMB=$([math]::Round($_.Sum/1MB,1))" }
+          if (-not (Test-Path (Join-Path $out 'verify_funcs.json'))) { throw 'verify_funcs.json was not produced' }
+
+      - name: Upload analysis outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: keysteam-ghidra-out
+          path: |
+            out/**
+            ghidra-import.log
+            headless-stdout.log
+          if-no-files-found: warn
+          retention-days: 30
