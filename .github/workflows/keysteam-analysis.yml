@@ -96,6 +96,15 @@ jobs:
           python -m pip install --quiet pyghidra
           python -c "import pyghidra; print(pyghidra.__version__)"
 
+      - name: Raise Ghidra headless heap limit
+        shell: pwsh
+        run: |
+          $bat = Join-Path $env:GHIDRA 'support\analyzeHeadless.bat'
+          $c = [IO.File]::ReadAllText($bat)
+          $c = $c.Replace('set MAXMEM=2G', 'set MAXMEM=10G')
+          [IO.File]::WriteAllText($bat, $c)
+          Select-String -Path $bat -Pattern 'set MAXMEM' | ForEach-Object { $_.Line }
+
       - name: Run Ghidra headless analysis
         shell: pwsh
         run: |
