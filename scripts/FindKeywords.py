@@ -2,7 +2,7 @@
 #@runtime Jython
 from __future__ import unicode_literals
 import os, io, json
-from jarray import array
+from java.lang import String
 
 from ghidra.app.decompiler import DecompInterface
 from ghidra.util.task import ConsoleTaskMonitor
@@ -48,8 +48,7 @@ defaultSpace = addrFactory.getDefaultAddressSpace()
 
 hits = {}
 for kw in KEYWORDS:
-    b = kw.encode("utf-8")
-    pat = array('b', b)
+    pat = String(kw).getBytes("UTF-8")
     found = []
     for block in mem.getBlocks():
         if not block.isInitialized():
