@@ -99,10 +99,12 @@ jobs:
       - name: Raise Ghidra headless heap limit
         shell: pwsh
         run: |
-          $bat = Join-Path $env:GHIDRA 'support\analyzeHeadless.bat'
+          $bat = Join-Path $env:GHIDRA 'support\pyghidraRun.bat'
+          if (-not (Test-Path $bat)) { $bat = Join-Path $env:GHIDRA 'support\analyzeHeadless.bat' }
           $c = [IO.File]::ReadAllText($bat)
           $c = $c.Replace('MAXMEM_DEFAULT=2G', 'MAXMEM_DEFAULT=10G')
           $c = $c.Replace('set MAXMEM=2G', 'set MAXMEM=10G')
+          $c = $c.Replace('set MAXMEM=4G', 'set MAXMEM=10G')
           [IO.File]::WriteAllText($bat, $c)
           Select-String -Path $bat -Pattern 'MAXMEM' | ForEach-Object { $_.Line.Trim() }
 
@@ -116,16 +118,18 @@ jobs:
           $log = Join-Path $env:GITHUB_WORKSPACE 'ghidra-import.log'
           $env:_JAVA_OPTIONS = ''
           $env:GHIDRA_INSTALL_DIR = $env:GHIDRA
+          $env:PATH = "$env:PYTHON;$env:PATH"
           $env:MAXMEM = '10G'
+          $env:MAXMEM_DEFAULT = '10G'
           $projectExists = (Test-Path "$proj\KeySteam.gpr") -and (Test-Path "$proj\KeySteam.rep")
           Write-Host "project cached: $projectExists"
           if ($projectExists) {
-            & "$env:GHIDRA\support\analyzeHeadless.bat" $proj KeySteam `
+            & "$env:GHIDRA\support\pyghidraRun.bat" -H $proj KeySteam `
               -process keysteam.exe -noanalysis `
               -scriptPath (Join-Path $env:GITHUB_WORKSPACE 'scripts') `
               -postScript AnalyzeAll.py $out 2>&1 | Tee-Object -FilePath (Join-Path $env:GITHUB_WORKSPACE 'headless-stdout.log') | Select-Object -Last 60
           } else {
-            & "$env:GHIDRA\support\analyzeHeadless.bat" $proj KeySteam `
+            & "$env:GHIDRA\support\pyghidraRun.bat" -H $proj KeySteam `
               -import (Join-Path $env:GITHUB_WORKSPACE 'keysteam.exe') `
               -processor x86:LE:64:default -cspec windows `
               -max-cpu 4 -analysisTimeoutPerFile 7200 `
