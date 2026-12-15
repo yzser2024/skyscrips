@@ -101,9 +101,10 @@ jobs:
         run: |
           $bat = Join-Path $env:GHIDRA 'support\analyzeHeadless.bat'
           $c = [IO.File]::ReadAllText($bat)
+          $c = $c.Replace('MAXMEM_DEFAULT=2G', 'MAXMEM_DEFAULT=10G')
           $c = $c.Replace('set MAXMEM=2G', 'set MAXMEM=10G')
           [IO.File]::WriteAllText($bat, $c)
-          Select-String -Path $bat -Pattern 'set MAXMEM' | ForEach-Object { $_.Line }
+          Select-String -Path $bat -Pattern 'MAXMEM' | ForEach-Object { $_.Line.Trim() }
 
       - name: Run Ghidra headless analysis
         shell: pwsh
@@ -115,13 +116,15 @@ jobs:
           $log = Join-Path $env:GITHUB_WORKSPACE 'ghidra-import.log'
           $env:_JAVA_OPTIONS = ''
           $env:GHIDRA_INSTALL_DIR = $env:GHIDRA
+          $env:MAXMEM = '10G'
           $projectExists = (Test-Path "$proj\KeySteam.gpr") -and (Test-Path "$proj\KeySteam.rep")
           Write-Host "project cached: $projectExists"
           if ($projectExists) {
             & "$env:GHIDRA\support\analyzeHeadless.bat" $proj KeySteam `
               -process keysteam.exe -noanalysis `
               -scriptPath (Join-Path $env:GITHUB_WORKSPACE 'scripts') `
-              -postScript FindKeywords.py $out 2>&1 | Tee-Object -FilePath (Join-Path $env:GITHUB_WORKSPACE 'headless-stdout.log') | Select-Object -Last 40
+              -postScript FindKeywords.py $out `
+              -postScript DumpVerifyChain.py $out 2>&1 | Tee-Object -FilePath (Join-Path $env:GITHUB_WORKSPACE 'headless-stdout.log') | Select-Object -Last 40
           } else {
             & "$env:GHIDRA\support\analyzeHeadless.bat" $proj KeySteam `
               -import (Join-Path $env:GITHUB_WORKSPACE 'keysteam.exe') `
@@ -129,7 +132,8 @@ jobs:
               -max-cpu 4 -analysisTimeoutPerFile 7200 `
               -log $log `
               -scriptPath (Join-Path $env:GITHUB_WORKSPACE 'scripts') `
-              -postScript FindKeywords.py $out 2>&1 | Tee-Object -FilePath (Join-Path $env:GITHUB_WORKSPACE 'headless-stdout.log') | Select-Object -Last 40
+              -postScript FindKeywords.py $out `
+              -postScript DumpVerifyChain.py $out 2>&1 | Tee-Object -FilePath (Join-Path $env:GITHUB_WORKSPACE 'headless-stdout.log') | Select-Object -Last 40
           }
           Write-Host "HEADLESS_EXIT=$LASTEXITCODE"
           Get-ChildItem $out -Recurse -File -ErrorAction SilentlyContinue | Select-Object -First 20 FullName, Length
