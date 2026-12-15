@@ -1,5 +1,5 @@
 #@category KS
-#@runtime Jython
+#@runtime PyGhidra
 from __future__ import unicode_literals
 import os, io
 
