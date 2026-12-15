@@ -95,6 +95,10 @@ jobs:
           $ErrorActionPreference = 'Stop'
           python -m pip install --quiet pyghidra
           python -c "import pyghidra; print(pyghidra.__version__)"
+          $save = Join-Path $env:APPDATA 'ghidra\ghidra_12.2_PUBLIC\python_command.save'
+          New-Item -ItemType Directory -Force -Path (Split-Path $save) | Out-Null
+          (Get-Command python).Source | Set-Content -Path $save -Encoding ascii
+          Get-Content $save
 
       - name: Raise Ghidra headless heap limit
         shell: pwsh
