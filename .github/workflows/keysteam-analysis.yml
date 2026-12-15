@@ -153,7 +153,7 @@ jobs:
           if (-not (Test-Path (Join-Path $out 'verify_funcs.json'))) { throw 'verify_funcs.json was not produced' }
 
       - name: Save analyzed Ghidra project to cache
-        if: steps.proj-cache.outputs.cache-hit != 'true'
+        if: always() && steps.proj-cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
           path: proj
