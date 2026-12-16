@@ -17,6 +17,8 @@ if not os.path.isdir(outdir):
 
 ADDRS = [
     "1405c22ef", "1405c2f00", "1405c3000",
+    "1407a48aa", "14081e2bc", "1405c24fc", "1405c24ae", "1405c213c",
+    "1405c265a", "1405c3009", "14081c28f",
 ]
 # Expand to all functions in the range containing the integrity strings
 for a in getScriptArgs()[1:]:
@@ -71,6 +73,35 @@ try:
     result.append({"module_functions": ["%x" % ep for ep, f in extra]})
 except Exception:
     print("ERR module scan:\n%s" % traceback.format_exc())
+
+# find functions that reference the asset table VA 0x14169cc70 or CSP hash strings
+try:
+    targets = [0x14169cc70, 0x14169b670, 0x14169b798]
+    refMgr = currentProgram.getReferenceManager()
+    seen = set()
+    for t in targets:
+        addr = currentProgram.getAddressFactory().getDefaultAddressSpace().getAddress(t)
+        rit = refMgr.getReferencesTo(addr)
+        ri = 0
+        while ri < len(rit):
+            r = rit[ri]; ri += 1
+            frm = r.getFromAddress()
+            f = fm.getFunctionContaining(frm)
+            if f is not None and f.getEntryPoint().getOffset() not in seen:
+                seen.add(f.getEntryPoint().getOffset())
+                print("ref to %x from %s @ %x" % (t, str(f.getName()), f.getEntryPoint().getOffset()))
+                ep = f.getEntryPoint().getOffset()
+                fn = os.path.join(outdir, "%x.txt" % ep)
+                if not os.path.exists(fn):
+                    res = decomp.decompileFunction(f, 120, monitor)
+                    df = res.getDecompiledFunction() if res else None
+                    code = str(df.getC()) if df else "// decompile failed"
+                    with io.open(fn, "w", encoding="utf-8") as fh:
+                        fh.write("// function: %s @ %x (asset-table ref)\n" % (str(f.getName()), ep))
+                        fh.write(code)
+                result.append({"addr": "%x" % t, "entry": "%x" % ep, "name": str(f.getName()), "file": "decomp/%x.txt" % ep, "reason": "asset_table_ref"})
+except Exception:
+    print("ERR asset refs:\n%s" % traceback.format_exc())
 
 with io.open(os.path.join(OUT, "decompile_addrs.json"), "w", encoding="utf-8") as fh:
     fh.write(json.dumps({"results": result, "elapsed": time.time() - START}, ensure_ascii=False, indent=1))
