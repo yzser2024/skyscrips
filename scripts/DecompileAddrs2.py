@@ -16,9 +16,10 @@ if not os.path.isdir(outdir):
     os.makedirs(outdir)
 
 ADDRS = [
-    "1405c22ef", "1405c2f00", "1405c3000",
-    "1407a48aa", "14081e2bc", "1405c24fc", "1405c24ae", "1405c213c",
-    "1405c265a", "1405c3009", "14081c28f",
+    "14080b044", "14080aeb4", "14080c2da", "14080c20a", "14072b274", "14072b1bf",
+    "1407a36d2", "1407a35b2", "1407a82c1", "1407ae6e3", "1407a2c20",
+    "1407af678", "1407b0072", "1407a305b", "1407a2c20", "1407adf7d",
+    "140807270", "140807420", "1408075e2", "14080a6d9",
 ]
 # Expand to all functions in the range containing the integrity strings
 for a in getScriptArgs()[1:]:
