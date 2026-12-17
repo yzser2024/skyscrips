@@ -1,0 +1,43 @@
+name: KeySteam download decompile cache
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pack:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - name: Restore decompile cache
+        uses: actions/cache/restore@v4
+        with:
+          path: out
+          key: keysteam-decomp-v1-50029463392-1
+          restore-keys: |
+            keysteam-decomp-v1-
+
+      - name: Show cache content
+        shell: pwsh
+        run: |
+          if (-not (Test-Path 'out\decomp')) { throw 'out\decomp missing in cache' }
+          $n = (Get-ChildItem 'out\decomp' -File -Recurse).Count
+          Write-Host "files=$n"
+          Get-ChildItem 'out' -Force | Select-Object Name, Length
+
+      - name: Pack decomp to zip
+        shell: pwsh
+        run: |
+          tar.exe -a -c -f decomp-all.zip -C out decomp progress.json
+          if ($LASTEXITCODE -ne 0) { throw "tar failed: $LASTEXITCODE" }
+          $z = Get-Item decomp-all.zip
+          Write-Host "zip=$($z.Length)"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: keysteam-decomp-all
+          path: decomp-all.zip
+          retention-days: 7
