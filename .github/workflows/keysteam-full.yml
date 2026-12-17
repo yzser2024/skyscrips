@@ -1,0 +1,117 @@
+name: KeySteam full decompile (sharded)
+
+on:
+  workflow_dispatch:
+    inputs:
+      shard:
+        description: "shard index (0-19)"
+        required: false
+        default: "0"
+      budget:
+        description: "minutes budget for this run"
+        required: false
+        default: "25"
+
+permissions:
+  contents: read
+
+env:
+  EXPECTED_SHA256: 6E195591835C2ADC3EFB7336869C18B9FAF7D409090D1771C1EE029496352313
+  GHIDRA_VERSION: ghidra_12.2_PUBLIC
+
+jobs:
+  decompile:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout analysis branch
+        uses: actions/checkout@v4
+        with:
+          ref: keysteam-analysis
+          fetch-depth: 1
+
+      - name: Setup JDK 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Setup Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Cache Ghidra distribution
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/ghidra
+          key: ghidra-12.2-2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67
+
+      - name: Restore analyzed Ghidra project
+        id: proj-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: proj
+          key: keysteam-proj-${{ env.EXPECTED_SHA256 }}-${{ env.GHIDRA_VERSION }}
+          restore-keys: |
+            keysteam-proj-${{ env.EXPECTED_SHA256 }}-
+
+      - name: Restore decompile cache
+        id: decomp-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: out
+          key: keysteam-decomp-v1
+          restore-keys: |
+            keysteam-decomp-v1
+
+      - name: Prepare Ghidra
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if (-not (Test-Path "$env:RUNNER_TEMP\ghidra\$env:GHIDRA_VERSION\support\pyghidraRun.bat")) {
+            $url = 'https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip'
+            $zip = Join-Path $env:RUNNER_TEMP 'ghidra.zip'
+            Invoke-WebRequest -Uri $url -OutFile $zip -UseBasicParsing
+            Expand-Archive $zip -DestinationPath (Join-Path $env:RUNNER_TEMP 'ghidra') -Force
+            Remove-Item $zip -Force
+          }
+          "GHIDRA=$env:RUNNER_TEMP\ghidra\$env:GHIDRA_VERSION" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          python -m pip install --quiet pyghidra
+          python -c "import pyghidra; print(pyghidra.__version__)"
+
+      - name: Run full decompile (incremental, resumable)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Continue'
+          $out = Join-Path $env:GITHUB_WORKSPACE 'out'
+          New-Item -ItemType Directory -Force -Path $out | Out-Null
+          if (-not (Test-Path 'proj\KeySteam.gpr')) { throw 'cached Ghidra project missing' }
+          $env:_JAVA_OPTIONS = ''
+          $env:GHIDRA_INSTALL_DIR = $env:GHIDRA
+          & python -m pyghidra.ghidra_launch --install-dir "$env:GHIDRA" -X mx10G ghidra.app.util.headless.AnalyzeHeadless `
+            (Join-Path $env:GITHUB_WORKSPACE 'proj') KeySteam `
+            -process keysteam.exe -noanalysis `
+            -scriptPath (Join-Path $env:GITHUB_WORKSPACE 'scripts') `
+            -postScript DecompileAll.py $out ${{ github.event.inputs.budget }} 2>&1 | Tee-Object -FilePath (Join-Path $env:GITHUB_WORKSPACE 'decompile-all-stdout.log') | Select-Object -Last 40
+          Write-Host "EXIT=$LASTEXITCODE"
+          if (-not (Test-Path (Join-Path $out 'progress.json'))) { throw 'progress.json missing' }
+          Get-Content (Join-Path $out 'progress.json')
+
+      - name: Upload progress + cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: out
+          key: keysteam-decomp-v1-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: keysteam-full-decompile-log
+          path: |
+            decompile-all-stdout.log
+            out/progress.json
+          if-no-files-found: warn
+          retention-days: 7
