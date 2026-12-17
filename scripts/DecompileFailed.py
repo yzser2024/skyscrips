@@ -2,7 +2,7 @@
 #@runtime PyGhidra
 from __future__ import unicode_literals
 import os, io, json, traceback
-from ghidra.app.decompiler import DecompInterface, DecompileOptions
+from ghidra.app.decompiler import DecompInterface
 from ghidra.util.task import ConsoleTaskMonitor
 
 OUT = "."
@@ -14,13 +14,6 @@ if not os.path.isdir(outdir):
 fm = currentProgram.getFunctionManager()
 space = currentProgram.getAddressFactory().getDefaultAddressSpace()
 decomp = DecompInterface()
-opts = DecompileOptions()
-opts.setTimeout(600)
-try:
-    opts.setEliminateUnreachable(False)
-except Exception:
-    pass
-decomp.setOptions(opts)
 decomp.openProgram(currentProgram)
 monitor = ConsoleTaskMonitor()
 
