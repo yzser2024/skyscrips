@@ -5,7 +5,6 @@ import os, io, json, traceback
 from ghidra.app.decompiler import DecompInterface
 from ghidra.util.task import ConsoleTaskMonitor
 from ghidra.app.cmd.disassemble import DisassembleCommand
-from ghidra.app.cmd.function import CreateFunctionCmd
 
 OUT = "."
 if len(getScriptArgs()) > 0:
@@ -15,26 +14,45 @@ if not os.path.isdir(outdir):
     os.makedirs(outdir)
 fm = currentProgram.getFunctionManager()
 space = currentProgram.getAddressFactory().getDefaultAddressSpace()
+listing = currentProgram.getListing()
 decomp = DecompInterface()
 decomp.openProgram(currentProgram)
 monitor = ConsoleTaskMonitor()
 
-TARGETS = ["140285588","1402879d9","1402915f5","140281e01","14029820e"]
-BAD = [0x14029c5a3,0x14029c610,0x1402aa0a9,0x1402a7e50,0x140298059,0x1402af879]
+# (outer_instruction_start, inner_overlapping_address) pairs from decompile errors
+OVERLAPS = [
+    (0x14029c592, 0x14029c593),
+    (0x1402aa087, 0x1402aa088),
+    (0x1402999f7, 0x1402999f8),
+    (0x1402b030b, 0x1402b030c),
+]
+NOCODE = [0x14029c610]
 
-for bad in BAD:
+def clear(addr):
     try:
-        a = space.getAddress(bad)
-        if fm.getFunctionContaining(a) is None:
-            cmd = DisassembleCommand(a, None, True)
-            cmd.applyTo(currentProgram, monitor)
-            f = fm.getFunctionContaining(a)
-            if f is None:
-                CreateFunctionCmd(a).applyTo(currentProgram, monitor)
-            print("prepared %x -> %s" % (bad, str(fm.getFunctionContaining(a))))
+        listing.clearCodeUnits(space.getAddress(addr), space.getAddress(addr), False)
     except Exception:
-        print("prepare ERR %x\n%s" % (bad, traceback.format_exc()))
+        print("clear ERR %x\n%s" % (addr, traceback.format_exc()))
 
+for outer, inner in OVERLAPS:
+    try:
+        clear(inner)
+        cmd = DisassembleCommand(space.getAddress(outer), None, True)
+        cmd.applyTo(currentProgram, monitor)
+        print("fixed overlap outer=%x inner=%x -> %s" % (outer, inner, listing.getInstructionAt(space.getAddress(outer))))
+    except Exception:
+        print("overlap ERR %x\n%s" % (outer, traceback.format_exc()))
+
+for a in NOCODE:
+    try:
+        clear(a)
+        cmd = DisassembleCommand(space.getAddress(a), None, True)
+        cmd.applyTo(currentProgram, monitor)
+        print("fixed nocode %x -> %s" % (a, listing.getInstructionAt(space.getAddress(a))))
+    except Exception:
+        print("nocode ERR %x\n%s" % (a, traceback.format_exc()))
+
+TARGETS = ["140285588","1402879d9","1402915f5","140281e01","14029820e"]
 result = []
 for a in TARGETS:
     try:
@@ -48,8 +66,8 @@ for a in TARGETS:
         with io.open(os.path.join(outdir, ep + ".txt"), "w", encoding="utf-8") as fh:
             fh.write("// function: %s @ %s\n" % (str(f.getName()), ep))
             fh.write(code)
-        result.append({"entry": ep, "len": len(code), "err": str(res.getErrorMessage()) if res else "nores"})
-        print("OK %s len=%d err=%s" % (ep, len(code), (str(res.getErrorMessage()) if res else "nores")[:120]))
+        result.append({"entry": ep, "len": len(code), "err": (str(res.getErrorMessage()) if res else "nores")[:400]})
+        print("OK %s len=%d" % (ep, len(code)))
     except Exception:
         print("ERR %s\n%s" % (a, traceback.format_exc()))
 
