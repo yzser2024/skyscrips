@@ -26,12 +26,12 @@ outdir = os.path.join(OUT, "retry_decomp")
 if not os.path.isdir(outdir):
     os.makedirs(outdir)
 statefile = os.path.join(OUT, "retry_state.json")
-state = {}
+retry_map = {}
 if os.path.exists(statefile):
     try:
-        state = json.load(io.open(statefile, "r", encoding="utf-8"))
+        retry_map = json.load(io.open(statefile, "r", encoding="utf-8"))
     except Exception:
-        state = {}
+        retry_map = {}
 
 fm = currentProgram.getFunctionManager()
 space = currentProgram.getAddressFactory().getDefaultAddressSpace()
@@ -46,7 +46,7 @@ for fn in sorted(os.listdir(srcdir)):
     if not fn.endswith(".c"):
         continue
     ep = fn[:-2]
-    if ep in state:
+    if ep in retry_map:
         continue
     try:
         t = io.open(os.path.join(srcdir, fn), "r", encoding="utf-8", errors="replace").read()
@@ -55,7 +55,7 @@ for fn in sorted(os.listdir(srcdir)):
     if "// decompile failed" in t or "// exception:" in t:
         failed.append(ep)
 
-print("PENDING %d (already done %d)" % (len(failed), len(state)))
+print("PENDING %d (already done %d)" % (len(failed), len(retry_map)))
 done = 0
 for ep in failed:
     if time.time() > DEADLINE:
@@ -64,7 +64,7 @@ for ep in failed:
     addr = space.getAddress(int(ep, 16))
     f = fm.getFunctionContaining(addr)
     if f is None:
-        state[ep] = {"status": "nofunc"}
+        retry_map[ep] = {"status": "nofunc"}
         continue
     entry = f.getEntryPoint().getOffset()
     t0 = time.time()
@@ -81,19 +81,20 @@ for ep in failed:
         with io.open(os.path.join(outdir, "%x.c" % entry), "w", encoding="utf-8") as fh:
             fh.write("// function: %s @ %x\n" % (str(f.getName()), entry))
             fh.write(code)
-        state[ep] = {"status": "ok", "len": len(code), "sec": sec}
+        retry_map[ep] = {"status": "ok", "len": len(code), "sec": sec}
     else:
-        state[ep] = {"status": "fail", "err": err.replace("\n", " "), "sec": sec}
+        retry_map[ep] = {"status": "fail", "err": err.replace("\n", " "), "sec": sec}
     done += 1
     if done % 10 == 0:
         with io.open(statefile, "w", encoding="utf-8") as fh:
-            fh.write(json.dumps(state, ensure_ascii=False, indent=0))
-        print("PROGRESS done=%d elapsed=%.1fs last=%s status=%s sec=%.1f" % (done, time.time() - START, ep, state[ep]["status"], sec))
-    if state[ep]["status"] == "fail":
-        print("FAIL %s sec=%.1f err=%s" % (ep, sec, state[ep]["err"][:200]))
+            fh.write(json.dumps(retry_map, ensure_ascii=False, indent=0))
+        print("PROGRESS done=%d elapsed=%.1fs last=%s status=%s sec=%.1f" % (done, time.time() - START, ep, retry_map[ep]["status"], sec))
+    if retry_map[ep]["status"] == "fail":
+        print("FAIL %s sec=%.1f err=%s" % (ep, sec, retry_map[ep]["err"][:200]))
 
 with io.open(statefile, "w", encoding="utf-8") as fh:
-    fh.write(json.dumps(state, ensure_ascii=False, indent=0))
-ok = sum(1 for v in state.values() if v.get("status") == "ok")
-fail = sum(1 for v in state.values() if v.get("status") == "fail")
-print("DONE retry ok=%d fail=%d total=%d elapsed=%.1fs" % (ok, fail, len(state), time.time() - START))
+    fh.write(json.dumps(retry_map, ensure_ascii=False, indent=0))
+ok = sum(1 for v in retry_map.values() if v.get("status") == "ok")
+fail = sum(1 for v in retry_map.values() if v.get("status") == "fail")
+print("DONE retry ok=%d fail=%d total=%d elapsed=%.1fs" % (ok, fail, len(retry_map), time.time() - START))
+
