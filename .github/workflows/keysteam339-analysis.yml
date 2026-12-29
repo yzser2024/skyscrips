@@ -1,0 +1,172 @@
+name: KeySteam 3.3.9 static analysis (Ghidra 12.2)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  EXPECTED_SHA256: 25FC20D6609B21F40F0F686B404E6ECEB72625926C546272BD011496A68C2039
+  GHIDRA_VERSION: ghidra_12.2_PUBLIC
+  GHIDRA_SHA256: 2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67
+
+jobs:
+  analyze:
+    runs-on: windows-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout analysis branch
+        uses: actions/checkout@v4
+        with:
+          ref: keysteam-339
+          fetch-depth: 1
+
+      - name: Reassemble keysteam.exe
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $out = 'keysteam.exe'
+          $fs = [IO.File]::Open($out, [IO.FileMode]::Create)
+          foreach ($p in Get-ChildItem 'src' -Filter 'part-*.bin' | Sort-Object Name) {
+            $b = [IO.File]::ReadAllBytes($p.FullName)
+            $fs.Write($b, 0, $b.Length)
+          }
+          $fs.Close()
+          $hash = (Get-FileHash $out -Algorithm SHA256).Hash
+          Write-Host "sha256=$hash size=$((Get-Item $out).Length)"
+          if ($hash -ne $env:EXPECTED_SHA256) { throw "sha256 mismatch: $hash" }
+
+      - name: Setup JDK 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Setup Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Cache Ghidra distribution
+        id: ghidra-cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/ghidra
+          key: ghidra-12.2-${{ env.GHIDRA_SHA256 }}
+
+      - name: Download Ghidra 12.2
+        if: steps.ghidra-cache.outputs.cache-hit != 'true'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $url = 'https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip'
+          $zip = Join-Path $env:RUNNER_TEMP 'ghidra.zip'
+          Invoke-WebRequest -Uri $url -OutFile $zip -UseBasicParsing
+          $hash = (Get-FileHash $zip -Algorithm SHA256).Hash
+          if ($hash -ne $env:GHIDRA_SHA256) { throw "ghidra sha mismatch: $hash" }
+          $dst = Join-Path $env:RUNNER_TEMP 'ghidra'
+          if (Test-Path $dst) { Remove-Item $dst -Recurse -Force }
+          Expand-Archive $zip -DestinationPath $dst -Force
+          Remove-Item $zip -Force
+          Test-Path (Join-Path $dst "$env:GHIDRA_VERSION\support\analyzeHeadless.bat")
+
+      - name: Resolve Ghidra path
+        shell: pwsh
+        run: |
+          $gh = Join-Path $env:RUNNER_TEMP "ghidra\$env:GHIDRA_VERSION"
+          if (-not (Test-Path "$gh\support\analyzeHeadless.bat")) { throw "ghidra not found at $gh" }
+          "GHIDRA=$gh" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          Write-Host "GHIDRA=$gh"
+
+      - name: Restore analyzed Ghidra project (if cached)
+        id: proj-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: proj
+          key: keysteam-proj-${{ env.EXPECTED_SHA256 }}-${{ env.GHIDRA_VERSION }}
+          restore-keys: |
+            keysteam-proj-${{ env.EXPECTED_SHA256 }}-
+
+      - name: Install PyGhidra dependencies
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python -m pip install --quiet pyghidra
+          python -c "import pyghidra; print(pyghidra.__version__)"
+          $save = Join-Path $env:APPDATA 'ghidra\ghidra_12.2_PUBLIC\python_command.save'
+          New-Item -ItemType Directory -Force -Path (Split-Path $save) | Out-Null
+          (Get-Command python).Source | Set-Content -Path $save -Encoding ascii
+          Get-Content $save
+
+      - name: Raise Ghidra headless heap limit
+        shell: pwsh
+        run: |
+          $bat = Join-Path $env:GHIDRA 'support\pyghidraRun.bat'
+          if (-not (Test-Path $bat)) { $bat = Join-Path $env:GHIDRA 'support\analyzeHeadless.bat' }
+          $c = [IO.File]::ReadAllText($bat)
+          $c = $c.Replace('MAXMEM_DEFAULT=2G', 'MAXMEM_DEFAULT=10G')
+          $c = $c.Replace('set MAXMEM=2G', 'set MAXMEM=10G')
+          $c = $c.Replace('set MAXMEM=4G', 'set MAXMEM=10G')
+          [IO.File]::WriteAllText($bat, $c)
+          Select-String -Path $bat -Pattern 'MAXMEM' | ForEach-Object { $_.Line.Trim() }
+          $lp = Join-Path $env:GHIDRA 'support\launch.properties'
+          $lc = [IO.File]::ReadAllText($lp)
+          if ($lc -notmatch '(?m)^VMARGS=-Xmx') {
+            [IO.File]::WriteAllText($lp, $lc + "`nVMARGS=-Xmx10G`n")
+          }
+          Select-String -Path $lp -Pattern 'Xmx' | ForEach-Object { $_.Line.Trim() }
+
+      - name: Run Ghidra headless analysis
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Continue'
+          $proj = Join-Path $env:GITHUB_WORKSPACE 'proj'
+          $out = Join-Path $env:GITHUB_WORKSPACE 'out'
+          New-Item -ItemType Directory -Force -Path $proj, $out | Out-Null
+          $log = Join-Path $env:GITHUB_WORKSPACE 'ghidra-import.log'
+          $env:_JAVA_OPTIONS = ''
+          $env:GHIDRA_INSTALL_DIR = $env:GHIDRA
+          $env:PATH = "$env:PYTHON;$env:PATH"
+          $env:MAXMEM = '10G'
+          $env:MAXMEM_DEFAULT = '10G'
+          $projectExists = (Test-Path "$proj\KeySteam.gpr") -and (Test-Path "$proj\KeySteam.rep")
+          Write-Host "project cached: $projectExists"
+          if ($projectExists) {
+            & python -m pyghidra.ghidra_launch --install-dir "$env:GHIDRA" -X mx10G ghidra.app.util.headless.AnalyzeHeadless $proj KeySteam `
+              -process keysteam.exe -noanalysis `
+              -scriptPath (Join-Path $env:GITHUB_WORKSPACE 'scripts') `
+              -postScript AnalyzeAll.py $out 2>&1 | Tee-Object -FilePath (Join-Path $env:GITHUB_WORKSPACE 'headless-stdout.log') | Select-Object -Last 60
+          } else {
+            & python -m pyghidra.ghidra_launch --install-dir "$env:GHIDRA" -X mx10G ghidra.app.util.headless.AnalyzeHeadless $proj KeySteam `
+              -import (Join-Path $env:GITHUB_WORKSPACE 'keysteam.exe') `
+              -processor x86:LE:64:default -cspec windows `
+              -max-cpu 4 -analysisTimeoutPerFile 7200 `
+              -log $log `
+              -scriptPath (Join-Path $env:GITHUB_WORKSPACE 'scripts') `
+              -postScript AnalyzeAll.py $out 2>&1 | Tee-Object -FilePath (Join-Path $env:GITHUB_WORKSPACE 'headless-stdout.log') | Select-Object -Last 60
+          }
+          Write-Host "HEADLESS_EXIT=$LASTEXITCODE"
+          Get-ChildItem $out -Recurse -File -ErrorAction SilentlyContinue | Select-Object -First 20 FullName, Length
+          Get-ChildItem $proj -Recurse -File -ErrorAction SilentlyContinue | Measure-Object Length -Sum | ForEach-Object { "project count=$($_.Count) totalMB=$([math]::Round($_.Sum/1MB,1))" }
+          if (-not (Test-Path (Join-Path $out 'verify_funcs.json'))) { throw 'verify_funcs.json was not produced' }
+
+      - name: Save analyzed Ghidra project to cache
+        if: always() && steps.proj-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: proj
+          key: keysteam-proj-${{ env.EXPECTED_SHA256 }}-${{ env.GHIDRA_VERSION }}
+
+      - name: Upload analysis outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: keysteam339-ghidra-out
+          path: |
+            out/**
+            ghidra-import.log
+            headless-stdout.log
+          if-no-files-found: warn
+          retention-days: 30
