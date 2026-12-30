@@ -1,0 +1,117 @@
+name: KeySteam 3.3.9 RetDec targeted decompile
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "which batch to run: all | 0..5 | big0 | big1"
+        required: false
+        default: "all"
+
+permissions:
+  contents: read
+
+env:
+  EXPECTED_SHA256: 25FC20D6609B21F40F0F686B404E6ECEB72625926C546272BD011496A68C2039
+  RETDEC_URL: https://github.com/avast/retdec/releases/download/v5.0/RetDec-v5.0-Windows-Release.7z
+
+jobs:
+  retdec:
+    runs-on: windows-latest
+    timeout-minutes: 240
+    steps:
+      - name: Checkout analysis branch
+        uses: actions/checkout@v4
+        with:
+          ref: keysteam-339
+          fetch-depth: 1
+
+      - name: Reassemble keysteam.exe
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $out = 'keysteam.exe'
+          $fs = [IO.File]::Open($out, [IO.FileMode]::Create)
+          foreach ($p in Get-ChildItem 'src' -Filter 'part-*.bin' | Sort-Object Name) {
+            $b = [IO.File]::ReadAllBytes($p.FullName)
+            $fs.Write($b, 0, $b.Length)
+          }
+          $fs.Close()
+          $hash = (Get-FileHash $out -Algorithm SHA256).Hash
+          Write-Host "sha256=$hash size=$((Get-Item $out).Length)"
+          if ($hash -ne $env:EXPECTED_SHA256) { throw "sha256 mismatch: $hash" }
+
+      - name: Cache RetDec
+        id: retdec-cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/retdec
+          key: retdec-v5.0-windows
+
+      - name: Download RetDec v5.0
+        if: steps.retdec-cache.outputs.cache-hit != 'true'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $dst = Join-Path $env:RUNNER_TEMP 'retdec'
+          $seven = 'C:\Program Files\7-Zip\7z.exe'
+          if (-not (Test-Path $seven)) { $seven = (Get-Command 7z -ErrorAction SilentlyContinue).Source }
+          if (-not $seven) { throw '7z not found' }
+          $arc = Join-Path $env:RUNNER_TEMP 'retdec.7z'
+          Write-Host "downloading $env:RETDEC_URL"
+          curl.exe -L --retry 3 --retry-delay 5 -o $arc $env:RETDEC_URL
+          if ($LASTEXITCODE -ne 0) { throw "download failed $LASTEXITCODE" }
+          Write-Host "size=$((Get-Item $arc).Length)"
+          New-Item -ItemType Directory -Force -Path $dst | Out-Null
+          & $seven x $arc "-o$dst" -y | Select-Object -Last 5
+          Remove-Item $arc -Force
+          Get-ChildItem $dst -Depth 2 | Select-Object -First 30 FullName
+
+      - name: Locate retdec-decompiler.exe
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $root = Join-Path $env:RUNNER_TEMP 'retdec'
+          $exe = Get-ChildItem $root -Recurse -Filter 'retdec-decompiler.exe' | Select-Object -First 1
+          if (-not $exe) { throw 'retdec-decompiler.exe not found' }
+          Write-Host "RETDEC_BIN=$($exe.Directory.FullName)"
+          "RETDEC_BIN=$($exe.Directory.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          & $exe.FullName --version 2>&1 | Select-Object -First 5
+
+      - name: Run RetDec on failed ranges
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Continue'
+          $exe = Join-Path $env:RETDEC_BIN 'retdec-decompiler.exe'
+          $rangesDir = Join-Path $env:GITHUB_WORKSPACE 'ranges'
+          $outDir = Join-Path $env:GITHUB_WORKSPACE 'retdec_out'
+          New-Item -ItemType Directory -Force -Path $outDir | Out-Null
+          $batch = '${{ github.event.inputs.batch }}'
+          $files = Get-ChildItem $rangesDir -Filter 'ranges-*.txt' | Sort-Object Name
+          if ($batch -eq 'all') { $sel = $files }
+          elseif ($batch -eq 'big0') { $sel = @(Get-Item (Join-Path $rangesDir 'ranges-big-0.txt')) }
+          elseif ($batch -eq 'big1') { $sel = @(Get-Item (Join-Path $rangesDir 'ranges-big-1.txt')) }
+          else { $sel = @(Get-Item (Join-Path $rangesDir "ranges-$batch.txt")) }
+          foreach ($f in $sel) {
+            $name = [IO.Path]::GetFileNameWithoutExtension($f.Name)
+            $ranges = (Get-Content $f.FullName -Raw).Trim()
+            $outC = Join-Path $outDir "$name.c"
+            $log = Join-Path $outDir "$name.log"
+            Write-Host "=== $name ranges=$($ranges.Length) chars"
+            $sw = [Diagnostics.Stopwatch]::StartNew()
+            & $exe (Join-Path $env:GITHUB_WORKSPACE 'keysteam.exe') --select-ranges $ranges -o $outC --disable-progress 2>&1 |
+              Tee-Object -FilePath $log | Select-Object -Last 15
+            Write-Host "EXIT=$LASTEXITCODE sec=$([math]::Round($sw.Elapsed.TotalSeconds,1)) out=$(Test-Path $outC)"
+          }
+          Get-ChildItem $outDir -File | Select-Object Name, Length | Format-Table -AutoSize
+
+      - name: Upload RetDec outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: keysteam339-retdec-out
+          path: |
+            retdec_out/**
+            retdec-*.log
+          if-no-files-found: warn
+          retention-days: 14
