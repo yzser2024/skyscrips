@@ -76,6 +76,11 @@ jobs:
           if (-not $exe) { throw 'retdec-decompiler.exe not found' }
           Write-Host "RETDEC_BIN=$($exe.Directory.FullName)"
           "RETDEC_BIN=$($exe.Directory.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          # RetDec DLLs live next to the exe; add that dir to PATH for this and later steps
+          $bin = $exe.Directory.FullName
+          $env:PATH = "$bin;$env:PATH"
+          "$bin" | Out-File -FilePath $env:GITHUB_PATH -Append -Encoding utf8
+          Get-ChildItem $bin -Filter '*.dll' | Measure-Object | ForEach-Object { "dlls=$($_.Count)" }
           $ErrorActionPreference = 'Continue'
           & $exe.FullName --version 2>&1 | Select-Object -First 5
           Write-Host "version exit=$LASTEXITCODE"
@@ -85,6 +90,7 @@ jobs:
         run: |
           $ErrorActionPreference = 'Continue'
           $exe = Join-Path $env:RETDEC_BIN 'retdec-decompiler.exe'
+          $env:PATH = "$env:RETDEC_BIN;$env:PATH"
           $rangesDir = Join-Path $env:GITHUB_WORKSPACE 'ranges'
           $outDir = Join-Path $env:GITHUB_WORKSPACE 'retdec_out'
           New-Item -ItemType Directory -Force -Path $outDir | Out-Null
