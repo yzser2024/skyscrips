@@ -76,21 +76,25 @@ jobs:
           if (-not $exe) { throw 'retdec-decompiler.exe not found' }
           Write-Host "RETDEC_BIN=$($exe.Directory.FullName)"
           "RETDEC_BIN=$($exe.Directory.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
-          # RetDec DLLs live next to the exe; add that dir to PATH for this and later steps
-          $bin = $exe.Directory.FullName
-          $env:PATH = "$bin;$env:PATH"
-          "$bin" | Out-File -FilePath $env:GITHUB_PATH -Append -Encoding utf8
-          Get-ChildItem $bin -Filter '*.dll' | Measure-Object | ForEach-Object { "dlls=$($_.Count)" }
+          # RetDec v5.0 keeps its DLLs in lib/ (bin/ has none) -> put both on PATH
+          $lib = Join-Path $root 'lib'
+          $paths = @($exe.Directory.FullName, $lib) | Where-Object { Test-Path $_ }
+          $env:PATH = (($paths -join ';') + ';' + $env:PATH)
+          $paths | Out-File -FilePath $env:GITHUB_PATH -Append -Encoding utf8
+          foreach ($d in $paths) {
+            Get-ChildItem $d -Filter '*.dll' -ErrorAction SilentlyContinue | Measure-Object |
+              ForEach-Object { "dlls in $d = $($_.Count)" }
+          }
           $ErrorActionPreference = 'Continue'
-          & $exe.FullName --version 2>&1 | Select-Object -First 5
-          Write-Host "version exit=$LASTEXITCODE"
+          & $exe.FullName --help 2>&1 | Select-Object -First 5
+          Write-Host "help exit=$LASTEXITCODE"
 
       - name: Run RetDec on failed ranges
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Continue'
           $exe = Join-Path $env:RETDEC_BIN 'retdec-decompiler.exe'
-          $env:PATH = "$env:RETDEC_BIN;$env:PATH"
+          $env:PATH = "$env:RETDEC_BIN;$(Join-Path $env:RUNNER_TEMP 'retdec\lib');$env:PATH"
           $rangesDir = Join-Path $env:GITHUB_WORKSPACE 'ranges'
           $outDir = Join-Path $env:GITHUB_WORKSPACE 'retdec_out'
           New-Item -ItemType Directory -Force -Path $outDir | Out-Null
