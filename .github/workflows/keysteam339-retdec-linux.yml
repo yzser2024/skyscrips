@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       batch:
-        description: "which ranges file: main | big0 | big1"
+        description: "ranges file under ranges/ (e.g. ranges-small.txt, ranges-mid.txt, ranges-main.txt, ranges-big-0.txt)"
         required: false
-        default: "main"
+        default: "ranges/ranges-small.txt"
 
 permissions:
   contents: read
@@ -72,15 +72,13 @@ jobs:
           set +e
           mkdir -p retdec_out
           batch="${{ github.event.inputs.batch }}"
-          case "$batch" in
-            big0) file="ranges/ranges-big-0.txt" ;;
-            big1) file="ranges/ranges-big-1.txt" ;;
-            *)    file="ranges/ranges-main.txt" ;;
-          esac
+          file="ranges/$batch"
+          if [ ! -f "$file" ]; then echo "missing $file"; ls -l ranges; exit 1; fi
           ranges="$(tr -d '\n\r' < "$file")"
-          echo "=== $batch file=$file chars=${#ranges}"
+          echo "=== batch=$batch file=$file chars=${#ranges}"
           t0=$(date +%s)
-          "$RETDEC_EXE" keysteam.exe --select-ranges "$ranges" -o "retdec_out/$batch.c" 2>&1 | tee "retdec_out/$batch.log" | tail -20
+          /usr/bin/time -v "$RETDEC_EXE" keysteam.exe --select-ranges "$ranges" -o "retdec_out/$batch.c" 2>&1 \
+            | tee "retdec_out/$batch.log" | tail -25
           echo "EXIT=$? sec=$(( $(date +%s) - t0 )) out=$(test -f retdec_out/$batch.c && echo yes || echo no)"
           ls -l retdec_out || true
 
