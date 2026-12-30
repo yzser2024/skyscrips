@@ -1,0 +1,95 @@
+name: KeySteam 3.3.9 RetDec targeted decompile (Linux)
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "which ranges file: main | big0 | big1"
+        required: false
+        default: "main"
+
+permissions:
+  contents: read
+
+env:
+  EXPECTED_SHA256: 25FC20D6609B21F40F0F686B404E6ECEB72625926C546272BD011496A68C2039
+  RETDEC_URL: https://github.com/avast/retdec/releases/download/v5.0/RetDec-v5.0-Linux-Release.tar.xz
+
+jobs:
+  retdec:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - name: Checkout analysis branch
+        uses: actions/checkout@v4
+        with:
+          ref: keysteam-339
+          fetch-depth: 1
+
+      - name: Reassemble keysteam.exe
+        run: |
+          set -e
+          cat src/part-00.bin src/part-01.bin src/part-02.bin src/part-03.bin > keysteam.exe
+          ls -l keysteam.exe
+          echo "sha256=$(sha256sum keysteam.exe | cut -d' ' -f1 | tr 'a-f' 'A-F')"
+          test "$(sha256sum keysteam.exe | cut -d' ' -f1 | tr 'a-f' 'A-F')" = "$EXPECTED_SHA256"
+
+      - name: Cache RetDec
+        id: retdec-cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/retdec
+          key: retdec-v5.0-linux
+
+      - name: Download RetDec v5.0
+        if: steps.retdec-cache.outputs.cache-hit != 'true'
+        run: |
+          set -e
+          mkdir -p "$RUNNER_TEMP/retdec"
+          echo "downloading $RETDEC_URL"
+          curl -L --retry 3 --retry-delay 5 -o "$RUNNER_TEMP/retdec.tar.xz" "$RETDEC_URL"
+          ls -l "$RUNNER_TEMP/retdec.tar.xz"
+          tar -xJf "$RUNNER_TEMP/retdec.tar.xz" -C "$RUNNER_TEMP/retdec" --strip-components=0
+          rm -f "$RUNNER_TEMP/retdec.tar.xz"
+          find "$RUNNER_TEMP/retdec" -maxdepth 2 -type d | head -30
+
+      - name: Locate retdec-decompiler
+        run: |
+          set -e
+          exe="$(find "$RUNNER_TEMP/retdec" -type f -name retdec-decompiler -o -type f -name retdec-decompiler.sh | head -1)"
+          test -n "$exe" || { echo 'retdec-decompiler not found'; exit 1; }
+          echo "RETDEC_BIN=$(dirname "$exe")" >> "$GITHUB_ENV"
+          echo "RETDEC_EXE=$exe" >> "$GITHUB_ENV"
+          chmod +x "$exe" || true
+          dirname "$exe" >> "$GITHUB_PATH"
+          echo "--- ldd ---"
+          ldd "$exe" | head -30 || true
+          "$exe" --help | head -5 || true
+
+      - name: Run RetDec on failed ranges
+        continue-on-error: true
+        run: |
+          set +e
+          mkdir -p retdec_out
+          batch="${{ github.event.inputs.batch }}"
+          case "$batch" in
+            big0) file="ranges/ranges-big-0.txt" ;;
+            big1) file="ranges/ranges-big-1.txt" ;;
+            *)    file="ranges/ranges-main.txt" ;;
+          esac
+          ranges="$(tr -d '\n\r' < "$file")"
+          echo "=== $batch file=$file chars=${#ranges}"
+          t0=$(date +%s)
+          "$RETDEC_EXE" keysteam.exe --select-ranges "$ranges" -o "retdec_out/$batch.c" 2>&1 | tee "retdec_out/$batch.log" | tail -20
+          echo "EXIT=$? sec=$(( $(date +%s) - t0 )) out=$(test -f retdec_out/$batch.c && echo yes || echo no)"
+          ls -l retdec_out || true
+
+      - name: Upload RetDec outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: keysteam339-retdec-linux
+          path: |
+            retdec_out/**
+          if-no-files-found: warn
+          retention-days: 14
