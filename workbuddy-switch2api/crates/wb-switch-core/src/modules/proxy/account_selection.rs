@@ -1,1 +1,350 @@
-dXNlIHN1cGVyOjp7CiAgICBlZGl0aW9uX29mLCBsb2FkX2FjY291bnRzLCBub3dfbXNfaTY0LCBwcm94eV9pbmVsaWdpYmxlX3JlYXNvbiwgcmVmcmVzaF9hY2NvdW50X3Rva2VuLCBBcmMsCiAgICBEdXJhdGlvbiwgRWRpdGlvbiwgTGVhc2VHdWFyZCwgUG9vbCwgUHJveHlDb25maWcsIFZhbHVlLCBSRUZSRVNIX01BUkdJTl9NUywKfTsKCmZuIGFjY2Vzc190b2tlbl9leHBpcmVkKGFjY291bnQ6ICZWYWx1ZSwgbm93X21zOiBpNjQpIC0+IGJvb2wgewogICAgYWNjb3VudAogICAgICAgIC5nZXQoImV4cGlyZXNBdCIpCiAgICAgICAgLmFuZF90aGVuKFZhbHVlOjphc19pNjQpCiAgICAgICAgLmlzX3NvbWVfYW5kKHxleHBpcmVzfCBleHBpcmVzID4gMCAmJiBleHBpcmVzIDw9IG5vd19tcykKfQoKLy8vIFBpY2sgYSBjdXJyZW50IGFjY291bnQgcmVjb3JkLCBza2lwcGluZyBzdGFsZSBwb29sIGVudHJpZXMgd2l0aGluIHRoaXMgcmVxdWVzdC4KLy8vIEEgcmVxdWVzdC1sb2NhbCBleGNsdXNpb24gbGlzdCBib3VuZHMgcmV0cmllcyB3aXRob3V0IGV4dGVuZGluZyB1cHN0cmVhbSBjb29sZG93bnMuCmZuIHBpY2tfdXNhYmxlX2FjY291bnQoCiAgICBwb29sOiAmQXJjPFBvb2w+LAogICAgY2ZnOiAmUHJveHlDb25maWcsCiAgICB3YW50OiBPcHRpb248RWRpdGlvbj4sCiAgICBtb2RlbDogT3B0aW9uPCZzdHI+LAogICAgc2Vzc2lvbjogT3B0aW9uPCZzdHI+LAogICAgYWN0aXZlX3VpZDogT3B0aW9uPCZzdHI+LAogICAgcHJpb3JpdHk6IE9wdGlvbjwmW1N0cmluZ10+LAogICAgc2tpcHBlZDogJlsoU3RyaW5nLCBFZGl0aW9uKV0sCiAgICBhY2NvdW50czogJltWYWx1ZV0sCikgLT4gT3B0aW9uPChWYWx1ZSwgTGVhc2VHdWFyZCk+IHsKICAgIGxldCBmbG9vciA9IHdhbnQKICAgICAgICAubWFwKHxlZGl0aW9ufCBjZmcuZW5kcG9pbnQoZWRpdGlvbikubWluX2NyZWRpdHMpCiAgICAgICAgLnVud3JhcF9vcigwLjApOwogICAgbGV0IG11dCBza2lwcGVkID0gc2tpcHBlZC50b192ZWMoKTsKICAgIGZvciBfIGluIDAuLnBvb2wubGVhc2VzLmxlbigpIHsKICAgICAgICBsZXQgbXV0IGd1YXJkID0KICAgICAgICAgICAgcG9vbC5waWNrX2V4Y2x1ZGluZyh3YW50LCBtb2RlbCwgc2Vzc2lvbiwgZmxvb3IsIGFjdGl2ZV91aWQsIHByaW9yaXR5LCAmc2tpcHBlZCk7CiAgICAgICAgaWYgZ3VhcmQuaXNfbm9uZSgpIHsKICAgICAgICAgICAgaWYgbGV0IFNvbWUoYWN0aXZlKSA9IGFjdGl2ZV91aWQgewogICAgICAgICAgICAgICAgaWYgc3RkOjplbnY6OnZhcl9vcygiV0JfU1dJVENIX1JFU0VSVkVfQUNUSVZFX0FDQ09VTlQiKS5pc19zb21lKCkgewogICAgICAgICAgICAgICAgICAgIGVwcmludGxuISgiW+WPjeS7o10g5rKh5pyJ5aSH55So6LSm5Y+377yM5bey5L+d55WZ5a6i5oi356uv5b2T5YmN6LSm5Y+3IHVpZD17YWN0aXZlfe+8iFdCX1NXSVRDSF9SRVNFUlZFX0FDVElWRV9BQ0NPVU5U77yJIik7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIE5vbmU7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBndWFyZCA9IHBvb2wucGlja19leGNsdWRpbmcod2FudCwgbW9kZWwsIHNlc3Npb24sIGZsb29yLCBOb25lLCBwcmlvcml0eSwgJnNraXBwZWQpOwogICAgICAgICAgICAgICAgaWYgZ3VhcmQuaXNfc29tZSgpIHsKICAgICAgICAgICAgICAgICAgICBlcHJpbnRsbiEoIlvlj43ku6NdIOaXoOWkh+eUqOWPt++8jOS9v+eUqOWuouaIt+err+W9k+WJjei0puWPtyB1aWQ9e2FjdGl2ZX3vvIjlj6ror7sgYWNjZXNzIHRva2Vu77yM5LiN5Yi35paw77yJIik7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgbGV0IGd1YXJkID0gZ3VhcmQ/OwogICAgICAgIGxldCB1aWQgPSBndWFyZC51aWQoKTsKICAgICAgICBsZXQgZWRpdGlvbiA9IGd1YXJkLmVkaXRpb24oKTsKICAgICAgICBpZiBzdXBlcjo6YnVkZ2V0X2d1YXJkOjpwYXVzZWQoY2ZnLCBlZGl0aW9uLCB1aWQsIG1vZGVsKSB7CiAgICAgICAgICAgIHNraXBwZWQucHVzaCgodWlkLnRvX3N0cmluZygpLCBlZGl0aW9uKSk7CiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgIH0KICAgICAgICBpZiBsZXQgU29tZShhY2NvdW50KSA9IGFjY291bnRzLml0ZXIoKS5maW5kKHxhY2NvdW50fCB7CiAgICAgICAgICAgIGFjY291bnQuZ2V0KCJ1aWQiKS5hbmRfdGhlbihWYWx1ZTo6YXNfc3RyKSA9PSBTb21lKHVpZCkKICAgICAgICAgICAgICAgICYmIGVkaXRpb25fb2YoYWNjb3VudCkgPT0gZWRpdGlvbgogICAgICAgICAgICAgICAgJiYgcHJveHlfaW5lbGlnaWJsZV9yZWFzb24oZWRpdGlvbiwgYWNjb3VudCwgJmNmZy5lbmRwb2ludChlZGl0aW9uKS5hY2NvdW50cykKICAgICAgICAgICAgICAgICAgICAuaXNfbm9uZSgpCiAgICAgICAgfSkgewogICAgICAgICAgICByZXR1cm4gU29tZSgoYWNjb3VudC5jbG9uZSgpLCBndWFyZCkpOwogICAgICAgIH0KICAgICAgICBza2lwcGVkLnB1c2goKHVpZC50b19zdHJpbmcoKSwgZWRpdGlvbikpOwogICAgICAgIC8vIERyb3BwaW5nIHRoZSByZWplY3RlZCBndWFyZCByZXR1cm5zIGl0cyBjb25jdXJyZW5jeSBzbG90IGJlZm9yZSB0aGUgbmV4dCBwaWNrLgogICAgfQogICAgTm9uZQp9CgovLy8gQWNxdWlyZSBhIHVzYWJsZSBhY2NvdW50IGFuZCBpdHMgY29uY3VycmVuY3kgc2xvdCwgcmVmcmVzaGluZyBvbmx5IHdoZW4gbmVlZGVkLgovLy8gQSBzdGFsZSBlbnRyeSBvciBmYWlsZWQgcmVmcmVzaCBtdXN0IG5vdCBoaWRlIG90aGVyIGhlYWx0aHkgYWNjb3VudHMgaW4gdGhlIHBvb2wuCnB1YihzdXBlcikgYXN5bmMgZm4gdGFrZV9hY2NvdW50KAogICAgcG9vbDogJkFyYzxQb29sPiwKICAgIGNmZzogJlByb3h5Q29uZmlnLAogICAgd2FudDogT3B0aW9uPEVkaXRpb24+LAogICAgbW9kZWw6IE9wdGlvbjwmc3RyPiwKICAgIHNlc3Npb246IE9wdGlvbjwmc3RyPiwKKSAtPiBPcHRpb248KFZhbHVlLCBMZWFzZUd1YXJkKT4gewogICAgdGFrZV9hY2NvdW50X2V4Y2x1ZGluZyhwb29sLCBjZmcsIHdhbnQsIG1vZGVsLCBzZXNzaW9uLCAmW10pLmF3YWl0Cn0KCnB1YihzdXBlcikgYXN5bmMgZm4gdGFrZV9hY2NvdW50X2V4Y2x1ZGluZygKICAgIHBvb2w6ICZBcmM8UG9vbD4sCiAgICBjZmc6ICZQcm94eUNvbmZpZywKICAgIHdhbnQ6IE9wdGlvbjxFZGl0aW9uPiwKICAgIG1vZGVsOiBPcHRpb248JnN0cj4sCiAgICBzZXNzaW9uOiBPcHRpb248JnN0cj4sCiAgICBza2lwcGVkOiAmWyhTdHJpbmcsIEVkaXRpb24pXSwKKSAtPiBPcHRpb248KFZhbHVlLCBMZWFzZUd1YXJkKT4gewogICAgLy8gUHJlc2VydmUgYWN0aXZlLWNsaWVudCBhdm9pZGFuY2UgYW5kIHRoZSBleGlzdGluZyBleHBsaWNpdCBzdHJpY3QtcmVzZXJ2YXRpb24gb3B0aW9uLgogICAgbGV0IGFjdGl2ZV91aWQgPSB3YW50LmFuZF90aGVuKGNyYXRlOjptb2R1bGVzOjphdXRoX2ZpbGU6OmFjdGl2ZV9jbGllbnRfdWlkX2Zvcik7CiAgICBsZXQgcHJpb3JpdHkgPSB3YW50LmFuZF90aGVuKHxlZGl0aW9ufCB7CiAgICAgICAgY3JhdGU6Om1vZHVsZXM6OmV4cGlyeV9wcmlvcml0eTo6cHJpb3JpdHlfb3JkZXJfZm9yX2NvbmZpZyhlZGl0aW9uLCBjZmcpCiAgICB9KTsKICAgIGxldCBtdXQgc2tpcHBlZCA9IHNraXBwZWQudG9fdmVjKCk7CiAgICBmb3IgXyBpbiAwLi5wb29sLmxlYXNlcy5sZW4oKSB7CiAgICAgICAgbGV0IChtdXQgYWNjb3VudCwgZ3VhcmQpID0gcGlja191c2FibGVfYWNjb3VudCgKICAgICAgICAgICAgcG9vbCwKICAgICAgICAgICAgY2ZnLAogICAgICAgICAgICB3YW50LAogICAgICAgICAgICBtb2RlbCwKICAgICAgICAgICAgc2Vzc2lvbiwKICAgICAgICAgICAgYWN0aXZlX3VpZC5hc19kZXJlZigpLAogICAgICAgICAgICBwcmlvcml0eS5hc19kZXJlZigpLAogICAgICAgICAgICAmc2tpcHBlZCwKICAgICAgICAgICAgJmxvYWRfYWNjb3VudHMoKSwKICAgICAgICApPzsKICAgICAgICBsZXQgdWlkID0gZ3VhcmQudWlkKCk7CiAgICAgICAgbGV0IGVkaXRpb24gPSBndWFyZC5lZGl0aW9uKCk7CiAgICAgICAgbGV0IGV4cGlyZXMgPSBhY2NvdW50CiAgICAgICAgICAgIC5nZXQoImV4cGlyZXNBdCIpCiAgICAgICAgICAgIC5hbmRfdGhlbihWYWx1ZTo6YXNfaTY0KQogICAgICAgICAgICAudW53cmFwX29yKDApOwogICAgICAgIGlmIGV4cGlyZXMuc2F0dXJhdGluZ19zdWIobm93X21zX2k2NCgpKSA8IFJFRlJFU0hfTUFSR0lOX01TIHsKICAgICAgICAgICAgbWF0Y2ggdG9raW86OnRpbWU6OnRpbWVvdXQoCiAgICAgICAgICAgICAgICBEdXJhdGlvbjo6ZnJvbV9zZWNzKDMwKSwKICAgICAgICAgICAgICAgIHJlZnJlc2hfYWNjb3VudF90b2tlbihhY2NvdW50LmNsb25lKCkpLAogICAgICAgICAgICApCiAgICAgICAgICAgIC5hd2FpdAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBPayhyZWZyZXNoZWQpID0+IHsKICAgICAgICAgICAgICAgICAgICBpZiBwcm94eV9pbmVsaWdpYmxlX3JlYXNvbihlZGl0aW9uLCAmcmVmcmVzaGVkLCAmY2ZnLmVuZHBvaW50KGVkaXRpb24pLmFjY291bnRzKQogICAgICAgICAgICAgICAgICAgICAgICAuaXNfc29tZSgpCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBwb29sLm1hcmtfZmFpbGVkKHVpZCwgZWRpdGlvbik7CiAgICAgICAgICAgICAgICAgICAgICAgIHNraXBwZWQucHVzaCgodWlkLnRvX3N0cmluZygpLCBlZGl0aW9uKSk7CiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAvLyBBIGZhaWxlZCByZWZyZXNoIG1heSByZXR1cm4gdGhlIHVuY2hhbmdlZCBhY2NvdW50LiBTa2lwIGFuIGV4cGxpY2l0bHkKICAgICAgICAgICAgICAgICAgICAvLyBleHBpcmVkIHRva2VuIGZvciB0aGlzIHJlcXVlc3Qgd2l0aG91dCBjcmVhdGluZyBhbiB1cHN0cmVhbSBjb29sZG93bi4KICAgICAgICAgICAgICAgICAgICBpZiBhY2Nlc3NfdG9rZW5fZXhwaXJlZCgmcmVmcmVzaGVkLCBub3dfbXNfaTY0KCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgc2tpcHBlZC5wdXNoKCh1aWQudG9fc3RyaW5nKCksIGVkaXRpb24pKTsKICAgICAgICAgICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGFjY291bnQgPSByZWZyZXNoZWQ7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBFcnIoXykgPT4gewogICAgICAgICAgICAgICAgICAgIGVwcmludGxuISgiW+WPjeS7o10g5Yi35paw6LaF5pe2IHVpZD17dWlkfSIpOwogICAgICAgICAgICAgICAgICAgIHBvb2wubWFya19mYWlsZWQodWlkLCBlZGl0aW9uKTsKICAgICAgICAgICAgICAgICAgICBza2lwcGVkLnB1c2goKHVpZC50b19zdHJpbmcoKSwgZWRpdGlvbikpOwogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIC8vIFJlZnJlc2ggcGVyc2lzdHMgdGhyb3VnaCB0aGUgYWNjb3VudCB0cmFuc2FjdGlvbi4gRG8gbm90IHdyaXRlIHRoaXMgc25hcHNob3QgYmFjay4KICAgICAgICByZXR1cm4gU29tZSgoYWNjb3VudCwgZ3VhcmQpKTsKICAgIH0KICAgIE5vbmUKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CiAgICB1c2Ugc2VyZGVfanNvbjo6anNvbjsKICAgIHVzZSBzdGQ6OnN5bmM6OmF0b21pYzo6T3JkZXJpbmc7CgogICAgZm4gYWNjb3VudCh1aWQ6ICZzdHIpIC0+IFZhbHVlIHsKICAgICAgICBqc29uISh7CiAgICAgICAgICAgICJ1aWQiOiB1aWQsCiAgICAgICAgICAgICJlZGl0aW9uIjogImludGVybmF0aW9uYWwiLAogICAgICAgICAgICAiYWNjZXNzX3Rva2VuIjogInRlc3Qtb25seS10b2tlbiIsCiAgICAgICAgfSkKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByZWZyZXNoX3Jlc3VsdF93aXRoX2tub3duX2V4cGlyZWRfdG9rZW5faXNfcmVqZWN0ZWQoKSB7CiAgICAgICAgbGV0IG5vdyA9IDFfMDAwXzAwMF9pNjQ7CiAgICAgICAgYXNzZXJ0IShhY2Nlc3NfdG9rZW5fZXhwaXJlZCgmanNvbiEoeyJleHBpcmVzQXQiOiBub3cgLSAxfSksIG5vdykpOwogICAgICAgIGFzc2VydCEoYWNjZXNzX3Rva2VuX2V4cGlyZWQoJmpzb24hKHsiZXhwaXJlc0F0Ijogbm93fSksIG5vdykpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHJlZnJlc2hfcmVzdWx0X3dpdGhfZnV0dXJlX2V4cGlyeV9pc191c2FibGUoKSB7CiAgICAgICAgbGV0IG5vdyA9IDFfMDAwXzAwMF9pNjQ7CiAgICAgICAgYXNzZXJ0ISghYWNjZXNzX3Rva2VuX2V4cGlyZWQoCiAgICAgICAgICAgICZqc29uISh7ImV4cGlyZXNBdCI6IG5vdyArIFJFRlJFU0hfTUFSR0lOX01TICsgMX0pLAogICAgICAgICAgICBub3csCiAgICAgICAgKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcmVmcmVzaF9yZXN1bHRfd2l0aF91bmtub3duX2V4cGlyeV9yZW1haW5zX2NvbXBhdGlibGUoKSB7CiAgICAgICAgbGV0IG5vdyA9IDFfMDAwXzAwMF9pNjQ7CiAgICAgICAgZm9yIHZhbHVlIGluIFsKICAgICAgICAgICAganNvbiEoe30pLAogICAgICAgICAgICBqc29uISh7ImV4cGlyZXNBdCI6IG51bGx9KSwKICAgICAgICAgICAganNvbiEoeyJleHBpcmVzQXQiOiAwfSksCiAgICAgICAgICAgIGpzb24hKHsiZXhwaXJlc0F0IjogLTF9KSwKICAgICAgICAgICAganNvbiEoeyJleHBpcmVzQXQiOiAidW5rbm93biJ9KSwKICAgICAgICBdIHsKICAgICAgICAgICAgYXNzZXJ0ISghYWNjZXNzX3Rva2VuX2V4cGlyZWQoJnZhbHVlLCBub3cpLCAie3ZhbHVlfSIpOwogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByZWZyZXNoX3Jlc3VsdF93aXRoX25lYXJfZXhwaXJ5X3Rva2VuX2lzX3N0aWxsX3VzYWJsZSgpIHsKICAgICAgICBsZXQgbm93ID0gMV8wMDBfMDAwX2k2NDsKICAgICAgICBhc3NlcnQhKCFhY2Nlc3NfdG9rZW5fZXhwaXJlZCgmanNvbiEoeyJleHBpcmVzQXQiOiBub3cgKyAxfSksIG5vdykpOwogICAgfQoKICAgIGZuIHBvb2woKSAtPiBBcmM8UG9vbD4gewogICAgICAgIEFyYzo6bmV3KFBvb2w6Om5ldyh2ZWMhWwogICAgICAgICAgICAoInN0YWxlIi5pbnRvKCksIEVkaXRpb246OkludGVybmF0aW9uYWwpLAogICAgICAgICAgICAoImhlYWx0aHkiLmludG8oKSwgRWRpdGlvbjo6SW50ZXJuYXRpb25hbCksCiAgICAgICAgXSkpCiAgICB9CgogICAgZm4gYXNzZXJ0X2hlYWx0aHlfYWZ0ZXJfc3RhbGUoYWNjb3VudHM6ICZbVmFsdWVdLCBjZmc6ICZQcm94eUNvbmZpZykgewogICAgICAgIGxldCBwb29sID0gcG9vbCgpOwogICAgICAgIC8vIEV4cGlyeSBwcmlvcml0eSBwcmV2aW91c2x5IHNlbGVjdGVkIHRoZSBzdGFsZSBlbnRyeSBvbiBldmVyeSByZXF1ZXN0LgogICAgICAgIGxldCBwcmlvcml0eSA9IHZlYyFbInN0YWxlIi5pbnRvKCksICJoZWFsdGh5Ii5pbnRvKCldOwogICAgICAgIGxldCAoYWNjb3VudCwgZ3VhcmQpID0gcGlja191c2FibGVfYWNjb3VudCgKICAgICAgICAgICAgJnBvb2wsCiAgICAgICAgICAgIGNmZywKICAgICAgICAgICAgU29tZShFZGl0aW9uOjpJbnRlcm5hdGlvbmFsKSwKICAgICAgICAgICAgTm9uZSwKICAgICAgICAgICAgU29tZSgic2Vzc2lvbiIpLAogICAgICAgICAgICBOb25lLAogICAgICAgICAgICBTb21lKCZwcmlvcml0eSksCiAgICAgICAgICAgICZbXSwKICAgICAgICAgICAgYWNjb3VudHMsCiAgICAgICAgKQogICAgICAgIC5leHBlY3QoImEgc3RhbGUgZW50cnkgbXVzdCBub3QgaGlkZSBhIGhlYWx0aHkgYWNjb3VudCIpOwogICAgICAgIGFzc2VydF9lcSEoYWNjb3VudFsidWlkIl0sICJoZWFsdGh5Iik7CiAgICAgICAgYXNzZXJ0X2VxIShndWFyZC51aWQoKSwgImhlYWx0aHkiKTsKICAgICAgICBhc3NlcnRfZXEhKHBvb2wuaW5mbGlnaHRfdG90YWwubG9hZChPcmRlcmluZzo6UmVsYXhlZCksIDEpOwogICAgICAgIGxldCBzdGFsZSA9IHBvb2wubGVhc2VzWzBdLmxvY2soKS51bndyYXAoKTsKICAgICAgICBhc3NlcnQhKAogICAgICAgICAgICBzdGFsZS5mYWlsZWRfYXQuaXNfbm9uZSgpLAogICAgICAgICAgICAibG9jYWwgZmlsdGVyaW5nIG11c3Qgbm90IGV4dGVuZCB1cHN0cmVhbSBjb29sZG93bnMiCiAgICAgICAgKTsKICAgICAgICBhc3NlcnRfZXEhKHN0YWxlLmluZmxpZ2h0LCAwKTsKICAgICAgICBkcm9wKHN0YWxlKTsKICAgICAgICBkcm9wKGd1YXJkKTsKICAgICAgICBhc3NlcnRfZXEhKHBvb2wuaW5mbGlnaHRfdG90YWwubG9hZChPcmRlcmluZzo6UmVsYXhlZCksIDApOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIG1pc3NpbmdfYWNjb3VudF9kb2VzX25vdF9jYXVzZV9mYWxzZV9wb29sX2V4aGF1c3Rpb24oKSB7CiAgICAgICAgYXNzZXJ0X2hlYWx0aHlfYWZ0ZXJfc3RhbGUoJlthY2NvdW50KCJoZWFsdGh5IildLCAmUHJveHlDb25maWc6OmRlZmF1bHQoKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcmVsb2dpbl9hY2NvdW50X2RvZXNfbm90X2hpZGVfaGVhbHRoeV9hY2NvdW50KCkgewogICAgICAgIGxldCBtdXQgc3RhbGUgPSBhY2NvdW50KCJzdGFsZSIpOwogICAgICAgIHN0YWxlWyJuZWVkc19yZWxvZ2luIl0gPSBqc29uISh0cnVlKTsKICAgICAgICBhc3NlcnRfaGVhbHRoeV9hZnRlcl9zdGFsZSgmW3N0YWxlLCBhY2NvdW50KCJoZWFsdGh5IildLCAmUHJveHlDb25maWc6OmRlZmF1bHQoKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZW5jcnlwdGVkX2FjY291bnRfZG9lc19ub3RfaGlkZV9oZWFsdGh5X2FjY291bnQoKSB7CiAgICAgICAgbGV0IG11dCBzdGFsZSA9IGFjY291bnQoInN0YWxlIik7CiAgICAgICAgc3RhbGVbImFjY2Vzc190b2tlbiJdID0ganNvbiEoeyIkd2JFbmNyeXB0ZWQiOiAxLCAiZW52ZWxvcGUiOiAidGVzdC1vbmx5In0pOwogICAgICAgIGFzc2VydF9oZWFsdGh5X2FmdGVyX3N0YWxlKCZbc3RhbGUsIGFjY291bnQoImhlYWx0aHkiKV0sICZQcm94eUNvbmZpZzo6ZGVmYXVsdCgpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBjaGFuZ2VkX2VkaXRpb25fZG9lc19ub3RfaGlkZV9oZWFsdGh5X2FjY291bnQoKSB7CiAgICAgICAgbGV0IG11dCBzdGFsZSA9IGFjY291bnQoInN0YWxlIik7CiAgICAgICAgc3RhbGVbImVkaXRpb24iXSA9IGpzb24hKCJkb21lc3RpYyIpOwogICAgICAgIGFzc2VydF9oZWFsdGh5X2FmdGVyX3N0YWxlKCZbc3RhbGUsIGFjY291bnQoImhlYWx0aHkiKV0sICZQcm94eUNvbmZpZzo6ZGVmYXVsdCgpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBzZWxlY3Rpb25fcmVjaGVja3NfdGhlX2VuZHBvaW50X2FsbG93bGlzdCgpIHsKICAgICAgICBsZXQgbXV0IGNmZyA9IFByb3h5Q29uZmlnOjpkZWZhdWx0KCk7CiAgICAgICAgY2ZnLmludGVybmF0aW9uYWwuYWNjb3VudHMgPSB2ZWMhWyJoZWFsdGh5Ii5pbnRvKCldOwogICAgICAgIGFzc2VydF9oZWFsdGh5X2FmdGVyX3N0YWxlKCZbYWNjb3VudCgic3RhbGUiKSwgYWNjb3VudCgiaGVhbHRoeSIpXSwgJmNmZyk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYWxsX3N0YWxlX2FjY291bnRzX3JlbGVhc2VfZXZlcnlfc2xvdCgpIHsKICAgICAgICBsZXQgcG9vbCA9IHBvb2woKTsKICAgICAgICBsZXQgbXV0IHN0YWxlID0gYWNjb3VudCgic3RhbGUiKTsKICAgICAgICBzdGFsZVsibmVlZHNfcmVsb2dpbiJdID0ganNvbiEodHJ1ZSk7CiAgICAgICAgYXNzZXJ0IShwaWNrX3VzYWJsZV9hY2NvdW50KAogICAgICAgICAgICAmcG9vbCwKICAgICAgICAgICAgJlByb3h5Q29uZmlnOjpkZWZhdWx0KCksCiAgICAgICAgICAgIFNvbWUoRWRpdGlvbjo6SW50ZXJuYXRpb25hbCksCiAgICAgICAgICAgIE5vbmUsCiAgICAgICAgICAgIE5vbmUsCiAgICAgICAgICAgIE5vbmUsCiAgICAgICAgICAgIE5vbmUsCiAgICAgICAgICAgICZbXSwKICAgICAgICAgICAgJltzdGFsZV0sCiAgICAgICAgKQogICAgICAgIC5pc19ub25lKCkpOwogICAgICAgIGFzc2VydF9lcSEocG9vbC5pbmZsaWdodF90b3RhbC5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSwgMCk7CiAgICAgICAgYXNzZXJ0IShwb29sCiAgICAgICAgICAgIC5sZWFzZXMKICAgICAgICAgICAgLml0ZXIoKQogICAgICAgICAgICAuYWxsKHxzbG90fCBzbG90LmxvY2soKS51bndyYXAoKS5pbmZsaWdodCA9PSAwKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdmFsaWRfc3BhcmVfaXNfcHJlZmVycmVkX3RvX2FjdGl2ZV9jbGllbnRfYWNjb3VudCgpIHsKICAgICAgICBsZXQgcG9vbCA9IEFyYzo6bmV3KFBvb2w6Om5ldyh2ZWMhWwogICAgICAgICAgICAoImFjdGl2ZSIuaW50bygpLCBFZGl0aW9uOjpJbnRlcm5hdGlvbmFsKSwKICAgICAgICAgICAgKCJoZWFsdGh5Ii5pbnRvKCksIEVkaXRpb246OkludGVybmF0aW9uYWwpLAogICAgICAgIF0pKTsKICAgICAgICBsZXQgKF8sIGd1YXJkKSA9IHBpY2tfdXNhYmxlX2FjY291bnQoCiAgICAgICAgICAgICZwb29sLAogICAgICAgICAgICAmUHJveHlDb25maWc6OmRlZmF1bHQoKSwKICAgICAgICAgICAgU29tZShFZGl0aW9uOjpJbnRlcm5hdGlvbmFsKSwKICAgICAgICAgICAgTm9uZSwKICAgICAgICAgICAgTm9uZSwKICAgICAgICAgICAgU29tZSgiYWN0aXZlIiksCiAgICAgICAgICAgIE5vbmUsCiAgICAgICAgICAgICZbXSwKICAgICAgICAgICAgJlthY2NvdW50KCJhY3RpdmUiKSwgYWNjb3VudCgiaGVhbHRoeSIpXSwKICAgICAgICApCiAgICAgICAgLmV4cGVjdCgiYSB2YWxpZCBzcGFyZSBzaG91bGQgYmUgc2VsZWN0ZWQiKTsKICAgICAgICBhc3NlcnRfZXEhKGd1YXJkLnVpZCgpLCAiaGVhbHRoeSIpOwogICAgICAgIGRyb3AoZ3VhcmQpOwogICAgICAgIGFzc2VydF9lcSEocG9vbC5pbmZsaWdodF90b3RhbC5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSwgMCk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcmVxdWVzdF9leGNsdXNpb25zX292ZXJyaWRlX3N0aWNreV9zZWxlY3Rpb25fd2l0aG91dF9jb29saW5nX3RoZV9hY2NvdW50KCkgewogICAgICAgIGxldCBwb29sID0gcG9vbCgpOwogICAgICAgIGxldCBmaXJzdCA9IHBvb2wKICAgICAgICAgICAgLnBpY2tfZXhjbHVkaW5nKAogICAgICAgICAgICAgICAgU29tZShFZGl0aW9uOjpJbnRlcm5hdGlvbmFsKSwKICAgICAgICAgICAgICAgIE5vbmUsCiAgICAgICAgICAgICAgICBTb21lKCJleGlzdGluZy1zZXNzaW9uIiksCiAgICAgICAgICAgICAgICAwLjAsCiAgICAgICAgICAgICAgICBOb25lLAogICAgICAgICAgICAgICAgU29tZSgmWyJzdGFsZSIudG9fc3RyaW5nKCldKSwKICAgICAgICAgICAgICAgICZbXSwKICAgICAgICAgICAgKQogICAgICAgICAgICAudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShmaXJzdC51aWQoKSwgInN0YWxlIik7CiAgICAgICAgZHJvcChmaXJzdCk7CiAgICAgICAgbGV0IChfLCBndWFyZCkgPSBwaWNrX3VzYWJsZV9hY2NvdW50KAogICAgICAgICAgICAmcG9vbCwKICAgICAgICAgICAgJlByb3h5Q29uZmlnOjpkZWZhdWx0KCksCiAgICAgICAgICAgIFNvbWUoRWRpdGlvbjo6SW50ZXJuYXRpb25hbCksCiAgICAgICAgICAgIE5vbmUsCiAgICAgICAgICAgIFNvbWUoImV4aXN0aW5nLXNlc3Npb24iKSwKICAgICAgICAgICAgTm9uZSwKICAgICAgICAgICAgTm9uZSwKICAgICAgICAgICAgJlsoInN0YWxlIi50b19zdHJpbmcoKSwgRWRpdGlvbjo6SW50ZXJuYXRpb25hbCldLAogICAgICAgICAgICAmW2FjY291bnQoInN0YWxlIiksIGFjY291bnQoImhlYWx0aHkiKV0sCiAgICAgICAgKQogICAgICAgIC5leHBlY3QoImFuIGFscmVhZHkgdHJpZWQgYWNjb3VudCBtdXN0IGJlIHNraXBwZWQgZXZlbiB3aGVuIHN0aWNreSIpOwogICAgICAgIGFzc2VydF9lcSEoZ3VhcmQudWlkKCksICJoZWFsdGh5Iik7CiAgICAgICAgZHJvcChndWFyZCk7CiAgICAgICAgbGV0IHN0YWxlID0gcG9vbC5sZWFzZXNbMF0ubG9jaygpLnVud3JhcCgpOwogICAgICAgIGFzc2VydCEoc3RhbGUuZmFpbGVkX2F0LmlzX25vbmUoKSk7CiAgICAgICAgYXNzZXJ0X2VxIShzdGFsZS5pbmZsaWdodCwgMCk7CiAgICAgICAgZHJvcChzdGFsZSk7CiAgICAgICAgYXNzZXJ0X2VxIShwb29sLmluZmxpZ2h0X3RvdGFsLmxvYWQoT3JkZXJpbmc6OlJlbGF4ZWQpLCAwKTsKICAgIH0KfQo=
+use super::{
+    edition_of, load_accounts, now_ms_i64, proxy_ineligible_reason, refresh_account_token, Arc,
+    Duration, Edition, LeaseGuard, Pool, ProxyConfig, Value, REFRESH_MARGIN_MS,
+};
+
+fn access_token_expired(account: &Value, now_ms: i64) -> bool {
+    account
+        .get("expiresAt")
+        .and_then(Value::as_i64)
+        .is_some_and(|expires| expires > 0 && expires <= now_ms)
+}
+
+/// Pick a current account record, skipping stale pool entries within this request.
+/// A request-local exclusion list bounds retries without extending upstream cooldowns.
+fn pick_usable_account(
+    pool: &Arc<Pool>,
+    cfg: &ProxyConfig,
+    want: Option<Edition>,
+    model: Option<&str>,
+    session: Option<&str>,
+    active_uid: Option<&str>,
+    priority: Option<&[String]>,
+    skipped: &[(String, Edition)],
+    accounts: &[Value],
+) -> Option<(Value, LeaseGuard)> {
+    let floor = want
+        .map(|edition| cfg.endpoint(edition).min_credits)
+        .unwrap_or(0.0);
+    let mut skipped = skipped.to_vec();
+    for _ in 0..pool.leases.len() {
+        let mut guard =
+            pool.pick_excluding(want, model, session, floor, active_uid, priority, &skipped);
+        if guard.is_none() {
+            if let Some(active) = active_uid {
+                if std::env::var_os("WB_SWITCH_RESERVE_ACTIVE_ACCOUNT").is_some() {
+                    eprintln!("[反代] 没有备用账号，已保留客户端当前账号 uid={active}（WB_SWITCH_RESERVE_ACTIVE_ACCOUNT）");
+                    return None;
+                }
+                guard = pool.pick_excluding(want, model, session, floor, None, priority, &skipped);
+                if guard.is_some() {
+                    eprintln!("[反代] 无备用号，使用客户端当前账号 uid={active}（只读 access token，不刷新）");
+                }
+            }
+        }
+        let guard = guard?;
+        let uid = guard.uid();
+        let edition = guard.edition();
+        if super::budget_guard::paused(cfg, edition, uid, model) {
+            skipped.push((uid.to_string(), edition));
+            continue;
+        }
+        if let Some(account) = accounts.iter().find(|account| {
+            account.get("uid").and_then(Value::as_str) == Some(uid)
+                && edition_of(account) == edition
+                && proxy_ineligible_reason(edition, account, &cfg.endpoint(edition).accounts)
+                    .is_none()
+        }) {
+            return Some((account.clone(), guard));
+        }
+        skipped.push((uid.to_string(), edition));
+        // Dropping the rejected guard returns its concurrency slot before the next pick.
+    }
+    None
+}
+
+/// Acquire a usable account and its concurrency slot, refreshing only when needed.
+/// A stale entry or failed refresh must not hide other healthy accounts in the pool.
+pub(super) async fn take_account(
+    pool: &Arc<Pool>,
+    cfg: &ProxyConfig,
+    want: Option<Edition>,
+    model: Option<&str>,
+    session: Option<&str>,
+) -> Option<(Value, LeaseGuard)> {
+    take_account_excluding(pool, cfg, want, model, session, &[]).await
+}
+
+pub(super) async fn take_account_excluding(
+    pool: &Arc<Pool>,
+    cfg: &ProxyConfig,
+    want: Option<Edition>,
+    model: Option<&str>,
+    session: Option<&str>,
+    skipped: &[(String, Edition)],
+) -> Option<(Value, LeaseGuard)> {
+    // Preserve active-client avoidance and the existing explicit strict-reservation option.
+    let active_uid = want.and_then(crate::modules::auth_file::active_client_uid_for);
+    let priority = want.and_then(|edition| {
+        crate::modules::expiry_priority::priority_order_for_config(edition, cfg)
+    });
+    let mut skipped = skipped.to_vec();
+    for _ in 0..pool.leases.len() {
+        let (mut account, guard) = pick_usable_account(
+            pool,
+            cfg,
+            want,
+            model,
+            session,
+            active_uid.as_deref(),
+            priority.as_deref(),
+            &skipped,
+            &load_accounts(),
+        )?;
+        let uid = guard.uid();
+        let edition = guard.edition();
+        let expires = account
+            .get("expiresAt")
+            .and_then(Value::as_i64)
+            .unwrap_or(0);
+        if expires.saturating_sub(now_ms_i64()) < REFRESH_MARGIN_MS {
+            match tokio::time::timeout(
+                Duration::from_secs(30),
+                refresh_account_token(account.clone()),
+            )
+            .await
+            {
+                Ok(refreshed) => {
+                    if proxy_ineligible_reason(edition, &refreshed, &cfg.endpoint(edition).accounts)
+                        .is_some()
+                    {
+                        pool.mark_failed(uid, edition);
+                        skipped.push((uid.to_string(), edition));
+                        continue;
+                    }
+                    // A failed refresh may return the unchanged account. Skip an explicitly
+                    // expired token for this request without creating an upstream cooldown.
+                    if access_token_expired(&refreshed, now_ms_i64()) {
+                        skipped.push((uid.to_string(), edition));
+                        continue;
+                    }
+                    account = refreshed;
+                }
+                Err(_) => {
+                    eprintln!("[反代] 刷新超时 uid={uid}");
+                    pool.mark_failed(uid, edition);
+                    skipped.push((uid.to_string(), edition));
+                    continue;
+                }
+            }
+        }
+        // Refresh persists through the account transaction. Do not write this snapshot back.
+        return Some((account, guard));
+    }
+    None
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+    use std::sync::atomic::Ordering;
+
+    fn account(uid: &str) -> Value {
+        json!({
+            "uid": uid,
+            "edition": "international",
+            "access_token": "test-only-token",
+        })
+    }
+
+    #[test]
+    fn refresh_result_with_known_expired_token_is_rejected() {
+        let now = 1_000_000_i64;
+        assert!(access_token_expired(&json!({"expiresAt": now - 1}), now));
+        assert!(access_token_expired(&json!({"expiresAt": now}), now));
+    }
+
+    #[test]
+    fn refresh_result_with_future_expiry_is_usable() {
+        let now = 1_000_000_i64;
+        assert!(!access_token_expired(
+            &json!({"expiresAt": now + REFRESH_MARGIN_MS + 1}),
+            now,
+        ));
+    }
+
+    #[test]
+    fn refresh_result_with_unknown_expiry_remains_compatible() {
+        let now = 1_000_000_i64;
+        for value in [
+            json!({}),
+            json!({"expiresAt": null}),
+            json!({"expiresAt": 0}),
+            json!({"expiresAt": -1}),
+            json!({"expiresAt": "unknown"}),
+        ] {
+            assert!(!access_token_expired(&value, now), "{value}");
+        }
+    }
+
+    #[test]
+    fn refresh_result_with_near_expiry_token_is_still_usable() {
+        let now = 1_000_000_i64;
+        assert!(!access_token_expired(&json!({"expiresAt": now + 1}), now));
+    }
+
+    fn pool() -> Arc<Pool> {
+        Arc::new(Pool::new(vec![
+            ("stale".into(), Edition::International),
+            ("healthy".into(), Edition::International),
+        ]))
+    }
+
+    fn assert_healthy_after_stale(accounts: &[Value], cfg: &ProxyConfig) {
+        let pool = pool();
+        // Expiry priority previously selected the stale entry on every request.
+        let priority = vec!["stale".into(), "healthy".into()];
+        let (account, guard) = pick_usable_account(
+            &pool,
+            cfg,
+            Some(Edition::International),
+            None,
+            Some("session"),
+            None,
+            Some(&priority),
+            &[],
+            accounts,
+        )
+        .expect("a stale entry must not hide a healthy account");
+        assert_eq!(account["uid"], "healthy");
+        assert_eq!(guard.uid(), "healthy");
+        assert_eq!(pool.inflight_total.load(Ordering::Relaxed), 1);
+        let stale = pool.leases[0].lock().unwrap();
+        assert!(
+            stale.failed_at.is_none(),
+            "local filtering must not extend upstream cooldowns"
+        );
+        assert_eq!(stale.inflight, 0);
+        drop(stale);
+        drop(guard);
+        assert_eq!(pool.inflight_total.load(Ordering::Relaxed), 0);
+    }
+
+    #[test]
+    fn missing_account_does_not_cause_false_pool_exhaustion() {
+        assert_healthy_after_stale(&[account("healthy")], &ProxyConfig::default());
+    }
+
+    #[test]
+    fn relogin_account_does_not_hide_healthy_account() {
+        let mut stale = account("stale");
+        stale["needs_relogin"] = json!(true);
+        assert_healthy_after_stale(&[stale, account("healthy")], &ProxyConfig::default());
+    }
+
+    #[test]
+    fn encrypted_account_does_not_hide_healthy_account() {
+        let mut stale = account("stale");
+        stale["access_token"] = json!({"$wbEncrypted": 1, "envelope": "test-only"});
+        assert_healthy_after_stale(&[stale, account("healthy")], &ProxyConfig::default());
+    }
+
+    #[test]
+    fn changed_edition_does_not_hide_healthy_account() {
+        let mut stale = account("stale");
+        stale["edition"] = json!("domestic");
+        assert_healthy_after_stale(&[stale, account("healthy")], &ProxyConfig::default());
+    }
+
+    #[test]
+    fn selection_rechecks_the_endpoint_allowlist() {
+        let mut cfg = ProxyConfig::default();
+        cfg.international.accounts = vec!["healthy".into()];
+        assert_healthy_after_stale(&[account("stale"), account("healthy")], &cfg);
+    }
+
+    #[test]
+    fn all_stale_accounts_release_every_slot() {
+        let pool = pool();
+        let mut stale = account("stale");
+        stale["needs_relogin"] = json!(true);
+        assert!(pick_usable_account(
+            &pool,
+            &ProxyConfig::default(),
+            Some(Edition::International),
+            None,
+            None,
+            None,
+            None,
+            &[],
+            &[stale],
+        )
+        .is_none());
+        assert_eq!(pool.inflight_total.load(Ordering::Relaxed), 0);
+        assert!(pool
+            .leases
+            .iter()
+            .all(|slot| slot.lock().unwrap().inflight == 0));
+    }
+
+    #[test]
+    fn valid_spare_is_preferred_to_active_client_account() {
+        let pool = Arc::new(Pool::new(vec![
+            ("active".into(), Edition::International),
+            ("healthy".into(), Edition::International),
+        ]));
+        let (_, guard) = pick_usable_account(
+            &pool,
+            &ProxyConfig::default(),
+            Some(Edition::International),
+            None,
+            None,
+            Some("active"),
+            None,
+            &[],
+            &[account("active"), account("healthy")],
+        )
+        .expect("a valid spare should be selected");
+        assert_eq!(guard.uid(), "healthy");
+        drop(guard);
+        assert_eq!(pool.inflight_total.load(Ordering::Relaxed), 0);
+    }
+
+    #[test]
+    fn request_exclusions_override_sticky_selection_without_cooling_the_account() {
+        let pool = pool();
+        let first = pool
+            .pick_excluding(
+                Some(Edition::International),
+                None,
+                Some("existing-session"),
+                0.0,
+                None,
+                Some(&["stale".to_string()]),
+                &[],
+            )
+            .unwrap();
+        assert_eq!(first.uid(), "stale");
+        drop(first);
+        let (_, guard) = pick_usable_account(
+            &pool,
+            &ProxyConfig::default(),
+            Some(Edition::International),
+            None,
+            Some("existing-session"),
+            None,
+            None,
+            &[("stale".to_string(), Edition::International)],
+            &[account("stale"), account("healthy")],
+        )
+        .expect("an already tried account must be skipped even when sticky");
+        assert_eq!(guard.uid(), "healthy");
+        drop(guard);
+        let stale = pool.leases[0].lock().unwrap();
+        assert!(stale.failed_at.is_none());
+        assert_eq!(stale.inflight, 0);
+        drop(stale);
+        assert_eq!(pool.inflight_total.load(Ordering::Relaxed), 0);
+    }
+}

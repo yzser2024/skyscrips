@@ -1,1 +1,222 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBDaGlsZHJlbiwgaXNWYWxpZEVsZW1lbnQgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IGRlZmVycmVkLCBsb2FkRnJvbnRlbmQsIHNldHRsZSB9IGZyb20gIi4vaGVscGVycy9mcm9udGVuZC1maXh0dXJlLm1qcyI7CgpmdW5jdGlvbiBlbGVtZW50cyhub2RlLCBwcmVkaWNhdGUpIHsKICBpZiAoIWlzVmFsaWRFbGVtZW50KG5vZGUpKSByZXR1cm4gW107CiAgcmV0dXJuIFsKICAgIC4uLihwcmVkaWNhdGUobm9kZSkgPyBbbm9kZV0gOiBbXSksCiAgICAuLi5DaGlsZHJlbi50b0FycmF5KG5vZGUucHJvcHMuY2hpbGRyZW4pLmZsYXRNYXAoKGNoaWxkKSA9PiBlbGVtZW50cyhjaGlsZCwgcHJlZGljYXRlKSksCiAgXTsKfQoKdGVzdCgidGhlIGRvZyBidXR0b24gY29sbGFwc2VzIGFuZCBleHBhbmRzIHRoZSBkZXNrdG9wIHNpZGViYXIiLCBhc3luYyAodCkgPT4gewogIGNvbnN0IGZpeHR1cmUgPSBhd2FpdCBsb2FkRnJvbnRlbmQodCk7CiAgZml4dHVyZS5zdG9yZS5zZXRTdGF0ZSh7IGFjY291bnRzOiBbXSwgc3RhdHVzOiB7IHJ1bm5pbmc6IGZhbHNlLCB2ZXJzaW9uOiAidGVzdCIgfSB9KTsKICBjb25zdCBkcml2ZXIgPSBmaXh0dXJlLmNyZWF0ZUhvb2tEcml2ZXIoZml4dHVyZS5MYXlvdXQpOwoKICBjb25zdCBleHBhbmRlZCA9IGRyaXZlci5yZW5kZXIoKTsKICBjb25zdCBhc2lkZSA9IGVsZW1lbnRzKGV4cGFuZGVkLCAobm9kZSkgPT4gbm9kZS50eXBlID09PSAiYXNpZGUiKVswXTsKICBhc3NlcnQubWF0Y2goYXNpZGUucHJvcHMuY2xhc3NOYW1lLCAvbWluLVxbNzY4cHhcXTp3LTUyLyk7CiAgY29uc3QgY29sbGFwc2UgPSBlbGVtZW50cyhleHBhbmRlZCwgKG5vZGUpID0+IG5vZGUucHJvcHNbImFyaWEtbGFiZWwiXSA9PT0gImFwcC5jb2xsYXBzZVNpZGViYXIiKVswXTsKICBhc3NlcnQub2soY29sbGFwc2UsICJkb2cgbWFyayBpcyBhbiBhY2Nlc3NpYmxlIHNpZGViYXIgdG9nZ2xlIik7CiAgY29sbGFwc2UucHJvcHMub25DbGljaygpOwoKICBjb25zdCBjb2xsYXBzZWQgPSBkcml2ZXIucmVuZGVyKCk7CiAgY29uc3QgY29sbGFwc2VkQXNpZGUgPSBlbGVtZW50cyhjb2xsYXBzZWQsIChub2RlKSA9PiBub2RlLnR5cGUgPT09ICJhc2lkZSIpWzBdOwogIGFzc2VydC5tYXRjaChjb2xsYXBzZWRBc2lkZS5wcm9wcy5jbGFzc05hbWUsIC9taW4tXFs3NjhweFxdOnctMTYvKTsKICBhc3NlcnQub2soZWxlbWVudHMoY29sbGFwc2VkLCAobm9kZSkgPT4gbm9kZS5wcm9wc1siYXJpYS1sYWJlbCJdID09PSAiYXBwLmV4cGFuZFNpZGViYXIiKVswXSk7Cn0pOwoKZnVuY3Rpb24gcmVuZGVyQW5kQ29tbWl0KGRyaXZlcikgewogIGNvbnN0IHRyZWUgPSBkcml2ZXIucmVuZGVyKCk7CiAgZHJpdmVyLmNvbW1pdCgpOwogIHJldHVybiB0cmVlOwp9Cgp0ZXN0KCJhIGNvbXBhY3Qgd2luZG93IG9wZW5zIGxhYmVsbGVkIG5hdmlnYXRpb24gYW5kIGtlZXBzIGl0cyB3aWRlLXdpbmRvdyBwcmVmZXJlbmNlIHNlcGFyYXRlIiwgYXN5bmMgdCA9PiB7CiAgY29uc3QgZml4dHVyZSA9IGF3YWl0IGxvYWRGcm9udGVuZCh0KTsKICBmaXh0dXJlLm1vY2tBcGkoImdldFN0YXR1cyIsIGFzeW5jICgpID0+ICh7IHJ1bm5pbmc6IGZhbHNlIH0pKTsKICBsZXQgd2lkdGggPSA3MjA7CiAgd2luZG93Lm1hdGNoTWVkaWEgPSBxdWVyeSA9PiAoeyBtYXRjaGVzOiB3aWR0aCA+PSAocXVlcnkuaW5jbHVkZXMoIjQwcmVtIikgPyA2NDAgOiA3NjgpIH0pOwogIGNvbnN0IHdyaXRlcyA9IFtdOwogIGxvY2FsU3RvcmFnZS5zZXRJdGVtID0gKC4uLmFyZ3MpID0+IHdyaXRlcy5wdXNoKGFyZ3MpOwogIGNvbnN0IGRyaXZlciA9IGZpeHR1cmUuY3JlYXRlSG9va0RyaXZlcihmaXh0dXJlLkxheW91dCk7CiAgZnVuY3Rpb24gcmVuZGVyKCkgewogICAgY29uc3QgdHJlZSA9IHJlbmRlckFuZENvbW1pdChkcml2ZXIpOwogICAgY29uc3QgZmluZCA9IHByZWRpY2F0ZSA9PiBlbGVtZW50cyh0cmVlLCBwcmVkaWNhdGUpWzBdPy5wcm9wczsKICAgIHJldHVybiB7CiAgICAgIHRvZ2dsZTogZmluZChub2RlID0+IG5vZGUucHJvcHNbImFyaWEtY29udHJvbHMiXSA9PT0gImFwcC1uYXYiKSwKICAgICAgbmF2OiBmaW5kKG5vZGUgPT4gbm9kZS5wcm9wcy5pZCA9PT0gImFwcC1uYXYiKSwKICAgICAgcGFuZWw6IGZpbmQobm9kZSA9PiBub2RlLnR5cGUgPT09ICJhc2lkZSIpLAogICAgICBjb250ZW50OiBmaW5kKG5vZGUgPT4gbm9kZS50eXBlID09PSAibWFpbiIpLAogICAgICBsYWJlbDogZmluZChub2RlID0+IG5vZGUudHlwZSA9PT0gInNwYW4iICYmIG5vZGUucHJvcHMuY2hpbGRyZW4gPT09ICJuYXYuc2V0dGluZ3MiKSwKICAgICAgYmFja2Ryb3A6IGZpbmQobm9kZSA9PiBub2RlLnR5cGUgPT09ICJkaXYiICYmIG5vZGUucHJvcHNbImFyaWEtaGlkZGVuIl0gJiYgbm9kZS5wcm9wcy5vbkNsaWNrKSwKICAgIH07CiAgfQogIGZ1bmN0aW9uIHJlc2l6ZShuZXh0KSB7CiAgICB3aWR0aCA9IG5leHQ7CiAgICB3aW5kb3cuZGlzcGF0Y2hFdmVudChuZXcgRXZlbnQoInJlc2l6ZSIpKTsKICAgIHJlbmRlcigpOyAvLyBDcm9zc2luZyBhIGJyZWFrcG9pbnQgZGlzbWlzc2VzIGFuIG9wZW4gbWVudSBpbiB0aGUgbmV4dCBjb21taXQuCiAgICByZXR1cm4gcmVuZGVyKCk7CiAgfQogIGNvbnN0IGluaXRpYWwgPSByZW5kZXIoKTsKICBhc3NlcnQuZXF1YWwoaW5pdGlhbC50b2dnbGVbImFyaWEtZXhwYW5kZWQiXSwgZmFsc2UpOwogIGFzc2VydC5tYXRjaChpbml0aWFsLnBhbmVsLmNsYXNzTmFtZSwgL1xidy0xNlxiLyk7CiAgYXNzZXJ0Lm1hdGNoKGluaXRpYWwubGFiZWwuY2xhc3NOYW1lLCAvc3Itb25seS8pOwogIGluaXRpYWwudG9nZ2xlLm9uQ2xpY2soKTsKICBjb25zdCBvcGVuID0gcmVuZGVyKCk7CiAgYXNzZXJ0LmVxdWFsKG9wZW4udG9nZ2xlWyJhcmlhLWV4cGFuZGVkIl0sIHRydWUpOwogIGFzc2VydC5tYXRjaChvcGVuLnBhbmVsLmNsYXNzTmFtZSwgL2Fic29sdXRlLyk7CiAgYXNzZXJ0Lm1hdGNoKG9wZW4ucGFuZWwuY2xhc3NOYW1lLCAvdy01Ni8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2gob3Blbi5sYWJlbC5jbGFzc05hbWUgPz8gIiIsIC9zci1vbmx5fGhpZGRlbi8pOwogIGFzc2VydC5lcXVhbChvcGVuLmNvbnRlbnQuaW5lcnQsIHRydWUpOwogIHdpbmRvdy5kaXNwYXRjaEV2ZW50KE9iamVjdC5hc3NpZ24obmV3IEV2ZW50KCJrZXlkb3duIiksIHsga2V5OiAiRXNjYXBlIiB9KSk7CiAgYXNzZXJ0LmVxdWFsKHJlbmRlcigpLmNvbnRlbnQuaW5lcnQsIGZhbHNlKTsKICByZW5kZXIoKS50b2dnbGUub25DbGljaygpOwogIHJlbmRlcigpLmJhY2tkcm9wLm9uQ2xpY2soKTsKICBhc3NlcnQuZXF1YWwocmVuZGVyKCkudG9nZ2xlWyJhcmlhLWV4cGFuZGVkIl0sIGZhbHNlKTsKICByZW5kZXIoKS50b2dnbGUub25DbGljaygpOwogIHJlbmRlcigpLm5hdi5vbkNsaWNrKHsgdGFyZ2V0OiB7IGNsb3Nlc3Q6ICgpID0+ICh7fSkgfSB9KTsKICBhc3NlcnQuZXF1YWwocmVuZGVyKCkudG9nZ2xlWyJhcmlhLWV4cGFuZGVkIl0sIGZhbHNlKTsKICBhc3NlcnQuZGVlcEVxdWFsKHdyaXRlcywgW10pOwoKICBjb25zdCB3aWRlID0gcmVzaXplKDc2OCk7CiAgYXNzZXJ0LmVxdWFsKHdpZGUudG9nZ2xlWyJhcmlhLWV4cGFuZGVkIl0sIHRydWUpOwogIHdpZGUudG9nZ2xlLm9uQ2xpY2soKTsKICBhc3NlcnQuZXF1YWwocmVuZGVyKCkudG9nZ2xlWyJhcmlhLWV4cGFuZGVkIl0sIGZhbHNlKTsKICByZXNpemUoNzY3KS50b2dnbGUub25DbGljaygpOwogIGFzc2VydC5lcXVhbChyZW5kZXIoKS5jb250ZW50LmluZXJ0LCB0cnVlKTsKICBjb25zdCBtb2JpbGUgPSByZXNpemUoNjM5KTsKICBhc3NlcnQuZXF1YWwobW9iaWxlLnRvZ2dsZVsiYXJpYS1leHBhbmRlZCJdLCBmYWxzZSk7CiAgbW9iaWxlLnRvZ2dsZS5vbkNsaWNrKCk7CiAgYXNzZXJ0LmVxdWFsKHJlbmRlcigpLnRvZ2dsZVsiYXJpYS1leHBhbmRlZCJdLCB0cnVlKTsKICBhc3NlcnQuZXF1YWwocmVuZGVyKCkuYmFja2Ryb3AsIHVuZGVmaW5lZCk7CiAgYXNzZXJ0LmVxdWFsKHJlc2l6ZSg3NjgpLnRvZ2dsZVsiYXJpYS1leHBhbmRlZCJdLCBmYWxzZSk7CiAgYXNzZXJ0LmRlZXBFcXVhbCh3cml0ZXMsIFtdKTsKICBjb25zdCByZW9wZW5lZCA9IGZpeHR1cmUuY3JlYXRlSG9va0RyaXZlcihmaXh0dXJlLkxheW91dCk7CiAgYXNzZXJ0Lm9rKGVsZW1lbnRzKHJlb3BlbmVkLnJlbmRlcigpLCBub2RlID0+IG5vZGUucHJvcHNbImFyaWEtbGFiZWwiXSA9PT0gImFwcC5jb2xsYXBzZVNpZGViYXIiKS5sZW5ndGgsICJhIG5ldyB3aW5kb3cgc3RhcnRzIGV4cGFuZGVkIik7Cn0pOwoKdGVzdCgiV2luZG93cyBjb250cm9scyBrZWVwIGRyYWcgc2VwYXJhdGUsIGlnbm9yZSBzdGFsZSByZXNpemUgcmVzcG9uc2VzIGFuZCByZXN0b3JlIGEgbmF0aXZlIGNhcHRpb24gb24gZmFpbHVyZSIsIGFzeW5jIHQgPT4gewogIGNvbnN0IGZpeHR1cmUgPSBhd2FpdCBsb2FkRnJvbnRlbmQodCk7CiAgY29uc3QgZmlyc3QgPSBkZWZlcnJlZCgpOwogIGNvbnN0IGNhbGxzID0gW107CiAgT2JqZWN0LmFzc2lnbihmaXh0dXJlLm1vY2tXaW5kb3csIHsKICAgIHNldERlY29yYXRpb25zOiBhc3luYyBlbmFibGVkID0+IGNhbGxzLnB1c2goZW5hYmxlZCksCiAgICBpc01heGltaXplZDogKCkgPT4gZmlyc3QucHJvbWlzZSwKICAgIG1pbmltaXplOiBhc3luYyAoKSA9PiBjYWxscy5wdXNoKCJtaW5pbWl6ZSIpLAogICAgdG9nZ2xlTWF4aW1pemU6IGFzeW5jICgpID0+IGNhbGxzLnB1c2goInRvZ2dsZSIpLAogICAgY2xvc2U6IGFzeW5jICgpID0+IGNhbGxzLnB1c2goImNsb3NlIiksCiAgfSk7CiAgY29uc3QgZHJpdmVyID0gZml4dHVyZS5jcmVhdGVIb29rRHJpdmVyKGZpeHR1cmUuV2luZG93c1RpdGxlQmFyKTsKICBjb25zdCByZW5kZXIgPSAoKSA9PiByZW5kZXJBbmRDb21taXQoZHJpdmVyKTsKICBjb25zdCBidXR0b25zID0gKCkgPT4gZWxlbWVudHMocmVuZGVyKCksIG5vZGUgPT4gbm9kZS50eXBlID09PSAiYnV0dG9uIik7CiAgYXNzZXJ0LmVxdWFsKHJlbmRlcigpLCBudWxsKTsKICBhd2FpdCBzZXR0bGUoKTsKICBjb25zdCBiYXIgPSByZW5kZXIoKTsKICBhc3NlcnQuZXF1YWwoZWxlbWVudHMoYmFyLCBub2RlID0+IG5vZGUucHJvcHNbImRhdGEtdGF1cmktZHJhZy1yZWdpb24iXSkubGVuZ3RoLCAxKTsKICBhc3NlcnQuZXF1YWwoYnV0dG9ucygpLmxlbmd0aCwgMyk7CiAgZm9yIChjb25zdCBidXR0b24gb2YgYnV0dG9ucygpKSB7CiAgICBhc3NlcnQuZXF1YWwoYnV0dG9uLnByb3BzWyJkYXRhLXRhdXJpLWRyYWctcmVnaW9uIl0sIHVuZGVmaW5lZCk7CiAgICBidXR0b24ucHJvcHMub25DbGljaygpOwogIH0KICBhc3NlcnQuZGVlcEVxdWFsKGNhbGxzLCBbZmFsc2UsICJtaW5pbWl6ZSIsICJ0b2dnbGUiLCAiY2xvc2UiXSk7CiAgZml4dHVyZS5tb2NrV2luZG93LmlzTWF4aW1pemVkID0gYXN5bmMgKCkgPT4gdHJ1ZTsKICB3aW5kb3cuZGlzcGF0Y2hFdmVudChuZXcgRXZlbnQoInJlc2l6ZSIpKTsKICBhd2FpdCBzZXR0bGUoKTsKICBmaXJzdC5yZXNvbHZlKGZhbHNlKTsKICBhd2FpdCBzZXR0bGUoKTsKICBhc3NlcnQuZXF1YWwoYnV0dG9ucygpWzFdLnByb3BzWyJhcmlhLWxhYmVsIl0sICLov5jljp/nqpflj6MiKTsKICBmaXh0dXJlLm1vY2tXaW5kb3cubWluaW1pemUgPSBhc3luYyAoKSA9PiB7IHRocm93IG5ldyBFcnJvcigiZGVuaWVkIik7IH07CiAgYnV0dG9ucygpWzBdLnByb3BzLm9uQ2xpY2soKTsKICBhd2FpdCBzZXR0bGUoKTsKICBhc3NlcnQuZXF1YWwoY2FsbHMuYXQoLTEpLCB0cnVlKTsKICBhc3NlcnQuZXF1YWwocmVuZGVyKCksIG51bGwpOwp9KTsKCnRlc3QoInRoZSBib3R0b20gYWNjb3VudCBhbmQgdmVyc2lvbiBibG9jayBvcGVucyBhY2NvdW50IG1hbmFnZW1lbnQiLCBhc3luYyAodCkgPT4gewogIGNvbnN0IGZpeHR1cmUgPSBhd2FpdCBsb2FkRnJvbnRlbmQodCk7CiAgZml4dHVyZS5zdG9yZS5zZXRTdGF0ZSh7CiAgICBhY2NvdW50czogW3sgaWQ6ICJzYXZlZCIsIHVpZDogInUxIiwgbmlja25hbWU6ICJTYXZlZCIgfV0sCiAgICBzdGF0dXM6IHsgcnVubmluZzogZmFsc2UsIHZlcnNpb246ICJ0ZXN0LXZlcnNpb24iLCBjdXJyZW50OiB7IHVpZDogInUxIiB9IH0sCiAgfSk7CiAgY29uc3QgZHJpdmVyID0gZml4dHVyZS5jcmVhdGVIb29rRHJpdmVyKCgpID0+IGZpeHR1cmUuVXBkYXRlQ2VudGVyKHsgcnVubmluZzogZmFsc2UgfSkpOwogIGNvbnN0IHRyZWUgPSBkcml2ZXIucmVuZGVyKCk7CiAgY29uc3Qgc2VjdGlvbiA9IGVsZW1lbnRzKHRyZWUsIChub2RlKSA9PiBub2RlLnR5cGUgPT09ICJzZWN0aW9uIilbMF07CiAgYXNzZXJ0LmVxdWFsKHNlY3Rpb24ucHJvcHMudGl0bGUsICJTYXZlZCDCtyB2dGVzdC12ZXJzaW9uIik7CiAgY29uc3QgYWNjb3VudEJ1dHRvbiA9IGVsZW1lbnRzKHNlY3Rpb24sIChub2RlKSA9PiBub2RlLnByb3BzWyJhcmlhLWxhYmVsIl0gPT09ICJhcHAub3BlbkFjY291bnRzIilbMF07CiAgYXNzZXJ0Lm9rKGFjY291bnRCdXR0b24sICJhY2NvdW50IGJsb2NrIGlzIGtleWJvYXJkLWFjY2Vzc2libGUgYW5kIGxhYmVsbGVkIik7CgogIGFjY291bnRCdXR0b24ucHJvcHMub25DbGljaygpOwogIGFzc2VydC5kZWVwRXF1YWwoZml4dHVyZS5nZXROYXZpZ2F0aW9ucygpLCBbWyIvYWNjb3VudHMiXV0pOwp9KTsKCnRlc3QoInRoZSBzaWRlYmFyIG9wZW5zIHRoZSBkaXNwbGF5ZWQgZWRpdGlvbiBmb3IgaW50ZXJuYXRpb25hbCBsaW5rcyBhbmQgc2luZ2xlIHNpZ24taW5zIiwgYXN5bmMgdCA9PiB7CiAgY29uc3QgZml4dHVyZSA9IGF3YWl0IGxvYWRGcm9udGVuZCh0KTsKICBjb25zdCBjdXJyZW50SW50ZXJuYXRpb25hbCA9IHsgdWlkOiAiYSIsIG5pY2tuYW1lOiAiR2xvYmFsIiB9OwogIGZpeHR1cmUuc3RvcmUuc2V0U3RhdGUoeyBhY2NvdW50czogW10sIHN0YXR1czogeyBjdXJyZW50SW50ZXJuYXRpb25hbCwgY3VycmVudDogeyB1aWQ6ICJiIiwgbmlja25hbWU6ICJMb2NhbCIgfSB9IH0pOwogIGNvbnN0IGRyaXZlciA9IGZpeHR1cmUuY3JlYXRlSG9va0RyaXZlcigoKSA9PiBmaXh0dXJlLlVwZGF0ZUNlbnRlcih7IHJ1bm5pbmc6IHRydWUgfSkpOwogIGNvbnN0IG9wZW4gPSAoKSA9PiBlbGVtZW50cyhkcml2ZXIucmVuZGVyKCksIG4gPT4gbi5wcm9wc1siYXJpYS1sYWJlbCJdID09PSAiYXBwLm9wZW5BY2NvdW50cyIpWzBdLnByb3BzLm9uQ2xpY2soKTsKICBmaXh0dXJlLnNldExvY2F0aW9uKHsgc2VhcmNoOiAiP3RhYj1pbnRlcm5hdGlvbmFsIiB9KTsKICBvcGVuKCk7CiAgZml4dHVyZS5zZXRMb2NhdGlvbih7IHBhdGhuYW1lOiAiL3NldHRpbmdzIiB9KTsKICBmaXh0dXJlLnN0b3JlLnNldFN0YXRlKHsgc3RhdHVzOiB7IGN1cnJlbnRJbnRlcm5hdGlvbmFsIH0gfSk7CiAgb3BlbigpOwogIGFzc2VydC5kZWVwRXF1YWwoZml4dHVyZS5nZXROYXZpZ2F0aW9ucygpLCBbWyIvYWNjb3VudHM/dGFiPWludGVybmF0aW9uYWwiXSwgWyIvYWNjb3VudHM/dGFiPWludGVybmF0aW9uYWwiXV0pOwp9KTsKCnRlc3QoInRoZSBjb2xsYXBzZWQgYXZhdGFyIGVkaXRzIGEgZHJhZnQsIHJldHJpZXMgYSBmYWlsZWQgc2F2ZSBhbmQgcmVzdG9yZXMgYWNjb3VudCBmb2xsb3dpbmciLCBhc3luYyB0ID0+IHsKICBjb25zdCBmaXh0dXJlID0gYXdhaXQgbG9hZEZyb250ZW5kKHQpOwogIGNvbnN0IGl0ZW1zID0gbmV3IE1hcCgpOwogIGxvY2FsU3RvcmFnZS5nZXRJdGVtID0ga2V5ID0+IGl0ZW1zLmdldChrZXkpID8/IG51bGw7CiAgbG9jYWxTdG9yYWdlLnNldEl0ZW0gPSAoKSA9PiB7IHRocm93IG5ldyBFcnJvcigiU3RvcmFnZSBmdWxsIik7IH07CiAgZml4dHVyZS5zdG9yZS5zZXRTdGF0ZSh7IGFjY291bnRzOiBbXSwgc3RhdHVzOiB7IHZlcnNpb246ICIxIiwgY3VycmVudDogeyB1aWQ6ICJhIiwgbmlja25hbWU6ICJBZGEiIH0gfSB9KTsKICBjb25zdCBtYWtlU2lkZWJhciA9ICgpID0+IGZpeHR1cmUuY3JlYXRlSG9va0RyaXZlcigoKSA9PiBmaXh0dXJlLlVwZGF0ZUNlbnRlcih7IHJ1bm5pbmc6IHRydWUsIGNvbGxhcHNlZDogdHJ1ZSB9KSk7CiAgbGV0IHNpZGViYXIgPSBtYWtlU2lkZWJhcigpOwogIGNvbnN0IHNlY3Rpb24gPSAoKSA9PiBlbGVtZW50cyhzaWRlYmFyLnJlbmRlcigpLCBuID0+IG4udHlwZSA9PT0gInNlY3Rpb24iKVswXTsKICBjb25zdCBvcGVuRWRpdG9yID0gKCkgPT4gewogICAgYXNzZXJ0Lm9rKGVsZW1lbnRzKHNlY3Rpb24oKSwgbiA9PiBuLnByb3BzWyJhcmlhLWxhYmVsIl0gPT09ICLnvJbovpHlpLTlg4/lkozlkI3lrZciKS5sZW5ndGgpOwogICAgZWxlbWVudHMoc2VjdGlvbigpLCBuID0+IG4ucHJvcHMub25PcGVuQ2hhbmdlKVswXS5wcm9wcy5vbk9wZW5DaGFuZ2UodHJ1ZSk7CiAgICBjb25zdCBlZGl0b3JQcm9wcyA9IGVsZW1lbnRzKHNlY3Rpb24oKSwgbiA9PiBuLnByb3BzLnByb2ZpbGUpWzBdLnByb3BzOwogICAgY29uc3QgZWRpdG9yID0gZml4dHVyZS5jcmVhdGVIb29rRHJpdmVyKCgpID0+IGZpeHR1cmUuUHJvZmlsZUVkaXRvcihlZGl0b3JQcm9wcykpOwogICAgcmV0dXJuIHByZWRpY2F0ZSA9PiBlbGVtZW50cyhlZGl0b3IucmVuZGVyKCksIHByZWRpY2F0ZSlbMF0/LnByb3BzOwogIH07CiAgbGV0IGZpbmQgPSBvcGVuRWRpdG9yKCk7CiAgY29uc3QgZm9sbG93ID0gdmFsdWUgPT4gZmluZChuID0+IG4ucHJvcHMuaWQgPT09ICJwcm9maWxlLWZvbGxvdyIpLm9uQ2hlY2tlZENoYW5nZSh2YWx1ZSk7CiAgY29uc3QgbmFtZUZpZWxkID0gKCkgPT4gZmluZChuID0+IG4ucHJvcHMuaWQgPT09ICJwcm9maWxlLW5hbWUiKTsKICBjb25zdCBzdWJtaXQgPSAoKSA9PiBmaW5kKG4gPT4gbi50eXBlID09PSAiZm9ybSIpLm9uU3VibWl0KHsgcHJldmVudERlZmF1bHQoKSB7fSB9KTsKICBhc3NlcnQuZXF1YWwobmFtZUZpZWxkKCkudmFsdWUsICJBZGEiKTsKICBhc3NlcnQuZXF1YWwobmFtZUZpZWxkKCkuZGlzYWJsZWQsIHRydWUpOwogIGZvbGxvdyhmYWxzZSk7CiAgYXNzZXJ0Lm9rKGZpbmQobiA9PiBuLnByb3BzLnR5cGUgPT09ICJzdWJtaXQiKS5kaXNhYmxlZCk7CiAgYXNzZXJ0LmVxdWFsKG5hbWVGaWVsZCgpLmRpc2FibGVkLCBmYWxzZSk7CiAgbmFtZUZpZWxkKCkub25DaGFuZ2UoeyB0YXJnZXQ6IHsgdmFsdWU6ICIgIE9yaW9uICAiIH0gfSk7CiAgZm9sbG93KHRydWUpOwogIGFzc2VydC5lcXVhbChuYW1lRmllbGQoKS52YWx1ZSwgIkFkYSIpOwogIGZvbGxvdyhmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKG5hbWVGaWVsZCgpLnZhbHVlLCAiICBPcmlvbiAgIik7CiAgZmluZChuID0+IG4ucHJvcHNbImFyaWEtbGFiZWwiXSA9PT0gIuaciOWknCIpLm9uQ2xpY2soKTsKICBzdWJtaXQoKTsKICBhc3NlcnQub2soZmluZChuID0+IG4ucHJvcHMucm9sZSA9PT0gImFsZXJ0IikpOwogIGFzc2VydC5lcXVhbChzZWN0aW9uKCkucHJvcHMudGl0bGUsICJBZGEgwrcgdjEiKTsKICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSA9IChrZXksIHZhbHVlKSA9PiBpdGVtcy5zZXQoa2V5LCB2YWx1ZSk7CiAgc3VibWl0KCk7CiAgYXNzZXJ0LmVxdWFsKHNlY3Rpb24oKS5wcm9wcy50aXRsZSwgIk9yaW9uIMK3IHYxIik7CiAgZml4dHVyZS5zdG9yZS5zZXRTdGF0ZSh7IHN0YXR1czogeyB2ZXJzaW9uOiAiMSIsIGN1cnJlbnQ6IHsgdWlkOiAiYiIsIG5pY2tuYW1lOiAiR3JhY2UiIH0gfSB9KTsKICBzaWRlYmFyID0gbWFrZVNpZGViYXIoKTsKICBhc3NlcnQuZXF1YWwoc2VjdGlvbigpLnByb3BzLnRpdGxlLCAiT3Jpb24gwrcgdjEiKTsKICBmaW5kID0gb3BlbkVkaXRvcigpOwogIGFzc2VydC5lcXVhbChmaW5kKG4gPT4gbi5wcm9wcy5sYXJnZSkuYXZhdGFyLCAibW9vbiIpOwogIGZpbmQobiA9PiBuLnByb3BzWyJhcmlhLWxhYmVsIl0gPT09ICLlsI/ni5ciKS5vbkNsaWNrKCk7CiAgZm9sbG93KHRydWUpOwogIGZpbmQobiA9PiBuLnByb3BzLmNoaWxkcmVuID09PSAi5Y+W5raIIikub25DbGljaygpOwogIGFzc2VydC5lcXVhbChzZWN0aW9uKCkucHJvcHMudGl0bGUsICJPcmlvbiDCtyB2MSIpOwogIGZpbmQgPSBvcGVuRWRpdG9yKCk7CiAgYXNzZXJ0LmVxdWFsKGZpbmQobiA9PiBuLnByb3BzLmxhcmdlKS5hdmF0YXIsICJtb29uIik7CiAgZm9sbG93KHRydWUpOwogIHN1Ym1pdCgpOwogIGFzc2VydC5lcXVhbChzZWN0aW9uKCkucHJvcHMudGl0bGUsICJHcmFjZSDCtyB2MSIpOwogIGFzc2VydC5kZWVwRXF1YWwoZml4dHVyZS5nZXROYXZpZ2F0aW9ucygpLCBbXSk7Cn0pOwo=
+import assert from "node:assert/strict";
+import test from "node:test";
+import { Children, isValidElement } from "react";
+import { deferred, loadFrontend, settle } from "./helpers/frontend-fixture.mjs";
+
+function elements(node, predicate) {
+  if (!isValidElement(node)) return [];
+  return [
+    ...(predicate(node) ? [node] : []),
+    ...Children.toArray(node.props.children).flatMap((child) => elements(child, predicate)),
+  ];
+}
+
+test("the dog button collapses and expands the desktop sidebar", async (t) => {
+  const fixture = await loadFrontend(t);
+  fixture.store.setState({ accounts: [], status: { running: false, version: "test" } });
+  const driver = fixture.createHookDriver(fixture.Layout);
+
+  const expanded = driver.render();
+  const aside = elements(expanded, (node) => node.type === "aside")[0];
+  assert.match(aside.props.className, /min-\[768px\]:w-52/);
+  const collapse = elements(expanded, (node) => node.props["aria-label"] === "app.collapseSidebar")[0];
+  assert.ok(collapse, "dog mark is an accessible sidebar toggle");
+  collapse.props.onClick();
+
+  const collapsed = driver.render();
+  const collapsedAside = elements(collapsed, (node) => node.type === "aside")[0];
+  assert.match(collapsedAside.props.className, /min-\[768px\]:w-16/);
+  assert.ok(elements(collapsed, (node) => node.props["aria-label"] === "app.expandSidebar")[0]);
+});
+
+function renderAndCommit(driver) {
+  const tree = driver.render();
+  driver.commit();
+  return tree;
+}
+
+test("a compact window opens labelled navigation and keeps its wide-window preference separate", async t => {
+  const fixture = await loadFrontend(t);
+  fixture.mockApi("getStatus", async () => ({ running: false }));
+  let width = 720;
+  window.matchMedia = query => ({ matches: width >= (query.includes("40rem") ? 640 : 768) });
+  const writes = [];
+  localStorage.setItem = (...args) => writes.push(args);
+  const driver = fixture.createHookDriver(fixture.Layout);
+  function render() {
+    const tree = renderAndCommit(driver);
+    const find = predicate => elements(tree, predicate)[0]?.props;
+    return {
+      toggle: find(node => node.props["aria-controls"] === "app-nav"),
+      nav: find(node => node.props.id === "app-nav"),
+      panel: find(node => node.type === "aside"),
+      content: find(node => node.type === "main"),
+      label: find(node => node.type === "span" && node.props.children === "nav.settings"),
+      backdrop: find(node => node.type === "div" && node.props["aria-hidden"] && node.props.onClick),
+    };
+  }
+  function resize(next) {
+    width = next;
+    window.dispatchEvent(new Event("resize"));
+    render(); // Crossing a breakpoint dismisses an open menu in the next commit.
+    return render();
+  }
+  const initial = render();
+  assert.equal(initial.toggle["aria-expanded"], false);
+  assert.match(initial.panel.className, /\bw-16\b/);
+  assert.match(initial.label.className, /sr-only/);
+  initial.toggle.onClick();
+  const open = render();
+  assert.equal(open.toggle["aria-expanded"], true);
+  assert.match(open.panel.className, /absolute/);
+  assert.match(open.panel.className, /w-56/);
+  assert.doesNotMatch(open.label.className ?? "", /sr-only|hidden/);
+  assert.equal(open.content.inert, true);
+  window.dispatchEvent(Object.assign(new Event("keydown"), { key: "Escape" }));
+  assert.equal(render().content.inert, false);
+  render().toggle.onClick();
+  render().backdrop.onClick();
+  assert.equal(render().toggle["aria-expanded"], false);
+  render().toggle.onClick();
+  render().nav.onClick({ target: { closest: () => ({}) } });
+  assert.equal(render().toggle["aria-expanded"], false);
+  assert.deepEqual(writes, []);
+
+  const wide = resize(768);
+  assert.equal(wide.toggle["aria-expanded"], true);
+  wide.toggle.onClick();
+  assert.equal(render().toggle["aria-expanded"], false);
+  resize(767).toggle.onClick();
+  assert.equal(render().content.inert, true);
+  const mobile = resize(639);
+  assert.equal(mobile.toggle["aria-expanded"], false);
+  mobile.toggle.onClick();
+  assert.equal(render().toggle["aria-expanded"], true);
+  assert.equal(render().backdrop, undefined);
+  assert.equal(resize(768).toggle["aria-expanded"], false);
+  assert.deepEqual(writes, []);
+  const reopened = fixture.createHookDriver(fixture.Layout);
+  assert.ok(elements(reopened.render(), node => node.props["aria-label"] === "app.collapseSidebar").length, "a new window starts expanded");
+});
+
+test("Windows controls keep drag separate, ignore stale resize responses and restore a native caption on failure", async t => {
+  const fixture = await loadFrontend(t);
+  const first = deferred();
+  const calls = [];
+  Object.assign(fixture.mockWindow, {
+    setDecorations: async enabled => calls.push(enabled),
+    isMaximized: () => first.promise,
+    minimize: async () => calls.push("minimize"),
+    toggleMaximize: async () => calls.push("toggle"),
+    close: async () => calls.push("close"),
+  });
+  const driver = fixture.createHookDriver(fixture.WindowsTitleBar);
+  const render = () => renderAndCommit(driver);
+  const buttons = () => elements(render(), node => node.type === "button");
+  assert.equal(render(), null);
+  await settle();
+  const bar = render();
+  assert.equal(elements(bar, node => node.props["data-tauri-drag-region"]).length, 1);
+  assert.equal(buttons().length, 3);
+  for (const button of buttons()) {
+    assert.equal(button.props["data-tauri-drag-region"], undefined);
+    button.props.onClick();
+  }
+  assert.deepEqual(calls, [false, "minimize", "toggle", "close"]);
+  fixture.mockWindow.isMaximized = async () => true;
+  window.dispatchEvent(new Event("resize"));
+  await settle();
+  first.resolve(false);
+  await settle();
+  assert.equal(buttons()[1].props["aria-label"], "还原窗口");
+  fixture.mockWindow.minimize = async () => { throw new Error("denied"); };
+  buttons()[0].props.onClick();
+  await settle();
+  assert.equal(calls.at(-1), true);
+  assert.equal(render(), null);
+});
+
+test("the bottom account and version block opens account management", async (t) => {
+  const fixture = await loadFrontend(t);
+  fixture.store.setState({
+    accounts: [{ id: "saved", uid: "u1", nickname: "Saved" }],
+    status: { running: false, version: "test-version", current: { uid: "u1" } },
+  });
+  const driver = fixture.createHookDriver(() => fixture.UpdateCenter({ running: false }));
+  const tree = driver.render();
+  const section = elements(tree, (node) => node.type === "section")[0];
+  assert.equal(section.props.title, "Saved · vtest-version");
+  const accountButton = elements(section, (node) => node.props["aria-label"] === "app.openAccounts")[0];
+  assert.ok(accountButton, "account block is keyboard-accessible and labelled");
+
+  accountButton.props.onClick();
+  assert.deepEqual(fixture.getNavigations(), [["/accounts"]]);
+});
+
+test("the sidebar opens the displayed edition for international links and single sign-ins", async t => {
+  const fixture = await loadFrontend(t);
+  const currentInternational = { uid: "a", nickname: "Global" };
+  fixture.store.setState({ accounts: [], status: { currentInternational, current: { uid: "b", nickname: "Local" } } });
+  const driver = fixture.createHookDriver(() => fixture.UpdateCenter({ running: true }));
+  const open = () => elements(driver.render(), n => n.props["aria-label"] === "app.openAccounts")[0].props.onClick();
+  fixture.setLocation({ search: "?tab=international" });
+  open();
+  fixture.setLocation({ pathname: "/settings" });
+  fixture.store.setState({ status: { currentInternational } });
+  open();
+  assert.deepEqual(fixture.getNavigations(), [["/accounts?tab=international"], ["/accounts?tab=international"]]);
+});
+
+test("the collapsed avatar edits a draft, retries a failed save and restores account following", async t => {
+  const fixture = await loadFrontend(t);
+  const items = new Map();
+  localStorage.getItem = key => items.get(key) ?? null;
+  localStorage.setItem = () => { throw new Error("Storage full"); };
+  fixture.store.setState({ accounts: [], status: { version: "1", current: { uid: "a", nickname: "Ada" } } });
+  const makeSidebar = () => fixture.createHookDriver(() => fixture.UpdateCenter({ running: true, collapsed: true }));
+  let sidebar = makeSidebar();
+  const section = () => elements(sidebar.render(), n => n.type === "section")[0];
+  const openEditor = () => {
+    assert.ok(elements(section(), n => n.props["aria-label"] === "编辑头像和名字").length);
+    elements(section(), n => n.props.onOpenChange)[0].props.onOpenChange(true);
+    const editorProps = elements(section(), n => n.props.profile)[0].props;
+    const editor = fixture.createHookDriver(() => fixture.ProfileEditor(editorProps));
+    return predicate => elements(editor.render(), predicate)[0]?.props;
+  };
+  let find = openEditor();
+  const follow = value => find(n => n.props.id === "profile-follow").onCheckedChange(value);
+  const nameField = () => find(n => n.props.id === "profile-name");
+  const submit = () => find(n => n.type === "form").onSubmit({ preventDefault() {} });
+  assert.equal(nameField().value, "Ada");
+  assert.equal(nameField().disabled, true);
+  follow(false);
+  assert.ok(find(n => n.props.type === "submit").disabled);
+  assert.equal(nameField().disabled, false);
+  nameField().onChange({ target: { value: "  Orion  " } });
+  follow(true);
+  assert.equal(nameField().value, "Ada");
+  follow(false);
+  assert.equal(nameField().value, "  Orion  ");
+  find(n => n.props["aria-label"] === "月夜").onClick();
+  submit();
+  assert.ok(find(n => n.props.role === "alert"));
+  assert.equal(section().props.title, "Ada · v1");
+  localStorage.setItem = (key, value) => items.set(key, value);
+  submit();
+  assert.equal(section().props.title, "Orion · v1");
+  fixture.store.setState({ status: { version: "1", current: { uid: "b", nickname: "Grace" } } });
+  sidebar = makeSidebar();
+  assert.equal(section().props.title, "Orion · v1");
+  find = openEditor();
+  assert.equal(find(n => n.props.large).avatar, "moon");
+  find(n => n.props["aria-label"] === "小狗").onClick();
+  follow(true);
+  find(n => n.props.children === "取消").onClick();
+  assert.equal(section().props.title, "Orion · v1");
+  find = openEditor();
+  assert.equal(find(n => n.props.large).avatar, "moon");
+  follow(true);
+  submit();
+  assert.equal(section().props.title, "Grace · v1");
+  assert.deepEqual(fixture.getNavigations(), []);
+});

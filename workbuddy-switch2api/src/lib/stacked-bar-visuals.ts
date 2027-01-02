@@ -1,1 +1,79 @@
-ZXhwb3J0IGludGVyZmFjZSBTdGFja2VkU2VnbWVudFZpc3VhbExheW91dCB7CiAgaGVpZ2h0OiBudW1iZXI7CiAgaXNUb3A6IGJvb2xlYW47CiAgeTogbnVtYmVyOwp9CgpmdW5jdGlvbiBhbGxvY2F0ZVZpc3VhbEhlaWdodHMoCiAgdmFsdWVzOiBudW1iZXJbXSwKICBwaXhlbHNQZXJWYWx1ZTogbnVtYmVyLAogIG1pbkhlaWdodDogbnVtYmVyLAopOiBudW1iZXJbXSB8IG51bGwgewogIGlmICghTnVtYmVyLmlzRmluaXRlKHBpeGVsc1BlclZhbHVlKSB8fCBwaXhlbHNQZXJWYWx1ZSA8PSAwKSByZXR1cm4gbnVsbDsKICBjb25zdCByYXdIZWlnaHRzID0gdmFsdWVzLm1hcCgodmFsdWUpID0+IE1hdGgubWF4KDAsIHZhbHVlICogcGl4ZWxzUGVyVmFsdWUpKTsKICBjb25zdCBub25aZXJvID0gcmF3SGVpZ2h0cy5maWx0ZXIoKGhlaWdodCkgPT4gaGVpZ2h0ID4gMCk7CiAgaWYgKG5vblplcm8ubGVuZ3RoID09PSAwKSByZXR1cm4gbnVsbDsKCiAgY29uc3QgaGVpZ2h0cyA9IFsuLi5yYXdIZWlnaHRzXTsKICBjb25zdCBtaW5Ub3RhbCA9IG5vblplcm8ubGVuZ3RoICogbWluSGVpZ2h0OwogIGNvbnN0IHJhd1RvdGFsID0gcmF3SGVpZ2h0cy5yZWR1Y2UoKHN1bSwgaGVpZ2h0KSA9PiBzdW0gKyBoZWlnaHQsIDApOwogIGlmIChyYXdUb3RhbCA8IG1pblRvdGFsKSB7CiAgICByZXR1cm4gaGVpZ2h0cy5tYXAoKGhlaWdodCkgPT4gKGhlaWdodCA+IDAgPyBtaW5IZWlnaHQgOiAwKSk7CiAgfQoKICBsZXQgZGVmaWNpdCA9IDA7CiAgbGV0IGRvbm9yRXhjZXNzID0gMDsKICBmb3IgKGNvbnN0IGhlaWdodCBvZiBoZWlnaHRzKSB7CiAgICBpZiAoaGVpZ2h0ID4gMCAmJiBoZWlnaHQgPCBtaW5IZWlnaHQpIGRlZmljaXQgKz0gbWluSGVpZ2h0IC0gaGVpZ2h0OwogICAgaWYgKGhlaWdodCA+IG1pbkhlaWdodCkgZG9ub3JFeGNlc3MgKz0gaGVpZ2h0IC0gbWluSGVpZ2h0OwogIH0KICBpZiAoZGVmaWNpdCA8PSAwIHx8IGRvbm9yRXhjZXNzIDw9IDApIHJldHVybiBoZWlnaHRzOwoKICByZXR1cm4gaGVpZ2h0cy5tYXAoKGhlaWdodCkgPT4gewogICAgaWYgKGhlaWdodCA8PSAwKSByZXR1cm4gMDsKICAgIGlmIChoZWlnaHQgPCBtaW5IZWlnaHQpIHJldHVybiBtaW5IZWlnaHQ7CiAgICByZXR1cm4gaGVpZ2h0IC0gKGRlZmljaXQgKiAoaGVpZ2h0IC0gbWluSGVpZ2h0KSkgLyBkb25vckV4Y2VzczsKICB9KTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGdldFN0YWNrZWRTZWdtZW50VmlzdWFsTGF5b3V0KHsKICB2YWx1ZXMsCiAgc2VnbWVudEluZGV4LAogIHNlZ21lbnRIZWlnaHQsCiAgc2VnbWVudFksCiAgc3RhY2tTdGFydCwKICBtaW5IZWlnaHQgPSA1LAp9OiB7CiAgdmFsdWVzOiBudW1iZXJbXTsKICBzZWdtZW50SW5kZXg6IG51bWJlcjsKICBzZWdtZW50SGVpZ2h0OiBudW1iZXI7CiAgc2VnbWVudFk6IG51bWJlcjsKICBzdGFja1N0YXJ0OiBudW1iZXI7CiAgbWluSGVpZ2h0PzogbnVtYmVyOwp9KTogU3RhY2tlZFNlZ21lbnRWaXN1YWxMYXlvdXQgfCBudWxsIHsKICBjb25zdCBzYWZlVmFsdWVzID0gdmFsdWVzLm1hcCgodmFsdWUpID0+CiAgICBOdW1iZXIuaXNGaW5pdGUodmFsdWUpICYmIHZhbHVlID4gMCA/IHZhbHVlIDogMCwKICApOwogIGNvbnN0IHNlZ21lbnRWYWx1ZSA9IHNhZmVWYWx1ZXNbc2VnbWVudEluZGV4XSA/PyAwOwogIGlmIChzZWdtZW50VmFsdWUgPD0gMCB8fCBzZWdtZW50SGVpZ2h0IDw9IDAgfHwgc2VnbWVudEluZGV4IDwgMCkgcmV0dXJuIG51bGw7CgogIGNvbnN0IHBpeGVsc1BlclZhbHVlID0gc2VnbWVudEhlaWdodCAvIHNlZ21lbnRWYWx1ZTsKICBjb25zdCBoZWlnaHRzID0gYWxsb2NhdGVWaXN1YWxIZWlnaHRzKHNhZmVWYWx1ZXMsIHBpeGVsc1BlclZhbHVlLCBtaW5IZWlnaHQpOwogIGlmICghaGVpZ2h0cykgcmV0dXJuIG51bGw7CgogIGNvbnN0IGJhc2VsaW5lID0gc2VnbWVudFkgKyBzZWdtZW50SGVpZ2h0ICsgTWF0aC5tYXgoMCwgc3RhY2tTdGFydCkgKiBwaXhlbHNQZXJWYWx1ZTsKICBjb25zdCBvZmZzZXRCZWxvdyA9IGhlaWdodHMKICAgIC5zbGljZSgwLCBzZWdtZW50SW5kZXgpCiAgICAucmVkdWNlKChzdW0sIGhlaWdodCkgPT4gc3VtICsgaGVpZ2h0LCAwKTsKICBjb25zdCBoZWlnaHQgPSBoZWlnaHRzW3NlZ21lbnRJbmRleF0gPz8gMDsKICBjb25zdCB0b3BJbmRleCA9IHNhZmVWYWx1ZXMucmVkdWNlKAogICAgKHJlc3VsdCwgdmFsdWUsIGluZGV4KSA9PiAodmFsdWUgPiAwID8gaW5kZXggOiByZXN1bHQpLAogICAgLTEsCiAgKTsKCiAgcmV0dXJuIHsKICAgIGhlaWdodCwKICAgIGlzVG9wOiBzZWdtZW50SW5kZXggPT09IHRvcEluZGV4LAogICAgeTogYmFzZWxpbmUgLSBvZmZzZXRCZWxvdyAtIGhlaWdodCwKICB9Owp9Cg==
+export interface StackedSegmentVisualLayout {
+  height: number;
+  isTop: boolean;
+  y: number;
+}
+
+function allocateVisualHeights(
+  values: number[],
+  pixelsPerValue: number,
+  minHeight: number,
+): number[] | null {
+  if (!Number.isFinite(pixelsPerValue) || pixelsPerValue <= 0) return null;
+  const rawHeights = values.map((value) => Math.max(0, value * pixelsPerValue));
+  const nonZero = rawHeights.filter((height) => height > 0);
+  if (nonZero.length === 0) return null;
+
+  const heights = [...rawHeights];
+  const minTotal = nonZero.length * minHeight;
+  const rawTotal = rawHeights.reduce((sum, height) => sum + height, 0);
+  if (rawTotal < minTotal) {
+    return heights.map((height) => (height > 0 ? minHeight : 0));
+  }
+
+  let deficit = 0;
+  let donorExcess = 0;
+  for (const height of heights) {
+    if (height > 0 && height < minHeight) deficit += minHeight - height;
+    if (height > minHeight) donorExcess += height - minHeight;
+  }
+  if (deficit <= 0 || donorExcess <= 0) return heights;
+
+  return heights.map((height) => {
+    if (height <= 0) return 0;
+    if (height < minHeight) return minHeight;
+    return height - (deficit * (height - minHeight)) / donorExcess;
+  });
+}
+
+export function getStackedSegmentVisualLayout({
+  values,
+  segmentIndex,
+  segmentHeight,
+  segmentY,
+  stackStart,
+  minHeight = 5,
+}: {
+  values: number[];
+  segmentIndex: number;
+  segmentHeight: number;
+  segmentY: number;
+  stackStart: number;
+  minHeight?: number;
+}): StackedSegmentVisualLayout | null {
+  const safeValues = values.map((value) =>
+    Number.isFinite(value) && value > 0 ? value : 0,
+  );
+  const segmentValue = safeValues[segmentIndex] ?? 0;
+  if (segmentValue <= 0 || segmentHeight <= 0 || segmentIndex < 0) return null;
+
+  const pixelsPerValue = segmentHeight / segmentValue;
+  const heights = allocateVisualHeights(safeValues, pixelsPerValue, minHeight);
+  if (!heights) return null;
+
+  const baseline = segmentY + segmentHeight + Math.max(0, stackStart) * pixelsPerValue;
+  const offsetBelow = heights
+    .slice(0, segmentIndex)
+    .reduce((sum, height) => sum + height, 0);
+  const height = heights[segmentIndex] ?? 0;
+  const topIndex = safeValues.reduce(
+    (result, value, index) => (value > 0 ? index : result),
+    -1,
+  );
+
+  return {
+    height,
+    isTop: segmentIndex === topIndex,
+    y: baseline - offsetBelow - height,
+  };
+}

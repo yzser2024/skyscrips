@@ -1,1 +1,283 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgY3J5cHRvIGZyb20gIm5vZGU6Y3J5cHRvIjsKaW1wb3J0IHsgRXZlbnRFbWl0dGVyLCBvbmNlIH0gZnJvbSAibm9kZTpldmVudHMiOwppbXBvcnQgeyByZWFkRmlsZVN5bmMgfSBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHsgUGFzc1Rocm91Z2ggfSBmcm9tICJub2RlOnN0cmVhbSI7CmltcG9ydCB0ZXN0IGZyb20gIm5vZGU6dGVzdCI7CmltcG9ydCB2bSBmcm9tICJub2RlOnZtIjsKCmNvbnN0IHNvdXJjZSA9IHJlYWRGaWxlU3luYyhuZXcgVVJMKCIuLi9jcmF0ZXMvd2Itc3dpdGNoLWNvcmUvc3JjL21vZHVsZXMvbm9kZV9icmlkZ2UucnMiLCBpbXBvcnQubWV0YS51cmwpLCAidXRmOCIpOwpjb25zdCBzY3JpcHQgPSBzb3VyY2UubWF0Y2goL2NvbnN0IEJSSURHRV9TQ1JJUFQ6ICZzdHIgPSByIyIoW1xzXFNdKj8pIiM7Lyk/LlsxXTsKYXNzZXJ0Lm9rKHNjcmlwdCwgImVtYmVkZGVkIGJyaWRnZSBzY3JpcHQgZXhpc3RzIik7CmNvbnN0IHRva2VuID0gImEiLnJlcGVhdCgzMik7CmNvbnN0IHRhcmdldCA9ICJodHRwczovL3d3dy53b3JrYnVkZHkuY24vdjIvY2hhdC9jb21wbGV0aW9ucyI7CgpmdW5jdGlvbiBicmlkZ2UoY29kZSA9IHNjcmlwdCkgewogIGNvbnN0IHN0ZGluID0gbmV3IEV2ZW50RW1pdHRlcigpOwogIGNvbnN0IG91dHB1dCA9IFtdOwogIGNvbnN0IGZvcndhcmRzID0gW107CiAgY29uc3QgbGlzdGVuZXJzID0gW107CiAgbGV0IGhhbmRsZXI7CiAgY29uc3Qgc2VydmVyID0gbmV3IEV2ZW50RW1pdHRlcigpOwogIHNlcnZlci5saXN0ZW4gPSAocG9ydCwgaG9zdCwgcmVhZHkpID0+IHsgbGlzdGVuZXJzLnB1c2goeyBwb3J0LCBob3N0IH0pOyByZWFkeSgpOyB9OwogIHNlcnZlci5hZGRyZXNzID0gKCkgPT4gKHsgcG9ydDogMzIxMjMgfSk7CiAgY29uc3QgaHR0cHMgPSB7CiAgICBBZ2VudDogY2xhc3Mge30sCiAgICByZXF1ZXN0KG9wdGlvbnMsIHJlY2VpdmUpIHsKICAgICAgY29uc3QgdXBzdHJlYW0gPSBuZXcgUGFzc1Rocm91Z2goKTsKICAgICAgdXBzdHJlYW0uc2V0VGltZW91dCA9ICgpID0+IHVwc3RyZWFtOwogICAgICBmb3J3YXJkcy5wdXNoKHsgb3B0aW9ucywgcmVjZWl2ZSwgdXBzdHJlYW0gfSk7CiAgICAgIHJldHVybiB1cHN0cmVhbTsKICAgIH0sCiAgfTsKICBzdGRpbi5zZXRFbmNvZGluZyA9ICgpID0+IHt9OwogIHN0ZGluLnJlc3VtZSA9ICgpID0+IHt9OwogIHZtLnJ1bkluTmV3Q29udGV4dChjb2RlLCB7CiAgICBCdWZmZXIsCiAgICByZXF1aXJlKG5hbWUpIHsKICAgICAgaWYgKG5hbWUgPT09ICJub2RlOmNyeXB0byIpIHJldHVybiBjcnlwdG87CiAgICAgIGlmIChuYW1lID09PSAibm9kZTpodHRwIikgcmV0dXJuIHsgY3JlYXRlU2VydmVyKGZuKSB7IGhhbmRsZXIgPSBmbjsgcmV0dXJuIHNlcnZlcjsgfSB9OwogICAgICBpZiAobmFtZSA9PT0gIm5vZGU6aHR0cHMiKSByZXR1cm4gaHR0cHM7CiAgICAgIHRocm93IG5ldyBFcnJvcihgdW5leHBlY3RlZCBtb2R1bGU6ICR7bmFtZX1gKTsKICAgIH0sCiAgICBwcm9jZXNzOiB7CiAgICAgIHN0ZGluLAogICAgICBzdGRvdXQ6IHsgd3JpdGU6ICh2YWx1ZSkgPT4gb3V0cHV0LnB1c2godmFsdWUpIH0sCiAgICAgIHN0ZGVycjogeyB3cml0ZSgpIHt9IH0sCiAgICAgIGV4aXQoY29kZSkgeyB0aHJvdyBuZXcgRXJyb3IoYGV4aXQ6JHtjb2RlfWApOyB9LAogICAgfSwKICB9KTsKICBmdW5jdGlvbiByZXF1ZXN0KHsgbWV0aG9kID0gIlBPU1QiLCBwYXRoID0gIi92Mi9jaGF0L2NvbXBsZXRpb25zIiwgaGVhZGVycyA9IHt9IH0gPSB7fSkgewogICAgYXNzZXJ0LmVxdWFsKGxpc3RlbmVycy5sZW5ndGgsIDEsICJicmlkZ2UgaXMgbGlzdGVuaW5nIik7CiAgICBjb25zdCByZXNwb25zZSA9IE9iamVjdC5hc3NpZ24obmV3IFBhc3NUaHJvdWdoKCksIHsKICAgICAgc3RhdHVzOiB1bmRlZmluZWQsCiAgICAgIGhlYWRlcnM6IHVuZGVmaW5lZCwKICAgICAgYm9keTogdW5kZWZpbmVkLAogICAgICBoZWFkZXJzU2VudDogZmFsc2UsCiAgICAgIGhlYWRXcml0ZXM6IDAsCiAgICAgIGVuZFdyaXRlczogMCwKICAgICAgd3JpdGVIZWFkKHN0YXR1cywgdmFsdWVzKSB7CiAgICAgICAgdGhpcy5oZWFkV3JpdGVzICs9IDE7CiAgICAgICAgdGhpcy5zdGF0dXMgPSBzdGF0dXM7CiAgICAgICAgdGhpcy5oZWFkZXJzID0gdmFsdWVzOwogICAgICAgIHRoaXMuaGVhZGVyc1NlbnQgPSB0cnVlOwogICAgICB9LAogICAgICBlbmQoYm9keSkgewogICAgICAgIHRoaXMuZW5kV3JpdGVzICs9IDE7CiAgICAgICAgdGhpcy5ib2R5ID0gYm9keTsKICAgICAgICByZXR1cm4gUGFzc1Rocm91Z2gucHJvdG90eXBlLmVuZC5jYWxsKHRoaXMsIGJvZHkpOwogICAgICB9LAogICAgfSk7CiAgICBjb25zdCByZXEgPSBPYmplY3QuYXNzaWduKG5ldyBQYXNzVGhyb3VnaCgpLCB7CiAgICAgIG1ldGhvZCwgdXJsOiBwYXRoLCBoZWFkZXJzLCBhYm9ydGVkOiBmYWxzZSwKICAgICAgcGlwZSh1cHN0cmVhbSkgewogICAgICAgIHRoaXMucGlwZWRUbyA9IHVwc3RyZWFtOwogICAgICAgIHJldHVybiBQYXNzVGhyb3VnaC5wcm90b3R5cGUucGlwZS5jYWxsKHRoaXMsIHVwc3RyZWFtKTsKICAgICAgfSwKICAgIH0pOwogICAgaGFuZGxlcihyZXEsIHJlc3BvbnNlKTsKICAgIHJldHVybiB7IHJlcSwgcmVzcG9uc2UgfTsKICB9CiAgcmV0dXJuIHsgc3RkaW4sIG91dHB1dCwgZm9yd2FyZHMsIGxpc3RlbmVycywgcmVxdWVzdCB9Owp9Cgp0ZXN0KCJicmlkZ2Ugd2FpdHMgZm9yIGEgY29tcGxldGUgcHJpdmF0ZSBzdGRpbiB0b2tlbiBiZWZvcmUgbGlzdGVuaW5nIG9uIGxvb3BiYWNrIiwgKCkgPT4gewogIGNvbnN0IGIgPSBicmlkZ2UoKTsKICBhc3NlcnQuZXF1YWwoYi5saXN0ZW5lcnMubGVuZ3RoLCAwKTsKICBiLnN0ZGluLmVtaXQoImRhdGEiLCB0b2tlbi5zbGljZSgwLCAxMikpOwogIGFzc2VydC5lcXVhbChiLmxpc3RlbmVycy5sZW5ndGgsIDApOwogIGIuc3RkaW4uZW1pdCgiZGF0YSIsIHRva2VuLnNsaWNlKDEyKSArICJcbiIpOwogIGFzc2VydC5kZWVwRXF1YWwoYi5saXN0ZW5lcnMsIFt7IHBvcnQ6IDAsIGhvc3Q6ICIxMjcuMC4wLjEiIH1dKTsKICBhc3NlcnQuZGVlcEVxdWFsKGIub3V0cHV0Lm1hcChKU09OLnBhcnNlKSwgW3sgcG9ydDogMzIxMjMgfV0pOwogIGFzc2VydC5vayghYi5vdXRwdXQuam9pbigiIikuaW5jbHVkZXModG9rZW4pLCAibmV2ZXIgZGlzY2xvc2UgY2FwYWJpbGl0eSBvbiBzdGRvdXQiKTsKICBiLnN0ZGluLmVtaXQoImRhdGEiLCB0b2tlbiArICJcbiIpOwogIGFzc2VydC5lcXVhbChiLmxpc3RlbmVycy5sZW5ndGgsIDEpOwp9KTsKCnRlc3QoImJyaWRnZSByZWZ1c2VzIG1hbGZvcm1lZCBpbml0aWFsaXphdGlvbiBhbmQgZXhpdHMgd2hlbiB0aGUgcGFyZW50IGRpc2Nvbm5lY3RzIiwgKCkgPT4gewogIGZvciAoY29uc3QgdmFsdWUgb2YgWyJcbiIsICJpbnZhbGlkXG4iLCAiYiIucmVwZWF0KDEyOSldKSB7CiAgICBjb25zdCBiID0gYnJpZGdlKCk7CiAgICBhc3NlcnQudGhyb3dzKCgpID0+IGIuc3RkaW4uZW1pdCgiZGF0YSIsIHZhbHVlKSwgL2V4aXQ6MS8pOwogICAgYXNzZXJ0LmVxdWFsKGIubGlzdGVuZXJzLmxlbmd0aCwgMCk7CiAgfQogIGNvbnN0IGIgPSBicmlkZ2UoKTsKICBiLnN0ZGluLmVtaXQoImRhdGEiLCB0b2tlbiArICJcbiIpOwogIGFzc2VydC50aHJvd3MoKCkgPT4gYi5zdGRpbi5lbWl0KCJlbmQiKSwgL2V4aXQ6MC8pOwp9KTsKCnRlc3QoImJyaWRnZSByZWplY3RzIGFic2VudCwgaW5jb3JyZWN0LCBkdXBsaWNhdGUgYW5kIGRpZmZlcmVudGx5IHNpemVkIGNhcGFiaWxpdHkgaGVhZGVycyIsICgpID0+IHsKICBjb25zdCBiID0gYnJpZGdlKCk7CiAgYi5zdGRpbi5lbWl0KCJkYXRhIiwgdG9rZW4gKyAiXG4iKTsKICBmb3IgKGNvbnN0IHN1cHBsaWVkIG9mIFt1bmRlZmluZWQsICIiLCAiYiIucmVwZWF0KDMyKSwgdG9rZW4uc2xpY2UoMSksIHRva2VuICsgImEiLCBbdG9rZW4sIHRva2VuXV0pIHsKICAgIGNvbnN0IGhlYWRlcnMgPSB7ICJ4LXdiLXRhcmdldCI6IHRhcmdldCB9OwogICAgaWYgKHN1cHBsaWVkICE9PSB1bmRlZmluZWQpIGhlYWRlcnNbIngtd2ItYnJpZGdlLXRva2VuIl0gPSBzdXBwbGllZDsKICAgIGFzc2VydC5lcXVhbChiLnJlcXVlc3QoeyBoZWFkZXJzIH0pLnJlc3BvbnNlLnN0YXR1cywgNDAzKTsKICB9CiAgYXNzZXJ0LmVxdWFsKGIuZm9yd2FyZHMubGVuZ3RoLCAwKTsKfSk7Cgp0ZXN0KCJicmlkZ2UgaGFzIG5vIHVuYXV0aGVudGljYXRlZCBoZWFsdGggYnlwYXNzIGFuZCBvbmx5IGFjY2VwdHMgdGhlIGV4YWN0IGNoYXQgcm91dGUiLCAoKSA9PiB7CiAgY29uc3QgYiA9IGJyaWRnZSgpOwogIGIuc3RkaW4uZW1pdCgiZGF0YSIsIHRva2VuICsgIlxuIik7CiAgYXNzZXJ0LmVxdWFsKGIucmVxdWVzdCh7IG1ldGhvZDogIkdFVCIsIHBhdGg6ICIvX19oZWFsdGgiIH0pLnJlc3BvbnNlLnN0YXR1cywgNDAzKTsKICBjb25zdCBoZWFkZXJzID0geyAieC13Yi1icmlkZ2UtdG9rZW4iOiB0b2tlbiwgIngtd2ItdGFyZ2V0IjogdGFyZ2V0IH07CiAgZm9yIChjb25zdCBvcHRpb25zIG9mIFsKICAgIHsgbWV0aG9kOiAiR0VUIiB9LCB7IHBhdGg6ICIvIiB9LCB7IHBhdGg6ICIvX19oZWFsdGgiIH0sCiAgICB7IHBhdGg6ICIvdjIvY2hhdC9jb21wbGV0aW9ucz94PTEiIH0sIHsgcGF0aDogIi92Mi9jaGF0L2NvbXBsZXRpb25zLyIgfSwKICBdKSB7CiAgICBhc3NlcnQuZXF1YWwoYi5yZXF1ZXN0KHsgLi4ub3B0aW9ucywgaGVhZGVycyB9KS5yZXNwb25zZS5zdGF0dXMsIDQwNCk7CiAgfQogIGFzc2VydC5lcXVhbChiLmZvcndhcmRzLmxlbmd0aCwgMCk7Cn0pOwoKdGVzdCgiYnJpZGdlIHJlZnVzZXMgZXZlcnkgdGFyZ2V0IGV4Y2VwdCB0aGUgZXhhY3QgZml4ZWQgSFRUUFMgZW5kcG9pbnQiLCAoKSA9PiB7CiAgY29uc3QgYiA9IGJyaWRnZSgpOwogIGIuc3RkaW4uZW1pdCgiZGF0YSIsIHRva2VuICsgIlxuIik7CiAgZm9yIChjb25zdCB2YWx1ZSBvZiBbCiAgICB1bmRlZmluZWQsIFt0YXJnZXQsIHRhcmdldF0sICIiLCAibm90LWEtdXJsIiwKICAgICJodHRwOi8vd3d3LndvcmtidWRkeS5jbi92Mi9jaGF0L2NvbXBsZXRpb25zIiwKICAgICJodHRwczovL2V2aWwuZXhhbXBsZS92Mi9jaGF0L2NvbXBsZXRpb25zIiwKICAgICJodHRwczovL3d3dy53b3JrYnVkZHkuY24uZXZpbC5leGFtcGxlL3YyL2NoYXQvY29tcGxldGlvbnMiLAogICAgImh0dHBzOi8vMTI3LjAuMC4xL3YyL2NoYXQvY29tcGxldGlvbnMiLAogICAgImh0dHBzOi8vd3d3LndvcmtidWRkeS5jbjo0NDQvdjIvY2hhdC9jb21wbGV0aW9ucyIsCiAgICAiaHR0cHM6Ly91c2VyQHd3dy53b3JrYnVkZHkuY24vdjIvY2hhdC9jb21wbGV0aW9ucyIsCiAgICAiaHR0cHM6Ly93d3cud29ya2J1ZGR5LmNuL3YyL2NoYXQvY29tcGxldGlvbnM/eD0xIiwKICAgICJodHRwczovL3d3dy53b3JrYnVkZHkuY24vdjIvY2hhdC9jb21wbGV0aW9ucyNmcmFnbWVudCIsCiAgICAiaHR0cHM6Ly93d3cud29ya2J1ZGR5LmNuL3YyL2NoYXQvY29tcGxldGlvbnMvIiwKICAgICJodHRwczovL3d3dy53b3JrYnVkZHkuY24vdjIvb3RoZXIiLAogIF0pIHsKICAgIGNvbnN0IGhlYWRlcnMgPSB7ICJ4LXdiLWJyaWRnZS10b2tlbiI6IHRva2VuIH07CiAgICBpZiAodmFsdWUgIT09IHVuZGVmaW5lZCkgaGVhZGVyc1sieC13Yi10YXJnZXQiXSA9IHZhbHVlOwogICAgY29uc3Qgc3RhdHVzID0gYi5yZXF1ZXN0KHsgaGVhZGVycyB9KS5yZXNwb25zZS5zdGF0dXM7CiAgICBhc3NlcnQub2soc3RhdHVzID09PSA0MDAgfHwgc3RhdHVzID09PSA0MDMsIGByZWplY3QgdGFyZ2V0OiAke3ZhbHVlfWApOwogIH0KICBhc3NlcnQuZXF1YWwoYi5mb3J3YXJkcy5sZW5ndGgsIDApOwp9KTsKCnRlc3QoImJyaWRnZSBzdHJlYW1zIGFsbG93ZWQgcmVxdWVzdHMgYW5kIHJlc3BvbnNlcyB3aXRob3V0IGxlYWtpbmcgaW50ZXJuYWwgaGVhZGVycyIsICgpID0+IHsKICBjb25zdCBiID0gYnJpZGdlKCk7CiAgYi5zdGRpbi5lbWl0KCJkYXRhIiwgdG9rZW4gKyAiXG4iKTsKICBjb25zdCB7IHJlcSwgcmVzcG9uc2UgfSA9IGIucmVxdWVzdCh7IGhlYWRlcnM6IHsKICAgICJ4LXdiLWJyaWRnZS10b2tlbiI6IHRva2VuLCAieC13Yi10YXJnZXQiOiB0YXJnZXQsCiAgICBhdXRob3JpemF0aW9uOiAiQmVhcmVyIHRlc3Qtb25seSIsICJjb250ZW50LXR5cGUiOiAiYXBwbGljYXRpb24vanNvbiIsCiAgICBob3N0OiAiMTI3LjAuMC4xOjMyMTIzIiwgY29ubmVjdGlvbjogImtlZXAtYWxpdmUiLCAidHJhbnNmZXItZW5jb2RpbmciOiAiY2h1bmtlZCIsCiAgfSB9KTsKICBhc3NlcnQuZXF1YWwoYi5mb3J3YXJkcy5sZW5ndGgsIDEpOwogIGNvbnN0IHsgb3B0aW9ucywgcmVjZWl2ZSwgdXBzdHJlYW0gfSA9IGIuZm9yd2FyZHNbMF07CiAgYXNzZXJ0LmVxdWFsKG9wdGlvbnMuaG9zdG5hbWUsICJ3d3cud29ya2J1ZGR5LmNuIik7CiAgYXNzZXJ0LmVxdWFsKG9wdGlvbnMucG9ydCwgNDQzKTsKICBhc3NlcnQuZXF1YWwob3B0aW9ucy5tZXRob2QsICJQT1NUIik7CiAgYXNzZXJ0LmVxdWFsKG9wdGlvbnMucGF0aCwgIi92Mi9jaGF0L2NvbXBsZXRpb25zIik7CiAgYXNzZXJ0LmVxdWFsKG9wdGlvbnMuaGVhZGVycy5hdXRob3JpemF0aW9uLCAiQmVhcmVyIHRlc3Qtb25seSIpOwogIGZvciAoY29uc3QgbmFtZSBvZiBbIngtd2ItYnJpZGdlLXRva2VuIiwgIngtd2ItdGFyZ2V0IiwgImhvc3QiLCAiY29ubmVjdGlvbiIsICJ0cmFuc2Zlci1lbmNvZGluZyJdKSB7CiAgICBhc3NlcnQub2soIShuYW1lIGluIG9wdGlvbnMuaGVhZGVycyksIGBzdHJpcCAke25hbWV9YCk7CiAgfQogIGFzc2VydC5lcXVhbChyZXEucGlwZWRUbywgdXBzdHJlYW0pOwogIGxldCBzdHJlYW1lZFRvOwogIHJlY2VpdmUoT2JqZWN0LmFzc2lnbihuZXcgUGFzc1Rocm91Z2goKSwgeyBzdGF0dXNDb2RlOiA0MDEsIGhlYWRlcnM6IHsKICAgICJjb250ZW50LXR5cGUiOiAidGV4dC9ldmVudC1zdHJlYW0iLCBjb25uZWN0aW9uOiAia2VlcC1hbGl2ZSIsCiAgICAidHJhbnNmZXItZW5jb2RpbmciOiAiY2h1bmtlZCIsICJ3d3ctYXV0aGVudGljYXRlIjogIkJlYXJlciIsCiAgfSwgcGlwZShyZXMpIHsgc3RyZWFtZWRUbyA9IHJlczsgfSB9KSk7CiAgYXNzZXJ0LmVxdWFsKHJlc3BvbnNlLnN0YXR1cywgNDAxLCAicHJlc2VydmUgdXBzdHJlYW0gYXV0aCByZXNwb25zZSIpOwogIGFzc2VydC5lcXVhbChyZXNwb25zZS5oZWFkZXJzWyJ3d3ctYXV0aGVudGljYXRlIl0sICJCZWFyZXIiKTsKICBhc3NlcnQub2soISgiY29ubmVjdGlvbiIgaW4gcmVzcG9uc2UuaGVhZGVycykpOwogIGFzc2VydC5vayghKCJ0cmFuc2Zlci1lbmNvZGluZyIgaW4gcmVzcG9uc2UuaGVhZGVycykpOwogIGFzc2VydC5lcXVhbChzdHJlYW1lZFRvLCByZXNwb25zZSk7Cn0pOwoKZnVuY3Rpb24gYXV0aG9yaXplZFJlcXVlc3QoYikgewogIHJldHVybiBiLnJlcXVlc3QoeyBoZWFkZXJzOiB7ICJ4LXdiLWJyaWRnZS10b2tlbiI6IHRva2VuLCAieC13Yi10YXJnZXQiOiB0YXJnZXQgfSB9KTsKfQoKZnVuY3Rpb24gdXBzdHJlYW1SZXNwb25zZSgpIHsKICByZXR1cm4gT2JqZWN0LmFzc2lnbihuZXcgUGFzc1Rocm91Z2goKSwgewogICAgc3RhdHVzQ29kZTogMjAwLCBoZWFkZXJzOiB7ICJjb250ZW50LXR5cGUiOiAidGV4dC9ldmVudC1zdHJlYW0iIH0sCiAgfSk7Cn0KCnRlc3QoImNsb3NpbmcgYSBkb3duc3RyZWFtIHJlc3BvbnNlIGRlc3Ryb3lzIGl0cyBvdXRzdGFuZGluZyBIVFRQUyByZXF1ZXN0IGFuZCByZXNwb25zZSIsIGFzeW5jICgpID0+IHsKICBjb25zdCBiID0gYnJpZGdlKCk7CiAgYi5zdGRpbi5lbWl0KCJkYXRhIiwgdG9rZW4gKyAiXG4iKTsKICBjb25zdCB7IHJlc3BvbnNlIH0gPSBhdXRob3JpemVkUmVxdWVzdChiKTsKICBjb25zdCBmb3J3YXJkID0gYi5mb3J3YXJkc1swXTsKICBjb25zdCB1cHN0cmVhbVJlcyA9IHVwc3RyZWFtUmVzcG9uc2UoKTsKICBmb3J3YXJkLnJlY2VpdmUodXBzdHJlYW1SZXMpOwogIHJlc3BvbnNlLmRlc3Ryb3koKTsKICBhd2FpdCBvbmNlKHJlc3BvbnNlLCAiY2xvc2UiKTsKICBhc3NlcnQuZXF1YWwoZm9yd2FyZC51cHN0cmVhbS5kZXN0cm95ZWQsIHRydWUpOwogIGFzc2VydC5lcXVhbCh1cHN0cmVhbVJlcy5kZXN0cm95ZWQsIHRydWUpOwp9KTsKCnRlc3QoImFib3J0aW5nIGFuIHVwbG9hZCBkZXN0cm95cyBpdHMgb3V0c3RhbmRpbmcgSFRUUFMgcmVxdWVzdCIsICgpID0+IHsKICBjb25zdCBiID0gYnJpZGdlKCk7CiAgYi5zdGRpbi5lbWl0KCJkYXRhIiwgdG9rZW4gKyAiXG4iKTsKICBjb25zdCB7IHJlcSB9ID0gYXV0aG9yaXplZFJlcXVlc3QoYik7CiAgcmVxLndyaXRlKCJwYXJ0aWFsIHJlcXVlc3QgYm9keSIpOwogIHJlcS5hYm9ydGVkID0gdHJ1ZTsKICByZXEuZW1pdCgiYWJvcnRlZCIpOwogIGFzc2VydC5lcXVhbChiLmZvcndhcmRzWzBdLnVwc3RyZWFtLmRlc3Ryb3llZCwgdHJ1ZSk7CiAgYXNzZXJ0LmRvZXNOb3RUaHJvdygoKSA9PiByZXEuZW1pdCgiZXJyb3IiLCBuZXcgRXJyb3IoInVwbG9hZCBhYm9ydGVkIikpKTsKfSk7Cgp0ZXN0KCJsYXRlIHVwc3RyZWFtIGVycm9ycyBhbmQgcmVzcG9uc2VzIGNhbm5vdCB3cml0ZSB0byBhIGRpc2Nvbm5lY3RlZCBjbGllbnQiLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgYiA9IGJyaWRnZSgpOwogIGIuc3RkaW4uZW1pdCgiZGF0YSIsIHRva2VuICsgIlxuIik7CiAgY29uc3QgeyByZXNwb25zZSB9ID0gYXV0aG9yaXplZFJlcXVlc3QoYik7CiAgcmVzcG9uc2UuZGVzdHJveSgpOwogIGF3YWl0IG9uY2UocmVzcG9uc2UsICJjbG9zZSIpOwogIGNvbnN0IGZvcndhcmQgPSBiLmZvcndhcmRzWzBdOwogIGZvcndhcmQudXBzdHJlYW0uZW1pdCgiZXJyb3IiLCBuZXcgRXJyb3IoImxhdGUgdXBzdHJlYW0gZmFpbHVyZSIpKTsKICBjb25zdCB1cHN0cmVhbVJlcyA9IHVwc3RyZWFtUmVzcG9uc2UoKTsKICBmb3J3YXJkLnJlY2VpdmUodXBzdHJlYW1SZXMpOwogIGFzc2VydC5lcXVhbChyZXNwb25zZS5oZWFkV3JpdGVzLCAwKTsKICBhc3NlcnQuZXF1YWwocmVzcG9uc2UuZW5kV3JpdGVzLCAwKTsKICBhc3NlcnQuZXF1YWwodXBzdHJlYW1SZXMuZGVzdHJveWVkLCB0cnVlKTsKICBhc3NlcnQuZG9lc05vdFRocm93KCgpID0+IHVwc3RyZWFtUmVzLmVtaXQoImVycm9yIiwgbmV3IEVycm9yKCJsYXRlIHJlc3BvbnNlIGZhaWx1cmUiKSkpOwp9KTsKCnRlc3QoInVwc3RyZWFtIHJlc3BvbnNlIGVycm9ycyBhZnRlciBjYW5jZWxsYXRpb24gYXJlIGhhbmRsZWQgd2l0aG91dCB3cml0aW5nIHRvIHRoZSBjbGllbnQiLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgYiA9IGJyaWRnZSgpOwogIGIuc3RkaW4uZW1pdCgiZGF0YSIsIHRva2VuICsgIlxuIik7CiAgY29uc3QgeyByZXNwb25zZSB9ID0gYXV0aG9yaXplZFJlcXVlc3QoYik7CiAgY29uc3QgdXBzdHJlYW1SZXMgPSB1cHN0cmVhbVJlc3BvbnNlKCk7CiAgYi5mb3J3YXJkc1swXS5yZWNlaXZlKHVwc3RyZWFtUmVzKTsKICByZXNwb25zZS5kZXN0cm95KCk7CiAgYXdhaXQgb25jZShyZXNwb25zZSwgImNsb3NlIik7CiAgYXNzZXJ0LmRvZXNOb3RUaHJvdygoKSA9PiB1cHN0cmVhbVJlcy5lbWl0KCJlcnJvciIsIG5ldyBFcnJvcigicmVzcG9uc2UgYWJvcnRlZCIpKSk7CiAgYXNzZXJ0LmVxdWFsKHJlc3BvbnNlLmhlYWRXcml0ZXMsIDEpOwogIGFzc2VydC5lcXVhbChyZXNwb25zZS5lbmRXcml0ZXMsIDApOwp9KTsKCnRlc3QoImEgbm9ybWFsbHkgZmluaXNoZWQgcmVzcG9uc2UgcmV0YWlucyB0aGUgdXBzdHJlYW0ga2VlcC1hbGl2ZSBjb25uZWN0aW9uIiwgYXN5bmMgKCkgPT4gewogIGNvbnN0IGIgPSBicmlkZ2UoKTsKICBiLnN0ZGluLmVtaXQoImRhdGEiLCB0b2tlbiArICJcbiIpOwogIGNvbnN0IHsgcmVzcG9uc2UgfSA9IGF1dGhvcml6ZWRSZXF1ZXN0KGIpOwogIGNvbnN0IGNsb3NlZCA9IG9uY2UocmVzcG9uc2UsICJjbG9zZSIpOwogIHJlc3BvbnNlLnJlc3VtZSgpOwogIHJlc3BvbnNlLmVuZCgiY29tcGxldGUiKTsKICBhd2FpdCBjbG9zZWQ7CiAgYXNzZXJ0LmVxdWFsKHJlc3BvbnNlLndyaXRhYmxlRmluaXNoZWQsIHRydWUpOwogIGFzc2VydC5lcXVhbChiLmZvcndhcmRzWzBdLnVwc3RyZWFtLmRlc3Ryb3llZCwgZmFsc2UpOwp9KTsKCnRlc3QoImFuIHVwc3RyZWFtIGVycm9yIGtlZXBzIHRoZSBpbml0aWFsIDUwMiByZXNwb25zZSBhbmQgY2xvc2VzIGFuIGFscmVhZHkgc3RhcnRlZCBzdHJlYW0iLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgcGVuZGluZyA9IGJyaWRnZSgpOwogIHBlbmRpbmcuc3RkaW4uZW1pdCgiZGF0YSIsIHRva2VuICsgIlxuIik7CiAgY29uc3QgaW5pdGlhbCA9IGF1dGhvcml6ZWRSZXF1ZXN0KHBlbmRpbmcpLnJlc3BvbnNlOwogIHBlbmRpbmcuZm9yd2FyZHNbMF0udXBzdHJlYW0uZW1pdCgiZXJyb3IiLCBuZXcgRXJyb3IoImZpeHR1cmUgY29ubmVjdGlvbiBmYWlsdXJlIikpOwogIGFzc2VydC5lcXVhbChpbml0aWFsLnN0YXR1cywgNTAyKTsKICBhc3NlcnQuZGVlcEVxdWFsKEpTT04ucGFyc2UoaW5pdGlhbC5ib2R5KSwgeyBlcnJvcjogImZpeHR1cmUgY29ubmVjdGlvbiBmYWlsdXJlIiB9KTsKCiAgY29uc3Qgc3RyZWFtaW5nID0gYnJpZGdlKCk7CiAgc3RyZWFtaW5nLnN0ZGluLmVtaXQoImRhdGEiLCB0b2tlbiArICJcbiIpOwogIGNvbnN0IHsgcmVzcG9uc2UgfSA9IGF1dGhvcml6ZWRSZXF1ZXN0KHN0cmVhbWluZyk7CiAgY29uc3QgdXBzdHJlYW1SZXMgPSB1cHN0cmVhbVJlc3BvbnNlKCk7CiAgc3RyZWFtaW5nLmZvcndhcmRzWzBdLnJlY2VpdmUodXBzdHJlYW1SZXMpOwogIGNvbnN0IGNsb3NlZCA9IG9uY2UocmVzcG9uc2UsICJjbG9zZSIpOwogIHVwc3RyZWFtUmVzLmVtaXQoImVycm9yIiwgbmV3IEVycm9yKCJmaXh0dXJlIHN0cmVhbSBmYWlsdXJlIikpOwogIGF3YWl0IGNsb3NlZDsKICBhc3NlcnQuZXF1YWwocmVzcG9uc2Uuc3RhdHVzLCAyMDApOwogIGFzc2VydC5lcXVhbChyZXNwb25zZS5kZXN0cm95ZWQsIHRydWUpOwogIGFzc2VydC5lcXVhbChyZXNwb25zZS5lbmRXcml0ZXMsIDApOwogIGFzc2VydC5lcXVhbChzdHJlYW1pbmcuZm9yd2FyZHNbMF0udXBzdHJlYW0uZGVzdHJveWVkLCB0cnVlKTsKfSk7Cg==
+import assert from "node:assert/strict";
+import crypto from "node:crypto";
+import { EventEmitter, once } from "node:events";
+import { readFileSync } from "node:fs";
+import { PassThrough } from "node:stream";
+import test from "node:test";
+import vm from "node:vm";
+
+const source = readFileSync(new URL("../crates/wb-switch-core/src/modules/node_bridge.rs", import.meta.url), "utf8");
+const script = source.match(/const BRIDGE_SCRIPT: &str = r#"([\s\S]*?)"#;/)?.[1];
+assert.ok(script, "embedded bridge script exists");
+const token = "a".repeat(32);
+const target = "https://www.workbuddy.cn/v2/chat/completions";
+
+function bridge(code = script) {
+  const stdin = new EventEmitter();
+  const output = [];
+  const forwards = [];
+  const listeners = [];
+  let handler;
+  const server = new EventEmitter();
+  server.listen = (port, host, ready) => { listeners.push({ port, host }); ready(); };
+  server.address = () => ({ port: 32123 });
+  const https = {
+    Agent: class {},
+    request(options, receive) {
+      const upstream = new PassThrough();
+      upstream.setTimeout = () => upstream;
+      forwards.push({ options, receive, upstream });
+      return upstream;
+    },
+  };
+  stdin.setEncoding = () => {};
+  stdin.resume = () => {};
+  vm.runInNewContext(code, {
+    Buffer,
+    require(name) {
+      if (name === "node:crypto") return crypto;
+      if (name === "node:http") return { createServer(fn) { handler = fn; return server; } };
+      if (name === "node:https") return https;
+      throw new Error(`unexpected module: ${name}`);
+    },
+    process: {
+      stdin,
+      stdout: { write: (value) => output.push(value) },
+      stderr: { write() {} },
+      exit(code) { throw new Error(`exit:${code}`); },
+    },
+  });
+  function request({ method = "POST", path = "/v2/chat/completions", headers = {} } = {}) {
+    assert.equal(listeners.length, 1, "bridge is listening");
+    const response = Object.assign(new PassThrough(), {
+      status: undefined,
+      headers: undefined,
+      body: undefined,
+      headersSent: false,
+      headWrites: 0,
+      endWrites: 0,
+      writeHead(status, values) {
+        this.headWrites += 1;
+        this.status = status;
+        this.headers = values;
+        this.headersSent = true;
+      },
+      end(body) {
+        this.endWrites += 1;
+        this.body = body;
+        return PassThrough.prototype.end.call(this, body);
+      },
+    });
+    const req = Object.assign(new PassThrough(), {
+      method, url: path, headers, aborted: false,
+      pipe(upstream) {
+        this.pipedTo = upstream;
+        return PassThrough.prototype.pipe.call(this, upstream);
+      },
+    });
+    handler(req, response);
+    return { req, response };
+  }
+  return { stdin, output, forwards, listeners, request };
+}
+
+test("bridge waits for a complete private stdin token before listening on loopback", () => {
+  const b = bridge();
+  assert.equal(b.listeners.length, 0);
+  b.stdin.emit("data", token.slice(0, 12));
+  assert.equal(b.listeners.length, 0);
+  b.stdin.emit("data", token.slice(12) + "\n");
+  assert.deepEqual(b.listeners, [{ port: 0, host: "127.0.0.1" }]);
+  assert.deepEqual(b.output.map(JSON.parse), [{ port: 32123 }]);
+  assert.ok(!b.output.join("").includes(token), "never disclose capability on stdout");
+  b.stdin.emit("data", token + "\n");
+  assert.equal(b.listeners.length, 1);
+});
+
+test("bridge refuses malformed initialization and exits when the parent disconnects", () => {
+  for (const value of ["\n", "invalid\n", "b".repeat(129)]) {
+    const b = bridge();
+    assert.throws(() => b.stdin.emit("data", value), /exit:1/);
+    assert.equal(b.listeners.length, 0);
+  }
+  const b = bridge();
+  b.stdin.emit("data", token + "\n");
+  assert.throws(() => b.stdin.emit("end"), /exit:0/);
+});
+
+test("bridge rejects absent, incorrect, duplicate and differently sized capability headers", () => {
+  const b = bridge();
+  b.stdin.emit("data", token + "\n");
+  for (const supplied of [undefined, "", "b".repeat(32), token.slice(1), token + "a", [token, token]]) {
+    const headers = { "x-wb-target": target };
+    if (supplied !== undefined) headers["x-wb-bridge-token"] = supplied;
+    assert.equal(b.request({ headers }).response.status, 403);
+  }
+  assert.equal(b.forwards.length, 0);
+});
+
+test("bridge has no unauthenticated health bypass and only accepts the exact chat route", () => {
+  const b = bridge();
+  b.stdin.emit("data", token + "\n");
+  assert.equal(b.request({ method: "GET", path: "/__health" }).response.status, 403);
+  const headers = { "x-wb-bridge-token": token, "x-wb-target": target };
+  for (const options of [
+    { method: "GET" }, { path: "/" }, { path: "/__health" },
+    { path: "/v2/chat/completions?x=1" }, { path: "/v2/chat/completions/" },
+  ]) {
+    assert.equal(b.request({ ...options, headers }).response.status, 404);
+  }
+  assert.equal(b.forwards.length, 0);
+});
+
+test("bridge refuses every target except the exact fixed HTTPS endpoint", () => {
+  const b = bridge();
+  b.stdin.emit("data", token + "\n");
+  for (const value of [
+    undefined, [target, target], "", "not-a-url",
+    "http://www.workbuddy.cn/v2/chat/completions",
+    "https://evil.example/v2/chat/completions",
+    "https://www.workbuddy.cn.evil.example/v2/chat/completions",
+    "https://127.0.0.1/v2/chat/completions",
+    "https://www.workbuddy.cn:444/v2/chat/completions",
+    "https://user@www.workbuddy.cn/v2/chat/completions",
+    "https://www.workbuddy.cn/v2/chat/completions?x=1",
+    "https://www.workbuddy.cn/v2/chat/completions#fragment",
+    "https://www.workbuddy.cn/v2/chat/completions/",
+    "https://www.workbuddy.cn/v2/other",
+  ]) {
+    const headers = { "x-wb-bridge-token": token };
+    if (value !== undefined) headers["x-wb-target"] = value;
+    const status = b.request({ headers }).response.status;
+    assert.ok(status === 400 || status === 403, `reject target: ${value}`);
+  }
+  assert.equal(b.forwards.length, 0);
+});
+
+test("bridge streams allowed requests and responses without leaking internal headers", () => {
+  const b = bridge();
+  b.stdin.emit("data", token + "\n");
+  const { req, response } = b.request({ headers: {
+    "x-wb-bridge-token": token, "x-wb-target": target,
+    authorization: "Bearer test-only", "content-type": "application/json",
+    host: "127.0.0.1:32123", connection: "keep-alive", "transfer-encoding": "chunked",
+  } });
+  assert.equal(b.forwards.length, 1);
+  const { options, receive, upstream } = b.forwards[0];
+  assert.equal(options.hostname, "www.workbuddy.cn");
+  assert.equal(options.port, 443);
+  assert.equal(options.method, "POST");
+  assert.equal(options.path, "/v2/chat/completions");
+  assert.equal(options.headers.authorization, "Bearer test-only");
+  for (const name of ["x-wb-bridge-token", "x-wb-target", "host", "connection", "transfer-encoding"]) {
+    assert.ok(!(name in options.headers), `strip ${name}`);
+  }
+  assert.equal(req.pipedTo, upstream);
+  let streamedTo;
+  receive(Object.assign(new PassThrough(), { statusCode: 401, headers: {
+    "content-type": "text/event-stream", connection: "keep-alive",
+    "transfer-encoding": "chunked", "www-authenticate": "Bearer",
+  }, pipe(res) { streamedTo = res; } }));
+  assert.equal(response.status, 401, "preserve upstream auth response");
+  assert.equal(response.headers["www-authenticate"], "Bearer");
+  assert.ok(!("connection" in response.headers));
+  assert.ok(!("transfer-encoding" in response.headers));
+  assert.equal(streamedTo, response);
+});
+
+function authorizedRequest(b) {
+  return b.request({ headers: { "x-wb-bridge-token": token, "x-wb-target": target } });
+}
+
+function upstreamResponse() {
+  return Object.assign(new PassThrough(), {
+    statusCode: 200, headers: { "content-type": "text/event-stream" },
+  });
+}
+
+test("closing a downstream response destroys its outstanding HTTPS request and response", async () => {
+  const b = bridge();
+  b.stdin.emit("data", token + "\n");
+  const { response } = authorizedRequest(b);
+  const forward = b.forwards[0];
+  const upstreamRes = upstreamResponse();
+  forward.receive(upstreamRes);
+  response.destroy();
+  await once(response, "close");
+  assert.equal(forward.upstream.destroyed, true);
+  assert.equal(upstreamRes.destroyed, true);
+});
+
+test("aborting an upload destroys its outstanding HTTPS request", () => {
+  const b = bridge();
+  b.stdin.emit("data", token + "\n");
+  const { req } = authorizedRequest(b);
+  req.write("partial request body");
+  req.aborted = true;
+  req.emit("aborted");
+  assert.equal(b.forwards[0].upstream.destroyed, true);
+  assert.doesNotThrow(() => req.emit("error", new Error("upload aborted")));
+});
+
+test("late upstream errors and responses cannot write to a disconnected client", async () => {
+  const b = bridge();
+  b.stdin.emit("data", token + "\n");
+  const { response } = authorizedRequest(b);
+  response.destroy();
+  await once(response, "close");
+  const forward = b.forwards[0];
+  forward.upstream.emit("error", new Error("late upstream failure"));
+  const upstreamRes = upstreamResponse();
+  forward.receive(upstreamRes);
+  assert.equal(response.headWrites, 0);
+  assert.equal(response.endWrites, 0);
+  assert.equal(upstreamRes.destroyed, true);
+  assert.doesNotThrow(() => upstreamRes.emit("error", new Error("late response failure")));
+});
+
+test("upstream response errors after cancellation are handled without writing to the client", async () => {
+  const b = bridge();
+  b.stdin.emit("data", token + "\n");
+  const { response } = authorizedRequest(b);
+  const upstreamRes = upstreamResponse();
+  b.forwards[0].receive(upstreamRes);
+  response.destroy();
+  await once(response, "close");
+  assert.doesNotThrow(() => upstreamRes.emit("error", new Error("response aborted")));
+  assert.equal(response.headWrites, 1);
+  assert.equal(response.endWrites, 0);
+});
+
+test("a normally finished response retains the upstream keep-alive connection", async () => {
+  const b = bridge();
+  b.stdin.emit("data", token + "\n");
+  const { response } = authorizedRequest(b);
+  const closed = once(response, "close");
+  response.resume();
+  response.end("complete");
+  await closed;
+  assert.equal(response.writableFinished, true);
+  assert.equal(b.forwards[0].upstream.destroyed, false);
+});
+
+test("an upstream error keeps the initial 502 response and closes an already started stream", async () => {
+  const pending = bridge();
+  pending.stdin.emit("data", token + "\n");
+  const initial = authorizedRequest(pending).response;
+  pending.forwards[0].upstream.emit("error", new Error("fixture connection failure"));
+  assert.equal(initial.status, 502);
+  assert.deepEqual(JSON.parse(initial.body), { error: "fixture connection failure" });
+
+  const streaming = bridge();
+  streaming.stdin.emit("data", token + "\n");
+  const { response } = authorizedRequest(streaming);
+  const upstreamRes = upstreamResponse();
+  streaming.forwards[0].receive(upstreamRes);
+  const closed = once(response, "close");
+  upstreamRes.emit("error", new Error("fixture stream failure"));
+  await closed;
+  assert.equal(response.status, 200);
+  assert.equal(response.destroyed, true);
+  assert.equal(response.endWrites, 0);
+  assert.equal(streaming.forwards[0].upstream.destroyed, true);
+});

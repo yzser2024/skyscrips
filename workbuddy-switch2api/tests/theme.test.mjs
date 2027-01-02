@@ -1,1 +1,78 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmFzeW5jIGZ1bmN0aW9uIHNldHVwKHQsIGluaXRpYWwgPSB7fSkgewogIGNvbnN0IHN0b3JhZ2UgPSBuZXcgTWFwKE9iamVjdC5lbnRyaWVzKGluaXRpYWwpKTsKICBjb25zdCBtZWRpYSA9IE9iamVjdC5hc3NpZ24obmV3IEV2ZW50VGFyZ2V0KCksIHsgbWF0Y2hlczogZmFsc2UgfSk7CiAgY29uc3Qgd2luZG93ID0gT2JqZWN0LmFzc2lnbihuZXcgRXZlbnRUYXJnZXQoKSwgeyBtYXRjaE1lZGlhOiAoKSA9PiBtZWRpYSB9KTsKICBjb25zdCBjbGFzc2VzID0gbmV3IFNldCgpOwogIGNvbnN0IGxvY2FsU3RvcmFnZSA9IHsKICAgIGdldEl0ZW06IChrZXkpID0+IHN0b3JhZ2UuZ2V0KGtleSkgPz8gbnVsbCwKICAgIHNldEl0ZW06IChrZXksIHZhbHVlKSA9PiBzdG9yYWdlLnNldChrZXksIHZhbHVlKSwKICAgIHJlbW92ZUl0ZW06IChrZXkpID0+IHN0b3JhZ2UuZGVsZXRlKGtleSksCiAgfTsKICBjb25zdCBjbGFzc0xpc3QgPSB7IHRvZ2dsZTogKG5hbWUsIG9uKSA9PiBvbiA/IGNsYXNzZXMuYWRkKG5hbWUpIDogY2xhc3Nlcy5kZWxldGUobmFtZSkgfTsKICBjb25zdCBnbG9iYWxzID0geyB3aW5kb3csIGxvY2FsU3RvcmFnZSwgZG9jdW1lbnQ6IHsgZG9jdW1lbnRFbGVtZW50OiB7IGNsYXNzTGlzdCB9IH0gfTsKICBjb25zdCBvcmlnaW5hbHMgPSBuZXcgTWFwKCk7CiAgbGV0IHN0b3A7CiAgdC5hZnRlcigoKSA9PiB7CiAgICB0cnkgewogICAgICBzdG9wPy4oKTsKICAgIH0gZmluYWxseSB7CiAgICAgIGZvciAoY29uc3QgW2tleSwgb3JpZ2luYWxdIG9mIG9yaWdpbmFscykgewogICAgICAgIGlmIChvcmlnaW5hbCkgT2JqZWN0LmRlZmluZVByb3BlcnR5KGdsb2JhbFRoaXMsIGtleSwgb3JpZ2luYWwpOwogICAgICAgIGVsc2UgZGVsZXRlIGdsb2JhbFRoaXNba2V5XTsKICAgICAgfQogICAgfQogIH0pOwogIGZvciAoY29uc3QgW2tleSwgdmFsdWVdIG9mIE9iamVjdC5lbnRyaWVzKGdsb2JhbHMpKSB7CiAgICBvcmlnaW5hbHMuc2V0KGtleSwgT2JqZWN0LmdldE93blByb3BlcnR5RGVzY3JpcHRvcihnbG9iYWxUaGlzLCBrZXkpKTsKICAgIE9iamVjdC5kZWZpbmVQcm9wZXJ0eShnbG9iYWxUaGlzLCBrZXksIHsgdmFsdWUsIGNvbmZpZ3VyYWJsZTogdHJ1ZSB9KTsKICB9CiAgY29uc3QgeyBtb2R1bGU6IHRoZW1lIH0gPSBhd2FpdCBydW5uZXJJbXBvcnQoIi4vc3JjL2xpYi90aGVtZS50cyIsIHsgY29uZmlnRmlsZTogZmFsc2UgfSk7CiAgdGhlbWUuYXBwbHlUaGVtZSh0aGVtZS5nZXRUaGVtZVByZWZlcmVuY2UoKSk7CiAgc3RvcCA9IHRoZW1lLndhdGNoU3lzdGVtVGhlbWUoKTsKICByZXR1cm4gewogICAgdGhlbWUsIG1lZGlhLCBzdG9yYWdlLCBsb2NhbFN0b3JhZ2UsIHN0b3AsCiAgICBkYXJrOiAoKSA9PiBjbGFzc2VzLmhhcygiZGFyayIpLAogICAgbm90aWZ5OiAoa2V5KSA9PiB3aW5kb3cuZGlzcGF0Y2hFdmVudChPYmplY3QuYXNzaWduKG5ldyBFdmVudCgic3RvcmFnZSIpLCB7IGtleSwgc3RvcmFnZUFyZWE6IGxvY2FsU3RvcmFnZSB9KSksCiAgfTsKfQoKdGVzdCgiYW4gb3BlbiB0YWIgZm9sbG93cyBhbm90aGVyIHRhYidzIHRoZW1lIGFuZCBhIHN0b3JhZ2UgY2xlYXIiLCBhc3luYyAodCkgPT4gewogIGNvbnN0IHsgc3RvcmFnZSwgbm90aWZ5LCBkYXJrLCB0aGVtZSwgc3RvcCB9ID0gYXdhaXQgc2V0dXAodCk7CiAgc3RvcmFnZS5zZXQoIndiLXN3aXRjaC50aGVtZSIsICJkYXJrIik7CiAgbm90aWZ5KCJ3Yi1zd2l0Y2gudGhlbWUiKTsKICBhc3NlcnQuZXF1YWwoZGFyaygpLCB0cnVlKTsKICBhc3NlcnQuZXF1YWwodGhlbWUuZ2V0VGhlbWVQcmVmZXJlbmNlKCksICJkYXJrIik7CiAgc3RvcmFnZS5jbGVhcigpOwogIG5vdGlmeShudWxsKTsKICBhc3NlcnQuZXF1YWwoZGFyaygpLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKHRoZW1lLmdldFRoZW1lUHJlZmVyZW5jZSgpLCAic3lzdGVtIik7CiAgc3RvcCgpOwogIHN0b3JhZ2Uuc2V0KCJ3Yi1zd2l0Y2gudGhlbWUiLCAiZGFyayIpOwogIG5vdGlmeSgid2Itc3dpdGNoLnRoZW1lIik7CiAgYXNzZXJ0LmVxdWFsKGRhcmsoKSwgZmFsc2UpOwp9KTsKCnRlc3QoImEgbWFudWFsIGNob2ljZSBzdXJ2aXZlcyBzeXN0ZW0gY2hhbmdlcyB3aGVuIHN0b3JhZ2UgaXMgdW5hdmFpbGFibGUiLCBhc3luYyAodCkgPT4gewogIGNvbnN0IHsgdGhlbWUsIGxvY2FsU3RvcmFnZSwgbWVkaWEsIGRhcmsgfSA9IGF3YWl0IHNldHVwKHQpOwogIGxvY2FsU3RvcmFnZS5zZXRJdGVtID0gKCkgPT4geyB0aHJvdyBuZXcgRXJyb3IoIlN0b3JhZ2UgZGlzYWJsZWQiKTsgfTsKICB0aGVtZS5zZXRUaGVtZVByZWZlcmVuY2UoImxpZ2h0Iik7CiAgbWVkaWEubWF0Y2hlcyA9IHRydWU7CiAgbWVkaWEuZGlzcGF0Y2hFdmVudChuZXcgRXZlbnQoImNoYW5nZSIpKTsKICBhc3NlcnQuZXF1YWwoZGFyaygpLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKHRoZW1lLmdldFRoZW1lUHJlZmVyZW5jZSgpLCAibGlnaHQiKTsKICB0aGVtZS5zZXRUaGVtZVByZWZlcmVuY2UoInN5c3RlbSIpOwogIGFzc2VydC5lcXVhbChkYXJrKCksIHRydWUpOwp9KTsKCnRlc3QoImxlZ2FjeSBkYXJrIHByZWZlcmVuY2UgaXMgcmVhZCBhbmQgcmVwbGFjZWQgb24gYSBuZXcgc2VsZWN0aW9uIiwgYXN5bmMgKHQpID0+IHsKICBjb25zdCB7IHN0b3JhZ2UsIHRoZW1lLCBkYXJrIH0gPSBhd2FpdCBzZXR1cCh0LCB7ICJ3Yi1zd2l0Y2guZGFyayI6ICIxIiB9KTsKICBhc3NlcnQuZXF1YWwoZGFyaygpLCB0cnVlKTsKICB0aGVtZS5zZXRUaGVtZVByZWZlcmVuY2UoImxpZ2h0Iik7CiAgYXNzZXJ0LmVxdWFsKGRhcmsoKSwgZmFsc2UpOwogIGFzc2VydC5lcXVhbChzdG9yYWdlLmhhcygid2Itc3dpdGNoLmRhcmsiKSwgZmFsc2UpOwogIGFzc2VydC5lcXVhbChzdG9yYWdlLmdldCgid2Itc3dpdGNoLnRoZW1lIiksICJsaWdodCIpOwp9KTsK
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+async function setup(t, initial = {}) {
+  const storage = new Map(Object.entries(initial));
+  const media = Object.assign(new EventTarget(), { matches: false });
+  const window = Object.assign(new EventTarget(), { matchMedia: () => media });
+  const classes = new Set();
+  const localStorage = {
+    getItem: (key) => storage.get(key) ?? null,
+    setItem: (key, value) => storage.set(key, value),
+    removeItem: (key) => storage.delete(key),
+  };
+  const classList = { toggle: (name, on) => on ? classes.add(name) : classes.delete(name) };
+  const globals = { window, localStorage, document: { documentElement: { classList } } };
+  const originals = new Map();
+  let stop;
+  t.after(() => {
+    try {
+      stop?.();
+    } finally {
+      for (const [key, original] of originals) {
+        if (original) Object.defineProperty(globalThis, key, original);
+        else delete globalThis[key];
+      }
+    }
+  });
+  for (const [key, value] of Object.entries(globals)) {
+    originals.set(key, Object.getOwnPropertyDescriptor(globalThis, key));
+    Object.defineProperty(globalThis, key, { value, configurable: true });
+  }
+  const { module: theme } = await runnerImport("./src/lib/theme.ts", { configFile: false });
+  theme.applyTheme(theme.getThemePreference());
+  stop = theme.watchSystemTheme();
+  return {
+    theme, media, storage, localStorage, stop,
+    dark: () => classes.has("dark"),
+    notify: (key) => window.dispatchEvent(Object.assign(new Event("storage"), { key, storageArea: localStorage })),
+  };
+}
+
+test("an open tab follows another tab's theme and a storage clear", async (t) => {
+  const { storage, notify, dark, theme, stop } = await setup(t);
+  storage.set("wb-switch.theme", "dark");
+  notify("wb-switch.theme");
+  assert.equal(dark(), true);
+  assert.equal(theme.getThemePreference(), "dark");
+  storage.clear();
+  notify(null);
+  assert.equal(dark(), false);
+  assert.equal(theme.getThemePreference(), "system");
+  stop();
+  storage.set("wb-switch.theme", "dark");
+  notify("wb-switch.theme");
+  assert.equal(dark(), false);
+});
+
+test("a manual choice survives system changes when storage is unavailable", async (t) => {
+  const { theme, localStorage, media, dark } = await setup(t);
+  localStorage.setItem = () => { throw new Error("Storage disabled"); };
+  theme.setThemePreference("light");
+  media.matches = true;
+  media.dispatchEvent(new Event("change"));
+  assert.equal(dark(), false);
+  assert.equal(theme.getThemePreference(), "light");
+  theme.setThemePreference("system");
+  assert.equal(dark(), true);
+});
+
+test("legacy dark preference is read and replaced on a new selection", async (t) => {
+  const { storage, theme, dark } = await setup(t, { "wb-switch.dark": "1" });
+  assert.equal(dark(), true);
+  theme.setThemePreference("light");
+  assert.equal(dark(), false);
+  assert.equal(storage.has("wb-switch.dark"), false);
+  assert.equal(storage.get("wb-switch.theme"), "light");
+});

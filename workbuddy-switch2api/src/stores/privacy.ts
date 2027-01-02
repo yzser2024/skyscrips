@@ -1,1 +1,56 @@
-aW1wb3J0IHsgdXNlU3luY0V4dGVybmFsU3RvcmUgfSBmcm9tICJyZWFjdCI7Cgpjb25zdCBrZXkgPSAid2Itc3dpdGNoOnByaXZhY3k6djEiOwp0eXBlIFByaXZhY3kgPSAib2ZmIiB8ICJhbm9ueW1vdXMiIHwgImhpZGRlbiI7CgpmdW5jdGlvbiByZWFkKCk6IFByaXZhY3kgewogIHRyeSB7CiAgICBjb25zdCB2YWx1ZSA9IGxvY2FsU3RvcmFnZS5nZXRJdGVtKGtleSk7CiAgICBpZiAodmFsdWUgPT09ICJhbm9ueW1vdXMiIHx8IHZhbHVlID09PSAiaGlkZGVuIikgcmV0dXJuIHZhbHVlOwogIH0gY2F0Y2ggeyAvKiBBIHJlc3RyaWN0ZWQgV2ViVmlldyBzdGlsbCBzdXBwb3J0cyBwcml2YWN5IGZvciB0aGlzIHdpbmRvdy4gKi8gfQogIHJldHVybiAib2ZmIjsKfQoKbGV0IG1vZGUgPSByZWFkKCk7CmNvbnN0IGxpc3RlbmVycyA9IG5ldyBTZXQ8KCkgPT4gdm9pZD4oKTsKCmZ1bmN0aW9uIHVwZGF0ZShuZXh0OiBQcml2YWN5KSB7CiAgaWYgKG1vZGUgPT09IG5leHQpIHJldHVybjsKICBtb2RlID0gbmV4dDsKICBmb3IgKGNvbnN0IGxpc3RlbmVyIG9mIGxpc3RlbmVycykgbGlzdGVuZXIoKTsKfQoKZnVuY3Rpb24gc3luYyhldmVudDogU3RvcmFnZUV2ZW50KSB7CiAgaWYgKGV2ZW50LmtleSA9PT0ga2V5IHx8IGV2ZW50LmtleSA9PT0gbnVsbCkgdXBkYXRlKHJlYWQoKSk7Cn0KCmZ1bmN0aW9uIHN1YnNjcmliZShsaXN0ZW5lcjogKCkgPT4gdm9pZCkgewogIGlmICghbGlzdGVuZXJzLnNpemUpIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCJzdG9yYWdlIiwgc3luYyk7CiAgbGlzdGVuZXJzLmFkZChsaXN0ZW5lcik7CiAgcmV0dXJuICgpID0+IHsKICAgIGxpc3RlbmVycy5kZWxldGUobGlzdGVuZXIpOwogICAgaWYgKCFsaXN0ZW5lcnMuc2l6ZSkgd2luZG93LnJlbW92ZUV2ZW50TGlzdGVuZXIoInN0b3JhZ2UiLCBzeW5jKTsKICB9Owp9CgpleHBvcnQgZnVuY3Rpb24gc2V0UHJpdmFjeU1vZGUoZW5hYmxlZDogYm9vbGVhbiwgaGlkZUJhbGFuY2UgPSB0cnVlKTogYm9vbGVhbiB7CiAgdXBkYXRlKGVuYWJsZWQgPyBoaWRlQmFsYW5jZSA/ICJoaWRkZW4iIDogImFub255bW91cyIgOiAib2ZmIik7CiAgdHJ5IHsKICAgIGxvY2FsU3RvcmFnZS5zZXRJdGVtKGtleSwgbW9kZSk7CiAgICByZXR1cm4gdHJ1ZTsKICB9IGNhdGNoIHsKICAgIHJldHVybiBmYWxzZTsKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiBpc1ByaXZhY3lNb2RlKCkgeyByZXR1cm4gbW9kZSAhPT0gIm9mZiI7IH0KZXhwb3J0IGZ1bmN0aW9uIHVzZVByaXZhY3lNb2RlKCkgeyByZXR1cm4gdXNlU3luY0V4dGVybmFsU3RvcmUoc3Vic2NyaWJlLCBpc1ByaXZhY3lNb2RlLCBpc1ByaXZhY3lNb2RlKTsgfQpleHBvcnQgZnVuY3Rpb24gdXNlSGlkZGVuQmFsYW5jZSgpIHsKICBjb25zdCBzbmFwc2hvdCA9ICgpID0+IG1vZGUgPT09ICJoaWRkZW4iOwogIHJldHVybiB1c2VTeW5jRXh0ZXJuYWxTdG9yZShzdWJzY3JpYmUsIHNuYXBzaG90LCBzbmFwc2hvdCk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBwcml2YWN5U2hvcnRjdXQoZXZlbnQ6IEtleWJvYXJkRXZlbnQpIHsKICByZXR1cm4gKGV2ZW50LmN0cmxLZXkgfHwgZXZlbnQubWV0YUtleSkgJiYgZXZlbnQuc2hpZnRLZXkgJiYgIWV2ZW50LmFsdEtleSAmJgogICAgIWV2ZW50LmlzQ29tcG9zaW5nICYmICFldmVudC5yZXBlYXQgJiYgKGV2ZW50LmNvZGUgPT09ICJLZXlIIiB8fCBldmVudC5rZXk/LnRvTG93ZXJDYXNlKCkgPT09ICJoIik7Cn0K
+import { useSyncExternalStore } from "react";
+
+const key = "wb-switch:privacy:v1";
+type Privacy = "off" | "anonymous" | "hidden";
+
+function read(): Privacy {
+  try {
+    const value = localStorage.getItem(key);
+    if (value === "anonymous" || value === "hidden") return value;
+  } catch { /* A restricted WebView still supports privacy for this window. */ }
+  return "off";
+}
+
+let mode = read();
+const listeners = new Set<() => void>();
+
+function update(next: Privacy) {
+  if (mode === next) return;
+  mode = next;
+  for (const listener of listeners) listener();
+}
+
+function sync(event: StorageEvent) {
+  if (event.key === key || event.key === null) update(read());
+}
+
+function subscribe(listener: () => void) {
+  if (!listeners.size) window.addEventListener("storage", sync);
+  listeners.add(listener);
+  return () => {
+    listeners.delete(listener);
+    if (!listeners.size) window.removeEventListener("storage", sync);
+  };
+}
+
+export function setPrivacyMode(enabled: boolean, hideBalance = true): boolean {
+  update(enabled ? hideBalance ? "hidden" : "anonymous" : "off");
+  try {
+    localStorage.setItem(key, mode);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function isPrivacyMode() { return mode !== "off"; }
+export function usePrivacyMode() { return useSyncExternalStore(subscribe, isPrivacyMode, isPrivacyMode); }
+export function useHiddenBalance() {
+  const snapshot = () => mode === "hidden";
+  return useSyncExternalStore(subscribe, snapshot, snapshot);
+}
+
+export function privacyShortcut(event: KeyboardEvent) {
+  return (event.ctrlKey || event.metaKey) && event.shiftKey && !event.altKey &&
+    !event.isComposing && !event.repeat && (event.code === "KeyH" || event.key?.toLowerCase() === "h");
+}

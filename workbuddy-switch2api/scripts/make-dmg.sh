@@ -1,1 +1,74 @@
-IyEvYmluL2Jhc2gKIyDnuq/lkb3ku6TooYzmiZMgZG1n77yI5LiN5L6d6LWWIEZpbmRlci9BcHBsZVNjcmlwdO+8jENJIOaXoOWktOeOr+Wig+WPr+eUqO+8iQojIOeUqOazle+8mnNoIHNjcmlwdHMvbWFrZS1kbWcuc2ggPOeJiOacrD4gPGFyY2g+IFsuYXBwIOi3r+W+hF0KIyAgIGFyY2g6IGFhcmNoNjQgfCB4NjQKIyAgIC5hcHAg6Lev5b6E6buY6K6kIHRhcmdldC9yZWxlYXNlL2J1bmRsZS9tYWNvcy9Xb3JrQnVkZHktU3dpdGNoMmFwaS5hcHAKIyAgIERNRyDlhoXlkKvjgIzlupTnlKjnqIvluo/jgI3mlofku7blpLnpk77mjqXvvIzmi5blhaXljbPlronoo4XliLAgL0FwcGxpY2F0aW9ucwojCiMg4pqg77iPIOi/memHjOeahCAuYXBwIOWQjeWSjOi+k+WHuiBkbWcg5ZCNKirlv4XpobvkuI4gdGF1cmkuY29uZi5qc29uIOeahCBwcm9kdWN0TmFtZSDkuIDoh7QqKu+8jAojICAgIOaUueS6hiBwcm9kdWN0TmFtZSDlsLHopoHlkIzmraXmlLnmnKzmlofku7bkuI4gLmdpdGh1Yi93b3JrZmxvd3MvYnVpbGQueW1s77yMCiMgICAg5ZCm5YiZIENJIOS8muWcqCBgdGVzdCAtZmAgLyBgbHNgIOS4gOWkhOaKpeaWh+S7tuS4jeWtmOWcqOOAggojCiMgZG1nYnVpbGQgd3JpdGVzIHRoZSBGaW5kZXIgbGF5b3V0IGFuZCBpbnZva2VzIGhkaXV0aWwgdW5kZXIgdGhlIGhvb2QuICBEbwojIG5vdCBmYWxsIGJhY2sgdG8gYSBwbGFpbiBoZGl1dGlsIGltYWdlOiB0aGF0IHdvdWxkIHNpbGVudGx5IGxvc2UgdGhlIGxhcmdlCiMgaWNvbiBwb3NpdGlvbnMgYW5kIGRyYWcgYXJyb3cgdGhpcyBzY3JpcHQgaXMgcmVzcG9uc2libGUgZm9yLgojCiMgS2VlcCB0aGlzIHdyYXBwZXIgUE9TSVgtc2hlbGwgY29tcGF0aWJsZTogQ0kgaW52b2tlcyBpdCB3aXRoIGBzaGAsIGFuZCBtYWNPUwojIHVzZXJzIGNvbW1vbmx5IGRvIHRoZSBzYW1lIHdoZW4gcnVubmluZyB0aGUgcmVsZWFzZSBzY3JpcHQgbG9jYWxseS4Kc2V0IC1ldQoKUFJPRFVDVD0iV29ya0J1ZGR5LVN3aXRjaDJhcGkiCgp1c2FnZSgpIHsKICBlY2hvICLnlKjms5U6IHNoIHNjcmlwdHMvbWFrZS1kbWcuc2ggPOeJiOacrD4gPGFyY2g+IFsuYXBwIOi3r+W+hF0iID4mMgp9CgppZiBbICIkIyIgLWx0IDIgXSB8fCBbICIkIyIgLWd0IDMgXTsgdGhlbgogIHVzYWdlCiAgZXhpdCAxCmZpCgpWPSQxCkFSQ0g9JDIKQVBQPSR7MzotdGFyZ2V0L3JlbGVhc2UvYnVuZGxlL21hY29zLyR7UFJPRFVDVH0uYXBwfQoKaWYgWyAteiAiJFYiIF0gfHwgWyAteiAiJEFSQ0giIF07IHRoZW4KICB1c2FnZQogIGV4aXQgMQpmaQoKaWYgISBjb21tYW5kIC12IGRtZ2J1aWxkID4vZGV2L251bGwgMj4mMTsgdGhlbgogIGVjaG8gIuacquaJvuWIsCBkbWdidWlsZO+8m+ivt+WFiOWuieijheWbuuWumueJiOacrOeahCBkbWdidWlsZO+8iENJIOS8muiHquWKqOWHhuWkh++8iSIgPiYyCiAgZXhpdCAxCmZpCgppZiBbICEgLWQgIiRBUFAiIF07IHRoZW4KICBlY2hvICLmnKrmib7liLAgLmFwcDogJEFQUCIgPiYyCiAgZXhpdCAxCmZpCgpBUFA9JChjZCAiJEFQUCIgJiYgcHdkIC1QKQpTQ1JJUFRfRElSPSQoZGlybmFtZSAiJDAiKQpTRVRUSU5HU19ESVI9JChjZCAiJFNDUklQVF9ESVIiICYmIHB3ZCAtUCkKU0VUVElOR1M9IiRTRVRUSU5HU19ESVIvZG1nYnVpbGQtc2V0dGluZ3MucHkiCmlmIFsgISAtZiAiJFNFVFRJTkdTIiBdOyB0aGVuCiAgZWNobyAi5pyq5om+5YiwIGRtZ2J1aWxkIOiuvue9ruaWh+S7tjogJFNFVFRJTkdTIiA+JjIKICBleGl0IDEKZmkKCk9VVD0iJHtQUk9EVUNUfV8ke1Z9XyR7QVJDSH0uZG1nIgpUTVBfRElSPSQobWt0ZW1wIC1kICIke1RNUERJUjotL3RtcH0vd2Itc3dpdGNoLWRtZy5YWFhYWFgiKQpUTVBfT1VUPSIkVE1QX0RJUi8kT1VUIgp0cmFwICdybSAtcmYgIiRUTVBfRElSIicgRVhJVAoKZWNobyAi5omTIGRtZzogJEFQUCDihpIgJE9VVCIKZG1nYnVpbGQgXAogIC1zICIkU0VUVElOR1MiIFwKICAtRCAiYXBwPSRBUFAiIFwKICAiJFBST0RVQ1QiIFwKICAiJFRNUF9PVVQiCgojIFB1Ymxpc2ggYXRvbWljYWxseSBhZnRlciBkbWdidWlsZCBoYXMgY29tcGxldGVkLiAgQSBmYWlsZWQgYnVpbGQgdGhlcmVmb3JlCiMgY2Fubm90IGxlYXZlIGEgcGFydGlhbCBETUcgYXQgdGhlIHJlbGVhc2UgcGF0aC4KbXYgLWYgIiRUTVBfT1VUIiAiJE9VVCIKZWNobyAi4pyTIOWujOaIkDogJE9VVCAoJChzdGF0IC1mJXogIiRPVVQiKSDlrZfoioIpIgo=
+#!/bin/bash
+# 纯命令行打 dmg（不依赖 Finder/AppleScript，CI 无头环境可用）
+# 用法：sh scripts/make-dmg.sh <版本> <arch> [.app 路径]
+#   arch: aarch64 | x64
+#   .app 路径默认 target/release/bundle/macos/WorkBuddy-Switch2api.app
+#   DMG 内含「应用程序」文件夹链接，拖入即安装到 /Applications
+#
+# ⚠️ 这里的 .app 名和输出 dmg 名**必须与 tauri.conf.json 的 productName 一致**，
+#    改了 productName 就要同步改本文件与 .github/workflows/build.yml，
+#    否则 CI 会在 `test -f` / `ls` 一处报文件不存在。
+#
+# dmgbuild writes the Finder layout and invokes hdiutil under the hood.  Do
+# not fall back to a plain hdiutil image: that would silently lose the large
+# icon positions and drag arrow this script is responsible for.
+#
+# Keep this wrapper POSIX-shell compatible: CI invokes it with `sh`, and macOS
+# users commonly do the same when running the release script locally.
+set -eu
+
+PRODUCT="WorkBuddy-Switch2api"
+
+usage() {
+  echo "用法: sh scripts/make-dmg.sh <版本> <arch> [.app 路径]" >&2
+}
+
+if [ "$#" -lt 2 ] || [ "$#" -gt 3 ]; then
+  usage
+  exit 1
+fi
+
+V=$1
+ARCH=$2
+APP=${3:-target/release/bundle/macos/${PRODUCT}.app}
+
+if [ -z "$V" ] || [ -z "$ARCH" ]; then
+  usage
+  exit 1
+fi
+
+if ! command -v dmgbuild >/dev/null 2>&1; then
+  echo "未找到 dmgbuild；请先安装固定版本的 dmgbuild（CI 会自动准备）" >&2
+  exit 1
+fi
+
+if [ ! -d "$APP" ]; then
+  echo "未找到 .app: $APP" >&2
+  exit 1
+fi
+
+APP=$(cd "$APP" && pwd -P)
+SCRIPT_DIR=$(dirname "$0")
+SETTINGS_DIR=$(cd "$SCRIPT_DIR" && pwd -P)
+SETTINGS="$SETTINGS_DIR/dmgbuild-settings.py"
+if [ ! -f "$SETTINGS" ]; then
+  echo "未找到 dmgbuild 设置文件: $SETTINGS" >&2
+  exit 1
+fi
+
+OUT="${PRODUCT}_${V}_${ARCH}.dmg"
+TMP_DIR=$(mktemp -d "${TMPDIR:-/tmp}/wb-switch-dmg.XXXXXX")
+TMP_OUT="$TMP_DIR/$OUT"
+trap 'rm -rf "$TMP_DIR"' EXIT
+
+echo "打 dmg: $APP → $OUT"
+dmgbuild \
+  -s "$SETTINGS" \
+  -D "app=$APP" \
+  "$PRODUCT" \
+  "$TMP_OUT"
+
+# Publish atomically after dmgbuild has completed.  A failed build therefore
+# cannot leave a partial DMG at the release path.
+mv -f "$TMP_OUT" "$OUT"
+echo "✓ 完成: $OUT ($(stat -f%z "$OUT") 字节)"

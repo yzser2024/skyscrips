@@ -1,1 +1,29 @@
-aW1wb3J0IHsgY3JlYXRlUGF0aCwgcGFyc2VQYXRoIH0gZnJvbSAicmVhY3Qtcm91dGVyLWRvbSI7CgpleHBvcnQgY29uc3QgREVNT19VTkFWQUlMQUJMRV9NRVNTQUdFID0gIua8lOekuuaooeW8j+S4i+S4jeWPr+aTjeS9nCI7CgovKiogUHVibGljIGRlbW8gYW5kIFJFQURNRSBzY3JlZW5zaG90IGJ1aWxkcyBzaGFyZSB0aGUgc2FtZSByZWFkLW9ubHkgZnJvbnRlbmQgcnVudGltZS4gKi8KZXhwb3J0IGNvbnN0IGRlbW9Nb2RlRW5hYmxlZCA9CiAgaW1wb3J0Lm1ldGEuZW52LlZJVEVfREVNT19NT0RFID09PSAiMSIgfHwgaW1wb3J0Lm1ldGEuZW52LlZJVEVfU0NSRUVOU0hPVF9ERU1PID09PSAiMSI7CgovKiogR2l0SHViIFBhZ2VzIG5lZWRzIHByb2plY3QtcmVsYXRpdmUgYXNzZXRzIGFuZCBoYXNoIHJvdXRlczsgb3RoZXIgZGVtby9kZXYgYnVpbGRzIGRvIG5vdC4gKi8KZXhwb3J0IGNvbnN0IHBhZ2VzRGVtb0hvc3RpbmdFbmFibGVkID0gaW1wb3J0Lm1ldGEuZW52LlZJVEVfUEFHRVNfREVNTyA9PT0gIjEiOwoKLyoqIOWcqCBIYXNoUm91dGVyIOWQr+WKqOWJjei/geenu+aXp+eJiOi0puWPt+mTvuaOpe+8jOmBv+WFjeS+p+agj+WvvOiIquWPjeWkjeWll+eUqCAjIOWJjeeahOeJiOacrOWPguaVsOOAgiAqLwpleHBvcnQgZnVuY3Rpb24gcGFnZXNBY2NvdW50VXJsKGhyZWY6IHN0cmluZyk6IHN0cmluZyB7CiAgY29uc3QgdXJsID0gbmV3IFVSTChocmVmKTsKICBjb25zdCBsZWdhY3kgPSB1cmwuc2VhcmNoUGFyYW1zLmdldCgidGFiIik7CiAgaWYgKGxlZ2FjeSAhPT0gImRvbWVzdGljIiAmJiBsZWdhY3kgIT09ICJpbnRlcm5hdGlvbmFsIikgcmV0dXJuIGhyZWY7CgogIGNvbnN0IHJvdXRlID0gcGFyc2VQYXRoKHVybC5oYXNoLnNsaWNlKDEpKTsKICBpZiAocm91dGUucGF0aG5hbWUgJiYgcm91dGUucGF0aG5hbWUgIT09ICIvIikgcmV0dXJuIGhyZWY7CgogIHVybC5zZWFyY2hQYXJhbXMuZGVsZXRlKCJ0YWIiKTsKICBjb25zdCBwYXJhbXMgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKHJvdXRlLnNlYXJjaCk7CiAgY29uc3QgY3VycmVudCA9IHBhcmFtcy5nZXQoInRhYiIpOwogIGlmIChjdXJyZW50ICE9PSAiZG9tZXN0aWMiICYmIGN1cnJlbnQgIT09ICJpbnRlcm5hdGlvbmFsIikgewogICAgcGFyYW1zLnNldCgidGFiIiwgbGVnYWN5KTsKICAgIHVybC5oYXNoID0gY3JlYXRlUGF0aCh7IC4uLnJvdXRlLCBzZWFyY2g6IHBhcmFtcy50b1N0cmluZygpIH0pOwogIH0KICByZXR1cm4gdXJsLmhyZWY7Cn0K
+import { createPath, parsePath } from "react-router-dom";
+
+export const DEMO_UNAVAILABLE_MESSAGE = "演示模式下不可操作";
+
+/** Public demo and README screenshot builds share the same read-only frontend runtime. */
+export const demoModeEnabled =
+  import.meta.env.VITE_DEMO_MODE === "1" || import.meta.env.VITE_SCREENSHOT_DEMO === "1";
+
+/** GitHub Pages needs project-relative assets and hash routes; other demo/dev builds do not. */
+export const pagesDemoHostingEnabled = import.meta.env.VITE_PAGES_DEMO === "1";
+
+/** 在 HashRouter 启动前迁移旧版账号链接，避免侧栏导航反复套用 # 前的版本参数。 */
+export function pagesAccountUrl(href: string): string {
+  const url = new URL(href);
+  const legacy = url.searchParams.get("tab");
+  if (legacy !== "domestic" && legacy !== "international") return href;
+
+  const route = parsePath(url.hash.slice(1));
+  if (route.pathname && route.pathname !== "/") return href;
+
+  url.searchParams.delete("tab");
+  const params = new URLSearchParams(route.search);
+  const current = params.get("tab");
+  if (current !== "domestic" && current !== "international") {
+    params.set("tab", legacy);
+    url.hash = createPath({ ...route, search: params.toString() });
+  }
+  return url.href;
+}

@@ -1,1 +1,39 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwppbXBvcnQgeyBjcmVhdGVFbGVtZW50IH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyByZW5kZXJUb1N0YXRpY01hcmt1cCB9IGZyb20gInJlYWN0LWRvbS9zZXJ2ZXIiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHJvb3QgPSBmaWxlVVJMVG9QYXRoKG5ldyBVUkwoIi4uLyIsIGltcG9ydC5tZXRhLnVybCkpLnJlcGxhY2VBbGwoIlxcIiwgIi8iKS5yZXBsYWNlKC9cLyQvLCAiIik7CmNvbnN0IHsgbW9kdWxlOiB7IEFjY291bnRDYXJkIH0gfSA9IGF3YWl0IHJ1bm5lckltcG9ydChgJHtyb290fS9zcmMvY29tcG9uZW50cy9hY2NvdW50LWNhcmQudHN4YCwgewogIHJvb3QsCiAgY29uZmlnRmlsZTogZmFsc2UsCiAgZW52RmlsZTogZmFsc2UsCiAgZXNidWlsZDogeyBqc3g6ICJhdXRvbWF0aWMiIH0sCiAgcmVzb2x2ZTogeyBhbGlhczogeyAiQCI6IGAke3Jvb3R9L3NyY2AgfSB9LAp9KTsKCmZ1bmN0aW9uIHJlbmRlckNvZGVidWRkeUFjdGlvbihlZGl0aW9uLCBjb21wYWN0KSB7CiAgY29uc3QgbWFya3VwID0gcmVuZGVyVG9TdGF0aWNNYXJrdXAoY3JlYXRlRWxlbWVudChBY2NvdW50Q2FyZCwgewogICAgYWNjb3VudDogeyBpZDogYGFjY291bnQtJHtlZGl0aW9ufWAsIHVpZDogYHVpZC0ke2VkaXRpb259YCwgbmlja25hbWU6ICJUZXN0IiwgZW1haWw6ICJ0ZXN0QGV4YW1wbGUudGVzdCIsIGVkaXRpb24gfSwKICAgIG9uRGVsZXRlKCkge30sCiAgICBjb21wYWN0LAogICAgZmVhdHVyZXNEaXNhYmxlZDogZmFsc2UsCiAgICBjb2RlYnVkZHlDbklkZUF2YWlsYWJsZTogdHJ1ZSwKICAgIG9uU3dpdGNoQ29kZWJ1ZGR5Q25JZGUoKSB7fSwKICB9KSk7CiAgcmV0dXJuIG1hcmt1cC5tYXRjaCgvPGJ1dHRvblxiW14+XSphcmlhLWxhYmVsPSLliIfmjaLliLAgQ29kZUJ1ZGR5IElERSJbXj5dKj4vKT8uWzBdID8/IG51bGw7Cn0KCnRlc3QoIkNvZGVCdWRkeSBDTiBJREUgYWN0aW9uIGlzIGF2YWlsYWJsZSBvbmx5IG9uIGRvbWVzdGljIGFjY291bnQgY2FyZHMiLCAoKSA9PiB7CiAgZm9yIChjb25zdCBjb21wYWN0IG9mIFtmYWxzZSwgdHJ1ZV0pIHsKICAgIGNvbnN0IGRvbWVzdGljQnV0dG9uID0gcmVuZGVyQ29kZWJ1ZGR5QWN0aW9uKCJkb21lc3RpYyIsIGNvbXBhY3QpOwogICAgYXNzZXJ0Lm9rKGRvbWVzdGljQnV0dG9uLCBgZG9tZXN0aWMgY2FyZCBzaG91bGQgc2hvdyB0aGUgYWN0aW9uIChjb21wYWN0PSR7Y29tcGFjdH0pYCk7CiAgICBjb25zdCBpbnRlcm5hdGlvbmFsQnV0dG9uID0gcmVuZGVyQ29kZWJ1ZGR5QWN0aW9uKCJpbnRlcm5hdGlvbmFsIiwgY29tcGFjdCk7CiAgICBhc3NlcnQub2soCiAgICAgIGludGVybmF0aW9uYWxCdXR0b24gPT09IG51bGwgfHwgL1xzZGlzYWJsZWQoPzo9IiIpPyg/OlxzfD4pLy50ZXN0KGludGVybmF0aW9uYWxCdXR0b24pLAogICAgICBgaW50ZXJuYXRpb25hbCBjYXJkIG11c3QgaGlkZSBvciBkaXNhYmxlIHRoZSBhY3Rpb24gKGNvbXBhY3Q9JHtjb21wYWN0fSlgLAogICAgKTsKICB9Cn0pOwo=
+import assert from "node:assert/strict";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { runnerImport } from "vite";
+
+const root = fileURLToPath(new URL("../", import.meta.url)).replaceAll("\\", "/").replace(/\/$/, "");
+const { module: { AccountCard } } = await runnerImport(`${root}/src/components/account-card.tsx`, {
+  root,
+  configFile: false,
+  envFile: false,
+  esbuild: { jsx: "automatic" },
+  resolve: { alias: { "@": `${root}/src` } },
+});
+
+function renderCodebuddyAction(edition, compact) {
+  const markup = renderToStaticMarkup(createElement(AccountCard, {
+    account: { id: `account-${edition}`, uid: `uid-${edition}`, nickname: "Test", email: "test@example.test", edition },
+    onDelete() {},
+    compact,
+    featuresDisabled: false,
+    codebuddyCnIdeAvailable: true,
+    onSwitchCodebuddyCnIde() {},
+  }));
+  return markup.match(/<button\b[^>]*aria-label="切换到 CodeBuddy IDE"[^>]*>/)?.[0] ?? null;
+}
+
+test("CodeBuddy CN IDE action is available only on domestic account cards", () => {
+  for (const compact of [false, true]) {
+    const domesticButton = renderCodebuddyAction("domestic", compact);
+    assert.ok(domesticButton, `domestic card should show the action (compact=${compact})`);
+    const internationalButton = renderCodebuddyAction("international", compact);
+    assert.ok(
+      internationalButton === null || /\sdisabled(?:="")?(?:\s|>)/.test(internationalButton),
+      `international card must hide or disable the action (compact=${compact})`,
+    );
+  }
+});

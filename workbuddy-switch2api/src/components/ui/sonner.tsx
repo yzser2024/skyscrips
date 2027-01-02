@@ -1,1 +1,41 @@
-aW1wb3J0IHsKICBBbGVydFRyaWFuZ2xlLAogIENoZWNrQ2lyY2xlMiwKICBJbmZvLAogIExvYWRlcjIsCiAgWENpcmNsZSwKfSBmcm9tICJsdWNpZGUtcmVhY3QiOwppbXBvcnQgeyBUb2FzdGVyIGFzIFNvbm5lclRvYXN0ZXIsIHR5cGUgVG9hc3RlclByb3BzIH0gZnJvbSAic29ubmVyIjsKCmV4cG9ydCBmdW5jdGlvbiBUb2FzdGVyKHByb3BzOiBUb2FzdGVyUHJvcHMpIHsKICByZXR1cm4gKAogICAgPFNvbm5lclRvYXN0ZXIKICAgICAgcG9zaXRpb249InRvcC1jZW50ZXIiCiAgICAgIGNsb3NlQnV0dG9uCiAgICAgIGdhcD17OH0KICAgICAgdmlzaWJsZVRvYXN0cz17NH0KICAgICAgaWNvbnM9e3sKICAgICAgICBzdWNjZXNzOiA8Q2hlY2tDaXJjbGUyIGNsYXNzTmFtZT0ic2l6ZS00IHRleHQtYnJhbmQiIC8+LAogICAgICAgIGluZm86IDxJbmZvIGNsYXNzTmFtZT0ic2l6ZS00IHRleHQtYnJhbmQiIC8+LAogICAgICAgIHdhcm5pbmc6IDxBbGVydFRyaWFuZ2xlIGNsYXNzTmFtZT0ic2l6ZS00IHRleHQtYW1iZXItNjAwIiAvPiwKICAgICAgICBlcnJvcjogPFhDaXJjbGUgY2xhc3NOYW1lPSJzaXplLTQgdGV4dC1kZXN0cnVjdGl2ZSIgLz4sCiAgICAgICAgbG9hZGluZzogPExvYWRlcjIgY2xhc3NOYW1lPSJzaXplLTQgYW5pbWF0ZS1zcGluIHRleHQtYnJhbmQiIC8+LAogICAgICB9fQogICAgICB0b2FzdE9wdGlvbnM9e3sKICAgICAgICBjbGFzc05hbWVzOiB7CiAgICAgICAgICB0b2FzdDoKICAgICAgICAgICAgIiFnYXAtMi41ICFyb3VuZGVkLWxnICFib3JkZXItc2xhdGUtMjAwLzkwICFiZy1wb3BvdmVyICFweC0zICFweS0yLjUgIXRleHQtcG9wb3Zlci1mb3JlZ3JvdW5kICFzaGFkb3ctWzBfOHB4XzI0cHhfcmdiYSgxNSwyMyw0MiwuMDkpXSIsCiAgICAgICAgICBjb250ZW50OiAiIWdhcC0wLjUiLAogICAgICAgICAgdGl0bGU6ICIhdGV4dC1bMTNweF0gIWZvbnQtbWVkaXVtICFsZWFkaW5nLTUiLAogICAgICAgICAgZGVzY3JpcHRpb246ICIhdGV4dC14cyAhbGVhZGluZy01ICF0ZXh0LW11dGVkLWZvcmVncm91bmQiLAogICAgICAgICAgaWNvbjogIiFtci0wICFzZWxmLXN0YXJ0ICFwdC0wLjUiLAogICAgICAgICAgY2xvc2VCdXR0b246CiAgICAgICAgICAgICIhc2l6ZS01ICFib3JkZXItc2xhdGUtMjAwICFiZy1wb3BvdmVyICF0ZXh0LW11dGVkLWZvcmVncm91bmQgIXNoYWRvdy1zbSBob3ZlcjohYmctYWNjZW50IGhvdmVyOiF0ZXh0LWZvcmVncm91bmQgZm9jdXMtdmlzaWJsZTohcmluZy0yIGZvY3VzLXZpc2libGU6IXJpbmctYnJhbmQvMzAiLAogICAgICAgICAgYWN0aW9uQnV0dG9uOiAiIWgtNyAhcm91bmRlZC1tZCAhYmctYnJhbmQgIXB4LTIuNSAhdGV4dC14cyAhdGV4dC1icmFuZC1mb3JlZ3JvdW5kIiwKICAgICAgICAgIGNhbmNlbEJ1dHRvbjogIiFoLTcgIXJvdW5kZWQtbWQgIWJnLW11dGVkICFweC0yLjUgIXRleHQteHMgIXRleHQtbXV0ZWQtZm9yZWdyb3VuZCIsCiAgICAgICAgfSwKICAgICAgfX0KICAgICAgey4uLnByb3BzfQogICAgLz4KICApOwp9Cg==
+import {
+  AlertTriangle,
+  CheckCircle2,
+  Info,
+  Loader2,
+  XCircle,
+} from "lucide-react";
+import { Toaster as SonnerToaster, type ToasterProps } from "sonner";
+
+export function Toaster(props: ToasterProps) {
+  return (
+    <SonnerToaster
+      position="top-center"
+      closeButton
+      gap={8}
+      visibleToasts={4}
+      icons={{
+        success: <CheckCircle2 className="size-4 text-brand" />,
+        info: <Info className="size-4 text-brand" />,
+        warning: <AlertTriangle className="size-4 text-amber-600" />,
+        error: <XCircle className="size-4 text-destructive" />,
+        loading: <Loader2 className="size-4 animate-spin text-brand" />,
+      }}
+      toastOptions={{
+        classNames: {
+          toast:
+            "!gap-2.5 !rounded-lg !border-slate-200/90 !bg-popover !px-3 !py-2.5 !text-popover-foreground !shadow-[0_8px_24px_rgba(15,23,42,.09)]",
+          content: "!gap-0.5",
+          title: "!text-[13px] !font-medium !leading-5",
+          description: "!text-xs !leading-5 !text-muted-foreground",
+          icon: "!mr-0 !self-start !pt-0.5",
+          closeButton:
+            "!size-5 !border-slate-200 !bg-popover !text-muted-foreground !shadow-sm hover:!bg-accent hover:!text-foreground focus-visible:!ring-2 focus-visible:!ring-brand/30",
+          actionButton: "!h-7 !rounded-md !bg-brand !px-2.5 !text-xs !text-brand-foreground",
+          cancelButton: "!h-7 !rounded-md !bg-muted !px-2.5 !text-xs !text-muted-foreground",
+        },
+      }}
+      {...props}
+    />
+  );
+}

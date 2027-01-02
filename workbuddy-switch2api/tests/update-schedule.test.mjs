@@ -1,1 +1,17 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKY29uc3QgeyBtb2R1bGU6IGxpYiB9ID0gYXdhaXQgcnVubmVySW1wb3J0KCIuL3NyYy9saWIvdXBkYXRlLXNjaGVkdWxlLnRzIiwgeyBjb25maWdGaWxlOiBmYWxzZSB9KTsKY29uc3Qgbm93ID0gMV84MDBfMDAwXzAwMF8wMDA7CmNvbnN0IGRheSA9IDI0ICogNjAgKiA2MF8wMDA7Cgp0ZXN0KCJzdGFydHVwIGNoZWNrcyBvbmNlIHBlciBsYXVuY2ggd2hpbGUgZGFpbHkgYW5kIHdlZWtseSBjaGVja3MgcmVzcGVjdCBzYXZlZCB0aW1lc3RhbXBzIiwgKCkgPT4gewogIGFzc2VydC5lcXVhbChsaWIudXBkYXRlQ2hlY2tEdWUoInN0YXJ0dXAiLCBub3csIGZhbHNlLCBub3cpLCB0cnVlKTsKICBhc3NlcnQuZXF1YWwobGliLnVwZGF0ZUNoZWNrRHVlKCJzdGFydHVwIiwgbm93IC0gMzAgKiBkYXksIHRydWUsIG5vdyksIGZhbHNlKTsKICBhc3NlcnQuZXF1YWwobGliLnVwZGF0ZUNoZWNrRHVlKCJkYWlseSIsIG5vdyAtIGRheSArIDEsIGZhbHNlLCBub3cpLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKGxpYi51cGRhdGVDaGVja0R1ZSgiZGFpbHkiLCBub3cgLSBkYXksIHRydWUsIG5vdyksIHRydWUpOwogIGFzc2VydC5lcXVhbChsaWIudXBkYXRlQ2hlY2tEdWUoIndlZWtseSIsIG5vdyAtIDcgKiBkYXkgKyAxLCBmYWxzZSwgbm93KSwgZmFsc2UpOwogIGFzc2VydC5lcXVhbChsaWIudXBkYXRlQ2hlY2tEdWUoIndlZWtseSIsIG5vdyAtIDcgKiBkYXksIHRydWUsIG5vdyksIHRydWUpOwogIGFzc2VydC5lcXVhbChsaWIudXBkYXRlQ2hlY2tEdWUoIm9mZiIsIDAsIGZhbHNlLCBub3cpLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKGxpYi51cGRhdGVDaGVja0R1ZSgiZGFpbHkiLCBub3cgKyAxLCBmYWxzZSwgbm93KSwgdHJ1ZSk7Cn0pOwo=
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+const { module: lib } = await runnerImport("./src/lib/update-schedule.ts", { configFile: false });
+const now = 1_800_000_000_000;
+const day = 24 * 60 * 60_000;
+
+test("startup checks once per launch while daily and weekly checks respect saved timestamps", () => {
+  assert.equal(lib.updateCheckDue("startup", now, false, now), true);
+  assert.equal(lib.updateCheckDue("startup", now - 30 * day, true, now), false);
+  assert.equal(lib.updateCheckDue("daily", now - day + 1, false, now), false);
+  assert.equal(lib.updateCheckDue("daily", now - day, true, now), true);
+  assert.equal(lib.updateCheckDue("weekly", now - 7 * day + 1, false, now), false);
+  assert.equal(lib.updateCheckDue("weekly", now - 7 * day, true, now), true);
+  assert.equal(lib.updateCheckDue("off", 0, false, now), false);
+  assert.equal(lib.updateCheckDue("daily", now + 1, false, now), true);
+});

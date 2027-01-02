@@ -1,1 +1,15 @@
-ewogICJuYW1lIjogIndvcmtidWRkeS1zd2l0Y2gyYXBpLWRhcndpbi14NjQiLAogICJ2ZXJzaW9uIjogIjEuMTAuMCIsCiAgImRlc2NyaXB0aW9uIjogIndvcmtidWRkeS1zd2l0Y2gyYXBpIHBsYXRmb3JtIGJpbmFyeSAoZGFyd2luLXg2NCkiLAogICJvcyI6IFsKICAgICJkYXJ3aW4iCiAgXSwKICAiY3B1IjogWwogICAgIng2NCIKICBdLAogICJmaWxlcyI6IFsKICAgICJiaW4iCiAgXSwKICAibGljZW5zZSI6ICJNSVQiCn0K
+{
+  "name": "workbuddy-switch2api-darwin-x64",
+  "version": "1.10.0",
+  "description": "workbuddy-switch2api platform binary (darwin-x64)",
+  "os": [
+    "darwin"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "files": [
+    "bin"
+  ],
+  "license": "MIT"
+}

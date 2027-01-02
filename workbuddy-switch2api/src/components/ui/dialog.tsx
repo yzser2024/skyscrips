@@ -1,1 +1,130 @@
-aW1wb3J0ICogYXMgUmVhY3QgZnJvbSAicmVhY3QiOwppbXBvcnQgKiBhcyBEaWFsb2dQcmltaXRpdmUgZnJvbSAiQHJhZGl4LXVpL3JlYWN0LWRpYWxvZyI7CmltcG9ydCB7IFhJY29uIH0gZnJvbSAibHVjaWRlLXJlYWN0IjsKCmltcG9ydCB7IGNuIH0gZnJvbSAiQC9saWIvdXRpbHMiOwppbXBvcnQgeyB1c2VQcml2YWN5T3ZlcmxheSwgdHlwZSBQcml2YWN5T3ZlcmxheVByb3BzIH0gZnJvbSAiQC9saWIvcHJpdmFjeS1vdmVybGF5IjsKCmZ1bmN0aW9uIERpYWxvZyh7IG9wZW4sIGRlZmF1bHRPcGVuLCBvbk9wZW5DaGFuZ2UsIHByaXZhY3lTYWZlLCAuLi5wcm9wcwp9OiBSZWFjdC5Db21wb25lbnRQcm9wczx0eXBlb2YgRGlhbG9nUHJpbWl0aXZlLlJvb3Q+ICYgUGljazxQcml2YWN5T3ZlcmxheVByb3BzLCAicHJpdmFjeVNhZmUiPikgewogIGNvbnN0IHZpc2liaWxpdHkgPSB1c2VQcml2YWN5T3ZlcmxheSh7IG9wZW4sIGRlZmF1bHRPcGVuLCBvbk9wZW5DaGFuZ2UsIHByaXZhY3lTYWZlIH0pOwogIHJldHVybiA8RGlhbG9nUHJpbWl0aXZlLlJvb3QgZGF0YS1zbG90PSJkaWFsb2ciIHsuLi5wcm9wc30gey4uLnZpc2liaWxpdHl9IC8+Owp9CgpmdW5jdGlvbiBEaWFsb2dUcmlnZ2VyKHsgLi4ucHJvcHMgfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8dHlwZW9mIERpYWxvZ1ByaW1pdGl2ZS5UcmlnZ2VyPikgewogIHJldHVybiA8RGlhbG9nUHJpbWl0aXZlLlRyaWdnZXIgZGF0YS1zbG90PSJkaWFsb2ctdHJpZ2dlciIgey4uLnByb3BzfSAvPjsKfQoKZnVuY3Rpb24gRGlhbG9nUG9ydGFsKHsKICAuLi5wcm9wcwp9OiBSZWFjdC5Db21wb25lbnRQcm9wczx0eXBlb2YgRGlhbG9nUHJpbWl0aXZlLlBvcnRhbD4pIHsKICByZXR1cm4gPERpYWxvZ1ByaW1pdGl2ZS5Qb3J0YWwgZGF0YS1zbG90PSJkaWFsb2ctcG9ydGFsIiB7Li4ucHJvcHN9IC8+Owp9CgpmdW5jdGlvbiBEaWFsb2dDbG9zZSh7IC4uLnByb3BzIH06IFJlYWN0LkNvbXBvbmVudFByb3BzPHR5cGVvZiBEaWFsb2dQcmltaXRpdmUuQ2xvc2U+KSB7CiAgcmV0dXJuIDxEaWFsb2dQcmltaXRpdmUuQ2xvc2UgZGF0YS1zbG90PSJkaWFsb2ctY2xvc2UiIHsuLi5wcm9wc30gLz47Cn0KCmZ1bmN0aW9uIERpYWxvZ092ZXJsYXkoewogIGNsYXNzTmFtZSwKICAuLi5wcm9wcwp9OiBSZWFjdC5Db21wb25lbnRQcm9wczx0eXBlb2YgRGlhbG9nUHJpbWl0aXZlLk92ZXJsYXk+KSB7CiAgcmV0dXJuICgKICAgIDxEaWFsb2dQcmltaXRpdmUuT3ZlcmxheQogICAgICBkYXRhLXNsb3Q9ImRpYWxvZy1vdmVybGF5IgogICAgICBjbGFzc05hbWU9e2NuKAogICAgICAgICJmaXhlZCBpbnNldC0wIHotNTAgYmctYmxhY2svNTAiLAogICAgICAgIGNsYXNzTmFtZSwKICAgICAgKX0KICAgICAgey4uLnByb3BzfQogICAgLz4KICApOwp9CgpmdW5jdGlvbiBEaWFsb2dDb250ZW50KHsKICBjbGFzc05hbWUsCiAgY2hpbGRyZW4sCiAgc2hvd0Nsb3NlQnV0dG9uID0gdHJ1ZSwKICAuLi5wcm9wcwp9OiBSZWFjdC5Db21wb25lbnRQcm9wczx0eXBlb2YgRGlhbG9nUHJpbWl0aXZlLkNvbnRlbnQ+ICYgeyBzaG93Q2xvc2VCdXR0b24/OiBib29sZWFuIH0pIHsKICByZXR1cm4gKAogICAgPERpYWxvZ1BvcnRhbCBkYXRhLXNsb3Q9ImRpYWxvZy1wb3J0YWwiPgogICAgICA8RGlhbG9nT3ZlcmxheSAvPgogICAgICA8RGlhbG9nUHJpbWl0aXZlLkNvbnRlbnQKICAgICAgICBkYXRhLXNsb3Q9ImRpYWxvZy1jb250ZW50IgogICAgICAgIGNsYXNzTmFtZT17Y24oCiAgICAgICAgICAiYmctYmFja2dyb3VuZCBmaXhlZCB0b3AtWzUwJV0gbGVmdC1bNTAlXSB6LTUwIGdyaWQgdy1mdWxsIG1heC13LVtjYWxjKDEwMCUtMnJlbSldIHRyYW5zbGF0ZS14LVstNTAlXSB0cmFuc2xhdGUteS1bLTUwJV0gZ2FwLTQgcm91bmRlZC1sZyBib3JkZXIgcC02IHNoYWRvdy1sZyBzbTptYXgtdy1sZyIsCiAgICAgICAgICBjbGFzc05hbWUsCiAgICAgICAgKX0KICAgICAgICB7Li4ucHJvcHN9CiAgICAgID4KICAgICAgICB7Y2hpbGRyZW59CiAgICAgICAge3Nob3dDbG9zZUJ1dHRvbiAmJiAoCiAgICAgICAgICA8RGlhbG9nUHJpbWl0aXZlLkNsb3NlCiAgICAgICAgICAgIGRhdGEtc2xvdD0iZGlhbG9nLWNsb3NlIgogICAgICAgICAgICBjbGFzc05hbWU9InJpbmctb2Zmc2V0LWJhY2tncm91bmQgZm9jdXM6cmluZy1yaW5nIGRhdGEtW3N0YXRlPW9wZW5dOmJnLWFjY2VudCBkYXRhLVtzdGF0ZT1vcGVuXTp0ZXh0LW11dGVkLWZvcmVncm91bmQgYWJzb2x1dGUgdG9wLTQgcmlnaHQtNCByb3VuZGVkLXhzIG9wYWNpdHktNzAgdHJhbnNpdGlvbi1vcGFjaXR5IGhvdmVyOm9wYWNpdHktMTAwIGZvY3VzOnJpbmctMiBmb2N1czpyaW5nLW9mZnNldC0yIGZvY3VzOm91dGxpbmUtaGlkZGVuIGRpc2FibGVkOnBvaW50ZXItZXZlbnRzLW5vbmUgWyZfc3ZnXTpwb2ludGVyLWV2ZW50cy1ub25lIFsmX3N2Z106c2hyaW5rLTAgWyZfc3ZnOm5vdChbY2xhc3MqPSdzaXplLSddKV06c2l6ZS00IgogICAgICAgICAgPgogICAgICAgICAgICA8WEljb24gLz4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJzci1vbmx5Ij5DbG9zZTwvc3Bhbj4KICAgICAgICAgIDwvRGlhbG9nUHJpbWl0aXZlLkNsb3NlPgogICAgICAgICl9CiAgICAgIDwvRGlhbG9nUHJpbWl0aXZlLkNvbnRlbnQ+CiAgICA8L0RpYWxvZ1BvcnRhbD4KICApOwp9CgpmdW5jdGlvbiBEaWFsb2dIZWFkZXIoeyBjbGFzc05hbWUsIC4uLnByb3BzIH06IFJlYWN0LkNvbXBvbmVudFByb3BzPCJkaXYiPikgewogIHJldHVybiAoCiAgICA8ZGl2CiAgICAgIGRhdGEtc2xvdD0iZGlhbG9nLWhlYWRlciIKICAgICAgY2xhc3NOYW1lPXtjbigiZmxleCBmbGV4LWNvbCBnYXAtMiB0ZXh0LWNlbnRlciBzbTp0ZXh0LWxlZnQiLCBjbGFzc05hbWUpfQogICAgICB7Li4ucHJvcHN9CiAgICAvPgogICk7Cn0KCmZ1bmN0aW9uIERpYWxvZ0Zvb3Rlcih7IGNsYXNzTmFtZSwgLi4ucHJvcHMgfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8ImRpdiI+KSB7CiAgcmV0dXJuICgKICAgIDxkaXYKICAgICAgZGF0YS1zbG90PSJkaWFsb2ctZm9vdGVyIgogICAgICBjbGFzc05hbWU9e2NuKCJmbGV4IGZsZXgtY29sLXJldmVyc2UgZ2FwLTIgc206ZmxleC1yb3cgc206anVzdGlmeS1lbmQiLCBjbGFzc05hbWUpfQogICAgICB7Li4ucHJvcHN9CiAgICAvPgogICk7Cn0KCmZ1bmN0aW9uIERpYWxvZ1RpdGxlKHsgY2xhc3NOYW1lLCAuLi5wcm9wcyB9OiBSZWFjdC5Db21wb25lbnRQcm9wczx0eXBlb2YgRGlhbG9nUHJpbWl0aXZlLlRpdGxlPikgewogIHJldHVybiAoCiAgICA8RGlhbG9nUHJpbWl0aXZlLlRpdGxlCiAgICAgIGRhdGEtc2xvdD0iZGlhbG9nLXRpdGxlIgogICAgICBjbGFzc05hbWU9e2NuKCJ0ZXh0LWxnIGxlYWRpbmctbm9uZSBmb250LXNlbWlib2xkIiwgY2xhc3NOYW1lKX0KICAgICAgey4uLnByb3BzfQogICAgLz4KICApOwp9CgpmdW5jdGlvbiBEaWFsb2dEZXNjcmlwdGlvbih7CiAgY2xhc3NOYW1lLAogIC4uLnByb3BzCn06IFJlYWN0LkNvbXBvbmVudFByb3BzPHR5cGVvZiBEaWFsb2dQcmltaXRpdmUuRGVzY3JpcHRpb24+KSB7CiAgcmV0dXJuICgKICAgIDxEaWFsb2dQcmltaXRpdmUuRGVzY3JpcHRpb24KICAgICAgZGF0YS1zbG90PSJkaWFsb2ctZGVzY3JpcHRpb24iCiAgICAgIGNsYXNzTmFtZT17Y24oInRleHQtbXV0ZWQtZm9yZWdyb3VuZCB0ZXh0LXNtIiwgY2xhc3NOYW1lKX0KICAgICAgey4uLnByb3BzfQogICAgLz4KICApOwp9CgpleHBvcnQgewogIERpYWxvZywKICBEaWFsb2dDbG9zZSwKICBEaWFsb2dDb250ZW50LAogIERpYWxvZ0Rlc2NyaXB0aW9uLAogIERpYWxvZ0Zvb3RlciwKICBEaWFsb2dIZWFkZXIsCiAgRGlhbG9nT3ZlcmxheSwKICBEaWFsb2dQb3J0YWwsCiAgRGlhbG9nVGl0bGUsCiAgRGlhbG9nVHJpZ2dlciwKfTsK
+import * as React from "react";
+import * as DialogPrimitive from "@radix-ui/react-dialog";
+import { XIcon } from "lucide-react";
+
+import { cn } from "@/lib/utils";
+import { usePrivacyOverlay, type PrivacyOverlayProps } from "@/lib/privacy-overlay";
+
+function Dialog({ open, defaultOpen, onOpenChange, privacySafe, ...props
+}: React.ComponentProps<typeof DialogPrimitive.Root> & Pick<PrivacyOverlayProps, "privacySafe">) {
+  const visibility = usePrivacyOverlay({ open, defaultOpen, onOpenChange, privacySafe });
+  return <DialogPrimitive.Root data-slot="dialog" {...props} {...visibility} />;
+}
+
+function DialogTrigger({ ...props }: React.ComponentProps<typeof DialogPrimitive.Trigger>) {
+  return <DialogPrimitive.Trigger data-slot="dialog-trigger" {...props} />;
+}
+
+function DialogPortal({
+  ...props
+}: React.ComponentProps<typeof DialogPrimitive.Portal>) {
+  return <DialogPrimitive.Portal data-slot="dialog-portal" {...props} />;
+}
+
+function DialogClose({ ...props }: React.ComponentProps<typeof DialogPrimitive.Close>) {
+  return <DialogPrimitive.Close data-slot="dialog-close" {...props} />;
+}
+
+function DialogOverlay({
+  className,
+  ...props
+}: React.ComponentProps<typeof DialogPrimitive.Overlay>) {
+  return (
+    <DialogPrimitive.Overlay
+      data-slot="dialog-overlay"
+      className={cn(
+        "fixed inset-0 z-50 bg-black/50",
+        className,
+      )}
+      {...props}
+    />
+  );
+}
+
+function DialogContent({
+  className,
+  children,
+  showCloseButton = true,
+  ...props
+}: React.ComponentProps<typeof DialogPrimitive.Content> & { showCloseButton?: boolean }) {
+  return (
+    <DialogPortal data-slot="dialog-portal">
+      <DialogOverlay />
+      <DialogPrimitive.Content
+        data-slot="dialog-content"
+        className={cn(
+          "bg-background fixed top-[50%] left-[50%] z-50 grid w-full max-w-[calc(100%-2rem)] translate-x-[-50%] translate-y-[-50%] gap-4 rounded-lg border p-6 shadow-lg sm:max-w-lg",
+          className,
+        )}
+        {...props}
+      >
+        {children}
+        {showCloseButton && (
+          <DialogPrimitive.Close
+            data-slot="dialog-close"
+            className="ring-offset-background focus:ring-ring data-[state=open]:bg-accent data-[state=open]:text-muted-foreground absolute top-4 right-4 rounded-xs opacity-70 transition-opacity hover:opacity-100 focus:ring-2 focus:ring-offset-2 focus:outline-hidden disabled:pointer-events-none [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4"
+          >
+            <XIcon />
+            <span className="sr-only">Close</span>
+          </DialogPrimitive.Close>
+        )}
+      </DialogPrimitive.Content>
+    </DialogPortal>
+  );
+}
+
+function DialogHeader({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="dialog-header"
+      className={cn("flex flex-col gap-2 text-center sm:text-left", className)}
+      {...props}
+    />
+  );
+}
+
+function DialogFooter({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="dialog-footer"
+      className={cn("flex flex-col-reverse gap-2 sm:flex-row sm:justify-end", className)}
+      {...props}
+    />
+  );
+}
+
+function DialogTitle({ className, ...props }: React.ComponentProps<typeof DialogPrimitive.Title>) {
+  return (
+    <DialogPrimitive.Title
+      data-slot="dialog-title"
+      className={cn("text-lg leading-none font-semibold", className)}
+      {...props}
+    />
+  );
+}
+
+function DialogDescription({
+  className,
+  ...props
+}: React.ComponentProps<typeof DialogPrimitive.Description>) {
+  return (
+    <DialogPrimitive.Description
+      data-slot="dialog-description"
+      className={cn("text-muted-foreground text-sm", className)}
+      {...props}
+    />
+  );
+}
+
+export {
+  Dialog,
+  DialogClose,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogOverlay,
+  DialogPortal,
+  DialogTitle,
+  DialogTrigger,
+};

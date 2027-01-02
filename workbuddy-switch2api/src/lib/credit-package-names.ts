@@ -1,1 +1,47 @@
-Ly8g56ev5YiG6LWE5rqQ5YyF5ZCN55qE5YmN56uv5Y2V5LiA5LqL5a6e5p2l5rqQ77yaCi8vIOWumOaWueWuouaIt+err+eahOadg+WogeWBmuazleaYr+OAjOWbveWGheeJiOS4jeeUqOWQjuerr+S4i+WPkeeahCBQYWNrYWdlTmFtZe+8iOmCo+aYr+i/kOiQpeWOn+aWh++8ie+8jAovLyDnu5/kuIDmjInllYblk4HnoIHmmKDlsITmiJDliY3nq6/mlofmoYjvvJvlm73pmYXniYjmiY3nlKggUGFja2FnZU5hbWXjgI3vvIzmnKrnmbvorrDllYblk4HnoIHmiY3lm57okL0gUGFja2FnZU5hbWXjgIIKLy8g6L+Z6YeM54Wn5oqE5ZCM5LiA5byg5pig5bCE6KGo77yI5b+r54Wn5p2l5rqQ77ya5a6Y5pa55a6i5oi356uvIGFzYXIg5YaFCi8vIHBhY2thZ2VzL2FnZW50LXByb3ZpZGVyL3NyYy9iYWNrZW5kL3BhY2thZ2UtbmFtZS1yZXNvbHZlci50c++8ie+8jOS4pOaho+S9jeS4gOiHtOeUn+aViOOAggovLyDlrpjmlrnmlrDlop7llYblk4HnoIHml7bpnIDmiYvlt6XlkIzmraXvvJvmnKrnmbvorrDnmoTnoIHkv53mjIHljp/mnInlm57okL3pk77vvIzkuI3kvJrmvI/lsZXnpLrjgIIKCmltcG9ydCB0eXBlIHsgQ3JlZGl0UmVzb3VyY2UgfSBmcm9tICIuL3R5cGVzIjsKCi8qKiDllYblk4HnoIEg4oaSIOWumOaWueS4reaWh+WQje+8m+mUruS4uuWumOaWueS4i+WPkeeahOWujOaVtOWVhuWTgeeggeOAgiAqLwpjb25zdCBDUkVESVRfUEFDS0FHRV9OQU1FUzogUmVjb3JkPHN0cmluZywgc3RyaW5nPiA9IHsKICBUQ0FDQV9jb2RlXzAwMV9QcW91S3I2UVdWOiAiQ29kZUJ1ZGR5IOS4quS6uuS9k+mqjOeJiCIsCiAgVENBQ0FfY29kZV8wMDJfQWtpSlMzWkhGNTogIueJiOacrOWfuuehgOeUqOmHjyIsCiAgVENBQ0FfY29kZV8wMDNfRkFudDdsY21SVDogIkNvZGVCdWRkeSDkuKrkurrmoIflh4bniYgiLAogIFRDQUNBX2NvZGVfMDA1X21hUkd5ckhodzE6ICLniYjmnKzln7rnoYDnlKjph48iLAogIFRDQUNBX2NvZGVfMDA2X0RiWFMwbHJ5cEM6ICJDb2RlQnVkZHkg5Liq5Lq65L2T6aqM54mIIiwKICBUQ0FDQV9jb2RlXzAwN19uemRINWg0TmwwOiAi5bmz5Y+w5aWW5Yqx56ev5YiGIiwKICBUQ0FDQV9jb2RlXzAwOF9jZldvTHd2alU0OiAi54mI5pys5Z+656GA55So6YePIiwKICBUQ0FDQV9jb2RlXzAwOV8wWG1FUWMyeE9mOiAi6LSt5Lmw56ev5YiGIiwKICBUQ0FDQV9jb2RlXzAyM180eGJHaE1yRTZxOiAi54mI5pys5Z+656GA55So6YePIiwKICBUQ0FDQV9jb2RlXzAyNl9CYUVTVklDTm9pOiAi54mI5pys5Z+656GA55So6YePIiwKICBUQ0FDQV9jb2RlXzAyN18wRkNHVkE2dlNhOiAi54mI5pys5Z+656GA55So6YePIiwKICBUQ0FDQV9jb2RlXzAyOF9OdHBXaTBqelhzOiAi54mI5pys6LWg6YCB55So6YePIiwKICBUQ0FDQV9jb2RlXzAyOV82d0NHRVdxdVl5OiAi5bmz5Y+w5aWW5Yqx56ev5YiGIiwKICBUQ0FDQV9jb2RlXzAzMF9CalN0ODlxVHZyOiAi5bmz5Y+w5aWW5Yqx56ev5YiGIiwKICBUQ0FDQV9jb2RlXzAzNV9BclZ4SmNHRHNtOiAi54mI5pys5Z+656GA55So6YePIiwKICBUQ0FDQV9jb2RlXzAzNl9sdXBPNVdnTmRHOiAi6LSt5Lmw56ev5YiGIiwKICBUQ0FDQV9jb2RlXzAzN19XeE9EM01wSTJvOiAi54mI5pys6LWg6YCB55So6YePIiwKICBUQ0FDQV9jb2RlXzAzOF9PaHZxWnRpUEtyOiAi6LSt5Lmw56ev5YiGIiwKICBUQ0FDQV9jb2RlXzAzOV9LUmNRajd3VWF0OiAi54mI5pys5Z+656GA55So6YePIiwKICBUQ0FDQV9jb2RlXzA0MF9taTlyQ1lnNDZ4OiAi54mI5pys5Z+656GA55So6YePIiwKfTsKCi8qKgogKiDotYTmupDljIXlsZXnpLrlkI3vvJrllYblk4HnoIHlkb3kuK3lrpjmlrnmmKDlsITml7bnlKjlrpjmlrnkuK3mloflkI3vvJvmnKrlkb3kuK3kv53mjIHljp/lm57okL3pk74KICog77yIYHBhY2thZ2VOYW1lYCDihpIgYHBhY2thZ2VDb2RlYCDihpIg6LCD55So54K55YWc5bqV5paH5qGI77yJ44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gY3JlZGl0UmVzb3VyY2VOYW1lKAogIHJlc291cmNlOiBQaWNrPENyZWRpdFJlc291cmNlLCAicGFja2FnZUNvZGUiIHwgInBhY2thZ2VOYW1lIj4sCiAgZmFsbGJhY2s6IHN0cmluZywKKTogc3RyaW5nIHsKICBpZiAocmVzb3VyY2UucGFja2FnZUNvZGUpIHsKICAgIGNvbnN0IG9mZmljaWFsTmFtZSA9IENSRURJVF9QQUNLQUdFX05BTUVTW3Jlc291cmNlLnBhY2thZ2VDb2RlXTsKICAgIGlmIChvZmZpY2lhbE5hbWUpIHJldHVybiBvZmZpY2lhbE5hbWU7CiAgfQogIHJldHVybiByZXNvdXJjZS5wYWNrYWdlTmFtZSB8fCByZXNvdXJjZS5wYWNrYWdlQ29kZSB8fCBmYWxsYmFjazsKfQo=
+// 积分资源包名的前端单一事实来源：
+// 官方客户端的权威做法是「国内版不用后端下发的 PackageName（那是运营原文），
+// 统一按商品码映射成前端文案；国际版才用 PackageName」，未登记商品码才回落 PackageName。
+// 这里照抄同一张映射表（快照来源：官方客户端 asar 内
+// packages/agent-provider/src/backend/package-name-resolver.ts），两档位一致生效。
+// 官方新增商品码时需手工同步；未登记的码保持原有回落链，不会漏展示。
+
+import type { CreditResource } from "./types";
+
+/** 商品码 → 官方中文名；键为官方下发的完整商品码。 */
+const CREDIT_PACKAGE_NAMES: Record<string, string> = {
+  TCACA_code_001_PqouKr6QWV: "CodeBuddy 个人体验版",
+  TCACA_code_002_AkiJS3ZHF5: "版本基础用量",
+  TCACA_code_003_FAnt7lcmRT: "CodeBuddy 个人标准版",
+  TCACA_code_005_maRGyrHhw1: "版本基础用量",
+  TCACA_code_006_DbXS0lrypC: "CodeBuddy 个人体验版",
+  TCACA_code_007_nzdH5h4Nl0: "平台奖励积分",
+  TCACA_code_008_cfWoLwvjU4: "版本基础用量",
+  TCACA_code_009_0XmEQc2xOf: "购买积分",
+  TCACA_code_023_4xbGhMrE6q: "版本基础用量",
+  TCACA_code_026_BaESVICNoi: "版本基础用量",
+  TCACA_code_027_0FCGVA6vSa: "版本基础用量",
+  TCACA_code_028_NtpWi0jzXs: "版本赠送用量",
+  TCACA_code_029_6wCGEWquYy: "平台奖励积分",
+  TCACA_code_030_BjSt89qTvr: "平台奖励积分",
+  TCACA_code_035_ArVxJcGDsm: "版本基础用量",
+  TCACA_code_036_lupO5WgNdG: "购买积分",
+  TCACA_code_037_WxOD3MpI2o: "版本赠送用量",
+  TCACA_code_038_OhvqZtiPKr: "购买积分",
+  TCACA_code_039_KRcQj7wUat: "版本基础用量",
+  TCACA_code_040_mi9rCYg46x: "版本基础用量",
+};
+
+/**
+ * 资源包展示名：商品码命中官方映射时用官方中文名；未命中保持原回落链
+ * （`packageName` → `packageCode` → 调用点兜底文案）。
+ */
+export function creditResourceName(
+  resource: Pick<CreditResource, "packageCode" | "packageName">,
+  fallback: string,
+): string {
+  if (resource.packageCode) {
+    const officialName = CREDIT_PACKAGE_NAMES[resource.packageCode];
+    if (officialName) return officialName;
+  }
+  return resource.packageName || resource.packageCode || fallback;
+}

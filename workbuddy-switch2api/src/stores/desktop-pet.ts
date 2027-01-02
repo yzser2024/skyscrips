@@ -1,1 +1,123 @@
-aW1wb3J0IHsgY3JlYXRlIH0gZnJvbSAienVzdGFuZCI7CmltcG9ydCB7IGludm9rZSB9IGZyb20gIkB0YXVyaS1hcHBzL2FwaS9jb3JlIjsKaW1wb3J0IHsgbGlzdGVuIH0gZnJvbSAiQHRhdXJpLWFwcHMvYXBpL2V2ZW50IjsKaW1wb3J0IHsgZGVtb01vZGVFbmFibGVkIH0gZnJvbSAiLi4vbGliL2RlbW8tbW9kZSI7CgpleHBvcnQgY29uc3QgUEVUX1BSRUZTID0gIndiLXN3aXRjaDpkZXNrdG9wLXBldDp2MSI7CmNvbnN0IFBPU0lUSU9OID0gIndiLXN3aXRjaDpkZXNrdG9wLXBldDpwb3NpdGlvbiI7CmV4cG9ydCBjb25zdCBQRVRfU0laRVMgPSBbMTI4LCAxNzYsIDIyNF07CmV4cG9ydCBjb25zdCBSRVNUX01JTlVURVMgPSBbMCwgMjUsIDQ1LCA2MF07Cgp0eXBlIFByZWZlcmVuY2VzID0geyBlbmFibGVkOiBib29sZWFuOyBwaW5uZWQ6IGJvb2xlYW47IHNpemU6IG51bWJlcjsgb3BhY2l0eTogbnVtYmVyOyByZXN0OiBudW1iZXI7IHBhbmVsOiBib29sZWFuOyBzbGVlcGluZzogYm9vbGVhbjsgaWRsZU1vdGlvbjogYm9vbGVhbjsgcmVkdWNlZE1vdGlvbjogYm9vbGVhbiB9Owpjb25zdCBkZWZhdWx0czogUHJlZmVyZW5jZXMgPSB7IGVuYWJsZWQ6IGZhbHNlLCBwaW5uZWQ6IHRydWUsIHNpemU6IDE3Niwgb3BhY2l0eTogMTAwLCByZXN0OiAwLCBwYW5lbDogdHJ1ZSwgc2xlZXBpbmc6IGZhbHNlLCBpZGxlTW90aW9uOiB0cnVlLCByZWR1Y2VkTW90aW9uOiBmYWxzZSB9OwoKZnVuY3Rpb24gcmVhZFByZWZlcmVuY2VzKCk6IFByZWZlcmVuY2VzIHsKICB0cnkgewogICAgY29uc3QgcHJlZiA9IEpTT04ucGFyc2UobG9jYWxTdG9yYWdlLmdldEl0ZW0oUEVUX1BSRUZTKSB8fCAibnVsbCIpOwogICAgcmV0dXJuIHsKICAgICAgZW5hYmxlZDogcHJlZi5lbmFibGVkID09PSB0cnVlLCBwaW5uZWQ6IHByZWYucGlubmVkICE9PSBmYWxzZSwKICAgICAgcGFuZWw6IHByZWYucGFuZWwgIT09IGZhbHNlLAogICAgICBzbGVlcGluZzogcHJlZi5zbGVlcGluZyA9PT0gdHJ1ZSwKICAgICAgaWRsZU1vdGlvbjogcHJlZi5pZGxlTW90aW9uICE9PSBmYWxzZSwKICAgICAgcmVkdWNlZE1vdGlvbjogcHJlZi5yZWR1Y2VkTW90aW9uID09PSB0cnVlLAogICAgICBzaXplOiBQRVRfU0laRVMuaW5jbHVkZXMocHJlZi5zaXplKSA/IHByZWYuc2l6ZSA6IGRlZmF1bHRzLnNpemUsCiAgICAgIG9wYWNpdHk6IE51bWJlci5pc0ludGVnZXIocHJlZi5vcGFjaXR5KSA/IE1hdGgubWluKDEwMCwgTWF0aC5tYXgoNDAsIHByZWYub3BhY2l0eSkpIDogMTAwLAogICAgICByZXN0OiBSRVNUX01JTlVURVMuaW5jbHVkZXMocHJlZi5yZXN0KSA/IHByZWYucmVzdCA6IDAsCiAgICB9OwogIH0gY2F0Y2ggeyByZXR1cm4gZGVmYXVsdHM7IH0KfQoKZXhwb3J0IGNvbnN0IHVzZURlc2t0b3BQZXQgPSBjcmVhdGUoKCkgPT4gKHsgcHJlZnM6IHJlYWRQcmVmZXJlbmNlcygpLCBmYWlsZWQ6IGZhbHNlIH0pKTsKCmV4cG9ydCBmdW5jdGlvbiB1cGRhdGVQZXQoY2hhbmdlczogUGFydGlhbDxQcmVmZXJlbmNlcz4pIHsKICAvLyBBIGNoYW5nZSBtYWRlIGluIHRoZSBvdGhlciB3aW5kb3cgbWF5IHN0aWxsIGJlIHdhaXRpbmcgZm9yIGl0cyBzdG9yYWdlIGV2ZW50LgogIGNvbnN0IHByZWZzID0geyAuLi5yZWFkUHJlZmVyZW5jZXMoKSwgLi4uY2hhbmdlcyB9OwogIGxldCBzYXZlZCA9IHRydWU7CiAgdHJ5IHsgbG9jYWxTdG9yYWdlLnNldEl0ZW0oUEVUX1BSRUZTLCBKU09OLnN0cmluZ2lmeShwcmVmcykpOyB9CiAgY2F0Y2ggeyBzYXZlZCA9IGZhbHNlOyB9CiAgLy8gVGhlIGNoaWxkIHJlYWRzIHByZWZlcmVuY2VzIGluZGVwZW5kZW50bHkuIERvIG5vdCBvcGVuIGFuIHVuc3luY2hyb25pc2VkIHdpbmRvdy4KICBpZiAoc2F2ZWQgfHwgY2hhbmdlcy5lbmFibGVkID09PSBmYWxzZSkgdXNlRGVza3RvcFBldC5zZXRTdGF0ZSh7IHByZWZzLCBmYWlsZWQ6IGZhbHNlIH0pOwogIHJldHVybiBzYXZlZDsKfQoKZXhwb3J0IGZ1bmN0aW9uIGNsb3NlRGVza3RvcFBldCgpIHsKICAvLyBUaGUgbWFpbiBXZWJWaWV3IG1heSBiZSByZWxvYWRpbmcgYW5kIG1pc3MgdGhlIG5hdGl2ZSBjbG9zZSBldmVudCBlbnRpcmVseS4KICB1cGRhdGVQZXQoeyBlbmFibGVkOiBmYWxzZSB9KTsKICByZXR1cm4gaW52b2tlPHZvaWQ+KCJkZXNrdG9wX3BldF9hY3Rpb24iLCB7IGFjdGlvbjogImNsb3NlIiB9KS5jYXRjaCgoKSA9PiB1bmRlZmluZWQpOwp9CgpleHBvcnQgZnVuY3Rpb24gc3luY1BldFByZWZlcmVuY2VzKGV2ZW50OiBTdG9yYWdlRXZlbnQpIHsKICBpZiAoZXZlbnQua2V5ID09PSBQRVRfUFJFRlMgfHwgZXZlbnQua2V5ID09PSBudWxsKSB7CiAgICB1c2VEZXNrdG9wUGV0LnNldFN0YXRlKHsgcHJlZnM6IHJlYWRQcmVmZXJlbmNlcygpLCBmYWlsZWQ6IGZhbHNlIH0pOwogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIHNhdmVQZXRQb3NpdGlvbih4OiBudW1iZXIsIHk6IG51bWJlcikgewogIHRyeSB7IGxvY2FsU3RvcmFnZS5zZXRJdGVtKFBPU0lUSU9OLCBKU09OLnN0cmluZ2lmeShbeCwgeV0pKTsgfSBjYXRjaCB7IC8qIE9wdGlvbmFsLiAqLyB9Cn0KCmZ1bmN0aW9uIHBvc2l0aW9uKCkgewogIHRyeSB7CiAgICBjb25zdCBwYWlyID0gSlNPTi5wYXJzZShsb2NhbFN0b3JhZ2UuZ2V0SXRlbShQT1NJVElPTikgfHwgIm51bGwiKTsKICAgIGlmIChBcnJheS5pc0FycmF5KHBhaXIpICYmIHBhaXIubGVuZ3RoID09PSAyICYmIHBhaXIuZXZlcnkobiA9PiBOdW1iZXIuaXNJbnRlZ2VyKG4pICYmIE1hdGguYWJzKG4pIDwgMiAqKiAzMCkpIHsKICAgICAgcmV0dXJuIHBhaXI7CiAgICB9CiAgfSBjYXRjaCB7IC8qIFN0YXJ0IG9uIHRoZSBtYWluIG1vbml0b3IuICovIH0KICByZXR1cm4gbnVsbDsKfQoKdHlwZSBHYXRlID0geyBjb21wYW5pb246IHsgZW5hYmxlZDogYm9vbGVhbiB9OyBzdGFyOiBzdHJpbmc7IGNoZWNraW5nOiBib29sZWFuIH07CnR5cGUgR2F0ZVN0b3JlID0geyBnZXRTdGF0ZSgpOiBHYXRlOyBzdWJzY3JpYmUoZm46IChuZXh0OiBHYXRlLCBwcmV2OiBHYXRlKSA9PiB2b2lkKTogKCkgPT4gdm9pZCB9OwpsZXQgcmVzZXRQb3NpdGlvbjogKCgpID0+IHZvaWQpIHwgdW5kZWZpbmVkOwpleHBvcnQgZnVuY3Rpb24gcmVzZXRQZXRQb3NpdGlvbigpIHsgcmVzZXRQb3NpdGlvbj8uKCk7IH0KCi8qKiBPbmx5IHRoZSBtYWluIHdpbmRvdyBjb29yZGluYXRlcyBjcmVhdGlvbiBhbmQgZGVzdHJ1Y3Rpb24uIFNlcmlhbGl6ZSB0b2dnbGVzIGFjcm9zcyBhc3luYyBJUEMuICovCmV4cG9ydCBmdW5jdGlvbiB3YXRjaERlc2t0b3BQZXQoc3RvcmU6IEdhdGVTdG9yZSkgewogIGlmIChkZW1vTW9kZUVuYWJsZWQgfHwgISgiX19UQVVSSV9JTlRFUk5BTFNfXyIgaW4gd2luZG93KSkgcmV0dXJuOwogIGxldCBhY3RpdmUgPSBmYWxzZTsKICBsZXQgc3RvcHBlZCA9IGZhbHNlOwogIGxldCBxdWV1ZSA9IFByb21pc2UucmVzb2x2ZSgpOwogIGZ1bmN0aW9uIHN5bmMocmVzZXQgPSBmYWxzZSkgewogICAgcXVldWUgPSBxdWV1ZS50aGVuKGFzeW5jICgpID0+IHsKICAgICAgaWYgKHN0b3BwZWQpIHJldHVybjsKICAgICAgY29uc3QgeyBwcmVmcyB9ID0gdXNlRGVza3RvcFBldC5nZXRTdGF0ZSgpOwogICAgICBjb25zdCB7IHN0YXIsIGNvbXBhbmlvbiB9ID0gc3RvcmUuZ2V0U3RhdGUoKTsKICAgICAgY29uc3Qgc2hvdyA9IHByZWZzLmVuYWJsZWQgJiYgY29tcGFuaW9uLmVuYWJsZWQgJiYgc3RhciA9PT0gInN0YXJyZWQiOwogICAgICBpZiAoIXNob3cgJiYgIWFjdGl2ZSkgcmV0dXJuOwogICAgICBhY3RpdmUgPSBzaG93OwogICAgICBpZiAocmVzZXQpIHsKICAgICAgICB0cnkgeyBsb2NhbFN0b3JhZ2UucmVtb3ZlSXRlbShQT1NJVElPTik7IH0gY2F0Y2ggeyAvKiBQb3NpdGlvbiBjYW4gc3RpbGwgYmUgcmVzZXQuICovIH0KICAgICAgfQogICAgICBjb25zdCBvcHRpb25zID0gc2hvdyA/IHsgcGlubmVkOiBwcmVmcy5waW5uZWQsIHNpemU6IHByZWZzLnNpemUsIHBhbmVsOiBwcmVmcy5wYW5lbCwgcG9zaXRpb246IHBvc2l0aW9uKCksIHJlc2V0IH0gOiBudWxsOwogICAgICB0cnkgewogICAgICAgIGF3YWl0IGludm9rZSgic3luY19kZXNrdG9wX3BldCIsIHsgb3B0aW9ucyB9KTsKICAgICAgICB1c2VEZXNrdG9wUGV0LnNldFN0YXRlKHsgZmFpbGVkOiBmYWxzZSB9KTsKICAgICAgfSBjYXRjaCB7CiAgICAgICAgdXNlRGVza3RvcFBldC5zZXRTdGF0ZSh7IGZhaWxlZDogdHJ1ZSB9KTsKICAgICAgfQogICAgfSk7CiAgfQogIGNvbnN0IHVuc3Vic2NyaWJlID0gc3RvcmUuc3Vic2NyaWJlKChuZXh0LCBwcmV2KSA9PiB7CiAgICBpZiAobmV4dC5zdGFyICE9PSBwcmV2LnN0YXIgfHwgbmV4dC5jb21wYW5pb24uZW5hYmxlZCAhPT0gcHJldi5jb21wYW5pb24uZW5hYmxlZCB8fAogICAgICAgIChwcmV2LmNoZWNraW5nICYmICFuZXh0LmNoZWNraW5nICYmIG5leHQuc3RhciA9PT0gInN0YXJyZWQiKSkgc3luYygpOwogIH0pOwogIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCJzdG9yYWdlIiwgc3luY1BldFByZWZlcmVuY2VzKTsKICAvLyBDb3ZlciBjaGFuZ2VzIGJldHdlZW4gbW9kdWxlIGluaXRpYWxpemF0aW9uIGFuZCBtb3VudGluZyB0aGUgbWFpbiB3aW5kb3cuCiAgdXNlRGVza3RvcFBldC5zZXRTdGF0ZSh7IHByZWZzOiByZWFkUHJlZmVyZW5jZXMoKSB9KTsKICBjb25zdCB1bnN1YnNjcmliZVByZWZzID0gdXNlRGVza3RvcFBldC5zdWJzY3JpYmUoKHsgcHJlZnMgfSwgeyBwcmVmczogb2xkIH0pID0+IHsKICAgIGlmIChvbGQuZW5hYmxlZCAhPT0gcHJlZnMuZW5hYmxlZCB8fCBvbGQuc2l6ZSAhPT0gcHJlZnMuc2l6ZSB8fCBvbGQucGlubmVkICE9PSBwcmVmcy5waW5uZWQgfHwgb2xkLnBhbmVsICE9PSBwcmVmcy5wYW5lbCkgc3luYygpOwogIH0pOwogIGNvbnN0IGNsb3NlZCA9IGxpc3RlbigiZGVza3RvcC1wZXQtY2xvc2VkIiwgKCkgPT4gewogICAgaWYgKCFzdG9wcGVkKSB1cGRhdGVQZXQoeyBlbmFibGVkOiBmYWxzZSB9KTsKICB9KS5jYXRjaCgoKSA9PiB1bmRlZmluZWQpOwogIHJlc2V0UG9zaXRpb24gPSAoKSA9PiBzeW5jKHRydWUpOwogIHN5bmMoKTsKICByZXR1cm4gKCkgPT4gewogICAgc3RvcHBlZCA9IHRydWU7CiAgICByZXNldFBvc2l0aW9uID0gdW5kZWZpbmVkOwogICAgdW5zdWJzY3JpYmUoKTsKICAgIHVuc3Vic2NyaWJlUHJlZnMoKTsKICAgIHdpbmRvdy5yZW1vdmVFdmVudExpc3RlbmVyKCJzdG9yYWdlIiwgc3luY1BldFByZWZlcmVuY2VzKTsKICAgIHZvaWQgY2xvc2VkLnRoZW4oc3RvcCA9PiBzdG9wPy4oKSk7CiAgfTsKfQo=
+import { create } from "zustand";
+import { invoke } from "@tauri-apps/api/core";
+import { listen } from "@tauri-apps/api/event";
+import { demoModeEnabled } from "../lib/demo-mode";
+
+export const PET_PREFS = "wb-switch:desktop-pet:v1";
+const POSITION = "wb-switch:desktop-pet:position";
+export const PET_SIZES = [128, 176, 224];
+export const REST_MINUTES = [0, 25, 45, 60];
+
+type Preferences = { enabled: boolean; pinned: boolean; size: number; opacity: number; rest: number; panel: boolean; sleeping: boolean; idleMotion: boolean; reducedMotion: boolean };
+const defaults: Preferences = { enabled: false, pinned: true, size: 176, opacity: 100, rest: 0, panel: true, sleeping: false, idleMotion: true, reducedMotion: false };
+
+function readPreferences(): Preferences {
+  try {
+    const pref = JSON.parse(localStorage.getItem(PET_PREFS) || "null");
+    return {
+      enabled: pref.enabled === true, pinned: pref.pinned !== false,
+      panel: pref.panel !== false,
+      sleeping: pref.sleeping === true,
+      idleMotion: pref.idleMotion !== false,
+      reducedMotion: pref.reducedMotion === true,
+      size: PET_SIZES.includes(pref.size) ? pref.size : defaults.size,
+      opacity: Number.isInteger(pref.opacity) ? Math.min(100, Math.max(40, pref.opacity)) : 100,
+      rest: REST_MINUTES.includes(pref.rest) ? pref.rest : 0,
+    };
+  } catch { return defaults; }
+}
+
+export const useDesktopPet = create(() => ({ prefs: readPreferences(), failed: false }));
+
+export function updatePet(changes: Partial<Preferences>) {
+  // A change made in the other window may still be waiting for its storage event.
+  const prefs = { ...readPreferences(), ...changes };
+  let saved = true;
+  try { localStorage.setItem(PET_PREFS, JSON.stringify(prefs)); }
+  catch { saved = false; }
+  // The child reads preferences independently. Do not open an unsynchronised window.
+  if (saved || changes.enabled === false) useDesktopPet.setState({ prefs, failed: false });
+  return saved;
+}
+
+export function closeDesktopPet() {
+  // The main WebView may be reloading and miss the native close event entirely.
+  updatePet({ enabled: false });
+  return invoke<void>("desktop_pet_action", { action: "close" }).catch(() => undefined);
+}
+
+export function syncPetPreferences(event: StorageEvent) {
+  if (event.key === PET_PREFS || event.key === null) {
+    useDesktopPet.setState({ prefs: readPreferences(), failed: false });
+  }
+}
+
+export function savePetPosition(x: number, y: number) {
+  try { localStorage.setItem(POSITION, JSON.stringify([x, y])); } catch { /* Optional. */ }
+}
+
+function position() {
+  try {
+    const pair = JSON.parse(localStorage.getItem(POSITION) || "null");
+    if (Array.isArray(pair) && pair.length === 2 && pair.every(n => Number.isInteger(n) && Math.abs(n) < 2 ** 30)) {
+      return pair;
+    }
+  } catch { /* Start on the main monitor. */ }
+  return null;
+}
+
+type Gate = { companion: { enabled: boolean }; star: string; checking: boolean };
+type GateStore = { getState(): Gate; subscribe(fn: (next: Gate, prev: Gate) => void): () => void };
+let resetPosition: (() => void) | undefined;
+export function resetPetPosition() { resetPosition?.(); }
+
+/** Only the main window coordinates creation and destruction. Serialize toggles across async IPC. */
+export function watchDesktopPet(store: GateStore) {
+  if (demoModeEnabled || !("__TAURI_INTERNALS__" in window)) return;
+  let active = false;
+  let stopped = false;
+  let queue = Promise.resolve();
+  function sync(reset = false) {
+    queue = queue.then(async () => {
+      if (stopped) return;
+      const { prefs } = useDesktopPet.getState();
+      const { star, companion } = store.getState();
+      const show = prefs.enabled && companion.enabled && star === "starred";
+      if (!show && !active) return;
+      active = show;
+      if (reset) {
+        try { localStorage.removeItem(POSITION); } catch { /* Position can still be reset. */ }
+      }
+      const options = show ? { pinned: prefs.pinned, size: prefs.size, panel: prefs.panel, position: position(), reset } : null;
+      try {
+        await invoke("sync_desktop_pet", { options });
+        useDesktopPet.setState({ failed: false });
+      } catch {
+        useDesktopPet.setState({ failed: true });
+      }
+    });
+  }
+  const unsubscribe = store.subscribe((next, prev) => {
+    if (next.star !== prev.star || next.companion.enabled !== prev.companion.enabled ||
+        (prev.checking && !next.checking && next.star === "starred")) sync();
+  });
+  window.addEventListener("storage", syncPetPreferences);
+  // Cover changes between module initialization and mounting the main window.
+  useDesktopPet.setState({ prefs: readPreferences() });
+  const unsubscribePrefs = useDesktopPet.subscribe(({ prefs }, { prefs: old }) => {
+    if (old.enabled !== prefs.enabled || old.size !== prefs.size || old.pinned !== prefs.pinned || old.panel !== prefs.panel) sync();
+  });
+  const closed = listen("desktop-pet-closed", () => {
+    if (!stopped) updatePet({ enabled: false });
+  }).catch(() => undefined);
+  resetPosition = () => sync(true);
+  sync();
+  return () => {
+    stopped = true;
+    resetPosition = undefined;
+    unsubscribe();
+    unsubscribePrefs();
+    window.removeEventListener("storage", syncPetPreferences);
+    void closed.then(stop => stop?.());
+  };
+}

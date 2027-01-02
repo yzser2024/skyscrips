@@ -1,1 +1,122 @@
-Ly8hIExpbnV4IFNlY3JldCBTZXJ2aWNl77yIYG9yZy5mcmVlZGVza3RvcC5zZWNyZXRzYO+8ieebtOi/nuivu+WPlu+8muWPliBDaHJvbWl1bSAvIEVsZWN0cm9uCi8vISBTYWZlIFN0b3JhZ2Ug5a2Y5Zyo57O757uf5a+G6ZKl546v6YeM55qE5a+G56CB44CCCi8vIQovLyEg5Li65LuA5LmI5LiN5YaN5L6d6LWWIGBzZWNyZXQtdG9vbGDvvJrlroPmnaXoh6ogbGlic2VjcmV0LXRvb2xz77yMVWJ1bnR1IC8gRGViaWFuIOm7mOiupOS4jeWuieijheOAggovLyEg57y65aSx5pe2IEVsZWN0cm9uIOaYjuaYjuW3sue7j+aKiuWvhueggeWGmei/m+S6hiBnbm9tZS1rZXlyaW5n77yM5oiR5Lus5Lmf6K+75LiN5Yiw77yM5YiH5o2i6LSm5Y+35Y+q5Lya5oqlCi8vISDjgIzml6Dms5XliqDovb0gTGludXggc2VjcmV0IHN0b3JhZ2Uga2V577yIdjEx77yJ44CN77yIaXNzdWUgIzgw77yJ44CC6L+Z6YeM55u05o6l6LWwIEQtQnVzIOWNj+iuru+8jAovLyEgYHpidXNgIOacrOWwseWcqCB0YXVyaSDkvp3otZblm77ph4zvvIzkuI3lvJXlhaXmlrDnmoTkuIvovb3jgIIKLy8hCi8vISDlj6rlj5bjgIzlt7Lop6PplIHjgI3mnaHnm67vvJrlr7nplIHlrprmnaHnm67lj5blgLzkvJrmi4notbfop6PplIHlvLnnqpflubblj6/og73plb/ml7bpl7TpmLvloZ7vvIzlroHlj6/orqnkuIrlsYLnu5nlh7oKLy8hIOaYjuehrumUmeivr++8jOS5n+S4jeiDveaKiuiwg+eUqOe6v+eoi+aMguS9j+OAggoKdXNlIHN0ZDo6Y29sbGVjdGlvbnM6Okhhc2hNYXA7CnVzZSBzdGQ6OnN5bmM6Om1wc2M7CnVzZSBzdGQ6OnRpbWU6OkR1cmF0aW9uOwoKdXNlIHpidXM6OmJsb2NraW5nOjpDb25uZWN0aW9uOwp1c2UgemJ1czo6enZhcmlhbnQ6OntPd25lZE9iamVjdFBhdGgsIE93bmVkVmFsdWUsIFZhbHVlfTsKCi8vLyDkuIDmrKHlr4bpkqXnjq/mn6Xor6LnmoTmgLvotoXml7bjgIJELUJ1cyAvIOWvhumSpeeOr+WuiOaKpOi/m+eoi+W8guW4uOaXtuS4jeiDveaMguS9j+iwg+eUqOe6v+eoi++8jAovLy8g5LiOIGBwcm9jZXNzYCDmqKHlnZfnu5kgYHNlY3JldC10b29sYCDlgZrotoXml7blhZzlupXmmK/lkIzkuIDkuKrogIPomZHjgIIKY29uc3QgTE9PS1VQX1RJTUVPVVQ6IER1cmF0aW9uID0gRHVyYXRpb246OmZyb21fc2VjcygxMCk7Cgpjb25zdCBTRUNSRVRfU0VSVklDRV9OQU1FOiAmc3RyID0gIm9yZy5mcmVlZGVza3RvcC5zZWNyZXRzIjsKY29uc3QgU0VDUkVUX1NFUlZJQ0VfUEFUSDogJnN0ciA9ICIvb3JnL2ZyZWVkZXNrdG9wL3NlY3JldHMiOwpjb25zdCBTRUNSRVRfU0VSVklDRV9JRkFDRTogJnN0ciA9ICJvcmcuZnJlZWRlc2t0b3AuU2VjcmV0LlNlcnZpY2UiOwpjb25zdCBTRUNSRVRfSVRFTV9JRkFDRTogJnN0ciA9ICJvcmcuZnJlZWRlc2t0b3AuU2VjcmV0Lkl0ZW0iOwoKLy8vIENocm9taXVtIC8gRWxlY3Ryb24g5YaZ5YWlIFNhZmUgU3RvcmFnZSDlr4bnoIHml7bkvb/nlKjnmoQgU2VjcmV0IFNlcnZpY2Ug5bGe5oCn5ZCN44CCCmNvbnN0IEFQUExJQ0FUSU9OX0FUVFJJQlVURTogJnN0ciA9ICJhcHBsaWNhdGlvbiI7CgovLy8g5oyJIGBhcHBsaWNhdGlvbmAg5bGe5oCn6YCQ5Liq5YCZ6YCJ5ZCN5p+l5a+G56CB77yI5piO5paH77yJ77yM6L+U5Zue56ys5LiA5Liq5ZG95Lit55qE44CCCi8vLwovLy8g5Lu75L2V5LiA5q2l5aSx6LSl77yI5rKh5pyJ5Lya6K+d5oC757q/44CB5a+G6ZKl546v5pyq5a6e546w44CB5p2h55uu5LiN5a2Y5Zyo562J77yJ6YO96L+U5ZueIGBOb25lYO+8jAovLy8g55Sx6LCD55So5pa55Yaz5a6a5aaC5L2V6ZmN57qn5oiW5oql6ZSZ44CCCnB1YihjcmF0ZSkgZm4gZmluZF9wYXNzd29yZChhcHBsaWNhdGlvbnM6ICZbJnN0cl0pIC0+IE9wdGlvbjxTdHJpbmc+IHsKICAgIGxldCBhcHBsaWNhdGlvbnM6IFZlYzxTdHJpbmc+ID0gYXBwbGljYXRpb25zLml0ZXIoKS5tYXAofGFwcHwgKCphcHApLnRvX3N0cmluZygpKS5jb2xsZWN0KCk7CiAgICBsZXQgKHNlbmRlciwgcmVjZWl2ZXIpID0gbXBzYzo6Y2hhbm5lbCgpOwogICAgc3RkOjp0aHJlYWQ6OnNwYXduKG1vdmUgfHwgewogICAgICAgIGxldCBfID0gc2VuZGVyLnNlbmQoZmluZF9wYXNzd29yZF9ibG9ja2luZygmYXBwbGljYXRpb25zKSk7CiAgICB9KTsKICAgIHJlY2VpdmVyLnJlY3ZfdGltZW91dChMT09LVVBfVElNRU9VVCkub2soKS5mbGF0dGVuKCkKfQoKZm4gZmluZF9wYXNzd29yZF9ibG9ja2luZyhhcHBsaWNhdGlvbnM6ICZbU3RyaW5nXSkgLT4gT3B0aW9uPFN0cmluZz4gewogICAgbGV0IGNvbm5lY3Rpb24gPSBDb25uZWN0aW9uOjpzZXNzaW9uKCkub2soKT87CiAgICBsZXQgc2Vzc2lvbiA9IG9wZW5fc2Vzc2lvbigmY29ubmVjdGlvbik/OwogICAgYXBwbGljYXRpb25zCiAgICAgICAgLml0ZXIoKQogICAgICAgIC5maW5kX21hcCh8YXBwbGljYXRpb258IGxvb2t1cF9hcHBsaWNhdGlvbigmY29ubmVjdGlvbiwgJnNlc3Npb24sIGFwcGxpY2F0aW9uKSkKfQoKLy8vIGBTZXJ2aWNlLk9wZW5TZXNzaW9uKCJwbGFpbiIsICIiKWDvvJrmmI7mlofkvJror53vvIzmi7/liLDlkI7nu63lj5blr4bpkqXopoHnlKjnmoTkvJror53ot6/lvoTjgIIKZm4gb3Blbl9zZXNzaW9uKGNvbm5lY3Rpb246ICZDb25uZWN0aW9uKSAtPiBPcHRpb248T3duZWRPYmplY3RQYXRoPiB7CiAgICBsZXQgcmVwbHkgPSBjb25uZWN0aW9uCiAgICAgICAgLmNhbGxfbWV0aG9kKAogICAgICAgICAgICBTb21lKFNFQ1JFVF9TRVJWSUNFX05BTUUpLAogICAgICAgICAgICBTRUNSRVRfU0VSVklDRV9QQVRILAogICAgICAgICAgICBTb21lKFNFQ1JFVF9TRVJWSUNFX0lGQUNFKSwKICAgICAgICAgICAgIk9wZW5TZXNzaW9uIiwKICAgICAgICAgICAgJigicGxhaW4iLCBWYWx1ZTo6ZnJvbSgiIikpLAogICAgICAgICkKICAgICAgICAub2soKT87CiAgICBsZXQgKF9vdXRwdXQsIHNlc3Npb24pOiAoT3duZWRWYWx1ZSwgT3duZWRPYmplY3RQYXRoKSA9IHJlcGx5LmJvZHkoKS5kZXNlcmlhbGl6ZSgpLm9rKCk/OwogICAgU29tZShzZXNzaW9uKQp9CgovLy8gYFNlcnZpY2UuU2VhcmNoSXRlbXMoeyJhcHBsaWNhdGlvbiI6IDxuYW1lPn0pYO+8muaMieWxnuaAp+ajgOe0ou+8jOWPluW3suino+mUgeadoeebruWGjemAkOS4quWPluWAvOOAggpmbiBsb29rdXBfYXBwbGljYXRpb24oCiAgICBjb25uZWN0aW9uOiAmQ29ubmVjdGlvbiwKICAgIHNlc3Npb246ICZPd25lZE9iamVjdFBhdGgsCiAgICBhcHBsaWNhdGlvbjogJnN0ciwKKSAtPiBPcHRpb248U3RyaW5nPiB7CiAgICBsZXQgYXR0cmlidXRlczogSGFzaE1hcDwmc3RyLCAmc3RyPiA9CiAgICAgICAgWyhBUFBMSUNBVElPTl9BVFRSSUJVVEUsIGFwcGxpY2F0aW9uKV0uaW50b19pdGVyKCkuY29sbGVjdCgpOwogICAgbGV0IHJlcGx5ID0gY29ubmVjdGlvbgogICAgICAgIC5jYWxsX21ldGhvZCgKICAgICAgICAgICAgU29tZShTRUNSRVRfU0VSVklDRV9OQU1FKSwKICAgICAgICAgICAgU0VDUkVUX1NFUlZJQ0VfUEFUSCwKICAgICAgICAgICAgU29tZShTRUNSRVRfU0VSVklDRV9JRkFDRSksCiAgICAgICAgICAgICJTZWFyY2hJdGVtcyIsCiAgICAgICAgICAgICYoYXR0cmlidXRlcywpLAogICAgICAgICkKICAgICAgICAub2soKT87CiAgICBsZXQgKHVubG9ja2VkLCBfbG9ja2VkKTogKFZlYzxPd25lZE9iamVjdFBhdGg+LCBWZWM8T3duZWRPYmplY3RQYXRoPikgPQogICAgICAgIHJlcGx5LmJvZHkoKS5kZXNlcmlhbGl6ZSgpLm9rKCk/OwogICAgdW5sb2NrZWQKICAgICAgICAuaXRlcigpCiAgICAgICAgLmZpbmRfbWFwKHxpdGVtfCBpdGVtX3Bhc3N3b3JkKGNvbm5lY3Rpb24sIGl0ZW0sIHNlc3Npb24pKQp9CgovLy8gYEl0ZW0uR2V0U2VjcmV0KHNlc3Npb24pYO+8mui/lOWbniBgKHNlc3Npb24sIHBhcmFtZXRlcnMsIHZhbHVlLCBjb250ZW50X3R5cGUpYOOAggpmbiBpdGVtX3Bhc3N3b3JkKAogICAgY29ubmVjdGlvbjogJkNvbm5lY3Rpb24sCiAgICBpdGVtOiAmT3duZWRPYmplY3RQYXRoLAogICAgc2Vzc2lvbjogJk93bmVkT2JqZWN0UGF0aCwKKSAtPiBPcHRpb248U3RyaW5nPiB7CiAgICBsZXQgcmVwbHkgPSBjb25uZWN0aW9uCiAgICAgICAgLmNhbGxfbWV0aG9kKAogICAgICAgICAgICBTb21lKFNFQ1JFVF9TRVJWSUNFX05BTUUpLAogICAgICAgICAgICBpdGVtLmFzX3N0cigpLAogICAgICAgICAgICBTb21lKFNFQ1JFVF9JVEVNX0lGQUNFKSwKICAgICAgICAgICAgIkdldFNlY3JldCIsCiAgICAgICAgICAgICYoc2Vzc2lvbiwpLAogICAgICAgICkKICAgICAgICAub2soKT87CiAgICBsZXQgKF9zZXNzaW9uLCBfcGFyYW1ldGVycywgdmFsdWUsIF9jb250ZW50X3R5cGUpOiAoT3duZWRPYmplY3RQYXRoLCBWZWM8dTg+LCBWZWM8dTg+LCBTdHJpbmcpID0KICAgICAgICByZXBseS5ib2R5KCkuZGVzZXJpYWxpemUoKS5vaygpPzsKICAgIFN0cmluZzo6ZnJvbV91dGY4KHZhbHVlKS5vaygpCn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIG1pc3NpbmdfYXBwbGljYXRpb25fcmV0dXJuc19ub25lKCkgewogICAgICAgIC8vIOS4jeWtmOWcqOeahOWAmemAieWQje+8muacieWvhumSpeeOr+eahOeOr+Wig+i/lOWbniBOb25l77yI5p+l5LiN5Yiw77yJ77yM5rKh5pyJ5Lya6K+d5oC757q/IC8g5rKh5pyJCiAgICAgICAgLy8g5a+G6ZKl546v55qE546v5aKD5ZCM5qC36L+U5ZueIE5vbmXjgILml6Dorrrlk6rnp43mg4XlhrXpg73kuI3or6UgcGFuaWMg5oiW5oyC5L2P44CCCiAgICAgICAgbGV0IGZvdW5kID0gZmluZF9wYXNzd29yZCgmWyJ3b3JrYnVkZHktc3dpdGNoLW5vLXN1Y2gta2V5cmluZy1lbnRyeSJdKTsKICAgICAgICBhc3NlcnRfZXEhKGZvdW5kLCBOb25lKTsKICAgIH0KfQo=
+//! Linux Secret Service（`org.freedesktop.secrets`）直连读取：取 Chromium / Electron
+//! Safe Storage 存在系统密钥环里的密码。
+//!
+//! 为什么不再依赖 `secret-tool`：它来自 libsecret-tools，Ubuntu / Debian 默认不安装。
+//! 缺失时 Electron 明明已经把密码写进了 gnome-keyring，我们也读不到，切换账号只会报
+//! 「无法加载 Linux secret storage key（v11）」（issue #80）。这里直接走 D-Bus 协议，
+//! `zbus` 本就在 tauri 依赖图里，不引入新的下载。
+//!
+//! 只取「已解锁」条目：对锁定条目取值会拉起解锁弹窗并可能长时间阻塞，宁可让上层给出
+//! 明确错误，也不能把调用线程挂住。
+
+use std::collections::HashMap;
+use std::sync::mpsc;
+use std::time::Duration;
+
+use zbus::blocking::Connection;
+use zbus::zvariant::{OwnedObjectPath, OwnedValue, Value};
+
+/// 一次密钥环查询的总超时。D-Bus / 密钥环守护进程异常时不能挂住调用线程，
+/// 与 `process` 模块给 `secret-tool` 做超时兜底是同一个考虑。
+const LOOKUP_TIMEOUT: Duration = Duration::from_secs(10);
+
+const SECRET_SERVICE_NAME: &str = "org.freedesktop.secrets";
+const SECRET_SERVICE_PATH: &str = "/org/freedesktop/secrets";
+const SECRET_SERVICE_IFACE: &str = "org.freedesktop.Secret.Service";
+const SECRET_ITEM_IFACE: &str = "org.freedesktop.Secret.Item";
+
+/// Chromium / Electron 写入 Safe Storage 密码时使用的 Secret Service 属性名。
+const APPLICATION_ATTRIBUTE: &str = "application";
+
+/// 按 `application` 属性逐个候选名查密码（明文），返回第一个命中的。
+///
+/// 任何一步失败（没有会话总线、密钥环未实现、条目不存在等）都返回 `None`，
+/// 由调用方决定如何降级或报错。
+pub(crate) fn find_password(applications: &[&str]) -> Option<String> {
+    let applications: Vec<String> = applications.iter().map(|app| (*app).to_string()).collect();
+    let (sender, receiver) = mpsc::channel();
+    std::thread::spawn(move || {
+        let _ = sender.send(find_password_blocking(&applications));
+    });
+    receiver.recv_timeout(LOOKUP_TIMEOUT).ok().flatten()
+}
+
+fn find_password_blocking(applications: &[String]) -> Option<String> {
+    let connection = Connection::session().ok()?;
+    let session = open_session(&connection)?;
+    applications
+        .iter()
+        .find_map(|application| lookup_application(&connection, &session, application))
+}
+
+/// `Service.OpenSession("plain", "")`：明文会话，拿到后续取密钥要用的会话路径。
+fn open_session(connection: &Connection) -> Option<OwnedObjectPath> {
+    let reply = connection
+        .call_method(
+            Some(SECRET_SERVICE_NAME),
+            SECRET_SERVICE_PATH,
+            Some(SECRET_SERVICE_IFACE),
+            "OpenSession",
+            &("plain", Value::from("")),
+        )
+        .ok()?;
+    let (_output, session): (OwnedValue, OwnedObjectPath) = reply.body().deserialize().ok()?;
+    Some(session)
+}
+
+/// `Service.SearchItems({"application": <name>})`：按属性检索，取已解锁条目再逐个取值。
+fn lookup_application(
+    connection: &Connection,
+    session: &OwnedObjectPath,
+    application: &str,
+) -> Option<String> {
+    let attributes: HashMap<&str, &str> =
+        [(APPLICATION_ATTRIBUTE, application)].into_iter().collect();
+    let reply = connection
+        .call_method(
+            Some(SECRET_SERVICE_NAME),
+            SECRET_SERVICE_PATH,
+            Some(SECRET_SERVICE_IFACE),
+            "SearchItems",
+            &(attributes,),
+        )
+        .ok()?;
+    let (unlocked, _locked): (Vec<OwnedObjectPath>, Vec<OwnedObjectPath>) =
+        reply.body().deserialize().ok()?;
+    unlocked
+        .iter()
+        .find_map(|item| item_password(connection, item, session))
+}
+
+/// `Item.GetSecret(session)`：返回 `(session, parameters, value, content_type)`。
+fn item_password(
+    connection: &Connection,
+    item: &OwnedObjectPath,
+    session: &OwnedObjectPath,
+) -> Option<String> {
+    let reply = connection
+        .call_method(
+            Some(SECRET_SERVICE_NAME),
+            item.as_str(),
+            Some(SECRET_ITEM_IFACE),
+            "GetSecret",
+            &(session,),
+        )
+        .ok()?;
+    let (_session, _parameters, value, _content_type): (OwnedObjectPath, Vec<u8>, Vec<u8>, String) =
+        reply.body().deserialize().ok()?;
+    String::from_utf8(value).ok()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn missing_application_returns_none() {
+        // 不存在的候选名：有密钥环的环境返回 None（查不到），没有会话总线 / 没有
+        // 密钥环的环境同样返回 None。无论哪种情况都不该 panic 或挂住。
+        let found = find_password(&["workbuddy-switch-no-such-keyring-entry"]);
+        assert_eq!(found, None);
+    }
+}

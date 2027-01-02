@@ -1,1 +1,46 @@
-Ly8hIOeUn+aIkOS4gOS4qiB6aXAg5L6b5aSW6YOo77yIUHl0aG9uIGB6aXBmaWxlYO+8ieagoemqjOOAggovLyEKLy8hIOeUqOazle+8mmBjYXJnbyBydW4gLS1yZWxlYXNlIC1wIHdiLXN3aXRjaC1jb3JlIC0tZXhhbXBsZSB6aXBfcHJvYmUgLS0gPG91dC56aXA+YAovLyEKLy8hIOimhueblu+8muaZrumAmuaWh+acrOOAgeS4reaWh+i3r+W+hOOAgeS6jOi/m+WItuOAgeebruW9leadoeebruOAgeWPr+WOi+e8qeeahOWkp+aWh+acrOOAggoKdXNlIHN0ZDo6cGF0aDo6UGF0aEJ1ZjsKCnVzZSB3Yl9zd2l0Y2hfY29yZTo6bW9kdWxlczo6emlwd3JpdGVyOjpaaXBXcml0ZXI7CgpmbiBtYWluKCkgewogICAgbGV0IG91dDogUGF0aEJ1ZiA9IHN0ZDo6ZW52OjphcmdzKCkKICAgICAgICAubnRoKDEpCiAgICAgICAgLm1hcChQYXRoQnVmOjpmcm9tKQogICAgICAgIC51bndyYXBfb3JfZWxzZSh8fCBQYXRoQnVmOjpmcm9tKCJGOi90bXAvemlwLXByb2JlLnppcCIpKTsKCiAgICBsZXQgbXV0IHogPSBaaXBXcml0ZXI6OmNyZWF0ZSgmb3V0KS5leHBlY3QoImNyZWF0ZSIpOwoKICAgIHouYWRkX2ZpbGUoImEudHh0IiwgYiJoZWxsbyB3b3JsZFxuIiwgdHJ1ZSkuZXhwZWN0KCJhLnR4dCIpOwogICAgei5hZGRfZmlsZSgKICAgICAgICAi5Lit5paH55uu5b2VL+S4reaWh+aWh+S7ti50eHQiLAogICAgICAgICLov5nmmK8gVVRGLTgg5paH5Lu25ZCN5LiO5YaF5a6555qE5rWL6K+V44CCXG4iLmFzX2J5dGVzKCksCiAgICAgICAgdHJ1ZSwKICAgICkKICAgIC5leHBlY3QoInpoIik7CgogICAgLy8g5Lyq6ZqP5py65pWw5o2uIOKAlOKAlCBkZWZsYXRlIOS8muWPmOWkp++8jOW6lOiHquWKqOWbnuiQvSBzdG9yZWQKICAgIGxldCBub2lzZTogVmVjPHU4PiA9ICgwLi40MDk2dTMyKQogICAgICAgIC5tYXAofGl8IChpLndyYXBwaW5nX211bCgyXzY1NF80MzVfNzYxKSA+PiAyNCkgYXMgdTgpCiAgICAgICAgLmNvbGxlY3QoKTsKICAgIHouYWRkX2ZpbGUoImJpbi9ub2lzZS5iaW4iLCAmbm9pc2UsIHRydWUpLmV4cGVjdCgibm9pc2UiKTsKCiAgICAvLyDpq5jlj6/ljovnvKnvvJoxIE1CIOeahOmHjeWkjeaWh+acrAogICAgbGV0IGJpZyA9ICJBQkNERUZHSElKIi5yZXBlYXQoMTAwXzAwMCk7CiAgICB6LmFkZF9maWxlKCJiaWcvcmVwZWF0LnR4dCIsIGJpZy5hc19ieXRlcygpLCB0cnVlKS5leHBlY3QoImJpZyIpOwoKICAgIHouYWRkX2RpcigiZW1wdHktZGlyIikuZXhwZWN0KCJkaXIiKTsKCiAgICAvLyDmt7HlsYLnm67lvZXmoJEKICAgIHouYWRkX2ZpbGUoImRlZXAvYS9iL2MvZC50eHQiLCBiImRlZXBcbiIsIHRydWUpLmV4cGVjdCgiZGVlcCIpOwoKICAgIGxldCBzaXplID0gei5maW5pc2goKS5leHBlY3QoImZpbmlzaCIpOwogICAgcHJpbnRsbiEoIm91dD17fSIsIG91dC5kaXNwbGF5KCkpOwogICAgcHJpbnRsbiEoInNpemU9e3NpemV9Iik7CiAgICBwcmludGxuISgibm9pc2VfbGVuPXt9IGJpZ19sZW49e30iLCBub2lzZS5sZW4oKSwgYmlnLmxlbigpKTsKfQo=
+//! 生成一个 zip 供外部（Python `zipfile`）校验。
+//!
+//! 用法：`cargo run --release -p wb-switch-core --example zip_probe -- <out.zip>`
+//!
+//! 覆盖：普通文本、中文路径、二进制、目录条目、可压缩的大文本。
+
+use std::path::PathBuf;
+
+use wb_switch_core::modules::zipwriter::ZipWriter;
+
+fn main() {
+    let out: PathBuf = std::env::args()
+        .nth(1)
+        .map(PathBuf::from)
+        .unwrap_or_else(|| PathBuf::from("F:/tmp/zip-probe.zip"));
+
+    let mut z = ZipWriter::create(&out).expect("create");
+
+    z.add_file("a.txt", b"hello world\n", true).expect("a.txt");
+    z.add_file(
+        "中文目录/中文文件.txt",
+        "这是 UTF-8 文件名与内容的测试。\n".as_bytes(),
+        true,
+    )
+    .expect("zh");
+
+    // 伪随机数据 —— deflate 会变大，应自动回落 stored
+    let noise: Vec<u8> = (0..4096u32)
+        .map(|i| (i.wrapping_mul(2_654_435_761) >> 24) as u8)
+        .collect();
+    z.add_file("bin/noise.bin", &noise, true).expect("noise");
+
+    // 高可压缩：1 MB 的重复文本
+    let big = "ABCDEFGHIJ".repeat(100_000);
+    z.add_file("big/repeat.txt", big.as_bytes(), true).expect("big");
+
+    z.add_dir("empty-dir").expect("dir");
+
+    // 深层目录树
+    z.add_file("deep/a/b/c/d.txt", b"deep\n", true).expect("deep");
+
+    let size = z.finish().expect("finish");
+    println!("out={}", out.display());
+    println!("size={size}");
+    println!("noise_len={} big_len={}", noise.len(), big.len());
+}

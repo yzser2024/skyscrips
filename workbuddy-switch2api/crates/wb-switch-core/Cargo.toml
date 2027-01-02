@@ -1,1 +1,41 @@
-W3BhY2thZ2VdCm5hbWUgPSAid2Itc3dpdGNoLWNvcmUiCnZlcnNpb24ud29ya3NwYWNlID0gdHJ1ZQplZGl0aW9uID0gIjIwMjEiCmF1dGhvcnMgPSBbImN2LXN1cGVyZGluZyJdCnJlcG9zaXRvcnkgPSAiaHR0cHM6Ly9naXRodWIuY29tL2N2LXN1cGVyZGluZy9Xb3JrQnVkZHktU3dpdGNoMmFwaSIKbGljZW5zZSA9ICJNSVQiCmRlc2NyaXB0aW9uID0gIndiLXN3aXRjaCDmoLjlv4PpgLvovpHvvIjotKblj7cv5YiH5o2iL+S8muivnS/nrb7liLAv5pu05paw77yJ77yM5LiN5L6d6LWWIFRhdXJp77yM5Y+v6KKr5qGM6Z2i56uv5LiOIEhUVFAgc2VydmVyIOWkjeeUqCIKCltkZXBlbmRlbmNpZXNdCiMg5b2S5qGj77ya6Ieq5bex5YaZIHppcO+8iHN0b3JlZC9kZWZsYXRl77yJ77yM6YG/5YWN5byV5YWlIHppcCBjcmF0Ze+8iOWug+aLiSB6b3BmbGnvvIznprvnur/oo4XkuI3kuobvvInjgIIKZmxhdGUyID0gIjEiCmNyYzMyZmFzdCA9ICIxIgpzZXJkZSA9IHsgdmVyc2lvbiA9ICIxIiwgZmVhdHVyZXMgPSBbImRlcml2ZSJdIH0Kc2VyZGVfanNvbiA9ICIxIgpyZXF3ZXN0ID0geyB2ZXJzaW9uID0gIjAuMTIiLCBkZWZhdWx0LWZlYXR1cmVzID0gZmFsc2UsIGZlYXR1cmVzID0gWyJqc29uIiwgInJ1c3Rscy10bHMiLCAic3RyZWFtIiwgInN5c3RlbS1wcm94eSJdIH0KdG9raW8gPSB7IHZlcnNpb24gPSAiMSIsIGZlYXR1cmVzID0gWyJydCIsICJydC1tdWx0aS10aHJlYWQiLCAic3luYyIsICJ0aW1lIiwgIm1hY3JvcyIsICJuZXQiLCAicHJvY2VzcyIsICJpby11dGlsIl0gfQp1dWlkID0geyB2ZXJzaW9uID0gIjEiLCBmZWF0dXJlcyA9IFsidjQiLCAidjUiXSB9CmRpcnMgPSAiNSIKY2hyb25vID0gIjAuNCIKYXh1bSA9ICIwLjciCmZ1dHVyZXMgPSAiMC4zIgpieXRlcyA9ICIxIgpydXNxbGl0ZSA9IHsgdmVyc2lvbiA9ICIwLjMyIiwgZmVhdHVyZXMgPSBbImJ1bmRsZWQiLCAiYmFja3VwIl0gfQoKIyBDb2RlQnVkZHkgQ04gSURFIFNhZmUgU3RvcmFnZSAoc3RhdGUudnNjZGIgc2VjcmV0IGluamVjdCkKYWVzID0gIjAuOCIKY2JjID0gIjAuMSIKcGJrZGYyID0gIjAuMTIiCnNoYTEgPSAiMC4xMCIKYWVzLWdjbSA9ICIwLjEwIgpiYXNlNjQgPSAiMC4yMiIKClt0YXJnZXQuJ2NmZyh3aW5kb3dzKScuZGVwZW5kZW5jaWVzXQp3aW5kb3dzID0geyB2ZXJzaW9uID0gIjAuNTgiLCBmZWF0dXJlcyA9IFsiV2luMzJfRm91bmRhdGlvbiIsICJXaW4zMl9TZWN1cml0eV9BdXRob3JpemF0aW9uIiwgIldpbjMyX1NlY3VyaXR5X0NyeXB0b2dyYXBoeSJdIH0KCiMgTGludXgg5a+G6ZKl546v77ya55u05o6l5oyJIFNlY3JldCBTZXJ2aWNl77yIRC1CdXPvvInljY/orq7or7sgU2FmZSBTdG9yYWdlIOWvhuegge+8jAojIOS4jeS+nei1lum7mOiupOS4jeWuieijheeahCBzZWNyZXQtdG9vbO+8iOS4iua4uCBpc3N1ZSAjODDvvInjgIJ6YnVzIDUuMTkuMCDlt7LlnKgKIyDkvp3otZblm74gLyBDYXJnby5sb2NrIOmHjO+8jOWPquWkmuS4gOadoeS+nei1lui+ue+8jOS4jeaWsOWinuS4i+i9veOAggpbdGFyZ2V0LidjZmcodGFyZ2V0X29zID0gImxpbnV4IiknLmRlcGVuZGVuY2llc10KemJ1cyA9ICI1Igo=
+[package]
+name = "wb-switch-core"
+version.workspace = true
+edition = "2021"
+authors = ["cv-superding"]
+repository = "https://github.com/cv-superding/WorkBuddy-Switch2api"
+license = "MIT"
+description = "wb-switch 核心逻辑（账号/切换/会话/签到/更新），不依赖 Tauri，可被桌面端与 HTTP server 复用"
+
+[dependencies]
+# 归档：自己写 zip（stored/deflate），避免引入 zip crate（它拉 zopfli，离线装不了）。
+flate2 = "1"
+crc32fast = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "stream", "system-proxy"] }
+tokio = { version = "1", features = ["rt", "rt-multi-thread", "sync", "time", "macros", "net", "process", "io-util"] }
+uuid = { version = "1", features = ["v4", "v5"] }
+dirs = "5"
+chrono = "0.4"
+axum = "0.7"
+futures = "0.3"
+bytes = "1"
+rusqlite = { version = "0.32", features = ["bundled", "backup"] }
+
+# CodeBuddy CN IDE Safe Storage (state.vscdb secret inject)
+aes = "0.8"
+cbc = "0.1"
+pbkdf2 = "0.12"
+sha1 = "0.10"
+aes-gcm = "0.10"
+base64 = "0.22"
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.58", features = ["Win32_Foundation", "Win32_Security_Authorization", "Win32_Security_Cryptography"] }
+
+# Linux 密钥环：直接按 Secret Service（D-Bus）协议读 Safe Storage 密码，
+# 不依赖默认不安装的 secret-tool（上游 issue #80）。zbus 5.19.0 已在
+# 依赖图 / Cargo.lock 里，只多一条依赖边，不新增下载。
+[target.'cfg(target_os = "linux")'.dependencies]
+zbus = "5"

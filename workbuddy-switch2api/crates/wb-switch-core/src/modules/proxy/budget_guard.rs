@@ -1,1 +1,384 @@
-Ly8hIExvY2FsIHRva2VuIGJ1ZGdldHMgYW5kIHNhZmUgaGFuZGxpbmcgb2YgYSBib3VuZCBzZXNzaW9uIGFmdGVyIGEgbW9kZWwgbGltaXQuCnVzZSBzdXBlcjo6KjsKCnB1YihzdXBlcikgZm4gdmFsaWRhdGUoZW5kcG9pbnQ6ICZtdXQgRW5kcG9pbnQpIC0+IFJlc3VsdDwoKSwgU3RyaW5nPiB7CiAgICBtb2RlbF9idWRnZXQ6OnZhbGlkYXRlX3J1bGVzKCZtdXQgZW5kcG9pbnQubW9kZWxfYnVkZ2V0cyk/OwogICAgZm9yIHJ1bGUgaW4gJmVuZHBvaW50Lm1vZGVsX2J1ZGdldHMgewogICAgICAgIGxldCByZXNvbHZlZCA9IHJlc29sdmVfbW9kZWxfYWxpYXMoJmVuZHBvaW50LmFsaWFzZXMsICZydWxlLm1vZGVsKTsKICAgICAgICBpZiByZXNvbHZlZCAhPSBydWxlLm1vZGVsCiAgICAgICAgICAgIHx8IG1vZGVsX3JvdXRpbmc6OnJlc2VydmVkKCZydWxlLm1vZGVsKQogICAgICAgICAgICB8fCBsb2NhbF9pbmZlcmVuY2U6OmlzX2xvY2FsKCZydWxlLm1vZGVsKQogICAgICAgIHsKICAgICAgICAgICAgcmV0dXJuIEVycihmb3JtYXQhKAogICAgICAgICAgICAgICAgIuaooeWei+mihOeul+mcgOimgeWhq+WGmeWunumZheS6keerr+aooeWeiyBJRO+8jOW9k+WJjeWhq+WGmeeahOaYryB7fSIsCiAgICAgICAgICAgICAgICBydWxlLm1vZGVsCiAgICAgICAgICAgICkpOwogICAgICAgIH0KICAgIH0KICAgIE9rKCgpKQp9CgplbnVtIEJsb2NrS2luZCB7CiAgICBQYXVzZWQgeyBwYXVzZV9wZXJjZW50OiB1OCwgcmVzdW1lX2F0OiBpNjQgfSwKICAgIFVuYXZhaWxhYmxlLAogICAgUHJvdmlkZXJMaW1pdCB7IGFjY291bnQ6IFN0cmluZywgcmVzdW1lX2F0OiBpNjQgfSwKfQoKcHViKHN1cGVyKSBzdHJ1Y3QgQnVkZ2V0QmxvY2sgewogICAgbW9kZWw6IFN0cmluZywKICAgIGtpbmQ6IEJsb2NrS2luZCwKfQoKaW1wbCBCdWRnZXRCbG9jayB7CiAgICBmbiByZXN1bWVfYXQoJnNlbGYpIC0+IE9wdGlvbjxpNjQ+IHsKICAgICAgICBtYXRjaCBzZWxmLmtpbmQgewogICAgICAgICAgICBCbG9ja0tpbmQ6OlBhdXNlZCB7IHJlc3VtZV9hdCwgLi4gfQogICAgICAgICAgICB8IEJsb2NrS2luZDo6UHJvdmlkZXJMaW1pdCB7IHJlc3VtZV9hdCwgLi4gfSA9PiBTb21lKHJlc3VtZV9hdCksCiAgICAgICAgICAgIEJsb2NrS2luZDo6VW5hdmFpbGFibGUgPT4gTm9uZSwKICAgICAgICB9CiAgICB9CgogICAgcHViKHN1cGVyKSBmbiByZXNwb25zZShzZWxmKSAtPiBSZXNwb25zZSB7CiAgICAgICAgbGV0IChzdGF0dXMsIG1lc3NhZ2UsIGtpbmQsIGNvZGUsIHJlc3VtZV9hdCkgPSBtYXRjaCBzZWxmLmtpbmQgewogICAgICAgICAgICBCbG9ja0tpbmQ6OlVuYXZhaWxhYmxlID0+ICgKICAgICAgICAgICAgICAgIFN0YXR1c0NvZGU6OlNFUlZJQ0VfVU5BVkFJTEFCTEUsCiAgICAgICAgICAgICAgICAi5pys5Zyw5qih5Z6L6aKE566X6LSm5pys5pqC5LiN5Y+v55So77yM5bey5pqC5YGc5Y+R6YCB44CC6K+35qC45a+555So6YeP6aG15Lit55qE6LSm5pys6ZSZ6K+v5ZCO6YeN6K+V44CCIgogICAgICAgICAgICAgICAgICAgIC50b19zdHJpbmcoKSwKICAgICAgICAgICAgICAgICJsb2NhbF9tb2RlbF9idWRnZXQiLAogICAgICAgICAgICAgICAgIm1vZGVsX2J1ZGdldF91bmF2YWlsYWJsZSIsCiAgICAgICAgICAgICAgICBOb25lLAogICAgICAgICAgICApLAogICAgICAgICAgICBCbG9ja0tpbmQ6OlBhdXNlZCB7CiAgICAgICAgICAgICAgICBwYXVzZV9wZXJjZW50LAogICAgICAgICAgICAgICAgcmVzdW1lX2F0LAogICAgICAgICAgICB9ID0+ICgKICAgICAgICAgICAgICAgIFN0YXR1c0NvZGU6OlRPT19NQU5ZX1JFUVVFU1RTLAogICAgICAgICAgICAgICAgZm9ybWF0ISgKICAgICAgICAgICAgICAgICAgICAi5qih5Z6LIHt9IOW3sui+vuWIsOacrOacuuiuvue9rueahCB7fSUg6aKE566X5pqC5YGc6ZiI5YC844CC6K+35YWI5L+d5a2Y6aG555uu5pel5b+X5ZKM5Lqk5o6l6K6w5b2V77yM5YaN562J5b6F56qX5Y+j5oGi5aSN5oiW5paw5bu65Lya6K+d6YCJ5oup5YW25LuW5Y+v55So6LSm5Y+377yb5b2T5YmN5Lya6K+d5LiN5Lya6Ieq5Yqo6L+B56e75Yiw5YW25LuW6LSm5Y+344CCIiwKICAgICAgICAgICAgICAgICAgICBzZWxmLm1vZGVsLCBwYXVzZV9wZXJjZW50LAogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICJsb2NhbF9tb2RlbF9idWRnZXQiLAogICAgICAgICAgICAgICAgIm1vZGVsX2J1ZGdldF9wYXVzZWQiLAogICAgICAgICAgICAgICAgU29tZShyZXN1bWVfYXQpLAogICAgICAgICAgICApLAogICAgICAgICAgICBCbG9ja0tpbmQ6OlByb3ZpZGVyTGltaXQgewogICAgICAgICAgICAgICAgYWNjb3VudCwKICAgICAgICAgICAgICAgIHJlc3VtZV9hdCwKICAgICAgICAgICAgfSA9PiAoCiAgICAgICAgICAgICAgICBTdGF0dXNDb2RlOjpUT09fTUFOWV9SRVFVRVNUUywKICAgICAgICAgICAgICAgIGZvcm1hdCEoCiAgICAgICAgICAgICAgICAgICAgIui0puWPt+OAjHthY2NvdW50feOAjeeahOaooeWeiyB7fSDlt7Lop6blj5HkuIrmuLjpop3luqbmiJbpopHnjofpmZDliLbjgILkuLrpgb/lhY3lkIzkuIDkvJror53ot6jotKblj7fnu6fnu63vvIzlvZPliY3nu5HlrprkvJror53lt7LlgZzmraLlj5HpgIHjgILor7flhYjkv53lrZjpobnnm67ml6Xlv5flkozkuqTmjqXorrDlvZXvvIzlho3nrYnlvoXmgaLlpI3miJbmlrDlu7rkvJror53jgIIiLAogICAgICAgICAgICAgICAgICAgIHNlbGYubW9kZWwsCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgInVwc3RyZWFtX21vZGVsX2xpbWl0IiwKICAgICAgICAgICAgICAgICJtb2RlbF9xdW90YV9leGhhdXN0ZWQiLAogICAgICAgICAgICAgICAgU29tZShyZXN1bWVfYXQpLAogICAgICAgICAgICApLAogICAgICAgIH07CiAgICAgICAgbGV0IG11dCByZXNwb25zZSA9ICgKICAgICAgICAgICAgc3RhdHVzLAogICAgICAgICAgICBKc29uKGpzb24hKHsiZXJyb3IiOiB7CiAgICAgICAgICAgICAgICAibWVzc2FnZSI6IG1lc3NhZ2UsCiAgICAgICAgICAgICAgICAidHlwZSI6IGtpbmQsCiAgICAgICAgICAgICAgICAiY29kZSI6IGNvZGUsCiAgICAgICAgICAgICAgICAibW9kZWwiOiBzZWxmLm1vZGVsLAogICAgICAgICAgICAgICAgInJlc3VtZV9hdF9tcyI6IHJlc3VtZV9hdCwKICAgICAgICAgICAgICAgICJoYW5kb2ZmX3JlcXVpcmVkIjogdHJ1ZSwKICAgICAgICAgICAgfX0pKSwKICAgICAgICApCiAgICAgICAgICAgIC5pbnRvX3Jlc3BvbnNlKCk7CiAgICAgICAgaWYgbGV0IFNvbWUodW50aWwpID0gcmVzdW1lX2F0IHsKICAgICAgICAgICAgbGV0IHNlY29uZHMgPSB1bnRpbC5zYXR1cmF0aW5nX3N1Yihub3dfbXNfaTY0KCkpLnNhdHVyYXRpbmdfYWRkKDk5OSkgLyAxMDAwOwogICAgICAgICAgICBpZiBsZXQgT2sodmFsdWUpID0gSGVhZGVyVmFsdWU6OmZyb21fc3RyKCZzZWNvbmRzLm1heCgxKS50b19zdHJpbmcoKSkgewogICAgICAgICAgICAgICAgcmVzcG9uc2UuaGVhZGVyc19tdXQoKS5pbnNlcnQoIlJldHJ5LUFmdGVyIiwgdmFsdWUpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJlc3BvbnNlCiAgICB9Cn0KCnB1YihzdXBlcikgZm4gYWNjb3VudF9ibG9ja2VkKAogICAgY2ZnOiAmUHJveHlDb25maWcsCiAgICBlZGl0aW9uOiBFZGl0aW9uLAogICAgdWlkOiAmc3RyLAogICAgbW9kZWw6ICZzdHIsCikgLT4gT3B0aW9uPEJ1ZGdldEJsb2NrPiB7CiAgICBsZXQgcnVsZSA9IGNmZwogICAgICAgIC5lbmRwb2ludChlZGl0aW9uKQogICAgICAgIC5tb2RlbF9idWRnZXRzCiAgICAgICAgLml0ZXIoKQogICAgICAgIC5maW5kKHxydWxlfCBydWxlLm1vZGVsID09IG1vZGVsKT87CiAgICBsZXQgKHJlc3VtZV9hdCwgdW5hdmFpbGFibGUpID0KICAgICAgICBtYXRjaCBtb2RlbF9idWRnZXQ6OmRlY2lzaW9uKGVkaXRpb24sIHVpZCwgbW9kZWwsIHJ1bGUsIG5vd19tc19pNjQoKSkgewogICAgICAgICAgICBPayhOb25lKSA9PiByZXR1cm4gTm9uZSwKICAgICAgICAgICAgT2soU29tZSh1bnRpbCkpID0+ICh1bnRpbCwgZmFsc2UpLAogICAgICAgICAgICBFcnIoXykgPT4gKG5vd19tc19pNjQoKSwgdHJ1ZSksCiAgICAgICAgfTsKICAgIFNvbWUoQnVkZ2V0QmxvY2sgewogICAgICAgIG1vZGVsOiBtb2RlbC50b19zdHJpbmcoKSwKICAgICAgICBraW5kOiBpZiB1bmF2YWlsYWJsZSB7CiAgICAgICAgICAgIEJsb2NrS2luZDo6VW5hdmFpbGFibGUKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBCbG9ja0tpbmQ6OlBhdXNlZCB7CiAgICAgICAgICAgICAgICBwYXVzZV9wZXJjZW50OiBydWxlLnBhdXNlX3BlcmNlbnQsCiAgICAgICAgICAgICAgICByZXN1bWVfYXQsCiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgfSkKfQoKcHViKHN1cGVyKSBmbiBwYXVzZWQoCiAgICBjZmc6ICZQcm94eUNvbmZpZywKICAgIGVkaXRpb246IEVkaXRpb24sCiAgICB1aWQ6ICZzdHIsCiAgICBtb2RlbDogT3B0aW9uPCZzdHI+LAopIC0+IGJvb2wgewogICAgbW9kZWwuaXNfc29tZV9hbmQofG1vZGVsfCBhY2NvdW50X2Jsb2NrZWQoY2ZnLCBlZGl0aW9uLCB1aWQsIG1vZGVsKS5pc19zb21lKCkpCn0KCmZuIHByb3ZpZGVyX21vZGVsX2xpbWl0KAogICAgcG9vbDogJlBvb2wsCiAgICBlZGl0aW9uOiBFZGl0aW9uLAogICAgdWlkOiAmc3RyLAogICAgbW9kZWw6ICZzdHIsCikgLT4gT3B0aW9uPGk2ND4gewogICAgbGV0IG5vdyA9IHN0ZDo6dGltZTo6SW5zdGFudDo6bm93KCk7CiAgICBsZXQgbm93X21zID0gbm93X21zX2k2NCgpOwogICAgcG9vbC5sZWFzZXMuaXRlcigpLmZpbmRfbWFwKHxzbG90fCB7CiAgICAgICAgbGV0IGxlYXNlID0gc2xvdC5sb2NrKCkub2soKT87CiAgICAgICAgaWYgbGVhc2UuZWRpdGlvbiAhPSBlZGl0aW9uIHx8IGxlYXNlLnVpZCAhPSB1aWQgewogICAgICAgICAgICByZXR1cm4gTm9uZTsKICAgICAgICB9CiAgICAgICAgbGV0IHVudGlsID0gbGVhc2UubW9kZWxfY29vbGRvd25zLmdldChtb2RlbCk/OwogICAgICAgIGlmICp1bnRpbCA8PSBub3cgewogICAgICAgICAgICByZXR1cm4gTm9uZTsKICAgICAgICB9CiAgICAgICAgU29tZShub3dfbXMuc2F0dXJhdGluZ19hZGQodW50aWwuc2F0dXJhdGluZ19kdXJhdGlvbl9zaW5jZShub3cpLmFzX21pbGxpcygpIGFzIGk2NCkpCiAgICB9KQp9CgovLy8gUGF1c2UgYW4gYWxyZWFkeS1ib3VuZCBjb252ZXJzYXRpb24gaW5zdGVhZCBvZiBzaWxlbnRseSBjb250aW51aW5nIGl0IG9uCi8vLyBhbm90aGVyIGFjY291bnQuIEFuIGV4cGlyZWQgYmluZGluZyB3aXRob3V0IGFuIGFjdGl2ZSBwYXVzZSwgb3IgYSBicmFuZC1uZXcKLy8vIGNvbnZlcnNhdGlvbiwgbWF5IHNlbGVjdCBhbnkgZWxpZ2libGUgYWNjb3VudCBub3JtYWxseS4gV2hpbGUgYSBwYXVzZSBpcwovLy8gYWN0aXZlLCBrZWVwIHRoZSBiaW5kaW5nIHVudGlsIGl0cyByZXNldCB0aW1lIHBsdXMgdGhlIHJvbGxpbmcgc3RpY2t5IFRUTC4KcHViKHN1cGVyKSBmbiBzZXNzaW9uX2Jsb2NrZWQoCiAgICBzdDogJkFwcFN0YXRlLAogICAgbW9kZWw6ICZzdHIsCiAgICBzZXNzaW9uOiBPcHRpb248JnN0cj4sCikgLT4gT3B0aW9uPEJ1ZGdldEJsb2NrPiB7CiAgICBsZXQgc2Vzc2lvbiA9IHNlc3Npb24/OwogICAgbGV0IHN0aWNreV9rZXkgPSBmb3JtYXQhKCJ7fTp7c2Vzc2lvbn0iLCBzdC5lZGl0aW9uLmtleSgpKTsKICAgIGxldCBib3VuZF91aWQgPSB7CiAgICAgICAgbGV0IHN0aWNreSA9IHN0LnBvb2wuc3RpY2t5LmxvY2soKS5vaygpPzsKICAgICAgICBsZXQgKHVpZCwgXykgPSBzdGlja3kuZ2V0KCZzdGlja3lfa2V5KT87CiAgICAgICAgdWlkLmNsb25lKCkKICAgIH07CiAgICBsZXQgYmxvY2sgPSBhY2NvdW50X2Jsb2NrZWQoJnN0LmNmZywgc3QuZWRpdGlvbiwgJmJvdW5kX3VpZCwgbW9kZWwpLm9yX2Vsc2UofHwgewogICAgICAgIHByb3ZpZGVyX21vZGVsX2xpbWl0KCZzdC5wb29sLCBzdC5lZGl0aW9uLCAmYm91bmRfdWlkLCBtb2RlbCkubWFwKHxyZXN1bWVfYXR8IHsKICAgICAgICAgICAgQnVkZ2V0QmxvY2sgewogICAgICAgICAgICAgICAgbW9kZWw6IG1vZGVsLnRvX3N0cmluZygpLAogICAgICAgICAgICAgICAga2luZDogQmxvY2tLaW5kOjpQcm92aWRlckxpbWl0IHsKICAgICAgICAgICAgICAgICAgICBhY2NvdW50OiBib3VuZF91aWQsCiAgICAgICAgICAgICAgICAgICAgcmVzdW1lX2F0LAogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgfQogICAgICAgIH0pCiAgICB9KT87CgogICAgLy8gQSAzMC1taW51dGUgc3RpY2t5IFRUTCBpcyBzaG9ydGVyIHRoYW4gbW9zdCBxdW90YSB3aW5kb3dzLiBLZWVwIHRoZQogICAgLy8gb3JpZ2luYWwgYmluZGluZyBhbGl2ZSBhdCBsZWFzdCB0aHJvdWdoIHRoZSByZXBvcnRlZCByZXNldCBzbyByZWNvdmVyeQogICAgLy8gY2Fubm90IHNpbGVudGx5IHJvdGF0ZSB0aGlzIGNvbnZlcnNhdGlvbiB0byBhbm90aGVyIGFjY291bnQgb24gcmV0cnkuCiAgICBsZXQgcmVzdW1lX2luX21zID0gYmxvY2sKICAgICAgICAucmVzdW1lX2F0KCkKICAgICAgICAubWFwKHx1bnRpbHwgdW50aWwuc2F0dXJhdGluZ19zdWIobm93X21zX2k2NCgpKS5tYXgoMCkgYXMgdTY0KQogICAgICAgIC51bndyYXBfb3IoMCk7CiAgICBsZXQgcmVmcmVzaGVkID0gc3RkOjp0aW1lOjpJbnN0YW50Ojpub3coKQogICAgICAgICsgU1RJQ0tZX1RUTAogICAgICAgICsgc3RkOjp0aW1lOjpEdXJhdGlvbjo6ZnJvbV9taWxsaXMocmVzdW1lX2luX21zKTsKICAgIGlmIGxldCBPayhtdXQgc3RpY2t5KSA9IHN0LnBvb2wuc3RpY2t5LmxvY2soKSB7CiAgICAgICAgaWYgbGV0IFNvbWUoKF8sIGV4cGlyZXMpKSA9IHN0aWNreS5nZXRfbXV0KCZzdGlja3lfa2V5KSB7CiAgICAgICAgICAgICpleHBpcmVzID0gKCpleHBpcmVzKS5tYXgocmVmcmVzaGVkKTsKICAgICAgICB9CiAgICB9CiAgICBTb21lKGJsb2NrKQp9CgovLy8gT25seSByZXBvcnQgYnVkZ2V0IGV4aGF1c3Rpb24gd2hlbiBldmVyeSBhY2NvdW50IGluIHRoaXMgZWRpdGlvbiBpcyBibG9ja2VkCi8vLyBsb2NhbGx5LiBBIG1lcmVseSBidXN5IG9yIGNyZWRpdC1wcm90ZWN0ZWQgdW5wYXVzZWQgYWNjb3VudCBtdXN0IHJldGFpbiBpdHMKLy8vIG5vcm1hbCBjYXBhY2l0eSBlcnJvci4KcHViKHN1cGVyKSBmbiBwb29sX2Jsb2NrZWQoc3Q6ICZBcHBTdGF0ZSwgbW9kZWw6ICZzdHIpIC0+IE9wdGlvbjxCdWRnZXRCbG9jaz4gewogICAgbGV0IG11dCBmb3VuZCA9IGZhbHNlOwogICAgbGV0IG11dCBmaXJzdF9ibG9jayA9IE5vbmU7CiAgICBmb3Igc2xvdCBpbiAmc3QucG9vbC5sZWFzZXMgewogICAgICAgIGxldCBsZWFzZSA9IHNsb3QubG9jaygpLm9rKCk/OwogICAgICAgIGlmIGxlYXNlLmVkaXRpb24gIT0gc3QuZWRpdGlvbiB7CiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgIH0KICAgICAgICBmb3VuZCA9IHRydWU7CiAgICAgICAgbGV0IFNvbWUoYmxvY2spID0gYWNjb3VudF9ibG9ja2VkKCZzdC5jZmcsIHN0LmVkaXRpb24sICZsZWFzZS51aWQsIG1vZGVsKSBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuIE5vbmU7CiAgICAgICAgfTsKICAgICAgICBpZiBmaXJzdF9ibG9jay5pc19ub25lKCkgewogICAgICAgICAgICBmaXJzdF9ibG9jayA9IFNvbWUoYmxvY2spOwogICAgICAgIH0KICAgIH0KICAgIGlmIGZvdW5kIHsKICAgICAgICBmaXJzdF9ibG9jawogICAgfSBlbHNlIHsKICAgICAgICBOb25lCiAgICB9Cn0KCnB1YihzdXBlcikgZm4gcmVjb3JkKG1ldGE6ICZVc2FnZU1ldGEsIHVzYWdlOiBPcHRpb248JlZhbHVlPikgewogICAgaWYgbGV0IEVycihlcnJvcikgPQogICAgICAgIG1vZGVsX2J1ZGdldDo6cmVjb3JkX3VzYWdlKG1ldGEuZWRpdGlvbiwgJm1ldGEudWlkLCAmbWV0YS5tb2RlbCwgdXNhZ2UsIG5vd19tc19pNjQoKSkKICAgIHsKICAgICAgICBlcHJpbnRsbiEoIlvmqKHlnovpooTnrpddIOeUqOmHj+WwmuacquaMgeS5heWMlu+8jOWQjue7remihOeul+aooeWei+ivt+axguWwhuS/neaKpOaAp+aaguWBnDoge2Vycm9yfSIpOwogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBidWRnZXRfcnVsZXNfb25seV9hY2NlcHRfZXhhY3RfY2xvdWRfbW9kZWxfaWRzKCkgewogICAgICAgIGxldCBtdXQgZW5kcG9pbnQgPSBFbmRwb2ludDo6ZGVmYXVsdCgpOwogICAgICAgIGZvciBpbnZhbGlkIGluIFsid29ya2J1ZGR5LWF1dG8iLCAib2xsYW1hL3F3ZW4iLCAiZmFzdCJdIHsKICAgICAgICAgICAgZW5kcG9pbnQubW9kZWxfYnVkZ2V0cyA9IHZlYyFbbW9kZWxfYnVkZ2V0OjpNb2RlbEJ1ZGdldFJ1bGUgewogICAgICAgICAgICAgICAgbW9kZWw6IGludmFsaWQudG9fc3RyaW5nKCksCiAgICAgICAgICAgICAgICBsaW1pdF90b2tlbnM6IDFfMDAwLAogICAgICAgICAgICAgICAgd2luZG93X2hvdXJzOiAyNCwKICAgICAgICAgICAgICAgIHdhcm5fcGVyY2VudDogODAsCiAgICAgICAgICAgICAgICBwYXVzZV9wZXJjZW50OiA5NSwKICAgICAgICAgICAgfV07CiAgICAgICAgICAgIGlmIGludmFsaWQgPT0gImZhc3QiIHsKICAgICAgICAgICAgICAgIGVuZHBvaW50CiAgICAgICAgICAgICAgICAgICAgLmFsaWFzZXMKICAgICAgICAgICAgICAgICAgICAuaW5zZXJ0KCJmYXN0Ii50b19zdHJpbmcoKSwgImRlZXBzZWVrLXY0LjEtZmxhc2giLnRvX3N0cmluZygpKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBhc3NlcnQhKHZhbGlkYXRlKCZtdXQgZW5kcG9pbnQpLmlzX2VycigpLCAie2ludmFsaWR9IG11c3QgYmUgcmVqZWN0ZWQiKTsKICAgICAgICB9CgogICAgICAgIGVuZHBvaW50Lm1vZGVsX2J1ZGdldHNbMF0ubW9kZWwgPSAiZGVlcHNlZWstdjQuMS1mbGFzaCIudG9fc3RyaW5nKCk7CiAgICAgICAgYXNzZXJ0ISh2YWxpZGF0ZSgmbXV0IGVuZHBvaW50KS5pc19vaygpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBwcm92aWRlcl9jb29sZG93bl9pc19zY29wZWRfdG9fYWNjb3VudF9lZGl0aW9uX2FuZF9tb2RlbCgpIHsKICAgICAgICBsZXQgcG9vbCA9IEFyYzo6bmV3KFBvb2w6Om5ldyh2ZWMhWwogICAgICAgICAgICAoInVpZC0xIi50b19zdHJpbmcoKSwgRWRpdGlvbjo6RG9tZXN0aWMpLAogICAgICAgICAgICAoInVpZC0xIi50b19zdHJpbmcoKSwgRWRpdGlvbjo6SW50ZXJuYXRpb25hbCksCiAgICAgICAgXSkpOwogICAgICAgIHBvb2wubWFya19tb2RlbF9mYWlsZWRfdW50aWwoCiAgICAgICAgICAgICJ1aWQtMSIsCiAgICAgICAgICAgIEVkaXRpb246OkRvbWVzdGljLAogICAgICAgICAgICAibW9kZWwtYSIsCiAgICAgICAgICAgIG5vd19tc19pNjQoKSArIDYwXzAwMCwKICAgICAgICApOwoKICAgICAgICBhc3NlcnQhKHByb3ZpZGVyX21vZGVsX2xpbWl0KAogICAgICAgICAgICAmcG9vbCwKICAgICAgICAgICAgRWRpdGlvbjo6RG9tZXN0aWMsCiAgICAgICAgICAgICJ1aWQtMSIsCiAgICAgICAgICAgICJtb2RlbC1hIgogICAgICAgICkKICAgICAgICAuaXNfc29tZSgpKTsKICAgICAgICBhc3NlcnQhKHByb3ZpZGVyX21vZGVsX2xpbWl0KAogICAgICAgICAgICAmcG9vbCwKICAgICAgICAgICAgRWRpdGlvbjo6RG9tZXN0aWMsCiAgICAgICAgICAgICJ1aWQtMSIsCiAgICAgICAgICAgICJtb2RlbC1iIgogICAgICAgICkKICAgICAgICAuaXNfbm9uZSgpKTsKICAgICAgICBhc3NlcnQhKHByb3ZpZGVyX21vZGVsX2xpbWl0KAogICAgICAgICAgICAmcG9vbCwKICAgICAgICAgICAgRWRpdGlvbjo6SW50ZXJuYXRpb25hbCwKICAgICAgICAgICAgInVpZC0xIiwKICAgICAgICAgICAgIm1vZGVsLWEiCiAgICAgICAgKQogICAgICAgIC5pc19ub25lKCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGV4cGlyZWRfc3RpY2t5X2JpbmRpbmdfc3RpbGxfYmxvY2tzX2FuZF9zdGF5c19hdHRhY2hlZF90aHJvdWdoX3Jlc3VtZSgpIHsKICAgICAgICBsZXQgZWRpdGlvbiA9IEVkaXRpb246OkRvbWVzdGljOwogICAgICAgIGxldCBwb29sID0gQXJjOjpuZXcoUG9vbDo6bmV3KHZlYyFbCiAgICAgICAgICAgICgidWlkLTEiLnRvX3N0cmluZygpLCBlZGl0aW9uKSwKICAgICAgICAgICAgKCJ1aWQtMiIudG9fc3RyaW5nKCksIGVkaXRpb24pLAogICAgICAgIF0pKTsKICAgICAgICBsZXQgdW50aWxfbXMgPSBub3dfbXNfaTY0KCkgKyAyICogNjAgKiA2MCAqIDEwMDA7CiAgICAgICAgcG9vbC5tYXJrX21vZGVsX2ZhaWxlZF91bnRpbCgidWlkLTEiLCBlZGl0aW9uLCAibW9kZWwtYSIsIHVudGlsX21zKTsKCiAgICAgICAgbGV0IHNlc3Npb24gPSAiYm91bmQtY29udmVyc2F0aW9uIjsKICAgICAgICBsZXQgc3RpY2t5X2tleSA9IGZvcm1hdCEoInt9OntzZXNzaW9ufSIsIGVkaXRpb24ua2V5KCkpOwogICAgICAgIHBvb2wuc3RpY2t5LmxvY2soKS51bndyYXAoKS5pbnNlcnQoCiAgICAgICAgICAgIHN0aWNreV9rZXkuY2xvbmUoKSwKICAgICAgICAgICAgKCJ1aWQtMSIudG9fc3RyaW5nKCksIEluc3RhbnQ6Om5vdygpIC0gRHVyYXRpb246OmZyb21fc2Vjcyg2MCkpLAogICAgICAgICk7CiAgICAgICAgbGV0IHN0ID0gQXBwU3RhdGUgewogICAgICAgICAgICBjZmc6IEFyYzo6bmV3KFByb3h5Q29uZmlnOjpkZWZhdWx0KCkpLAogICAgICAgICAgICBwb29sOiBwb29sLmNsb25lKCksCiAgICAgICAgICAgIGVkaXRpb24sCiAgICAgICAgICAgIGVuZHBvaW50OiBBcmM6Om5ldyhFbmRwb2ludDo6ZGVmYXVsdCgpKSwKICAgICAgICB9OwoKICAgICAgICBsZXQgYmxvY2sgPSBzZXNzaW9uX2Jsb2NrZWQoJnN0LCAibW9kZWwtYSIsIFNvbWUoc2Vzc2lvbikpCiAgICAgICAgICAgIC5leHBlY3QoImEgcGF1c2VkIGJpbmRpbmcgbXVzdCBub3QgYmUgc2tpcHBlZCBqdXN0IGJlY2F1c2UgaXRzIFRUTCBlbGFwc2VkIik7CiAgICAgICAgYXNzZXJ0IShtYXRjaGVzISgKICAgICAgICAgICAgYmxvY2sua2luZCwKICAgICAgICAgICAgQmxvY2tLaW5kOjpQcm92aWRlckxpbWl0IHsgcmVmIGFjY291bnQsIC4uIH0gaWYgYWNjb3VudCA9PSAidWlkLTEiCiAgICAgICAgKSk7CgogICAgICAgIGxldCBleHBpcmVzID0gcG9vbC5zdGlja3kubG9jaygpLnVud3JhcCgpWyZzdGlja3lfa2V5XS4xOwogICAgICAgIGFzc2VydCEoZXhwaXJlcyA+PSBJbnN0YW50Ojpub3coKSArIFNUSUNLWV9UVEwgKyBEdXJhdGlvbjo6ZnJvbV9zZWNzKDExMCAqIDYwKSk7CiAgICAgICAgYXNzZXJ0IShzZXNzaW9uX2Jsb2NrZWQoJnN0LCAibW9kZWwtYSIsIFNvbWUoc2Vzc2lvbikpLmlzX3NvbWUoKSk7CiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgcG9vbC5zdGlja3kubG9jaygpLnVud3JhcCgpWyZzdGlja3lfa2V5XS4wLmFzX3N0cigpLAogICAgICAgICAgICAidWlkLTEiCiAgICAgICAgKTsKICAgIH0KCiAgICAjW3Rva2lvOjp0ZXN0XQogICAgYXN5bmMgZm4gbG9jYWxfcGF1c2VfcmVzcG9uc2VfcmVxdWlyZXNfaGFuZG9mZl93aXRob3V0X2NoYW5naW5nX2FjY291bnQoKSB7CiAgICAgICAgbGV0IHJlc3BvbnNlID0gQnVkZ2V0QmxvY2sgewogICAgICAgICAgICBtb2RlbDogIm1vZGVsLWEiLnRvX3N0cmluZygpLAogICAgICAgICAgICBraW5kOiBCbG9ja0tpbmQ6OlBhdXNlZCB7CiAgICAgICAgICAgICAgICBwYXVzZV9wZXJjZW50OiA5NSwKICAgICAgICAgICAgICAgIHJlc3VtZV9hdDogbm93X21zX2k2NCgpICsgNjBfMDAwLAogICAgICAgICAgICB9LAogICAgICAgIH0KICAgICAgICAucmVzcG9uc2UoKTsKICAgICAgICBhc3NlcnRfZXEhKHJlc3BvbnNlLnN0YXR1cygpLCBTdGF0dXNDb2RlOjpUT09fTUFOWV9SRVFVRVNUUyk7CiAgICAgICAgYXNzZXJ0IShyZXNwb25zZS5oZWFkZXJzKCkuY29udGFpbnNfa2V5KCJSZXRyeS1BZnRlciIpKTsKICAgICAgICBsZXQgYm9keSA9IGF4dW06OmJvZHk6OnRvX2J5dGVzKHJlc3BvbnNlLmludG9fYm9keSgpLCA2NCAqIDEwMjQpCiAgICAgICAgICAgIC5hd2FpdAogICAgICAgICAgICAudW53cmFwKCk7CiAgICAgICAgbGV0IGJvZHk6IFZhbHVlID0gc2VyZGVfanNvbjo6ZnJvbV9zbGljZSgmYm9keSkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShib2R5WyJlcnJvciJdWyJjb2RlIl0sICJtb2RlbF9idWRnZXRfcGF1c2VkIik7CiAgICAgICAgYXNzZXJ0X2VxIShib2R5WyJlcnJvciJdWyJoYW5kb2ZmX3JlcXVpcmVkIl0sIHRydWUpOwogICAgICAgIGFzc2VydCEoYm9keVsiZXJyb3IiXVsibWVzc2FnZSJdCiAgICAgICAgICAgIC5hc19zdHIoKQogICAgICAgICAgICAudW53cmFwKCkKICAgICAgICAgICAgLmNvbnRhaW5zKCLkuI3kvJroh6rliqjov4Hnp7siKSk7CiAgICB9CgogICAgI1t0b2tpbzo6dGVzdF0KICAgIGFzeW5jIGZuIHByb3ZpZGVyX2xpbWl0X3Jlc3BvbnNlX3BhdXNlc190aGVfYm91bmRfc2Vzc2lvbigpIHsKICAgICAgICBsZXQgcmVzcG9uc2UgPSBCdWRnZXRCbG9jayB7CiAgICAgICAgICAgIG1vZGVsOiAibW9kZWwtYSIudG9fc3RyaW5nKCksCiAgICAgICAgICAgIGtpbmQ6IEJsb2NrS2luZDo6UHJvdmlkZXJMaW1pdCB7CiAgICAgICAgICAgICAgICBhY2NvdW50OiAidWlkLTEiLnRvX3N0cmluZygpLAogICAgICAgICAgICAgICAgcmVzdW1lX2F0OiBub3dfbXNfaTY0KCkgKyA2MF8wMDAsCiAgICAgICAgICAgIH0sCiAgICAgICAgfQogICAgICAgIC5yZXNwb25zZSgpOwogICAgICAgIGFzc2VydF9lcSEocmVzcG9uc2Uuc3RhdHVzKCksIFN0YXR1c0NvZGU6OlRPT19NQU5ZX1JFUVVFU1RTKTsKICAgICAgICBsZXQgYm9keSA9IGF4dW06OmJvZHk6OnRvX2J5dGVzKHJlc3BvbnNlLmludG9fYm9keSgpLCA2NCAqIDEwMjQpCiAgICAgICAgICAgIC5hd2FpdAogICAgICAgICAgICAudW53cmFwKCk7CiAgICAgICAgbGV0IGJvZHk6IFZhbHVlID0gc2VyZGVfanNvbjo6ZnJvbV9zbGljZSgmYm9keSkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShib2R5WyJlcnJvciJdWyJjb2RlIl0sICJtb2RlbF9xdW90YV9leGhhdXN0ZWQiKTsKICAgICAgICBhc3NlcnRfZXEhKGJvZHlbImVycm9yIl1bImhhbmRvZmZfcmVxdWlyZWQiXSwgdHJ1ZSk7CiAgICB9Cn0K
+//! Local token budgets and safe handling of a bound session after a model limit.
+use super::*;
+
+pub(super) fn validate(endpoint: &mut Endpoint) -> Result<(), String> {
+    model_budget::validate_rules(&mut endpoint.model_budgets)?;
+    for rule in &endpoint.model_budgets {
+        let resolved = resolve_model_alias(&endpoint.aliases, &rule.model);
+        if resolved != rule.model
+            || model_routing::reserved(&rule.model)
+            || local_inference::is_local(&rule.model)
+        {
+            return Err(format!(
+                "模型预算需要填写实际云端模型 ID，当前填写的是 {}",
+                rule.model
+            ));
+        }
+    }
+    Ok(())
+}
+
+enum BlockKind {
+    Paused { pause_percent: u8, resume_at: i64 },
+    Unavailable,
+    ProviderLimit { account: String, resume_at: i64 },
+}
+
+pub(super) struct BudgetBlock {
+    model: String,
+    kind: BlockKind,
+}
+
+impl BudgetBlock {
+    fn resume_at(&self) -> Option<i64> {
+        match self.kind {
+            BlockKind::Paused { resume_at, .. }
+            | BlockKind::ProviderLimit { resume_at, .. } => Some(resume_at),
+            BlockKind::Unavailable => None,
+        }
+    }
+
+    pub(super) fn response(self) -> Response {
+        let (status, message, kind, code, resume_at) = match self.kind {
+            BlockKind::Unavailable => (
+                StatusCode::SERVICE_UNAVAILABLE,
+                "本地模型预算账本暂不可用，已暂停发送。请核对用量页中的账本错误后重试。"
+                    .to_string(),
+                "local_model_budget",
+                "model_budget_unavailable",
+                None,
+            ),
+            BlockKind::Paused {
+                pause_percent,
+                resume_at,
+            } => (
+                StatusCode::TOO_MANY_REQUESTS,
+                format!(
+                    "模型 {} 已达到本机设置的 {}% 预算暂停阈值。请先保存项目日志和交接记录，再等待窗口恢复或新建会话选择其他可用账号；当前会话不会自动迁移到其他账号。",
+                    self.model, pause_percent,
+                ),
+                "local_model_budget",
+                "model_budget_paused",
+                Some(resume_at),
+            ),
+            BlockKind::ProviderLimit {
+                account,
+                resume_at,
+            } => (
+                StatusCode::TOO_MANY_REQUESTS,
+                format!(
+                    "账号「{account}」的模型 {} 已触发上游额度或频率限制。为避免同一会话跨账号继续，当前绑定会话已停止发送。请先保存项目日志和交接记录，再等待恢复或新建会话。",
+                    self.model,
+                ),
+                "upstream_model_limit",
+                "model_quota_exhausted",
+                Some(resume_at),
+            ),
+        };
+        let mut response = (
+            status,
+            Json(json!({"error": {
+                "message": message,
+                "type": kind,
+                "code": code,
+                "model": self.model,
+                "resume_at_ms": resume_at,
+                "handoff_required": true,
+            }})),
+        )
+            .into_response();
+        if let Some(until) = resume_at {
+            let seconds = until.saturating_sub(now_ms_i64()).saturating_add(999) / 1000;
+            if let Ok(value) = HeaderValue::from_str(&seconds.max(1).to_string()) {
+                response.headers_mut().insert("Retry-After", value);
+            }
+        }
+        response
+    }
+}
+
+pub(super) fn account_blocked(
+    cfg: &ProxyConfig,
+    edition: Edition,
+    uid: &str,
+    model: &str,
+) -> Option<BudgetBlock> {
+    let rule = cfg
+        .endpoint(edition)
+        .model_budgets
+        .iter()
+        .find(|rule| rule.model == model)?;
+    let (resume_at, unavailable) =
+        match model_budget::decision(edition, uid, model, rule, now_ms_i64()) {
+            Ok(None) => return None,
+            Ok(Some(until)) => (until, false),
+            Err(_) => (now_ms_i64(), true),
+        };
+    Some(BudgetBlock {
+        model: model.to_string(),
+        kind: if unavailable {
+            BlockKind::Unavailable
+        } else {
+            BlockKind::Paused {
+                pause_percent: rule.pause_percent,
+                resume_at,
+            }
+        },
+    })
+}
+
+pub(super) fn paused(
+    cfg: &ProxyConfig,
+    edition: Edition,
+    uid: &str,
+    model: Option<&str>,
+) -> bool {
+    model.is_some_and(|model| account_blocked(cfg, edition, uid, model).is_some())
+}
+
+fn provider_model_limit(
+    pool: &Pool,
+    edition: Edition,
+    uid: &str,
+    model: &str,
+) -> Option<i64> {
+    let now = std::time::Instant::now();
+    let now_ms = now_ms_i64();
+    pool.leases.iter().find_map(|slot| {
+        let lease = slot.lock().ok()?;
+        if lease.edition != edition || lease.uid != uid {
+            return None;
+        }
+        let until = lease.model_cooldowns.get(model)?;
+        if *until <= now {
+            return None;
+        }
+        Some(now_ms.saturating_add(until.saturating_duration_since(now).as_millis() as i64))
+    })
+}
+
+/// Pause an already-bound conversation instead of silently continuing it on
+/// another account. An expired binding without an active pause, or a brand-new
+/// conversation, may select any eligible account normally. While a pause is
+/// active, keep the binding until its reset time plus the rolling sticky TTL.
+pub(super) fn session_blocked(
+    st: &AppState,
+    model: &str,
+    session: Option<&str>,
+) -> Option<BudgetBlock> {
+    let session = session?;
+    let sticky_key = format!("{}:{session}", st.edition.key());
+    let bound_uid = {
+        let sticky = st.pool.sticky.lock().ok()?;
+        let (uid, _) = sticky.get(&sticky_key)?;
+        uid.clone()
+    };
+    let block = account_blocked(&st.cfg, st.edition, &bound_uid, model).or_else(|| {
+        provider_model_limit(&st.pool, st.edition, &bound_uid, model).map(|resume_at| {
+            BudgetBlock {
+                model: model.to_string(),
+                kind: BlockKind::ProviderLimit {
+                    account: bound_uid,
+                    resume_at,
+                },
+            }
+        })
+    })?;
+
+    // A 30-minute sticky TTL is shorter than most quota windows. Keep the
+    // original binding alive at least through the reported reset so recovery
+    // cannot silently rotate this conversation to another account on retry.
+    let resume_in_ms = block
+        .resume_at()
+        .map(|until| until.saturating_sub(now_ms_i64()).max(0) as u64)
+        .unwrap_or(0);
+    let refreshed = std::time::Instant::now()
+        + STICKY_TTL
+        + std::time::Duration::from_millis(resume_in_ms);
+    if let Ok(mut sticky) = st.pool.sticky.lock() {
+        if let Some((_, expires)) = sticky.get_mut(&sticky_key) {
+            *expires = (*expires).max(refreshed);
+        }
+    }
+    Some(block)
+}
+
+/// Only report budget exhaustion when every account in this edition is blocked
+/// locally. A merely busy or credit-protected unpaused account must retain its
+/// normal capacity error.
+pub(super) fn pool_blocked(st: &AppState, model: &str) -> Option<BudgetBlock> {
+    let mut found = false;
+    let mut first_block = None;
+    for slot in &st.pool.leases {
+        let lease = slot.lock().ok()?;
+        if lease.edition != st.edition {
+            continue;
+        }
+        found = true;
+        let Some(block) = account_blocked(&st.cfg, st.edition, &lease.uid, model) else {
+            return None;
+        };
+        if first_block.is_none() {
+            first_block = Some(block);
+        }
+    }
+    if found {
+        first_block
+    } else {
+        None
+    }
+}
+
+pub(super) fn record(meta: &UsageMeta, usage: Option<&Value>) {
+    if let Err(error) =
+        model_budget::record_usage(meta.edition, &meta.uid, &meta.model, usage, now_ms_i64())
+    {
+        eprintln!("[模型预算] 用量尚未持久化，后续预算模型请求将保护性暂停: {error}");
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn budget_rules_only_accept_exact_cloud_model_ids() {
+        let mut endpoint = Endpoint::default();
+        for invalid in ["workbuddy-auto", "ollama/qwen", "fast"] {
+            endpoint.model_budgets = vec![model_budget::ModelBudgetRule {
+                model: invalid.to_string(),
+                limit_tokens: 1_000,
+                window_hours: 24,
+                warn_percent: 80,
+                pause_percent: 95,
+            }];
+            if invalid == "fast" {
+                endpoint
+                    .aliases
+                    .insert("fast".to_string(), "deepseek-v4.1-flash".to_string());
+            }
+            assert!(validate(&mut endpoint).is_err(), "{invalid} must be rejected");
+        }
+
+        endpoint.model_budgets[0].model = "deepseek-v4.1-flash".to_string();
+        assert!(validate(&mut endpoint).is_ok());
+    }
+
+    #[test]
+    fn provider_cooldown_is_scoped_to_account_edition_and_model() {
+        let pool = Arc::new(Pool::new(vec![
+            ("uid-1".to_string(), Edition::Domestic),
+            ("uid-1".to_string(), Edition::International),
+        ]));
+        pool.mark_model_failed_until(
+            "uid-1",
+            Edition::Domestic,
+            "model-a",
+            now_ms_i64() + 60_000,
+        );
+
+        assert!(provider_model_limit(
+            &pool,
+            Edition::Domestic,
+            "uid-1",
+            "model-a"
+        )
+        .is_some());
+        assert!(provider_model_limit(
+            &pool,
+            Edition::Domestic,
+            "uid-1",
+            "model-b"
+        )
+        .is_none());
+        assert!(provider_model_limit(
+            &pool,
+            Edition::International,
+            "uid-1",
+            "model-a"
+        )
+        .is_none());
+    }
+
+    #[test]
+    fn expired_sticky_binding_still_blocks_and_stays_attached_through_resume() {
+        let edition = Edition::Domestic;
+        let pool = Arc::new(Pool::new(vec![
+            ("uid-1".to_string(), edition),
+            ("uid-2".to_string(), edition),
+        ]));
+        let until_ms = now_ms_i64() + 2 * 60 * 60 * 1000;
+        pool.mark_model_failed_until("uid-1", edition, "model-a", until_ms);
+
+        let session = "bound-conversation";
+        let sticky_key = format!("{}:{session}", edition.key());
+        pool.sticky.lock().unwrap().insert(
+            sticky_key.clone(),
+            ("uid-1".to_string(), Instant::now() - Duration::from_secs(60)),
+        );
+        let st = AppState {
+            cfg: Arc::new(ProxyConfig::default()),
+            pool: pool.clone(),
+            edition,
+            endpoint: Arc::new(Endpoint::default()),
+        };
+
+        let block = session_blocked(&st, "model-a", Some(session))
+            .expect("a paused binding must not be skipped just because its TTL elapsed");
+        assert!(matches!(
+            block.kind,
+            BlockKind::ProviderLimit { ref account, .. } if account == "uid-1"
+        ));
+
+        let expires = pool.sticky.lock().unwrap()[&sticky_key].1;
+        assert!(expires >= Instant::now() + STICKY_TTL + Duration::from_secs(110 * 60));
+        assert!(session_blocked(&st, "model-a", Some(session)).is_some());
+        assert_eq!(
+            pool.sticky.lock().unwrap()[&sticky_key].0.as_str(),
+            "uid-1"
+        );
+    }
+
+    #[tokio::test]
+    async fn local_pause_response_requires_handoff_without_changing_account() {
+        let response = BudgetBlock {
+            model: "model-a".to_string(),
+            kind: BlockKind::Paused {
+                pause_percent: 95,
+                resume_at: now_ms_i64() + 60_000,
+            },
+        }
+        .response();
+        assert_eq!(response.status(), StatusCode::TOO_MANY_REQUESTS);
+        assert!(response.headers().contains_key("Retry-After"));
+        let body = axum::body::to_bytes(response.into_body(), 64 * 1024)
+            .await
+            .unwrap();
+        let body: Value = serde_json::from_slice(&body).unwrap();
+        assert_eq!(body["error"]["code"], "model_budget_paused");
+        assert_eq!(body["error"]["handoff_required"], true);
+        assert!(body["error"]["message"]
+            .as_str()
+            .unwrap()
+            .contains("不会自动迁移"));
+    }
+
+    #[tokio::test]
+    async fn provider_limit_response_pauses_the_bound_session() {
+        let response = BudgetBlock {
+            model: "model-a".to_string(),
+            kind: BlockKind::ProviderLimit {
+                account: "uid-1".to_string(),
+                resume_at: now_ms_i64() + 60_000,
+            },
+        }
+        .response();
+        assert_eq!(response.status(), StatusCode::TOO_MANY_REQUESTS);
+        let body = axum::body::to_bytes(response.into_body(), 64 * 1024)
+            .await
+            .unwrap();
+        let body: Value = serde_json::from_slice(&body).unwrap();
+        assert_eq!(body["error"]["code"], "model_quota_exhausted");
+        assert_eq!(body["error"]["handoff_required"], true);
+    }
+}

@@ -1,1 +1,270 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBDaGlsZHJlbiwgaXNWYWxpZEVsZW1lbnQgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IGRlZmVycmVkLCBsb2FkQWNjb3VudERpYWxvZ3MsIHNldHRsZSB9IGZyb20gIi4vaGVscGVycy9hY2NvdW50LWRpYWxvZy1maXh0dXJlLm1qcyI7CgpmdW5jdGlvbiBlbGVtZW50cyhub2RlLCBwcmVkaWNhdGUpIHsKICBpZiAoIWlzVmFsaWRFbGVtZW50KG5vZGUpKSByZXR1cm4gW107CiAgcmV0dXJuIFsuLi4ocHJlZGljYXRlKG5vZGUpID8gW25vZGVdIDogW10pLCAuLi5DaGlsZHJlbi50b0FycmF5KG5vZGUucHJvcHMuY2hpbGRyZW4pLmZsYXRNYXAoKGNoaWxkKSA9PiBlbGVtZW50cyhjaGlsZCwgcHJlZGljYXRlKSldOwp9CmZ1bmN0aW9uIHRleHQobm9kZSkgewogIGlmICh0eXBlb2Ygbm9kZSA9PT0gInN0cmluZyIgfHwgdHlwZW9mIG5vZGUgPT09ICJudW1iZXIiKSByZXR1cm4gU3RyaW5nKG5vZGUpOwogIGlmICghaXNWYWxpZEVsZW1lbnQobm9kZSkpIHJldHVybiAiIjsKICByZXR1cm4gQ2hpbGRyZW4udG9BcnJheShub2RlLnByb3BzLmNoaWxkcmVuKS5tYXAodGV4dCkuam9pbigiICIpOwp9CmNvbnN0IGJ1dHRvbiA9ICh0cmVlLCBsYWJlbCkgPT4gZWxlbWVudHModHJlZSwgKG5vZGUpID0+IChub2RlLnR5cGUgPT09ICJidXR0b24iIHx8IG5vZGUudHlwZS5uYW1lID09PSAiQnV0dG9uIikgJiYgdGV4dChub2RlKS5pbmNsdWRlcyhsYWJlbCkpWzBdOwpjb25zdCBjb250ZW50ID0gKHRyZWUpID0+IGVsZW1lbnRzKHRyZWUsIChub2RlKSA9PiBub2RlLnR5cGUubmFtZSA9PT0gIkRpYWxvZ0NvbnRlbnQiKVswXTsKY29uc3QgaW5wdXQgPSAodHJlZSkgPT4gZWxlbWVudHModHJlZSwgKG5vZGUpID0+IG5vZGUudHlwZSA9PT0gImlucHV0IiAmJiBub2RlLnByb3BzLnR5cGUgPT09ICJmaWxlIilbMF07CmNvbnN0IHByZXZpZXcgPSAoaW5kZXgsIG5pY2tuYW1lKSA9PiAoeyBpbmRleCwgbmlja25hbWUsIHVpZDogbmlja25hbWUsIHZhbGlkOiB0cnVlLCBleGlzdHM6IGZhbHNlLCBmaWVsZHM6IFtdIH0pOwpjb25zdCBhY2NvdW50ID0gKGlkLCBlZGl0aW9uID0gImRvbWVzdGljIikgPT4gKHsgaWQsIGVkaXRpb24sIHVpZDogaWQsIG5pY2tuYW1lOiBpZCB9KTsKY29uc3Qgc2Vzc2lvbiA9IChpZCkgPT4gKHsgaWQsIHRpdGxlOiBpZCwgdXNlcl9pZDogInNvdXJjZSIsIGN3ZDogIiIsIGlzUGxheWdyb3VuZDogdHJ1ZSB9KTsKCmFzeW5jIGZ1bmN0aW9uIGltcG9ydFNldHVwKHQpIHsKICBjb25zdCBmaXh0dXJlID0gYXdhaXQgbG9hZEFjY291bnREaWFsb2dzKHQpOwogIGNvbnN0IHBhcnNlcyA9IFtdOwogIGZpeHR1cmUubW9ja0FwaSgicHJldmlld0ltcG9ydEFjY291bnRzIiwgKGJvZHkpID0+IHsKICAgIGNvbnN0IHJlcXVlc3QgPSBkZWZlcnJlZCgpOyBwYXJzZXMucHVzaCh7IGJvZHksIC4uLnJlcXVlc3QgfSk7IHJldHVybiByZXF1ZXN0LnByb21pc2U7CiAgfSk7CiAgZml4dHVyZS5tb2NrQXBpKCJpbXBvcnRBY2NvdW50cyIsIGFzeW5jICgpID0+ICh7IGltcG9ydGVkOiAxLCBza2lwcGVkOiAwLCBvdmVyd3JpdHRlbjogMCB9KSk7CiAgY29uc3QgY2hhbmdlcyA9IFtdOwogIGNvbnN0IHZpZXcgPSBmaXh0dXJlLmNyZWF0ZVZpZXcoZml4dHVyZS5JbXBvcnRBY2NvdW50c0RpYWxvZywgeyBvcGVuOiB0cnVlLCBvbk9wZW5DaGFuZ2U6IChvcGVuKSA9PiBjaGFuZ2VzLnB1c2gob3BlbikgfSk7CiAgdmlldy5yZW5kZXIoKTsKICBjb25zdCBjaG9vc2UgPSAobmFtZSkgPT4gaW5wdXQodmlldy5yZW5kZXIoKSkucHJvcHMub25DaGFuZ2UoeyB0YXJnZXQ6IHsgZmlsZXM6IFt7IG5hbWUgfV0sIHZhbHVlOiBuYW1lIH0gfSk7CiAgcmV0dXJuIHsgLi4uZml4dHVyZSwgdmlldywgY2hvb3NlLCBwYXJzZXMsIGNoYW5nZXMgfTsKfQoKdGVzdCgiaW1wb3J0IGtlZXBzIEIgcHJldmlldy9pbmRleGVzIHBhaXJlZCB3aXRoIEIgdGV4dCB3aGVuIEEgcGFyc2luZyBmaW5pc2hlcyBsYXN0IiwgYXN5bmMgKHQpID0+IHsKICBjb25zdCBmID0gYXdhaXQgaW1wb3J0U2V0dXAodCk7CiAgZi5jaG9vc2UoImEuanNvbiIpOyBmLnJlYWRlcnNbMF0uY29tcGxldGUoIkEiKTsKICBmLmNob29zZSgiYi5qc29uIik7IGYucmVhZGVyc1sxXS5jb21wbGV0ZSgiQiIpOwogIGYucGFyc2VzWzFdLnJlc29sdmUoeyBhY2NvdW50czogW3ByZXZpZXcoNywgIkItYWNjb3VudCIpXSB9KTsgYXdhaXQgc2V0dGxlKCk7CiAgZi5wYXJzZXNbMF0ucmVzb2x2ZSh7IGFjY291bnRzOiBbcHJldmlldygyLCAiQS1hY2NvdW50IildIH0pOyBhd2FpdCBzZXR0bGUoKTsKICBhc3NlcnQubWF0Y2godGV4dChmLnZpZXcucmVuZGVyKCkpLCAvQi1hY2NvdW50Lyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaCh0ZXh0KGYudmlldy5yZW5kZXIoKSksIC9BLWFjY291bnQvKTsKICBhd2FpdCBidXR0b24oZi52aWV3LnJlbmRlcigpLCAi5a+85YWl5Yu+6YCJ6LSm5Y+3IikucHJvcHMub25DbGljaygpOwogIGFzc2VydC5kZWVwRXF1YWwoZi5jYWxscy5maW5kKChjYWxsKSA9PiBjYWxsLm5hbWUgPT09ICJpbXBvcnRBY2NvdW50cyIpLmFyZ3MsIFsiQiIsIFs3XV0pOwp9KTsKCnRlc3QoImNob29zaW5nIGFub3RoZXIgZmlsZSBpbW1lZGlhdGVseSBjbGVhcnMgdGhlIG9sZCBpbXBvcnQgcHJldmlldyBiZWZvcmUgaXRzIHJlYWQgY29tcGxldGVzIiwgYXN5bmMgKHQpID0+IHsKICBjb25zdCBmID0gYXdhaXQgaW1wb3J0U2V0dXAodCk7CiAgZi5jaG9vc2UoImEuanNvbiIpOyBmLnJlYWRlcnNbMF0uY29tcGxldGUoIkEiKTsKICBmLnBhcnNlc1swXS5yZXNvbHZlKHsgYWNjb3VudHM6IFtwcmV2aWV3KDEsICJBLWFjY291bnQiKV0gfSk7IGF3YWl0IHNldHRsZSgpOwogIGYuY2hvb3NlKCJiLmpzb24iKTsKICBhc3NlcnQuZG9lc05vdE1hdGNoKHRleHQoZi52aWV3LnJlbmRlcigpKSwgL0EtYWNjb3VudC8pOwogIGFzc2VydC5lcXVhbChidXR0b24oZi52aWV3LnJlbmRlcigpLCAi5a+85YWl5Yu+6YCJ6LSm5Y+3IikucHJvcHMuZGlzYWJsZWQsIHRydWUpOwp9KTsKCnRlc3QoImltcG9ydCBjbG9zZS9yZW9wZW4gaW52YWxpZGF0ZXMgYm90aCBwZW5kaW5nIEZpbGVSZWFkZXIgYW5kIHBhcnNlciBjYWxsYmFja3MiLCBhc3luYyAodCkgPT4gewogIGNvbnN0IGYgPSBhd2FpdCBpbXBvcnRTZXR1cCh0KTsKICBmLmNob29zZSgiYS5qc29uIik7IGYucmVhZGVyc1swXS5jb21wbGV0ZSgiQSIpOwogIGYudmlldy5yZW5kZXIoKS5wcm9wcy5vbk9wZW5DaGFuZ2UoZmFsc2UpOwogIGYudmlldy5yZW5kZXIoeyBvcGVuOiBmYWxzZSB9KTsgZi52aWV3LnJlbmRlcih7IG9wZW46IHRydWUgfSk7CiAgZi5jaG9vc2UoImIuanNvbiIpOwogIGYucGFyc2VzWzBdLnJlc29sdmUoeyBhY2NvdW50czogW3ByZXZpZXcoMSwgIkEtYWNjb3VudCIpXSB9KTsgYXdhaXQgc2V0dGxlKCk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaCh0ZXh0KGYudmlldy5yZW5kZXIoKSksIC9BLWFjY291bnQvKTsKICBmLnZpZXcucmVuZGVyKCkucHJvcHMub25PcGVuQ2hhbmdlKGZhbHNlKTsKICBmLnZpZXcucmVuZGVyKHsgb3BlbjogZmFsc2UgfSk7IGYudmlldy5yZW5kZXIoeyBvcGVuOiB0cnVlIH0pOwogIGYucmVhZGVyc1sxXS5jb21wbGV0ZSgiQiIpOyBhd2FpdCBzZXR0bGUoKTsKICBhc3NlcnQuZXF1YWwoZi5wYXJzZXMubGVuZ3RoLCAxLCAiY2xvc2VkIGZpbGUgcmVhZHMgbXVzdCBub3QgY3JlYXRlIGEgcGFyc2VyIHJlcXVlc3QiKTsKfSk7Cgp0ZXN0KCJhbiBpbXBvcnQgb3BlcmF0aW9uIHN5bmNocm9ub3VzbHkgbG9ja3MgZmlsZSBjaG9pY2Uvb3B0aW9ucyBhbmQgcmVqZWN0cyBkdXBsaWNhdGUgc3VibWl0L2Nsb3NlIiwgYXN5bmMgKHQpID0+IHsKICBjb25zdCBmID0gYXdhaXQgaW1wb3J0U2V0dXAodCk7CiAgY29uc3QgcGVuZGluZyA9IGRlZmVycmVkKCk7IGYubW9ja0FwaSgiaW1wb3J0QWNjb3VudHMiLCAoKSA9PiBwZW5kaW5nLnByb21pc2UpOwogIGYuY2hvb3NlKCJhLmpzb24iKTsgZi5yZWFkZXJzWzBdLmNvbXBsZXRlKCJBIik7CiAgZi5wYXJzZXNbMF0ucmVzb2x2ZSh7IGFjY291bnRzOiBbcHJldmlldygxLCAiQS1hY2NvdW50IildIH0pOyBhd2FpdCBzZXR0bGUoKTsKICBjb25zdCBvbGRUcmVlID0gZi52aWV3LnJlbmRlcigpOwogIGNvbnN0IHN1Ym1pdCA9IGJ1dHRvbihvbGRUcmVlLCAi5a+85YWl5Yu+6YCJ6LSm5Y+3IikucHJvcHMub25DbGljazsKICBjb25zdCBmaXJzdCA9IHN1Ym1pdCgpOyBjb25zdCBzZWNvbmQgPSBzdWJtaXQoKTsKICBhc3NlcnQuZXF1YWwoZi5jYWxscy5maWx0ZXIoKGNhbGwpID0+IGNhbGwubmFtZSA9PT0gImltcG9ydEFjY291bnRzIikubGVuZ3RoLCAxKTsKICBjb25zdCBidXN5VHJlZSA9IGYudmlldy5yZW5kZXIoKTsKICBhc3NlcnQuZXF1YWwoaW5wdXQoYnVzeVRyZWUpLnByb3BzLmRpc2FibGVkLCB0cnVlKTsKICBhc3NlcnQuZXF1YWwoYnV0dG9uKGJ1c3lUcmVlLCAi5Y+W5raI5YWo6YCJIikucHJvcHMuZGlzYWJsZWQsIHRydWUpOwogIGFzc2VydC5lcXVhbChlbGVtZW50cyhidXN5VHJlZSwgKG5vZGUpID0+IG5vZGUudHlwZSA9PT0gImlucHV0IiAmJiBub2RlLnByb3BzLnR5cGUgPT09ICJjaGVja2JveCIpWzBdLnByb3BzLmRpc2FibGVkLCB0cnVlKTsKICBidXN5VHJlZS5wcm9wcy5vbk9wZW5DaGFuZ2UoZmFsc2UpOwogIGFzc2VydC5kZWVwRXF1YWwoZi5jaGFuZ2VzLCBbXSk7CiAgaW5wdXQob2xkVHJlZSkucHJvcHMub25DaGFuZ2UoeyB0YXJnZXQ6IHsgZmlsZXM6IFt7IG5hbWU6ICJiLmpzb24iIH1dLCB2YWx1ZTogImIiIH0gfSk7CiAgYXNzZXJ0LmVxdWFsKGYucmVhZGVycy5sZW5ndGgsIDEsICJldmVuIGEgc3RhbGUgZmlsZSBoYW5kbGVyIG11c3QgaG9ub3IgdGhlIG9wZXJhdGlvbiBsb2NrIik7CiAgcGVuZGluZy5yZXNvbHZlKHsgaW1wb3J0ZWQ6IDEsIHNraXBwZWQ6IDAsIG92ZXJ3cml0dGVuOiAwIH0pOyBhd2FpdCBQcm9taXNlLmFsbChbZmlyc3QsIHNlY29uZF0pOwp9KTsKCmFzeW5jIGZ1bmN0aW9uIG9hdXRoU2V0dXAodCkgewogIGNvbnN0IGZpeHR1cmUgPSBhd2FpdCBsb2FkQWNjb3VudERpYWxvZ3ModCk7CiAgY29uc3Qgc3RhcnRzID0gW107IGNvbnN0IHBvbGxzID0gW107IGxldCByZWNvbmNpbGVzID0gMDsKICBmaXh0dXJlLm1vY2tBcGkoIm9hdXRoU3RhcnQiLCAoZWRpdGlvbikgPT4gewogICAgY29uc3QgcmVxdWVzdCA9IGRlZmVycmVkKCk7IHN0YXJ0cy5wdXNoKHsgZWRpdGlvbiwgLi4ucmVxdWVzdCB9KTsgcmV0dXJuIHJlcXVlc3QucHJvbWlzZTsKICB9KTsKICBmaXh0dXJlLm1vY2tBcGkoIm9hdXRoU3RhdHVzIiwgKGlkKSA9PiB7CiAgICBjb25zdCByZXF1ZXN0ID0gZGVmZXJyZWQoKTsgcG9sbHMucHVzaCh7IGlkLCAuLi5yZXF1ZXN0IH0pOyByZXR1cm4gcmVxdWVzdC5wcm9taXNlOwogIH0pOwogIGZpeHR1cmUuc3RvcmUuc2V0U3RhdGUoeyByZWNvbmNpbGVBY2NvdW50czogYXN5bmMgKCkgPT4geyByZWNvbmNpbGVzKys7IH0gfSk7CiAgY29uc3QgY2hhbmdlcyA9IFtdOwogIGNvbnN0IHZpZXcgPSBmaXh0dXJlLmNyZWF0ZVZpZXcoZml4dHVyZS5PQXV0aExvZ2luRGlhbG9nLCB7IG9wZW46IHRydWUsIGVkaXRpb246ICJkb21lc3RpYyIsIG9uT3BlbkNoYW5nZTogKG9wZW4pID0+IGNoYW5nZXMucHVzaChvcGVuKSB9KTsKICB2aWV3LnJlbmRlcigpOwogIGNvbnN0IHN0YXJ0ID0gKCkgPT4gYnV0dG9uKHZpZXcucmVuZGVyKCksICLlvIDlp4vmiavnoIHnmbvlvZUiKS5wcm9wcy5vbkNsaWNrKCk7CiAgcmV0dXJuIHsgLi4uZml4dHVyZSwgdmlldywgc3RhcnQsIHN0YXJ0cywgcG9sbHMsIGNoYW5nZXMsIHJlY29uY2lsZXM6ICgpID0+IHJlY29uY2lsZXMgfTsKfQoKdGVzdCgiY29tcGxldGVkIE9BdXRoIHN0b3BzIHdhaXRpbmcgYW5kIHJlcG9ydHMgYSBmYWlsZWQgYWNjb3VudCBsaXN0IHJlbG9hZCIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgZiA9IGF3YWl0IG9hdXRoU2V0dXAodCk7CiAgY29uc3QgcmVsb2FkZWQgPSBbXTsKICBmLnN0b3JlLnNldFN0YXRlKHsgcmVjb25jaWxlQWNjb3VudHM6IGFzeW5jIChpZHMpID0+IHsgcmVsb2FkZWQucHVzaChpZHMpOyB0aHJvdyBuZXcgRXJyb3IoIm9mZmxpbmUiKTsgfSB9KTsKICBjb25zdCBvcGVuaW5nID0gZi5zdGFydCgpOwogIGYuc3RhcnRzWzBdLnJlc29sdmUoeyBsb2dpbklkOiAibG9naW4iLCB2ZXJpZmljYXRpb25Vcmk6ICJodHRwczovL21vY2suaW52YWxpZC9sb2dpbiIgfSk7IGF3YWl0IG9wZW5pbmc7CiAgZi52aWV3LnJlbmRlcigpOwogIGYucG9sbHNbMF0ucmVzb2x2ZSh7IGRvbmU6IHRydWUsIHJlc3VsdDogYWNjb3VudCgicmVuZXdlZCIpIH0pOyBhd2FpdCBzZXR0bGUoKTsKICBjb25zdCBtZXNzYWdlID0gdGV4dChmLnZpZXcucmVuZGVyKCkpOwogIGFzc2VydC5kb2VzTm90TWF0Y2gobWVzc2FnZSwgL+ato+WcqOetieW+heaJq+eggS8pOwogIGFzc2VydC5tYXRjaChtZXNzYWdlLCAvcmVuZXdlZC8pOwogIGFzc2VydC5tYXRjaChtZXNzYWdlLCAv6LSm5Y+35YiX6KGoLyk7CiAgYXNzZXJ0LmRlZXBFcXVhbChyZWxvYWRlZCwgW1sicmVuZXdlZCJdXSk7CiAgYXNzZXJ0LmVxdWFsKGYudGltZXJzLnNpemUsIDApOwp9KTsKCnRlc3QoImEgY2xvc2VkIGRvbWVzdGljIE9BdXRoIHN0YXJ0IGNhbm5vdCByZXBsYWNlIGEgcmVvcGVuZWQgaW50ZXJuYXRpb25hbCBzZXNzaW9uIiwgYXN5bmMgKHQpID0+IHsKICBjb25zdCBmID0gYXdhaXQgb2F1dGhTZXR1cCh0KTsKICBjb25zdCBvbGQgPSBmLnN0YXJ0KCk7CiAgZi52aWV3LnJlbmRlcigpLnByb3BzLm9uT3BlbkNoYW5nZShmYWxzZSk7CiAgZi52aWV3LnJlbmRlcih7IG9wZW46IGZhbHNlIH0pOyBmLnZpZXcucmVuZGVyKHsgb3BlbjogdHJ1ZSwgZWRpdGlvbjogImludGVybmF0aW9uYWwiIH0pOwogIGNvbnN0IGxhdGVzdCA9IGYuc3RhcnQoKTsKICBmLnN0YXJ0c1sxXS5yZXNvbHZlKHsgbG9naW5JZDogImludGwiLCB2ZXJpZmljYXRpb25Vcmk6ICJodHRwczovL21vY2suaW52YWxpZC9pbnRlcm5hdGlvbmFsIiB9KTsgYXdhaXQgbGF0ZXN0OwogIGYudmlldy5yZW5kZXIoKTsKICBmLnN0YXJ0c1swXS5yZXNvbHZlKHsgbG9naW5JZDogImNuIiwgdmVyaWZpY2F0aW9uVXJpOiAiaHR0cHM6Ly9tb2NrLmludmFsaWQvZG9tZXN0aWMiIH0pOyBhd2FpdCBvbGQ7CiAgYXNzZXJ0Lm1hdGNoKHRleHQoZi52aWV3LnJlbmRlcigpKSwgL21vY2suaW52YWxpZFwvaW50ZXJuYXRpb25hbC8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2godGV4dChmLnZpZXcucmVuZGVyKCkpLCAvbW9jay5pbnZhbGlkXC9kb21lc3RpYy8pOwogIGFzc2VydC5kZWVwRXF1YWwoZi5vcGVuZWQubWFwKChhcmdzKSA9PiBhcmdzWzBdKSwgWyJodHRwczovL21vY2suaW52YWxpZC9pbnRlcm5hdGlvbmFsIl0pOwogIGFzc2VydC5kZWVwRXF1YWwoZi5wb2xscy5tYXAoKHBvbGwpID0+IHBvbGwuaWQpLCBbImludGwiXSk7Cn0pOwoKdGVzdCgiY2hhbmdpbmcgT0F1dGggZWRpdGlvbiB3aGlsZSBvcGVuIGNhbmNlbHMgaXRzIHNlc3Npb24gYW5kIHJlc2V0cyB0aGUgZGlzcGxheWVkIGxvZ2luIiwgYXN5bmMgKHQpID0+IHsKICBjb25zdCBmID0gYXdhaXQgb2F1dGhTZXR1cCh0KTsKICBjb25zdCBzdGFydCA9IGYuc3RhcnQoKTsKICBmLnN0YXJ0c1swXS5yZXNvbHZlKHsgbG9naW5JZDogImNuIiwgdmVyaWZpY2F0aW9uVXJpOiAiaHR0cHM6Ly9tb2NrLmludmFsaWQvZG9tZXN0aWMiIH0pOyBhd2FpdCBzdGFydDsKICBmLnZpZXcucmVuZGVyKCk7CiAgY29uc3QgdHJlZSA9IGYudmlldy5yZW5kZXIoeyBlZGl0aW9uOiAiaW50ZXJuYXRpb25hbCIgfSk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaCh0ZXh0KHRyZWUpLCAvbW9jay5pbnZhbGlkXC9kb21lc3RpYy8pOwogIGFzc2VydC5vayhidXR0b24odHJlZSwgIuW8gOWni+aJq+eggeeZu+W9lSIpKTsKICBmLnBvbGxzWzBdLnJlc29sdmUoeyBkb25lOiBmYWxzZSB9KTsgYXdhaXQgc2V0dGxlKCk7CiAgYXNzZXJ0LmVxdWFsKGYudGltZXJzLnNpemUsIDAsICJhbiBpbnZhbGlkYXRlZCBwb2xsIG11c3Qgbm90IHNjaGVkdWxlIGFub3RoZXIgcmVxdWVzdCIpOwp9KTsKCnRlc3QoImEgc3RhbGUgT0F1dGggcG9sbCBkb2VzIG5vdCByZWNvbmNpbGUgYWNjb3VudHMsIHNjaGVkdWxlIHJldHJpZXMgb3IgdXBkYXRlIGEgbmV3IGRpYWxvZyIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgZiA9IGF3YWl0IG9hdXRoU2V0dXAodCk7CiAgY29uc3Qgc3RhcnQgPSBmLnN0YXJ0KCk7CiAgZi5zdGFydHNbMF0ucmVzb2x2ZSh7IGxvZ2luSWQ6ICJjbiIsIHZlcmlmaWNhdGlvblVyaTogImh0dHBzOi8vbW9jay5pbnZhbGlkL2RvbWVzdGljIiB9KTsgYXdhaXQgc3RhcnQ7CiAgZi52aWV3LnJlbmRlcigpOwogIGFzc2VydC5lcXVhbChmLnBvbGxzLmxlbmd0aCwgMSk7CiAgZi52aWV3LnJlbmRlcigpLnByb3BzLm9uT3BlbkNoYW5nZShmYWxzZSk7CiAgZi52aWV3LnJlbmRlcih7IG9wZW46IGZhbHNlIH0pOyBmLnZpZXcucmVuZGVyKHsgb3BlbjogdHJ1ZSwgZWRpdGlvbjogImludGVybmF0aW9uYWwiIH0pOwogIGYucG9sbHNbMF0ucmVzb2x2ZSh7IGRvbmU6IHRydWUsIHJlc3VsdDogYWNjb3VudCgib2xkIikgfSk7IGF3YWl0IHNldHRsZSgpOwogIGFzc2VydC5lcXVhbChmLnJlY29uY2lsZXMoKSwgMCk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaCh0ZXh0KGYudmlldy5yZW5kZXIoKSksIC/nmbvlvZXmiJDlip8vKTsKICBhc3NlcnQuZXF1YWwoZi50aW1lcnMuc2l6ZSwgMCk7Cn0pOwoKdGVzdCgiT0F1dGggdW5tb3VudCBkaXNwb3NlcyBsYXRlIHN0YXJ0cyB3aXRob3V0IG9wZW5pbmcgYSBicm93c2VyIG9yIHN0YXJ0aW5nIHBvbGxpbmciLCBhc3luYyAodCkgPT4gewogIGNvbnN0IGYgPSBhd2FpdCBvYXV0aFNldHVwKHQpOwogIGNvbnN0IHBlbmRpbmcgPSBmLnN0YXJ0KCk7CiAgZi52aWV3LmRyaXZlci51bm1vdW50KCk7CiAgZi5zdGFydHNbMF0ucmVzb2x2ZSh7IGxvZ2luSWQ6ICJ1bm1vdW50ZWQiLCB2ZXJpZmljYXRpb25Vcmk6ICJodHRwczovL21vY2suaW52YWxpZC91bm1vdW50ZWQiIH0pOyBhd2FpdCBwZW5kaW5nOwogIGFzc2VydC5kZWVwRXF1YWwoZi5vcGVuZWQsIFtdKTsKICBhc3NlcnQuZXF1YWwoZi50aW1lcnMuc2l6ZSwgMCk7CiAgYXNzZXJ0LmVxdWFsKGYucG9sbHMubGVuZ3RoLCAwKTsKfSk7Cgphc3luYyBmdW5jdGlvbiBzd2l0Y2hTZXR1cCh0KSB7CiAgY29uc3QgZml4dHVyZSA9IGF3YWl0IGxvYWRBY2NvdW50RGlhbG9ncyh0KTsKICBjb25zdCBzZXNzaW9ucyA9IFtdOwogIGZpeHR1cmUubW9ja0FwaSgibGlzdFNlc3Npb25zIiwgKGVkaXRpb24pID0+IHsKICAgIGNvbnN0IHJlcXVlc3QgPSBkZWZlcnJlZCgpOyBzZXNzaW9ucy5wdXNoKHsgZWRpdGlvbiwgLi4ucmVxdWVzdCB9KTsgcmV0dXJuIHJlcXVlc3QucHJvbWlzZTsKICB9KTsKICBmaXh0dXJlLm1vY2tBcGkoInN3aXRjaFByb2dyZXNzIiwgYXN5bmMgKCkgPT4gKHsgbWVzc2FnZTogIiIgfSkpOwogIGZpeHR1cmUubW9ja0FwaSgic3dpdGNoQWNjb3VudCIsIGFzeW5jICgpID0+ICh7IG9rOiB0cnVlIH0pKTsKICBjb25zdCBjaGFuZ2VzID0gW107CiAgY29uc3QgdmlldyA9IGZpeHR1cmUuY3JlYXRlVmlldyhmaXh0dXJlLlN3aXRjaEFjY291bnREaWFsb2csIHsgb3BlbjogdHJ1ZSwgYWNjb3VudDogYWNjb3VudCgiYSIpLCBvbk9wZW5DaGFuZ2U6IChvcGVuKSA9PiBjaGFuZ2VzLnB1c2gob3BlbikgfSk7CiAgdmlldy5yZW5kZXIoKTsKICByZXR1cm4geyAuLi5maXh0dXJlLCB2aWV3LCBzZXNzaW9ucywgY2hhbmdlcyB9Owp9Cgp0ZXN0KCJhbiBvbGRlciBzd2l0Y2ggc2Vzc2lvbiBsaXN0IGNhbm5vdCByZXBsYWNlIHRoZSBuZXdseSBzZWxlY3RlZCBlZGl0aW9uJ3Mgc2Vzc2lvbnMiLCBhc3luYyAodCkgPT4gewogIGNvbnN0IGYgPSBhd2FpdCBzd2l0Y2hTZXR1cCh0KTsKICBmLnZpZXcucmVuZGVyKHsgYWNjb3VudDogYWNjb3VudCgiYiIsICJpbnRlcm5hdGlvbmFsIikgfSk7CiAgZi5zZXNzaW9uc1sxXS5yZXNvbHZlKHsgc2Vzc2lvbnM6IFtzZXNzaW9uKCJpbnRsLXNlc3Npb24iKV0sIGN1cnJlbnQ6ICJpbnRsLXNvdXJjZSIgfSk7IGF3YWl0IHNldHRsZSgpOwogIGYuc2Vzc2lvbnNbMF0ucmVzb2x2ZSh7IHNlc3Npb25zOiBbc2Vzc2lvbigiY24tc2Vzc2lvbiIpXSwgY3VycmVudDogImNuLXNvdXJjZSIgfSk7IGF3YWl0IHNldHRsZSgpOwogIGNvbnN0IHNoYXJlID0gZWxlbWVudHMoZi52aWV3LnJlbmRlcigpLCAobm9kZSkgPT4gbm9kZS50eXBlLm5hbWUgPT09ICJTd2l0Y2giKVswXTsKICBzaGFyZS5wcm9wcy5vbkNoZWNrZWRDaGFuZ2UoZmFsc2UpOwogIGVsZW1lbnRzKGYudmlldy5yZW5kZXIoKSwgKG5vZGUpID0+IG5vZGUudHlwZS5uYW1lID09PSAiU3dpdGNoIilbMV0ucHJvcHMub25DaGVja2VkQ2hhbmdlKHRydWUpOwogIGVsZW1lbnRzKGYudmlldy5yZW5kZXIoKSwgKG5vZGUpID0+IG5vZGUudHlwZSA9PT0gImJ1dHRvbiIgJiYgbm9kZS5wcm9wc1siYXJpYS1sYWJlbCJdID09PSAi5bGV5byA5Lu75YqhIilbMF0ucHJvcHMub25DbGljaygpOwogIGFzc2VydC5kZWVwRXF1YWwoZWxlbWVudHMoZi52aWV3LnJlbmRlcigpLCAobm9kZSkgPT4gbm9kZS50eXBlLm5hbWUgPT09ICJTZXNzaW9uUGlja1JvdyIpLm1hcCgobm9kZSkgPT4gbm9kZS5wcm9wcy5zZXNzaW9uLmlkKSwgWyJpbnRsLXNlc3Npb24iXSk7Cn0pOwoKdGVzdCgic3dpdGNoaW5nIGFuIGludGVybmF0aW9uYWwgYWNjb3VudCByZXF1ZXN0cyB0aGUgaW50ZXJuYXRpb25hbCBjbGllbnQgZWRpdGlvbiIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgZiA9IGF3YWl0IHN3aXRjaFNldHVwKHQpOwogIGYudmlldy5yZW5kZXIoeyBhY2NvdW50OiBhY2NvdW50KCJhaS1hY2NvdW50IiwgImludGVybmF0aW9uYWwiKSB9KTsKICBmLnNlc3Npb25zWzFdLnJlc29sdmUoeyBzZXNzaW9uczogW10sIGN1cnJlbnQ6ICJhaS1hY2NvdW50IiB9KTsKICBhd2FpdCBzZXR0bGUoKTsKCiAgbGV0IHN1Ym1pdHRlZDsKICBmLm1vY2tBcGkoInN3aXRjaEFjY291bnQiLCBhc3luYyAoYXJncykgPT4gewogICAgc3VibWl0dGVkID0gYXJnczsKICAgIHJldHVybiB7IG9rOiB0cnVlIH07CiAgfSk7CiAgYXdhaXQgYnV0dG9uKGYudmlldy5yZW5kZXIoKSwgIuehruiupOWIh+aNoiIpLnByb3BzLm9uQ2xpY2soKTsKCiAgYXNzZXJ0LmVxdWFsKHN1Ym1pdHRlZD8uYWNjb3VudElkLCAiYWktYWNjb3VudCIpOwogIGFzc2VydC5lcXVhbChzdWJtaXR0ZWQ/LmVkaXRpb24sICJpbnRlcm5hdGlvbmFsIik7Cn0pOwoKdGVzdCgiYnVzeSBzd2l0Y2ggcmVqZWN0cyBlc2NhcGUvb3V0c2lkZSBjbG9zZSBhbmQgZHVwbGljYXRlIHN1Ym1pdHMgZXZlbiB0aHJvdWdoIHN0YWxlIGhhbmRsZXJzIiwgYXN5bmMgKHQpID0+IHsKICBjb25zdCBmID0gYXdhaXQgc3dpdGNoU2V0dXAodCk7CiAgZi5zZXNzaW9uc1swXS5yZXNvbHZlKHsgc2Vzc2lvbnM6IFtdLCBjdXJyZW50OiAic291cmNlIiB9KTsgYXdhaXQgc2V0dGxlKCk7CiAgY29uc3QgcGVuZGluZyA9IGRlZmVycmVkKCk7IGYubW9ja0FwaSgic3dpdGNoQWNjb3VudCIsICgpID0+IHBlbmRpbmcucHJvbWlzZSk7CiAgY29uc3Qgc3VibWl0ID0gYnV0dG9uKGYudmlldy5yZW5kZXIoKSwgIuehruiupOWIh+aNoiIpLnByb3BzLm9uQ2xpY2s7CiAgY29uc3QgZmlyc3QgPSBzdWJtaXQoKTsgY29uc3Qgc2Vjb25kID0gc3VibWl0KCk7CiAgYXNzZXJ0LmVxdWFsKGYuY2FsbHMuZmlsdGVyKChjYWxsKSA9PiBjYWxsLm5hbWUgPT09ICJzd2l0Y2hBY2NvdW50IikubGVuZ3RoLCAxKTsKICBjb25zdCB0cmVlID0gZi52aWV3LnJlbmRlcigpOwogIHRyZWUucHJvcHMub25PcGVuQ2hhbmdlKGZhbHNlKTsKICBhc3NlcnQuZGVlcEVxdWFsKGYuY2hhbmdlcywgW10sICJSYWRpeCBlc2NhcGUvb3V0c2lkZSBjbG9zZSBtdXN0IG5vdCBkaXNtaXNzIGFuIGFjdGl2ZSBzd2l0Y2giKTsKICBmb3IgKGNvbnN0IG5hbWUgb2YgWyJvbkVzY2FwZUtleURvd24iLCAib25JbnRlcmFjdE91dHNpZGUiXSkgewogICAgbGV0IHByZXZlbnRlZCA9IGZhbHNlOwogICAgY29udGVudCh0cmVlKS5wcm9wc1tuYW1lXT8uKHsgcHJldmVudERlZmF1bHQoKSB7IHByZXZlbnRlZCA9IHRydWU7IH0gfSk7CiAgICBhc3NlcnQuZXF1YWwocHJldmVudGVkLCB0cnVlLCBgJHtuYW1lfSBtdXN0IGJlIHByZXZlbnRlZCB3aGlsZSBidXN5YCk7CiAgfQogIGYudmlldy5yZW5kZXIoeyBvcGVuOiBmYWxzZSB9KTsKICBjb25zdCByZW9wZW5lZCA9IGYudmlldy5yZW5kZXIoeyBvcGVuOiB0cnVlLCBhY2NvdW50OiBhY2NvdW50KCJiIiwgImludGVybmF0aW9uYWwiKSB9KTsKICBhc3NlcnQuZXF1YWwoYnV0dG9uKHJlb3BlbmVkLCAi5YiH5o2i5LitIikucHJvcHMuZGlzYWJsZWQsIHRydWUsICJwcm9wIHJlb3BlbiBtdXN0IG5vdCBjbGVhciBhbiBhY3RpdmUgb3BlcmF0aW9uIGxvY2siKTsKICBwZW5kaW5nLnJlc29sdmUoeyBvazogdHJ1ZSB9KTsgYXdhaXQgUHJvbWlzZS5hbGwoW2ZpcnN0LCBzZWNvbmRdKTsKfSk7Cgp0ZXN0KCJzd2l0Y2ggcHJvZ3Jlc3MgcG9sbGluZyBpcyBidXN5LW9ubHksIHNlcmlhbCBhbmQgc3Vydml2ZXMgYSBmYWlsZWQgcG9sbCB3aXRob3V0IGxlYWtpbmcgYWZ0ZXIgY2xvc2UiLCBhc3luYyAodCkgPT4gewogIGNvbnN0IGYgPSBhd2FpdCBzd2l0Y2hTZXR1cCh0KTsKICBhc3NlcnQuZXF1YWwoZi5jYWxscy5maWx0ZXIoKGNhbGwpID0+IGNhbGwubmFtZSA9PT0gInN3aXRjaFByb2dyZXNzIikubGVuZ3RoLCAwKTsKICBhc3NlcnQuZXF1YWwoZi50aW1lcnMuc2l6ZSwgMCwgImFuIGlkbGUgZGlhbG9nIG11c3Qgbm90IHJ1biBhIHByb2dyZXNzIHRpbWVyIik7CiAgZi5zZXNzaW9uc1swXS5yZXNvbHZlKHsgc2Vzc2lvbnM6IFtdLCBjdXJyZW50OiAic291cmNlIiB9KTsgYXdhaXQgc2V0dGxlKCk7CiAgY29uc3Qgb3BlcmF0aW9uID0gZGVmZXJyZWQoKTsgY29uc3QgcHJvZ3Jlc3MgPSBbXTsKICBmLm1vY2tBcGkoInN3aXRjaEFjY291bnQiLCAoKSA9PiBvcGVyYXRpb24ucHJvbWlzZSk7CiAgZi5tb2NrQXBpKCJzd2l0Y2hQcm9ncmVzcyIsICgpID0+IHsgY29uc3QgcmVxdWVzdCA9IGRlZmVycmVkKCk7IHByb2dyZXNzLnB1c2gocmVxdWVzdCk7IHJldHVybiByZXF1ZXN0LnByb21pc2U7IH0pOwogIGNvbnN0IHN3aXRjaGluZyA9IGJ1dHRvbihmLnZpZXcucmVuZGVyKCksICLnoa7orqTliIfmjaIiKS5wcm9wcy5vbkNsaWNrKCk7CiAgZi52aWV3LnJlbmRlcigpOwogIGFzc2VydC5lcXVhbChwcm9ncmVzcy5sZW5ndGgsIDEpOwogIGFzc2VydC5lcXVhbChmLnRpbWVycy5zaXplLCAwLCAiZG8gbm90IHNjaGVkdWxlIHRoZSBuZXh0IHBvbGwgdW50aWwgdGhpcyByZXF1ZXN0IGZpbmlzaGVzIik7CiAgcHJvZ3Jlc3NbMF0ucmVqZWN0KG5ldyBFcnJvcigibW9jayBwcm9ncmVzcyBmYWlsdXJlIikpOyBhd2FpdCBzZXR0bGUoKTsKICBhc3NlcnQuZXF1YWwoZi50aW1lcnMuc2l6ZSwgMSk7CiAgY29uc3QgW2lkLCB0aWNrXSA9IFsuLi5mLnRpbWVycy5lbnRyaWVzKCldWzBdOyBmLnRpbWVycy5kZWxldGUoaWQpOyB0aWNrKCk7CiAgYXNzZXJ0LmVxdWFsKHByb2dyZXNzLmxlbmd0aCwgMik7CiAgb3BlcmF0aW9uLnJlc29sdmUoeyBvazogdHJ1ZSB9KTsgYXdhaXQgc3dpdGNoaW5nOwogIGYudmlldy5yZW5kZXIoeyBvcGVuOiBmYWxzZSB9KTsKICBwcm9ncmVzc1sxXS5yZXNvbHZlKHsgcHJvZ3Jlc3M6ICJvbGQgcHJvZ3Jlc3MiIH0pOyBhd2FpdCBzZXR0bGUoKTsKICBhc3NlcnQuZXF1YWwoZi50aW1lcnMuc2l6ZSwgMCk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaCh0ZXh0KGYudmlldy5yZW5kZXIoKSksIC9vbGQgcHJvZ3Jlc3MvKTsKfSk7Cgp0ZXN0KCJjbG9zZWQgc3dpdGNoIHNlc3Npb24gcmVzcG9uc2VzIGNhbm5vdCBwb3B1bGF0ZSBhIGxhdGVyIHNlc3Npb24iLCBhc3luYyAodCkgPT4gewogIGNvbnN0IGYgPSBhd2FpdCBzd2l0Y2hTZXR1cCh0KTsKICBmLnZpZXcucmVuZGVyKHsgb3BlbjogZmFsc2UgfSk7CiAgZi52aWV3LnJlbmRlcih7IG9wZW46IHRydWUsIGFjY291bnQ6IGFjY291bnQoImIiKSB9KTsKICBmLnNlc3Npb25zWzBdLnJlc29sdmUoeyBzZXNzaW9uczogW3Nlc3Npb24oIm9sZC1zZXNzaW9uIildLCBjdXJyZW50OiAib2xkLXNvdXJjZSIgfSk7IGF3YWl0IHNldHRsZSgpOwogIGFzc2VydC5lcXVhbChidXR0b24oZi52aWV3LnJlbmRlcigpLCAi56Gu6K6k5YiH5o2iIikucHJvcHMuZGlzYWJsZWQsIHRydWUsICJjdXJyZW50IHNlc3Npb24gbG9va3VwIGlzIHN0aWxsIGxvYWRpbmciKTsKICBmLnNlc3Npb25zWzFdLnJlc29sdmUoeyBzZXNzaW9uczogW10sIGN1cnJlbnQ6ICJuZXctc291cmNlIiB9KTsgYXdhaXQgc2V0dGxlKCk7CiAgYXNzZXJ0LmVxdWFsKGJ1dHRvbihmLnZpZXcucmVuZGVyKCksICLnoa7orqTliIfmjaIiKS5wcm9wcy5kaXNhYmxlZCwgZmFsc2UpOwp9KTsK
+import assert from "node:assert/strict";
+import test from "node:test";
+import { Children, isValidElement } from "react";
+import { deferred, loadAccountDialogs, settle } from "./helpers/account-dialog-fixture.mjs";
+
+function elements(node, predicate) {
+  if (!isValidElement(node)) return [];
+  return [...(predicate(node) ? [node] : []), ...Children.toArray(node.props.children).flatMap((child) => elements(child, predicate))];
+}
+function text(node) {
+  if (typeof node === "string" || typeof node === "number") return String(node);
+  if (!isValidElement(node)) return "";
+  return Children.toArray(node.props.children).map(text).join(" ");
+}
+const button = (tree, label) => elements(tree, (node) => (node.type === "button" || node.type.name === "Button") && text(node).includes(label))[0];
+const content = (tree) => elements(tree, (node) => node.type.name === "DialogContent")[0];
+const input = (tree) => elements(tree, (node) => node.type === "input" && node.props.type === "file")[0];
+const preview = (index, nickname) => ({ index, nickname, uid: nickname, valid: true, exists: false, fields: [] });
+const account = (id, edition = "domestic") => ({ id, edition, uid: id, nickname: id });
+const session = (id) => ({ id, title: id, user_id: "source", cwd: "", isPlayground: true });
+
+async function importSetup(t) {
+  const fixture = await loadAccountDialogs(t);
+  const parses = [];
+  fixture.mockApi("previewImportAccounts", (body) => {
+    const request = deferred(); parses.push({ body, ...request }); return request.promise;
+  });
+  fixture.mockApi("importAccounts", async () => ({ imported: 1, skipped: 0, overwritten: 0 }));
+  const changes = [];
+  const view = fixture.createView(fixture.ImportAccountsDialog, { open: true, onOpenChange: (open) => changes.push(open) });
+  view.render();
+  const choose = (name) => input(view.render()).props.onChange({ target: { files: [{ name }], value: name } });
+  return { ...fixture, view, choose, parses, changes };
+}
+
+test("import keeps B preview/indexes paired with B text when A parsing finishes last", async (t) => {
+  const f = await importSetup(t);
+  f.choose("a.json"); f.readers[0].complete("A");
+  f.choose("b.json"); f.readers[1].complete("B");
+  f.parses[1].resolve({ accounts: [preview(7, "B-account")] }); await settle();
+  f.parses[0].resolve({ accounts: [preview(2, "A-account")] }); await settle();
+  assert.match(text(f.view.render()), /B-account/);
+  assert.doesNotMatch(text(f.view.render()), /A-account/);
+  await button(f.view.render(), "导入勾选账号").props.onClick();
+  assert.deepEqual(f.calls.find((call) => call.name === "importAccounts").args, ["B", [7]]);
+});
+
+test("choosing another file immediately clears the old import preview before its read completes", async (t) => {
+  const f = await importSetup(t);
+  f.choose("a.json"); f.readers[0].complete("A");
+  f.parses[0].resolve({ accounts: [preview(1, "A-account")] }); await settle();
+  f.choose("b.json");
+  assert.doesNotMatch(text(f.view.render()), /A-account/);
+  assert.equal(button(f.view.render(), "导入勾选账号").props.disabled, true);
+});
+
+test("import close/reopen invalidates both pending FileReader and parser callbacks", async (t) => {
+  const f = await importSetup(t);
+  f.choose("a.json"); f.readers[0].complete("A");
+  f.view.render().props.onOpenChange(false);
+  f.view.render({ open: false }); f.view.render({ open: true });
+  f.choose("b.json");
+  f.parses[0].resolve({ accounts: [preview(1, "A-account")] }); await settle();
+  assert.doesNotMatch(text(f.view.render()), /A-account/);
+  f.view.render().props.onOpenChange(false);
+  f.view.render({ open: false }); f.view.render({ open: true });
+  f.readers[1].complete("B"); await settle();
+  assert.equal(f.parses.length, 1, "closed file reads must not create a parser request");
+});
+
+test("an import operation synchronously locks file choice/options and rejects duplicate submit/close", async (t) => {
+  const f = await importSetup(t);
+  const pending = deferred(); f.mockApi("importAccounts", () => pending.promise);
+  f.choose("a.json"); f.readers[0].complete("A");
+  f.parses[0].resolve({ accounts: [preview(1, "A-account")] }); await settle();
+  const oldTree = f.view.render();
+  const submit = button(oldTree, "导入勾选账号").props.onClick;
+  const first = submit(); const second = submit();
+  assert.equal(f.calls.filter((call) => call.name === "importAccounts").length, 1);
+  const busyTree = f.view.render();
+  assert.equal(input(busyTree).props.disabled, true);
+  assert.equal(button(busyTree, "取消全选").props.disabled, true);
+  assert.equal(elements(busyTree, (node) => node.type === "input" && node.props.type === "checkbox")[0].props.disabled, true);
+  busyTree.props.onOpenChange(false);
+  assert.deepEqual(f.changes, []);
+  input(oldTree).props.onChange({ target: { files: [{ name: "b.json" }], value: "b" } });
+  assert.equal(f.readers.length, 1, "even a stale file handler must honor the operation lock");
+  pending.resolve({ imported: 1, skipped: 0, overwritten: 0 }); await Promise.all([first, second]);
+});
+
+async function oauthSetup(t) {
+  const fixture = await loadAccountDialogs(t);
+  const starts = []; const polls = []; let reconciles = 0;
+  fixture.mockApi("oauthStart", (edition) => {
+    const request = deferred(); starts.push({ edition, ...request }); return request.promise;
+  });
+  fixture.mockApi("oauthStatus", (id) => {
+    const request = deferred(); polls.push({ id, ...request }); return request.promise;
+  });
+  fixture.store.setState({ reconcileAccounts: async () => { reconciles++; } });
+  const changes = [];
+  const view = fixture.createView(fixture.OAuthLoginDialog, { open: true, edition: "domestic", onOpenChange: (open) => changes.push(open) });
+  view.render();
+  const start = () => button(view.render(), "开始扫码登录").props.onClick();
+  return { ...fixture, view, start, starts, polls, changes, reconciles: () => reconciles };
+}
+
+test("completed OAuth stops waiting and reports a failed account list reload", async (t) => {
+  const f = await oauthSetup(t);
+  const reloaded = [];
+  f.store.setState({ reconcileAccounts: async (ids) => { reloaded.push(ids); throw new Error("offline"); } });
+  const opening = f.start();
+  f.starts[0].resolve({ loginId: "login", verificationUri: "https://mock.invalid/login" }); await opening;
+  f.view.render();
+  f.polls[0].resolve({ done: true, result: account("renewed") }); await settle();
+  const message = text(f.view.render());
+  assert.doesNotMatch(message, /正在等待扫码/);
+  assert.match(message, /renewed/);
+  assert.match(message, /账号列表/);
+  assert.deepEqual(reloaded, [["renewed"]]);
+  assert.equal(f.timers.size, 0);
+});
+
+test("a closed domestic OAuth start cannot replace a reopened international session", async (t) => {
+  const f = await oauthSetup(t);
+  const old = f.start();
+  f.view.render().props.onOpenChange(false);
+  f.view.render({ open: false }); f.view.render({ open: true, edition: "international" });
+  const latest = f.start();
+  f.starts[1].resolve({ loginId: "intl", verificationUri: "https://mock.invalid/international" }); await latest;
+  f.view.render();
+  f.starts[0].resolve({ loginId: "cn", verificationUri: "https://mock.invalid/domestic" }); await old;
+  assert.match(text(f.view.render()), /mock.invalid\/international/);
+  assert.doesNotMatch(text(f.view.render()), /mock.invalid\/domestic/);
+  assert.deepEqual(f.opened.map((args) => args[0]), ["https://mock.invalid/international"]);
+  assert.deepEqual(f.polls.map((poll) => poll.id), ["intl"]);
+});
+
+test("changing OAuth edition while open cancels its session and resets the displayed login", async (t) => {
+  const f = await oauthSetup(t);
+  const start = f.start();
+  f.starts[0].resolve({ loginId: "cn", verificationUri: "https://mock.invalid/domestic" }); await start;
+  f.view.render();
+  const tree = f.view.render({ edition: "international" });
+  assert.doesNotMatch(text(tree), /mock.invalid\/domestic/);
+  assert.ok(button(tree, "开始扫码登录"));
+  f.polls[0].resolve({ done: false }); await settle();
+  assert.equal(f.timers.size, 0, "an invalidated poll must not schedule another request");
+});
+
+test("a stale OAuth poll does not reconcile accounts, schedule retries or update a new dialog", async (t) => {
+  const f = await oauthSetup(t);
+  const start = f.start();
+  f.starts[0].resolve({ loginId: "cn", verificationUri: "https://mock.invalid/domestic" }); await start;
+  f.view.render();
+  assert.equal(f.polls.length, 1);
+  f.view.render().props.onOpenChange(false);
+  f.view.render({ open: false }); f.view.render({ open: true, edition: "international" });
+  f.polls[0].resolve({ done: true, result: account("old") }); await settle();
+  assert.equal(f.reconciles(), 0);
+  assert.doesNotMatch(text(f.view.render()), /登录成功/);
+  assert.equal(f.timers.size, 0);
+});
+
+test("OAuth unmount disposes late starts without opening a browser or starting polling", async (t) => {
+  const f = await oauthSetup(t);
+  const pending = f.start();
+  f.view.driver.unmount();
+  f.starts[0].resolve({ loginId: "unmounted", verificationUri: "https://mock.invalid/unmounted" }); await pending;
+  assert.deepEqual(f.opened, []);
+  assert.equal(f.timers.size, 0);
+  assert.equal(f.polls.length, 0);
+});
+
+async function switchSetup(t) {
+  const fixture = await loadAccountDialogs(t);
+  const sessions = [];
+  fixture.mockApi("listSessions", (edition) => {
+    const request = deferred(); sessions.push({ edition, ...request }); return request.promise;
+  });
+  fixture.mockApi("switchProgress", async () => ({ message: "" }));
+  fixture.mockApi("switchAccount", async () => ({ ok: true }));
+  const changes = [];
+  const view = fixture.createView(fixture.SwitchAccountDialog, { open: true, account: account("a"), onOpenChange: (open) => changes.push(open) });
+  view.render();
+  return { ...fixture, view, sessions, changes };
+}
+
+test("an older switch session list cannot replace the newly selected edition's sessions", async (t) => {
+  const f = await switchSetup(t);
+  f.view.render({ account: account("b", "international") });
+  f.sessions[1].resolve({ sessions: [session("intl-session")], current: "intl-source" }); await settle();
+  f.sessions[0].resolve({ sessions: [session("cn-session")], current: "cn-source" }); await settle();
+  const share = elements(f.view.render(), (node) => node.type.name === "Switch")[0];
+  share.props.onCheckedChange(false);
+  elements(f.view.render(), (node) => node.type.name === "Switch")[1].props.onCheckedChange(true);
+  elements(f.view.render(), (node) => node.type === "button" && node.props["aria-label"] === "展开任务")[0].props.onClick();
+  assert.deepEqual(elements(f.view.render(), (node) => node.type.name === "SessionPickRow").map((node) => node.props.session.id), ["intl-session"]);
+});
+
+test("switching an international account requests the international client edition", async (t) => {
+  const f = await switchSetup(t);
+  f.view.render({ account: account("ai-account", "international") });
+  f.sessions[1].resolve({ sessions: [], current: "ai-account" });
+  await settle();
+
+  let submitted;
+  f.mockApi("switchAccount", async (args) => {
+    submitted = args;
+    return { ok: true };
+  });
+  await button(f.view.render(), "确认切换").props.onClick();
+
+  assert.equal(submitted?.accountId, "ai-account");
+  assert.equal(submitted?.edition, "international");
+});
+
+test("busy switch rejects escape/outside close and duplicate submits even through stale handlers", async (t) => {
+  const f = await switchSetup(t);
+  f.sessions[0].resolve({ sessions: [], current: "source" }); await settle();
+  const pending = deferred(); f.mockApi("switchAccount", () => pending.promise);
+  const submit = button(f.view.render(), "确认切换").props.onClick;
+  const first = submit(); const second = submit();
+  assert.equal(f.calls.filter((call) => call.name === "switchAccount").length, 1);
+  const tree = f.view.render();
+  tree.props.onOpenChange(false);
+  assert.deepEqual(f.changes, [], "Radix escape/outside close must not dismiss an active switch");
+  for (const name of ["onEscapeKeyDown", "onInteractOutside"]) {
+    let prevented = false;
+    content(tree).props[name]?.({ preventDefault() { prevented = true; } });
+    assert.equal(prevented, true, `${name} must be prevented while busy`);
+  }
+  f.view.render({ open: false });
+  const reopened = f.view.render({ open: true, account: account("b", "international") });
+  assert.equal(button(reopened, "切换中").props.disabled, true, "prop reopen must not clear an active operation lock");
+  pending.resolve({ ok: true }); await Promise.all([first, second]);
+});
+
+test("switch progress polling is busy-only, serial and survives a failed poll without leaking after close", async (t) => {
+  const f = await switchSetup(t);
+  assert.equal(f.calls.filter((call) => call.name === "switchProgress").length, 0);
+  assert.equal(f.timers.size, 0, "an idle dialog must not run a progress timer");
+  f.sessions[0].resolve({ sessions: [], current: "source" }); await settle();
+  const operation = deferred(); const progress = [];
+  f.mockApi("switchAccount", () => operation.promise);
+  f.mockApi("switchProgress", () => { const request = deferred(); progress.push(request); return request.promise; });
+  const switching = button(f.view.render(), "确认切换").props.onClick();
+  f.view.render();
+  assert.equal(progress.length, 1);
+  assert.equal(f.timers.size, 0, "do not schedule the next poll until this request finishes");
+  progress[0].reject(new Error("mock progress failure")); await settle();
+  assert.equal(f.timers.size, 1);
+  const [id, tick] = [...f.timers.entries()][0]; f.timers.delete(id); tick();
+  assert.equal(progress.length, 2);
+  operation.resolve({ ok: true }); await switching;
+  f.view.render({ open: false });
+  progress[1].resolve({ progress: "old progress" }); await settle();
+  assert.equal(f.timers.size, 0);
+  assert.doesNotMatch(text(f.view.render()), /old progress/);
+});
+
+test("closed switch session responses cannot populate a later session", async (t) => {
+  const f = await switchSetup(t);
+  f.view.render({ open: false });
+  f.view.render({ open: true, account: account("b") });
+  f.sessions[0].resolve({ sessions: [session("old-session")], current: "old-source" }); await settle();
+  assert.equal(button(f.view.render(), "确认切换").props.disabled, true, "current session lookup is still loading");
+  f.sessions[1].resolve({ sessions: [], current: "new-source" }); await settle();
+  assert.equal(button(f.view.render(), "确认切换").props.disabled, false);
+});

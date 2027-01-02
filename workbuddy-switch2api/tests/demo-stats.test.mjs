@@ -1,1 +1,92 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgeyByZWFkRmlsZVN5bmMgfSBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHRlc3QgZnJvbSAibm9kZTp0ZXN0IjsKaW1wb3J0IHsgcnVubmVySW1wb3J0IH0gZnJvbSAidml0ZSI7Cgpjb25zdCB7IG1vZHVsZTogeyBzY3JlZW5zaG90RGVtb1Jlc3BvbnNlIH0gfSA9IGF3YWl0IHJ1bm5lckltcG9ydCgiLi9zcmMvbGliL3NjcmVlbnNob3QtZGVtby50cyIsIHsKICBjb25maWdGaWxlOiBmYWxzZSwKICBlbnZGaWxlOiBmYWxzZSwKfSk7CmNvbnN0IHsgb2ZmaWNpYWxVc2FnZSB9ID0gc2NyZWVuc2hvdERlbW9SZXNwb25zZSgiZ2V0X2NyZWRpdF9zdGF0aXN0aWNzIik7CmNvbnN0IGNlbnRzID0gKHZhbHVlKSA9PiBNYXRoLnJvdW5kKHZhbHVlICogMTAwKTsKY29uc3Qgc3VtID0gKHJvd3MsIGZpZWxkKSA9PiByb3dzLnJlZHVjZSgodG90YWwsIHJvdykgPT4gdG90YWwgKyByb3dbZmllbGRdLCAwKTsKCnRlc3QoInRoZSBkZW1vIHNob3dzIHRoZSBidWlsZCB2ZXJzaW9uIHdpdGhvdXQgcHJvbXB0aW5nIGZvciBhIGZpY3Rpb25hbCB1cGRhdGUiLCAoKSA9PiB7CiAgY29uc3QgeyB2ZXJzaW9uLCBob21lcGFnZSB9ID0gSlNPTi5wYXJzZShyZWFkRmlsZVN5bmMobmV3IFVSTCgiLi4vcGFja2FnZS5qc29uIiwgaW1wb3J0Lm1ldGEudXJsKSwgInV0ZjgiKSk7CiAgY29uc3QgdXBkYXRlID0gc2NyZWVuc2hvdERlbW9SZXNwb25zZSgiY2hlY2tfdXBkYXRlIik7CiAgY29uc3QgeyBvd25lciwgcmVwbyB9ID0gc2NyZWVuc2hvdERlbW9SZXNwb25zZSgiZ2V0X2dpdGh1Yl9jb25maWciKTsKICBhc3NlcnQuZXF1YWwoc2NyZWVuc2hvdERlbW9SZXNwb25zZSgiZ2V0X3N0YXR1cyIpLnZlcnNpb24sIHZlcnNpb24pOwogIGFzc2VydC5lcXVhbCh1cGRhdGUuY3VycmVudCwgdmVyc2lvbik7CiAgYXNzZXJ0LmVxdWFsKHVwZGF0ZS5sYXRlc3QsIHZlcnNpb24pOwogIGFzc2VydC5lcXVhbCh1cGRhdGUubGF0ZXN0VGFnLCAidiIgKyB2ZXJzaW9uKTsKICBhc3NlcnQuZXF1YWwodXBkYXRlLmhhc1VwZGF0ZSwgZmFsc2UpOwogIGFzc2VydC5lcXVhbCh1cGRhdGUucmVsZWFzZVVybCwgaG9tZXBhZ2UgKyAiL3JlbGVhc2VzL2xhdGVzdCIpOwogIGFzc2VydC5lcXVhbCgiaHR0cHM6Ly9naXRodWIuY29tLyIgKyBvd25lciArICIvIiArIHJlcG8sIGhvbWVwYWdlKTsKfSk7Cgp0ZXN0KCJkZW1vIGNyZWRpdHMgb25seSBvY2N1ciBvbiByZXF1ZXN0IGRheXMgYW5kIGtlZXAgdGhlIG9yaWdpbmFsIG1vZGVsIHRvdGFscyIsICgpID0+IHsKICBjb25zdCBleHBlY3RlZCA9IFsKICAgIHsgImRlZXBzZWVrLXY0LWZsYXNoIjogWzIxMzMsIDE3OTQzOV0sICJraW1pLWszLTEiOiBbMjQsIDI0OTcxNl0sICJkZWVwc2Vlay12NC1wcm8iOiBbMjMsIDM2M10sICJnbG0tNS4yIjogWzEsIDMzNjNdLCBoeTM6IFs2MiwgMF0gfSwKICAgIHsgImRlZXBzZWVrLXY0LWZsYXNoIjogWzY1OSwgMTI3MDYyXSwgaHkzOiBbMjAsIDBdIH0sCiAgICB7ICJkZWVwc2Vlay12NC1mbGFzaCI6IFszMDksIDU5NTA4XSwgaHkzOiBbOSwgMF0gfSwKICBdOwogIGNvbnN0IGFjdHVhbCA9IG9mZmljaWFsVXNhZ2UuYWNjb3VudHMubWFwKCh7IGRhaWx5IH0pID0+IHsKICAgIGNvbnN0IHRvdGFscyA9IHt9OwogICAgZm9yIChjb25zdCBkYXkgb2YgZGFpbHkpIHsKICAgICAgYXNzZXJ0LmVxdWFsKGNlbnRzKGRheS51c2FnZSksIGNlbnRzKHN1bShkYXkubW9kZWxzLCAiY3JlZGl0IikpKTsKICAgICAgZm9yIChjb25zdCB7IG1vZGVsLCBjcmVkaXQsIHJlcXVlc3RDb3VudCB9IG9mIGRheS5tb2RlbHMpIHsKICAgICAgICBhc3NlcnQub2socmVxdWVzdENvdW50ID4gMCwgYCR7bW9kZWx9IG9uICR7ZGF5LmRhdGV9OiAke2NyZWRpdH0gY3JlZGl0cyB3aXRob3V0IHJlcXVlc3RzYCk7CiAgICAgICAgY29uc3QgcGFpciA9IHRvdGFsc1ttb2RlbF0gPz89IFswLCAwXTsKICAgICAgICBwYWlyWzBdICs9IHJlcXVlc3RDb3VudDsKICAgICAgICBwYWlyWzFdICs9IGNlbnRzKGNyZWRpdCk7CiAgICAgIH0KICAgIH0KICAgIHJldHVybiB0b3RhbHM7CiAgfSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChhY3R1YWwsIGV4cGVjdGVkKTsKfSk7Cgp0ZXN0KCJkZW1vIHJlcXVlc3RzIGZyb20gZGlmZmVyZW50IGFjY291bnRzIGFyZSBtZXJnZWQgbmV3ZXN0IGZpcnN0IiwgKCkgPT4gewogIGNvbnN0IHsgcmVxdWVzdHMgfSA9IG9mZmljaWFsVXNhZ2U7CiAgYXNzZXJ0Lm9rKG5ldyBTZXQocmVxdWVzdHMubWFwKChyb3cpID0+IHJvdy5hY2NvdW50SWQpKS5zaXplID4gMSk7CiAgZm9yIChsZXQgaSA9IDE7IGkgPCByZXF1ZXN0cy5sZW5ndGg7IGkrKykgewogICAgYXNzZXJ0Lm9rKHJlcXVlc3RzW2kgLSAxXS5yZXF1ZXN0VGltZSA+PSByZXF1ZXN0c1tpXS5yZXF1ZXN0VGltZSwgYG91dCBvZiBvcmRlciBhdCByb3cgJHtpICsgMX1gKTsKICB9Cn0pOwoKdGVzdCgiZGVtbyBkZXRhaWxzIGNvbnRhaW4gdGhlIGxhdGVzdCAxMDAgcmVxdWVzdHMgcGVyIGFjY291bnQgYW5kIGFncmVlIHdpdGggZGFpbHkgdG90YWxzIiwgKCkgPT4gewogIGZvciAoY29uc3QgYWNjb3VudCBvZiBvZmZpY2lhbFVzYWdlLmFjY291bnRzKSB7CiAgICBjb25zdCByZXF1ZXN0cyA9IG9mZmljaWFsVXNhZ2UucmVxdWVzdHMuZmlsdGVyKChyb3cpID0+IHJvdy5hY2NvdW50SWQgPT09IGFjY291bnQuYWNjb3VudElkKTsKICAgIGFzc2VydC5lcXVhbChyZXF1ZXN0cy5sZW5ndGgsIDEwMCk7CiAgICBhc3NlcnQuZXF1YWwobmV3IFNldChyZXF1ZXN0cy5tYXAoKHJvdykgPT4gcm93LnJlcXVlc3RJZCkpLnNpemUsIHJlcXVlc3RzLmxlbmd0aCk7CiAgICBjb25zdCB0aW1lcyA9IHJlcXVlc3RzLm1hcCgocm93KSA9PiByb3cucmVxdWVzdFRpbWUpOwogICAgYXNzZXJ0LmRlZXBFcXVhbCh0aW1lcywgWy4uLnRpbWVzXS5zb3J0KCkucmV2ZXJzZSgpKTsKICAgIGZvciAoY29uc3QgZGF5IG9mIGFjY291bnQuZGFpbHkpIHsKICAgICAgY29uc3QgdmlzaWJsZSA9IHJlcXVlc3RzLmZpbHRlcigocm93KSA9PiByb3cucmVxdWVzdFRpbWUuc3RhcnRzV2l0aChkYXkuZGF0ZSkpOwogICAgICBmb3IgKGNvbnN0IHJvdyBvZiB2aXNpYmxlKSBhc3NlcnQub2soZGF5Lm1vZGVscy5zb21lKChpdGVtKSA9PiBpdGVtLm1vZGVsID09PSByb3cubW9kZWwpKTsKICAgICAgZm9yIChjb25zdCB7IG1vZGVsLCByZXF1ZXN0Q291bnQsIGNyZWRpdCB9IG9mIGRheS5tb2RlbHMpIHsKICAgICAgICBjb25zdCByb3dzID0gdmlzaWJsZS5maWx0ZXIoKHJvdykgPT4gcm93Lm1vZGVsID09PSBtb2RlbCk7CiAgICAgICAgYXNzZXJ0Lm9rKHJvd3MubGVuZ3RoIDw9IHJlcXVlc3RDb3VudCAmJiBjZW50cyhzdW0ocm93cywgImNyZWRpdCIpKSA8PSBjZW50cyhjcmVkaXQpKTsKICAgICAgICBpZiAoZGF5LmRhdGUgPiB0aW1lcy5hdCgtMSkuc2xpY2UoMCwgMTApIHx8IHJvd3MubGVuZ3RoID09PSByZXF1ZXN0Q291bnQpIHsKICAgICAgICAgIGFzc2VydC5lcXVhbChyb3dzLmxlbmd0aCwgcmVxdWVzdENvdW50KTsKICAgICAgICAgIGFzc2VydC5lcXVhbChjZW50cyhzdW0ocm93cywgImNyZWRpdCIpKSwgY2VudHMoY3JlZGl0KSk7CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgfQp9KTsKCnRlc3QoImRlbW8gbW9kZWwgZmlsdGVycyByZXByb2R1Y2UgdGhlIGRhaWx5IGFuZCBhbGwtdGltZSB0b2tlbiB0b3RhbHMgZm9yIGVhY2ggc291cmNlIiwgKCkgPT4gewogIGZvciAoY29uc3QgeyBkYWlseSwgZGFpbHlCeU1vZGVsLCBtb2RlbHMsIHN1bW1hcnkgfSBvZiBzY3JlZW5zaG90RGVtb1Jlc3BvbnNlKCJnZXRfdG9rZW5fc3RhdGlzdGljcyIpLnNvdXJjZXMpIHsKICAgIGFzc2VydC5vayhkYWlseUJ5TW9kZWwpOwogICAgYXNzZXJ0LmRlZXBFcXVhbChPYmplY3Qua2V5cyhkYWlseUJ5TW9kZWwpLnNvcnQoKSwgbW9kZWxzLm1hcCgocm93KSA9PiByb3cua2V5KS5zb3J0KCkpOwogICAgZm9yIChjb25zdCBmaWVsZCBvZiBbImlucHV0IiwgImNhY2hlUmVhZCIsICJ1bmNhY2hlZElucHV0IiwgIm91dHB1dCIsICJjYWNoZVdyaXRlIiwgInJlY29yZHMiLCAidG90YWwiXSkgewogICAgICBmb3IgKGNvbnN0IGRheSBvZiBkYWlseSkgewogICAgICAgIGNvbnN0IHJvd3MgPSBPYmplY3QudmFsdWVzKGRhaWx5QnlNb2RlbCkuZmxhdE1hcCgoc2VyaWVzKSA9PiBzZXJpZXMuZmlsdGVyKChyb3cpID0+IHJvdy5rZXkgPT09IGRheS5rZXkpKTsKICAgICAgICBhc3NlcnQuZXF1YWwoc3VtKHJvd3MsIGZpZWxkKSwgZGF5W2ZpZWxkXSk7CiAgICAgIH0KICAgICAgZm9yIChjb25zdCBtb2RlbCBvZiBtb2RlbHMpIGFzc2VydC5lcXVhbChzdW0oZGFpbHlCeU1vZGVsW21vZGVsLmtleV0sIGZpZWxkKSwgbW9kZWxbZmllbGRdKTsKICAgICAgYXNzZXJ0LmVxdWFsKHN1bShtb2RlbHMsIGZpZWxkKSwgc3VtbWFyeVtmaWVsZF0pOwogICAgfQogIH0KfSk7Cg==
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const { module: { screenshotDemoResponse } } = await runnerImport("./src/lib/screenshot-demo.ts", {
+  configFile: false,
+  envFile: false,
+});
+const { officialUsage } = screenshotDemoResponse("get_credit_statistics");
+const cents = (value) => Math.round(value * 100);
+const sum = (rows, field) => rows.reduce((total, row) => total + row[field], 0);
+
+test("the demo shows the build version without prompting for a fictional update", () => {
+  const { version, homepage } = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
+  const update = screenshotDemoResponse("check_update");
+  const { owner, repo } = screenshotDemoResponse("get_github_config");
+  assert.equal(screenshotDemoResponse("get_status").version, version);
+  assert.equal(update.current, version);
+  assert.equal(update.latest, version);
+  assert.equal(update.latestTag, "v" + version);
+  assert.equal(update.hasUpdate, false);
+  assert.equal(update.releaseUrl, homepage + "/releases/latest");
+  assert.equal("https://github.com/" + owner + "/" + repo, homepage);
+});
+
+test("demo credits only occur on request days and keep the original model totals", () => {
+  const expected = [
+    { "deepseek-v4-flash": [2133, 179439], "kimi-k3-1": [24, 249716], "deepseek-v4-pro": [23, 363], "glm-5.2": [1, 3363], hy3: [62, 0] },
+    { "deepseek-v4-flash": [659, 127062], hy3: [20, 0] },
+    { "deepseek-v4-flash": [309, 59508], hy3: [9, 0] },
+  ];
+  const actual = officialUsage.accounts.map(({ daily }) => {
+    const totals = {};
+    for (const day of daily) {
+      assert.equal(cents(day.usage), cents(sum(day.models, "credit")));
+      for (const { model, credit, requestCount } of day.models) {
+        assert.ok(requestCount > 0, `${model} on ${day.date}: ${credit} credits without requests`);
+        const pair = totals[model] ??= [0, 0];
+        pair[0] += requestCount;
+        pair[1] += cents(credit);
+      }
+    }
+    return totals;
+  });
+  assert.deepEqual(actual, expected);
+});
+
+test("demo requests from different accounts are merged newest first", () => {
+  const { requests } = officialUsage;
+  assert.ok(new Set(requests.map((row) => row.accountId)).size > 1);
+  for (let i = 1; i < requests.length; i++) {
+    assert.ok(requests[i - 1].requestTime >= requests[i].requestTime, `out of order at row ${i + 1}`);
+  }
+});
+
+test("demo details contain the latest 100 requests per account and agree with daily totals", () => {
+  for (const account of officialUsage.accounts) {
+    const requests = officialUsage.requests.filter((row) => row.accountId === account.accountId);
+    assert.equal(requests.length, 100);
+    assert.equal(new Set(requests.map((row) => row.requestId)).size, requests.length);
+    const times = requests.map((row) => row.requestTime);
+    assert.deepEqual(times, [...times].sort().reverse());
+    for (const day of account.daily) {
+      const visible = requests.filter((row) => row.requestTime.startsWith(day.date));
+      for (const row of visible) assert.ok(day.models.some((item) => item.model === row.model));
+      for (const { model, requestCount, credit } of day.models) {
+        const rows = visible.filter((row) => row.model === model);
+        assert.ok(rows.length <= requestCount && cents(sum(rows, "credit")) <= cents(credit));
+        if (day.date > times.at(-1).slice(0, 10) || rows.length === requestCount) {
+          assert.equal(rows.length, requestCount);
+          assert.equal(cents(sum(rows, "credit")), cents(credit));
+        }
+      }
+    }
+  }
+});
+
+test("demo model filters reproduce the daily and all-time token totals for each source", () => {
+  for (const { daily, dailyByModel, models, summary } of screenshotDemoResponse("get_token_statistics").sources) {
+    assert.ok(dailyByModel);
+    assert.deepEqual(Object.keys(dailyByModel).sort(), models.map((row) => row.key).sort());
+    for (const field of ["input", "cacheRead", "uncachedInput", "output", "cacheWrite", "records", "total"]) {
+      for (const day of daily) {
+        const rows = Object.values(dailyByModel).flatMap((series) => series.filter((row) => row.key === day.key));
+        assert.equal(sum(rows, field), day[field]);
+      }
+      for (const model of models) assert.equal(sum(dailyByModel[model.key], field), model[field]);
+      assert.equal(sum(models, field), summary[field]);
+    }
+  }
+});

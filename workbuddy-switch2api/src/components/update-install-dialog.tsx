@@ -1,1 +1,145 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VSZWYsIHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBDaGVjaywgRG93bmxvYWQsIEV4dGVybmFsTGluaywgTG9hZGVyMiwgUmVmcmVzaEN3IH0gZnJvbSAibHVjaWRlLXJlYWN0IjsKaW1wb3J0IHsgQnV0dG9uIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2J1dHRvbiI7CmltcG9ydCB7IERpYWxvZywgRGlhbG9nQ29udGVudCwgRGlhbG9nRGVzY3JpcHRpb24sIERpYWxvZ0Zvb3RlciwgRGlhbG9nSGVhZGVyLCBEaWFsb2dUaXRsZSB9IGZyb20gIkAvY29tcG9uZW50cy91aS9kaWFsb2ciOwppbXBvcnQgKiBhcyBhcGkgZnJvbSAiQC9saWIvYXBpIjsKaW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwppbXBvcnQgeyBHSVRIVUJfUkVMRUFTRV9VUkwsIG9wZW5SZWxlYXNlVXJsIH0gZnJvbSAiQC9saWIvdXBkYXRlIjsKaW1wb3J0IHsgZG93bmxvYWRQZXJjZW50IH0gZnJvbSAiQC9saWIvdXBkYXRlLW1hbmFnZXIiOwppbXBvcnQgeyB1cGRhdGVTdG9yZSwgdXNlVXBkYXRlIH0gZnJvbSAiQC9zdG9yZXMvdXBkYXRlIjsKaW1wb3J0IHsgdXNlUHJpdmFjeU1vZGUgfSBmcm9tICJAL3N0b3Jlcy9wcml2YWN5IjsKCmV4cG9ydCBmdW5jdGlvbiBmb3JtYXRVcGRhdGVCeXRlcyhieXRlczogbnVtYmVyKSB7CiAgY29uc3Qgc2FmZUJ5dGVzID0gTnVtYmVyLmlzRmluaXRlKGJ5dGVzKSA/IE1hdGgubWF4KDAsIGJ5dGVzKSA6IDA7CiAgcmV0dXJuIHNhZmVCeXRlcyA8IDEwMjQgKiAxMDI0ID8gTWF0aC5yb3VuZChzYWZlQnl0ZXMgLyAxMDI0KSArICIgS0IiIDogKHNhZmVCeXRlcyAvIDEwMjQgLyAxMDI0KS50b0ZpeGVkKDEpICsgIiBNQiI7Cn0KCmV4cG9ydCBmdW5jdGlvbiBVcGRhdGVEb3dubG9hZFByb2dyZXNzKHsgY29tcGFjdCA9IGZhbHNlIH06IHsgY29tcGFjdD86IGJvb2xlYW4gfSkgewogIGNvbnN0IHsgcmVjZWl2ZWQsIHRvdGFsLCBwaGFzZSB9ID0gdXNlVXBkYXRlKCk7CiAgY29uc3QgcGVyY2VudCA9IGRvd25sb2FkUGVyY2VudChyZWNlaXZlZCwgdG90YWwpOwogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT0ibWluLXctMCBzcGFjZS15LTIiPgogICAgICA8ZGl2IGNsYXNzTmFtZT17Y29tcGFjdCA/ICJzci1vbmx5IiA6ICJmbGV4IG1pbi13LTAgZmxleC13cmFwIGp1c3RpZnktYmV0d2VlbiBnYXAteC0zIGdhcC15LTEgdGV4dC14cyB0YWJ1bGFyLW51bXMgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIn0+CiAgICAgICAgPHNwYW4+e2Zvcm1hdFVwZGF0ZUJ5dGVzKHJlY2VpdmVkKX17dG90YWwgPiAwICYmICIgLyAiICsgZm9ybWF0VXBkYXRlQnl0ZXModG90YWwpfTwvc3Bhbj4KICAgICAgICA8c3Bhbj57cGhhc2UgPT09ICJ2ZXJpZnlpbmciID8gdCgi5q2j5Zyo5qCh6aqM562+5ZCN4oCmIikgOiBwZXJjZW50ID09PSB1bmRlZmluZWQgPyB0KCLkuIvovb3kuK3igKYiKSA6IHBlcmNlbnQgKyAiJSJ9PC9zcGFuPgogICAgICA8L2Rpdj4KICAgICAgPGRpdiByb2xlPSJwcm9ncmVzc2JhciIgYXJpYS1sYWJlbD17dCgi5LiL6L295pu05paw5YyFIil9IGFyaWEtdmFsdWVtaW49ezB9IGFyaWEtdmFsdWVtYXg9ezEwMH0KICAgICAgICBhcmlhLXZhbHVlbm93PXtwZXJjZW50fSBhcmlhLXZhbHVldGV4dD17cGhhc2UgPT09ICJ2ZXJpZnlpbmciID8gdCgi5q2j5Zyo5qCh6aqM562+5ZCN4oCmIikgOiB1bmRlZmluZWR9CiAgICAgICAgY2xhc3NOYW1lPSJoLTEuNSBvdmVyZmxvdy1oaWRkZW4gcm91bmRlZC1mdWxsIGJnLXByaW1hcnkvMTAiPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJoLWZ1bGwgb3JpZ2luLWxlZnQgcm91bmRlZC1mdWxsIGJnLXByaW1hcnkgbW90aW9uLXNhZmU6dHJhbnNpdGlvbi10cmFuc2Zvcm0gbW90aW9uLXNhZmU6ZHVyYXRpb24tMjAwIG1vdGlvbi1zYWZlOmVhc2UtbGluZWFyIgogICAgICAgICAgc3R5bGU9e3sgdHJhbnNmb3JtOiAic2NhbGVYKCIgKyAocGVyY2VudCA9PT0gdW5kZWZpbmVkID8gMC4xNSA6IHBlcmNlbnQgLyAxMDApICsgIikiIH19IC8+CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIFVwZGF0ZVJlbGVhc2VOb3Rlcyh7IG5vdGVzIH06IHsgbm90ZXM/OiBzdHJpbmcgfSkgewogIHJldHVybiAoCiAgICA8c2VjdGlvbiBjbGFzc05hbWU9Im1pbi13LTAgc3BhY2UteS0yIj4KICAgICAgPGgzIGNsYXNzTmFtZT0idGV4dC1zbSBmb250LW1lZGl1bSI+e3QoIui/meS4queJiOacrOabtOaWsOS6huS7gOS5iCIpfTwvaDM+CiAgICAgIHtub3Rlcz8udHJpbSgpCiAgICAgICAgPyA8ZGl2IGNsYXNzTmFtZT0ibWF4LWgtNTYgbWluLXctMCBvdmVyZmxvdy15LWF1dG8gb3ZlcnNjcm9sbC1jb250YWluIHdoaXRlc3BhY2UtcHJlLXdyYXAgYnJlYWstd29yZHMgW292ZXJmbG93LXdyYXA6YW55d2hlcmVdIHJvdW5kZWQteGwgYm9yZGVyIGJnLW11dGVkLzI1IHAtNCB0ZXh0LXNtIGxlYWRpbmctNiB0ZXh0LW11dGVkLWZvcmVncm91bmQiPntub3Rlc308L2Rpdj4KICAgICAgICA6IDxwIGNsYXNzTmFtZT0iYnJlYWstd29yZHMgW292ZXJmbG93LXdyYXA6YW55d2hlcmVdIHRleHQtc20gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57dCgi5q2k54mI5pys5pyq5o+Q5L6b5YaF572u6K+05piO77yM5Y+v5Zyo5Y+R5biD6aG15p+l55yL5a6M5pW05pu05paw6K6w5b2V44CCIil9PC9wPn0KICAgIDwvc2VjdGlvbj4KICApOwp9CgpleHBvcnQgZnVuY3Rpb24gVXBkYXRlSW5zdGFsbERpYWxvZyh7IG9uQ2xvc2UgfTogeyBvbkNsb3NlOiAoKSA9PiB2b2lkIH0pIHsKICBjb25zdCBzdGF0ZSA9IHVzZVVwZGF0ZSgpOwogIGNvbnN0IHByaXZhY3kgPSB1c2VQcml2YWN5TW9kZSgpOwogIGNvbnN0IHsgaW5mbywgcGhhc2UsIG9wZW4sIGVycm9yLCBjaGVja0Vycm9yLCBjaGVja2luZyB9ID0gc3RhdGU7CiAgY29uc3QgW2xpbmtFcnJvciwgc2V0TGlua0Vycm9yXSA9IHVzZVN0YXRlPHN0cmluZyB8IG51bGw+KG51bGwpOwogIGNvbnN0IFtyZXN0YXJ0aW5nLCBzZXRSZXN0YXJ0aW5nXSA9IHVzZVN0YXRlKGZhbHNlKTsKICBjb25zdCByZXN0YXJ0SW5GbGlnaHQgPSB1c2VSZWYoZmFsc2UpOwogIGNvbnN0IHJlbGVhc2VJbkZsaWdodCA9IHVzZVJlZihmYWxzZSk7CiAgY29uc3QgcmVsZWFzZVJlcXVlc3QgPSB1c2VSZWYoMCk7CiAgdXNlRWZmZWN0KCgpID0+IHsKICAgICsrcmVsZWFzZVJlcXVlc3QuY3VycmVudDsKICAgIHNldExpbmtFcnJvcihudWxsKTsKICB9LCBbaW5mbz8ubGF0ZXN0LCBvcGVuXSk7CiAgY29uc3QgZG93bmxvYWRpbmcgPSBwaGFzZSA9PT0gImRvd25sb2FkaW5nIiB8fCBwaGFzZSA9PT0gInZlcmlmeWluZyI7CiAgY29uc3QgcmVhZHkgPSBwaGFzZSA9PT0gInJlYWR5IjsKICBjb25zdCBsb2NrZWQgPSBwaGFzZSA9PT0gImluc3RhbGxpbmciIHx8IHJlc3RhcnRpbmc7CiAgbGV0IHRpdGxlID0gaW5mbz8uaGFzVXBkYXRlID8gdCgi5Y+R546w5paw54mI5pysIHZ7dmVyc2lvbn0iLCB7IHZlcnNpb246IGluZm8ubGF0ZXN0Py5yZXBsYWNlKC9edi8sICIiKSB9KSA6IHQoIuajgOafpeW6lOeUqOabtOaWsCIpOwogIGlmIChwaGFzZSA9PT0gImNoZWNraW5nIikgdGl0bGUgPSB0KCLmraPlnKjlh4blpIfkuIvovb0iKTsKICBpZiAoZG93bmxvYWRpbmcpIHRpdGxlID0gdCgi5q2j5Zyo5ZCO5Y+w5LiL6L295pu05pawIik7CiAgaWYgKHJlYWR5KSB0aXRsZSA9IHQoIuabtOaWsOW3suWHhuWkh+WlvSIpOwogIGlmIChwaGFzZSA9PT0gImluc3RhbGxpbmciKSB0aXRsZSA9IHQoIuato+WcqOWuieijheabtOaWsCIpOwogIGlmIChwaGFzZSA9PT0gImluc3RhbGxlZCIpIHRpdGxlID0gdCgi5pu05paw5bey5a6J6KOFIik7CiAgaWYgKHBoYXNlID09PSAiZXJyb3IiKSB0aXRsZSA9IHQoIuabtOaWsOS4i+i9veacquWujOaIkCIpOwoKICBhc3luYyBmdW5jdGlvbiB2aXNpdFJlbGVhc2UoKSB7CiAgICBpZiAocmVsZWFzZUluRmxpZ2h0LmN1cnJlbnQpIHJldHVybjsKICAgIHJlbGVhc2VJbkZsaWdodC5jdXJyZW50ID0gdHJ1ZTsKICAgIGNvbnN0IHJlcXVlc3QgPSArK3JlbGVhc2VSZXF1ZXN0LmN1cnJlbnQ7CiAgICBzZXRMaW5rRXJyb3IobnVsbCk7CiAgICB0cnkgeyBhd2FpdCBvcGVuUmVsZWFzZVVybChpbmZvPy5yZWxlYXNlVXJsIHx8IEdJVEhVQl9SRUxFQVNFX1VSTCk7IH0KICAgIGNhdGNoIChlKSB7IGlmIChyZXF1ZXN0ID09PSByZWxlYXNlUmVxdWVzdC5jdXJyZW50KSBzZXRMaW5rRXJyb3IoYXBpLmFzRXJyb3IoZSkpOyB9CiAgICBmaW5hbGx5IHsgcmVsZWFzZUluRmxpZ2h0LmN1cnJlbnQgPSBmYWxzZTsgfQogIH0KCiAgYXN5bmMgZnVuY3Rpb24gcmVzdGFydCgpIHsKICAgIGlmIChyZXN0YXJ0SW5GbGlnaHQuY3VycmVudCB8fCB1cGRhdGVTdG9yZS5nZXRTdGF0ZSgpLnBoYXNlICE9PSAiaW5zdGFsbGVkIikgcmV0dXJuOwogICAgcmVzdGFydEluRmxpZ2h0LmN1cnJlbnQgPSB0cnVlOwogICAgc2V0TGlua0Vycm9yKG51bGwpOwogICAgc2V0UmVzdGFydGluZyh0cnVlKTsKICAgIHRyeSB7IGF3YWl0IGFwaS5yZWxhdW5jaEFwcCgpOyB9CiAgICBjYXRjaCAoZSkgeyByZXN0YXJ0SW5GbGlnaHQuY3VycmVudCA9IGZhbHNlOyBzZXRMaW5rRXJyb3IoYXBpLmFzRXJyb3IoZSkpOyBzZXRSZXN0YXJ0aW5nKGZhbHNlKTsgfQogIH0KCiAgZnVuY3Rpb24gY2xvc2UoKSB7CiAgICBpZiAocmVzdGFydEluRmxpZ2h0LmN1cnJlbnQgfHwgdXBkYXRlU3RvcmUuZ2V0U3RhdGUoKS5waGFzZSA9PT0gImluc3RhbGxpbmciKSByZXR1cm47CiAgICBvbkNsb3NlKCk7CiAgfQoKICBmdW5jdGlvbiBkb3dubG9hZCgpIHsKICAgIGNvbnN0IGN1cnJlbnQgPSB1cGRhdGVTdG9yZS5nZXRTdGF0ZSgpOwogICAgaWYgKGN1cnJlbnQuY2hlY2tpbmcgfHwgIWN1cnJlbnQuaW5mbz8uaGFzVXBkYXRlIHx8IChjdXJyZW50LnBoYXNlICE9PSAiaWRsZSIgJiYgY3VycmVudC5waGFzZSAhPT0gImVycm9yIikpIHJldHVybjsKICAgIHZvaWQgY3VycmVudC5kb3dubG9hZCgpOwogIH0KCiAgZnVuY3Rpb24gaW5zdGFsbCgpIHsKICAgIGNvbnN0IGN1cnJlbnQgPSB1cGRhdGVTdG9yZS5nZXRTdGF0ZSgpOwogICAgaWYgKGN1cnJlbnQucGhhc2UgPT09ICJyZWFkeSIpIHZvaWQgY3VycmVudC5pbnN0YWxsKCk7CiAgfQoKICByZXR1cm4gKAogICAgPERpYWxvZyBwcml2YWN5U2FmZSBvcGVuPXtvcGVufSBvbk9wZW5DaGFuZ2U9e25leHQgPT4geyBpZiAoIW5leHQpIGNsb3NlKCk7IH19PgogICAgICA8RGlhbG9nQ29udGVudCBjbGFzc05hbWU9Im1heC1oLVs5MGR2aF0gbWluLXctMCBvdmVyZmxvdy15LWF1dG8gcC00IHNtOm1heC13LWxnIHNtOnAtNiIgc2hvd0Nsb3NlQnV0dG9uPXshbG9ja2VkfT4KICAgICAgICA8RGlhbG9nSGVhZGVyPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im1iLTIgZ3JpZCBzaXplLTEwIHBsYWNlLWl0ZW1zLWNlbnRlciByb3VuZGVkLXhsIGJnLXByaW1hcnkvMTAgdGV4dC1wcmltYXJ5Ij4KICAgICAgICAgICAge3JlYWR5IHx8IHBoYXNlID09PSAiaW5zdGFsbGVkIiA/IDxDaGVjayBhcmlhLWhpZGRlbiBjbGFzc05hbWU9InNpemUtNSIgLz4gOiA8RG93bmxvYWQgYXJpYS1oaWRkZW4gY2xhc3NOYW1lPSJzaXplLTUiIC8+fQogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8RGlhbG9nVGl0bGUgY2xhc3NOYW1lPSJicmVhay13b3JkcyBbb3ZlcmZsb3ctd3JhcDphbnl3aGVyZV0gcHItNiI+e3RpdGxlfTwvRGlhbG9nVGl0bGU+CiAgICAgICAgICA8RGlhbG9nRGVzY3JpcHRpb24gY2xhc3NOYW1lPSJicmVhay13b3JkcyBbb3ZlcmZsb3ctd3JhcDphbnl3aGVyZV0iPgogICAgICAgICAgICB7cmVhZHkgfHwgcGhhc2UgPT09ICJpbnN0YWxsaW5nIiA/IHQoIuWuieijheWPr+iDvemAgOWHuuW5tumHjeWQr+W6lOeUqO+8jOivt+WFiOS/neWtmOato+WcqOi/m+ihjOeahOW3peS9nOOAgiIpCiAgICAgICAgICAgICAgOiBwaGFzZSA9PT0gImluc3RhbGxlZCIgPyB0KCLph43mlrDlkK/liqjlupTnlKjku6Xkvb/nlKjmlrDniYjmnKzjgIIiKQogICAgICAgICAgICAgIDogdCgi5LiL6L295pyf6Ze05Y+v57un57ut5L2/55So5bqU55So77yM5a6M5oiQ5ZCO55Sx5L2g6YCJ5oup5a6J6KOF5pe26Ze044CCIil9CiAgICAgICAgICA8L0RpYWxvZ0Rlc2NyaXB0aW9uPgogICAgICAgIDwvRGlhbG9nSGVhZGVyPgogICAgICAgIHtpbmZvICYmIDxwIGNsYXNzTmFtZT0iYnJlYWstd29yZHMgW292ZXJmbG93LXdyYXA6YW55d2hlcmVdIHRleHQteHMgdGFidWxhci1udW1zIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAgICB7dCgi5b2T5YmN54mI5pysIil9IHtpbmZvLmN1cnJlbnQgPyAidiIgKyBpbmZvLmN1cnJlbnQucmVwbGFjZSgvXnYvLCAiIikgOiAi4oCUIn0KICAgICAgICAgIHtpbmZvLmxhdGVzdCAmJiA8PiA8c3BhbiBjbGFzc05hbWU9InB4LTIiIGFyaWEtaGlkZGVuPuKGkjwvc3Bhbj4geyJ2IiArIGluZm8ubGF0ZXN0LnJlcGxhY2UoL152LywgIiIpfTwvPn0KICAgICAgICA8L3A+fQogICAgICAgIHtkb3dubG9hZGluZyAmJiA8ZGl2IGNsYXNzTmFtZT0icm91bmRlZC14bCBib3JkZXIgcC00Ij48VXBkYXRlRG93bmxvYWRQcm9ncmVzcyAvPjwvZGl2Pn0KICAgICAgICB7KHBoYXNlID09PSAiY2hlY2tpbmciIHx8IGNoZWNraW5nIHx8IHBoYXNlID09PSAiaW5zdGFsbGluZyIpICYmICgKICAgICAgICAgIDxwIHJvbGU9InN0YXR1cyIgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMiB0ZXh0LXNtIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+PExvYWRlcjIgY2xhc3NOYW1lPSJzaXplLTQgbW90aW9uLXNhZmU6YW5pbWF0ZS1zcGluIiBhcmlhLWhpZGRlbiAvPgogICAgICAgICAgICB7cGhhc2UgPT09ICJpbnN0YWxsaW5nIiA/IHQoIuato+WcqOWQr+WKqOWuieijheeoi+W6j+KApiIpIDogdCgi5q2j5Zyo6L+e5o6l5YWs5byAIFJlbGVhc2Ug5pu05paw5rqQ4oCmIil9PC9wPgogICAgICAgICl9CiAgICAgICAge1suLi5uZXcgU2V0KFtlcnJvciwgY2hlY2tFcnJvciwgbGlua0Vycm9yXS5maWx0ZXIoQm9vbGVhbikubWFwKG1lc3NhZ2UgPT4gcHJpdmFjeSA/IHQoIuabtOaWsOWksei0pe+8jOeCueWHu+mHjeivlSIpIDogbWVzc2FnZSkpXS5tYXAobWVzc2FnZSA9PiA8cCBrZXk9e21lc3NhZ2V9IHJvbGU9ImFsZXJ0IiBjbGFzc05hbWU9ImJyZWFrLXdvcmRzIFtvdmVyZmxvdy13cmFwOmFueXdoZXJlXSByb3VuZGVkLWxnIGJvcmRlciBib3JkZXItZGVzdHJ1Y3RpdmUvMjAgYmctZGVzdHJ1Y3RpdmUvNSBwLTMgdGV4dC1zbSB0ZXh0LWRlc3RydWN0aXZlIj57bWVzc2FnZX08L3A+KX0KICAgICAgICB7IWNoZWNraW5nICYmICFjaGVja0Vycm9yICYmIGluZm8/Lm9rICYmICFpbmZvLmhhc1VwZGF0ZSAmJiA8cCByb2xlPSJzdGF0dXMiIGNsYXNzTmFtZT0idGV4dC1zbSB0ZXh0LW11dGVkLWZvcmVncm91bmQiPnt0KCLlvZPliY3lt7LmmK/mnIDmlrDniYjmnKwiKX08L3A+fQogICAgICAgIDxVcGRhdGVSZWxlYXNlTm90ZXMgbm90ZXM9e2luZm8/Lm5vdGVzfSAvPgogICAgICAgIHsoZG93bmxvYWRpbmcgfHwgcmVhZHkgfHwgcGhhc2UgPT09ICJjaGVja2luZyIpICYmIDxwIGNsYXNzTmFtZT0idGV4dC14cyBsZWFkaW5nLTUgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57dCgi5Y+v5pS26LW356qX5Y+j57un57ut5L2/55So44CC5a6M5YWo6YCA5Ye644CB6YeN6L2955WM6Z2i5oiW6L+b5YWl6L276YeP5qih5byP5ZCO77yM6ZyA6KaB6YeN5paw5LiL6L2944CCIil9PC9wPn0KICAgICAgICA8RGlhbG9nRm9vdGVyIGNsYXNzTmFtZT0iZmxleC13cmFwIGdhcC0yIFsmPmJ1dHRvbl06aC1hdXRvIFsmPmJ1dHRvbl06bWluLWgtOSBbJj5idXR0b25dOm1pbi13LTAgWyY+YnV0dG9uXTptYXgtdy1mdWxsIFsmPmJ1dHRvbl06d2hpdGVzcGFjZS1ub3JtYWwiPgogICAgICAgICAgPEJ1dHRvbiB2YXJpYW50PSJnaG9zdCIgb25DbGljaz17KCkgPT4gdm9pZCB2aXNpdFJlbGVhc2UoKX0gZGlzYWJsZWQ9e2xvY2tlZH0+PEV4dGVybmFsTGluayBhcmlhLWhpZGRlbiAvPnt0KCLmn6XnnIvlj5HluIPpobUiKX08L0J1dHRvbj4KICAgICAgICAgIHshbG9ja2VkICYmIDxCdXR0b24gdmFyaWFudD0ib3V0bGluZSIgb25DbGljaz17Y2xvc2V9Pntkb3dubG9hZGluZyB8fCBwaGFzZSA9PT0gImNoZWNraW5nIiA/IHQoIuaUtui1t+W5tue7p+e7reS9v+eUqCIpIDogcmVhZHkgPyB0KCLnqI3lkI7lronoo4UiKSA6IHBoYXNlID09PSAiaW5zdGFsbGVkIiA/IHQoIueojeWQjumHjeWQryIpIDogaW5mbz8uaGFzVXBkYXRlID8gdCgi56iN5ZCO5o+Q6YaSIikgOiB0KCLlhbPpl60iKX08L0J1dHRvbj59CiAgICAgICAgICB7cGhhc2UgPT09ICJpZGxlIiAmJiBpbmZvPy5oYXNVcGRhdGUgJiYgPEJ1dHRvbiBvbkNsaWNrPXtkb3dubG9hZH0gZGlzYWJsZWQ9e2NoZWNraW5nfT48RG93bmxvYWQgYXJpYS1oaWRkZW4gLz57dCgi5ZCO5Y+w5LiL6L295pu05pawIil9PC9CdXR0b24+fQogICAgICAgICAge3BoYXNlID09PSAiZXJyb3IiICYmIDxCdXR0b24gb25DbGljaz17ZG93bmxvYWR9IGRpc2FibGVkPXtjaGVja2luZ30+PFJlZnJlc2hDdyBhcmlhLWhpZGRlbiAvPnt0KCLph43mlrDkuIvovb0iKX08L0J1dHRvbj59CiAgICAgICAgICB7cmVhZHkgJiYgPEJ1dHRvbiBvbkNsaWNrPXtpbnN0YWxsfT48Q2hlY2sgYXJpYS1oaWRkZW4gLz57dCgi56uL5Y2z5a6J6KOFIil9PC9CdXR0b24+fQogICAgICAgICAge3BoYXNlID09PSAiaW5zdGFsbGVkIiAmJiA8QnV0dG9uIG9uQ2xpY2s9eygpID0+IHZvaWQgcmVzdGFydCgpfSBkaXNhYmxlZD17cmVzdGFydGluZ30+PFJlZnJlc2hDdyBhcmlhLWhpZGRlbiAvPnt0KCLnq4vljbPph43lkK8iKX08L0J1dHRvbj59CiAgICAgICAgICB7cGhhc2UgPT09ICJpZGxlIiAmJiAhaW5mbz8uaGFzVXBkYXRlICYmIDxCdXR0b24gb25DbGljaz17KCkgPT4gdm9pZCBzdGF0ZS5jaGVjayhzdGF0ZS5wcm94eSwgdHJ1ZSl9IGRpc2FibGVkPXtjaGVja2luZ30+PFJlZnJlc2hDdyBjbGFzc05hbWU9e2NoZWNraW5nID8gIm1vdGlvbi1zYWZlOmFuaW1hdGUtc3BpbiIgOiAiIn0gYXJpYS1oaWRkZW4gLz57dCgi5qOA5p+l5pu05pawIil9PC9CdXR0b24+fQogICAgICAgIDwvRGlhbG9nRm9vdGVyPgogICAgICA8L0RpYWxvZ0NvbnRlbnQ+CiAgICA8L0RpYWxvZz4KICApOwp9Cg==
+import { useEffect, useRef, useState } from "react";
+import { Check, Download, ExternalLink, Loader2, RefreshCw } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+import * as api from "@/lib/api";
+import { t } from "@/lib/i18n";
+import { GITHUB_RELEASE_URL, openReleaseUrl } from "@/lib/update";
+import { downloadPercent } from "@/lib/update-manager";
+import { updateStore, useUpdate } from "@/stores/update";
+import { usePrivacyMode } from "@/stores/privacy";
+
+export function formatUpdateBytes(bytes: number) {
+  const safeBytes = Number.isFinite(bytes) ? Math.max(0, bytes) : 0;
+  return safeBytes < 1024 * 1024 ? Math.round(safeBytes / 1024) + " KB" : (safeBytes / 1024 / 1024).toFixed(1) + " MB";
+}
+
+export function UpdateDownloadProgress({ compact = false }: { compact?: boolean }) {
+  const { received, total, phase } = useUpdate();
+  const percent = downloadPercent(received, total);
+  return (
+    <div className="min-w-0 space-y-2">
+      <div className={compact ? "sr-only" : "flex min-w-0 flex-wrap justify-between gap-x-3 gap-y-1 text-xs tabular-nums text-muted-foreground"}>
+        <span>{formatUpdateBytes(received)}{total > 0 && " / " + formatUpdateBytes(total)}</span>
+        <span>{phase === "verifying" ? t("正在校验签名…") : percent === undefined ? t("下载中…") : percent + "%"}</span>
+      </div>
+      <div role="progressbar" aria-label={t("下载更新包")} aria-valuemin={0} aria-valuemax={100}
+        aria-valuenow={percent} aria-valuetext={phase === "verifying" ? t("正在校验签名…") : undefined}
+        className="h-1.5 overflow-hidden rounded-full bg-primary/10">
+        <div className="h-full origin-left rounded-full bg-primary motion-safe:transition-transform motion-safe:duration-200 motion-safe:ease-linear"
+          style={{ transform: "scaleX(" + (percent === undefined ? 0.15 : percent / 100) + ")" }} />
+      </div>
+    </div>
+  );
+}
+
+export function UpdateReleaseNotes({ notes }: { notes?: string }) {
+  return (
+    <section className="min-w-0 space-y-2">
+      <h3 className="text-sm font-medium">{t("这个版本更新了什么")}</h3>
+      {notes?.trim()
+        ? <div className="max-h-56 min-w-0 overflow-y-auto overscroll-contain whitespace-pre-wrap break-words [overflow-wrap:anywhere] rounded-xl border bg-muted/25 p-4 text-sm leading-6 text-muted-foreground">{notes}</div>
+        : <p className="break-words [overflow-wrap:anywhere] text-sm text-muted-foreground">{t("此版本未提供内置说明，可在发布页查看完整更新记录。")}</p>}
+    </section>
+  );
+}
+
+export function UpdateInstallDialog({ onClose }: { onClose: () => void }) {
+  const state = useUpdate();
+  const privacy = usePrivacyMode();
+  const { info, phase, open, error, checkError, checking } = state;
+  const [linkError, setLinkError] = useState<string | null>(null);
+  const [restarting, setRestarting] = useState(false);
+  const restartInFlight = useRef(false);
+  const releaseInFlight = useRef(false);
+  const releaseRequest = useRef(0);
+  useEffect(() => {
+    ++releaseRequest.current;
+    setLinkError(null);
+  }, [info?.latest, open]);
+  const downloading = phase === "downloading" || phase === "verifying";
+  const ready = phase === "ready";
+  const locked = phase === "installing" || restarting;
+  let title = info?.hasUpdate ? t("发现新版本 v{version}", { version: info.latest?.replace(/^v/, "") }) : t("检查应用更新");
+  if (phase === "checking") title = t("正在准备下载");
+  if (downloading) title = t("正在后台下载更新");
+  if (ready) title = t("更新已准备好");
+  if (phase === "installing") title = t("正在安装更新");
+  if (phase === "installed") title = t("更新已安装");
+  if (phase === "error") title = t("更新下载未完成");
+
+  async function visitRelease() {
+    if (releaseInFlight.current) return;
+    releaseInFlight.current = true;
+    const request = ++releaseRequest.current;
+    setLinkError(null);
+    try { await openReleaseUrl(info?.releaseUrl || GITHUB_RELEASE_URL); }
+    catch (e) { if (request === releaseRequest.current) setLinkError(api.asError(e)); }
+    finally { releaseInFlight.current = false; }
+  }
+
+  async function restart() {
+    if (restartInFlight.current || updateStore.getState().phase !== "installed") return;
+    restartInFlight.current = true;
+    setLinkError(null);
+    setRestarting(true);
+    try { await api.relaunchApp(); }
+    catch (e) { restartInFlight.current = false; setLinkError(api.asError(e)); setRestarting(false); }
+  }
+
+  function close() {
+    if (restartInFlight.current || updateStore.getState().phase === "installing") return;
+    onClose();
+  }
+
+  function download() {
+    const current = updateStore.getState();
+    if (current.checking || !current.info?.hasUpdate || (current.phase !== "idle" && current.phase !== "error")) return;
+    void current.download();
+  }
+
+  function install() {
+    const current = updateStore.getState();
+    if (current.phase === "ready") void current.install();
+  }
+
+  return (
+    <Dialog privacySafe open={open} onOpenChange={next => { if (!next) close(); }}>
+      <DialogContent className="max-h-[90dvh] min-w-0 overflow-y-auto p-4 sm:max-w-lg sm:p-6" showCloseButton={!locked}>
+        <DialogHeader>
+          <div className="mb-2 grid size-10 place-items-center rounded-xl bg-primary/10 text-primary">
+            {ready || phase === "installed" ? <Check aria-hidden className="size-5" /> : <Download aria-hidden className="size-5" />}
+          </div>
+          <DialogTitle className="break-words [overflow-wrap:anywhere] pr-6">{title}</DialogTitle>
+          <DialogDescription className="break-words [overflow-wrap:anywhere]">
+            {ready || phase === "installing" ? t("安装可能退出并重启应用，请先保存正在进行的工作。")
+              : phase === "installed" ? t("重新启动应用以使用新版本。")
+              : t("下载期间可继续使用应用，完成后由你选择安装时间。")}
+          </DialogDescription>
+        </DialogHeader>
+        {info && <p className="break-words [overflow-wrap:anywhere] text-xs tabular-nums text-muted-foreground">
+          {t("当前版本")} {info.current ? "v" + info.current.replace(/^v/, "") : "—"}
+          {info.latest && <> <span className="px-2" aria-hidden>→</span> {"v" + info.latest.replace(/^v/, "")}</>}
+        </p>}
+        {downloading && <div className="rounded-xl border p-4"><UpdateDownloadProgress /></div>}
+        {(phase === "checking" || checking || phase === "installing") && (
+          <p role="status" className="flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="size-4 motion-safe:animate-spin" aria-hidden />
+            {phase === "installing" ? t("正在启动安装程序…") : t("正在连接公开 Release 更新源…")}</p>
+        )}
+        {[...new Set([error, checkError, linkError].filter(Boolean).map(message => privacy ? t("更新失败，点击重试") : message))].map(message => <p key={message} role="alert" className="break-words [overflow-wrap:anywhere] rounded-lg border border-destructive/20 bg-destructive/5 p-3 text-sm text-destructive">{message}</p>)}
+        {!checking && !checkError && info?.ok && !info.hasUpdate && <p role="status" className="text-sm text-muted-foreground">{t("当前已是最新版本")}</p>}
+        <UpdateReleaseNotes notes={info?.notes} />
+        {(downloading || ready || phase === "checking") && <p className="text-xs leading-5 text-muted-foreground">{t("可收起窗口继续使用。完全退出、重载界面或进入轻量模式后，需要重新下载。")}</p>}
+        <DialogFooter className="flex-wrap gap-2 [&>button]:h-auto [&>button]:min-h-9 [&>button]:min-w-0 [&>button]:max-w-full [&>button]:whitespace-normal">
+          <Button variant="ghost" onClick={() => void visitRelease()} disabled={locked}><ExternalLink aria-hidden />{t("查看发布页")}</Button>
+          {!locked && <Button variant="outline" onClick={close}>{downloading || phase === "checking" ? t("收起并继续使用") : ready ? t("稍后安装") : phase === "installed" ? t("稍后重启") : info?.hasUpdate ? t("稍后提醒") : t("关闭")}</Button>}
+          {phase === "idle" && info?.hasUpdate && <Button onClick={download} disabled={checking}><Download aria-hidden />{t("后台下载更新")}</Button>}
+          {phase === "error" && <Button onClick={download} disabled={checking}><RefreshCw aria-hidden />{t("重新下载")}</Button>}
+          {ready && <Button onClick={install}><Check aria-hidden />{t("立即安装")}</Button>}
+          {phase === "installed" && <Button onClick={() => void restart()} disabled={restarting}><RefreshCw aria-hidden />{t("立即重启")}</Button>}
+          {phase === "idle" && !info?.hasUpdate && <Button onClick={() => void state.check(state.proxy, true)} disabled={checking}><RefreshCw className={checking ? "motion-safe:animate-spin" : ""} aria-hidden />{t("检查更新")}</Button>}
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>
+  );
+}

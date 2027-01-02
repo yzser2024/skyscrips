@@ -1,1 +1,72 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwppbXBvcnQgeyBjcmVhdGVFbGVtZW50IH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyByZW5kZXJUb1N0YXRpY01hcmt1cCB9IGZyb20gInJlYWN0LWRvbS9zZXJ2ZXIiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHJvb3QgPSBmaWxlVVJMVG9QYXRoKG5ldyBVUkwoIi4uLyIsIGltcG9ydC5tZXRhLnVybCkpLnJlcGxhY2VBbGwoIlxcIiwgIi8iKS5yZXBsYWNlKC9cLyQvLCAiIik7Cgphc3luYyBmdW5jdGlvbiBsb2FkQ2FyZChkZW1vKSB7CiAgY29uc3QgZW50cnkgPSAiYWNjb3VudC1wcml2YWN5OmVudHJ5IjsKICBjb25zdCBkZW1vTW9kdWxlID0gIlwwYWNjb3VudC1wcml2YWN5OmRlbW8iOwogIGNvbnN0IHsgbW9kdWxlIH0gPSBhd2FpdCBydW5uZXJJbXBvcnQoZW50cnksIHsKICAgIHJvb3QsCiAgICBjb25maWdGaWxlOiBmYWxzZSwKICAgIGVudkZpbGU6IGZhbHNlLAogICAgZXNidWlsZDogeyBqc3g6ICJhdXRvbWF0aWMiIH0sCiAgICByZXNvbHZlOiB7IGFsaWFzOiBbCiAgICAgIHsgZmluZDogIkAvbGliL2RlbW8tbW9kZSIsIHJlcGxhY2VtZW50OiBkZW1vTW9kdWxlIH0sCiAgICAgIHsgZmluZDogIkAiLCByZXBsYWNlbWVudDogYCR7cm9vdH0vc3JjYCB9LAogICAgXSB9LAogICAgcGx1Z2luczogW3sKICAgICAgbmFtZTogImFjY291bnQtcHJpdmFjeS1maXh0dXJlIiwKICAgICAgcmVzb2x2ZUlkKGlkKSB7CiAgICAgICAgaWYgKGlkID09PSBlbnRyeSB8fCBpZCA9PT0gZGVtb01vZHVsZSkgcmV0dXJuIGlkOwogICAgICB9LAogICAgICBsb2FkKGlkKSB7CiAgICAgICAgaWYgKGlkID09PSBkZW1vTW9kdWxlKSByZXR1cm4gYGV4cG9ydCBjb25zdCBkZW1vTW9kZUVuYWJsZWQgPSAke2RlbW99OyBleHBvcnQgY29uc3QgREVNT19VTkFWQUlMQUJMRV9NRVNTQUdFID0gIua8lOekuuaooeW8j+S4i+S4jeWPr+aTjeS9nCI7YDsKICAgICAgICBpZiAoaWQgPT09IGVudHJ5KSByZXR1cm4gYAogICAgICAgICAgZXhwb3J0IHsgQWNjb3VudENhcmQgfSBmcm9tICR7SlNPTi5zdHJpbmdpZnkoYCR7cm9vdH0vc3JjL2NvbXBvbmVudHMvYWNjb3VudC1jYXJkLnRzeGApfTsKICAgICAgICAgIGV4cG9ydCB7IHNldFByaXZhY3lNb2RlIH0gZnJvbSAke0pTT04uc3RyaW5naWZ5KGAke3Jvb3R9L3NyYy9zdG9yZXMvcHJpdmFjeS50c2ApfTsKICAgICAgICBgOwogICAgICB9LAogICAgfV0sCiAgfSk7CiAgcmV0dXJuIG1vZHVsZTsKfQoKZm9yIChjb25zdCBkZW1vIG9mIFtmYWxzZSwgdHJ1ZV0pIHsKICB0ZXN0KGBhY2NvdW50IHByaXZhY3kgcmVtb3ZlcyBpZGVudGl0eSBhbmQgdHJhdmVsIGRldGFpbHMgZnJvbSBhY2Nlc3NpYmxlIGxhYmVscyAoZGVtbz0ke2RlbW99KWAsIGFzeW5jIHQgPT4gewogICAgY29uc3QgeyBBY2NvdW50Q2FyZCwgc2V0UHJpdmFjeU1vZGUgfSA9IGF3YWl0IGxvYWRDYXJkKGRlbW8pOwogICAgdC5hZnRlcigoKSA9PiBzZXRQcml2YWN5TW9kZShmYWxzZSkpOwoKICAgIGZ1bmN0aW9uIHJlbmRlcihjb21wYWN0LCBsYWJlbCkgewogICAgICByZXR1cm4gcmVuZGVyVG9TdGF0aWNNYXJrdXAoY3JlYXRlRWxlbWVudChBY2NvdW50Q2FyZCwgewogICAgICAgIGFjY291bnQ6IHsgaWQ6ICJhY2NvdW50LXRlc3QiLCB1aWQ6ICJwcml2YXRlLXVpZCIsIG5vdGU6ICJQcml2YXRlUGVyc29uIiwgZW1haWw6ICJwcml2YXRlQGV4YW1wbGUudGVzdCIsIGVkaXRpb246ICJkb21lc3RpYyIgfSwKICAgICAgICBvbkRlbGV0ZSgpIHt9LAogICAgICAgIGNvbXBhY3QsCiAgICAgICAgdHJhdmVsU3RhdHVzOiB7IG9rOiB0cnVlLCBsYWJlbCwgbG9jYXRpb25OYW1lOiAiUHJpdmF0ZURlc3RpbmF0aW9uIiwgcmV3YXJkQ3JlZGl0OiA3MzgyOTEgfSwKICAgICAgfSkpOwogICAgfQoKICAgIGZvciAoY29uc3QgY29tcGFjdCBvZiBbZmFsc2UsIHRydWVdKSB7CiAgICAgIGZvciAoY29uc3QgbGFiZWwgb2YgWyJ0cmF2ZWxpbmciLCAiZmluaXNoZWQiXSkgewogICAgICAgIHNldFByaXZhY3lNb2RlKGZhbHNlKTsKICAgICAgICBjb25zdCB2aXNpYmxlID0gcmVuZGVyKGNvbXBhY3QsIGxhYmVsKTsKICAgICAgICBhc3NlcnQubWF0Y2godmlzaWJsZSwgL2FyaWEtbGFiZWw9IueuoeeQhui0puWPtyBQcml2YXRlUGVyc29uIi8pOwogICAgICAgIGFzc2VydC5tYXRjaCh2aXNpYmxlLCAvYXJpYS1sYWJlbD0iW14iXSpQcml2YXRlRGVzdGluYXRpb24vKTsKICAgICAgICBhc3NlcnQuZG9lc05vdE1hdGNoKHZpc2libGUsIC88YXJ0aWNsZVxiW14+XSpcc2luZXJ0KD86PXxcc3w+KS8pOwoKICAgICAgICBmb3IgKGNvbnN0IGhpZGVCYWxhbmNlIG9mIFtmYWxzZSwgdHJ1ZV0pIHsKICAgICAgICAgIHNldFByaXZhY3lNb2RlKHRydWUsIGhpZGVCYWxhbmNlKTsKICAgICAgICAgIGNvbnN0IGhpZGRlbiA9IHJlbmRlcihjb21wYWN0LCBsYWJlbCk7CiAgICAgICAgICBhc3NlcnQubWF0Y2goaGlkZGVuLCAvPGFydGljbGVcYltePl0qXHNpbmVydCg/Oj18XHN8PikvKTsKICAgICAgICAgIGFzc2VydC5tYXRjaChoaWRkZW4sIC9hcmlhLWxhYmVsPSLnrqHnkIbotKblj7cg5Yy/5ZCN55So5oi3Ii8pOwogICAgICAgICAgY29uc3QgbGFiZWxzID0gWy4uLmhpZGRlbi5tYXRjaEFsbCgvKD86YXJpYS1sYWJlbHx0aXRsZSk9IihbXiJdKikiL2cpXS5tYXAobWF0Y2ggPT4gbWF0Y2hbMV0pLmpvaW4oIlxuIik7CiAgICAgICAgICBhc3NlcnQuZG9lc05vdE1hdGNoKGxhYmVscywgL1ByaXZhdGVQZXJzb258cHJpdmF0ZUBleGFtcGxlXC50ZXN0fHByaXZhdGUtdWlkfFByaXZhdGVEZXN0aW5hdGlvbnw3MzgyOTEvKTsKICAgICAgICB9CiAgICAgIH0KICAgIH0KICB9KTsKfQo=
+import assert from "node:assert/strict";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { runnerImport } from "vite";
+
+const root = fileURLToPath(new URL("../", import.meta.url)).replaceAll("\\", "/").replace(/\/$/, "");
+
+async function loadCard(demo) {
+  const entry = "account-privacy:entry";
+  const demoModule = "\0account-privacy:demo";
+  const { module } = await runnerImport(entry, {
+    root,
+    configFile: false,
+    envFile: false,
+    esbuild: { jsx: "automatic" },
+    resolve: { alias: [
+      { find: "@/lib/demo-mode", replacement: demoModule },
+      { find: "@", replacement: `${root}/src` },
+    ] },
+    plugins: [{
+      name: "account-privacy-fixture",
+      resolveId(id) {
+        if (id === entry || id === demoModule) return id;
+      },
+      load(id) {
+        if (id === demoModule) return `export const demoModeEnabled = ${demo}; export const DEMO_UNAVAILABLE_MESSAGE = "演示模式下不可操作";`;
+        if (id === entry) return `
+          export { AccountCard } from ${JSON.stringify(`${root}/src/components/account-card.tsx`)};
+          export { setPrivacyMode } from ${JSON.stringify(`${root}/src/stores/privacy.ts`)};
+        `;
+      },
+    }],
+  });
+  return module;
+}
+
+for (const demo of [false, true]) {
+  test(`account privacy removes identity and travel details from accessible labels (demo=${demo})`, async t => {
+    const { AccountCard, setPrivacyMode } = await loadCard(demo);
+    t.after(() => setPrivacyMode(false));
+
+    function render(compact, label) {
+      return renderToStaticMarkup(createElement(AccountCard, {
+        account: { id: "account-test", uid: "private-uid", note: "PrivatePerson", email: "private@example.test", edition: "domestic" },
+        onDelete() {},
+        compact,
+        travelStatus: { ok: true, label, locationName: "PrivateDestination", rewardCredit: 738291 },
+      }));
+    }
+
+    for (const compact of [false, true]) {
+      for (const label of ["traveling", "finished"]) {
+        setPrivacyMode(false);
+        const visible = render(compact, label);
+        assert.match(visible, /aria-label="管理账号 PrivatePerson"/);
+        assert.match(visible, /aria-label="[^"]*PrivateDestination/);
+        assert.doesNotMatch(visible, /<article\b[^>]*\sinert(?:=|\s|>)/);
+
+        for (const hideBalance of [false, true]) {
+          setPrivacyMode(true, hideBalance);
+          const hidden = render(compact, label);
+          assert.match(hidden, /<article\b[^>]*\sinert(?:=|\s|>)/);
+          assert.match(hidden, /aria-label="管理账号 匿名用户"/);
+          const labels = [...hidden.matchAll(/(?:aria-label|title)="([^"]*)"/g)].map(match => match[1]).join("\n");
+          assert.doesNotMatch(labels, /PrivatePerson|private@example\.test|private-uid|PrivateDestination|738291/);
+        }
+      }
+    }
+  });
+}

@@ -1,1 +1,96 @@
-Y29uc3QgUFJPRklMRV9LRVkgPSAid2Itc3dpdGNoLnNpZGViYXItcHJvZmlsZS52MSI7CmV4cG9ydCBjb25zdCBNQVhfTkFNRV9MRU5HVEggPSAzMjsKZXhwb3J0IGNvbnN0IE1BWF9BVkFUQVJfU0laRSA9IDUgKiAxMDI0ICogMTAyNDsKZXhwb3J0IGNvbnN0IEFWQVRBUl9UWVBFUyA9IFsiaW1hZ2UvanBlZyIsICJpbWFnZS9wbmciLCAiaW1hZ2Uvd2VicCJdOwpleHBvcnQgY29uc3QgQVZBVEFSX1BSRVNFVFMgPSBbImluaXRpYWwiLCAicHVwIiwgIm1vdW50YWluIiwgInNwcm91dCIsICJtb29uIl0gYXMgY29uc3Q7CmV4cG9ydCB0eXBlIEF2YXRhclByZXNldCA9ICh0eXBlb2YgQVZBVEFSX1BSRVNFVFMpW251bWJlcl07CgpleHBvcnQgaW50ZXJmYWNlIFNpZGViYXJQcm9maWxlIHsKICBmb2xsb3dBY2NvdW50OiBib29sZWFuOwogIGN1c3RvbU5hbWU6IHN0cmluZzsKICBhdmF0YXI6IEF2YXRhclByZXNldCB8ICJwaG90byI7CiAgcGhvdG86IHN0cmluZzsKfQoKZXhwb3J0IGNvbnN0IGRlZmF1bHRQcm9maWxlOiBTaWRlYmFyUHJvZmlsZSA9IHsKICBmb2xsb3dBY2NvdW50OiB0cnVlLCBjdXN0b21OYW1lOiAiIiwgYXZhdGFyOiAiaW5pdGlhbCIsIHBob3RvOiAiIiwKfTsKCmZ1bmN0aW9uIG5vcm1hbGl6ZWROYW1lKHZhbHVlOiB1bmtub3duKSB7CiAgY29uc3QgbmFtZSA9IHR5cGVvZiB2YWx1ZSA9PT0gInN0cmluZyIgPyB2YWx1ZS50cmltKCkgOiAiIjsKICByZXR1cm4gbmFtZS5sZW5ndGggPD0gTUFYX05BTUVfTEVOR1RIID8gbmFtZSA6ICIiOwp9CgpleHBvcnQgZnVuY3Rpb24gcHJvZmlsZU5hbWUocHJvZmlsZTogU2lkZWJhclByb2ZpbGUsIGFjY291bnQ6IHN0cmluZykgewogIHJldHVybiAocHJvZmlsZS5mb2xsb3dBY2NvdW50ID09PSBmYWxzZSAmJiBub3JtYWxpemVkTmFtZShwcm9maWxlLmN1c3RvbU5hbWUpKSB8fCBhY2NvdW50LnRyaW0oKSB8fCAiV29ya0J1ZGR5IjsKfQoKZnVuY3Rpb24gaXNQaG90byh2YWx1ZTogdW5rbm93bik6IHZhbHVlIGlzIHN0cmluZyB7CiAgaWYgKHR5cGVvZiB2YWx1ZSAhPT0gInN0cmluZyIgfHwgdmFsdWUubGVuZ3RoID4gMjU2ICogMTAyNCkgcmV0dXJuIGZhbHNlOwogIGNvbnN0IG1hdGNoID0gL15kYXRhOmltYWdlXC8ocG5nfHdlYnApO2Jhc2U2NCwoW0EtWmEtejAtOSsvXSs9ezAsMn0pJC8uZXhlYyh2YWx1ZSk7CiAgaWYgKCFtYXRjaCB8fCBtYXRjaFsyXS5sZW5ndGggPCAzMiB8fCBtYXRjaFsyXS5sZW5ndGggJSA0ICE9PSAwKSByZXR1cm4gZmFsc2U7CiAgLy8gQ2hlY2sgdGhlIGltYWdlIHNpZ25hdHVyZSB3aXRob3V0IGRlY29kaW5nIHRoZSBlbnRpcmUgdGh1bWJuYWlsIG9uIHN0YXJ0dXAuCiAgY29uc3QgaGVhZGVyID0gYXRvYihtYXRjaFsyXS5zbGljZSgwLCAyNCkpOwogIHJldHVybiBtYXRjaFsxXSA9PT0gInBuZyIKICAgID8gaGVhZGVyLnN0YXJ0c1dpdGgoIlx4ODlQTkdcclxuXHgxYVxuXHgwMFx4MDBceDAwXHJJSERSIikKICAgIDogaGVhZGVyLnN0YXJ0c1dpdGgoIlJJRkYiKSAmJiBoZWFkZXIuc3RhcnRzV2l0aCgiV0VCUFZQOCIsIDgpOwp9CgpmdW5jdGlvbiBub3JtYWxpemVQcm9maWxlKHJhdzogUGFydGlhbDxTaWRlYmFyUHJvZmlsZT4pOiBTaWRlYmFyUHJvZmlsZSB7CiAgY29uc3QgY3VzdG9tTmFtZSA9IG5vcm1hbGl6ZWROYW1lKHJhdy5jdXN0b21OYW1lKTsKICBjb25zdCBwaG90byA9IGlzUGhvdG8ocmF3LnBob3RvKSA/IHJhdy5waG90byA6ICIiOwogIGNvbnN0IHByZXNldCA9IEFWQVRBUl9QUkVTRVRTLmZpbmQoa2V5ID0+IGtleSA9PT0gcmF3LmF2YXRhcikgPz8gImluaXRpYWwiOwogIHJldHVybiB7CiAgICBjdXN0b21OYW1lLCBwaG90bywKICAgIGZvbGxvd0FjY291bnQ6IHJhdy5mb2xsb3dBY2NvdW50ICE9PSBmYWxzZSB8fCAhY3VzdG9tTmFtZSwKICAgIGF2YXRhcjogcmF3LmF2YXRhciA9PT0gInBob3RvIiAmJiBwaG90byA/ICJwaG90byIgOiBwcmVzZXQsCiAgfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHJlYWRQcm9maWxlKCk6IFNpZGViYXJQcm9maWxlIHsKICB0cnkgewogICAgY29uc3QgcmF3ID0gSlNPTi5wYXJzZShsb2NhbFN0b3JhZ2UuZ2V0SXRlbShQUk9GSUxFX0tFWSkgfHwgIm51bGwiKTsKICAgIHJldHVybiByYXcgPyBub3JtYWxpemVQcm9maWxlKHJhdykgOiB7IC4uLmRlZmF1bHRQcm9maWxlIH07CiAgfSBjYXRjaCB7CiAgICByZXR1cm4geyAuLi5kZWZhdWx0UHJvZmlsZSB9OwogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIHNhdmVQcm9maWxlKHByb2ZpbGU6IFNpZGViYXJQcm9maWxlKTogU2lkZWJhclByb2ZpbGUgewogIGNvbnN0IG5vcm1hbGl6ZWQgPSBub3JtYWxpemVQcm9maWxlKHByb2ZpbGUpOwogIC8vIFJlY292ZXIgZGFtYWdlZCBmaWVsZHMgb24gcmVhZCwgYnV0IG5ldmVyIHNpbGVudGx5IHJlcGxhY2UgYSBzZWxlY3Rpb24gb24gc2F2ZS4KICBpZiAodHlwZW9mIHByb2ZpbGUuY3VzdG9tTmFtZSAhPT0gInN0cmluZyIgfHwgcHJvZmlsZS5jdXN0b21OYW1lLnRyaW0oKSAhPT0gbm9ybWFsaXplZC5jdXN0b21OYW1lIHx8CiAgICAgIHByb2ZpbGUuZm9sbG93QWNjb3VudCAhPT0gbm9ybWFsaXplZC5mb2xsb3dBY2NvdW50IHx8IHByb2ZpbGUuYXZhdGFyICE9PSBub3JtYWxpemVkLmF2YXRhciB8fAogICAgICBwcm9maWxlLnBob3RvICE9PSBub3JtYWxpemVkLnBob3RvKSB7CiAgICB0aHJvdyBuZXcgVHlwZUVycm9yKCJJbnZhbGlkIHNpZGViYXIgcHJvZmlsZSIpOwogIH0KICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbShQUk9GSUxFX0tFWSwgSlNPTi5zdHJpbmdpZnkobm9ybWFsaXplZCkpOwogIHJldHVybiBub3JtYWxpemVkOwp9CgovLyBSZS1lbmNvZGUgb25seSB0aGUgc3F1YXJlIHRodW1ibmFpbC4gVGhlIG9yaWdpbmFsIHBob3RvIGFuZCBpdHMgbWV0YWRhdGEgc3RheSBvdXQgb2Ygc3RvcmFnZS4KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGF2YXRhclRodW1ibmFpbChmaWxlOiBGaWxlKTogUHJvbWlzZTxzdHJpbmc+IHsKICBpZiAoIUFWQVRBUl9UWVBFUy5pbmNsdWRlcyhmaWxlLnR5cGUpIHx8ICFmaWxlLnNpemUgfHwgZmlsZS5zaXplID4gTUFYX0FWQVRBUl9TSVpFKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoIkludmFsaWQgYXZhdGFyIGZpbGUiKTsKICB9CiAgY29uc3QgdXJsID0gVVJMLmNyZWF0ZU9iamVjdFVSTChmaWxlKTsKICB0cnkgewogICAgY29uc3QgaW1hZ2UgPSBuZXcgSW1hZ2UoKTsKICAgIGltYWdlLnNyYyA9IHVybDsKICAgIGF3YWl0IGltYWdlLmRlY29kZSgpOwogICAgY29uc3QgeyBuYXR1cmFsV2lkdGg6IHdpZHRoLCBuYXR1cmFsSGVpZ2h0OiBoZWlnaHQgfSA9IGltYWdlOwogICAgY29uc3Qgc2lkZSA9IE1hdGgubWluKHdpZHRoLCBoZWlnaHQpOwogICAgaWYgKCFzaWRlIHx8IHdpZHRoICogaGVpZ2h0ID4gMzJfMDAwXzAwMCkgdGhyb3cgbmV3IEVycm9yKCJJbnZhbGlkIGltYWdlIGRpbWVuc2lvbnMiKTsKICAgIGNvbnN0IGNhbnZhcyA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoImNhbnZhcyIpOwogICAgY2FudmFzLndpZHRoID0gY2FudmFzLmhlaWdodCA9IDE5MjsKICAgIGNvbnN0IGNvbnRleHQgPSBjYW52YXMuZ2V0Q29udGV4dCgiMmQiKTsKICAgIGlmICghY29udGV4dCkgdGhyb3cgbmV3IEVycm9yKCJDYW52YXMgdW5hdmFpbGFibGUiKTsKICAgIGNvbnRleHQuaW1hZ2VTbW9vdGhpbmdRdWFsaXR5ID0gImhpZ2giOwogICAgY29udGV4dC5kcmF3SW1hZ2UoaW1hZ2UsICh3aWR0aCAtIHNpZGUpIC8gMiwgKGhlaWdodCAtIHNpZGUpIC8gMiwgc2lkZSwgc2lkZSwgMCwgMCwgMTkyLCAxOTIpOwogICAgY29uc3QgdGh1bWJuYWlsID0gY2FudmFzLnRvRGF0YVVSTCgiaW1hZ2Uvd2VicCIsIDAuOSk7CiAgICBpZiAoIWlzUGhvdG8odGh1bWJuYWlsKSkgdGhyb3cgbmV3IEVycm9yKCJDYW5ub3QgZW5jb2RlIGF2YXRhciIpOwogICAgcmV0dXJuIHRodW1ibmFpbDsKICB9IGZpbmFsbHkgewogICAgVVJMLnJldm9rZU9iamVjdFVSTCh1cmwpOwogIH0KfQo=
+const PROFILE_KEY = "wb-switch.sidebar-profile.v1";
+export const MAX_NAME_LENGTH = 32;
+export const MAX_AVATAR_SIZE = 5 * 1024 * 1024;
+export const AVATAR_TYPES = ["image/jpeg", "image/png", "image/webp"];
+export const AVATAR_PRESETS = ["initial", "pup", "mountain", "sprout", "moon"] as const;
+export type AvatarPreset = (typeof AVATAR_PRESETS)[number];
+
+export interface SidebarProfile {
+  followAccount: boolean;
+  customName: string;
+  avatar: AvatarPreset | "photo";
+  photo: string;
+}
+
+export const defaultProfile: SidebarProfile = {
+  followAccount: true, customName: "", avatar: "initial", photo: "",
+};
+
+function normalizedName(value: unknown) {
+  const name = typeof value === "string" ? value.trim() : "";
+  return name.length <= MAX_NAME_LENGTH ? name : "";
+}
+
+export function profileName(profile: SidebarProfile, account: string) {
+  return (profile.followAccount === false && normalizedName(profile.customName)) || account.trim() || "WorkBuddy";
+}
+
+function isPhoto(value: unknown): value is string {
+  if (typeof value !== "string" || value.length > 256 * 1024) return false;
+  const match = /^data:image\/(png|webp);base64,([A-Za-z0-9+/]+={0,2})$/.exec(value);
+  if (!match || match[2].length < 32 || match[2].length % 4 !== 0) return false;
+  // Check the image signature without decoding the entire thumbnail on startup.
+  const header = atob(match[2].slice(0, 24));
+  return match[1] === "png"
+    ? header.startsWith("\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR")
+    : header.startsWith("RIFF") && header.startsWith("WEBPVP8", 8);
+}
+
+function normalizeProfile(raw: Partial<SidebarProfile>): SidebarProfile {
+  const customName = normalizedName(raw.customName);
+  const photo = isPhoto(raw.photo) ? raw.photo : "";
+  const preset = AVATAR_PRESETS.find(key => key === raw.avatar) ?? "initial";
+  return {
+    customName, photo,
+    followAccount: raw.followAccount !== false || !customName,
+    avatar: raw.avatar === "photo" && photo ? "photo" : preset,
+  };
+}
+
+export function readProfile(): SidebarProfile {
+  try {
+    const raw = JSON.parse(localStorage.getItem(PROFILE_KEY) || "null");
+    return raw ? normalizeProfile(raw) : { ...defaultProfile };
+  } catch {
+    return { ...defaultProfile };
+  }
+}
+
+export function saveProfile(profile: SidebarProfile): SidebarProfile {
+  const normalized = normalizeProfile(profile);
+  // Recover damaged fields on read, but never silently replace a selection on save.
+  if (typeof profile.customName !== "string" || profile.customName.trim() !== normalized.customName ||
+      profile.followAccount !== normalized.followAccount || profile.avatar !== normalized.avatar ||
+      profile.photo !== normalized.photo) {
+    throw new TypeError("Invalid sidebar profile");
+  }
+  localStorage.setItem(PROFILE_KEY, JSON.stringify(normalized));
+  return normalized;
+}
+
+// Re-encode only the square thumbnail. The original photo and its metadata stay out of storage.
+export async function avatarThumbnail(file: File): Promise<string> {
+  if (!AVATAR_TYPES.includes(file.type) || !file.size || file.size > MAX_AVATAR_SIZE) {
+    throw new Error("Invalid avatar file");
+  }
+  const url = URL.createObjectURL(file);
+  try {
+    const image = new Image();
+    image.src = url;
+    await image.decode();
+    const { naturalWidth: width, naturalHeight: height } = image;
+    const side = Math.min(width, height);
+    if (!side || width * height > 32_000_000) throw new Error("Invalid image dimensions");
+    const canvas = document.createElement("canvas");
+    canvas.width = canvas.height = 192;
+    const context = canvas.getContext("2d");
+    if (!context) throw new Error("Canvas unavailable");
+    context.imageSmoothingQuality = "high";
+    context.drawImage(image, (width - side) / 2, (height - side) / 2, side, side, 0, 0, 192, 192);
+    const thumbnail = canvas.toDataURL("image/webp", 0.9);
+    if (!isPhoto(thumbnail)) throw new Error("Cannot encode avatar");
+    return thumbnail;
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}

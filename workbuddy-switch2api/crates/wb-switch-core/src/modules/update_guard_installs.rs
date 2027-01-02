@@ -1,1 +1,314 @@
-Ly8hIOaMgeS5heWMlumYsuaKpOiMg+WbtOWSjOaJi+mAieeahOWuieijheagueOAgui/kOihjOi/m+eoi+OAgeazqOWGjOihqOetieW3suefpei3r+W+hOimgeebtOaOpeajgOafpe+8jAovLyEg5Y+q5pyJIFByb2dyYW1zIOetieWuieijheWuueWZqOaJjemcgOimgeaemuS4vuS4gOWxguWtkOebruW9leOAggp1c2Ugc3VwZXI6Ontjb25maWcsIGluc3RhbGxfcm9vdF9mcm9tX2V4ZSwgcmVhZF9pbnN0YWxsLCBFZGl0aW9uLCBJbnN0YWxsSW5mb307CnVzZSBzZXJkZTo6e0Rlc2VyaWFsaXplLCBTZXJpYWxpemV9Owp1c2Ugc3RkOjpjb2xsZWN0aW9uczo6SGFzaFNldDsKdXNlIHN0ZDo6cGF0aDo6e1BhdGgsIFBhdGhCdWZ9OwoKI1tkZXJpdmUoRGVmYXVsdCwgU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSwgRGVidWcsIFBhcnRpYWxFcSwgRXEpXQojW3NlcmRlKHJlbmFtZV9hbGwgPSAiY2FtZWxDYXNlIildCnB1YihzdXBlcikgc3RydWN0IEd1YXJkUHJlZmVyZW5jZXMgewogICAgcHViIG1hbnVhbF9kaXJzOiBWZWM8UGF0aEJ1Zj4sCiAgICBwdWIgcHJvdGVjdGVkX2VkaXRpb25zOiBWZWM8RWRpdGlvbj4sCiAgICAvLyDmgaLlpI3lpLHotKXml7bkv53nlZnljp/ojIPlm7TvvIzph43or5XkuI3kvJrmvI/mjonkuIrmrKHmnKrmgaLlpI3nmoTniYjmnKzmiJblhbHkuqvnm67lvZXjgIIKICAgICNbc2VyZGUoZGVmYXVsdCldCiAgICBwdWIgcGVuZGluZ19yZXN0b3JlOiBWZWM8RWRpdGlvbj4sCiAgICAjW3NlcmRlKGRlZmF1bHQpXQogICAgcHViIHJlbGVhc2Vfc2hhcmVkOiBib29sLAp9CgppbXBsIEd1YXJkUHJlZmVyZW5jZXMgewogICAgZm4gZmlsZSgpIC0+IFBhdGhCdWYgewogICAgICAgIGNvbmZpZzo6c3RvcmVfZGlyKCkuam9pbigidXBkYXRlLWd1YXJkLmpzb24iKQogICAgfQoKICAgIHB1YiBmbiBsb2FkKGxlZ2FjeV9nbG9iYWw6IGJvb2wpIC0+IFJlc3VsdDxTZWxmLCBTdHJpbmc+IHsKICAgICAgICBTZWxmOjpyZWFkKCZTZWxmOjpmaWxlKCksIGxlZ2FjeV9nbG9iYWwpCiAgICB9CgogICAgZm4gcmVhZChmaWxlOiAmUGF0aCwgbGVnYWN5X2dsb2JhbDogYm9vbCkgLT4gUmVzdWx0PFNlbGYsIFN0cmluZz4gewogICAgICAgIG1hdGNoIHN0ZDo6ZnM6OnJlYWRfdG9fc3RyaW5nKGZpbGUpIHsKICAgICAgICAgICAgT2sodGV4dCkgPT4gewogICAgICAgICAgICAgICAgbGV0IHNhdmVkOiBTZWxmID0gc2VyZGVfanNvbjo6ZnJvbV9zdHIoJnRleHQpCiAgICAgICAgICAgICAgICAgICAgLm1hcF9lcnIofGV8IGZvcm1hdCEoIuabtOaWsOmYsuaKpOmFjee9ruaNn+WdjyB7fe+8mntlfSIsIGZpbGUuZGlzcGxheSgpKSk/OwogICAgICAgICAgICAgICAgaWYgc2F2ZWQubWFudWFsX2RpcnMuaXRlcigpLmFueSh8cHwgIXAuaXNfYWJzb2x1dGUoKSkKICAgICAgICAgICAgICAgICAgICB8fCAhbWF0Y2hlcyEoc2F2ZWQucHJvdGVjdGVkX2VkaXRpb25zLmFzX3NsaWNlKCksIFtdIHwgW19dIHwgW0VkaXRpb246OkRvbWVzdGljLCBFZGl0aW9uOjpJbnRlcm5hdGlvbmFsXSkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gRXJyKGZvcm1hdCEoIuabtOaWsOmYsuaKpOmFjee9ruaXoOaViO+8mnt9IiwgZmlsZS5kaXNwbGF5KCkpKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIE9rKHNhdmVkKQogICAgICAgICAgICB9CiAgICAgICAgICAgIEVycihlKSBpZiBlLmtpbmQoKSA9PSBzdGQ6OmlvOjpFcnJvcktpbmQ6Ok5vdEZvdW5kID0+IHsKICAgICAgICAgICAgICAgIGxldCBtdXQgcHJlZnMgPSBTZWxmOjpkZWZhdWx0KCk7CiAgICAgICAgICAgICAgICBpZiBsZWdhY3lfZ2xvYmFsIHsKICAgICAgICAgICAgICAgICAgICBwcmVmcy5wcm90ZWN0ZWRfZWRpdGlvbnMgPSBFZGl0aW9uOjpBTEwudG9fdmVjKCk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBPayhwcmVmcykKICAgICAgICAgICAgfQogICAgICAgICAgICBFcnIoZSkgPT4gRXJyKGZvcm1hdCEoIuivu+WPluabtOaWsOmYsuaKpOmFjee9ruWksei0pSB7fe+8mntlfSIsIGZpbGUuZGlzcGxheSgpKSksCiAgICAgICAgfQogICAgfQoKICAgIHB1YiBmbiBzYXZlKCZzZWxmKSAtPiBSZXN1bHQ8KCksIFN0cmluZz4gewogICAgICAgIHNlbGYud3JpdGUoJlNlbGY6OmZpbGUoKSkKICAgIH0KCiAgICBmbiB3cml0ZSgmc2VsZiwgZmlsZTogJlBhdGgpIC0+IFJlc3VsdDwoKSwgU3RyaW5nPiB7CiAgICAgICAgbGV0IGpzb24gPSBzZXJkZV9qc29uOjp0b19zdHJpbmdfcHJldHR5KHNlbGYpLm1hcF9lcnIofGV8IGUudG9fc3RyaW5nKCkpPzsKICAgICAgICBpZiBsZXQgU29tZShwYXJlbnQpID0gZmlsZS5wYXJlbnQoKSB7CiAgICAgICAgICAgIHN0ZDo6ZnM6OmNyZWF0ZV9kaXJfYWxsKHBhcmVudCkubWFwX2Vycih8ZXwgZm9ybWF0ISgie33vvJp7ZX0iLCBwYXJlbnQuZGlzcGxheSgpKSk/OwogICAgICAgIH0KICAgICAgICBjb25maWc6OmF0b21pY193cml0ZShmaWxlLCAmanNvbikKICAgICAgICAgICAgLm1hcF9lcnIofGV8IGZvcm1hdCEoIuS/neWtmOabtOaWsOmYsuaKpOmFjee9ruWksei0pSB7fe+8mntlfSIsIGZpbGUuZGlzcGxheSgpKSk/OwogICAgICAgIGlmIFNlbGY6OnJlYWQoZmlsZSwgZmFsc2UpPyAhPSAqc2VsZiB7CiAgICAgICAgICAgIHJldHVybiBFcnIoIuabtOaWsOmYsuaKpOmFjee9ruW3suiiq+S/ruaUue+8jOivt+WIt+aWsOWQjumHjeivleOAgiIuaW50bygpKTsKICAgICAgICB9CiAgICAgICAgT2soKCkpCiAgICB9CgogICAgcHViIGZuIG1pc3NpbmdfbWFudWFsKCZzZWxmLCBpbnN0YWxsczogJltJbnN0YWxsSW5mb10pIC0+IFZlYzwmUGF0aEJ1Zj4gewogICAgICAgIHNlbGYubWFudWFsX2RpcnMuaXRlcigpLmZpbHRlcih8cGF0aHwgewogICAgICAgICAgICAhaW5zdGFsbHMuaXRlcigpLmFueSh8aW5mb3wgcGF0aF9rZXkoUGF0aDo6bmV3KCZpbmZvLmRpcikpID09IHBhdGhfa2V5KHBhdGgpKQogICAgICAgIH0pLmNvbGxlY3QoKQogICAgfQoKICAgIHB1YiBmbiBhZGQoJm11dCBzZWxmLCBwaWNrZWQ6ICZQYXRoKSAtPiBSZXN1bHQ8KCksIFN0cmluZz4gewogICAgICAgIGlmICFwaWNrZWQuaXNfYWJzb2x1dGUoKSB8fCAhcGlja2VkLmlzX2RpcigpIHsKICAgICAgICAgICAgcmV0dXJuIEVycigi6K+36YCJ5oup5pys5py6IFdvcmtCdWRkeSDlronoo4Xnm67lvZXjgIIiLmludG8oKSk7CiAgICAgICAgfQogICAgICAgIGxldCByb290ID0gbm9ybWFsaXplX3Jvb3QocGlja2VkKTsKICAgICAgICBpZiByZWFkX2luc3RhbGwoJnJvb3QpLmlzX25vbmUoKSB7CiAgICAgICAgICAgIHJldHVybiBFcnIoZm9ybWF0ISgi5pyq6K+G5Yir5YiwIFdvcmtCdWRkee+8jOivt+mAieWuieijheagueebruW9leaIliB2ZXJzaW9ucyDkuIvnmoTniYjmnKznm67lvZXvvJp7fSIsIHBpY2tlZC5kaXNwbGF5KCkpKTsKICAgICAgICB9CiAgICAgICAgbGV0IGtleSA9IHBhdGhfa2V5KCZyb290KTsKICAgICAgICBpZiAhc2VsZi5tYW51YWxfZGlycy5pdGVyKCkuYW55KHxkaXJ8IHBhdGhfa2V5KGRpcikgPT0ga2V5KSB7CiAgICAgICAgICAgIHNlbGYubWFudWFsX2RpcnMucHVzaChyb290KTsKICAgICAgICB9CiAgICAgICAgT2soKCkpCiAgICB9Cn0KCmZuIHBhdGhfa2V5KHBhdGg6ICZQYXRoKSAtPiBTdHJpbmcgewogICAgbGV0IGNhbm9uaWNhbCA9IHBhdGguY2Fub25pY2FsaXplKCkudW53cmFwX29yX2Vsc2UofF98IHBhdGgudG9fcGF0aF9idWYoKSk7CiAgICBjYW5vbmljYWwudG9fc3RyaW5nX2xvc3N5KCkudG9fbG93ZXJjYXNlKCkKfQoKZm4gbm9ybWFsaXplX3Jvb3QoZGlyOiAmUGF0aCkgLT4gUGF0aEJ1ZiB7CiAgICBsZXQgdmVyc2lvbnMgPSB8cDogJlBhdGh8IHAuZmlsZV9uYW1lKCkuaXNfc29tZV9hbmQofG58IG4uZXFfaWdub3JlX2FzY2lpX2Nhc2UoInZlcnNpb25zIikpOwogICAgbGV0IHBhcmVudCA9IGlmIHZlcnNpb25zKGRpcikgewogICAgICAgIGRpci5wYXJlbnQoKQogICAgfSBlbHNlIHsKICAgICAgICBkaXIucGFyZW50KCkuZmlsdGVyKHxwfCB2ZXJzaW9ucyhwKSkuYW5kX3RoZW4oUGF0aDo6cGFyZW50KQogICAgfTsKICAgIGlmIGxldCBTb21lKHJvb3QpID0gcGFyZW50IHsKICAgICAgICBpZiBzdXBlcjo6cHJvZHVjdF9qc29uX2luKHJvb3QpLmlzX3NvbWUoKSB7CiAgICAgICAgICAgIHJldHVybiByb290LnRvX3BhdGhfYnVmKCk7CiAgICAgICAgfQogICAgfQogICAgZGlyLnRvX3BhdGhfYnVmKCkKfQoKZm4gY29sbGVjdF9pbnN0YWxscyhyb290czogVmVjPFBhdGhCdWY+LCBjb250YWluZXJzOiBWZWM8UGF0aEJ1Zj4pIC0+IFZlYzxJbnN0YWxsSW5mbz4gewogICAgbGV0IGNoaWxkcmVuID0gY29udGFpbmVycy5pdGVyKCkuZmlsdGVyX21hcCh8cHwgc3RkOjpmczo6cmVhZF9kaXIocCkub2soKSkKICAgICAgICAuZmxhdHRlbigpLmZsYXR0ZW4oKS5tYXAofGV8IGUucGF0aCgpKTsKICAgIGxldCBtdXQgc2VlbiA9IEhhc2hTZXQ6Om5ldygpOwogICAgbGV0IG11dCBvdXQgPSBWZWM6Om5ldygpOwogICAgZm9yIGRpciBpbiByb290cy5pbnRvX2l0ZXIoKS5jaGFpbihjaGlsZHJlbikgewogICAgICAgIGlmICFkaXIuaXNfZGlyKCkgfHwgc3VwZXI6OnByb2R1Y3RfanNvbl9pbigmZGlyKS5pc19ub25lKCkgewogICAgICAgICAgICBjb250aW51ZTsKICAgICAgICB9CiAgICAgICAgbGV0IHJvb3QgPSBub3JtYWxpemVfcm9vdCgmZGlyKTsKICAgICAgICBpZiBzZWVuLmluc2VydChwYXRoX2tleSgmcm9vdCkpIHsKICAgICAgICAgICAgaWYgbGV0IFNvbWUoaW5mbykgPSByZWFkX2luc3RhbGwoJnJvb3QpIHsKICAgICAgICAgICAgICAgIG91dC5wdXNoKGluZm8pOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgb3V0LnNvcnRfYnkofGEsIGJ8IGEuZGlyLmNtcCgmYi5kaXIpKTsKICAgIG91dAp9CgpwdWIoc3VwZXIpIGZuIGRpc2NvdmVyX2luc3RhbGxzKG1hbnVhbDogJltQYXRoQnVmXSkgLT4gVmVjPEluc3RhbGxJbmZvPiB7CiAgICBsZXQgbXV0IHJvb3RzID0gbWFudWFsLnRvX3ZlYygpOwogICAgbGV0IG11dCBjb250YWluZXJzID0gVmVjOjpuZXcoKTsKICAgIGlmIGxldCBTb21lKGxvY2FsKSA9IHN0ZDo6ZW52Ojp2YXJfb3MoIkxPQ0FMQVBQREFUQSIpLmZpbHRlcih8dnwgIXYuaXNfZW1wdHkoKSkgewogICAgICAgIGNvbnRhaW5lcnMucHVzaChQYXRoQnVmOjpmcm9tKGxvY2FsKS5qb2luKCJQcm9ncmFtcyIpKTsKICAgIH0KICAgIGZvciB2YXIgaW4gWyJQUk9HUkFNRklMRVMiLCAiUFJPR1JBTUZJTEVTKFg4NikiXSB7CiAgICAgICAgaWYgbGV0IFNvbWUoZGlyKSA9IHN0ZDo6ZW52Ojp2YXJfb3ModmFyKS5maWx0ZXIofHZ8ICF2LmlzX2VtcHR5KCkpIHsKICAgICAgICAgICAgY29udGFpbmVycy5wdXNoKFBhdGhCdWY6OmZyb20oZGlyKSk7CiAgICAgICAgfQogICAgfQogICAgaWYgbGV0IFNvbWUoZXhlKSA9IGNvbmZpZzo6bG9hZF93b3JrYnVkZHlfZXhlX2NhY2hlKCkgewogICAgICAgIHJvb3RzLmV4dGVuZChpbnN0YWxsX3Jvb3RfZnJvbV9leGUoJmV4ZSkpOwogICAgfQogICAgI1tjZmcod2luZG93cyldCiAgICB7CiAgICAgICAgdXNlIGNyYXRlOjptb2R1bGVzOjpwcm9jZXNzOwogICAgICAgIGZvciBkcml2ZSBpbiBwcm9jZXNzOjpleGlzdGluZ193aW5kb3dzX2RyaXZlcygpIHsKICAgICAgICAgICAgbGV0IGJhc2UgPSBQYXRoQnVmOjpmcm9tKGZvcm1hdCEoIntkcml2ZX06LyIpKTsKICAgICAgICAgICAgY29udGFpbmVycy5wdXNoKGJhc2Uuam9pbigiQWRvYmVBbGwiKSk7CiAgICAgICAgICAgIGZvciBuYW1lIGluIFsiV29ya0J1ZGR5IiwgIldvcmtCdWRkeUFJIiwgIkNvZGVCdWRkeSIsICJXb3JrQnVkZHkgQ29kZSBDTiJdIHsKICAgICAgICAgICAgICAgIHJvb3RzLnB1c2goYmFzZS5qb2luKG5hbWUpKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBsZXQgcnVubmluZyA9IHByb2Nlc3M6OndpbmRvd3NfcnVubmluZ193b3JrYnVkZHlfZXhlcygpOwogICAgICAgIGxldCByZWdpc3RlcmVkID0gcHJvY2Vzczo6d2luZG93c19yZWdpc3RyeV9leGVfY2FuZGlkYXRlcygpOwogICAgICAgIGZvciBleGUgaW4gcnVubmluZy5pbnRvX2l0ZXIoKS5jaGFpbihyZWdpc3RlcmVkKSB7CiAgICAgICAgICAgIHJvb3RzLmV4dGVuZChpbnN0YWxsX3Jvb3RfZnJvbV9leGUoJmV4ZSkpOwogICAgICAgIH0KICAgIH0KICAgIGNvbGxlY3RfaW5zdGFsbHMocm9vdHMsIGNvbnRhaW5lcnMpCn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwogICAgdXNlIHN1cGVyOjpzdXBlcjo6e3BhdGNoX2luc3RhbGxzLCBwbGFuX3Njb3BlLCBQUk9EVUNUX0pTT05fUkVMLCBTVEFSVFVQX1VQREFURV9LRVl9OwogICAgdXNlIHN0ZDo6ZnM7CiAgICB1c2Ugc3RkOjpwcm9jZXNzOjpDb21tYW5kOwoKICAgIHN0cnVjdCBGaXh0dXJlKFBhdGhCdWYpOwoKICAgIGltcGwgRml4dHVyZSB7CiAgICAgICAgZm4gbmV3KCkgLT4gU2VsZiB7CiAgICAgICAgICAgIGxldCByb290ID0gc3RkOjplbnY6OnRlbXBfZGlyKCkuam9pbihmb3JtYXQhKCJndWFyZC1pbnN0YWxsLXt9IiwgdXVpZDo6VXVpZDo6bmV3X3Y0KCkpKTsKICAgICAgICAgICAgZnM6OmNyZWF0ZV9kaXIoJnJvb3QpLnVud3JhcCgpOwogICAgICAgICAgICBTZWxmKHJvb3QpCiAgICAgICAgfQogICAgfQoKICAgIGltcGwgRHJvcCBmb3IgRml4dHVyZSB7CiAgICAgICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICAgICAgbGV0IF8gPSBmczo6cmVtb3ZlX2Rpcl9hbGwoJnNlbGYuMCk7CiAgICAgICAgfQogICAgfQoKICAgIGZuIHByb2R1Y3QoZGlyOiAmUGF0aCwgZGF0YTogJnN0cikgLT4gUGF0aEJ1ZiB7CiAgICAgICAgbGV0IGZpbGUgPSBkaXIuam9pbihQUk9EVUNUX0pTT05fUkVMKTsKICAgICAgICBmczo6Y3JlYXRlX2Rpcl9hbGwoZmlsZS5wYXJlbnQoKS51bndyYXAoKSkudW53cmFwKCk7CiAgICAgICAgZnM6OndyaXRlKCZmaWxlLCBzZXJkZV9qc29uOjpqc29uISh7CiAgICAgICAgICAgICJkYXRhRm9sZGVyTmFtZSI6IGRhdGEsCiAgICAgICAgICAgICJpc092ZXJzZWEiOiBkYXRhID09ICIud29ya2J1ZGR5LWFpIiwKICAgICAgICAgICAgInVwZGF0ZXMiOiB7ICJzdGFydHVwRm9yY2VBdXRvVXBkYXRlIjogdHJ1ZSB9LAogICAgICAgIH0pLnRvX3N0cmluZygpKS51bndyYXAoKTsKICAgICAgICBmaWxlCiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gY3VzdG9tX3ZlcnNpb25lZF9yb290X2lzX2ZvdW5kX29uY2VfYW5kX3RyYWNrc191cGdyYWRlcygpIHsKICAgICAgICBsZXQgc2FuZGJveCA9IEZpeHR1cmU6Om5ldygpOwogICAgICAgIGxldCByb290ID0gc2FuZGJveC4wLmpvaW4oIuacrOWcsCDova/ku7YiKS5qb2luKCLlrqLmiLfoh6rlrprkuYkiKTsKICAgICAgICBsZXQgdmVyc2lvbiA9IHJvb3Quam9pbigidmVyc2lvbnMvNS4xMy4yIik7CiAgICAgICAgbGV0IGV4ZSA9IHZlcnNpb24uam9pbigiV29ya0J1ZGR5LWFwcC5leGUiKTsKICAgICAgICBwcm9kdWN0KCZ2ZXJzaW9uLCAiLndvcmtidWRkeSIpOwogICAgICAgIGxldCBhdXRvX3Jvb3QgPSBpbnN0YWxsX3Jvb3RfZnJvbV9leGUoJmV4ZSkudW53cmFwKCk7CiAgICAgICAgbGV0IGF1dG8gPSBjb2xsZWN0X2luc3RhbGxzKHZlYyFbYXV0b19yb290LmNsb25lKCldLCB2ZWMhW10pOwogICAgICAgIGFzc2VydF9lcSEoYXV0by5sZW4oKSwgMSk7CiAgICAgICAgYXNzZXJ0X2VxIShhdXRvWzBdLnZlcnNpb24uYXNfZGVyZWYoKSwgU29tZSgiNS4xMy4yIikpOwogICAgICAgIGxldCBtdXQgcHJlZnMgPSBHdWFyZFByZWZlcmVuY2VzOjpkZWZhdWx0KCk7CiAgICAgICAgcHJlZnMuYWRkKCZ2ZXJzaW9uKS51bndyYXAoKTsKICAgICAgICBwcmVmcy5hZGQoJnJvb3QpLnVud3JhcCgpOwogICAgICAgIHByZWZzLmFkZCgmcm9vdC5qb2luKCJ2ZXJzaW9ucyIpKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKHByZWZzLm1hbnVhbF9kaXJzLCBbcm9vdC5jbG9uZSgpXSk7CiAgICAgICAgbGV0IGZpbGUgPSBzYW5kYm94LjAuam9pbigic3dpdGNoL3VwZGF0ZS1ndWFyZC5qc29uIik7CiAgICAgICAgcHJlZnMud3JpdGUoJmZpbGUpLnVud3JhcCgpOwogICAgICAgIHByb2R1Y3QoJnJvb3Quam9pbigidmVyc2lvbnMvNS4xMy4xMCIpLCAiLndvcmtidWRkeSIpOwogICAgICAgIHByb2R1Y3QoJnJvb3Quam9pbigidmVyc2lvbnMvLjUuMTUuMS5zdGFnaW5nIiksICIud29ya2J1ZGR5LWFpIik7CiAgICAgICAgbGV0IHNhdmVkID0gR3VhcmRQcmVmZXJlbmNlczo6cmVhZCgmZmlsZSwgZmFsc2UpLnVud3JhcCgpOwogICAgICAgIGxldCBtdXQgY2FuZGlkYXRlcyA9IHNhdmVkLm1hbnVhbF9kaXJzLmNsb25lKCk7CiAgICAgICAgY2FuZGlkYXRlcy5wdXNoKGF1dG9fcm9vdCk7CiAgICAgICAgbGV0IGFsbCA9IGNvbGxlY3RfaW5zdGFsbHMoY2FuZGlkYXRlcywgdmVjIVtyb290LnBhcmVudCgpLnVud3JhcCgpLmludG8oKV0pOwogICAgICAgIGFzc2VydF9lcSEoYWxsLmxlbigpLCAxKTsKICAgICAgICBhc3NlcnRfZXEhKGFsbFswXS52ZXJzaW9uLmFzX2RlcmVmKCksIFNvbWUoIjUuMTMuMTAiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShhbGxbMF0uZWRpdGlvbi5hc19kZXJlZigpLCBTb21lKCJkb21lc3RpYyIpKTsKICAgICAgICBhc3NlcnQhKHNhdmVkLm1pc3NpbmdfbWFudWFsKCZhbGwpLmlzX2VtcHR5KCkpOwogICAgICAgIGFzc2VydF9lcSEoc2F2ZWQubWlzc2luZ19tYW51YWwoJltdKSwgWyZyb290XSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdW5yZWxhdGVkX2ZvbGRlcnNfYW5kX2NvcnJ1cHRfcHJlZnNfYXJlX25vdF9hZG9wdGVkKCkgewogICAgICAgIGxldCBzYW5kYm94ID0gRml4dHVyZTo6bmV3KCk7CiAgICAgICAgbGV0IG11dCBwcmVmcyA9IEd1YXJkUHJlZmVyZW5jZXM6OmRlZmF1bHQoKTsKICAgICAgICBmb3IgbmFtZSBpbiBbIi4uL2ZvcmVpZ24iLCAib3RoZXItcHJvZHVjdCIsICIud29ya2J1ZGR5Ly4uL290aGVyIl0gewogICAgICAgICAgICBwcm9kdWN0KCZzYW5kYm94LjAsIG5hbWUpOwogICAgICAgICAgICBhc3NlcnQhKHByZWZzLmFkZCgmc2FuZGJveC4wKS5pc19lcnIoKSk7CiAgICAgICAgfQogICAgICAgIGFzc2VydCEocHJlZnMubWFudWFsX2RpcnMuaXNfZW1wdHkoKSk7CiAgICAgICAgbGV0IGZpbGUgPSBzYW5kYm94LjAuam9pbigidXBkYXRlLWd1YXJkLmpzb24iKTsKICAgICAgICBhc3NlcnRfZXEhKEd1YXJkUHJlZmVyZW5jZXM6OnJlYWQoJmZpbGUsIHRydWUpLnVud3JhcCgpLnByb3RlY3RlZF9lZGl0aW9ucywgRWRpdGlvbjo6QUxMKTsKICAgICAgICBmczo6d3JpdGUoJmZpbGUsICJ7IikudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0IShHdWFyZFByZWZlcmVuY2VzOjpyZWFkKCZmaWxlLCB0cnVlKS5pc19lcnIoKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gc2NvcGVfY2hhbmdlc19hbmRfcmV0cmllc19vbmx5X3RvdWNoX3NlbGVjdGVkX2luc3RhbGxhdGlvbnMoKSB7CiAgICAgICAgLy8g5a6i5oi356uv6K6+572u5L2/55SoIGhvbWVfZGlyKCnjgILlnKjni6znq4vov5vnqIvkuK3liIfmjaLmtYvor5Xnm67lvZXvvIzpgb/lhY3lvbHlk43lubbooYzmtYvor5XjgIIKICAgICAgICBjb25zdCBNQVJLRVI6ICZzdHIgPSAiV0JfU1dJVENIX1RFU1RfSU5TVEFMTF9TQ09QRSI7CiAgICAgICAgaWYgc3RkOjplbnY6OnZhcl9vcyhNQVJLRVIpLmlzX25vbmUoKSB7CiAgICAgICAgICAgIGxldCBzYW5kYm94ID0gRml4dHVyZTo6bmV3KCk7CiAgICAgICAgICAgIGxldCBzdGF0dXMgPSBDb21tYW5kOjpuZXcoc3RkOjplbnY6OmN1cnJlbnRfZXhlKCkudW53cmFwKCkpCiAgICAgICAgICAgICAgICAuYXJnKCItLWV4YWN0IikKICAgICAgICAgICAgICAgIC5hcmcoY29uY2F0IShtb2R1bGVfcGF0aCEoKSwgIjo6c2NvcGVfY2hhbmdlc19hbmRfcmV0cmllc19vbmx5X3RvdWNoX3NlbGVjdGVkX2luc3RhbGxhdGlvbnMiKS5zcGxpdF9vbmNlKCI6OiIpLnVud3JhcCgpLjEpCiAgICAgICAgICAgICAgICAuZW52KE1BUktFUiwgJnNhbmRib3guMCkKICAgICAgICAgICAgICAgIC5lbnYoIldCX1NXSVRDSF9IT01FX09WRVJSSURFIiwgJnNhbmRib3guMCkKICAgICAgICAgICAgICAgIC5zdGF0dXMoKS51bndyYXAoKTsKICAgICAgICAgICAgYXNzZXJ0IShzdGF0dXMuc3VjY2VzcygpKTsKICAgICAgICAgICAgYXNzZXJ0IShzYW5kYm94LjAuam9pbigiY2hlY2tlZCIpLmlzX2ZpbGUoKSk7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgbGV0IGJhc2UgPSBQYXRoQnVmOjpmcm9tKHN0ZDo6ZW52Ojp2YXJfb3MoTUFSS0VSKS51bndyYXAoKSk7CiAgICAgICAgYXNzZXJ0X2VxIShiYXNlLCBjb25maWc6OmhvbWVfZGlyKCkpOwogICAgICAgIGFzc2VydCEoYmFzZS5maWxlX25hbWUoKS51bndyYXAoKS50b19zdHJpbmdfbG9zc3koKS5zdGFydHNfd2l0aCgiZ3VhcmQtaW5zdGFsbC0iKSk7CiAgICAgICAgbGV0IGRvbWVzdGljID0gYmFzZS5qb2luKCJ0ZXN0LWNuIik7CiAgICAgICAgbGV0IG92ZXJzZWFzID0gYmFzZS5qb2luKCJ0ZXN0LWFpIik7CiAgICAgICAgbGV0IGNuID0gcHJvZHVjdCgmZG9tZXN0aWMuam9pbigidmVyc2lvbnMvNS4xMy4yIiksICIud29ya2J1ZGR5Iik7CiAgICAgICAgbGV0IGFpID0gcHJvZHVjdCgmb3ZlcnNlYXMsICIud29ya2J1ZGR5LWFpIik7CiAgICAgICAgbGV0IHByaXN0aW5lID0gZnM6OnJlYWQoJmFpKS51bndyYXAoKTsKICAgICAgICBsZXQgbXV0IHByZWZzID0gR3VhcmRQcmVmZXJlbmNlczo6ZGVmYXVsdCgpOwogICAgICAgIHByZWZzLmFkZCgmZG9tZXN0aWMpLnVud3JhcCgpOwogICAgICAgIHByZWZzLmFkZCgmb3ZlcnNlYXMpLnVud3JhcCgpOwogICAgICAgIGxldCBhcHBseSA9IHxwcmVmczogJkd1YXJkUHJlZmVyZW5jZXN8IHsKICAgICAgICAgICAgbGV0IG11dCBlcnJvcnMgPSB2ZWMhW107CiAgICAgICAgICAgIGxldCBpbnN0YWxscyA9IGNvbGxlY3RfaW5zdGFsbHMocHJlZnMubWFudWFsX2RpcnMuY2xvbmUoKSwgdmVjIVtdKTsKICAgICAgICAgICAgcGF0Y2hfaW5zdGFsbHMoJmluc3RhbGxzLCBwcmVmcywgJm11dCBlcnJvcnMpOwogICAgICAgICAgICBlcnJvcnMKICAgICAgICB9OwogICAgICAgIGxldCBmbGFnID0gfHBhdGg6ICZQYXRofCB7CiAgICAgICAgICAgIGxldCB2YWx1ZTogc2VyZGVfanNvbjo6VmFsdWUgPSBzZXJkZV9qc29uOjpmcm9tX3NsaWNlKCZmczo6cmVhZChwYXRoKS51bndyYXAoKSkudW53cmFwKCk7CiAgICAgICAgICAgIHZhbHVlWyJ1cGRhdGVzIl1bU1RBUlRVUF9VUERBVEVfS0VZXS5hc19ib29sKCkudW53cmFwKCkKICAgICAgICB9OwogICAgICAgIHBsYW5fc2NvcGUoJm11dCBwcmVmcywgdmVjIVtFZGl0aW9uOjpEb21lc3RpY10sIGZhbHNlKTsKICAgICAgICBwcmVmcy5zYXZlKCkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0IShhcHBseSgmcHJlZnMpLmlzX2VtcHR5KCkpOwogICAgICAgIGFzc2VydCEoIWZsYWcoJmNuKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwcmlzdGluZSwgZnM6OnJlYWQoJmFpKS51bndyYXAoKSk7CiAgICAgICAgYXNzZXJ0ISghYmFzZS5qb2luKCIud29ya2J1ZGR5LWFpIikuZXhpc3RzKCkpOwogICAgICAgIGFzc2VydCEoIXByZWZzLnJlbGVhc2Vfc2hhcmVkKTsKICAgICAgICBsZXQgbmV4dF9jbiA9IHByb2R1Y3QoJmRvbWVzdGljLmpvaW4oInZlcnNpb25zLzUuMTMuMyIpLCAiLndvcmtidWRkeSIpOwogICAgICAgIGxldCBtdXQgcHJlZnMgPSBHdWFyZFByZWZlcmVuY2VzOjpsb2FkKGZhbHNlKS51bndyYXAoKTsKICAgICAgICBhc3NlcnQhKGFwcGx5KCZwcmVmcykuaXNfZW1wdHkoKSk7CiAgICAgICAgYXNzZXJ0ISghZmxhZygmbmV4dF9jbikpOwogICAgICAgIGFzc2VydCEoZmxhZygmYWkpKTsKICAgICAgICBwbGFuX3Njb3BlKCZtdXQgcHJlZnMsIEVkaXRpb246OkFMTC50b192ZWMoKSwgZmFsc2UpOwogICAgICAgIGFzc2VydCEoYXBwbHkoJnByZWZzKS5pc19lbXB0eSgpKTsKICAgICAgICBhc3NlcnQhKCFmbGFnKCZhaSkpOwogICAgICAgIGxldCBhcHAgPSBiYXNlLmpvaW4oIi53b3JrYnVkZHkvYXBwL2FwcC1jb25maWcuanNvbiIpOwogICAgICAgIGxldCB2YWxpZCA9IGZzOjpyZWFkKCZhcHApLnVud3JhcCgpOwogICAgICAgIGZzOjp3cml0ZSgmYXBwLCAiaW52YWxpZCIpLnVud3JhcCgpOwogICAgICAgIHBsYW5fc2NvcGUoJm11dCBwcmVmcywgdmVjIVtFZGl0aW9uOjpJbnRlcm5hdGlvbmFsXSwgdHJ1ZSk7CiAgICAgICAgYXNzZXJ0IShwcmVmcy5yZWxlYXNlX3NoYXJlZCk7CiAgICAgICAgYXNzZXJ0ISghYXBwbHkoJnByZWZzKS5pc19lbXB0eSgpKTsKICAgICAgICBwcmVmcy5zYXZlKCkudW53cmFwKCk7CiAgICAgICAgZnM6OndyaXRlKCZhcHAsIHZhbGlkKS51bndyYXAoKTsKICAgICAgICBsZXQgbXV0IHJldHJ5ID0gR3VhcmRQcmVmZXJlbmNlczo6bG9hZChmYWxzZSkudW53cmFwKCk7CiAgICAgICAgcGxhbl9zY29wZSgmbXV0IHJldHJ5LCB2ZWMhW0VkaXRpb246OkludGVybmF0aW9uYWxdLCBmYWxzZSk7CiAgICAgICAgYXNzZXJ0IShyZXRyeS5yZWxlYXNlX3NoYXJlZCk7CiAgICAgICAgYXNzZXJ0IShhcHBseSgmcmV0cnkpLmlzX2VtcHR5KCkpOwogICAgICAgIGFzc2VydCEoZmxhZygmbmV4dF9jbikpOwogICAgICAgIGFzc2VydCEoIWZsYWcoJmFpKSk7CiAgICAgICAgYXNzZXJ0X2VxIShyZWFkX2luc3RhbGwoJmRvbWVzdGljKS51bndyYXAoKS51c2VyX2ZsYWcsIFNvbWUodHJ1ZSkpOwogICAgICAgIGFzc2VydF9lcSEocmVhZF9pbnN0YWxsKCZvdmVyc2VhcykudW53cmFwKCkudXNlcl9mbGFnLCBTb21lKGZhbHNlKSk7CiAgICAgICAgZnM6OndyaXRlKGJhc2Uuam9pbigiY2hlY2tlZCIpLCBbXSkudW53cmFwKCk7CiAgICB9Cn0K
+//! 持久化防护范围和手选的安装根。运行进程、注册表等已知路径要直接检查，
+//! 只有 Programs 等安装容器才需要枚举一层子目录。
+use super::{config, install_root_from_exe, read_install, Edition, InstallInfo};
+use serde::{Deserialize, Serialize};
+use std::collections::HashSet;
+use std::path::{Path, PathBuf};
+
+#[derive(Default, Serialize, Deserialize, Debug, PartialEq, Eq)]
+#[serde(rename_all = "camelCase")]
+pub(super) struct GuardPreferences {
+    pub manual_dirs: Vec<PathBuf>,
+    pub protected_editions: Vec<Edition>,
+    // 恢复失败时保留原范围，重试不会漏掉上次未恢复的版本或共享目录。
+    #[serde(default)]
+    pub pending_restore: Vec<Edition>,
+    #[serde(default)]
+    pub release_shared: bool,
+}
+
+impl GuardPreferences {
+    fn file() -> PathBuf {
+        config::store_dir().join("update-guard.json")
+    }
+
+    pub fn load(legacy_global: bool) -> Result<Self, String> {
+        Self::read(&Self::file(), legacy_global)
+    }
+
+    fn read(file: &Path, legacy_global: bool) -> Result<Self, String> {
+        match std::fs::read_to_string(file) {
+            Ok(text) => {
+                let saved: Self = serde_json::from_str(&text)
+                    .map_err(|e| format!("更新防护配置损坏 {}：{e}", file.display()))?;
+                if saved.manual_dirs.iter().any(|p| !p.is_absolute())
+                    || !matches!(saved.protected_editions.as_slice(), [] | [_] | [Edition::Domestic, Edition::International])
+                {
+                    return Err(format!("更新防护配置无效：{}", file.display()));
+                }
+                Ok(saved)
+            }
+            Err(e) if e.kind() == std::io::ErrorKind::NotFound => {
+                let mut prefs = Self::default();
+                if legacy_global {
+                    prefs.protected_editions = Edition::ALL.to_vec();
+                }
+                Ok(prefs)
+            }
+            Err(e) => Err(format!("读取更新防护配置失败 {}：{e}", file.display())),
+        }
+    }
+
+    pub fn save(&self) -> Result<(), String> {
+        self.write(&Self::file())
+    }
+
+    fn write(&self, file: &Path) -> Result<(), String> {
+        let json = serde_json::to_string_pretty(self).map_err(|e| e.to_string())?;
+        if let Some(parent) = file.parent() {
+            std::fs::create_dir_all(parent).map_err(|e| format!("{}：{e}", parent.display()))?;
+        }
+        config::atomic_write(file, &json)
+            .map_err(|e| format!("保存更新防护配置失败 {}：{e}", file.display()))?;
+        if Self::read(file, false)? != *self {
+            return Err("更新防护配置已被修改，请刷新后重试。".into());
+        }
+        Ok(())
+    }
+
+    pub fn missing_manual(&self, installs: &[InstallInfo]) -> Vec<&PathBuf> {
+        self.manual_dirs.iter().filter(|path| {
+            !installs.iter().any(|info| path_key(Path::new(&info.dir)) == path_key(path))
+        }).collect()
+    }
+
+    pub fn add(&mut self, picked: &Path) -> Result<(), String> {
+        if !picked.is_absolute() || !picked.is_dir() {
+            return Err("请选择本机 WorkBuddy 安装目录。".into());
+        }
+        let root = normalize_root(picked);
+        if read_install(&root).is_none() {
+            return Err(format!("未识别到 WorkBuddy，请选安装根目录或 versions 下的版本目录：{}", picked.display()));
+        }
+        let key = path_key(&root);
+        if !self.manual_dirs.iter().any(|dir| path_key(dir) == key) {
+            self.manual_dirs.push(root);
+        }
+        Ok(())
+    }
+}
+
+fn path_key(path: &Path) -> String {
+    let canonical = path.canonicalize().unwrap_or_else(|_| path.to_path_buf());
+    canonical.to_string_lossy().to_lowercase()
+}
+
+fn normalize_root(dir: &Path) -> PathBuf {
+    let versions = |p: &Path| p.file_name().is_some_and(|n| n.eq_ignore_ascii_case("versions"));
+    let parent = if versions(dir) {
+        dir.parent()
+    } else {
+        dir.parent().filter(|p| versions(p)).and_then(Path::parent)
+    };
+    if let Some(root) = parent {
+        if super::product_json_in(root).is_some() {
+            return root.to_path_buf();
+        }
+    }
+    dir.to_path_buf()
+}
+
+fn collect_installs(roots: Vec<PathBuf>, containers: Vec<PathBuf>) -> Vec<InstallInfo> {
+    let children = containers.iter().filter_map(|p| std::fs::read_dir(p).ok())
+        .flatten().flatten().map(|e| e.path());
+    let mut seen = HashSet::new();
+    let mut out = Vec::new();
+    for dir in roots.into_iter().chain(children) {
+        if !dir.is_dir() || super::product_json_in(&dir).is_none() {
+            continue;
+        }
+        let root = normalize_root(&dir);
+        if seen.insert(path_key(&root)) {
+            if let Some(info) = read_install(&root) {
+                out.push(info);
+            }
+        }
+    }
+    out.sort_by(|a, b| a.dir.cmp(&b.dir));
+    out
+}
+
+pub(super) fn discover_installs(manual: &[PathBuf]) -> Vec<InstallInfo> {
+    let mut roots = manual.to_vec();
+    let mut containers = Vec::new();
+    if let Some(local) = std::env::var_os("LOCALAPPDATA").filter(|v| !v.is_empty()) {
+        containers.push(PathBuf::from(local).join("Programs"));
+    }
+    for var in ["PROGRAMFILES", "PROGRAMFILES(X86)"] {
+        if let Some(dir) = std::env::var_os(var).filter(|v| !v.is_empty()) {
+            containers.push(PathBuf::from(dir));
+        }
+    }
+    if let Some(exe) = config::load_workbuddy_exe_cache() {
+        roots.extend(install_root_from_exe(&exe));
+    }
+    #[cfg(windows)]
+    {
+        use crate::modules::process;
+        for drive in process::existing_windows_drives() {
+            let base = PathBuf::from(format!("{drive}:/"));
+            containers.push(base.join("AdobeAll"));
+            for name in ["WorkBuddy", "WorkBuddyAI", "CodeBuddy", "WorkBuddy Code CN"] {
+                roots.push(base.join(name));
+            }
+        }
+        let running = process::windows_running_workbuddy_exes();
+        let registered = process::windows_registry_exe_candidates();
+        for exe in running.into_iter().chain(registered) {
+            roots.extend(install_root_from_exe(&exe));
+        }
+    }
+    collect_installs(roots, containers)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use super::super::{patch_installs, plan_scope, PRODUCT_JSON_REL, STARTUP_UPDATE_KEY};
+    use std::fs;
+    use std::process::Command;
+
+    struct Fixture(PathBuf);
+
+    impl Fixture {
+        fn new() -> Self {
+            let root = std::env::temp_dir().join(format!("guard-install-{}", uuid::Uuid::new_v4()));
+            fs::create_dir(&root).unwrap();
+            Self(root)
+        }
+    }
+
+    impl Drop for Fixture {
+        fn drop(&mut self) {
+            let _ = fs::remove_dir_all(&self.0);
+        }
+    }
+
+    fn product(dir: &Path, data: &str) -> PathBuf {
+        let file = dir.join(PRODUCT_JSON_REL);
+        fs::create_dir_all(file.parent().unwrap()).unwrap();
+        fs::write(&file, serde_json::json!({
+            "dataFolderName": data,
+            "isOversea": data == ".workbuddy-ai",
+            "updates": { "startupForceAutoUpdate": true },
+        }).to_string()).unwrap();
+        file
+    }
+
+    #[test]
+    fn custom_versioned_root_is_found_once_and_tracks_upgrades() {
+        let sandbox = Fixture::new();
+        let root = sandbox.0.join("本地 软件").join("客户自定义");
+        let version = root.join("versions/5.13.2");
+        let exe = version.join("WorkBuddy-app.exe");
+        product(&version, ".workbuddy");
+        let auto_root = install_root_from_exe(&exe).unwrap();
+        let auto = collect_installs(vec![auto_root.clone()], vec![]);
+        assert_eq!(auto.len(), 1);
+        assert_eq!(auto[0].version.as_deref(), Some("5.13.2"));
+        let mut prefs = GuardPreferences::default();
+        prefs.add(&version).unwrap();
+        prefs.add(&root).unwrap();
+        prefs.add(&root.join("versions")).unwrap();
+        assert_eq!(prefs.manual_dirs, [root.clone()]);
+        let file = sandbox.0.join("switch/update-guard.json");
+        prefs.write(&file).unwrap();
+        product(&root.join("versions/5.13.10"), ".workbuddy");
+        product(&root.join("versions/.5.15.1.staging"), ".workbuddy-ai");
+        let saved = GuardPreferences::read(&file, false).unwrap();
+        let mut candidates = saved.manual_dirs.clone();
+        candidates.push(auto_root);
+        let all = collect_installs(candidates, vec![root.parent().unwrap().into()]);
+        assert_eq!(all.len(), 1);
+        assert_eq!(all[0].version.as_deref(), Some("5.13.10"));
+        assert_eq!(all[0].edition.as_deref(), Some("domestic"));
+        assert!(saved.missing_manual(&all).is_empty());
+        assert_eq!(saved.missing_manual(&[]), [&root]);
+    }
+
+    #[test]
+    fn unrelated_folders_and_corrupt_prefs_are_not_adopted() {
+        let sandbox = Fixture::new();
+        let mut prefs = GuardPreferences::default();
+        for name in ["../foreign", "other-product", ".workbuddy/../other"] {
+            product(&sandbox.0, name);
+            assert!(prefs.add(&sandbox.0).is_err());
+        }
+        assert!(prefs.manual_dirs.is_empty());
+        let file = sandbox.0.join("update-guard.json");
+        assert_eq!(GuardPreferences::read(&file, true).unwrap().protected_editions, Edition::ALL);
+        fs::write(&file, "{").unwrap();
+        assert!(GuardPreferences::read(&file, true).is_err());
+    }
+
+    #[test]
+    fn scope_changes_and_retries_only_touch_selected_installations() {
+        // 客户端设置使用 home_dir()。在独立进程中切换测试目录，避免影响并行测试。
+        const MARKER: &str = "WB_SWITCH_TEST_INSTALL_SCOPE";
+        if std::env::var_os(MARKER).is_none() {
+            let sandbox = Fixture::new();
+            let status = Command::new(std::env::current_exe().unwrap())
+                .arg("--exact")
+                .arg(concat!(module_path!(), "::scope_changes_and_retries_only_touch_selected_installations").split_once("::").unwrap().1)
+                .env(MARKER, &sandbox.0)
+                .env("WB_SWITCH_HOME_OVERRIDE", &sandbox.0)
+                .status().unwrap();
+            assert!(status.success());
+            assert!(sandbox.0.join("checked").is_file());
+            return;
+        }
+        let base = PathBuf::from(std::env::var_os(MARKER).unwrap());
+        assert_eq!(base, config::home_dir());
+        assert!(base.file_name().unwrap().to_string_lossy().starts_with("guard-install-"));
+        let domestic = base.join("test-cn");
+        let overseas = base.join("test-ai");
+        let cn = product(&domestic.join("versions/5.13.2"), ".workbuddy");
+        let ai = product(&overseas, ".workbuddy-ai");
+        let pristine = fs::read(&ai).unwrap();
+        let mut prefs = GuardPreferences::default();
+        prefs.add(&domestic).unwrap();
+        prefs.add(&overseas).unwrap();
+        let apply = |prefs: &GuardPreferences| {
+            let mut errors = vec![];
+            let installs = collect_installs(prefs.manual_dirs.clone(), vec![]);
+            patch_installs(&installs, prefs, &mut errors);
+            errors
+        };
+        let flag = |path: &Path| {
+            let value: serde_json::Value = serde_json::from_slice(&fs::read(path).unwrap()).unwrap();
+            value["updates"][STARTUP_UPDATE_KEY].as_bool().unwrap()
+        };
+        plan_scope(&mut prefs, vec![Edition::Domestic], false);
+        prefs.save().unwrap();
+        assert!(apply(&prefs).is_empty());
+        assert!(!flag(&cn));
+        assert_eq!(pristine, fs::read(&ai).unwrap());
+        assert!(!base.join(".workbuddy-ai").exists());
+        assert!(!prefs.release_shared);
+        let next_cn = product(&domestic.join("versions/5.13.3"), ".workbuddy");
+        let mut prefs = GuardPreferences::load(false).unwrap();
+        assert!(apply(&prefs).is_empty());
+        assert!(!flag(&next_cn));
+        assert!(flag(&ai));
+        plan_scope(&mut prefs, Edition::ALL.to_vec(), false);
+        assert!(apply(&prefs).is_empty());
+        assert!(!flag(&ai));
+        let app = base.join(".workbuddy/app/app-config.json");
+        let valid = fs::read(&app).unwrap();
+        fs::write(&app, "invalid").unwrap();
+        plan_scope(&mut prefs, vec![Edition::International], true);
+        assert!(prefs.release_shared);
+        assert!(!apply(&prefs).is_empty());
+        prefs.save().unwrap();
+        fs::write(&app, valid).unwrap();
+        let mut retry = GuardPreferences::load(false).unwrap();
+        plan_scope(&mut retry, vec![Edition::International], false);
+        assert!(retry.release_shared);
+        assert!(apply(&retry).is_empty());
+        assert!(flag(&next_cn));
+        assert!(!flag(&ai));
+        assert_eq!(read_install(&domestic).unwrap().user_flag, Some(true));
+        assert_eq!(read_install(&overseas).unwrap().user_flag, Some(false));
+        fs::write(base.join("checked"), []).unwrap();
+    }
+}

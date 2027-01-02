@@ -1,1 +1,509 @@
-Ly8hIOaooeWei+mZkOmineaPkOekuuino+aekOOAggovLyEKLy8hIOS7jiBGaW5hbFN0b3AgaG9vayDmjZXojrfnmoTlrqLmiLfnq68gNDI5IOS6i+S7tuS4reino+aekOKAnOaooeWeiyArIOaBouWkjeaXtumXtOKAne+8jOS+m+i0puWPt+WNoeeJh+WxleekuuOAggovLyEg5Y+q5pyJ5LqL5Lu25piO56Gu5pC65bim6LSm5Y+3IFVJRCDlkozniYjmnKzml7bmiY3og73lvZLlsZ7liLDotKblj7fvvJvml6fml6Xlv5flkozml6fnvJPlrZjnvLrlsJHouqvku73lrZfmrrXml7YKLy8hIOS/neeVmeS4uuKAnOacquehruiupOKAne+8jOe7neS4jeS8muaMieW9k+WJjeeZu+W9lei0puWPt+eMnOa1i+OAggoKdXNlIHN0ZDo6ewogICAgcGF0aDo6e1BhdGgsIFBhdGhCdWZ9LAogICAgc3luYzo6e011dGV4LCBPbmNlTG9ja30sCiAgICB0aW1lOjp7RHVyYXRpb24sIEluc3RhbnR9LAp9OwoKdXNlIGNocm9ubzo6e0ZpeGVkT2Zmc2V0LCBOYWl2ZURhdGVUaW1lLCBUaW1lWm9uZX07CnVzZSBzZXJkZTo6e0Rlc2VyaWFsaXplLCBTZXJpYWxpemV9Owp1c2Ugc2VyZGVfanNvbjo6VmFsdWU7Cgp1c2Ugc3VwZXI6OmNvbmZpZzsKCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSwgUGFydGlhbEVxLCBFcSldCiNbc2VyZGUocmVuYW1lX2FsbCA9ICJjYW1lbENhc2UiKV0KcHViIHN0cnVjdCBSYXRlTGltaXRFbnRyeSB7CiAgICBwdWIgbW9kZWw6IFN0cmluZywKICAgIC8vLyDlhbzlrrnml6fnvJPlrZjkuK3nmoQgYHJlc2V0X2F0YO+8jOaWsOe8k+WtmOS9v+eUqCBgcmVzZXRBdGDjgIIKICAgICNbc2VyZGUoYWxpYXMgPSAicmVzZXRfYXQiKV0KICAgIHB1YiByZXNldF9hdDogaTY0LAogICAgI1tzZXJkZShkZWZhdWx0LCBza2lwX3NlcmlhbGl6aW5nX2lmID0gIk9wdGlvbjo6aXNfbm9uZSIpXQogICAgcHViIHVpZDogT3B0aW9uPFN0cmluZz4sCiAgICAjW3NlcmRlKGRlZmF1bHQsIHNraXBfc2VyaWFsaXppbmdfaWYgPSAiT3B0aW9uOjppc19ub25lIildCiAgICBwdWIgZWRpdGlvbjogT3B0aW9uPFN0cmluZz4sCiAgICAvLy8g55Sx5ZCM5pe25a2Y5Zyo55qEIFVJRCDkuI7lkIjms5XniYjmnKzmjqjlr7zvvIzkuI3ku47nvJPlrZjph4znmoTluIPlsJTlgLzljZXni6zkv6Hku7vjgIIKICAgICNbc2VyZGUoZGVmYXVsdCldCiAgICBwdWIgY29uZmlybWVkOiBib29sLAp9CgojW2Rlcml2ZShEZWJ1ZywgRGVmYXVsdCwgU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSldCnN0cnVjdCBTdGF0ZSB7CiAgICAjW3NlcmRlKGRlZmF1bHQpXQogICAgb2Zmc2V0OiB1NjQsCiAgICAjW3NlcmRlKGRlZmF1bHQpXQogICAgbGFzdF9ldmVudF9hdDogaTY0LAogICAgI1tzZXJkZShkZWZhdWx0KV0KICAgIGV2ZW50czogVmVjPFJhdGVMaW1pdEVudHJ5PiwKfQoKZm4gc3RhdGVfcGF0aCgpIC0+IFBhdGhCdWYgewogICAgY29uZmlnOjpob21lX2RpcigpCiAgICAgICAgLmpvaW4oIi53Yi1zd2l0Y2giKQogICAgICAgIC5qb2luKCJyYXRlX2xpbWl0X3N0YXRlLmpzb24iKQp9CgpmbiBldmVudHNfcGF0aCgpIC0+IFBhdGhCdWYgewogICAgY29uZmlnOjpob21lX2RpcigpCiAgICAgICAgLmpvaW4oIi53Yi1zd2l0Y2giKQogICAgICAgIC5qb2luKCJob29rLWV2ZW50cy5qc29ubCIpCn0KCmZuIHNjYW5fbG9jaygpIC0+ICYnc3RhdGljIE11dGV4PCgpPiB7CiAgICBzdGF0aWMgTE9DSzogT25jZUxvY2s8TXV0ZXg8KCk+PiA9IE9uY2VMb2NrOjpuZXcoKTsKICAgIExPQ0suZ2V0X29yX2luaXQofHwgTXV0ZXg6Om5ldygoKSkpCn0KCi8vLyBTZXJpYWxpemUgdGhlIHJlYWQvc2Nhbi93cml0ZSBjeWNsZSBhY3Jvc3MgcHJvY2Vzc2VzIGFzIHdlbGwgYXMgaW4tcHJvY2VzcyB0aHJlYWRzLgovLy8gSWYgYSBwbGF0Zm9ybSBkb2VzIG5vdCBzdXBwb3J0IGFkdmlzb3J5IGZpbGUgbG9ja3MsIHRoZSBwcm9jZXNzIG11dGV4IHN0aWxsIHByb3RlY3RzCi8vLyBjb25jdXJyZW50IGNhbGxlcnMgYW5kIHRoZSBzY2FuIGNvbnRpbnVlcyB3aXRob3V0IGRpc2NhcmRpbmcgYW55IHJlY29yZHMuCmZuIGFjcXVpcmVfc2Nhbl9maWxlX2xvY2soc3RhdGVfZmlsZTogJlBhdGgpIC0+IE9wdGlvbjxzdGQ6OmZzOjpGaWxlPiB7CiAgICBsZXQgbG9ja19maWxlID0gc3RhdGVfZmlsZS53aXRoX2V4dGVuc2lvbigibG9jayIpOwogICAgbGV0IGZpbGUgPSBzdGQ6OmZzOjpPcGVuT3B0aW9uczo6bmV3KCkKICAgICAgICAuY3JlYXRlKHRydWUpCiAgICAgICAgLnJlYWQodHJ1ZSkKICAgICAgICAud3JpdGUodHJ1ZSkKICAgICAgICAub3Blbihsb2NrX2ZpbGUpCiAgICAgICAgLm9rKCk/OwogICAgbGV0IGRlYWRsaW5lID0gSW5zdGFudDo6bm93KCkgKyBEdXJhdGlvbjo6ZnJvbV9zZWNzKDIpOwogICAgbG9vcCB7CiAgICAgICAgbWF0Y2ggZmlsZS50cnlfbG9jaygpIHsKICAgICAgICAgICAgT2soKCkpID0+IHJldHVybiBTb21lKGZpbGUpLAogICAgICAgICAgICBFcnIoc3RkOjpmczo6VHJ5TG9ja0Vycm9yOjpXb3VsZEJsb2NrKSBpZiBJbnN0YW50Ojpub3coKSA8IGRlYWRsaW5lID0+IHsKICAgICAgICAgICAgICAgIHN0ZDo6dGhyZWFkOjpzbGVlcChEdXJhdGlvbjo6ZnJvbV9taWxsaXMoNSkpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIEVycihfKSA9PiByZXR1cm4gTm9uZSwKICAgICAgICB9CiAgICB9Cn0KCmZuIHBhcnNlX3Jlc2V0KHRleHQ6ICZzdHIpIC0+IE9wdGlvbjxpNjQ+IHsKICAgIGxldCBzZWcgPSB0ZXh0LnRyaW1fc3RhcnQoKTsKICAgIC8vIOWFiOaMieWtl+iKguajgOafpSAxOSDkuKogQVNDSUkg5L2N572u5YaN5YiH54mH77yM6YG/5YWN6Z2eIEFTQ0lJIOaBouWkjeaXtumXtOiQveWcqOWkmuWtl+iKguWtl+espuS4remXtOWvvOiHtCBwYW5pY+OAggogICAgbGV0IGhlYWQgPSBzZWcuYXNfYnl0ZXMoKS5nZXQoLi4xOSk/OwogICAgaWYgaGVhZFs0XSAhPSBiJy0nCiAgICAgICAgfHwgaGVhZFs3XSAhPSBiJy0nCiAgICAgICAgfHwgaGVhZFsxMF0gIT0gYicgJwogICAgICAgIHx8IGhlYWRbMTNdICE9IGInOicKICAgICAgICB8fCBoZWFkWzE2XSAhPSBiJzonCiAgICB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBpZiAhaGVhZAogICAgICAgIC5pdGVyKCkKICAgICAgICAuYWxsKHxjfCBjLmlzX2FzY2lpX2RpZ2l0KCkgfHwgKmMgPT0gYictJyB8fCAqYyA9PSBiJyAnIHx8ICpjID09IGInOicpCiAgICB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBsZXQgc2VnID0gc3RkOjpzdHI6OmZyb21fdXRmOChoZWFkKS5vaygpPzsKICAgIGxldCBuYWl2ZSA9IE5haXZlRGF0ZVRpbWU6OnBhcnNlX2Zyb21fc3RyKHNlZywgIiVZLSVtLSVkICVIOiVNOiVTIikub2soKT87CiAgICBsZXQgdHogPSBGaXhlZE9mZnNldDo6ZWFzdF9vcHQoOCAqIDM2MDApPzsKICAgIHR6LmZyb21fbG9jYWxfZGF0ZXRpbWUoJm5haXZlKQogICAgICAgIC5zaW5nbGUoKQogICAgICAgIC5tYXAofGR0fCBkdC50aW1lc3RhbXBfbWlsbGlzKCkpCn0KCmZuIGV4cGxpY2l0X3N0cmluZyh2YWx1ZTogJlZhbHVlLCBuYW1lczogJlsmc3RyXSkgLT4gT3B0aW9uPFN0cmluZz4gewogICAgbmFtZXMuaXRlcigpLmZpbmRfbWFwKHxuYW1lfCB7CiAgICAgICAgbGV0IHRleHQgPSB2YWx1ZS5nZXQoKm5hbWUpPy5hc19zdHIoKT8udHJpbSgpOwogICAgICAgICghdGV4dC5pc19lbXB0eSgpKS50aGVuKHx8IHRleHQudG9fc3RyaW5nKCkpCiAgICB9KQp9CgppbXBsIFJhdGVMaW1pdEVudHJ5IHsKICAgIC8vLyDouqvku73lv4XpobvmnaXoh6rkuovku7bmnKzouqvjgILml6forrDlvZXkuK3nmoQgYGNvbmZpcm1lZD10cnVlYCDkuZ/kuI3og73mm7/ku6MgVUlEIOWSjOeJiOacrOOAggogICAgZm4gbm9ybWFsaXplKCZtdXQgc2VsZikgLT4gYm9vbCB7CiAgICAgICAgbGV0IGJlZm9yZSA9IHNlbGYuY2xvbmUoKTsKICAgICAgICBzZWxmLm1vZGVsID0gc2VsZi5tb2RlbC50cmltKCkudG9fc3RyaW5nKCk7CiAgICAgICAgc2VsZi51aWQgPSBzZWxmCiAgICAgICAgICAgIC51aWQKICAgICAgICAgICAgLnRha2UoKQogICAgICAgICAgICAubWFwKHx2YWx1ZXwgdmFsdWUudHJpbSgpLnRvX3N0cmluZygpKQogICAgICAgICAgICAuZmlsdGVyKHx2YWx1ZXwgIXZhbHVlLmlzX2VtcHR5KCkpOwogICAgICAgIHNlbGYuZWRpdGlvbiA9IHNlbGYKICAgICAgICAgICAgLmVkaXRpb24KICAgICAgICAgICAgLnRha2UoKQogICAgICAgICAgICAubWFwKHx2YWx1ZXwgdmFsdWUudHJpbSgpLnRvX3N0cmluZygpKQogICAgICAgICAgICAuZmlsdGVyKHx2YWx1ZXwgbWF0Y2hlcyEodmFsdWUuYXNfc3RyKCksICJkb21lc3RpYyIgfCAiaW50ZXJuYXRpb25hbCIpKTsKICAgICAgICBzZWxmLmNvbmZpcm1lZCA9IHNlbGYudWlkLmlzX3NvbWUoKSAmJiBzZWxmLmVkaXRpb24uaXNfc29tZSgpOwogICAgICAgICpzZWxmICE9IGJlZm9yZQogICAgfQoKICAgIGZuIHNhbWVfc291cmNlKCZzZWxmLCBvdGhlcjogJlNlbGYpIC0+IGJvb2wgewogICAgICAgIHNlbGYubW9kZWwgPT0gb3RoZXIubW9kZWwKICAgICAgICAgICAgJiYgc2VsZi5jb25maXJtZWQgPT0gb3RoZXIuY29uZmlybWVkCiAgICAgICAgICAgICYmIHNlbGYudWlkID09IG90aGVyLnVpZAogICAgICAgICAgICAmJiBzZWxmLmVkaXRpb24gPT0gb3RoZXIuZWRpdGlvbgogICAgfQp9CgpmbiBwYXJzZV9saW5lKGxpbmU6ICZzdHIpIC0+IE9wdGlvbjxSYXRlTGltaXRFbnRyeT4gewogICAgbGV0IHZhbHVlOiBWYWx1ZSA9IHNlcmRlX2pzb246OmZyb21fc3RyKGxpbmUpLm9rKCk/OwogICAgbGV0IG1lc3NhZ2UgPSB2YWx1ZS5nZXQoImxhc3RfYXNzaXN0YW50X21lc3NhZ2UiKT8uYXNfc3RyKCk/OwogICAgaWYgIW1lc3NhZ2Uuc3RhcnRzX3dpdGgoIjQyOSAiKSB8fCAhbWVzc2FnZS5jb250YWlucygi6LaF5Ye66aKR546H6ZmQ5Yi2IikgewogICAgICAgIHJldHVybiBOb25lOwogICAgfQogICAgbGV0IHJlc3QgPSBtZXNzYWdlLnNwbGl0X29uY2UoIuWwhuWcqCIpPy4xOwogICAgbGV0IGNsb2NrID0gcmVzdC5zcGxpdF9vbmNlKCLph43nva4iKT8uMC50cmltKCk7CiAgICBsZXQgcmVzZXRfYXQgPSBwYXJzZV9yZXNldChjbG9jayk/OwogICAgbGV0IG1vZGVsID0gdmFsdWUuZ2V0KCJtb2RlbCIpPy5hc19zdHIoKT8udHJpbSgpOwogICAgaWYgbW9kZWwuaXNfZW1wdHkoKSB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CgogICAgLy8g5Y+q5o6l5Y+X5LqL5Lu26aG25bGC5piO56Gu5YaZ5Ye655qE6Lqr5Lu944CC5b2T5YmN6LSm5Y+344CB6LSm5Y+35YiX6KGo5ZKM5qih5Z6L5ZCN56ew6YO95LiN5L2c5Li65b2S5bGe5L6d5o2u44CCCiAgICBsZXQgdWlkID0gZXhwbGljaXRfc3RyaW5nKCZ2YWx1ZSwgJlsidWlkIiwgImFjY291bnRVaWQiLCAiYWNjb3VudF91aWQiXSk7CiAgICBsZXQgZWRpdGlvbiA9IGV4cGxpY2l0X3N0cmluZygmdmFsdWUsICZbImVkaXRpb24iLCAiY2xpZW50RWRpdGlvbiIsICJjbGllbnRfZWRpdGlvbiJdKTsKICAgIGxldCBtdXQgZW50cnkgPSBSYXRlTGltaXRFbnRyeSB7CiAgICAgICAgbW9kZWw6IG1vZGVsLnRvX3N0cmluZygpLAogICAgICAgIHJlc2V0X2F0LAogICAgICAgIHVpZCwKICAgICAgICBlZGl0aW9uLAogICAgICAgIGNvbmZpcm1lZDogZmFsc2UsCiAgICB9OwogICAgZW50cnkubm9ybWFsaXplKCk7CiAgICBTb21lKGVudHJ5KQp9CgpmbiBub3JtYWxpemVfc3RhdGUoc3RhdGU6ICZtdXQgU3RhdGUpIC0+IGJvb2wgewogICAgbGV0IG11dCBkaXJ0eSA9IGZhbHNlOwogICAgZm9yIGV2ZW50IGluICZtdXQgc3RhdGUuZXZlbnRzIHsKICAgICAgICBkaXJ0eSB8PSBldmVudC5ub3JtYWxpemUoKTsKICAgIH0KICAgIGRpcnR5Cn0KCmZuIHVwc2VydChldmVudHM6ICZtdXQgVmVjPFJhdGVMaW1pdEVudHJ5PiwgZW50cnk6IFJhdGVMaW1pdEVudHJ5KSB7CiAgICBldmVudHMucmV0YWluKHxleGlzdGluZ3wgIWV4aXN0aW5nLnNhbWVfc291cmNlKCZlbnRyeSkpOwogICAgZXZlbnRzLnB1c2goZW50cnkpOwp9CgpmbiBsb2FkX3N0YXRlKHBhdGg6ICZQYXRoKSAtPiAoU3RhdGUsIGJvb2wpIHsKICAgIGxldCBPayh0ZXh0KSA9IHN0ZDo6ZnM6OnJlYWRfdG9fc3RyaW5nKHBhdGgpIGVsc2UgewogICAgICAgIHJldHVybiAoU3RhdGU6OmRlZmF1bHQoKSwgZmFsc2UpOwogICAgfTsKICAgIG1hdGNoIHNlcmRlX2pzb246OmZyb21fc3RyOjo8U3RhdGU+KCZ0ZXh0KSB7CiAgICAgICAgT2sobXV0IHN0YXRlKSA9PiB7CiAgICAgICAgICAgIGxldCBkaXJ0eSA9IG5vcm1hbGl6ZV9zdGF0ZSgmbXV0IHN0YXRlKTsKICAgICAgICAgICAgKHN0YXRlLCBkaXJ0eSkKICAgICAgICB9CiAgICAgICAgRXJyKF8pID0+IChTdGF0ZTo6ZGVmYXVsdCgpLCB0cnVlKSwKICAgIH0KfQoKZm4gc2Nhbl9ldmVudHMocGF0aDogJlBhdGgsIHN0YXRlOiAmbXV0IFN0YXRlKSAtPiBib29sIHsKICAgIGxldCBPayhtZXRhKSA9IHN0ZDo6ZnM6Om1ldGFkYXRhKHBhdGgpIGVsc2UgewogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH07CiAgICBsZXQgbXV0IGRpcnR5ID0gZmFsc2U7CiAgICBpZiBtZXRhLmxlbigpIDwgc3RhdGUub2Zmc2V0IHsKICAgICAgICBzdGF0ZS5vZmZzZXQgPSAwOwogICAgICAgIHN0YXRlLmV2ZW50cy5jbGVhcigpOwogICAgICAgIGRpcnR5ID0gdHJ1ZTsKICAgIH0KICAgIGlmIG1ldGEubGVuKCkgPD0gc3RhdGUub2Zmc2V0IHsKICAgICAgICByZXR1cm4gZGlydHk7CiAgICB9CgogICAgbGV0IE9rKGZpbGUpID0gc3RkOjpmczo6RmlsZTo6b3BlbihwYXRoKSBlbHNlIHsKICAgICAgICByZXR1cm4gZGlydHk7CiAgICB9OwogICAgbGV0IG11dCByZWFkZXIgPSBzdGQ6OmlvOjpCdWZSZWFkZXI6Om5ldyhmaWxlKTsKICAgIGlmIHN0ZDo6aW86OlNlZWs6OnNlZWsoJm11dCByZWFkZXIsIHN0ZDo6aW86OlNlZWtGcm9tOjpTdGFydChzdGF0ZS5vZmZzZXQpKS5pc19lcnIoKSB7CiAgICAgICAgcmV0dXJuIGRpcnR5OwogICAgfQoKICAgIGxldCBtdXQgcG9zaXRpb24gPSBzdGF0ZS5vZmZzZXQ7CiAgICBsb29wIHsKICAgICAgICBsZXQgbXV0IGJ5dGVzID0gVmVjOjpuZXcoKTsKICAgICAgICBsZXQgT2socmVhZCkgPSBzdGQ6OmlvOjpCdWZSZWFkOjpyZWFkX3VudGlsKCZtdXQgcmVhZGVyLCBiJ1xuJywgJm11dCBieXRlcykgZWxzZSB7CiAgICAgICAgICAgIGJyZWFrOwogICAgICAgIH07CiAgICAgICAgaWYgcmVhZCA9PSAwIHsKICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgfQogICAgICAgIC8vIEpTT05MIOWGmeWFpeWPr+iDveWPquWujOaIkOS6huWNiuihjOOAguayoeacieaNouihjOaXtuS4jeaOqOi/myBvZmZzZXTvvIznrYnkuIvkuIDmrKHova7or6Lor7vliLDlrozmlbTooYzjgIIKICAgICAgICBpZiAhYnl0ZXMuZW5kc193aXRoKGIiXG4iKSB7CiAgICAgICAgICAgIGJyZWFrOwogICAgICAgIH0KICAgICAgICBsZXQgU29tZShuZXh0KSA9IHBvc2l0aW9uLmNoZWNrZWRfYWRkKHJlYWQgYXMgdTY0KSBlbHNlIHsKICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgfTsKICAgICAgICBwb3NpdGlvbiA9IG5leHQ7CiAgICAgICAgZGlydHkgPSB0cnVlOwogICAgICAgIGxldCBsaW5lID0gU3RyaW5nOjpmcm9tX3V0ZjhfbG9zc3koJmJ5dGVzKTsKICAgICAgICBpZiBsZXQgU29tZShlbnRyeSkgPSBwYXJzZV9saW5lKGxpbmUudHJpbV9lbmQoKSkgewogICAgICAgICAgICBzdGF0ZS5sYXN0X2V2ZW50X2F0ID0gZW50cnkucmVzZXRfYXQ7CiAgICAgICAgICAgIHVwc2VydCgmbXV0IHN0YXRlLmV2ZW50cywgZW50cnkpOwogICAgICAgIH0KICAgIH0KICAgIHN0YXRlLm9mZnNldCA9IHBvc2l0aW9uOwogICAgZGlydHkKfQoKZm4gYWN0aXZlX2xpbWl0c19hdChzdGF0ZV9maWxlOiAmUGF0aCwgZXZlbnRzX2ZpbGU6ICZQYXRoLCBub3c6IGk2NCkgLT4gVmVjPFJhdGVMaW1pdEVudHJ5PiB7CiAgICBsZXQgX2d1YXJkID0gc2Nhbl9sb2NrKCkKICAgICAgICAubG9jaygpCiAgICAgICAgLnVud3JhcF9vcl9lbHNlKHxlcnJvcnwgZXJyb3IuaW50b19pbm5lcigpKTsKICAgIGxldCBfZmlsZV9ndWFyZCA9IGFjcXVpcmVfc2Nhbl9maWxlX2xvY2soc3RhdGVfZmlsZSk7CiAgICBsZXQgKG11dCBzdGF0ZSwgbXV0IGRpcnR5KSA9IGxvYWRfc3RhdGUoc3RhdGVfZmlsZSk7CiAgICBkaXJ0eSB8PSBzY2FuX2V2ZW50cyhldmVudHNfZmlsZSwgJm11dCBzdGF0ZSk7CgogICAgbGV0IGJlZm9yZSA9IHN0YXRlLmV2ZW50cy5sZW4oKTsKICAgIHN0YXRlLmV2ZW50cy5yZXRhaW4ofGVudHJ5fCBlbnRyeS5yZXNldF9hdCA+IG5vdyk7CiAgICBkaXJ0eSB8PSBzdGF0ZS5ldmVudHMubGVuKCkgIT0gYmVmb3JlOwogICAgaWYgZGlydHkgewogICAgICAgIGlmIGxldCBPayh0ZXh0KSA9IHNlcmRlX2pzb246OnRvX3N0cmluZ19wcmV0dHkoJnN0YXRlKSB7CiAgICAgICAgICAgIGxldCBfID0gY29uZmlnOjphdG9taWNfd3JpdGUoc3RhdGVfZmlsZSwgJnRleHQpOwogICAgICAgIH0KICAgIH0KCiAgICBzdGF0ZS5ldmVudHMuc29ydF9ieSh8bGVmdCwgcmlnaHR8IHsKICAgICAgICBsZWZ0LnJlc2V0X2F0CiAgICAgICAgICAgIC5jbXAoJnJpZ2h0LnJlc2V0X2F0KQogICAgICAgICAgICAudGhlbl93aXRoKHx8IGxlZnQubW9kZWwuY21wKCZyaWdodC5tb2RlbCkpCiAgICAgICAgICAgIC50aGVuX3dpdGgofHwgbGVmdC5lZGl0aW9uLmNtcCgmcmlnaHQuZWRpdGlvbikpCiAgICAgICAgICAgIC50aGVuX3dpdGgofHwgbGVmdC51aWQuY21wKCZyaWdodC51aWQpKQogICAgfSk7CiAgICBzdGF0ZS5ldmVudHMKfQoKLy8vIOWinumHj+aJq+aPjyBob29rLWV2ZW50cy5qc29ubO+8jOi/lOWbnuaBouWkjeeql+WPo+WGheeahOaPkOekuuOAggovLy8KLy8vIOehruiupOW9kuWxnueahOadoeebruaMiSBgdWlkICsgZWRpdGlvbiArIG1vZGVsYCDni6znq4vkv53nlZnvvIzkuI3kvJrlm6DliIfmjaLotKblj7fogIzkuKLlpLHmiJbkuLLlj7fjgIIKLy8vIOe8uuWwkeaYjuehrui6q+S7veeahOaXp+S6i+S7tuS/neeVmeS4uuacquehruiupOadoeebru+8jOeVjOmdouS4jeW+l+aKiuWug+aYvuekuuWcqOafkOS4gOS4qui0puWPt+S4iuOAggpwdWIgZm4gYWN0aXZlX2xpbWl0cygpIC0+IFZlYzxSYXRlTGltaXRFbnRyeT4gewogICAgYWN0aXZlX2xpbWl0c19hdCgKICAgICAgICAmc3RhdGVfcGF0aCgpLAogICAgICAgICZldmVudHNfcGF0aCgpLAogICAgICAgIGNocm9ubzo6VXRjOjpub3coKS50aW1lc3RhbXBfbWlsbGlzKCksCiAgICApCn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwogICAgdXNlIHN0ZDo6ewogICAgICAgIGZzLAogICAgICAgIHBhdGg6OlBhdGhCdWYsCiAgICAgICAgc3luYzo6ewogICAgICAgICAgICBhdG9taWM6OntBdG9taWNVNjQsIE9yZGVyaW5nfSwKICAgICAgICAgICAgQXJjLCBCYXJyaWVyLAogICAgICAgIH0sCiAgICAgICAgdGhyZWFkLAogICAgfTsKCiAgICBjb25zdCBSRVNFVF9BVF9NUzogaTY0ID0gMV83OThfMjUyXzIwMF8wMDA7CiAgICBjb25zdCBCRUZPUkVfUkVTRVQ6IGk2NCA9IDFfNzk4XzAwMF8wMDBfMDAwOwogICAgc3RhdGljIFRFTVBfU0VRVUVOQ0U6IEF0b21pY1U2NCA9IEF0b21pY1U2NDo6bmV3KDApOwoKICAgIHN0cnVjdCBUZW1wRGlyKFBhdGhCdWYpOwoKICAgIGltcGwgVGVtcERpciB7CiAgICAgICAgZm4gbmV3KG5hbWU6ICZzdHIpIC0+IFNlbGYgewogICAgICAgICAgICBsZXQgc2VxdWVuY2UgPSBURU1QX1NFUVVFTkNFLmZldGNoX2FkZCgxLCBPcmRlcmluZzo6UmVsYXhlZCk7CiAgICAgICAgICAgIGxldCBwYXRoID0gc3RkOjplbnY6OnRlbXBfZGlyKCkuam9pbihmb3JtYXQhKAogICAgICAgICAgICAgICAgIndiLXN3aXRjaC1yYXRlLWxpbWl0LXtuYW1lfS17fS17c2VxdWVuY2V9IiwKICAgICAgICAgICAgICAgIHN0ZDo6cHJvY2Vzczo6aWQoKQogICAgICAgICAgICApKTsKICAgICAgICAgICAgZnM6OmNyZWF0ZV9kaXJfYWxsKCZwYXRoKS5leHBlY3QoImNyZWF0ZSBpc29sYXRlZCB0ZW1wIGRpcmVjdG9yeSIpOwogICAgICAgICAgICBTZWxmKHBhdGgpCiAgICAgICAgfQoKICAgICAgICBmbiBzdGF0ZSgmc2VsZikgLT4gUGF0aEJ1ZiB7CiAgICAgICAgICAgIHNlbGYuMC5qb2luKCJyYXRlX2xpbWl0X3N0YXRlLmpzb24iKQogICAgICAgIH0KCiAgICAgICAgZm4gZXZlbnRzKCZzZWxmKSAtPiBQYXRoQnVmIHsKICAgICAgICAgICAgc2VsZi4wLmpvaW4oImhvb2stZXZlbnRzLmpzb25sIikKICAgICAgICB9CiAgICB9CgogICAgaW1wbCBEcm9wIGZvciBUZW1wRGlyIHsKICAgICAgICBmbiBkcm9wKCZtdXQgc2VsZikgewogICAgICAgICAgICBsZXQgXyA9IGZzOjpyZW1vdmVfZGlyX2FsbCgmc2VsZi4wKTsKICAgICAgICB9CiAgICB9CgogICAgZm4gZXZlbnQobW9kZWw6ICZzdHIsIGlkZW50aXR5OiAmc3RyKSAtPiBTdHJpbmcgewogICAgICAgIGZvcm1hdCEoCiAgICAgICAgICAgIHIjInt7e30ibW9kZWwiOiJ7bW9kZWx9IiwibGFzdF9hc3Npc3RhbnRfbWVzc2FnZSI6IjQyOSDmqKHlnosge21vZGVsfSDotoXlh7rpopHnjofpmZDliLbvvIzlsIblnKggMjAyNi0xMi0yNiAxMDozMDowMCDph43nva7vvIzor7fnqI3lkI7ph43or5UifX0iIywKICAgICAgICAgICAgaWRlbnRpdHkKICAgICAgICApCiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcGFyc2VzXzQyOV9ldmVudF93aXRoX2NoaW5hX3Jlc2V0X3RpbWUoKSB7CiAgICAgICAgbGV0IGxpbmUgPSBldmVudCgiaHk0LXBybyIsICIiKTsKICAgICAgICBsZXQgZW50cnkgPSBwYXJzZV9saW5lKCZsaW5lKS5leHBlY3QoInNob3VsZCBwYXJzZSB0aGUgcmVzZXQgdGltZSIpOwogICAgICAgIGFzc2VydF9lcSEoZW50cnkubW9kZWwsICJoeTQtcHJvIik7CiAgICAgICAgYXNzZXJ0X2VxIShlbnRyeS5yZXNldF9hdCwgUkVTRVRfQVRfTVMpOwogICAgICAgIGFzc2VydCEoIWVudHJ5LmNvbmZpcm1lZCk7CiAgICAgICAgYXNzZXJ0X2VxIShlbnRyeS51aWQsIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEoZW50cnkuZWRpdGlvbiwgTm9uZSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gaWdub3Jlc191bnJlbGF0ZWRfb3JfbWFsZm9ybWVkX2V2ZW50c193aXRob3V0X3Bhbmlja2luZygpIHsKICAgICAgICBmb3IgbGluZSBpbiBbCiAgICAgICAgICAgIHIjInsibW9kZWwiOiJoeTQtcHJvIiwibGFzdF9hc3Npc3RhbnRfbWVzc2FnZSI6IjQwMSDnmbvlvZXlt7LlpLHmlYgifSIjLAogICAgICAgICAgICByIyJ7Im1vZGVsIjoiaHk0LXBybyIsImxhc3RfYXNzaXN0YW50X21lc3NhZ2UiOiI0Mjkg5qih5Z6LIGh5NC1wcm8g6LaF5Ye66aKR546H6ZmQ5Yi277yM5bCG5ZyoIOacquefpeaXtuWIuyDph43nva4ifSIjLAogICAgICAgICAgICByIyJ7Im1vZGVsIjoiaHk0LXBybyIsImxhc3RfYXNzaXN0YW50X21lc3NhZ2UiOiI0Mjkg5qih5Z6LIGh5NC1wcm8g6LaF5Ye66aKR546H6ZmQ5Yi277yM5bCG5ZyoIOS6jOOAh+S6jOWFreW5tOWNgeS6jOaciOS6jOWNgeWFreaXpSDph43nva4ifSIjLAogICAgICAgICAgICByIyJ7Imxhc3RfYXNzaXN0YW50X21lc3NhZ2UiOiI0Mjkg5qih5Z6LIGh5NC1wcm8g6LaF5Ye66aKR546H6ZmQ5Yi277yM5bCG5ZyoIDIwMjYtMTItMjYgMTA6MzA6MDAg6YeN572uIn0iIywKICAgICAgICAgICAgIm5vdCBqc29uIiwKICAgICAgICBdIHsKICAgICAgICAgICAgYXNzZXJ0IShwYXJzZV9saW5lKGxpbmUpLmlzX25vbmUoKSwgImxpbmU6IHtsaW5lfSIpOwogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByZXF1aXJlc19leHBsaWNpdF9pZGVudGl0eV9hbmRfa2VlcHNfZG9tZXN0aWNfYW5kX2ludGVybmF0aW9uYWxfc2VwYXJhdGUoKSB7CiAgICAgICAgbGV0IGF0dHJpYnV0ZWQgPSBldmVudCgKICAgICAgICAgICAgImh5NC1wcm8iLAogICAgICAgICAgICByIyIidWlkIjoic2FtZS11aWQiLCJhY2NvdW50X3VpZCI6Imlnbm9yZWQiLCJlZGl0aW9uIjoiZG9tZXN0aWMiLCJjbGllbnRFZGl0aW9uIjoiaW50ZXJuYXRpb25hbCIsIiMsCiAgICAgICAgKTsKICAgICAgICBsZXQgZW50cnkgPSBwYXJzZV9saW5lKCZhdHRyaWJ1dGVkKS5leHBlY3QoImF0dHJpYnV0ZWQgZXZlbnQiKTsKICAgICAgICBhc3NlcnQhKGVudHJ5LmNvbmZpcm1lZCk7CiAgICAgICAgYXNzZXJ0X2VxIShlbnRyeS51aWQuYXNfZGVyZWYoKSwgU29tZSgic2FtZS11aWQiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShlbnRyeS5lZGl0aW9uLmFzX2RlcmVmKCksIFNvbWUoImRvbWVzdGljIikpOwoKICAgICAgICBsZXQgdGVtcCA9IFRlbXBEaXI6Om5ldygiZWRpdGlvbnMiKTsKICAgICAgICBsZXQgbGluZXMgPSBbCiAgICAgICAgICAgIGV2ZW50KCJoeTQtcHJvIiwgciMiInVpZCI6InNhbWUtdWlkIiwiZWRpdGlvbiI6ImRvbWVzdGljIiwiIyksCiAgICAgICAgICAgIGV2ZW50KCJoeTQtcHJvIiwgciMiInVpZCI6InNhbWUtdWlkIiwiZWRpdGlvbiI6ImludGVybmF0aW9uYWwiLCIjKSwKICAgICAgICAgICAgZXZlbnQoImh5NC1wcm8iLCByIyIidWlkIjoib3RoZXItdWlkIiwiZWRpdGlvbiI6ImRvbWVzdGljIiwiIyksCiAgICAgICAgICAgIGV2ZW50KCJoeTQtcHJvIiwgIiIpLAogICAgICAgIF07CiAgICAgICAgZnM6OndyaXRlKHRlbXAuZXZlbnRzKCksIGxpbmVzLmpvaW4oIlxuIikgKyAiXG4iKS51bndyYXAoKTsKICAgICAgICBsZXQgYWN0aXZlID0gYWN0aXZlX2xpbWl0c19hdCgmdGVtcC5zdGF0ZSgpLCAmdGVtcC5ldmVudHMoKSwgQkVGT1JFX1JFU0VUKTsKICAgICAgICBhc3NlcnRfZXEhKGFjdGl2ZS5sZW4oKSwgNCk7CiAgICAgICAgYXNzZXJ0X2VxIShhY3RpdmUuaXRlcigpLmZpbHRlcih8ZW50cnl8IGVudHJ5LmNvbmZpcm1lZCkuY291bnQoKSwgMyk7CiAgICAgICAgYXNzZXJ0IShhY3RpdmUuaXRlcigpLmFueSh8ZW50cnl8IHsKICAgICAgICAgICAgZW50cnkudWlkLmFzX2RlcmVmKCkgPT0gU29tZSgic2FtZS11aWQiKQogICAgICAgICAgICAgICAgJiYgZW50cnkuZWRpdGlvbi5hc19kZXJlZigpID09IFNvbWUoImludGVybmF0aW9uYWwiKQogICAgICAgIH0pKTsKICAgICAgICBhc3NlcnQhKGFjdGl2ZS5pdGVyKCkuYW55KHxlbnRyeXwgIWVudHJ5LmNvbmZpcm1lZCkpOwoKICAgICAgICAvLyDnrKzkuozmrKHova7or6LkuI3kvJrlm6Dlt7Lor7sgb2Zmc2V0IOS4ouaOieS7u+S9leW9kuWxnuadoeebruOAggogICAgICAgIGxldCBhZ2FpbiA9IGFjdGl2ZV9saW1pdHNfYXQoJnRlbXAuc3RhdGUoKSwgJnRlbXAuZXZlbnRzKCksIEJFRk9SRV9SRVNFVCk7CiAgICAgICAgYXNzZXJ0X2VxIShhZ2FpbiwgYWN0aXZlKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBsZWdhY3lfY2FjaGVkX3JlY29yZF9zdGF5c191bmNvbmZpcm1lZF9hbmRfY2Fubm90X2NsYWltX2FuX2FjY291bnQoKSB7CiAgICAgICAgbGV0IHRlbXAgPSBUZW1wRGlyOjpuZXcoImxlZ2FjeS1jYWNoZSIpOwogICAgICAgIGxldCBsZWdhY3kgPSBzZXJkZV9qc29uOjpqc29uISh7CiAgICAgICAgICAgICJvZmZzZXQiOiAwLAogICAgICAgICAgICAiZXZlbnRzIjogW3sKICAgICAgICAgICAgICAgICJtb2RlbCI6ICJsZWdhY3ktbW9kZWwiLAogICAgICAgICAgICAgICAgInJlc2V0X2F0IjogUkVTRVRfQVRfTVMsCiAgICAgICAgICAgICAgICAiY29uZmlybWVkIjogdHJ1ZQogICAgICAgICAgICB9XQogICAgICAgIH0pOwogICAgICAgIGZzOjp3cml0ZSh0ZW1wLnN0YXRlKCksIHNlcmRlX2pzb246OnRvX3N0cmluZygmbGVnYWN5KS51bndyYXAoKSkudW53cmFwKCk7CgogICAgICAgIGxldCBhY3RpdmUgPSBhY3RpdmVfbGltaXRzX2F0KCZ0ZW1wLnN0YXRlKCksICZ0ZW1wLmV2ZW50cygpLCBCRUZPUkVfUkVTRVQpOwogICAgICAgIGFzc2VydF9lcSEoYWN0aXZlLmxlbigpLCAxKTsKICAgICAgICBhc3NlcnQhKCFhY3RpdmVbMF0uY29uZmlybWVkKTsKICAgICAgICBhc3NlcnRfZXEhKGFjdGl2ZVswXS51aWQsIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEoYWN0aXZlWzBdLmVkaXRpb24sIE5vbmUpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHNlcmlhbGl6ZWRfZW50cmllc191c2VfdGhlX2Zyb250ZW5kX2NvbnRyYWN0KCkgewogICAgICAgIGxldCBlbnRyeSA9IFJhdGVMaW1pdEVudHJ5IHsKICAgICAgICAgICAgbW9kZWw6ICJtb2RlbCIudG9fc3RyaW5nKCksCiAgICAgICAgICAgIHJlc2V0X2F0OiBSRVNFVF9BVF9NUywKICAgICAgICAgICAgdWlkOiBTb21lKCJ1aWQiLnRvX3N0cmluZygpKSwKICAgICAgICAgICAgZWRpdGlvbjogU29tZSgiaW50ZXJuYXRpb25hbCIudG9fc3RyaW5nKCkpLAogICAgICAgICAgICBjb25maXJtZWQ6IHRydWUsCiAgICAgICAgfTsKICAgICAgICBsZXQganNvbiA9IHNlcmRlX2pzb246OnRvX3ZhbHVlKGVudHJ5KS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKGpzb25bInJlc2V0QXQiXSwgUkVTRVRfQVRfTVMpOwogICAgICAgIGFzc2VydF9lcSEoanNvblsidWlkIl0sICJ1aWQiKTsKICAgICAgICBhc3NlcnRfZXEhKGpzb25bImVkaXRpb24iXSwgImludGVybmF0aW9uYWwiKTsKICAgICAgICBhc3NlcnRfZXEhKGpzb25bImNvbmZpcm1lZCJdLCB0cnVlKTsKICAgICAgICBhc3NlcnQhKGpzb24uZ2V0KCJyZXNldF9hdCIpLmlzX25vbmUoKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcGFydGlhbF9qc29ubF9saW5lX2RvZXNfbm90X2FkdmFuY2Vfb2Zmc2V0X3VudGlsX2NvbXBsZXRlKCkgewogICAgICAgIGxldCB0ZW1wID0gVGVtcERpcjo6bmV3KCJwYXJ0aWFsIik7CiAgICAgICAgbGV0IGZpcnN0ID0gZXZlbnQoImZpcnN0LW1vZGVsIiwgciMiInVpZCI6InUxIiwiZWRpdGlvbiI6ImRvbWVzdGljIiwiIykgKyAiXG4iOwogICAgICAgIGxldCBzZWNvbmQgPSBldmVudCgic2Vjb25kLW1vZGVsIiwgciMiInVpZCI6InUyIiwiZWRpdGlvbiI6ImRvbWVzdGljIiwiIyk7CiAgICAgICAgbGV0IHNwbGl0ID0gc2Vjb25kCiAgICAgICAgICAgIC5jaGFyX2luZGljZXMoKQogICAgICAgICAgICAubWFwKHwoaW5kZXgsIF8pfCBpbmRleCkKICAgICAgICAgICAgLm1pbl9ieV9rZXkofGluZGV4fCBpbmRleC5hYnNfZGlmZihzZWNvbmQubGVuKCkgLyAyKSkKICAgICAgICAgICAgLnVud3JhcCgpOwogICAgICAgIGZzOjp3cml0ZSh0ZW1wLmV2ZW50cygpLCBmb3JtYXQhKCJ7Zmlyc3R9e30iLCAmc2Vjb25kWy4uc3BsaXRdKSkudW53cmFwKCk7CgogICAgICAgIGxldCBhY3RpdmUgPSBhY3RpdmVfbGltaXRzX2F0KCZ0ZW1wLnN0YXRlKCksICZ0ZW1wLmV2ZW50cygpLCBCRUZPUkVfUkVTRVQpOwogICAgICAgIGFzc2VydF9lcSEoYWN0aXZlLmxlbigpLCAxKTsKICAgICAgICBsZXQgY2FjaGVkOiBTdGF0ZSA9CiAgICAgICAgICAgIHNlcmRlX2pzb246OmZyb21fc3RyKCZmczo6cmVhZF90b19zdHJpbmcodGVtcC5zdGF0ZSgpKS51bndyYXAoKSkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShjYWNoZWQub2Zmc2V0LCBmaXJzdC5sZW4oKSBhcyB1NjQpOwoKICAgICAgICB1c2Ugc3RkOjppbzo6V3JpdGU7CiAgICAgICAgZnM6Ok9wZW5PcHRpb25zOjpuZXcoKQogICAgICAgICAgICAuYXBwZW5kKHRydWUpCiAgICAgICAgICAgIC5vcGVuKHRlbXAuZXZlbnRzKCkpCiAgICAgICAgICAgIC51bndyYXAoKQogICAgICAgICAgICAud3JpdGVfYWxsKGZvcm1hdCEoInt9XG4iLCAmc2Vjb25kW3NwbGl0Li5dKS5hc19ieXRlcygpKQogICAgICAgICAgICAudW53cmFwKCk7CiAgICAgICAgbGV0IGNvbXBsZXRlZCA9IGFjdGl2ZV9saW1pdHNfYXQoJnRlbXAuc3RhdGUoKSwgJnRlbXAuZXZlbnRzKCksIEJFRk9SRV9SRVNFVCk7CiAgICAgICAgYXNzZXJ0X2VxIShjb21wbGV0ZWQubGVuKCksIDIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGV4cGlyZWRfZW50cmllc19hcmVfcmVtb3ZlZF9idXRfbGl2ZV9lbnRyaWVzX3N1cnZpdmVfc3dpdGNoZXMoKSB7CiAgICAgICAgbGV0IHRlbXAgPSBUZW1wRGlyOjpuZXcoImV4cGlyeSIpOwogICAgICAgIGxldCBsaW5lcyA9IFsKICAgICAgICAgICAgZXZlbnQoImtlcHQiLCByIyIidWlkIjoiZmlyc3QiLCJlZGl0aW9uIjoiZG9tZXN0aWMiLCIjKSwKICAgICAgICAgICAgZXZlbnQoImFsc28ta2VwdCIsIHIjIiJ1aWQiOiJzZWNvbmQiLCJlZGl0aW9uIjoiZG9tZXN0aWMiLCIjKSwKICAgICAgICBdOwogICAgICAgIGZzOjp3cml0ZSh0ZW1wLmV2ZW50cygpLCBsaW5lcy5qb2luKCJcbiIpICsgIlxuIikudW53cmFwKCk7CiAgICAgICAgbGV0IGxpdmUgPSBhY3RpdmVfbGltaXRzX2F0KCZ0ZW1wLnN0YXRlKCksICZ0ZW1wLmV2ZW50cygpLCBCRUZPUkVfUkVTRVQpOwogICAgICAgIGFzc2VydF9lcSEobGl2ZS5sZW4oKSwgMik7CiAgICAgICAgbGV0IGV4cGlyZWQgPSBhY3RpdmVfbGltaXRzX2F0KCZ0ZW1wLnN0YXRlKCksICZ0ZW1wLmV2ZW50cygpLCBSRVNFVF9BVF9NUyArIDEpOwogICAgICAgIGFzc2VydCEoZXhwaXJlZC5pc19lbXB0eSgpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBjb25jdXJyZW50X3BvbGxzX3NoYXJlX29uZV9jb25zaXN0ZW50X3N0YXRlKCkgewogICAgICAgIGxldCB0ZW1wID0gVGVtcERpcjo6bmV3KCJjb25jdXJyZW50Iik7CiAgICAgICAgbGV0IGxpbmVzOiBWZWM8U3RyaW5nPiA9ICgwLi4xMikKICAgICAgICAgICAgLm1hcCh8aW5kZXh8IHsKICAgICAgICAgICAgICAgIGV2ZW50KAogICAgICAgICAgICAgICAgICAgICZmb3JtYXQhKCJtb2RlbC17aW5kZXh9IiksCiAgICAgICAgICAgICAgICAgICAgJmZvcm1hdCEociMiInVpZCI6InVzZXIte2luZGV4fSIsImVkaXRpb24iOiJkb21lc3RpYyIsIiMpLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9KQogICAgICAgICAgICAuY29sbGVjdCgpOwogICAgICAgIGZzOjp3cml0ZSh0ZW1wLmV2ZW50cygpLCBsaW5lcy5qb2luKCJcbiIpICsgIlxuIikudW53cmFwKCk7CiAgICAgICAgbGV0IGJhcnJpZXIgPSBBcmM6Om5ldyhCYXJyaWVyOjpuZXcoOCkpOwogICAgICAgIGxldCBoYW5kbGVzOiBWZWM8Xz4gPSAoMC4uOCkKICAgICAgICAgICAgLm1hcCh8X3wgewogICAgICAgICAgICAgICAgbGV0IGJhcnJpZXIgPSBBcmM6OmNsb25lKCZiYXJyaWVyKTsKICAgICAgICAgICAgICAgIGxldCBzdGF0ZSA9IHRlbXAuc3RhdGUoKTsKICAgICAgICAgICAgICAgIGxldCBldmVudHMgPSB0ZW1wLmV2ZW50cygpOwogICAgICAgICAgICAgICAgdGhyZWFkOjpzcGF3bihtb3ZlIHx8IHsKICAgICAgICAgICAgICAgICAgICBiYXJyaWVyLndhaXQoKTsKICAgICAgICAgICAgICAgICAgICBhY3RpdmVfbGltaXRzX2F0KCZzdGF0ZSwgJmV2ZW50cywgQkVGT1JFX1JFU0VUKQogICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgfSkKICAgICAgICAgICAgLmNvbGxlY3QoKTsKICAgICAgICBmb3IgaGFuZGxlIGluIGhhbmRsZXMgewogICAgICAgICAgICBsZXQgcmVzdWx0ID0gaGFuZGxlLmpvaW4oKS5leHBlY3QoInBvbGwgdGhyZWFkIik7CiAgICAgICAgICAgIGFzc2VydF9lcSEocmVzdWx0LmxlbigpLCAxMik7CiAgICAgICAgfQogICAgICAgIGxldCBjYWNoZWQ6IFN0YXRlID0KICAgICAgICAgICAgc2VyZGVfanNvbjo6ZnJvbV9zdHIoJmZzOjpyZWFkX3RvX3N0cmluZyh0ZW1wLnN0YXRlKCkpLnVud3JhcCgpKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKGNhY2hlZC5ldmVudHMubGVuKCksIDEyKTsKICAgIH0KfQo=
+//! 模型限额提示解析。
+//!
+//! 从 FinalStop hook 捕获的客户端 429 事件中解析“模型 + 恢复时间”，供账号卡片展示。
+//! 只有事件明确携带账号 UID 和版本时才能归属到账号；旧日志和旧缓存缺少身份字段时
+//! 保留为“未确认”，绝不会按当前登录账号猜测。
+
+use std::{
+    path::{Path, PathBuf},
+    sync::{Mutex, OnceLock},
+    time::{Duration, Instant},
+};
+
+use chrono::{FixedOffset, NaiveDateTime, TimeZone};
+use serde::{Deserialize, Serialize};
+use serde_json::Value;
+
+use super::config;
+
+#[derive(Debug, Clone, Serialize, Deserialize, PartialEq, Eq)]
+#[serde(rename_all = "camelCase")]
+pub struct RateLimitEntry {
+    pub model: String,
+    /// 兼容旧缓存中的 `reset_at`，新缓存使用 `resetAt`。
+    #[serde(alias = "reset_at")]
+    pub reset_at: i64,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub uid: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub edition: Option<String>,
+    /// 由同时存在的 UID 与合法版本推导，不从缓存里的布尔值单独信任。
+    #[serde(default)]
+    pub confirmed: bool,
+}
+
+#[derive(Debug, Default, Serialize, Deserialize)]
+struct State {
+    #[serde(default)]
+    offset: u64,
+    #[serde(default)]
+    last_event_at: i64,
+    #[serde(default)]
+    events: Vec<RateLimitEntry>,
+}
+
+fn state_path() -> PathBuf {
+    config::home_dir()
+        .join(".wb-switch")
+        .join("rate_limit_state.json")
+}
+
+fn events_path() -> PathBuf {
+    config::home_dir()
+        .join(".wb-switch")
+        .join("hook-events.jsonl")
+}
+
+fn scan_lock() -> &'static Mutex<()> {
+    static LOCK: OnceLock<Mutex<()>> = OnceLock::new();
+    LOCK.get_or_init(|| Mutex::new(()))
+}
+
+/// Serialize the read/scan/write cycle across processes as well as in-process threads.
+/// If a platform does not support advisory file locks, the process mutex still protects
+/// concurrent callers and the scan continues without discarding any records.
+fn acquire_scan_file_lock(state_file: &Path) -> Option<std::fs::File> {
+    let lock_file = state_file.with_extension("lock");
+    let file = std::fs::OpenOptions::new()
+        .create(true)
+        .read(true)
+        .write(true)
+        .open(lock_file)
+        .ok()?;
+    let deadline = Instant::now() + Duration::from_secs(2);
+    loop {
+        match file.try_lock() {
+            Ok(()) => return Some(file),
+            Err(std::fs::TryLockError::WouldBlock) if Instant::now() < deadline => {
+                std::thread::sleep(Duration::from_millis(5));
+            }
+            Err(_) => return None,
+        }
+    }
+}
+
+fn parse_reset(text: &str) -> Option<i64> {
+    let seg = text.trim_start();
+    // 先按字节检查 19 个 ASCII 位置再切片，避免非 ASCII 恢复时间落在多字节字符中间导致 panic。
+    let head = seg.as_bytes().get(..19)?;
+    if head[4] != b'-'
+        || head[7] != b'-'
+        || head[10] != b' '
+        || head[13] != b':'
+        || head[16] != b':'
+    {
+        return None;
+    }
+    if !head
+        .iter()
+        .all(|c| c.is_ascii_digit() || *c == b'-' || *c == b' ' || *c == b':')
+    {
+        return None;
+    }
+    let seg = std::str::from_utf8(head).ok()?;
+    let naive = NaiveDateTime::parse_from_str(seg, "%Y-%m-%d %H:%M:%S").ok()?;
+    let tz = FixedOffset::east_opt(8 * 3600)?;
+    tz.from_local_datetime(&naive)
+        .single()
+        .map(|dt| dt.timestamp_millis())
+}
+
+fn explicit_string(value: &Value, names: &[&str]) -> Option<String> {
+    names.iter().find_map(|name| {
+        let text = value.get(*name)?.as_str()?.trim();
+        (!text.is_empty()).then(|| text.to_string())
+    })
+}
+
+impl RateLimitEntry {
+    /// 身份必须来自事件本身。旧记录中的 `confirmed=true` 也不能替代 UID 和版本。
+    fn normalize(&mut self) -> bool {
+        let before = self.clone();
+        self.model = self.model.trim().to_string();
+        self.uid = self
+            .uid
+            .take()
+            .map(|value| value.trim().to_string())
+            .filter(|value| !value.is_empty());
+        self.edition = self
+            .edition
+            .take()
+            .map(|value| value.trim().to_string())
+            .filter(|value| matches!(value.as_str(), "domestic" | "international"));
+        self.confirmed = self.uid.is_some() && self.edition.is_some();
+        *self != before
+    }
+
+    fn same_source(&self, other: &Self) -> bool {
+        self.model == other.model
+            && self.confirmed == other.confirmed
+            && self.uid == other.uid
+            && self.edition == other.edition
+    }
+}
+
+fn parse_line(line: &str) -> Option<RateLimitEntry> {
+    let value: Value = serde_json::from_str(line).ok()?;
+    let message = value.get("last_assistant_message")?.as_str()?;
+    if !message.starts_with("429 ") || !message.contains("超出频率限制") {
+        return None;
+    }
+    let rest = message.split_once("将在")?.1;
+    let clock = rest.split_once("重置")?.0.trim();
+    let reset_at = parse_reset(clock)?;
+    let model = value.get("model")?.as_str()?.trim();
+    if model.is_empty() {
+        return None;
+    }
+
+    // 只接受事件顶层明确写出的身份。当前账号、账号列表和模型名称都不作为归属依据。
+    let uid = explicit_string(&value, &["uid", "accountUid", "account_uid"]);
+    let edition = explicit_string(&value, &["edition", "clientEdition", "client_edition"]);
+    let mut entry = RateLimitEntry {
+        model: model.to_string(),
+        reset_at,
+        uid,
+        edition,
+        confirmed: false,
+    };
+    entry.normalize();
+    Some(entry)
+}
+
+fn normalize_state(state: &mut State) -> bool {
+    let mut dirty = false;
+    for event in &mut state.events {
+        dirty |= event.normalize();
+    }
+    dirty
+}
+
+fn upsert(events: &mut Vec<RateLimitEntry>, entry: RateLimitEntry) {
+    events.retain(|existing| !existing.same_source(&entry));
+    events.push(entry);
+}
+
+fn load_state(path: &Path) -> (State, bool) {
+    let Ok(text) = std::fs::read_to_string(path) else {
+        return (State::default(), false);
+    };
+    match serde_json::from_str::<State>(&text) {
+        Ok(mut state) => {
+            let dirty = normalize_state(&mut state);
+            (state, dirty)
+        }
+        Err(_) => (State::default(), true),
+    }
+}
+
+fn scan_events(path: &Path, state: &mut State) -> bool {
+    let Ok(meta) = std::fs::metadata(path) else {
+        return false;
+    };
+    let mut dirty = false;
+    if meta.len() < state.offset {
+        state.offset = 0;
+        state.events.clear();
+        dirty = true;
+    }
+    if meta.len() <= state.offset {
+        return dirty;
+    }
+
+    let Ok(file) = std::fs::File::open(path) else {
+        return dirty;
+    };
+    let mut reader = std::io::BufReader::new(file);
+    if std::io::Seek::seek(&mut reader, std::io::SeekFrom::Start(state.offset)).is_err() {
+        return dirty;
+    }
+
+    let mut position = state.offset;
+    loop {
+        let mut bytes = Vec::new();
+        let Ok(read) = std::io::BufRead::read_until(&mut reader, b'\n', &mut bytes) else {
+            break;
+        };
+        if read == 0 {
+            break;
+        }
+        // JSONL 写入可能只完成了半行。没有换行时不推进 offset，等下一次轮询读到完整行。
+        if !bytes.ends_with(b"\n") {
+            break;
+        }
+        let Some(next) = position.checked_add(read as u64) else {
+            break;
+        };
+        position = next;
+        dirty = true;
+        let line = String::from_utf8_lossy(&bytes);
+        if let Some(entry) = parse_line(line.trim_end()) {
+            state.last_event_at = entry.reset_at;
+            upsert(&mut state.events, entry);
+        }
+    }
+    state.offset = position;
+    dirty
+}
+
+fn active_limits_at(state_file: &Path, events_file: &Path, now: i64) -> Vec<RateLimitEntry> {
+    let _guard = scan_lock()
+        .lock()
+        .unwrap_or_else(|error| error.into_inner());
+    let _file_guard = acquire_scan_file_lock(state_file);
+    let (mut state, mut dirty) = load_state(state_file);
+    dirty |= scan_events(events_file, &mut state);
+
+    let before = state.events.len();
+    state.events.retain(|entry| entry.reset_at > now);
+    dirty |= state.events.len() != before;
+    if dirty {
+        if let Ok(text) = serde_json::to_string_pretty(&state) {
+            let _ = config::atomic_write(state_file, &text);
+        }
+    }
+
+    state.events.sort_by(|left, right| {
+        left.reset_at
+            .cmp(&right.reset_at)
+            .then_with(|| left.model.cmp(&right.model))
+            .then_with(|| left.edition.cmp(&right.edition))
+            .then_with(|| left.uid.cmp(&right.uid))
+    });
+    state.events
+}
+
+/// 增量扫描 hook-events.jsonl，返回恢复窗口内的提示。
+///
+/// 确认归属的条目按 `uid + edition + model` 独立保留，不会因切换账号而丢失或串号。
+/// 缺少明确身份的旧事件保留为未确认条目，界面不得把它显示在某一个账号上。
+pub fn active_limits() -> Vec<RateLimitEntry> {
+    active_limits_at(
+        &state_path(),
+        &events_path(),
+        chrono::Utc::now().timestamp_millis(),
+    )
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::{
+        fs,
+        path::PathBuf,
+        sync::{
+            atomic::{AtomicU64, Ordering},
+            Arc, Barrier,
+        },
+        thread,
+    };
+
+    const RESET_AT_MS: i64 = 1_798_252_200_000;
+    const BEFORE_RESET: i64 = 1_798_000_000_000;
+    static TEMP_SEQUENCE: AtomicU64 = AtomicU64::new(0);
+
+    struct TempDir(PathBuf);
+
+    impl TempDir {
+        fn new(name: &str) -> Self {
+            let sequence = TEMP_SEQUENCE.fetch_add(1, Ordering::Relaxed);
+            let path = std::env::temp_dir().join(format!(
+                "wb-switch-rate-limit-{name}-{}-{sequence}",
+                std::process::id()
+            ));
+            fs::create_dir_all(&path).expect("create isolated temp directory");
+            Self(path)
+        }
+
+        fn state(&self) -> PathBuf {
+            self.0.join("rate_limit_state.json")
+        }
+
+        fn events(&self) -> PathBuf {
+            self.0.join("hook-events.jsonl")
+        }
+    }
+
+    impl Drop for TempDir {
+        fn drop(&mut self) {
+            let _ = fs::remove_dir_all(&self.0);
+        }
+    }
+
+    fn event(model: &str, identity: &str) -> String {
+        format!(
+            r#"{{{}"model":"{model}","last_assistant_message":"429 模型 {model} 超出频率限制，将在 2026-12-26 10:30:00 重置，请稍后重试"}}"#,
+            identity
+        )
+    }
+
+    #[test]
+    fn parses_429_event_with_china_reset_time() {
+        let line = event("hy4-pro", "");
+        let entry = parse_line(&line).expect("should parse the reset time");
+        assert_eq!(entry.model, "hy4-pro");
+        assert_eq!(entry.reset_at, RESET_AT_MS);
+        assert!(!entry.confirmed);
+        assert_eq!(entry.uid, None);
+        assert_eq!(entry.edition, None);
+    }
+
+    #[test]
+    fn ignores_unrelated_or_malformed_events_without_panicking() {
+        for line in [
+            r#"{"model":"hy4-pro","last_assistant_message":"401 登录已失效"}"#,
+            r#"{"model":"hy4-pro","last_assistant_message":"429 模型 hy4-pro 超出频率限制，将在 未知时刻 重置"}"#,
+            r#"{"model":"hy4-pro","last_assistant_message":"429 模型 hy4-pro 超出频率限制，将在 二〇二六年十二月二十六日 重置"}"#,
+            r#"{"last_assistant_message":"429 模型 hy4-pro 超出频率限制，将在 2026-12-26 10:30:00 重置"}"#,
+            "not json",
+        ] {
+            assert!(parse_line(line).is_none(), "line: {line}");
+        }
+    }
+
+    #[test]
+    fn requires_explicit_identity_and_keeps_domestic_and_international_separate() {
+        let attributed = event(
+            "hy4-pro",
+            r#""uid":"same-uid","account_uid":"ignored","edition":"domestic","clientEdition":"international","#,
+        );
+        let entry = parse_line(&attributed).expect("attributed event");
+        assert!(entry.confirmed);
+        assert_eq!(entry.uid.as_deref(), Some("same-uid"));
+        assert_eq!(entry.edition.as_deref(), Some("domestic"));
+
+        let temp = TempDir::new("editions");
+        let lines = [
+            event("hy4-pro", r#""uid":"same-uid","edition":"domestic","#),
+            event("hy4-pro", r#""uid":"same-uid","edition":"international","#),
+            event("hy4-pro", r#""uid":"other-uid","edition":"domestic","#),
+            event("hy4-pro", ""),
+        ];
+        fs::write(temp.events(), lines.join("\n") + "\n").unwrap();
+        let active = active_limits_at(&temp.state(), &temp.events(), BEFORE_RESET);
+        assert_eq!(active.len(), 4);
+        assert_eq!(active.iter().filter(|entry| entry.confirmed).count(), 3);
+        assert!(active.iter().any(|entry| {
+            entry.uid.as_deref() == Some("same-uid")
+                && entry.edition.as_deref() == Some("international")
+        }));
+        assert!(active.iter().any(|entry| !entry.confirmed));
+
+        // 第二次轮询不会因已读 offset 丢掉任何归属条目。
+        let again = active_limits_at(&temp.state(), &temp.events(), BEFORE_RESET);
+        assert_eq!(again, active);
+    }
+
+    #[test]
+    fn legacy_cached_record_stays_unconfirmed_and_cannot_claim_an_account() {
+        let temp = TempDir::new("legacy-cache");
+        let legacy = serde_json::json!({
+            "offset": 0,
+            "events": [{
+                "model": "legacy-model",
+                "reset_at": RESET_AT_MS,
+                "confirmed": true
+            }]
+        });
+        fs::write(temp.state(), serde_json::to_string(&legacy).unwrap()).unwrap();
+
+        let active = active_limits_at(&temp.state(), &temp.events(), BEFORE_RESET);
+        assert_eq!(active.len(), 1);
+        assert!(!active[0].confirmed);
+        assert_eq!(active[0].uid, None);
+        assert_eq!(active[0].edition, None);
+    }
+
+    #[test]
+    fn serialized_entries_use_the_frontend_contract() {
+        let entry = RateLimitEntry {
+            model: "model".to_string(),
+            reset_at: RESET_AT_MS,
+            uid: Some("uid".to_string()),
+            edition: Some("international".to_string()),
+            confirmed: true,
+        };
+        let json = serde_json::to_value(entry).unwrap();
+        assert_eq!(json["resetAt"], RESET_AT_MS);
+        assert_eq!(json["uid"], "uid");
+        assert_eq!(json["edition"], "international");
+        assert_eq!(json["confirmed"], true);
+        assert!(json.get("reset_at").is_none());
+    }
+
+    #[test]
+    fn partial_jsonl_line_does_not_advance_offset_until_complete() {
+        let temp = TempDir::new("partial");
+        let first = event("first-model", r#""uid":"u1","edition":"domestic","#) + "\n";
+        let second = event("second-model", r#""uid":"u2","edition":"domestic","#);
+        let split = second
+            .char_indices()
+            .map(|(index, _)| index)
+            .min_by_key(|index| index.abs_diff(second.len() / 2))
+            .unwrap();
+        fs::write(temp.events(), format!("{first}{}", &second[..split])).unwrap();
+
+        let active = active_limits_at(&temp.state(), &temp.events(), BEFORE_RESET);
+        assert_eq!(active.len(), 1);
+        let cached: State =
+            serde_json::from_str(&fs::read_to_string(temp.state()).unwrap()).unwrap();
+        assert_eq!(cached.offset, first.len() as u64);
+
+        use std::io::Write;
+        fs::OpenOptions::new()
+            .append(true)
+            .open(temp.events())
+            .unwrap()
+            .write_all(format!("{}\n", &second[split..]).as_bytes())
+            .unwrap();
+        let completed = active_limits_at(&temp.state(), &temp.events(), BEFORE_RESET);
+        assert_eq!(completed.len(), 2);
+    }
+
+    #[test]
+    fn expired_entries_are_removed_but_live_entries_survive_switches() {
+        let temp = TempDir::new("expiry");
+        let lines = [
+            event("kept", r#""uid":"first","edition":"domestic","#),
+            event("also-kept", r#""uid":"second","edition":"domestic","#),
+        ];
+        fs::write(temp.events(), lines.join("\n") + "\n").unwrap();
+        let live = active_limits_at(&temp.state(), &temp.events(), BEFORE_RESET);
+        assert_eq!(live.len(), 2);
+        let expired = active_limits_at(&temp.state(), &temp.events(), RESET_AT_MS + 1);
+        assert!(expired.is_empty());
+    }
+
+    #[test]
+    fn concurrent_polls_share_one_consistent_state() {
+        let temp = TempDir::new("concurrent");
+        let lines: Vec<String> = (0..12)
+            .map(|index| {
+                event(
+                    &format!("model-{index}"),
+                    &format!(r#""uid":"user-{index}","edition":"domestic","#),
+                )
+            })
+            .collect();
+        fs::write(temp.events(), lines.join("\n") + "\n").unwrap();
+        let barrier = Arc::new(Barrier::new(8));
+        let handles: Vec<_> = (0..8)
+            .map(|_| {
+                let barrier = Arc::clone(&barrier);
+                let state = temp.state();
+                let events = temp.events();
+                thread::spawn(move || {
+                    barrier.wait();
+                    active_limits_at(&state, &events, BEFORE_RESET)
+                })
+            })
+            .collect();
+        for handle in handles {
+            let result = handle.join().expect("poll thread");
+            assert_eq!(result.len(), 12);
+        }
+        let cached: State =
+            serde_json::from_str(&fs::read_to_string(temp.state()).unwrap()).unwrap();
+        assert_eq!(cached.events.len(), 12);
+    }
+}

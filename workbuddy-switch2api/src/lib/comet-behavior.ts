@@ -1,1 +1,33 @@
-aW1wb3J0IHR5cGUgeyBDYXJlQWN0aW9uIH0gZnJvbSAnLi9jb21wYW5pb24tY2FyZSc7CgpleHBvcnQgdHlwZSBDb21ldE1vb2QgPSAnYXdha2UnIHwgJ3NsZWVwJyB8ICdhbGVydCcgfCAnaGFwcHknIHwgJ3dvcmtpbmcnIHwgJ2VhdCcgfCAncGxheScgfCAnY2FycmllZCcgfCAnc3RyZXRjaCc7CmV4cG9ydCBjb25zdCBBR0VOVF9SRUFDVElPTl9NUyA9IDg1MDA7CmV4cG9ydCBjb25zdCBDQVJFX1JFQUNUSU9OX01TID0gMTgwMDsKZXhwb3J0IGNvbnN0IENBUkVfTU9PRFM6IFJlY29yZDxDYXJlQWN0aW9uLCBDb21ldE1vb2Q+ID0geyBmZWVkOiAnZWF0JywgcGxheTogJ3BsYXknLCBwYXQ6ICdoYXBweScgfTsKZXhwb3J0IGNvbnN0IE1PT0RfTEFCRUxTOiBSZWNvcmQ8Q29tZXRNb29kLCBzdHJpbmc+ID0gewogIGF3YWtlOiAn6Zmq5L2g5b6F5ZG95LitJywgc2xlZXA6ICflkbzlmZzvvIznnaHkuIDkvJrlhL8nLCBhbGVydDogJ+S7u+WKoemcgOimgeS9oOeVmeaEjycsIGhhcHB5OiAn5aW95Zac5qyi5L2g55qE5pG45pG4JywKICB3b3JraW5nOiAn55WZ5oSP5Lu75Yqh5LitJywgZWF0OiAn5byA6aWt5ZWmJywgcGxheTogJ+S4gOi1t+eOqeeQg+WQpycsIGNhcnJpZWQ6ICfovbvovbvmlL7kuIvmiJEnLCBzdHJldGNoOiAn5Ly45Liq5oeS6IWwJywKfTsKCmV4cG9ydCBmdW5jdGlvbiByZWFjdGlvblJlbWFpbmluZyhhdDogbnVtYmVyLCBkdXJhdGlvbjogbnVtYmVyLCBub3cgPSBEYXRlLm5vdygpKSB7CiAgaWYgKCFOdW1iZXIuaXNGaW5pdGUoYXQpIHx8ICFOdW1iZXIuaXNGaW5pdGUobm93KSB8fCAhTnVtYmVyLmlzRmluaXRlKGR1cmF0aW9uKSB8fCBkdXJhdGlvbiA8PSAwIHx8IGF0IDw9IDAgfHwgYXQgPiBub3cpIHJldHVybiAwOwogIHJldHVybiBNYXRoLm1heCgwLCBkdXJhdGlvbiAtIChub3cgLSBhdCkpOwp9CgpleHBvcnQgZnVuY3Rpb24gYWdlbnRNb29kKGtpbmQ6ICdjb21wbGV0ZScgfCAncmVwbHknIHwgJ2Vycm9yJyB8ICdjYW5jZWxsZWQnKTogQ29tZXRNb29kIHsKICByZXR1cm4ga2luZCA9PT0gJ2NvbXBsZXRlJyB8fCBraW5kID09PSAncmVwbHknID8gJ2hhcHB5JyA6ICdhbGVydCc7Cn0KCi8qKiBMb2NhbCBsb2cgYWN0aXZpdHkgaXMgb25seSBhIHJlY2VudCBhY3Rpdml0eSBzaWduYWwsIG5vdCBwcm9vZiB0aGF0IGEgdGFzayBpcyBzdGlsbCBydW5uaW5nLiAqLwpleHBvcnQgZnVuY3Rpb24gaGFzUmVjZW50QWdlbnRBY3Rpdml0eShjaGVja2VkQXQ6IG51bWJlciwgc291cmNlczogeyBhY3RpdmU6IG51bWJlciB9W10sIG5vdyA9IERhdGUubm93KCkpIHsKICByZXR1cm4gcmVhY3Rpb25SZW1haW5pbmcoY2hlY2tlZEF0LCA5MF8wMDAsIG5vdykgPiAwICYmIHNvdXJjZXMuc29tZShzID0+IE51bWJlci5pc0Zpbml0ZShzLmFjdGl2ZSkgJiYgcy5hY3RpdmUgPiAwKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGNvbWV0TW9vZChpbnB1dDogeyBkcmFnZ2luZzogYm9vbGVhbjsgaW50ZXJhY3Rpb246IENvbWV0TW9vZCB8IG51bGw7IHJlYWN0aW9uOiBDb21ldE1vb2QgfCBudWxsOyBzbGVlcGluZzogYm9vbGVhbjsgYWN0aXZlOiBib29sZWFuOyBzdHJldGNoaW5nOiBib29sZWFuIH0pOiBDb21ldE1vb2QgewogIGlmIChpbnB1dC5kcmFnZ2luZykgcmV0dXJuICdjYXJyaWVkJzsKICBpZiAoaW5wdXQuaW50ZXJhY3Rpb24pIHJldHVybiBpbnB1dC5pbnRlcmFjdGlvbjsKICBpZiAoaW5wdXQucmVhY3Rpb24pIHJldHVybiBpbnB1dC5yZWFjdGlvbjsKICBpZiAoaW5wdXQuc2xlZXBpbmcpIHJldHVybiAnc2xlZXAnOwogIGlmIChpbnB1dC5hY3RpdmUpIHJldHVybiAnd29ya2luZyc7CiAgcmV0dXJuIGlucHV0LnN0cmV0Y2hpbmcgPyAnc3RyZXRjaCcgOiAnYXdha2UnOwp9Cg==
+import type { CareAction } from './companion-care';
+
+export type CometMood = 'awake' | 'sleep' | 'alert' | 'happy' | 'working' | 'eat' | 'play' | 'carried' | 'stretch';
+export const AGENT_REACTION_MS = 8500;
+export const CARE_REACTION_MS = 1800;
+export const CARE_MOODS: Record<CareAction, CometMood> = { feed: 'eat', play: 'play', pat: 'happy' };
+export const MOOD_LABELS: Record<CometMood, string> = {
+  awake: '陪你待命中', sleep: '呼噜，睡一会儿', alert: '任务需要你留意', happy: '好喜欢你的摸摸',
+  working: '留意任务中', eat: '开饭啦', play: '一起玩球吧', carried: '轻轻放下我', stretch: '伸个懒腰',
+};
+
+export function reactionRemaining(at: number, duration: number, now = Date.now()) {
+  if (!Number.isFinite(at) || !Number.isFinite(now) || !Number.isFinite(duration) || duration <= 0 || at <= 0 || at > now) return 0;
+  return Math.max(0, duration - (now - at));
+}
+
+export function agentMood(kind: 'complete' | 'reply' | 'error' | 'cancelled'): CometMood {
+  return kind === 'complete' || kind === 'reply' ? 'happy' : 'alert';
+}
+
+/** Local log activity is only a recent activity signal, not proof that a task is still running. */
+export function hasRecentAgentActivity(checkedAt: number, sources: { active: number }[], now = Date.now()) {
+  return reactionRemaining(checkedAt, 90_000, now) > 0 && sources.some(s => Number.isFinite(s.active) && s.active > 0);
+}
+
+export function cometMood(input: { dragging: boolean; interaction: CometMood | null; reaction: CometMood | null; sleeping: boolean; active: boolean; stretching: boolean }): CometMood {
+  if (input.dragging) return 'carried';
+  if (input.interaction) return input.interaction;
+  if (input.reaction) return input.reaction;
+  if (input.sleeping) return 'sleep';
+  if (input.active) return 'working';
+  return input.stretching ? 'stretch' : 'awake';
+}

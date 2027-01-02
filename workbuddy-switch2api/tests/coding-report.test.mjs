@@ -1,1 +1,106 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IG9wdGlvbnMgPSB7IGNvbmZpZ0ZpbGU6IGZhbHNlLCBlbnZGaWxlOiBmYWxzZSB9Owpjb25zdCB7IG1vZHVsZTogeyBjb2RpbmdSZXBvcnQsIHJlcG9ydEJvdW5kcywgdmFsaWRCb3VuZHMsIHJlcG9ydFNuYXBzaG90LCByZXBvcnRBbGlhcyB9IH0gPQogIGF3YWl0IHJ1bm5lckltcG9ydCgiLi9zcmMvbGliL2NvZGluZy1yZXBvcnQudHMiLCBvcHRpb25zKTsKY29uc3QgeyBtb2R1bGU6IHsgcGFpbnRSZXBvcnQgfSB9ID0gYXdhaXQgcnVubmVySW1wb3J0KCIuL3NyYy9saWIvcmVwb3J0LWNhcmQudHMiLCBvcHRpb25zKTsKCmNvbnN0IG5vdyA9IG5ldyBEYXRlKDIwMjYsIDAsIDEsIDAsIDEpOwpjb25zdCB3ZWVrID0gcmVwb3J0Qm91bmRzKCJ3ZWVrIiwgbm93KTsKY29uc3Qgcm93ID0gKGtleSwgb3ZlcnJpZGVzID0ge30pID0+ICh7CiAga2V5LCByZWNvcmRzOiAxLCB0b3RhbDogOTk5LCBpbnB1dDogMTAsIG91dHB1dDogNSwgY2FjaGVSZWFkOiA0LCBjYWNoZVdyaXRlOiAyLAogIHByb2plY3Q6ICJwcml2YXRlLXByb2plY3QiLCBzZXNzaW9uSWQ6ICJwcml2YXRlLXNlc3Npb24iLCAuLi5vdmVycmlkZXMsCn0pOwpjb25zdCBzb3VyY2UgPSAoc291cmNlLCBkYWlseSkgPT4gKHsKICBzb3VyY2UsIGRhaWx5LCBtb2RlbHM6IFt7IGtleTogInByaXZhdGUtbW9kZWwiIH1dLCBwcm9qZWN0czogWyJwcml2YXRlLXByb2plY3QiXSwgc2Vzc2lvbnM6IFsicHJpdmF0ZS1zZXNzaW9uIl0sCiAgc3VtbWFyeTogeyByZWNvcmRzOiBkYWlseS5sZW5ndGgsIHRvdGFsOiA4ODg4IH0sIHBhcnNlRXJyb3JzOiAwLAp9KTsKY29uc3Qgc25hcHNob3QgPSByZXBvcnRTbmFwc2hvdCh7IGdlbmVyYXRlZEF0OiBub3cuZ2V0VGltZSgpLCBzb3VyY2VzOiBbCiAgc291cmNlKCJ3b3JrYnVkZHkiLCBbcm93KCIyMDI1LTEyLTI4IiksIHJvdygiMjAyNS0xMi0yOSIpLCByb3coIjIwMjYtMDEtMDEiKSwgcm93KCIyMDI2LTAxLTAyIildKSwKICBzb3VyY2UoIndvcmtidWRkeS1haSIsIFtyb3coIjIwMjUtMTItMjkiLCB7IGlucHV0OiA4MCwgY2FjaGVSZWFkOiAxMCwgcmVjb3JkczogMyB9KV0pLAogIHNvdXJjZSgicHJpdmF0ZS1zb3VyY2UiLCBbcm93KCIyMDI1LTEyLTI5IildKSwKXSB9KTsKCnRlc3QoInJlcG9ydCBwZXJpb2RzIGhvbm9yIGxvY2FsIE1vbmRheXMsIFN1bmRheXMgYW5kIHllYXIgYm91bmRhcmllcyIsICgpID0+IHsKICBhc3NlcnQuZGVlcEVxdWFsKHdlZWssIHsgc3RhcnQ6ICIyMDI1LTEyLTI5IiwgZW5kOiAiMjAyNi0wMS0wMSIgfSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChyZXBvcnRCb3VuZHMoImxhc3RXZWVrIiwgbm93KSwgeyBzdGFydDogIjIwMjUtMTItMjIiLCBlbmQ6ICIyMDI1LTEyLTI4IiB9KTsKICBjb25zdCBzdW5kYXkgPSBuZXcgRGF0ZSgyMDI2LCAyLCA4LCAyMywgNTkpOwogIGFzc2VydC5kZWVwRXF1YWwocmVwb3J0Qm91bmRzKCJ3ZWVrIiwgc3VuZGF5KSwgeyBzdGFydDogIjIwMjYtMDMtMDIiLCBlbmQ6ICIyMDI2LTAzLTA4IiB9KTsKICBhc3NlcnQuZGVlcEVxdWFsKHJlcG9ydEJvdW5kcygidG9kYXkiLCBzdW5kYXkpLCB7IHN0YXJ0OiAiMjAyNi0wMy0wOCIsIGVuZDogIjIwMjYtMDMtMDgiIH0pOwogIGFzc2VydC5kZWVwRXF1YWwocmVwb3J0Qm91bmRzKCJtb250aCIsIHN1bmRheSksIHsgc3RhcnQ6ICIyMDI2LTAzLTAxIiwgZW5kOiAiMjAyNi0wMy0wOCIgfSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChyZXBvcnRCb3VuZHMoInllYXIiLCBzdW5kYXkpLCB7IHN0YXJ0OiAiMjAyNi0wMS0wMSIsIGVuZDogIjIwMjYtMDMtMDgiIH0pOwp9KTsKCnRlc3QoImRhdGVkIGNvdW50cyB1c2UgaW5wdXQgKyBvdXRwdXQgKyBjYWNoZSB3cml0ZXMgb25jZSBhbmQgZGVkdXBsaWNhdGUgYWN0aXZlIGRheXMgYWNyb3NzIHNvdXJjZXMiLCAoKSA9PiB7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChKU09OLnN0cmluZ2lmeShzbmFwc2hvdCksIC9wcml2YXRlLS8pOwogIGNvbnN0IGFsbCA9IGNvZGluZ1JlcG9ydChzbmFwc2hvdCwgImFsbCIsIHdlZWspOwogIGFzc2VydC5lcXVhbChhbGwudG90YWwsIDEyMSk7CiAgYXNzZXJ0LmVxdWFsKGFsbC5yZWNvcmRzLCA1KTsKICBhc3NlcnQuZXF1YWwoYWxsLmhpdFJhdGUsIDE4IC8gMTAwKTsKICBhc3NlcnQuZXF1YWwoYWxsLmFjdGl2ZURheXMsIDIpOwogIGFzc2VydC5kZWVwRXF1YWwoYWxsLmJhcnMsIFsxMDQsIDAsIDAsIDE3XSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChhbGwucGVhaywgeyBkYXRlOiAiMjAyNS0xMi0yOSIsIHRvdGFsOiAxMDQgfSk7CiAgYXNzZXJ0LmVxdWFsKGNvZGluZ1JlcG9ydChzbmFwc2hvdCwgIndvcmtidWRkeSIsIHdlZWspLnRvdGFsLCAzNCk7CiAgYXNzZXJ0LmVxdWFsKGNvZGluZ1JlcG9ydChzbmFwc2hvdCwgIndvcmtidWRkeS1haSIsIHJlcG9ydEJvdW5kcygibGFzdFdlZWsiLCBub3cpKS5yZWNvcmRzLCAwKTsKICBhc3NlcnQuZXF1YWwoY29kaW5nUmVwb3J0KHNuYXBzaG90LCAiY29kZWJ1ZGR5LWlkZSIsIHdlZWspLmhpdFJhdGUsIG51bGwpOwp9KTsKCnRlc3QoImludmFsaWQgcGVyaW9kcyBjYW5ub3QgY3JlYXRlIGNhcmRzLCBhbmQgYSAzNjYtZGF5IGNoYXJ0IHJldGFpbnMgaXRzIGZpbmFsIHBhcnRpYWwgYnVja2V0IiwgKCkgPT4gewogIGZvciAoY29uc3QgW3N0YXJ0LCBlbmRdIG9mIFtbIiIsICIyMDI1LTAxLTAxIl0sIFsiMjAyNS0wMy0wMSIsICIyMDI1LTAyLTAxIl0sIFsiMjAyNS0wMi0yOSIsICIyMDI1LTAzLTAxIl0sCiAgICBbIjIwMjUtMDEtMDEiLCAiMjAyNi0wMS0wMiJdLCBbIjIwMjQtMTItMzEiLCAiMjAyNi0wMS0wMSJdXSkgewogICAgYXNzZXJ0LmVxdWFsKHZhbGlkQm91bmRzKHsgc3RhcnQsIGVuZCB9LCB3ZWVrLmVuZCksIGZhbHNlKTsKICAgIGFzc2VydC5lcXVhbChjb2RpbmdSZXBvcnQoc25hcHNob3QsICJhbGwiLCB7IHN0YXJ0LCBlbmQgfSksIG51bGwpOwogIH0KICBjb25zdCBmdWxsID0gY29kaW5nUmVwb3J0KHNuYXBzaG90LCAiYWxsIiwgeyBzdGFydDogIjIwMjUtMDEtMDEiLCBlbmQ6ICIyMDI2LTAxLTAxIiB9KTsKICBhc3NlcnQuZXF1YWwoZnVsbC5idWNrZXREYXlzLCAxNCk7CiAgYXNzZXJ0LmVxdWFsKGZ1bGwuYmFycy5sZW5ndGgsIDI3KTsKICBhc3NlcnQuZXF1YWwoZnVsbC5iYXJzLnJlZHVjZSgoc3VtLCBuKSA9PiBzdW0gKyBuLCAwKSwgZnVsbC50b3RhbCk7CiAgYXNzZXJ0LmVxdWFsKGZ1bGwuYmFycy5hdCgtMSksIDE3KTsKICBhc3NlcnQuZXF1YWwodmFsaWRCb3VuZHMoeyBzdGFydDogIjIwMjQtMDEtMDEiLCBlbmQ6ICIyMDI0LTEyLTMxIiB9LCB3ZWVrLmVuZCksIHRydWUpOwp9KTsKCnRlc3QoImRheXMgd2l0aCBwb3NpdGl2ZSB0b2tlbnMgc3RpbGwgY291bnQgd2hlbiB0aGUgc291cmNlIGRpZCBub3Qgc3VwcGx5IGEgcmVjb3JkIGNvdW50IiwgKCkgPT4gewogIGNvbnN0IHRva2VuT25seSA9IHJlcG9ydFNuYXBzaG90KHsgZ2VuZXJhdGVkQXQ6IG5vdy5nZXRUaW1lKCksIHNvdXJjZXM6IFsKICAgIHNvdXJjZSgiY29kZWJ1ZGR5LWlkZSIsIFtyb3coIjIwMjYtMDEtMDEiLCB7IHJlY29yZHM6IDAgfSldKSwKICBdIH0pOwogIGNvbnN0IHJlcG9ydCA9IGNvZGluZ1JlcG9ydCh0b2tlbk9ubHksICJjb2RlYnVkZHktaWRlIiwgd2Vlayk7CiAgYXNzZXJ0LmVxdWFsKHJlcG9ydC5hY3RpdmVEYXlzLCAxKTsKICBhc3NlcnQuZXF1YWwocmVwb3J0LnRvdGFsLCAxNyk7CiAgYXNzZXJ0LmVxdWFsKHJlcG9ydC5yZWNvcmRzLCAwKTsKfSk7Cgp0ZXN0KCJiYWQgcm93cyBhbmQgdW50cnVzdGVkIHN0cmluZ3MgYXJlIGRpc2NhcmRlZCBldmVuIGluIHRoZSBpbi1tZW1vcnkgc25hcHNob3QiLCAoKSA9PiB7CiAgY29uc3QgYmFkID0gcmVwb3J0U25hcHNob3QoeyBnZW5lcmF0ZWRBdDogbm93LmdldFRpbWUoKSwgc291cmNlczogWwogICAgc291cmNlKCJjb2RlYnVkZHktY2xpIiwgW3JvdygicHJpdmF0ZS1wYXRoIiksIHJvdygiMjAyNS0wMi0yOSIpLCByb3coIjIwMjUtMTItMzAiLCB7IGlucHV0OiAicHJpdmF0ZS1uYW1lIiB9KSwKICAgICAgcm93KCIyMDI1LTEyLTI5IiwgeyBvdXRwdXQ6IC04IH0pLCByb3coIjIwMjYtMDEtMDEiKV0pLAogIF0gfSk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChKU09OLnN0cmluZ2lmeShiYWQpLCAvcHJpdmF0ZS0vKTsKICBjb25zdCBkYXRhID0gY29kaW5nUmVwb3J0KGJhZCwgImFsbCIsIHdlZWspOwogIGFzc2VydC5lcXVhbChkYXRhLnJlY29yZHMsIDEpOwogIGFzc2VydC5lcXVhbChkYXRhLnBhcnRpYWwsIHRydWUpOwogIGFzc2VydC5lcXVhbChyZXBvcnRBbGlhcygiICDpm6rph44gICIpLCAi6Zuq6YeOIik7CiAgZm9yIChjb25zdCB2YWx1ZSBvZiBbImRldkBleGFtcGxlLm9yZyIsICJ1c2VyMTIzNDU2Nzg5IiwgImM6L3dvcmsiLCAiLi4vcHJpdmF0ZS1wcm9qZWN0IiwgIlxcZmlsZXMiLCAiNDIiXSkgewogICAgYXNzZXJ0LmVxdWFsKHJlcG9ydEFsaWFzKHZhbHVlKSwgIiIpOwogIH0KfSk7Cgp0ZXN0KCJwcml2YWN5IG1vZGUgZXhjbHVkZXMgYWxpYXMgYW5kIGF2YXRhciBldmVuIGlmIGEgcHJldmlvdXMgcmVuZGVyIHN1cHBsaWVkIHRoZW0iLCAoKSA9PiB7CiAgY29uc3Qgd29yZHMgPSBbXSwgcGhvdG9zID0gW107CiAgY29uc3QgZmFrZUNhbnZhcyA9IHsgZ2V0Q29udGV4dDogKCkgPT4gKHsKICAgIGZpbGxUZXh0OiB0ZXh0ID0+IHdvcmRzLnB1c2godGV4dCksIGRyYXdJbWFnZTogYXZhdGFyID0+IHBob3Rvcy5wdXNoKGF2YXRhciksCiAgICBmaWxsUmVjdCgpIHt9LCBzYXZlKCkge30sIGJlZ2luUGF0aCgpIHt9LCBhcmMoKSB7fSwgY2xpcCgpIHt9LCByZXN0b3JlKCkge30sCiAgfSkgfTsKICBjb25zdCBzdHlsZSA9IHsgdGhlbWU6ICJuaWdodCIsIHBlcmlvZDogIndlZWsiLCBwb3J0cmFpdDogZmFsc2UsIGNyZWRpdDogZmFsc2UsIGFsaWFzOiAiU2t5IiwgYXZhdGFyOiB7fSB9OwogIGNvbnN0IGRhdGEgPSBjb2RpbmdSZXBvcnQoc25hcHNob3QsICJhbGwiLCB3ZWVrKTsKICBwYWludFJlcG9ydChmYWtlQ2FudmFzLCBkYXRhLCBzdHlsZSwgdHJ1ZSk7CiAgYXNzZXJ0LmVxdWFsKHBob3Rvcy5sZW5ndGgsIDApOwogIGFzc2VydC5kb2VzTm90TWF0Y2god29yZHMuam9pbigiICIpLCAvU2t5fHByaXZhdGUtfFN3aXRjaDJhcGkvKTsKICBhc3NlcnQuZGVlcEVxdWFsKFtmYWtlQ2FudmFzLndpZHRoLCBmYWtlQ2FudmFzLmhlaWdodF0sIFsxNDQwLCA5MDBdKTsKICBwYWludFJlcG9ydChmYWtlQ2FudmFzLCBkYXRhLCB7IC4uLnN0eWxlLCBwb3J0cmFpdDogdHJ1ZSwgY3JlZGl0OiB0cnVlIH0sIGZhbHNlKTsKICBhc3NlcnQuZGVlcEVxdWFsKFtmYWtlQ2FudmFzLndpZHRoLCBmYWtlQ2FudmFzLmhlaWdodF0sIFsxMDgwLCAxMzUwXSk7CiAgYXNzZXJ0LmVxdWFsKHBob3Rvcy5sZW5ndGgsIDEpOwogIGFzc2VydC5vayh3b3Jkcy5pbmNsdWRlcygiU2t5IikpOwogIGFzc2VydC5tYXRjaCh3b3Jkcy5qb2luKCIgIiksIC9Td2l0Y2gyYXBpLyk7Cn0pOwo=
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const options = { configFile: false, envFile: false };
+const { module: { codingReport, reportBounds, validBounds, reportSnapshot, reportAlias } } =
+  await runnerImport("./src/lib/coding-report.ts", options);
+const { module: { paintReport } } = await runnerImport("./src/lib/report-card.ts", options);
+
+const now = new Date(2026, 0, 1, 0, 1);
+const week = reportBounds("week", now);
+const row = (key, overrides = {}) => ({
+  key, records: 1, total: 999, input: 10, output: 5, cacheRead: 4, cacheWrite: 2,
+  project: "private-project", sessionId: "private-session", ...overrides,
+});
+const source = (source, daily) => ({
+  source, daily, models: [{ key: "private-model" }], projects: ["private-project"], sessions: ["private-session"],
+  summary: { records: daily.length, total: 8888 }, parseErrors: 0,
+});
+const snapshot = reportSnapshot({ generatedAt: now.getTime(), sources: [
+  source("workbuddy", [row("2025-12-28"), row("2025-12-29"), row("2026-01-01"), row("2026-01-02")]),
+  source("workbuddy-ai", [row("2025-12-29", { input: 80, cacheRead: 10, records: 3 })]),
+  source("private-source", [row("2025-12-29")]),
+] });
+
+test("report periods honor local Mondays, Sundays and year boundaries", () => {
+  assert.deepEqual(week, { start: "2025-12-29", end: "2026-01-01" });
+  assert.deepEqual(reportBounds("lastWeek", now), { start: "2025-12-22", end: "2025-12-28" });
+  const sunday = new Date(2026, 2, 8, 23, 59);
+  assert.deepEqual(reportBounds("week", sunday), { start: "2026-03-02", end: "2026-03-08" });
+  assert.deepEqual(reportBounds("today", sunday), { start: "2026-03-08", end: "2026-03-08" });
+  assert.deepEqual(reportBounds("month", sunday), { start: "2026-03-01", end: "2026-03-08" });
+  assert.deepEqual(reportBounds("year", sunday), { start: "2026-01-01", end: "2026-03-08" });
+});
+
+test("dated counts use input + output + cache writes once and deduplicate active days across sources", () => {
+  assert.doesNotMatch(JSON.stringify(snapshot), /private-/);
+  const all = codingReport(snapshot, "all", week);
+  assert.equal(all.total, 121);
+  assert.equal(all.records, 5);
+  assert.equal(all.hitRate, 18 / 100);
+  assert.equal(all.activeDays, 2);
+  assert.deepEqual(all.bars, [104, 0, 0, 17]);
+  assert.deepEqual(all.peak, { date: "2025-12-29", total: 104 });
+  assert.equal(codingReport(snapshot, "workbuddy", week).total, 34);
+  assert.equal(codingReport(snapshot, "workbuddy-ai", reportBounds("lastWeek", now)).records, 0);
+  assert.equal(codingReport(snapshot, "codebuddy-ide", week).hitRate, null);
+});
+
+test("invalid periods cannot create cards, and a 366-day chart retains its final partial bucket", () => {
+  for (const [start, end] of [["", "2025-01-01"], ["2025-03-01", "2025-02-01"], ["2025-02-29", "2025-03-01"],
+    ["2025-01-01", "2026-01-02"], ["2024-12-31", "2026-01-01"]]) {
+    assert.equal(validBounds({ start, end }, week.end), false);
+    assert.equal(codingReport(snapshot, "all", { start, end }), null);
+  }
+  const full = codingReport(snapshot, "all", { start: "2025-01-01", end: "2026-01-01" });
+  assert.equal(full.bucketDays, 14);
+  assert.equal(full.bars.length, 27);
+  assert.equal(full.bars.reduce((sum, n) => sum + n, 0), full.total);
+  assert.equal(full.bars.at(-1), 17);
+  assert.equal(validBounds({ start: "2024-01-01", end: "2024-12-31" }, week.end), true);
+});
+
+test("days with positive tokens still count when the source did not supply a record count", () => {
+  const tokenOnly = reportSnapshot({ generatedAt: now.getTime(), sources: [
+    source("codebuddy-ide", [row("2026-01-01", { records: 0 })]),
+  ] });
+  const report = codingReport(tokenOnly, "codebuddy-ide", week);
+  assert.equal(report.activeDays, 1);
+  assert.equal(report.total, 17);
+  assert.equal(report.records, 0);
+});
+
+test("bad rows and untrusted strings are discarded even in the in-memory snapshot", () => {
+  const bad = reportSnapshot({ generatedAt: now.getTime(), sources: [
+    source("codebuddy-cli", [row("private-path"), row("2025-02-29"), row("2025-12-30", { input: "private-name" }),
+      row("2025-12-29", { output: -8 }), row("2026-01-01")]),
+  ] });
+  assert.doesNotMatch(JSON.stringify(bad), /private-/);
+  const data = codingReport(bad, "all", week);
+  assert.equal(data.records, 1);
+  assert.equal(data.partial, true);
+  assert.equal(reportAlias("  雪野  "), "雪野");
+  for (const value of ["dev@example.org", "user123456789", "c:/work", "../private-project", "\\files", "42"]) {
+    assert.equal(reportAlias(value), "");
+  }
+});
+
+test("privacy mode excludes alias and avatar even if a previous render supplied them", () => {
+  const words = [], photos = [];
+  const fakeCanvas = { getContext: () => ({
+    fillText: text => words.push(text), drawImage: avatar => photos.push(avatar),
+    fillRect() {}, save() {}, beginPath() {}, arc() {}, clip() {}, restore() {},
+  }) };
+  const style = { theme: "night", period: "week", portrait: false, credit: false, alias: "Sky", avatar: {} };
+  const data = codingReport(snapshot, "all", week);
+  paintReport(fakeCanvas, data, style, true);
+  assert.equal(photos.length, 0);
+  assert.doesNotMatch(words.join(" "), /Sky|private-|Switch2api/);
+  assert.deepEqual([fakeCanvas.width, fakeCanvas.height], [1440, 900]);
+  paintReport(fakeCanvas, data, { ...style, portrait: true, credit: true }, false);
+  assert.deepEqual([fakeCanvas.width, fakeCanvas.height], [1080, 1350]);
+  assert.equal(photos.length, 1);
+  assert.ok(words.includes("Sky"));
+  assert.match(words.join(" "), /Switch2api/);
+});

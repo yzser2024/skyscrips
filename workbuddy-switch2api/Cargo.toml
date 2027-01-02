@@ -1,1 +1,9 @@
-W3dvcmtzcGFjZV0KbWVtYmVycyA9IFsiY3JhdGVzL3diLXN3aXRjaC1jb3JlIiwgImNyYXRlcy93Yi1zd2l0Y2gtc2VydmVyIiwgInNyYy10YXVyaSJdCnJlc29sdmVyID0gIjIiCgojIOWPkeeJiOWPquaUuei/meS4gOWkhOeJiOacrOWPt++8m+S4ieS4quaIkOWRmOeahCB2ZXJzaW9uIOmDvee7p+aJv+Wug+OAggojIOWFtuS9meWtl+aute+8iGF1dGhvcnMvcmVwb3NpdG9yeS9saWNlbnNl77yJ5Yi75oSP5LiN57un5om/IOKAlOKAlCDlkIQgY3JhdGUg55qEIGhvbWVwYWdlCiMg5bm25LiN5a6M5YWo5LiA6Ie077yM5oq95Ye65Y675Y+N6ICM5a655piT5pS56ZSZ44CCClt3b3Jrc3BhY2UucGFja2FnZV0KdmVyc2lvbiA9ICIxLjEwLjAiCg==
+[workspace]
+members = ["crates/wb-switch-core", "crates/wb-switch-server", "src-tauri"]
+resolver = "2"
+
+# 发版只改这一处版本号；三个成员的 version 都继承它。
+# 其余字段（authors/repository/license）刻意不继承 —— 各 crate 的 homepage
+# 并不完全一致，抽出去反而容易改错。
+[workspace.package]
+version = "1.10.0"

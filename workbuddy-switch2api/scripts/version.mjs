@@ -1,1 +1,298 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKioKICog54mI5pys5Y+3566h55CG77ya5LiA5aSE5L+u5pS577yM5YWo5LuT5bqT5ZCM5q2lICsg5LiA6Ie05oCn5qCh6aqM44CCCiAqCiAqIOS4uuS7gOS5iOmcgOimgeWug++8mueJiOacrOWPt+aVo+WcqCA2IOexu+aWh+S7tumHjO+8iFJ1c3Qgd29ya3NwYWNlIC8g5YmN56uvIC8gVGF1cmkgLyAzIOWllyBucG0g5YyFIC8KICog5Lik5LiqIGxvY2sg5paH5Lu277yJ44CC5omL5pS55oiW5Y2K6Ieq5Yqo5pS55LiA5a6a5Lya5ryPIOKAlOKAlCAwLjUuMSDihpIgMC42LjAg6YKj5qyh5bCx5ryP5LqGCiAqIHBhY2thZ2UtbG9jay5qc29uIOWSjCBDYXJnby5sb2Nr77yM5a+86Ie0IGBucG0gY2lgIC8gYGNhcmdvIC0tbG9ja2VkYCDmiqXplJnjgIIKICoKICog55So5rOV77yaCiAqICAgbm9kZSBzY3JpcHRzL3ZlcnNpb24ubWpzICAgICAgICAgICAgICAgICAgIyDmmL7npLrlvZPliY3niYjmnKwgKyDlkITlpITkuIDoh7TmgKcKICogICBub2RlIHNjcmlwdHMvdmVyc2lvbi5tanMgY2hlY2sgICAgICAgICAgICAjIOS4jeS4gOiHtOWImSBleGl0IDHvvIhDSSDnlKjvvIkKICogICBub2RlIHNjcmlwdHMvdmVyc2lvbi5tanMgc2V0IDAuNi4xICAgICAgICAjIOWFqOmHj+aUueaIkCAwLjYuMe+8jOW5tuWIt+aWsCBDYXJnby5sb2NrCiAqICAgbm9kZSBzY3JpcHRzL3ZlcnNpb24ubWpzIGJpbmFyeSA8ZXhl6Lev5b6EPiAjIOivu+W3sue8luivkeS6jOi/m+WItumHjOWGheW1jOeahOeJiOacrAogKgogKiBDSSDph4zov5jkvJrpop3lpJbmoKHpqowgdGFn77yaR0lUSFVCX1JFRl9OQU1FPXYwLjYuMCDlv4XpobvkuI7ku5PlupPlhoXniYjmnKzkuIDoh7TvvIwKICog5ZCm5YiZ6K+05piOIHRhZyDmiZPlnKjkuobplJnor6/nmoTmj5DkuqTkuIrjgIIKICovCmltcG9ydCB7IGV4ZWNGaWxlU3luYyB9IGZyb20gIm5vZGU6Y2hpbGRfcHJvY2VzcyI7CmltcG9ydCB7IGV4aXN0c1N5bmMsIHJlYWRGaWxlU3luYywgcmVhZGRpclN5bmMsIHdyaXRlRmlsZVN5bmMgfSBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHsgZGlybmFtZSwgam9pbiwgcmVzb2x2ZSB9IGZyb20gIm5vZGU6cGF0aCI7CmltcG9ydCB7IGZpbGVVUkxUb1BhdGggfSBmcm9tICJub2RlOnVybCI7Cgpjb25zdCBST09UID0gcmVzb2x2ZShkaXJuYW1lKGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSksICIuLiIpOwpjb25zdCByZWwgPSAocCkgPT4gam9pbihST09ULCBwKTsKCi8qKiDniYjmnKzlj7fnmoTllK/kuIDnnJ/mupDvvIhSdXN0IHdvcmtzcGFjZe+8ieOAgiAqLwpjb25zdCBXT1JLU1BBQ0VfQ0FSR08gPSAiQ2FyZ28udG9tbCI7Ci8qKiDniYjmnKzlj7fnlLEgd29ya3NwYWNlIOe7p+aJv+eahOaIkOWRmO+8iOi/meS6m+aWh+S7tumHjOS4jeivpeWGjeWHuueOsOWFt+S9k+eJiOacrOWPt++8ieOAgiAqLwpjb25zdCBNRU1CRVJfQ0FSR09TID0gWwogICJzcmMtdGF1cmkvQ2FyZ28udG9tbCIsCiAgImNyYXRlcy93Yi1zd2l0Y2gtY29yZS9DYXJnby50b21sIiwKICAiY3JhdGVzL3diLXN3aXRjaC1zZXJ2ZXIvQ2FyZ28udG9tbCIsCl07Ci8qKiDni6znq4vnu7TmiqTniYjmnKzlj7fnmoQgSlNPTiDmlofku7bjgIIgKi8KY29uc3QgSlNPTl9GSUxFUyA9IFsKICAicGFja2FnZS5qc29uIiwKICAicGFja2FnZS1sb2NrLmpzb24iLCAvLyDpobblsYIgdmVyc2lvbiArIHBhY2thZ2VzWyIiXS52ZXJzaW9uIOS4pOWkhAogICJzcmMtdGF1cmkvdGF1cmkuY29uZi5qc29uIiwKICAibnBtL3BhY2thZ2UuanNvbiIsCl07CmNvbnN0IFBMQVRGT1JNX0dMT0IgPSAibnBtL3BsYXRmb3JtIjsKCmNvbnN0IHJlYWQgPSAocCkgPT4gcmVhZEZpbGVTeW5jKHJlbChwKSwgInV0ZjgiKTsKCi8qKgogKiDmjInljp/mlofku7bnmoTmjaLooYzpo47moLzlhpnlm57jgIIKICoKICog5pys5py6IGBjb3JlLmF1dG9jcmxmPXRydWVgIOKHkiDlt6XkvZzljLrmmK8gQ1JMRuOAgeS7k+W6k+mHjOaYryBMRuOAguiLpei/memHjOS4gOW+i+WGmSBgXG5g77yMCiAqIOW3peS9nOWMuuaWh+S7tuS8muWPmOaIkOa3t+ihjO+8iOWQjOS4gOaWh+S7tumHjCBDUkxGIOS4jiBMRiDlubblrZjvvInvvIxkaWZmIOS5n+S8muWPmOW+l+mavuS7peWuoemYheOAggogKi8KZnVuY3Rpb24gd3JpdGVUZXh0KHAsIHRleHQpIHsKICBjb25zdCBhYnMgPSByZWwocCk7CiAgY29uc3QgY3JsZiA9IHJlYWRGaWxlU3luYyhhYnMpLmluY2x1ZGVzKEJ1ZmZlci5mcm9tKCJcclxuIikpOwogIHdyaXRlRmlsZVN5bmMoYWJzLCBjcmxmID8gdGV4dC5yZXBsYWNlKC9ccj9cbi9nLCAiXHJcbiIpIDogdGV4dCwgInV0ZjgiKTsKfQoKY29uc3QgcmVhZEpzb24gPSAocCkgPT4gSlNPTi5wYXJzZShyZWFkKHApKTsKY29uc3Qgd3JpdGVKc29uID0gKHAsIG9iaikgPT4gd3JpdGVUZXh0KHAsIGAke0pTT04uc3RyaW5naWZ5KG9iaiwgbnVsbCwgMil9XG5gKTsKCmZ1bmN0aW9uIGZhaWwobXNnKSB7CiAgY29uc29sZS5lcnJvcihg4pyXICR7bXNnfWApOwogIHByb2Nlc3MuZXhpdCgxKTsKfQoKLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDor7vlj5YKCmZ1bmN0aW9uIHdvcmtzcGFjZVZlcnNpb24oKSB7CiAgY29uc3QgbSA9IHJlYWQoV09SS1NQQUNFX0NBUkdPKS5tYXRjaCgKICAgIC9cW3dvcmtzcGFjZVwucGFja2FnZVxdW1xzXFNdKj9edmVyc2lvblxzKj1ccyoiKFteIl0rKSIvbSwKICApOwogIGlmICghbSkgZmFpbChgJHtXT1JLU1BBQ0VfQ0FSR099IOmHjOaJvuS4jeWIsCBbd29ya3NwYWNlLnBhY2thZ2VdIHZlcnNpb25gKTsKICByZXR1cm4gbVsxXTsKfQoKZnVuY3Rpb24gcGxhdGZvcm1Qa2dzKCkgewogIGNvbnN0IGJhc2UgPSByZWwoUExBVEZPUk1fR0xPQik7CiAgaWYgKCFleGlzdHNTeW5jKGJhc2UpKSByZXR1cm4gW107CiAgcmV0dXJuIHJlYWRkaXJTeW5jKGJhc2UpCiAgICAuZmlsdGVyKChkKSA9PiBleGlzdHNTeW5jKGpvaW4oYmFzZSwgZCwgInBhY2thZ2UuanNvbiIpKSkKICAgIC5tYXAoKGQpID0+IGAke1BMQVRGT1JNX0dMT0J9LyR7ZH0vcGFja2FnZS5qc29uYCkKICAgIC5zb3J0KCk7Cn0KCi8qKiDmlLbpm4bjgIzmiYDmnInlupTor6XnrYnkuo7nnJ/mupDniYjmnKzlj7fjgI3nmoTkvY3nva4gLT4g5a6e6ZmF5YC844CCICovCmZ1bmN0aW9uIGNvbGxlY3QoKSB7CiAgY29uc3Qgb3V0ID0geyBbV09SS1NQQUNFX0NBUkdPXTogd29ya3NwYWNlVmVyc2lvbigpIH07CgogIGZvciAoY29uc3QgZiBvZiBKU09OX0ZJTEVTKSB7CiAgICBjb25zdCBqID0gcmVhZEpzb24oZik7CiAgICBpZiAoZiA9PT0gInBhY2thZ2UtbG9jay5qc29uIikgewogICAgICBvdXRbYCR7Zn0gKHRvcC1sZXZlbClgXSA9IGoudmVyc2lvbjsKICAgICAgb3V0W2Ake2Z9IChwYWNrYWdlc1siIl0pYF0gPSBqLnBhY2thZ2VzPy5bIiJdPy52ZXJzaW9uOwogICAgfSBlbHNlIHsKICAgICAgb3V0W2ZdID0gai52ZXJzaW9uOwogICAgfQogIH0KCiAgLy8g5Li75YyF55qEIG9wdGlvbmFsRGVwZW5kZW5jaWVzIOW/hemhu+aMh+WQkeWQjOeJiOacrOeahOW5s+WPsOWMhQogIGNvbnN0IG1haW5OcG0gPSByZWFkSnNvbigibnBtL3BhY2thZ2UuanNvbiIpOwogIGNvbnN0IG9kID0gbWFpbk5wbS5vcHRpb25hbERlcGVuZGVuY2llcyA/PyB7fTsKICBmb3IgKGNvbnN0IFtuYW1lLCB2ZXJdIG9mIE9iamVjdC5lbnRyaWVzKG9kKSkgewogICAgb3V0W2BucG0vcGFja2FnZS5qc29uIOKGkiAke25hbWV9YF0gPSB2ZXI7CiAgICBpZiAoIW5hbWUuc3RhcnRzV2l0aChtYWluTnBtLm5hbWUpKSB7CiAgICAgIG91dFtg4pqg77iPICR7bmFtZX0g5YmN57yA5LiN562J5LqO5Li75YyF5ZCNICR7bWFpbk5wbS5uYW1lfWBdID0gIuS4jeWMuemFjSI7CiAgICB9CiAgfQoKICBmb3IgKGNvbnN0IGYgb2YgcGxhdGZvcm1Qa2dzKCkpIHsKICAgIGNvbnN0IGogPSByZWFkSnNvbihmKTsKICAgIG91dFtmXSA9IGoudmVyc2lvbjsKICAgIGlmICghai5uYW1lLnN0YXJ0c1dpdGgobWFpbk5wbS5uYW1lKSkgewogICAgICBvdXRbYOKaoO+4jyAke2Z9IG5hbWU9JHtqLm5hbWV9IOWJjee8gOS4jeWvuWBdID0gIuS4jeWMuemFjSI7CiAgICB9CiAgfQoKIC8vIENhcmdvLmxvY2sg6YeM5LiJ5Liq5oiQ5ZGYIGNyYXRlIOeahOeJiOacrAogIGlmIChleGlzdHNTeW5jKHJlbCgiQ2FyZ28ubG9jayIpKSkgewogICAgY29uc3QgbG9jayA9IHJlYWQoIkNhcmdvLmxvY2siKTsKICAgIGZvciAoY29uc3QgbmFtZSBvZiBbIndiLXN3aXRjaC1ydXN0IiwgIndiLXN3aXRjaC1jb3JlIiwgIndiLXN3aXRjaC1zZXJ2ZXIiXSkgewogICAgICAvLyDimqDvuI8g5pys5py65bel5L2c5Yy655qEIENhcmdvLmxvY2sg5pivIENSTEbvvIzlv4XpobsgXHI/XG7vvIzlkKbliJnmsLjov5zljLnphY3kuI3liLDvvIjkvJror6/miqUi57y65aSxIu+8iQogICAgICBjb25zdCBtID0gbG9jay5tYXRjaCgKICAgICAgICBuZXcgUmVnRXhwKGBuYW1lID0gIiR7bmFtZX0iXFxyP1xcbnZlcnNpb24gPSAiKFteIl0rKSJgKSwKICAgICAgKTsKICAgICAgb3V0W2BDYXJnby5sb2NrIOKGkiAke25hbWV9YF0gPSBtID8gbVsxXSA6ICLnvLrlpLEiOwogICAgfQogIH0KCiAgLy8gd29ya3NwYWNlIOaIkOWRmOeahCBDYXJnby50b21sIOS4jeivpeWGjeWGmeatu+eJiOacrAogIGZvciAoY29uc3QgZiBvZiBNRU1CRVJfQ0FSR09TKSB7CiAgICBjb25zdCB0ID0gcmVhZChmKTsKICAgIGlmICgvXnZlcnNpb25ccyo9XHMqIi9tLnRlc3QodCkpIHsKICAgICAgb3V0W2DimqDvuI8gJHtmfSDku43lhpnmrbvkuoYgdmVyc2lvbmBdID0gIuW6lOaUueS4uiB2ZXJzaW9uLndvcmtzcGFjZSA9IHRydWUiOwogICAgfQogIH0KCiAgcmV0dXJuIG91dDsKfQoKLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDlkb3ku6QKCmZ1bmN0aW9uIGNtZFNob3coKSB7CiAgY29uc3QgZXhwZWN0ID0gd29ya3NwYWNlVmVyc2lvbigpOwogIGNvbnN0IGFsbCA9IGNvbGxlY3QoKTsKICBjb25zdCBlbnRyaWVzID0gT2JqZWN0LmVudHJpZXMoYWxsKTsKICBjb25zdCBiYWQgPSBlbnRyaWVzLmZpbHRlcigoWywgdl0pID0+IHYgIT09IGV4cGVjdCk7CiAgY29uc3Qgd2lkdGggPSBNYXRoLm1heCguLi5lbnRyaWVzLm1hcCgoW2tdKSA9PiBrLmxlbmd0aCkpOwoKICBjb25zb2xlLmxvZyhg54mI5pys55yf5rqQIFt3b3Jrc3BhY2UucGFja2FnZV0gPSAke2V4cGVjdH1cbmApOwogIGZvciAoY29uc3QgW2ssIHZdIG9mIGVudHJpZXMpIHsKICAgIGNvbnN0IG1hcmsgPSB2ID09PSBleHBlY3QgPyAi4pyTIiA6ICLinJciOwogICAgY29uc29sZS5sb2coYCAgJHttYXJrfSAke2sucGFkRW5kKHdpZHRoKX0gICR7dn1gKTsKICB9CiAgY29uc29sZS5sb2coCiAgICBgXG4ke2JhZC5sZW5ndGggPT09IDAgPyAi5YWo6YOo5LiA6Ie0IiA6IGAke2JhZC5sZW5ndGh9IOWkhOS4jeS4gOiHtGB9YCArCiAgICAgIGDvvIjlhbEgJHtlbnRyaWVzLmxlbmd0aH0g5Liq5L2N572u77yJYCwKICApOwogIHJldHVybiBiYWQubGVuZ3RoID09PSAwOwp9CgpmdW5jdGlvbiBjbWRDaGVjaygpIHsKICBjb25zdCBvayA9IGNtZFNob3coKTsKICAvLyBDSe+8mnRhZyDlv4XpobvkuI7ku5PlupPlhoXniYjmnKzkuIDoh7TvvIzlkKbliJnor7TmmI4gdGFnIOaJk+WcqOS6humUmeeahOaPkOS6pOS4igogIGNvbnN0IHJlZiA9IHByb2Nlc3MuZW52LkdJVEhVQl9SRUZfTkFNRSA/PyAiIjsKICBpZiAocmVmLnN0YXJ0c1dpdGgoInYiKSkgewogICAgY29uc3QgdGFnVmVyID0gcmVmLnNsaWNlKDEpOwogICAgY29uc3QgZXhwZWN0ID0gd29ya3NwYWNlVmVyc2lvbigpOwogICAgaWYgKHRhZ1ZlciAhPT0gZXhwZWN0KSB7CiAgICAgIGNvbnNvbGUuZXJyb3IoYFxu4pyXIHRhZyAke3JlZn0g5LiO5LuT5bqT54mI5pysICR7ZXhwZWN0fSDkuI3kuIDoh7RgKTsKICAgICAgY29uc29sZS5lcnJvcigiICB0YWcg5omT5Zyo5LqG6ZSZ6K+v55qE5o+Q5Lqk5LiK77yM5oiW5b+Y5LqG6LeRIHNjcmlwdHMvYnVtcC12ZXJzaW9uLnNoIik7CiAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KICAgIGNvbnNvbGUubG9nKGDinJMgdGFnICR7cmVmfSDkuI7ku5PlupPniYjmnKzkuIDoh7RgKTsKICB9CiAgcmV0dXJuIG9rOwp9CgpmdW5jdGlvbiBjbWRTZXQobmV4dCkgewogIGlmICghL15cZCtcLlxkK1wuXGQrKC1bXHcuXSspPyQvLnRlc3QobmV4dCkpIHsKICAgIGZhaWwoYOeJiOacrOagvOW8j+S4jeWvuTogJHtuZXh0fe+8iOacn+acmyAxLjIuMyDmiJYgMS4yLjMtYmV0YS4x77yJYCk7CiAgfQogIGNvbnN0IHByZXYgPSB3b3Jrc3BhY2VWZXJzaW9uKCk7CiAgY29uc3QgY2hhbmdlcyA9IFtdOwoKICAvLyAxKSBSdXN0IHdvcmtzcGFjZSDnnJ/mupAKICBsZXQgY2FyZ28gPSByZWFkKFdPUktTUEFDRV9DQVJHTyk7CiAgY2FyZ28gPSBjYXJnby5yZXBsYWNlKAogICAgLyhcW3dvcmtzcGFjZVwucGFja2FnZVxdW1xzXFNdKj9edmVyc2lvblxzKj1ccyoiKVteIl0rKCIpL20sCiAgICBgJDEke25leHR9JDJgLAogICk7CiAgd3JpdGVUZXh0KFdPUktTUEFDRV9DQVJHTywgY2FyZ28pOwogIGNoYW5nZXMucHVzaChgJHtXT1JLU1BBQ0VfQ0FSR099ICh3b3Jrc3BhY2Ug55yf5rqQKWApOwoKICAvLyAyKSBKU09OIOaWh+S7tgogIGZvciAoY29uc3QgZiBvZiBKU09OX0ZJTEVTKSB7CiAgICBjb25zdCBqID0gcmVhZEpzb24oZik7CiAgICBpZiAoZiA9PT0gInBhY2thZ2UtbG9jay5qc29uIikgewogICAgICBqLnZlcnNpb24gPSBuZXh0OwogICAgICBpZiAoai5wYWNrYWdlcz8uWyIiXSkgai5wYWNrYWdlc1siIl0udmVyc2lvbiA9IG5leHQ7CiAgICAgIHdyaXRlSnNvbihmLCBqKTsKICAgICAgY2hhbmdlcy5wdXNoKGAke2Z9ICgyIOWkhClgKTsKICAgICAgY29udGludWU7CiAgICB9CiAgICBpZiAoZiA9PT0gIm5wbS9wYWNrYWdlLmpzb24iKSB7CiAgICAgIGoudmVyc2lvbiA9IG5leHQ7CiAgICAgIGlmIChqLm9wdGlvbmFsRGVwZW5kZW5jaWVzKSB7CiAgICAgICAgZm9yIChjb25zdCBrIG9mIE9iamVjdC5rZXlzKGoub3B0aW9uYWxEZXBlbmRlbmNpZXMpKSB7CiAgICAgICAgICBqLm9wdGlvbmFsRGVwZW5kZW5jaWVzW2tdID0gbmV4dDsKICAgICAgICB9CiAgICAgIH0KICAgICAgd3JpdGVKc29uKGYsIGopOwogICAgICBjaGFuZ2VzLnB1c2goYCR7Zn0gKHZlcnNpb24gKyBvcHRpb25hbERlcGVuZGVuY2llcylgKTsKICAgICAgY29udGludWU7CiAgICB9CiAgICBqLnZlcnNpb24gPSBuZXh0OwogICAgd3JpdGVKc29uKGYsIGopOwogICAgY2hhbmdlcy5wdXNoKGYpOwogIH0KCiAgLy8gMykg5bmz5Y+w5YyFCiAgZm9yIChjb25zdCBmIG9mIHBsYXRmb3JtUGtncygpKSB7CiAgICBjb25zdCBqID0gcmVhZEpzb24oZik7CiAgICBqLnZlcnNpb24gPSBuZXh0OwogICAgd3JpdGVKc29uKGYsIGopOwogICAgY2hhbmdlcy5wdXNoKGYpOwogIH0KCiAgY29uc29sZS5sb2coYOeJiOacrCAke3ByZXZ9IOKGkiAke25leHR977yM5bey5pu05pawICR7Y2hhbmdlcy5sZW5ndGh9IOS4quaWh+S7tu+8mmApOwogIGZvciAoY29uc3QgYyBvZiBjaGFuZ2VzKSBjb25zb2xlLmxvZyhgICDCtyAke2N9YCk7CgogIC8vIDQpIOWIt+aWsCBDYXJnby5sb2Nr77yI5oiQ5ZGY54mI5pys5Y+Y5LqG77yMbG9jayDph4znmoTorrDlvZXkuZ/opoHot5/nnYDlj5jvvIkKICBpZiAocmVmcmVzaENhcmdvTG9jaygpKSB7CiAgICBjb25zb2xlLmxvZygiICDCtyBDYXJnby5sb2NrIOW3suWIt+aWsCIpOwogIH0gZWxzZSB7CiAgICBjb25zb2xlLndhcm4oIuKaoO+4jyBDYXJnby5sb2NrIOacquWIt+aWsO+8iOayoeaJvuWIsCBjYXJnb++8ie+8jOaehOW7uuWJjeivt+aJi+WKqOi3keS4gOasoSBjYXJnbyBtZXRhZGF0YSIpOwogIH0KCiAgY29uc29sZS5sb2coIiIpOwogIGlmICghY21kU2hvdygpKSB7CiAgICBmYWlsKCLku43mnInkvY3nva7kuI3kuIDoh7TvvIzor7fmo4Dmn6XkuIrpnaLnmoQg4pyXIOihjCIpOwogIH0KICBjb25zb2xlLmxvZyhgXG7kuIvkuIDmraXvvJpnaXQgYWRkIC1BICYmIGdpdCBjb21taXQgLW0gIueJiOacrCAke3ByZXZ9IC0+ICR7bmV4dH0iXG4gIOeEtuWQjiBnaXQgdGFnIC1hIHYke25leHR9ICYmIGdpdCBwdXNoIG9yaWdpbiBtYWluIHYke25leHR9YCk7Cn0KCmZ1bmN0aW9uIHJlZnJlc2hDYXJnb0xvY2soKSB7CiAgY29uc3QgY2FyZ28gPSBwcm9jZXNzLmVudi5DQVJHTyA/PyAiY2FyZ28iOwogIHRyeSB7CiAgICBleGVjRmlsZVN5bmMoY2FyZ28sIFsibWV0YWRhdGEiLCAiLS1mb3JtYXQtdmVyc2lvbiIsICIxIl0sIHsKICAgICAgY3dkOiBST09ULAogICAgICBzdGRpbzogImlnbm9yZSIsCiAgICAgIGVudjogeyAuLi5wcm9jZXNzLmVudiwgQ0FSR09fSE9NRTogcHJvY2Vzcy5lbnYuQ0FSR09fSE9NRSA/PyAiIiB9LAogICAgfSk7CiAgICByZXR1cm4gdHJ1ZTsKICB9IGNhdGNoIHsKICAgIHJldHVybiBmYWxzZTsKICB9Cn0KCi8qKgogKiDor7vlt7LnvJbor5Hkuozov5vliLbph4zlhoXltYznmoTniYjmnKzlj7fjgIIKICoKICog4pqg77iPIOW/hemhu+aMiSAqKlVURi0xNkxFKiog5om+77yaV2luZG93cyBQRSDnmoTniYjmnKzotYTmupDmmK/lrr3lrZfnrKblrZjnmoTvvIwKICog55u05o6l5pCcIGBCdWZmZXIuZnJvbSgiMC42LjAiKWAg5LiA5Liq6YO95pCc5LiN5Yiw77yI5Lya5ZKMIGNyb3NzYmVhbS1jaGFubmVsLTAuNS4xNgogKiDkuYvnsbvnmoTkvp3otZbot6/lvoTmt7fmt4bvvIzlvpflh7oi54mI5pys5rKh5pu05pawIueahOmUmeivr+e7k+iuuu+8ieOAggogKi8KZnVuY3Rpb24gY21kQmluYXJ5KHBhdGgpIHsKICBpZiAoIXBhdGgpIGZhaWwoIueUqOazlTogbm9kZSBzY3JpcHRzL3ZlcnNpb24ubWpzIGJpbmFyeSA8ZXhl6Lev5b6EPiIpOwogIGNvbnN0IGJ1ZiA9IHJlYWRGaWxlU3luYyhyZXNvbHZlKHBhdGgpKTsKICBjb25zdCBleHBlY3QgPSB3b3Jrc3BhY2VWZXJzaW9uKCk7CiAgY29uc3QgYW5zaSA9IEJ1ZmZlci5mcm9tKGV4cGVjdCwgInV0ZjgiKTsKICBjb25zdCB3aWRlID0gQnVmZmVyLmZyb20oZXhwZWN0LCAidXRmMTZsZSIpOwogIGNvbnN0IG5BbnNpID0gYnVmLmluZGV4T2YoYW5zaSkgPj0gMCA/IDEgOiAwOwogIGNvbnN0IG5XaWRlID0gYnVmLmluY2x1ZGVzKHdpZGUpID8gMSA6IDA7CiAgY29uc29sZS5sb2coYOS6jOi/m+WItjogJHtwYXRofSAgKCR7KGJ1Zi5sZW5ndGggLyAxMDQ4NTc2KS50b0ZpeGVkKDEpfSBNQilgKTsKICBjb25zb2xlLmxvZyhgICDmnJ/mnJvniYjmnKwgJHtleHBlY3R9YCk7CiAgY29uc29sZS5sb2coYCAgVVRGLTggICAg5Ye6546wOiAke25BbnNpID8gIuaYryIgOiAi5ZCmIn1gKTsKICBjb25zb2xlLmxvZyhgICBVVEYtMTZMRSDlh7rnjrA6ICR7bldpZGUgPyAi5pivIiA6ICLlkKYifSAg4oaQIFBFIOeJiOacrOi1hOa6kOeUqOi/meS4qmApOwogIGlmICghbldpZGUpIGZhaWwoIuS6jOi/m+WItumHjOayoeacieaJvuWIsOacn+acm+eJiOacrO+8iFVURi0xNkxF77yJ77yM5Y+v6IO95rKh6YeN5paw57yW6K+RL+mDqOe9siIpOwogIGNvbnNvbGUubG9nKCLinJMg5LqM6L+b5Yi254mI5pys5q2j56GuIik7Cn0KCi8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5YWl5Y+jCgpjb25zdCBbY21kID0gInNob3ciLCBhcmddID0gcHJvY2Vzcy5hcmd2LnNsaWNlKDIpOwpzd2l0Y2ggKGNtZCkgewogIGNhc2UgInNob3ciOgogICAgcHJvY2Vzcy5leGl0KGNtZFNob3coKSA/IDAgOiAxKTsKICBjYXNlICJjaGVjayI6CiAgICBwcm9jZXNzLmV4aXQoY21kQ2hlY2soKSA/IDAgOiAxKTsKICBjYXNlICJzZXQiOgogICAgaWYgKCFhcmcpIGZhaWwoIueUqOazlTogbm9kZSBzY3JpcHRzL3ZlcnNpb24ubWpzIHNldCA85paw54mI5pysPiIpOwogICAgY21kU2V0KGFyZyk7CiAgICBicmVhazsKICBjYXNlICJiaW5hcnkiOgogICAgY21kQmluYXJ5KGFyZyk7CiAgICBicmVhazsKICBkZWZhdWx0OgogICAgZmFpbChg5pyq55+l5ZG95LukICR7Y21kfe+8iOWPr+eUqO+8mnNob3cgLyBjaGVjayAvIHNldCAvIGJpbmFyee+8iWApOwp9Cg==
+#!/usr/bin/env node
+/**
+ * 版本号管理：一处修改，全仓库同步 + 一致性校验。
+ *
+ * 为什么需要它：版本号散在 6 类文件里（Rust workspace / 前端 / Tauri / 3 套 npm 包 /
+ * 两个 lock 文件）。手改或半自动改一定会漏 —— 0.5.1 → 0.6.0 那次就漏了
+ * package-lock.json 和 Cargo.lock，导致 `npm ci` / `cargo --locked` 报错。
+ *
+ * 用法：
+ *   node scripts/version.mjs                  # 显示当前版本 + 各处一致性
+ *   node scripts/version.mjs check            # 不一致则 exit 1（CI 用）
+ *   node scripts/version.mjs set 0.6.1        # 全量改成 0.6.1，并刷新 Cargo.lock
+ *   node scripts/version.mjs binary <exe路径> # 读已编译二进制里内嵌的版本
+ *
+ * CI 里还会额外校验 tag：GITHUB_REF_NAME=v0.6.0 必须与仓库内版本一致，
+ * 否则说明 tag 打在了错误的提交上。
+ */
+import { execFileSync } from "node:child_process";
+import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const rel = (p) => join(ROOT, p);
+
+/** 版本号的唯一真源（Rust workspace）。 */
+const WORKSPACE_CARGO = "Cargo.toml";
+/** 版本号由 workspace 继承的成员（这些文件里不该再出现具体版本号）。 */
+const MEMBER_CARGOS = [
+  "src-tauri/Cargo.toml",
+  "crates/wb-switch-core/Cargo.toml",
+  "crates/wb-switch-server/Cargo.toml",
+];
+/** 独立维护版本号的 JSON 文件。 */
+const JSON_FILES = [
+  "package.json",
+  "package-lock.json", // 顶层 version + packages[""].version 两处
+  "src-tauri/tauri.conf.json",
+  "npm/package.json",
+];
+const PLATFORM_GLOB = "npm/platform";
+
+const read = (p) => readFileSync(rel(p), "utf8");
+
+/**
+ * 按原文件的换行风格写回。
+ *
+ * 本机 `core.autocrlf=true` ⇒ 工作区是 CRLF、仓库里是 LF。若这里一律写 `\n`，
+ * 工作区文件会变成混行（同一文件里 CRLF 与 LF 并存），diff 也会变得难以审阅。
+ */
+function writeText(p, text) {
+  const abs = rel(p);
+  const crlf = readFileSync(abs).includes(Buffer.from("\r\n"));
+  writeFileSync(abs, crlf ? text.replace(/\r?\n/g, "\r\n") : text, "utf8");
+}
+
+const readJson = (p) => JSON.parse(read(p));
+const writeJson = (p, obj) => writeText(p, `${JSON.stringify(obj, null, 2)}\n`);
+
+function fail(msg) {
+  console.error(`✗ ${msg}`);
+  process.exit(1);
+}
+
+// ---------------------------------------------------------------- 读取
+
+function workspaceVersion() {
+  const m = read(WORKSPACE_CARGO).match(
+    /\[workspace\.package\][\s\S]*?^version\s*=\s*"([^"]+)"/m,
+  );
+  if (!m) fail(`${WORKSPACE_CARGO} 里找不到 [workspace.package] version`);
+  return m[1];
+}
+
+function platformPkgs() {
+  const base = rel(PLATFORM_GLOB);
+  if (!existsSync(base)) return [];
+  return readdirSync(base)
+    .filter((d) => existsSync(join(base, d, "package.json")))
+    .map((d) => `${PLATFORM_GLOB}/${d}/package.json`)
+    .sort();
+}
+
+/** 收集「所有应该等于真源版本号」的位置 -> 实际值。 */
+function collect() {
+  const out = { [WORKSPACE_CARGO]: workspaceVersion() };
+
+  for (const f of JSON_FILES) {
+    const j = readJson(f);
+    if (f === "package-lock.json") {
+      out[`${f} (top-level)`] = j.version;
+      out[`${f} (packages[""])`] = j.packages?.[""]?.version;
+    } else {
+      out[f] = j.version;
+    }
+  }
+
+  // 主包的 optionalDependencies 必须指向同版本的平台包
+  const mainNpm = readJson("npm/package.json");
+  const od = mainNpm.optionalDependencies ?? {};
+  for (const [name, ver] of Object.entries(od)) {
+    out[`npm/package.json → ${name}`] = ver;
+    if (!name.startsWith(mainNpm.name)) {
+      out[`⚠️ ${name} 前缀不等于主包名 ${mainNpm.name}`] = "不匹配";
+    }
+  }
+
+  for (const f of platformPkgs()) {
+    const j = readJson(f);
+    out[f] = j.version;
+    if (!j.name.startsWith(mainNpm.name)) {
+      out[`⚠️ ${f} name=${j.name} 前缀不对`] = "不匹配";
+    }
+  }
+
+ // Cargo.lock 里三个成员 crate 的版本
+  if (existsSync(rel("Cargo.lock"))) {
+    const lock = read("Cargo.lock");
+    for (const name of ["wb-switch-rust", "wb-switch-core", "wb-switch-server"]) {
+      // ⚠️ 本机工作区的 Cargo.lock 是 CRLF，必须 \r?\n，否则永远匹配不到（会误报"缺失"）
+      const m = lock.match(
+        new RegExp(`name = "${name}"\\r?\\nversion = "([^"]+)"`),
+      );
+      out[`Cargo.lock → ${name}`] = m ? m[1] : "缺失";
+    }
+  }
+
+  // workspace 成员的 Cargo.toml 不该再写死版本
+  for (const f of MEMBER_CARGOS) {
+    const t = read(f);
+    if (/^version\s*=\s*"/m.test(t)) {
+      out[`⚠️ ${f} 仍写死了 version`] = "应改为 version.workspace = true";
+    }
+  }
+
+  return out;
+}
+
+// ---------------------------------------------------------------- 命令
+
+function cmdShow() {
+  const expect = workspaceVersion();
+  const all = collect();
+  const entries = Object.entries(all);
+  const bad = entries.filter(([, v]) => v !== expect);
+  const width = Math.max(...entries.map(([k]) => k.length));
+
+  console.log(`版本真源 [workspace.package] = ${expect}\n`);
+  for (const [k, v] of entries) {
+    const mark = v === expect ? "✓" : "✗";
+    console.log(`  ${mark} ${k.padEnd(width)}  ${v}`);
+  }
+  console.log(
+    `\n${bad.length === 0 ? "全部一致" : `${bad.length} 处不一致`}` +
+      `（共 ${entries.length} 个位置）`,
+  );
+  return bad.length === 0;
+}
+
+function cmdCheck() {
+  const ok = cmdShow();
+  // CI：tag 必须与仓库内版本一致，否则说明 tag 打在了错的提交上
+  const ref = process.env.GITHUB_REF_NAME ?? "";
+  if (ref.startsWith("v")) {
+    const tagVer = ref.slice(1);
+    const expect = workspaceVersion();
+    if (tagVer !== expect) {
+      console.error(`\n✗ tag ${ref} 与仓库版本 ${expect} 不一致`);
+      console.error("  tag 打在了错误的提交上，或忘了跑 scripts/bump-version.sh");
+      return false;
+    }
+    console.log(`✓ tag ${ref} 与仓库版本一致`);
+  }
+  return ok;
+}
+
+function cmdSet(next) {
+  if (!/^\d+\.\d+\.\d+(-[\w.]+)?$/.test(next)) {
+    fail(`版本格式不对: ${next}（期望 1.2.3 或 1.2.3-beta.1）`);
+  }
+  const prev = workspaceVersion();
+  const changes = [];
+
+  // 1) Rust workspace 真源
+  let cargo = read(WORKSPACE_CARGO);
+  cargo = cargo.replace(
+    /(\[workspace\.package\][\s\S]*?^version\s*=\s*")[^"]+(")/m,
+    `$1${next}$2`,
+  );
+  writeText(WORKSPACE_CARGO, cargo);
+  changes.push(`${WORKSPACE_CARGO} (workspace 真源)`);
+
+  // 2) JSON 文件
+  for (const f of JSON_FILES) {
+    const j = readJson(f);
+    if (f === "package-lock.json") {
+      j.version = next;
+      if (j.packages?.[""]) j.packages[""].version = next;
+      writeJson(f, j);
+      changes.push(`${f} (2 处)`);
+      continue;
+    }
+    if (f === "npm/package.json") {
+      j.version = next;
+      if (j.optionalDependencies) {
+        for (const k of Object.keys(j.optionalDependencies)) {
+          j.optionalDependencies[k] = next;
+        }
+      }
+      writeJson(f, j);
+      changes.push(`${f} (version + optionalDependencies)`);
+      continue;
+    }
+    j.version = next;
+    writeJson(f, j);
+    changes.push(f);
+  }
+
+  // 3) 平台包
+  for (const f of platformPkgs()) {
+    const j = readJson(f);
+    j.version = next;
+    writeJson(f, j);
+    changes.push(f);
+  }
+
+  console.log(`版本 ${prev} → ${next}，已更新 ${changes.length} 个文件：`);
+  for (const c of changes) console.log(`  · ${c}`);
+
+  // 4) 刷新 Cargo.lock（成员版本变了，lock 里的记录也要跟着变）
+  if (refreshCargoLock()) {
+    console.log("  · Cargo.lock 已刷新");
+  } else {
+    console.warn("⚠️ Cargo.lock 未刷新（没找到 cargo），构建前请手动跑一次 cargo metadata");
+  }
+
+  console.log("");
+  if (!cmdShow()) {
+    fail("仍有位置不一致，请检查上面的 ✗ 行");
+  }
+  console.log(`\n下一步：git add -A && git commit -m "版本 ${prev} -> ${next}"\n  然后 git tag -a v${next} && git push origin main v${next}`);
+}
+
+function refreshCargoLock() {
+  const cargo = process.env.CARGO ?? "cargo";
+  try {
+    execFileSync(cargo, ["metadata", "--format-version", "1"], {
+      cwd: ROOT,
+      stdio: "ignore",
+      env: { ...process.env, CARGO_HOME: process.env.CARGO_HOME ?? "" },
+    });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * 读已编译二进制里内嵌的版本号。
+ *
+ * ⚠️ 必须按 **UTF-16LE** 找：Windows PE 的版本资源是宽字符存的，
+ * 直接搜 `Buffer.from("0.6.0")` 一个都搜不到（会和 crossbeam-channel-0.5.16
+ * 之类的依赖路径混淆，得出"版本没更新"的错误结论）。
+ */
+function cmdBinary(path) {
+  if (!path) fail("用法: node scripts/version.mjs binary <exe路径>");
+  const buf = readFileSync(resolve(path));
+  const expect = workspaceVersion();
+  const ansi = Buffer.from(expect, "utf8");
+  const wide = Buffer.from(expect, "utf16le");
+  const nAnsi = buf.indexOf(ansi) >= 0 ? 1 : 0;
+  const nWide = buf.includes(wide) ? 1 : 0;
+  console.log(`二进制: ${path}  (${(buf.length / 1048576).toFixed(1)} MB)`);
+  console.log(`  期望版本 ${expect}`);
+  console.log(`  UTF-8    出现: ${nAnsi ? "是" : "否"}`);
+  console.log(`  UTF-16LE 出现: ${nWide ? "是" : "否"}  ← PE 版本资源用这个`);
+  if (!nWide) fail("二进制里没有找到期望版本（UTF-16LE），可能没重新编译/部署");
+  console.log("✓ 二进制版本正确");
+}
+
+// ---------------------------------------------------------------- 入口
+
+const [cmd = "show", arg] = process.argv.slice(2);
+switch (cmd) {
+  case "show":
+    process.exit(cmdShow() ? 0 : 1);
+  case "check":
+    process.exit(cmdCheck() ? 0 : 1);
+  case "set":
+    if (!arg) fail("用法: node scripts/version.mjs set <新版本>");
+    cmdSet(arg);
+    break;
+  case "binary":
+    cmdBinary(arg);
+    break;
+  default:
+    fail(`未知命令 ${cmd}（可用：show / check / set / binary）`);
+}

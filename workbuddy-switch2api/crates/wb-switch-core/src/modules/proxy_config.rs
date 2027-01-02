@@ -1,1 +1,95 @@
-Ly8gUHVyZSBjb25maWd1cmF0aW9uIHRyYW5zYWN0aW9uIHNlYW06IG5vIGFjY291bnQgYWNjZXNzLCBzb2NrZXRzLCBlbnZpcm9ubWVudCwgb3IgYXN5bmMgcnVudGltZS4KdXNlIHN0ZDo6e25ldDo6U29ja2V0QWRkciwgc3luYzo6e011dGV4LCBPbmNlTG9ja319OwoKcHViKGNyYXRlKSBmbiBsb2NrZWQ8Uj4oYWN0aW9uOiBpbXBsIEZuT25jZSgpIC0+IFIpIC0+IFIgewogICAgc3RhdGljIENPTkZJR19MT0NLOiBPbmNlTG9jazxNdXRleDwoKT4+ID0gT25jZUxvY2s6Om5ldygpOwogICAgbGV0IF9ndWFyZCA9IENPTkZJR19MT0NLLmdldF9vcl9pbml0KHx8IE11dGV4OjpuZXcoKCkpKS5sb2NrKCkKICAgICAgICAudW53cmFwX29yX2Vsc2UofHBvaXNvbmVkfCBwb2lzb25lZC5pbnRvX2lubmVyKCkpOwogICAgYWN0aW9uKCkKfQoKcHViKGNyYXRlKSBmbiBub3JtYWxpemVfbGlzdGVuKHJhdzogJnN0ciwgZGVmYXVsdDogJnN0cikgLT4gUmVzdWx0PFN0cmluZywgU3RyaW5nPiB7CiAgICBsZXQgbGlzdGVuID0gaWYgcmF3LnRyaW0oKS5pc19lbXB0eSgpIHsgZGVmYXVsdCB9IGVsc2UgeyByYXcudHJpbSgpIH07CiAgICBsZXQgYWRkcjogU29ja2V0QWRkciA9IGxpc3Rlbi5wYXJzZSgpLm1hcF9lcnIofF98IGZvcm1hdCEoIuebkeWQrOWcsOWdgOaXoOaViDoge2xpc3Rlbn3vvIjpnIDopoEgSVA656uv5Y+j77yJIikpPzsKICAgIGlmIGFkZHIucG9ydCgpID09IDAgewogICAgICAgIHJldHVybiBFcnIoIuebkeWQrOerr+WPo+W/hemhu+WcqCAx4oCTNjU1MzUg5LmL6Ze0Ii50b19zdHJpbmcoKSk7CiAgICB9CiAgICBPayhhZGRyLnRvX3N0cmluZygpKQp9CgovLy8gS2VlcCByZWFkL21lcmdlL3dyaXRlL2FwcGx5IGluIG9uZSBjcml0aWNhbCBzZWN0aW9uLiBOZWl0aGVyIHZhbGlkYXRpb24gbm9yIGRpc2sgZXJyb3JzIG1heSBhcHBseS4KcHViKGNyYXRlKSBmbiB1cGRhdGU8QywgUj4oCiAgICByZWFkOiBpbXBsIEZuT25jZSgpIC0+IFJlc3VsdDxDLCBTdHJpbmc+LAogICAgcHJlcGFyZTogaW1wbCBGbk9uY2UoJm11dCBDKSAtPiBSZXN1bHQ8KCksIFN0cmluZz4sCiAgICB3cml0ZTogaW1wbCBGbk9uY2UoJkMpIC0+IFJlc3VsdDwoKSwgU3RyaW5nPiwKICAgIGFwcGx5OiBpbXBsIEZuT25jZSgmQykgLT4gUiwKKSAtPiBSZXN1bHQ8UiwgU3RyaW5nPiB7CiAgICBsb2NrZWQofHwgewogICAgICAgIGxldCBtdXQgY2ZnID0gcmVhZCgpPzsKICAgICAgICBwcmVwYXJlKCZtdXQgY2ZnKT87CiAgICAgICAgd3JpdGUoJmNmZyk/OwogICAgICAgIE9rKGFwcGx5KCZjZmcpKQogICAgfSkKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CiAgICB1c2Ugc3RkOjp7Y2VsbDo6UmVmQ2VsbCwgZnMsIHN5bmM6OntBcmMsIEJhcnJpZXJ9LCB0aHJlYWR9OwoKICAgICNbdGVzdF0KICAgIGZuIGxpc3Rlbl9ub3JtYWxpemVzX2RlZmF1bHRzX2FuZF9yZWplY3RzX2ludmFsaWRfYWRkcmVzc2VzKCkgewogICAgICAgIGFzc2VydF9lcSEobm9ybWFsaXplX2xpc3RlbigiICAiLCAiMTI3LjAuMC4xOjc4NjMiKS51bndyYXAoKSwgIjEyNy4wLjAuMTo3ODYzIik7CiAgICAgICAgYXNzZXJ0X2VxIShub3JtYWxpemVfbGlzdGVuKCIgWzo6MV06Nzg2NCAiLCAidW51c2VkIikudW53cmFwKCksICJbOjoxXTo3ODY0Iik7CiAgICAgICAgZm9yIGJhZCBpbiBbImxvY2FsaG9zdDo3ODYzIiwgIjEyNy4wLjAuMTpiYWQiLCAiMTI3LjAuMC4xOjk5OTk5IiwgIjEyNy4wLjAuMTowIl0gewogICAgICAgICAgICBhc3NlcnQhKG5vcm1hbGl6ZV9saXN0ZW4oYmFkLCAidW51c2VkIikuaXNfZXJyKCksICJ7YmFkfSIpOwogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB2YWxpZGF0aW9uX2FuZF93cml0ZV9lcnJvcnNfY2Fubm90X2FwcGx5X29yX3BlcnNpc3RfYV9iYWRfY2hhbmdlKCkgewogICAgICAgIGxldCBldmVudHMgPSBSZWZDZWxsOjpuZXcoVmVjOjpuZXcoKSk7CiAgICAgICAgbGV0IGJhZCA9IHVwZGF0ZSgKICAgICAgICAgICAgfHwgT2soMSksCiAgICAgICAgICAgIHxffCBFcnIoImJhZCBsaXN0ZW4iLnRvX3N0cmluZygpKSwKICAgICAgICAgICAgfF98IHsgZXZlbnRzLmJvcnJvd19tdXQoKS5wdXNoKCJ3cml0ZSIpOyBPaygoKSkgfSwKICAgICAgICAgICAgfF98IGV2ZW50cy5ib3Jyb3dfbXV0KCkucHVzaCgiYXBwbHkiKSwKICAgICAgICApOwogICAgICAgIGFzc2VydF9lcSEoYmFkLnVud3JhcF9lcnIoKSwgImJhZCBsaXN0ZW4iKTsKICAgICAgICBhc3NlcnQhKGV2ZW50cy5ib3Jyb3coKS5pc19lbXB0eSgpKTsKICAgICAgICBsZXQgZmFpbGVkX3dyaXRlID0gdXBkYXRlKAogICAgICAgICAgICB8fCBPaygxKSwgfF98IE9rKCgpKSwgfF98IEVycigiZGlzayBmdWxsIi50b19zdHJpbmcoKSksCiAgICAgICAgICAgIHxffCBldmVudHMuYm9ycm93X211dCgpLnB1c2goImFwcGx5IiksCiAgICAgICAgKTsKICAgICAgICBhc3NlcnRfZXEhKGZhaWxlZF93cml0ZS51bndyYXBfZXJyKCksICJkaXNrIGZ1bGwiKTsKICAgICAgICBhc3NlcnQhKGV2ZW50cy5ib3Jyb3coKS5pc19lbXB0eSgpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBjb25jdXJyZW50X2VkaXRpb25fcGF0Y2hlc19wcmVzZXJ2ZV9sYXRlc3Rfb3RoZXJfZWRpdGlvbl9hbmRfYXBwbHlfb25seV90aGVfdGFyZ2V0KCkgewogICAgICAgIGxldCBkaXIgPSBzdGQ6OmVudjo6dGVtcF9kaXIoKS5qb2luKGZvcm1hdCEoIndiLXByb3h5LWNvbmZpZy10ZXN0LXt9LXt9Iiwgc3RkOjpwcm9jZXNzOjppZCgpLCBzdGQ6OnRpbWU6OlN5c3RlbVRpbWU6Om5vdygpLmR1cmF0aW9uX3NpbmNlKHN0ZDo6dGltZTo6VU5JWF9FUE9DSCkudW53cmFwKCkuYXNfbmFub3MoKSkpOwogICAgICAgIGZzOjpjcmVhdGVfZGlyKCZkaXIpLnVud3JhcCgpOwogICAgICAgIGxldCBwYXRoID0gZGlyLmpvaW4oInN5bnRoZXRpYy1jb25maWciKTsKICAgICAgICBmczo6d3JpdGUoJnBhdGgsICJvbGQtZG9tZXN0aWN8bmV3LWludGVybmF0aW9uYWwiKS51bndyYXAoKTsKICAgICAgICBsZXQgc3RhcnQgPSBBcmM6Om5ldyhCYXJyaWVyOjpuZXcoMykpOwogICAgICAgIGxldCBhcHBsaWVkID0gQXJjOjpuZXcoc3RkOjpzeW5jOjpNdXRleDo6bmV3KFZlYzo6bmV3KCkpKTsKICAgICAgICBsZXQgaGFuZGxlczogVmVjPF8+ID0gKDAuLjIpLm1hcCh8ZWRpdGlvbnwgewogICAgICAgICAgICBsZXQgcGF0aCA9IHBhdGguY2xvbmUoKTsgbGV0IHN0YXJ0ID0gc3RhcnQuY2xvbmUoKTsgbGV0IGFwcGxpZWQgPSBhcHBsaWVkLmNsb25lKCk7CiAgICAgICAgICAgIHRocmVhZDo6c3Bhd24obW92ZSB8fCB7CiAgICAgICAgICAgICAgICBzdGFydC53YWl0KCk7CiAgICAgICAgICAgICAgICB1cGRhdGUoCiAgICAgICAgICAgICAgICAgICAgfHwgT2soZnM6OnJlYWRfdG9fc3RyaW5nKCZwYXRoKS51bndyYXAoKS5zcGxpdCgnfCcpLm1hcChzdHI6OnRvX3N0cmluZykuY29sbGVjdDo6PFZlYzxfPj4oKSksCiAgICAgICAgICAgICAgICAgICAgfGNmZ3wgeyBjZmdbZWRpdGlvbl0gPSBpZiBlZGl0aW9uID09IDAgeyAibmV3LWRvbWVzdGljIiB9IGVsc2UgeyAibmV3ZXItaW50ZXJuYXRpb25hbCIgfS50b19zdHJpbmcoKTsgT2soKCkpIH0sCiAgICAgICAgICAgICAgICAgICAgfGNmZ3wgZnM6OndyaXRlKCZwYXRoLCBjZmcuam9pbigifCIpKS5tYXBfZXJyKHxlfCBlLnRvX3N0cmluZygpKSwKICAgICAgICAgICAgICAgICAgICB8X3wgYXBwbGllZC5sb2NrKCkudW53cmFwKCkucHVzaChlZGl0aW9uKSwKICAgICAgICAgICAgICAgICkudW53cmFwKCk7CiAgICAgICAgICAgIH0pCiAgICAgICAgfSkuY29sbGVjdCgpOwogICAgICAgIHN0YXJ0LndhaXQoKTsKICAgICAgICBmb3IgaGFuZGxlIGluIGhhbmRsZXMgeyBoYW5kbGUuam9pbigpLnVud3JhcCgpOyB9CiAgICAgICAgYXNzZXJ0X2VxIShmczo6cmVhZF90b19zdHJpbmcoJnBhdGgpLnVud3JhcCgpLCAibmV3LWRvbWVzdGljfG5ld2VyLWludGVybmF0aW9uYWwiKTsKICAgICAgICBsZXQgbXV0IGFwcGxpZWQgPSBhcHBsaWVkLmxvY2soKS51bndyYXAoKS5jbG9uZSgpOyBhcHBsaWVkLnNvcnQoKTsKICAgICAgICBhc3NlcnRfZXEhKGFwcGxpZWQsIFswLCAxXSk7CiAgICAgICAgZnM6OnJlbW92ZV9kaXJfYWxsKGRpcikudW53cmFwKCk7CiAgICB9Cn0K
+// Pure configuration transaction seam: no account access, sockets, environment, or async runtime.
+use std::{net::SocketAddr, sync::{Mutex, OnceLock}};
+
+pub(crate) fn locked<R>(action: impl FnOnce() -> R) -> R {
+    static CONFIG_LOCK: OnceLock<Mutex<()>> = OnceLock::new();
+    let _guard = CONFIG_LOCK.get_or_init(|| Mutex::new(())).lock()
+        .unwrap_or_else(|poisoned| poisoned.into_inner());
+    action()
+}
+
+pub(crate) fn normalize_listen(raw: &str, default: &str) -> Result<String, String> {
+    let listen = if raw.trim().is_empty() { default } else { raw.trim() };
+    let addr: SocketAddr = listen.parse().map_err(|_| format!("监听地址无效: {listen}（需要 IP:端口）"))?;
+    if addr.port() == 0 {
+        return Err("监听端口必须在 1–65535 之间".to_string());
+    }
+    Ok(addr.to_string())
+}
+
+/// Keep read/merge/write/apply in one critical section. Neither validation nor disk errors may apply.
+pub(crate) fn update<C, R>(
+    read: impl FnOnce() -> Result<C, String>,
+    prepare: impl FnOnce(&mut C) -> Result<(), String>,
+    write: impl FnOnce(&C) -> Result<(), String>,
+    apply: impl FnOnce(&C) -> R,
+) -> Result<R, String> {
+    locked(|| {
+        let mut cfg = read()?;
+        prepare(&mut cfg)?;
+        write(&cfg)?;
+        Ok(apply(&cfg))
+    })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::{cell::RefCell, fs, sync::{Arc, Barrier}, thread};
+
+    #[test]
+    fn listen_normalizes_defaults_and_rejects_invalid_addresses() {
+        assert_eq!(normalize_listen("  ", "127.0.0.1:7863").unwrap(), "127.0.0.1:7863");
+        assert_eq!(normalize_listen(" [::1]:7864 ", "unused").unwrap(), "[::1]:7864");
+        for bad in ["localhost:7863", "127.0.0.1:bad", "127.0.0.1:99999", "127.0.0.1:0"] {
+            assert!(normalize_listen(bad, "unused").is_err(), "{bad}");
+        }
+    }
+
+    #[test]
+    fn validation_and_write_errors_cannot_apply_or_persist_a_bad_change() {
+        let events = RefCell::new(Vec::new());
+        let bad = update(
+            || Ok(1),
+            |_| Err("bad listen".to_string()),
+            |_| { events.borrow_mut().push("write"); Ok(()) },
+            |_| events.borrow_mut().push("apply"),
+        );
+        assert_eq!(bad.unwrap_err(), "bad listen");
+        assert!(events.borrow().is_empty());
+        let failed_write = update(
+            || Ok(1), |_| Ok(()), |_| Err("disk full".to_string()),
+            |_| events.borrow_mut().push("apply"),
+        );
+        assert_eq!(failed_write.unwrap_err(), "disk full");
+        assert!(events.borrow().is_empty());
+    }
+
+    #[test]
+    fn concurrent_edition_patches_preserve_latest_other_edition_and_apply_only_the_target() {
+        let dir = std::env::temp_dir().join(format!("wb-proxy-config-test-{}-{}", std::process::id(), std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).unwrap().as_nanos()));
+        fs::create_dir(&dir).unwrap();
+        let path = dir.join("synthetic-config");
+        fs::write(&path, "old-domestic|new-international").unwrap();
+        let start = Arc::new(Barrier::new(3));
+        let applied = Arc::new(std::sync::Mutex::new(Vec::new()));
+        let handles: Vec<_> = (0..2).map(|edition| {
+            let path = path.clone(); let start = start.clone(); let applied = applied.clone();
+            thread::spawn(move || {
+                start.wait();
+                update(
+                    || Ok(fs::read_to_string(&path).unwrap().split('|').map(str::to_string).collect::<Vec<_>>()),
+                    |cfg| { cfg[edition] = if edition == 0 { "new-domestic" } else { "newer-international" }.to_string(); Ok(()) },
+                    |cfg| fs::write(&path, cfg.join("|")).map_err(|e| e.to_string()),
+                    |_| applied.lock().unwrap().push(edition),
+                ).unwrap();
+            })
+        }).collect();
+        start.wait();
+        for handle in handles { handle.join().unwrap(); }
+        assert_eq!(fs::read_to_string(&path).unwrap(), "new-domestic|newer-international");
+        let mut applied = applied.lock().unwrap().clone(); applied.sort();
+        assert_eq!(applied, [0, 1]);
+        fs::remove_dir_all(dir).unwrap();
+    }
+}

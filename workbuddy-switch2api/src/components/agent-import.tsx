@@ -1,1 +1,273 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VSZWYsIHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBDaGVjaywgQ29weSwgTG9hZGVyMiwgUmVmcmVzaEN3IH0gZnJvbSAibHVjaWRlLXJlYWN0IjsKaW1wb3J0IHsgQnV0dG9uIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2J1dHRvbiI7CmltcG9ydCB7IENhcmQsIENhcmRDb250ZW50IH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2NhcmQiOwppbXBvcnQgKiBhcyBhcGkgZnJvbSAiQC9saWIvYXBpIjsKaW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwppbXBvcnQgdHlwZSB7IFByb3h5RW5kcG9pbnQsIFByb3h5TW9kZWxzRWRpdGlvbiB9IGZyb20gIkAvbGliL3R5cGVzIjsKaW1wb3J0IHsgY24gfSBmcm9tICJAL2xpYi91dGlscyI7Cgp0eXBlIEFnZW50ID0gYXBpLkFnZW50SW1wb3J0UmVxdWVzdFsiYWdlbnQiXTsKaW50ZXJmYWNlIEltcG9ydEZlZWRiYWNrIHsKICBhZ2VudDogQWdlbnQ7CiAgbW9kZWw6IHN0cmluZzsKICByZXZpc2lvbj86IHN0cmluZzsKICBjcmVkZW50aWFsOiBLZXlJZGVudGl0eTsKICByZXN1bHQ/OiBhcGkuQWdlbnRJbXBvcnRSZXN1bHQ7CiAgZXJyb3I/OiBzdHJpbmc7CiAgY29waWVkPzogYm9vbGVhbjsKICBjb25mbGljdD86IGJvb2xlYW47Cn0KaW50ZXJmYWNlIEtleUlkZW50aXR5IHsKICBraW5kOiAibWFpbiIgfCAiZXh0cmEiIHwgIm5vbmUiOwogIHZhbHVlOiBzdHJpbmc7Cn0KaW50ZXJmYWNlIEtleU9wdGlvbiB7CiAgdmFsdWU6IHN0cmluZzsKICBsYWJlbDogc3RyaW5nOwogIGlkZW50aXR5OiBLZXlJZGVudGl0eTsKfQoKaW50ZXJmYWNlIFByb3BzIHsKICBlZGl0aW9uOiBhcGkuQWdlbnRJbXBvcnRSZXF1ZXN0WyJlZGl0aW9uIl07CiAgZW5kcG9pbnQ6IFByb3h5RW5kcG9pbnQ7CiAgY2F0YWxvZz86IFByb3h5TW9kZWxzRWRpdGlvbjsKICBzZWxlY3RlZDogc3RyaW5nOwogIHNldFNlbGVjdGVkOiAobW9kZWw6IHN0cmluZykgPT4gdm9pZDsKICBwZW5kaW5nOiBib29sZWFuOwogIHNldFBlbmRpbmc6IChwZW5kaW5nOiBib29sZWFuKSA9PiB2b2lkOwogIHJ1bm5pbmc6IGJvb2xlYW47CiAgZGlydHk6IGJvb2xlYW47CiAgbG9hZGluZzogYm9vbGVhbjsKICByZWZyZXNoOiAoKSA9PiB2b2lkOwogIGNvbmZpZ3VyZTogKCkgPT4gdm9pZDsKfQoKY29uc3QgZXJyb3JzOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+ID0gewogIGR1cGxpY2F0ZUtleTogIuaJgOmAiSBLZXkg5LiO5YW25LuWIEtleSDph43lpI3vvIzor7flhYjkv67mlLnlj43ku6PphY3nva7jgIIiLAogIGludmFsaWRDb25maWc6ICLphY3nva7mlofku7bmoLzlvI/lvILluLjjgILor7fmo4Dmn6Xmlofku7bmmK/lkKbkuLrmoIflh4YgSlNPTiDlr7nosaHjgIIiLAogIGNvbmZsaWN0OiAi5ZCM5ZCN5o+Q5L6b5ZWG5oiW5qih5Z6L5bey5pyJ5YW25LuW6YWN572u77yM6K+35YWI5qOA5p+lIE9wZW5Db2RlIOmFjee9ruaWh+S7tuOAgiIsCiAgY2hhbmdlZDogIumFjee9ruW3suWPmOabtO+8jOivt+mHjeaWsOi/m+WFpeW9k+WJjemhtemdouW5tuehruiupOaJgOmAiSBLZXnjgIIiLAogIHJlc3RyaWN0ZWQ6ICLov5nmioogS2V5IOaXoOadg+S9v+eUqOivpeaooeWei++8jOivt+mAieaLqeWFtuS7liBLZXnjgIIiLAogIGludmFsaWRLZXk6ICLov5nmioogS2V5IOWQq+acieWuouaIt+err+aXoOazleWkhOeQhueahOWtl+espu+8jOivt+abtOaNoiBLZXnjgIIiLAogIGFkZHJlc3M6ICLor7fkvb/nlKjmnKzmnLrlm57njq/lnLDlnYDmiJbpgJrphY3nm5HlkKzlnLDlnYDjgIIiLAogIGludmFsaWRNb2RlbDogIuivt+mAieaLqeacieaViOeahOaooeWeiyBJROOAgiIsCiAgdW5zYWZlUGF0aDogIumFjee9rui3r+W+hOW8guW4uO+8jOivt+ajgOafpeebruW9leWSjOaWh+S7tuaYr+WQpuS4uuespuWPt+mTvuaOpeOAgiIsCiAgY29uZmlnRGlyZWN0b3J5OiAi5a6i5oi356uv6YWN572u55uu5b2V5L2/55So5LqG55u45a+56Lev5b6E77yM6K+35pS55Li657ud5a+56Lev5b6E5ZCO6YeN5ZCv44CCIiwKICBtb2RlbENvbmZsaWN0OiAi6K+l5a6i5oi356uv5bey5pyJ5ZCMIElEIOaooeWei++8jOmFjee9ruS4juacrOasoeWvvOWFpeS4jeWFvOWuueOAguehruiupOWQjuWPr+Wkh+S7veW5tuabv+aNouOAgiIsCn07CgpmdW5jdGlvbiBjbGllbnRPcmlnaW4obGlzdGVuOiBzdHJpbmcpIHsKICB0cnkgewogICAgY29uc3QgdXJsID0gbmV3IFVSTCgnaHR0cDovLycgKyBsaXN0ZW4pOwogICAgaWYgKHVybC5ob3N0bmFtZSA9PT0gJzAuMC4wLjAnKSB1cmwuaG9zdG5hbWUgPSAnMTI3LjAuMC4xJzsKICAgIGlmICh1cmwuaG9zdG5hbWUgPT09ICdbOjpdJykgdXJsLmhvc3RuYW1lID0gJ1s6OjFdJzsKICAgIHJldHVybiB1cmwub3JpZ2luOwogIH0gY2F0Y2ggeyByZXR1cm4gJyc7IH0KfQoKY29uc3Qgc2VsZWN0U3R5bGUgPSAiaC05IHctZnVsbCBtaW4tdy0wIHRydW5jYXRlIHJvdW5kZWQtbWQgYm9yZGVyIGJvcmRlci1pbnB1dCBiZy1iYWNrZ3JvdW5kIHB4LTIgdGV4dC1zbSBmb2N1cy12aXNpYmxlOnJpbmctMiBmb2N1cy12aXNpYmxlOnJpbmctcmluZy81MCI7CmZ1bmN0aW9uIHBvc2l0aXZlVG9rZW5MaW1pdCh2YWx1ZT86IG51bWJlcikgewogIHJldHVybiB2YWx1ZSAhPT0gdW5kZWZpbmVkICYmIE51bWJlci5pc1NhZmVJbnRlZ2VyKHZhbHVlKSAmJiB2YWx1ZSA+IDAgPyB2YWx1ZSA6IHVuZGVmaW5lZDsKfQpjb25zdCBhZ2VudHM6IFJlY29yZDxBZ2VudCwgeyBuYW1lOiBzdHJpbmc7IHByb3RvY29sOiBzdHJpbmcgfT4gPSB7CiAgb3BlbmNvZGU6IHsgbmFtZTogIk9wZW5Db2RlIiwgcHJvdG9jb2w6ICJDaGF0IENvbXBsZXRpb25zIiB9LAogIGNsYXVkZTogeyBuYW1lOiAiQ2xhdWRlIENvZGUiLCBwcm90b2NvbDogIkFudGhyb3BpYyBNZXNzYWdlcyIgfSwKICBjb2RlYnVkZHk6IHsgbmFtZTogIkNvZGVCdWRkeSBJREUiLCBwcm90b2NvbDogIkNoYXQgQ29tcGxldGlvbnMiIH0sCiAgImNvZGVidWRkeS1jbGkiOiB7IG5hbWU6ICJDb2RlQnVkZHkgQ0xJIiwgcHJvdG9jb2w6ICJDaGF0IENvbXBsZXRpb25zIiB9LAogIHdvcmtidWRkeTogeyBuYW1lOiAiV29ya0J1ZGR5IiwgcHJvdG9jb2w6ICJDaGF0IENvbXBsZXRpb25zIiB9LAp9OwoKZXhwb3J0IGZ1bmN0aW9uIEFnZW50SW1wb3J0KHsKICBlZGl0aW9uLCBlbmRwb2ludCwgY2F0YWxvZywgc2VsZWN0ZWQsIHNldFNlbGVjdGVkLCBwZW5kaW5nLCBzZXRQZW5kaW5nLAogIHJ1bm5pbmcsIGRpcnR5LCBsb2FkaW5nLCByZWZyZXNoLCBjb25maWd1cmUsCn06IFByb3BzKSB7CiAgY29uc3QgYWx0ZXJuYXRpdmVzOiBLZXlPcHRpb25bXSA9IChlbmRwb2ludC5hcGlfa2V5cyA/PyBbXSkuZmxhdE1hcCgoa2V5LCBpbmRleCkgPT4ga2V5LmtleS50cmltKCkKICAgID8gW3sgdmFsdWU6IFN0cmluZyhpbmRleCksIGxhYmVsOiBrZXkubm90ZT8udHJpbSgpIHx8IHQoIumineWkliBLZXkge259IiwgeyBuOiBpbmRleCArIDEgfSksIGlkZW50aXR5OiB7IGtpbmQ6ICJleHRyYSIgYXMgY29uc3QsIHZhbHVlOiBrZXkua2V5IH0gfV0gOiBbXSk7CiAgY29uc3Qga2V5czogS2V5T3B0aW9uW10gPSBlbmRwb2ludC5hcGlfa2V5LnRyaW0oKQogICAgPyBbeyB2YWx1ZTogIm1haW4iLCBsYWJlbDogdCgi5Li7IEtleSIpLCBpZGVudGl0eTogeyBraW5kOiAibWFpbiIsIHZhbHVlOiBlbmRwb2ludC5hcGlfa2V5IH0gfSwgLi4uYWx0ZXJuYXRpdmVzXQogICAgOiBhbHRlcm5hdGl2ZXM7CiAgY29uc3QgcmVxdWlyZXNLZXkgPSBrZXlzLmxlbmd0aCA+IDA7CiAgaWYgKCFyZXF1aXJlc0tleSkga2V5cy5wdXNoKHsgdmFsdWU6ICJub25lIiwgbGFiZWw6IHQoIuS4jemJtOadgyIpLCBpZGVudGl0eTogeyBraW5kOiAibm9uZSIsIHZhbHVlOiAiIiB9IH0pOwogIGNvbnN0IFthZ2VudCwgc2V0QWdlbnRdID0gdXNlU3RhdGU8QWdlbnQ+KCJvcGVuY29kZSIpOwogIC8vIE1hdGNoIGEgc2VsZWN0ZWQgY3JlZGVudGlhbCBieSBpZGVudGl0eSBhZnRlciBzYXZlZCByb3dzIG1vdmUgb3IgZGlzYXBwZWFyLgogIGNvbnN0IFtrZXlDaG9pY2UsIHNldEtleUNob2ljZV0gPSB1c2VTdGF0ZTxLZXlJZGVudGl0eT4oKCkgPT4ga2V5c1swXS5pZGVudGl0eSk7CiAgY29uc3QgW2ZlZWRiYWNrLCBzZXRGZWVkYmFja10gPSB1c2VTdGF0ZTxJbXBvcnRGZWVkYmFjayB8IG51bGw+KG51bGwpOwogIGNvbnN0IHdyaXRpbmcgPSB1c2VSZWYoZmFsc2UpOwogIGNvbnN0IGRlc2t0b3AgPSBhcGkuaXNEZXNrdG9wKCkgJiYgIWFwaS5pc0RlbW9Nb2RlKCk7CiAgLy8gQSByb3V0ZWQgY2F0YWxvZyBhbHJlYWR5IGluY2x1ZGVzIHRoZSBhbGxvd2VkIGFsaWFzZXMgYW5kIGV4dHJhIG1vZGVscy4KICAvLyBSZWNvbnN0cnVjdGluZyBpdCBsb2NhbGx5IGNvdWxkIHJlaW50cm9kdWNlIHBhaWQgb3IgY2xvdWQtb25seSBlbnRyaWVzLgogIGNvbnN0IG1vZGVscyA9IGVuZHBvaW50Lm1vZGVsX3JvdXRpbmcgPyAoY2F0YWxvZz8ubW9kZWxzID8/IFtdKSA6IEFycmF5LmZyb20obmV3IFNldChbCiAgICAuLi4oY2F0YWxvZz8ubW9kZWxzID8/IFtdKSwKICAgIC4uLihlbmRwb2ludC5leHRyYV9tb2RlbHMgPz8gW10pLCAuLi5PYmplY3Qua2V5cyhlbmRwb2ludC5hbGlhc2VzID8/IHt9KSwKICBdKSk7CiAgLy8gUmVtZW1iZXIgdGhlIGZpcnN0IHVzYWJsZSBkZWZhdWx0IGp1c3QgbGlrZSBhbiBleHBsaWNpdCBjaG9pY2UgYWNyb3NzIHJlZnJlc2hlcy4KICBjb25zdCBtb2RlbCA9IHNlbGVjdGVkIHx8ICghbG9hZGluZyAmJiBtb2RlbHNbMF0pIHx8ICIiOwogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAoIXNlbGVjdGVkICYmIG1vZGVsKSBzZXRTZWxlY3RlZChtb2RlbCk7CiAgfSwgW3NlbGVjdGVkLCBtb2RlbCwgc2V0U2VsZWN0ZWRdKTsKICBjb25zdCB2YWxpZE1vZGVsID0gISFtb2RlbCAmJiBtb2RlbHMuaW5jbHVkZXMobW9kZWwpOwogIGNvbnN0IHsgcmVzdWx0LCBlcnJvciwgY29waWVkLCBjb25mbGljdCB9ID0gdmFsaWRNb2RlbCAmJiBmZWVkYmFjaz8uYWdlbnQgPT09IGFnZW50CiAgICAmJiBmZWVkYmFjay5tb2RlbCA9PT0gbW9kZWwgJiYgZmVlZGJhY2sucmV2aXNpb24gPT09IGVuZHBvaW50LmltcG9ydFJldmlzaW9uCiAgICAmJiBmZWVkYmFjay5jcmVkZW50aWFsLmtpbmQgPT09IGtleUNob2ljZS5raW5kICYmIGZlZWRiYWNrLmNyZWRlbnRpYWwudmFsdWUgPT09IGtleUNob2ljZS52YWx1ZSA/IGZlZWRiYWNrIDoge307CiAgY29uc3QgY2hvc2VuID0ga2V5cy5maW5kKGtleSA9PiBrZXkuaWRlbnRpdHkua2luZCA9PT0ga2V5Q2hvaWNlLmtpbmQgJiYga2V5LmlkZW50aXR5LnZhbHVlID09PSBrZXlDaG9pY2UudmFsdWUpOwogIGNvbnN0IGNob2ljZSA9IGNob3Nlbj8udmFsdWUgPz8gIiI7CiAgY29uc3Qga2V5SW5kZXggPSBjaG9pY2UgJiYgY2hvaWNlICE9PSAibWFpbiIgJiYgY2hvaWNlICE9PSAibm9uZSIgPyBOdW1iZXIoY2hvaWNlKSA6IG51bGw7CiAgY29uc3QgY2xhdWRlID0gYWdlbnQgPT09ICJjbGF1ZGUiOwogIGNvbnN0IGN1c3RvbU1vZGVscyA9IGFnZW50ID09PSAiY29kZWJ1ZGR5IiB8fCBhZ2VudCA9PT0gImNvZGVidWRkeS1jbGkiIHx8IGFnZW50ID09PSAid29ya2J1ZGR5IjsKICBjb25zdCBwcm9maWxlID0gJy53Yi1zd2l0Y2gvYWdlbnRzL2NsYXVkZS0nICsgZWRpdGlvbiArICcuanNvbic7CiAgY29uc3QgY29tbWFuZCA9ICdjbGF1ZGUgLS1zZXR0aW5ncyAiJEhPTUUvJyArIHByb2ZpbGUgKyAnIic7CiAgY29uc3QgZGVzdGluYXRpb24gPSBhZ2VudCA9PT0gImNvZGVidWRkeSIgfHwgYWdlbnQgPT09ICJjb2RlYnVkZHktY2xpIiA/ICJ+Ly5jb2RlYnVkZHkvbW9kZWxzLmpzb24iCiAgICA6IGFnZW50ID09PSAid29ya2J1ZGR5IiA/IChlZGl0aW9uID09PSAiaW50ZXJuYXRpb25hbCIgPyAifi8ud29ya2J1ZGR5LWFpL21vZGVscy5qc29uIiA6ICJ+Ly53b3JrYnVkZHkvbW9kZWxzLmpzb24iKQogICAgOiBjbGF1ZGUgPyAnfi8nICsgcHJvZmlsZSA6IHQoIk9wZW5Db2RlIOmFjee9ruebruW9leS4i+eahCBvcGVuY29kZS5qc29uIik7CiAgY29uc3QgZGlzYWJsZWQgPSAhZGVza3RvcCB8fCBkaXJ0eSB8fCAhcnVubmluZyB8fCAhdmFsaWRNb2RlbCB8fCAhY2hvc2VuIHx8IGxvYWRpbmcgfHwgcGVuZGluZyB8fCAhZW5kcG9pbnQuaW1wb3J0UmV2aXNpb247CgogIGZ1bmN0aW9uIGNsZWFyRmVlZGJhY2soKSB7CiAgICBzZXRGZWVkYmFjayhudWxsKTsKICB9CgogIC8vIFRoZSBjYXRhbG9nIGNhbiBjaGFuZ2UgdGhlIHNlbGVjdGlvbiB3aXRob3V0IGZpcmluZyB0aGUgZm9ybSdzIGNoYW5nZSBldmVudC4KICB1c2VFZmZlY3QoKCkgPT4gewogICAgaWYgKGZlZWRiYWNrICYmIChmZWVkYmFjay5tb2RlbCAhPT0gbW9kZWwgfHwgIXZhbGlkTW9kZWwgfHwgZmVlZGJhY2sucmV2aXNpb24gIT09IGVuZHBvaW50LmltcG9ydFJldmlzaW9uKSkgc2V0RmVlZGJhY2sobnVsbCk7CiAgfSwgW2ZlZWRiYWNrLCBtb2RlbCwgdmFsaWRNb2RlbCwgZW5kcG9pbnQuaW1wb3J0UmV2aXNpb25dKTsKCiAgYXN5bmMgZnVuY3Rpb24gd3JpdGUocmVwbGFjZUV4aXN0aW5nID0gZmFsc2UpIHsKICAgIGlmIChkaXNhYmxlZCB8fCB3cml0aW5nLmN1cnJlbnQgfHwgIWVuZHBvaW50LmltcG9ydFJldmlzaW9uKSByZXR1cm47CiAgICBpZiAocmVwbGFjZUV4aXN0aW5nICYmICghY3VzdG9tTW9kZWxzIHx8ICFjb25mbGljdCkpIHJldHVybjsKICAgIHdyaXRpbmcuY3VycmVudCA9IHRydWU7CiAgICBzZXRQZW5kaW5nKHRydWUpOwogICAgY2xlYXJGZWVkYmFjaygpOwogICAgdHJ5IHsKICAgICAgY29uc3QgcmVxdWVzdDogYXBpLkFnZW50SW1wb3J0UmVxdWVzdCA9IHsgYWdlbnQsIG1vZGVsLCBlZGl0aW9uLCBsaXN0ZW46IGVuZHBvaW50Lmxpc3Rlbiwga2V5SW5kZXgsIHJldmlzaW9uOiBlbmRwb2ludC5pbXBvcnRSZXZpc2lvbiB9OwogICAgICBpZiAoY3VzdG9tTW9kZWxzKSB7CiAgICAgICAgY29uc3QgbWV0YSA9IGNhdGFsb2c/Lm1vZGVsc01ldGE/Llttb2RlbF07CiAgICAgICAgaWYgKG1ldGEpIHJlcXVlc3QuY2FwYWJpbGl0aWVzID0gewogICAgICAgICAgY29udGV4dExlbmd0aDogcG9zaXRpdmVUb2tlbkxpbWl0KG1ldGEuY29udGV4dF9sZW5ndGgpLCBtYXhPdXRwdXRUb2tlbnM6IHBvc2l0aXZlVG9rZW5MaW1pdChtZXRhLm1heF9vdXRwdXRfdG9rZW5zKSwKICAgICAgICAgIHN1cHBvcnRzVG9vbENhbGw6IG1ldGEuc3VwcG9ydHNfdG9vbF9jYWxsLCBzdXBwb3J0c0ltYWdlczogbWV0YS5zdXBwb3J0c19pbWFnZXMsIHN1cHBvcnRzUmVhc29uaW5nOiBtZXRhLnN1cHBvcnRzX3JlYXNvbmluZywKICAgICAgICB9OwogICAgICAgIGlmIChyZXBsYWNlRXhpc3RpbmcpIHJlcXVlc3QucmVwbGFjZUV4aXN0aW5nID0gdHJ1ZTsKICAgICAgfQogICAgICBjb25zdCBzYXZlZCA9IGF3YWl0IGFwaS5pbXBvcnRBZ2VudE1vZGVsKHJlcXVlc3QpOwogICAgICBzZXRGZWVkYmFjayh7IGFnZW50LCBtb2RlbCwgY3JlZGVudGlhbDoga2V5Q2hvaWNlLCByZXZpc2lvbjogZW5kcG9pbnQuaW1wb3J0UmV2aXNpb24sIHJlc3VsdDogc2F2ZWQgfSk7CiAgICB9IGNhdGNoIChlKSB7CiAgICAgIGNvbnN0IGNvZGUgPSBhcGkuYXNFcnJvcihlKTsKICAgICAgY29uc3QgbWVzc2FnZSA9IE9iamVjdC5wcm90b3R5cGUuaGFzT3duUHJvcGVydHkuY2FsbChlcnJvcnMsIGNvZGUpCiAgICAgICAgPyBlcnJvcnNbY29kZV0KICAgICAgICA6ICLlhpnlhaXlpLHotKXvvIzor7fmo4Dmn6XphY3nva7nm67lvZXnmoTmnYPpmZDlkozlj6/nlKjnqbrpl7TjgIIiOwogICAgICBzZXRGZWVkYmFjayh7IGFnZW50LCBtb2RlbCwgY3JlZGVudGlhbDoga2V5Q2hvaWNlLCByZXZpc2lvbjogZW5kcG9pbnQuaW1wb3J0UmV2aXNpb24sIGVycm9yOiBtZXNzYWdlLCBjb25mbGljdDogY29kZSA9PT0gIm1vZGVsQ29uZmxpY3QiIH0pOwogICAgfSBmaW5hbGx5IHsKICAgICAgd3JpdGluZy5jdXJyZW50ID0gZmFsc2U7CiAgICAgIHNldFBlbmRpbmcoZmFsc2UpOwogICAgfQogIH0KCiAgYXN5bmMgZnVuY3Rpb24gY29weUNvbW1hbmQoKSB7CiAgICBpZiAoIXJlc3VsdCkgcmV0dXJuOwogICAgbGV0IHN1Y2Nlc3MgPSBmYWxzZTsKICAgIHRyeSB7CiAgICAgIGF3YWl0IG5hdmlnYXRvci5jbGlwYm9hcmQud3JpdGVUZXh0KGNvbW1hbmQpOwogICAgICBzdWNjZXNzID0gdHJ1ZTsKICAgIH0gY2F0Y2ggewogICAgICAvLyBDbGlwYm9hcmQgYWNjZXNzIGNhbiBiZSBkZW5pZWQgYnkgdGhlIGRlc2t0b3Agd2Vidmlldy4KICAgIH0KICAgIC8vIEEgbGF0ZSBjbGlwYm9hcmQgcmVzcG9uc2UgYmVsb25ncyBvbmx5IHRvIHRoZSBpbXBvcnQgdGhhdCBpbml0aWF0ZWQgaXQuCiAgICBzZXRGZWVkYmFjayhjdXJyZW50ID0+IGN1cnJlbnQ/LnJlc3VsdCA9PT0gcmVzdWx0CiAgICAgID8geyAuLi5jdXJyZW50LCBjb3BpZWQ6IHN1Y2Nlc3MsIGVycm9yOiBzdWNjZXNzID8gdW5kZWZpbmVkIDogIuWkjeWItuWksei0pSIgfQogICAgICA6IGN1cnJlbnQpOwogIH0KCiAgcmV0dXJuICgKICAgIDxDYXJkIGNsYXNzTmFtZT0ibWluLXctMCByb3VuZGVkLXhsIHNoYWRvdy1ub25lIj4KICAgICAgPENhcmRDb250ZW50IGNsYXNzTmFtZT0ic3BhY2UteS00IHAtNCBzbTpwLTUiPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWJldHdlZW4gZ2FwLTIiPgogICAgICAgICAgPGgyIGNsYXNzTmFtZT0idGV4dC1zbSBmb250LXNlbWlib2xkIj57dCgi5a+85YWl5YiwIEFnZW50Iil9PC9oMj4KICAgICAgICAgIDxCdXR0b24gdmFyaWFudD0iZ2hvc3QiIHNpemU9InNtIiBkaXNhYmxlZD17bG9hZGluZyB8fCBwZW5kaW5nfSBvbkNsaWNrPXsoKSA9PiB7IGNsZWFyRmVlZGJhY2soKTsgcmVmcmVzaCgpOyB9fT4KICAgICAgICAgICAgPFJlZnJlc2hDdyBjbGFzc05hbWU9e2NuKCJzaXplLTMuNSIsIGxvYWRpbmcgJiYgImFuaW1hdGUtc3BpbiIpfSAvPnt0KCLliLfmlrDmqKHlnosiKX0KICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIGdyaWQtY29scy0yIGdhcC0yIHhsOmdyaWQtY29scy0zIiByb2xlPSJncm91cCIgYXJpYS1sYWJlbD17dCgi6YCJ5oupIEFnZW50Iil9PgogICAgICAgICAgeyhPYmplY3Qua2V5cyhhZ2VudHMpIGFzIEFnZW50W10pLm1hcCgoaXRlbSkgPT4gKAogICAgICAgICAgICA8YnV0dG9uIGtleT17aXRlbX0gdHlwZT0iYnV0dG9uIiBkaXNhYmxlZD17cGVuZGluZ30gYXJpYS1wcmVzc2VkPXthZ2VudCA9PT0gaXRlbX0KICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB7IHNldEFnZW50KGl0ZW0pOyBjbGVhckZlZWRiYWNrKCk7IH19CiAgICAgICAgICAgICAgY2xhc3NOYW1lPXtjbigidWktcHJlc3MgbWluLXctMCBjdXJzb3ItcG9pbnRlciByb3VuZGVkLWxnIGJvcmRlciBweC0zIHB5LTIuNSB0ZXh0LWxlZnQgZm9jdXMtdmlzaWJsZTpyaW5nLTIgZm9jdXMtdmlzaWJsZTpyaW5nLXJpbmcvNTAiLAogICAgICAgICAgICAgICAgYWdlbnQgPT09IGl0ZW0gPyAiYm9yZGVyLXByaW1hcnkvNjAgYmctcHJpbWFyeS81IiA6ICJib3JkZXItYm9yZGVyIGhvdmVyOmJnLW11dGVkLzYwIil9PgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1iZXR3ZWVuIGdhcC0xIHRleHQtc20gZm9udC1tZWRpdW0iPgogICAgICAgICAgICAgICAge2FnZW50c1tpdGVtXS5uYW1lfQogICAgICAgICAgICAgICAge2l0ZW0gPT09IGFnZW50ICYmIDxDaGVjayBjbGFzc05hbWU9InNpemUtMy41IHNocmluay0wIHRleHQtcHJpbWFyeSIgLz59CiAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0ibXQtMC41IGJsb2NrIHRleHQteHMgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57YWdlbnRzW2l0ZW1dLnByb3RvY29sfTwvc3Bhbj4KICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICApKX0KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZ3JpZCBnYXAtMyBzbTpncmlkLWNvbHMtW21pbm1heCgwLDNmcilfbWlubWF4KDAsMmZyKV0iPgogICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT0ibWluLXctMCBzcGFjZS15LTEuNSB0ZXh0LXhzIGZvbnQtbWVkaXVtIj4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJibG9jayI+e3QoIuaooeWeiyBJRCIpfTwvc3Bhbj4KICAgICAgICAgICAgPHNlbGVjdCBhcmlhLWxhYmVsPXt0KCLmqKHlnosgSUQiKX0gdmFsdWU9e3ZhbGlkTW9kZWwgPyBtb2RlbCA6ICIifSBjbGFzc05hbWU9e3NlbGVjdFN0eWxlfSBkaXNhYmxlZD17bG9hZGluZyB8fCBwZW5kaW5nIHx8ICFtb2RlbHMubGVuZ3RofQogICAgICAgICAgICAgIG9uQ2hhbmdlPXtlID0+IHsgc2V0U2VsZWN0ZWQoZS50YXJnZXQudmFsdWUpOyBjbGVhckZlZWRiYWNrKCk7IH19PgogICAgICAgICAgICAgIHshdmFsaWRNb2RlbCAmJiA8b3B0aW9uIHZhbHVlPSIiIGRpc2FibGVkPntsb2FkaW5nID8gdCgi5Yqg6L295Lit4oCmIikgOiBtb2RlbHMubGVuZ3RoID8gdCgi6K+36YeN5paw6YCJ5oup5qih5Z6LIikgOiB0KCLmsqHmnInmi4nliLDku7vkvZXmqKHlnovjgIIiKX08L29wdGlvbj59CiAgICAgICAgICAgICAge21vZGVscy5tYXAoaWQgPT4gPG9wdGlvbiBrZXk9e2lkfSB2YWx1ZT17aWR9PntpZH08L29wdGlvbj4pfQogICAgICAgICAgICA8L3NlbGVjdD4KICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPSJtaW4tdy0wIHNwYWNlLXktMS41IHRleHQteHMgZm9udC1tZWRpdW0iPgogICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImJsb2NrIj5BUEkgS2V5PC9zcGFuPgogICAgICAgICAgICA8c2VsZWN0IGFyaWEtbGFiZWw9IkFQSSBLZXkiIHZhbHVlPXtjaG9pY2V9IGNsYXNzTmFtZT17c2VsZWN0U3R5bGV9IGRpc2FibGVkPXtwZW5kaW5nfQogICAgICAgICAgICAgIG9uQ2hhbmdlPXtlID0+IHsKICAgICAgICAgICAgICAgIGNvbnN0IGtleSA9IGtleXMuZmluZChpdGVtID0+IGl0ZW0udmFsdWUgPT09IGUudGFyZ2V0LnZhbHVlKTsKICAgICAgICAgICAgICAgIGlmIChrZXkpIHNldEtleUNob2ljZShrZXkuaWRlbnRpdHkpOwogICAgICAgICAgICAgICAgY2xlYXJGZWVkYmFjaygpOwogICAgICAgICAgICAgIH19PgogICAgICAgICAgICAgIHshY2hvc2VuICYmIDxvcHRpb24gdmFsdWU9IiIgZGlzYWJsZWQ+e3QoIuivt+mAieaLqSIpfTwvb3B0aW9uPn0KICAgICAgICAgICAgICB7a2V5cy5tYXAoayA9PiA8b3B0aW9uIGtleT17ay52YWx1ZX0gdmFsdWU9e2sudmFsdWV9PntrLmxhYmVsfTwvb3B0aW9uPil9CiAgICAgICAgICAgIDwvc2VsZWN0PgogICAgICAgICAgPC9sYWJlbD4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic3BhY2UteS0xLjUgcm91bmRlZC1sZyBiZy1tdXRlZC81MCBweC0zIHB5LTIuNSB0ZXh0LXhzIGxlYWRpbmctNSI+CiAgICAgICAgICA8Y29kZSBjbGFzc05hbWU9ImJsb2NrIGJyZWFrLWFsbCI+e2NsaWVudE9yaWdpbihlbmRwb2ludC5saXN0ZW4pfXtjbGF1ZGUgPyAiIiA6IGN1c3RvbU1vZGVscyA/ICIvdjEvY2hhdC9jb21wbGV0aW9ucyIgOiAiL3YxIn08L2NvZGU+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iYnJlYWstYWxsIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAgICAgIHsoYWdlbnQgPT09ICJjb2RlYnVkZHktY2xpIiB8fCBhZ2VudCA9PT0gIndvcmtidWRkeSIpICYmIDw+e3QoIum7mOiupOi3r+W+hCIpfSDCtyA8Lz59e2Rlc3RpbmF0aW9ufQogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8cD57Y2xhdWRlID8gdCgi5L2/55So54us56uL5ZCv5Yqo6YWN572u77yM5q+P5Liq54mI5pys5L+d5a2Y5LiA5Liq5qih5Z6L44CCIikgOiB0KCLmt7vliqDliLDmqKHlnovliJfooajvvIzkv53nlZnlvZPliY3pu5jorqTmqKHlnovjgIIiKX08L3A+CiAgICAgICAgICB7YWdlbnQgPT09ICJjb2RlYnVkZHkiICYmIDxwPnt0KCJDb2RlQnVkZHkgSURFIOWSjCBDTEkg5YWx55So5q2k6YWN572u44CC6aG555uu57qnIG1vZGVscy5qc29uIOWPr+S7peimhueblueUqOaIt+e6p+mFjee9ruOAgiIpfTwvcD59CiAgICAgICAgICB7YWdlbnQgPT09ICJjb2RlYnVkZHktY2xpIiAmJiA8cD57dCgi5LyY5YWI5L2/55SoIENPREVCVUREWV9DT05GSUdfRElS44CC6aG555uu57qnIG1vZGVscy5qc29uIOWPr+S7peimhueblueUqOaIt+e6p+mFjee9ruOAgiIpfTwvcD59CiAgICAgICAgICB7YWdlbnQgPT09ICJ3b3JrYnVkZHkiICYmIDxwPnt0KCLlr7zlhaXliLDlvZPliY3lhaXlj6Plr7nlupTnmoQgV29ya0J1ZGR5IOeJiOacrOOAguW3suiuvue9rueahOWuouaIt+err+mFjee9ruebruW9leS8mOWFiOOAgumhueebrue6pyBtb2RlbHMuanNvbiDlj6/ku6Xopobnm5bnlKjmiLfnuqfphY3nva7jgIIiKX08L3A+fQogICAgICAgIDwvZGl2PgogICAgICAgIHtjYXRhbG9nPy5tb2RlbHNNZXRhPy5bbW9kZWxdPy5zdXBwb3J0c190b29sX2NhbGwgPT09IGZhbHNlICYmIDxwIGNsYXNzTmFtZT0idGV4dC14cyB0ZXh0LWFtYmVyLTYwMCI+e3QoIuivpeaooeWei+S7hemAguWQiOWvueivne+8jEFnZW50IOW3peWFt+iwg+eUqOWPr+iDveWksei0peOAgiIpfTwvcD59CiAgICAgICAgeyFkZXNrdG9wID8gPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+e3QoIuivt+WcqOahjOmdoueJiOWvvOWFpSBBZ2VudCDphY3nva7jgIIiKX08L3A+IDogZGlydHkgfHwgIXJ1bm5pbmcgPyAoCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LXdyYXAgaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBnYXAtMiB0ZXh0LXhzIj4KICAgICAgICAgICAge3QoIuivt+WFiOWQr+eUqOW5tuS/neWtmOW9k+WJjeWPjeS7o+WFpeWPo+OAgiIpfQogICAgICAgICAgICA8QnV0dG9uIHNpemU9InNtIiB2YXJpYW50PSJvdXRsaW5lIiBvbkNsaWNrPXtjb25maWd1cmV9Pnt0KCLliY3lvoDphY3nva4iKX08L0J1dHRvbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICkgOiAoCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LXdyYXAgaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBnYXAtMyI+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibWluLXctMCBmbGV4LTEgYmFzaXMtNTIgdGV4dC14cyBsZWFkaW5nLTUgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4KICAgICAgICAgICAgICB7cmVxdWlyZXNLZXkgPyB0KCLmiYDpgIkgS2V5IOWwhuS7peaYjuaWh+S/neWtmOWIsOacrOacuuOAguS/ruaUueW3suacieaWh+S7tuWJjeS8muiHquWKqOWkh+S7veOAgiIpIDogdCgi5L+u5pS55bey5pyJ5paH5Lu25YmN5Lya6Ieq5Yqo5aSH5Lu944CCIil9CiAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgPEJ1dHRvbiBzaXplPSJzbSIgZGlzYWJsZWQ9e2Rpc2FibGVkfSBvbkNsaWNrPXsoKSA9PiB3cml0ZSgpfT4KICAgICAgICAgICAgICB7cGVuZGluZyAmJiA8TG9hZGVyMiBjbGFzc05hbWU9InNpemUtMy41IGFuaW1hdGUtc3BpbiIgLz59e3QoIuS4gOmUruWvvOWFpSIpfQogICAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICl9CiAgICAgICAge2Vycm9yICYmIDxwIHJvbGU9ImFsZXJ0IiBjbGFzc05hbWU9InRleHQteHMgdGV4dC1kZXN0cnVjdGl2ZSI+e3QoZXJyb3IpfTwvcD59CiAgICAgICAge2N1c3RvbU1vZGVscyAmJiBjb25mbGljdCAmJiA8QnV0dG9uIHNpemU9InNtIiB2YXJpYW50PSJvdXRsaW5lIiBkaXNhYmxlZD17ZGlzYWJsZWR9IG9uQ2xpY2s9eygpID0+IHdyaXRlKHRydWUpfT4KICAgICAgICAgIHt0KCLlpIfku73lubbmm7/mjaLlkIwgSUQg5qih5Z6LIil9CiAgICAgICAgPC9CdXR0b24+fQogICAgICAgIHtyZXN1bHQgJiYgPGRpdiByb2xlPSJzdGF0dXMiIGNsYXNzTmFtZT0ic3BhY2UteS0xLjUgYnJlYWstYWxsIHJvdW5kZWQtbGcgYm9yZGVyIGJvcmRlci1lbWVyYWxkLTUwMC8yNSBiZy1lbWVyYWxkLTUwMC81IHAtMyB0ZXh0LXhzIGxlYWRpbmctNSI+CiAgICAgICAgICA8cCBjbGFzc05hbWU9ImZvbnQtbWVkaXVtIj57dCgi5bey5a+85YWlIHttb2RlbH0iLCB7IG1vZGVsIH0pfTwvcD4KICAgICAgICAgIDxwPntyZXN1bHQucGF0aH08L3A+CiAgICAgICAgICB7cmVzdWx0LmJhY2t1cCAmJiA8cD57dCgi5aSH5Lu95paH5Lu2Iil9IMK3IHtyZXN1bHQuYmFja3VwfTwvcD59CiAgICAgICAgICB7Y2xhdWRlID8gPD4KICAgICAgICAgICAgPHA+e3QoIuWcqCBQb3dlclNoZWxsIOaIlue7iOerr+i/kOihjOS7peS4i+WRveS7pOWQr+WKqCBDbGF1ZGUgQ29kZeOAgiIpfTwvcD4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggZmxleC13cmFwIGl0ZW1zLWNlbnRlciBnYXAtMiI+CiAgICAgICAgICAgICAgPGNvZGUgY2xhc3NOYW1lPSJtaW4tdy0wIGZsZXgtMSBiYXNpcy00MCBzZWxlY3QtYWxsIj57Y29tbWFuZH08L2NvZGU+CiAgICAgICAgICAgICAgPEJ1dHRvbiBzaXplPSJzbSIgdmFyaWFudD0ib3V0bGluZSIgb25DbGljaz17Y29weUNvbW1hbmR9PgogICAgICAgICAgICAgICAgPENvcHkgY2xhc3NOYW1lPSJzaXplLTMuNSIgLz57Y29waWVkID8gdCgi5bey5aSN5Yi2IikgOiB0KCLlpI3liLblkK/liqjlkb3ku6QiKX0KICAgICAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8Lz4gOiA8cD57Y3VzdG9tTW9kZWxzCiAgICAgICAgICAgID8gdCgi5Zyo5a6i5oi356uv55qE5qih5Z6L5YiX6KGo5Lit6YCJ5oup5a+85YWl55qE5qih5Z6L44CC6Iul5YiX6KGo5pyq5pu05paw77yM6K+36YeN5ZCv5a6i5oi356uv44CCIikKICAgICAgICAgICAgOiB0KCLph43lkK8gT3BlbkNvZGXvvIzovpPlhaUgL21vZGVscyDlubblnKggV29ya0J1ZGR5IOS4i+mAieaLqeivpeaooeWei+OAgiIpfTwvcD59CiAgICAgICAgPC9kaXY+fQogICAgICA8L0NhcmRDb250ZW50PgogICAgPC9DYXJkPgogICk7Cn0K
+import { useEffect, useRef, useState } from "react";
+import { Check, Copy, Loader2, RefreshCw } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import * as api from "@/lib/api";
+import { t } from "@/lib/i18n";
+import type { ProxyEndpoint, ProxyModelsEdition } from "@/lib/types";
+import { cn } from "@/lib/utils";
+
+type Agent = api.AgentImportRequest["agent"];
+interface ImportFeedback {
+  agent: Agent;
+  model: string;
+  revision?: string;
+  credential: KeyIdentity;
+  result?: api.AgentImportResult;
+  error?: string;
+  copied?: boolean;
+  conflict?: boolean;
+}
+interface KeyIdentity {
+  kind: "main" | "extra" | "none";
+  value: string;
+}
+interface KeyOption {
+  value: string;
+  label: string;
+  identity: KeyIdentity;
+}
+
+interface Props {
+  edition: api.AgentImportRequest["edition"];
+  endpoint: ProxyEndpoint;
+  catalog?: ProxyModelsEdition;
+  selected: string;
+  setSelected: (model: string) => void;
+  pending: boolean;
+  setPending: (pending: boolean) => void;
+  running: boolean;
+  dirty: boolean;
+  loading: boolean;
+  refresh: () => void;
+  configure: () => void;
+}
+
+const errors: Record<string, string> = {
+  duplicateKey: "所选 Key 与其他 Key 重复，请先修改反代配置。",
+  invalidConfig: "配置文件格式异常。请检查文件是否为标准 JSON 对象。",
+  conflict: "同名提供商或模型已有其他配置，请先检查 OpenCode 配置文件。",
+  changed: "配置已变更，请重新进入当前页面并确认所选 Key。",
+  restricted: "这把 Key 无权使用该模型，请选择其他 Key。",
+  invalidKey: "这把 Key 含有客户端无法处理的字符，请更换 Key。",
+  address: "请使用本机回环地址或通配监听地址。",
+  invalidModel: "请选择有效的模型 ID。",
+  unsafePath: "配置路径异常，请检查目录和文件是否为符号链接。",
+  configDirectory: "客户端配置目录使用了相对路径，请改为绝对路径后重启。",
+  modelConflict: "该客户端已有同 ID 模型，配置与本次导入不兼容。确认后可备份并替换。",
+};
+
+function clientOrigin(listen: string) {
+  try {
+    const url = new URL('http://' + listen);
+    if (url.hostname === '0.0.0.0') url.hostname = '127.0.0.1';
+    if (url.hostname === '[::]') url.hostname = '[::1]';
+    return url.origin;
+  } catch { return ''; }
+}
+
+const selectStyle = "h-9 w-full min-w-0 truncate rounded-md border border-input bg-background px-2 text-sm focus-visible:ring-2 focus-visible:ring-ring/50";
+function positiveTokenLimit(value?: number) {
+  return value !== undefined && Number.isSafeInteger(value) && value > 0 ? value : undefined;
+}
+const agents: Record<Agent, { name: string; protocol: string }> = {
+  opencode: { name: "OpenCode", protocol: "Chat Completions" },
+  claude: { name: "Claude Code", protocol: "Anthropic Messages" },
+  codebuddy: { name: "CodeBuddy IDE", protocol: "Chat Completions" },
+  "codebuddy-cli": { name: "CodeBuddy CLI", protocol: "Chat Completions" },
+  workbuddy: { name: "WorkBuddy", protocol: "Chat Completions" },
+};
+
+export function AgentImport({
+  edition, endpoint, catalog, selected, setSelected, pending, setPending,
+  running, dirty, loading, refresh, configure,
+}: Props) {
+  const alternatives: KeyOption[] = (endpoint.api_keys ?? []).flatMap((key, index) => key.key.trim()
+    ? [{ value: String(index), label: key.note?.trim() || t("额外 Key {n}", { n: index + 1 }), identity: { kind: "extra" as const, value: key.key } }] : []);
+  const keys: KeyOption[] = endpoint.api_key.trim()
+    ? [{ value: "main", label: t("主 Key"), identity: { kind: "main", value: endpoint.api_key } }, ...alternatives]
+    : alternatives;
+  const requiresKey = keys.length > 0;
+  if (!requiresKey) keys.push({ value: "none", label: t("不鉴权"), identity: { kind: "none", value: "" } });
+  const [agent, setAgent] = useState<Agent>("opencode");
+  // Match a selected credential by identity after saved rows move or disappear.
+  const [keyChoice, setKeyChoice] = useState<KeyIdentity>(() => keys[0].identity);
+  const [feedback, setFeedback] = useState<ImportFeedback | null>(null);
+  const writing = useRef(false);
+  const desktop = api.isDesktop() && !api.isDemoMode();
+  // A routed catalog already includes the allowed aliases and extra models.
+  // Reconstructing it locally could reintroduce paid or cloud-only entries.
+  const models = endpoint.model_routing ? (catalog?.models ?? []) : Array.from(new Set([
+    ...(catalog?.models ?? []),
+    ...(endpoint.extra_models ?? []), ...Object.keys(endpoint.aliases ?? {}),
+  ]));
+  // Remember the first usable default just like an explicit choice across refreshes.
+  const model = selected || (!loading && models[0]) || "";
+  useEffect(() => {
+    if (!selected && model) setSelected(model);
+  }, [selected, model, setSelected]);
+  const validModel = !!model && models.includes(model);
+  const { result, error, copied, conflict } = validModel && feedback?.agent === agent
+    && feedback.model === model && feedback.revision === endpoint.importRevision
+    && feedback.credential.kind === keyChoice.kind && feedback.credential.value === keyChoice.value ? feedback : {};
+  const chosen = keys.find(key => key.identity.kind === keyChoice.kind && key.identity.value === keyChoice.value);
+  const choice = chosen?.value ?? "";
+  const keyIndex = choice && choice !== "main" && choice !== "none" ? Number(choice) : null;
+  const claude = agent === "claude";
+  const customModels = agent === "codebuddy" || agent === "codebuddy-cli" || agent === "workbuddy";
+  const profile = '.wb-switch/agents/claude-' + edition + '.json';
+  const command = 'claude --settings "$HOME/' + profile + '"';
+  const destination = agent === "codebuddy" || agent === "codebuddy-cli" ? "~/.codebuddy/models.json"
+    : agent === "workbuddy" ? (edition === "international" ? "~/.workbuddy-ai/models.json" : "~/.workbuddy/models.json")
+    : claude ? '~/' + profile : t("OpenCode 配置目录下的 opencode.json");
+  const disabled = !desktop || dirty || !running || !validModel || !chosen || loading || pending || !endpoint.importRevision;
+
+  function clearFeedback() {
+    setFeedback(null);
+  }
+
+  // The catalog can change the selection without firing the form's change event.
+  useEffect(() => {
+    if (feedback && (feedback.model !== model || !validModel || feedback.revision !== endpoint.importRevision)) setFeedback(null);
+  }, [feedback, model, validModel, endpoint.importRevision]);
+
+  async function write(replaceExisting = false) {
+    if (disabled || writing.current || !endpoint.importRevision) return;
+    if (replaceExisting && (!customModels || !conflict)) return;
+    writing.current = true;
+    setPending(true);
+    clearFeedback();
+    try {
+      const request: api.AgentImportRequest = { agent, model, edition, listen: endpoint.listen, keyIndex, revision: endpoint.importRevision };
+      if (customModels) {
+        const meta = catalog?.modelsMeta?.[model];
+        if (meta) request.capabilities = {
+          contextLength: positiveTokenLimit(meta.context_length), maxOutputTokens: positiveTokenLimit(meta.max_output_tokens),
+          supportsToolCall: meta.supports_tool_call, supportsImages: meta.supports_images, supportsReasoning: meta.supports_reasoning,
+        };
+        if (replaceExisting) request.replaceExisting = true;
+      }
+      const saved = await api.importAgentModel(request);
+      setFeedback({ agent, model, credential: keyChoice, revision: endpoint.importRevision, result: saved });
+    } catch (e) {
+      const code = api.asError(e);
+      const message = Object.prototype.hasOwnProperty.call(errors, code)
+        ? errors[code]
+        : "写入失败，请检查配置目录的权限和可用空间。";
+      setFeedback({ agent, model, credential: keyChoice, revision: endpoint.importRevision, error: message, conflict: code === "modelConflict" });
+    } finally {
+      writing.current = false;
+      setPending(false);
+    }
+  }
+
+  async function copyCommand() {
+    if (!result) return;
+    let success = false;
+    try {
+      await navigator.clipboard.writeText(command);
+      success = true;
+    } catch {
+      // Clipboard access can be denied by the desktop webview.
+    }
+    // A late clipboard response belongs only to the import that initiated it.
+    setFeedback(current => current?.result === result
+      ? { ...current, copied: success, error: success ? undefined : "复制失败" }
+      : current);
+  }
+
+  return (
+    <Card className="min-w-0 rounded-xl shadow-none">
+      <CardContent className="space-y-4 p-4 sm:p-5">
+        <div className="flex items-center justify-between gap-2">
+          <h2 className="text-sm font-semibold">{t("导入到 Agent")}</h2>
+          <Button variant="ghost" size="sm" disabled={loading || pending} onClick={() => { clearFeedback(); refresh(); }}>
+            <RefreshCw className={cn("size-3.5", loading && "animate-spin")} />{t("刷新模型")}
+          </Button>
+        </div>
+        <div className="grid grid-cols-2 gap-2 xl:grid-cols-3" role="group" aria-label={t("选择 Agent")}>
+          {(Object.keys(agents) as Agent[]).map((item) => (
+            <button key={item} type="button" disabled={pending} aria-pressed={agent === item}
+              onClick={() => { setAgent(item); clearFeedback(); }}
+              className={cn("ui-press min-w-0 cursor-pointer rounded-lg border px-3 py-2.5 text-left focus-visible:ring-2 focus-visible:ring-ring/50",
+                agent === item ? "border-primary/60 bg-primary/5" : "border-border hover:bg-muted/60")}>
+              <span className="flex items-center justify-between gap-1 text-sm font-medium">
+                {agents[item].name}
+                {item === agent && <Check className="size-3.5 shrink-0 text-primary" />}
+              </span>
+              <span className="mt-0.5 block text-xs text-muted-foreground">{agents[item].protocol}</span>
+            </button>
+          ))}
+        </div>
+        <div className="grid gap-3 sm:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
+          <label className="min-w-0 space-y-1.5 text-xs font-medium">
+            <span className="block">{t("模型 ID")}</span>
+            <select aria-label={t("模型 ID")} value={validModel ? model : ""} className={selectStyle} disabled={loading || pending || !models.length}
+              onChange={e => { setSelected(e.target.value); clearFeedback(); }}>
+              {!validModel && <option value="" disabled>{loading ? t("加载中…") : models.length ? t("请重新选择模型") : t("没有拉到任何模型。")}</option>}
+              {models.map(id => <option key={id} value={id}>{id}</option>)}
+            </select>
+          </label>
+          <label className="min-w-0 space-y-1.5 text-xs font-medium">
+            <span className="block">API Key</span>
+            <select aria-label="API Key" value={choice} className={selectStyle} disabled={pending}
+              onChange={e => {
+                const key = keys.find(item => item.value === e.target.value);
+                if (key) setKeyChoice(key.identity);
+                clearFeedback();
+              }}>
+              {!chosen && <option value="" disabled>{t("请选择")}</option>}
+              {keys.map(k => <option key={k.value} value={k.value}>{k.label}</option>)}
+            </select>
+          </label>
+        </div>
+        <div className="space-y-1.5 rounded-lg bg-muted/50 px-3 py-2.5 text-xs leading-5">
+          <code className="block break-all">{clientOrigin(endpoint.listen)}{claude ? "" : customModels ? "/v1/chat/completions" : "/v1"}</code>
+          <div className="break-all text-muted-foreground">
+            {(agent === "codebuddy-cli" || agent === "workbuddy") && <>{t("默认路径")} · </>}{destination}
+          </div>
+          <p>{claude ? t("使用独立启动配置，每个版本保存一个模型。") : t("添加到模型列表，保留当前默认模型。")}</p>
+          {agent === "codebuddy" && <p>{t("CodeBuddy IDE 和 CLI 共用此配置。项目级 models.json 可以覆盖用户级配置。")}</p>}
+          {agent === "codebuddy-cli" && <p>{t("优先使用 CODEBUDDY_CONFIG_DIR。项目级 models.json 可以覆盖用户级配置。")}</p>}
+          {agent === "workbuddy" && <p>{t("导入到当前入口对应的 WorkBuddy 版本。已设置的客户端配置目录优先。项目级 models.json 可以覆盖用户级配置。")}</p>}
+        </div>
+        {catalog?.modelsMeta?.[model]?.supports_tool_call === false && <p className="text-xs text-amber-600">{t("该模型仅适合对话，Agent 工具调用可能失败。")}</p>}
+        {!desktop ? <p className="text-xs text-muted-foreground">{t("请在桌面版导入 Agent 配置。")}</p> : dirty || !running ? (
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+            {t("请先启用并保存当前反代入口。")}
+            <Button size="sm" variant="outline" onClick={configure}>{t("前往配置")}</Button>
+          </div>
+        ) : (
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p className="min-w-0 flex-1 basis-52 text-xs leading-5 text-muted-foreground">
+              {requiresKey ? t("所选 Key 将以明文保存到本机。修改已有文件前会自动备份。") : t("修改已有文件前会自动备份。")}
+            </p>
+            <Button size="sm" disabled={disabled} onClick={() => write()}>
+              {pending && <Loader2 className="size-3.5 animate-spin" />}{t("一键导入")}
+            </Button>
+          </div>
+        )}
+        {error && <p role="alert" className="text-xs text-destructive">{t(error)}</p>}
+        {customModels && conflict && <Button size="sm" variant="outline" disabled={disabled} onClick={() => write(true)}>
+          {t("备份并替换同 ID 模型")}
+        </Button>}
+        {result && <div role="status" className="space-y-1.5 break-all rounded-lg border border-emerald-500/25 bg-emerald-500/5 p-3 text-xs leading-5">
+          <p className="font-medium">{t("已导入 {model}", { model })}</p>
+          <p>{result.path}</p>
+          {result.backup && <p>{t("备份文件")} · {result.backup}</p>}
+          {claude ? <>
+            <p>{t("在 PowerShell 或终端运行以下命令启动 Claude Code。")}</p>
+            <div className="flex flex-wrap items-center gap-2">
+              <code className="min-w-0 flex-1 basis-40 select-all">{command}</code>
+              <Button size="sm" variant="outline" onClick={copyCommand}>
+                <Copy className="size-3.5" />{copied ? t("已复制") : t("复制启动命令")}
+              </Button>
+            </div>
+          </> : <p>{customModels
+            ? t("在客户端的模型列表中选择导入的模型。若列表未更新，请重启客户端。")
+            : t("重启 OpenCode，输入 /models 并在 WorkBuddy 下选择该模型。")}</p>}
+        </div>}
+      </CardContent>
+    </Card>
+  );
+}

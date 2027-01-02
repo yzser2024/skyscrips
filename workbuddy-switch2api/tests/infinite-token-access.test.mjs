@@ -1,1 +1,25 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOw0KaW1wb3J0IHRlc3QgZnJvbSAibm9kZTp0ZXN0IjsNCmltcG9ydCB7IHJ1bm5lckltcG9ydCB9IGZyb20gInZpdGUiOw0KDQpjb25zdCB7IG1vZHVsZTogeyBjcmVhdGVJbmZpbml0ZVRva2VuQWNjZXNzIH0gfSA9IGF3YWl0IHJ1bm5lckltcG9ydCgiLi9zcmMvbGliL2luZmluaXRlLXRva2VuLWFjY2Vzcy50cyIsIHsgY29uZmlnRmlsZTogZmFsc2UgfSk7DQoNCnRlc3QoInN0YXIgZ2F0ZSBpcyByZW1vdmVkOiB2ZXJpZmljYXRpb24gYWx3YXlzIHVubG9ja3MiLCBhc3luYyAoKSA9PiB7DQogIGNvbnN0IHN0YXR1c2VzID0gW10sIGNoZWNraW5nID0gW107DQogIGNvbnN0IGNvbnRyb2xsZXIgPSBjcmVhdGVJbmZpbml0ZVRva2VuQWNjZXNzKHsNCiAgICBpbnZva2U6IGFzeW5jICgpID0+IHsgdGhyb3cgbmV3IEVycm9yKCJtdXN0IG5vdCBjYWxsIEdpdEh1YiBnYXRlIik7IH0sDQogICAgb25DaGFuZ2U6IHN0YXR1cyA9PiBzdGF0dXNlcy5wdXNoKHN0YXR1cyksDQogICAgb25DaGVja2luZzogdmFsdWUgPT4gY2hlY2tpbmcucHVzaCh2YWx1ZSksDQogIH0pOw0KICBhd2FpdCBjb250cm9sbGVyLmNoZWNrKCk7DQogIGFzc2VydC5kZWVwRXF1YWwoc3RhdHVzZXMsIFsic3RhcnJlZCJdKTsNCiAgYXNzZXJ0LmRlZXBFcXVhbChjaGVja2luZywgW3RydWUsIGZhbHNlXSk7DQp9KTsNCg0KdGVzdCgidW5tb3VudGVkIHBhZ2VzIGlnbm9yZSBsYXRlIHZlcmlmaWNhdGlvbnMiLCBhc3luYyAoKSA9PiB7DQogIGNvbnN0IHN0YXR1c2VzID0gW107DQogIGNvbnN0IGNvbnRyb2xsZXIgPSBjcmVhdGVJbmZpbml0ZVRva2VuQWNjZXNzKHsgaW52b2tlOiBhc3luYyAoKSA9PiAic3RhcnJlZCIsIG9uQ2hhbmdlOiBzID0+IHN0YXR1c2VzLnB1c2gocyksIG9uQ2hlY2tpbmc6ICgpID0+IHt9IH0pOw0KICBjb250cm9sbGVyLmRpc3Bvc2UoKTsNCiAgYXdhaXQgY29udHJvbGxlci5jaGVjaygpOw0KICBhc3NlcnQuZGVlcEVxdWFsKHN0YXR1c2VzLCBbXSk7DQp9KTsNCg==
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const { module: { createInfiniteTokenAccess } } = await runnerImport("./src/lib/infinite-token-access.ts", { configFile: false });
+
+test("star gate is removed: verification always unlocks", async () => {
+  const statuses = [], checking = [];
+  const controller = createInfiniteTokenAccess({
+    invoke: async () => { throw new Error("must not call GitHub gate"); },
+    onChange: status => statuses.push(status),
+    onChecking: value => checking.push(value),
+  });
+  await controller.check();
+  assert.deepEqual(statuses, ["starred"]);
+  assert.deepEqual(checking, [true, false]);
+});
+
+test("unmounted pages ignore late verifications", async () => {
+  const statuses = [];
+  const controller = createInfiniteTokenAccess({ invoke: async () => "starred", onChange: s => statuses.push(s), onChecking: () => {} });
+  controller.dispose();
+  await controller.check();
+  assert.deepEqual(statuses, []);
+});

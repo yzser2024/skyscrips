@@ -1,1 +1,180 @@
-aW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwppbXBvcnQgeyBkaXNwbGF5TmFtZSwgdHlwZSBEaXNwbGF5YWJsZUFjY291bnQgfSBmcm9tICIuL2FjY291bnQtZGlzcGxheSI7CmltcG9ydCB7IGFjY291bnRBY2Nlc3NOb3RpY2UsIHR5cGUgQWNjb3VudEFjY2VzcyB9IGZyb20gIi4vYWNjb3VudC1hY2Nlc3MiOwppbXBvcnQgeyBjcmVkaXRGYWlsdXJlTWVzc2FnZSB9IGZyb20gIi4vY3JlZGl0LWVycm9yIjsKaW1wb3J0IHsgY3JlZGl0UmVzb3VyY2VOYW1lIH0gZnJvbSAiLi9jcmVkaXQtcGFja2FnZS1uYW1lcyI7CmltcG9ydCB0eXBlIHsgQ3JlZGl0RXhwaXJ5IH0gZnJvbSAiLi90eXBlcyI7CgovKiog5p+l6K+i5omA6ZyA55qE6LSm5Y+35pyA5bCP5a2X5q6177ybQWNjb3VudE1ldGEg5Y+v55u05o6l5Lyg5YWl44CCICovCmV4cG9ydCB0eXBlIENyZWRpdFF1ZXJ5QWNjb3VudCA9IERpc3BsYXlhYmxlQWNjb3VudCAmIEFjY291bnRBY2Nlc3MgJiB7IGlkOiBzdHJpbmcgfTsKCmV4cG9ydCBpbnRlcmZhY2UgRXhwaXJpbmdDcmVkaXRQYWNrYWdlIHsKICBrZXk6IHN0cmluZzsKICBuYW1lOiBzdHJpbmc7CiAgcmVtYWluaW5nOiBudW1iZXI7CiAgdG90YWw6IG51bWJlcjsKICBleHBpcmVBdDogbnVtYmVyOwogIGV4cGlyZWQ6IGJvb2xlYW47CiAgZXhwaXJpbmdTb29uOiBib29sZWFuOwp9CgpleHBvcnQgaW50ZXJmYWNlIEFjY291bnRFeHBpcmluZ0NyZWRpdHMgewogIGFjY291bnRJZDogc3RyaW5nOwogIGFjY291bnROYW1lOiBzdHJpbmc7CiAgLyoqIOaIquatouaXpeWJje+8iOWQq+W9k+Wkqe+8ieWIsOacn+eahOenr+WIhuWMheWJqeS9memHj+S5i+WSjOOAgiAqLwogIHRvdGFsOiBudW1iZXI7CiAgcGFja2FnZXM6IEV4cGlyaW5nQ3JlZGl0UGFja2FnZVtdOwogIHN0YXR1czogIm9rIiB8ICJsb2FkaW5nIiB8ICJlcnJvciIgfCAibWlzc2luZyIgfCAidW5saW1pdGVkIjsKICBtZXNzYWdlPzogc3RyaW5nOwogIHVwZGF0ZWRBdD86IG51bWJlcjsKfQoKLyoqIGBZWVlZLU1NLUREYCDihpIg5b2T5aSp5pys5Zyw5pe26Ze0IDIzOjU5OjU5Ljk5Oe+8m+mdnuazleaXpeacn+i/lOWbniBudWxs44CCICovCmV4cG9ydCBmdW5jdGlvbiBjdXRvZmZFbmRPZkRheSh2YWx1ZTogc3RyaW5nKTogbnVtYmVyIHwgbnVsbCB7CiAgY29uc3QgbWF0Y2ggPSAvXihcZHs0fSktKFxkezJ9KS0oXGR7Mn0pJC8uZXhlYyh2YWx1ZSk7CiAgaWYgKCFtYXRjaCkgcmV0dXJuIG51bGw7CiAgY29uc3QgeWVhciA9IE51bWJlcihtYXRjaFsxXSk7CiAgY29uc3QgbW9udGggPSBOdW1iZXIobWF0Y2hbMl0pOwogIGNvbnN0IGRheSA9IE51bWJlcihtYXRjaFszXSk7CiAgY29uc3QgZGF0ZSA9IG5ldyBEYXRlKHllYXIsIG1vbnRoIC0gMSwgZGF5LCAyMywgNTksIDU5LCA5OTkpOwogIGlmICgKICAgIGRhdGUuZ2V0RnVsbFllYXIoKSAhPT0geWVhciB8fAogICAgZGF0ZS5nZXRNb250aCgpICE9PSBtb250aCAtIDEgfHwKICAgIGRhdGUuZ2V0RGF0ZSgpICE9PSBkYXkKICApIHsKICAgIHJldHVybiBudWxsOwogIH0KICByZXR1cm4gZGF0ZS5nZXRUaW1lKCk7Cn0KCi8qKiBEYXRlIOKGkiDmnKzlnLDml6XmnJ/nmoQgYFlZWVktTU0tRERg77yM5L6bIGA8aW5wdXQgdHlwZT0iZGF0ZSI+YCDkvb/nlKjjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHRvRGF0ZUlucHV0VmFsdWUoZGF0ZTogRGF0ZSk6IHN0cmluZyB7CiAgY29uc3QgcGFkID0gKHZhbHVlOiBudW1iZXIpID0+IFN0cmluZyh2YWx1ZSkucGFkU3RhcnQoMiwgIjAiKTsKICByZXR1cm4gYCR7ZGF0ZS5nZXRGdWxsWWVhcigpfS0ke3BhZChkYXRlLmdldE1vbnRoKCkgKyAxKX0tJHtwYWQoZGF0ZS5nZXREYXRlKCkpfWA7Cn0KCi8qKiDlvZPliY3mnIjku73nmoTmnIDlkI7kuIDlpKnvvIjmnKzlnLDml6XmnJ/vvInvvIzliLDmnJ/mn6Xor6LnmoTpu5jorqTmiKrmraLml6XjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGN1cnJlbnRNb250aEVuZERhdGVJbnB1dFZhbHVlKG5vdzogRGF0ZSA9IG5ldyBEYXRlKCkpOiBzdHJpbmcgewogIHJldHVybiB0b0RhdGVJbnB1dFZhbHVlKG5ldyBEYXRlKG5vdy5nZXRGdWxsWWVhcigpLCBub3cuZ2V0TW9udGgoKSArIDEsIDApKTsKfQoKLyoqCiAqIOaMiei0puWPt+e7n+iuoeaIquatouaXpeWJje+8iOWQq+W9k+Wkqe+8ieWIsOacn+OAgeS4lOS7jeacieS9memineeahOenr+WIhuWMheOAggogKgogKiAtIGBleHBpcmVBdCA9PSBudWxsYCDooajnpLrplb/mnJ/mnInmlYjvvIzkuI3orqHlhaXvvJsKICogLSDlt7Lov4fmnJ/vvIhgZXhwaXJlZGDvvInkvYbku43mnInkvZnpop3nmoTljIXkuZ/orqHlhaXvvIzlm6DkuLrnlKjmiLflj6PlvoTmmK/jgIzmiKrmraLml6XliY3ntK/orqHliLDmnJ/jgI3vvJsKICogLSDkvIHkuJrniYjkuI3pmZDph48v5p+l6K+i5aSx6LSlL+acqumHh+mbhueahOi0puWPt+S/neeVmeS4gOihjOeKtuaAgeivtOaYju+8jOmBv+WFjemdmem7mOa8j+aOiei0puWPt+OAggogKi8KZXhwb3J0IGZ1bmN0aW9uIHF1ZXJ5RXhwaXJpbmdDcmVkaXRzKAogIGFjY291bnRzOiByZWFkb25seSBDcmVkaXRRdWVyeUFjY291bnRbXSwKICBjcmVkaXRNYXA6IFJlYWRvbmx5PFJlY29yZDxzdHJpbmcsIENyZWRpdEV4cGlyeT4+LAogIGN1dG9mZk1zOiBudW1iZXIsCiAgY3JlZGl0TG9hZGluZ01hcDogUmVhZG9ubHk8UmVjb3JkPHN0cmluZywgYm9vbGVhbj4+ID0ge30sCik6IEFjY291bnRFeHBpcmluZ0NyZWRpdHNbXSB7CiAgY29uc3Qgcm93cyA9IGFjY291bnRzLm1hcCgoYWNjb3VudCk6IEFjY291bnRFeHBpcmluZ0NyZWRpdHMgPT4gewogICAgY29uc3QgaWQgPSBhY2NvdW50LmlkOwogICAgY29uc3QgY3JlZGl0ID0gY3JlZGl0TWFwW2lkXTsKICAgIGNvbnN0IGJhc2U6IEFjY291bnRFeHBpcmluZ0NyZWRpdHMgPSB7CiAgICAgIGFjY291bnRJZDogaWQsCiAgICAgIGFjY291bnROYW1lOiBkaXNwbGF5TmFtZShhY2NvdW50KSwKICAgICAgdG90YWw6IDAsCiAgICAgIHBhY2thZ2VzOiBbXSwKICAgICAgc3RhdHVzOiAibWlzc2luZyIsCiAgICAgIG1lc3NhZ2U6IHQoIuWwmuacqumHh+mbhuenr+WIhu+8jOeCueOAjOWIt+aWsOenr+WIhuOAjeWQjuWGjeafpSIpLAogICAgICB1cGRhdGVkQXQ6IGNyZWRpdD8udXBkYXRlZEF0LAogICAgfTsKCiAgICBpZiAoY3JlZGl0TG9hZGluZ01hcFtpZF0pIHsKICAgICAgcmV0dXJuIHsgLi4uYmFzZSwgc3RhdHVzOiAibG9hZGluZyIsIG1lc3NhZ2U6IHQoIuato+WcqOafpeivouenr+WIhuKApiIpIH07CiAgICB9CiAgICBjb25zdCBub3RpY2UgPSBhY2NvdW50QWNjZXNzTm90aWNlKGFjY291bnQpOwogICAgaWYgKG5vdGljZSAmJiAoYWNjb3VudC5jcmVkZW50aWFsc0VuY3J5cHRlZCB8fCAhY3JlZGl0KSkgewogICAgICByZXR1cm4geyAuLi5iYXNlLCBzdGF0dXM6ICJlcnJvciIsIG1lc3NhZ2U6IG5vdGljZS5tZXNzYWdlIH07CiAgICB9CiAgICBpZiAoIWNyZWRpdCkgcmV0dXJuIGJhc2U7CiAgICBpZiAoIWNyZWRpdC5vaykgewogICAgICByZXR1cm4gewogICAgICAgIC4uLmJhc2UsCiAgICAgICAgc3RhdHVzOiAiZXJyb3IiLAogICAgICAgIG1lc3NhZ2U6IGNyZWRpdEZhaWx1cmVNZXNzYWdlKGNyZWRpdC5lcnJvciwgYWNjb3VudCksCiAgICAgIH07CiAgICB9CiAgICBpZiAoY3JlZGl0LnVubGltaXRlZCkgewogICAgICByZXR1cm4gewogICAgICAgIC4uLmJhc2UsCiAgICAgICAgc3RhdHVzOiAidW5saW1pdGVkIiwKICAgICAgICBtZXNzYWdlOiB0KCLkvIHkuJrniYjkuI3pmZDph4/vvIzkuI3liJflhaXliLDmnJ/np6/liIbnu5/orqEiKSwKICAgICAgfTsKICAgIH0KCiAgICBjb25zdCBwYWNrYWdlcyA9IChjcmVkaXQucmVzb3VyY2VzID8/IFtdKQogICAgICAuZmlsdGVyKAogICAgICAgIChyZXNvdXJjZSkgPT4KICAgICAgICAgIHJlc291cmNlLnJlbWFpbmluZyA+IDAgJiYKICAgICAgICAgIHJlc291cmNlLmV4cGlyZUF0ICE9IG51bGwgJiYKICAgICAgICAgIHJlc291cmNlLmV4cGlyZUF0IDw9IGN1dG9mZk1zLAogICAgICApCiAgICAgIC5tYXAoKHJlc291cmNlLCBpbmRleCkgPT4gKHsKICAgICAgICBrZXk6IGAke3Jlc291cmNlLnBhY2thZ2VDb2RlID8/IHJlc291cmNlLnBhY2thZ2VOYW1lID8/ICJyZXNvdXJjZSJ9LSR7cmVzb3VyY2UuZXhwaXJlQXR9LSR7aW5kZXh9YCwKICAgICAgICBuYW1lOiBjcmVkaXRSZXNvdXJjZU5hbWUocmVzb3VyY2UsIHQoIuacquWRveWQjei1hOa6kOWMhSIpKSwKICAgICAgICByZW1haW5pbmc6IHJlc291cmNlLnJlbWFpbmluZywKICAgICAgICB0b3RhbDogcmVzb3VyY2UudG90YWwsCiAgICAgICAgZXhwaXJlQXQ6IHJlc291cmNlLmV4cGlyZUF0IGFzIG51bWJlciwKICAgICAgICBleHBpcmVkOiByZXNvdXJjZS5leHBpcmVkLAogICAgICAgIGV4cGlyaW5nU29vbjogcmVzb3VyY2UuZXhwaXJpbmdTb29uLAogICAgICB9KSkKICAgICAgLnNvcnQoKGxlZnQsIHJpZ2h0KSA9PiBsZWZ0LmV4cGlyZUF0IC0gcmlnaHQuZXhwaXJlQXQgfHwgcmlnaHQucmVtYWluaW5nIC0gbGVmdC5yZW1haW5pbmcpOwoKICAgIGNvbnN0IHRvdGFsID0gcGFja2FnZXMucmVkdWNlKChzdW0sIGl0ZW0pID0+IHN1bSArIGl0ZW0ucmVtYWluaW5nLCAwKTsKICAgIHJldHVybiB7CiAgICAgIC4uLmJhc2UsCiAgICAgIHN0YXR1czogIm9rIiwKICAgICAgdG90YWwsCiAgICAgIHBhY2thZ2VzLAogICAgICBtZXNzYWdlOiBwYWNrYWdlcy5sZW5ndGggPT09IDAgPyB0KCLmiKrmraLml6XliY3msqHmnInliLDmnJ/np6/liIYiKSA6IHVuZGVmaW5lZCwKICAgIH07CiAgfSk7CgogIC8vIOaOkuW6j+inhOWIme+8muafpeivouWksei0pS/mnKrph4fpm4Yv5peg5pWI55qE6LSm5Y+35LiA5b6L5o6S5pyA5ZCO77yIc3RhdHVzIOadg+mHje+8ie+8jAogIC8vIOWQjOe7hOWGheaMieenr+WIhumZjeW6j++8jOenr+WIhuebuOWQjOaMiei0puWPt+WQje+8iOS4reaWh+aLvOmfs+W6j++8ieOAggogIC8vIOS4jeiDveWPqumdoCB0b3RhbCDpmY3luo8g4oCU4oCUIOWksei0pei0puWPt+WPr+iDveaui+eVmeWOhuWPsuenr+WIhu+8jOaIkOWKn+i0puWPt+S5n+WPr+iDveS4uiAw77yMCiAgLy8g6YKj5qC35Lya5oqK5aSx6LSl6LSm5Y+35re36L+b5oiQ5Yqf5YiX6KGo6YeM44CCCiAgY29uc3QgcmFuayA9IChyb3c6IEFjY291bnRFeHBpcmluZ0NyZWRpdHMpOiBudW1iZXIgPT4gewogICAgc3dpdGNoIChyb3cuc3RhdHVzKSB7CiAgICAgIGNhc2UgIm9rIjoKICAgICAgICByZXR1cm4gMDsKICAgICAgY2FzZSAibG9hZGluZyI6CiAgICAgICAgcmV0dXJuIDE7CiAgICAgIGNhc2UgIm1pc3NpbmciOgogICAgICAgIHJldHVybiAyOwogICAgICBjYXNlICJlcnJvciI6CiAgICAgIGRlZmF1bHQ6CiAgICAgICAgcmV0dXJuIDM7CiAgICB9CiAgfTsKICByZXR1cm4gcm93cy5zb3J0KAogICAgKGxlZnQsIHJpZ2h0KSA9PgogICAgICByYW5rKGxlZnQpIC0gcmFuayhyaWdodCkgfHwKICAgICAgcmlnaHQudG90YWwgLSBsZWZ0LnRvdGFsIHx8CiAgICAgIGxlZnQuYWNjb3VudE5hbWUubG9jYWxlQ29tcGFyZShyaWdodC5hY2NvdW50TmFtZSwgInpoLUNOIiksCiAgKTsKfQoKLyoqIOS4jui0puWPt+WNoeeJh+S4gOiHtOeahOenr+WIhuagvOW8j++8jOmBv+WFjSAwLjEg6L+Z57G75bCP5pWw6KKr5Zub6IiN5LqU5YWl44CCICovCmV4cG9ydCBmdW5jdGlvbiBmb3JtYXRDcmVkaXRBbW91bnQodmFsdWU6IG51bWJlcik6IHN0cmluZyB7CiAgaWYgKCFOdW1iZXIuaXNGaW5pdGUodmFsdWUpKSByZXR1cm4gIuKAlCI7CiAgcmV0dXJuIG5ldyBJbnRsLk51bWJlckZvcm1hdCgiemgtQ04iLCB7IG1heGltdW1GcmFjdGlvbkRpZ2l0czogMiB9KS5mb3JtYXQodmFsdWUpOwp9CgovKiog56ev5YiG5YyF5Yiw5pyf5pe25Yi777yI57K+56Gu5Yiw5YiG6ZKf77yJ44CCICovCmV4cG9ydCBmdW5jdGlvbiBmb3JtYXRFeHBpcnlEYXRlVGltZSh0aW1lc3RhbXA6IG51bWJlcik6IHN0cmluZyB7CiAgY29uc3QgZGF0ZSA9IG5ldyBEYXRlKHRpbWVzdGFtcCk7CiAgaWYgKE51bWJlci5pc05hTihkYXRlLmdldFRpbWUoKSkpIHJldHVybiAi4oCUIjsKICByZXR1cm4gZGF0ZS50b0xvY2FsZVN0cmluZygiemgtQ04iLCB7CiAgICB5ZWFyOiAibnVtZXJpYyIsCiAgICBtb250aDogIjItZGlnaXQiLAogICAgZGF5OiAiMi1kaWdpdCIsCiAgICBob3VyOiAiMi1kaWdpdCIsCiAgICBtaW51dGU6ICIyLWRpZ2l0IiwKICB9KTsKfQo=
+import { t } from "@/lib/i18n";
+import { displayName, type DisplayableAccount } from "./account-display";
+import { accountAccessNotice, type AccountAccess } from "./account-access";
+import { creditFailureMessage } from "./credit-error";
+import { creditResourceName } from "./credit-package-names";
+import type { CreditExpiry } from "./types";
+
+/** 查询所需的账号最小字段；AccountMeta 可直接传入。 */
+export type CreditQueryAccount = DisplayableAccount & AccountAccess & { id: string };
+
+export interface ExpiringCreditPackage {
+  key: string;
+  name: string;
+  remaining: number;
+  total: number;
+  expireAt: number;
+  expired: boolean;
+  expiringSoon: boolean;
+}
+
+export interface AccountExpiringCredits {
+  accountId: string;
+  accountName: string;
+  /** 截止日前（含当天）到期的积分包剩余量之和。 */
+  total: number;
+  packages: ExpiringCreditPackage[];
+  status: "ok" | "loading" | "error" | "missing" | "unlimited";
+  message?: string;
+  updatedAt?: number;
+}
+
+/** `YYYY-MM-DD` → 当天本地时间 23:59:59.999；非法日期返回 null。 */
+export function cutoffEndOfDay(value: string): number | null {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+  if (!match) return null;
+  const year = Number(match[1]);
+  const month = Number(match[2]);
+  const day = Number(match[3]);
+  const date = new Date(year, month - 1, day, 23, 59, 59, 999);
+  if (
+    date.getFullYear() !== year ||
+    date.getMonth() !== month - 1 ||
+    date.getDate() !== day
+  ) {
+    return null;
+  }
+  return date.getTime();
+}
+
+/** Date → 本地日期的 `YYYY-MM-DD`，供 `<input type="date">` 使用。 */
+export function toDateInputValue(date: Date): string {
+  const pad = (value: number) => String(value).padStart(2, "0");
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
+}
+
+/** 当前月份的最后一天（本地日期），到期查询的默认截止日。 */
+export function currentMonthEndDateInputValue(now: Date = new Date()): string {
+  return toDateInputValue(new Date(now.getFullYear(), now.getMonth() + 1, 0));
+}
+
+/**
+ * 按账号统计截止日前（含当天）到期、且仍有余额的积分包。
+ *
+ * - `expireAt == null` 表示长期有效，不计入；
+ * - 已过期（`expired`）但仍有余额的包也计入，因为用户口径是「截止日前累计到期」；
+ * - 企业版不限量/查询失败/未采集的账号保留一行状态说明，避免静默漏掉账号。
+ */
+export function queryExpiringCredits(
+  accounts: readonly CreditQueryAccount[],
+  creditMap: Readonly<Record<string, CreditExpiry>>,
+  cutoffMs: number,
+  creditLoadingMap: Readonly<Record<string, boolean>> = {},
+): AccountExpiringCredits[] {
+  const rows = accounts.map((account): AccountExpiringCredits => {
+    const id = account.id;
+    const credit = creditMap[id];
+    const base: AccountExpiringCredits = {
+      accountId: id,
+      accountName: displayName(account),
+      total: 0,
+      packages: [],
+      status: "missing",
+      message: t("尚未采集积分，点「刷新积分」后再查"),
+      updatedAt: credit?.updatedAt,
+    };
+
+    if (creditLoadingMap[id]) {
+      return { ...base, status: "loading", message: t("正在查询积分…") };
+    }
+    const notice = accountAccessNotice(account);
+    if (notice && (account.credentialsEncrypted || !credit)) {
+      return { ...base, status: "error", message: notice.message };
+    }
+    if (!credit) return base;
+    if (!credit.ok) {
+      return {
+        ...base,
+        status: "error",
+        message: creditFailureMessage(credit.error, account),
+      };
+    }
+    if (credit.unlimited) {
+      return {
+        ...base,
+        status: "unlimited",
+        message: t("企业版不限量，不列入到期积分统计"),
+      };
+    }
+
+    const packages = (credit.resources ?? [])
+      .filter(
+        (resource) =>
+          resource.remaining > 0 &&
+          resource.expireAt != null &&
+          resource.expireAt <= cutoffMs,
+      )
+      .map((resource, index) => ({
+        key: `${resource.packageCode ?? resource.packageName ?? "resource"}-${resource.expireAt}-${index}`,
+        name: creditResourceName(resource, t("未命名资源包")),
+        remaining: resource.remaining,
+        total: resource.total,
+        expireAt: resource.expireAt as number,
+        expired: resource.expired,
+        expiringSoon: resource.expiringSoon,
+      }))
+      .sort((left, right) => left.expireAt - right.expireAt || right.remaining - left.remaining);
+
+    const total = packages.reduce((sum, item) => sum + item.remaining, 0);
+    return {
+      ...base,
+      status: "ok",
+      total,
+      packages,
+      message: packages.length === 0 ? t("截止日前没有到期积分") : undefined,
+    };
+  });
+
+  // 排序规则：查询失败/未采集/无效的账号一律排最后（status 权重），
+  // 同组内按积分降序，积分相同按账号名（中文拼音序）。
+  // 不能只靠 total 降序 —— 失败账号可能残留历史积分，成功账号也可能为 0，
+  // 那样会把失败账号混进成功列表里。
+  const rank = (row: AccountExpiringCredits): number => {
+    switch (row.status) {
+      case "ok":
+        return 0;
+      case "loading":
+        return 1;
+      case "missing":
+        return 2;
+      case "error":
+      default:
+        return 3;
+    }
+  };
+  return rows.sort(
+    (left, right) =>
+      rank(left) - rank(right) ||
+      right.total - left.total ||
+      left.accountName.localeCompare(right.accountName, "zh-CN"),
+  );
+}
+
+/** 与账号卡片一致的积分格式，避免 0.1 这类小数被四舍五入。 */
+export function formatCreditAmount(value: number): string {
+  if (!Number.isFinite(value)) return "—";
+  return new Intl.NumberFormat("zh-CN", { maximumFractionDigits: 2 }).format(value);
+}
+
+/** 积分包到期时刻（精确到分钟）。 */
+export function formatExpiryDateTime(timestamp: number): string {
+  const date = new Date(timestamp);
+  if (Number.isNaN(date.getTime())) return "—";
+  return date.toLocaleString("zh-CN", {
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+}

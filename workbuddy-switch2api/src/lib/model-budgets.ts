@@ -1,1 +1,116 @@
-aW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwoKZXhwb3J0IGludGVyZmFjZSBNb2RlbEJ1ZGdldFJ1bGUgewogIG1vZGVsOiBzdHJpbmc7CiAgbGltaXRfdG9rZW5zOiBudW1iZXI7CiAgd2luZG93X2hvdXJzOiBudW1iZXI7CiAgd2Fybl9wZXJjZW50OiBudW1iZXI7CiAgcGF1c2VfcGVyY2VudDogbnVtYmVyOwp9CgpleHBvcnQgaW50ZXJmYWNlIE1vZGVsQnVkZ2V0RW50cnkgewogIHVpZDogc3RyaW5nOwogIG1vZGVsOiBzdHJpbmc7CiAgdXNlZFRva2VuczogbnVtYmVyOwogIGxpbWl0VG9rZW5zOiBudW1iZXI7CiAgd2luZG93SG91cnM6IG51bWJlcjsKICB3YXJuUGVyY2VudDogbnVtYmVyOwogIHBhdXNlUGVyY2VudDogbnVtYmVyOwogIHBlcmNlbnQ6IG51bWJlcjsKICB3YXJuaW5nOiBib29sZWFuOwogIHBhdXNlZDogYm9vbGVhbjsKICByZXN1bWVBdDogbnVtYmVyIHwgbnVsbDsKICBtaXNzaW5nVXNhZ2VSZXF1ZXN0czogbnVtYmVyOwp9CgpleHBvcnQgaW50ZXJmYWNlIE1vZGVsQnVkZ2V0U25hcHNob3QgewogIGVkaXRpb246IHN0cmluZzsKICBnZW5lcmF0ZWRBdDogbnVtYmVyOwogIHRyYWNraW5nU2luY2U6IG51bWJlciB8IG51bGw7CiAgZXJyb3I6IHN0cmluZyB8IG51bGw7CiAgcnVsZXM6IE1vZGVsQnVkZ2V0UnVsZVtdOwogIGVudHJpZXM6IE1vZGVsQnVkZ2V0RW50cnlbXTsKfQoKZXhwb3J0IHR5cGUgTW9kZWxCdWRnZXRBdmFpbGFiaWxpdHkgPSAibG9hZGluZyIgfCAiZXJyb3IiIHwgInVuc3VwcG9ydGVkIiB8ICJtaXNtYXRjaCIgfCAicmVhZHkiOwpleHBvcnQgdHlwZSBNb2RlbEJ1ZGdldEFsZXJ0TGV2ZWwgPSAid2FybmluZyIgfCAicGF1c2VkIjsKCmV4cG9ydCBpbnRlcmZhY2UgTW9kZWxCdWRnZXRBbGVydCB7CiAga2V5OiBzdHJpbmc7CiAgdWlkOiBzdHJpbmc7CiAgbW9kZWw6IHN0cmluZzsKICBsZXZlbDogTW9kZWxCdWRnZXRBbGVydExldmVsOwp9CgpleHBvcnQgY29uc3QgTU9ERUxfQlVER0VUX0hBTkRPRkZfUFJPTVBUID0gIuivt+WFiOajgOafpeacrOmhueebruW3suacieeahOmhueebruaXpeW/l+WSjOS6pOaOpeaWh+aho++8muS4jeWtmOWcqOWImeWIm+W7uu+8jOWtmOWcqOWImeabtOaWsOOAguivt+iusOW9leW3suWujOaIkOW3peS9nOOAgeW+heWKnuOAgemqjOivgeWRveS7pOS4jue7k+aenOW5tuS/neWtmOWPmOabtO+8jOeEtuWQjue7k+adn+W9k+WJjeS8muivne+8jOetieW+heehruiupOWQjue7reWuieaOkuOAgiI7CgpleHBvcnQgZnVuY3Rpb24gbmV3TW9kZWxCdWRnZXRSdWxlKCk6IE1vZGVsQnVkZ2V0UnVsZSB7CiAgcmV0dXJuIHsgbW9kZWw6ICIiLCBsaW1pdF90b2tlbnM6IDAsIHdpbmRvd19ob3VyczogMjQsIHdhcm5fcGVyY2VudDogODAsIHBhdXNlX3BlcmNlbnQ6IDk1IH07Cn0KCmV4cG9ydCBmdW5jdGlvbiBub3JtYWxpemVNb2RlbEJ1ZGdldFJ1bGVzKHJ1bGVzOiBNb2RlbEJ1ZGdldFJ1bGVbXSk6IE1vZGVsQnVkZ2V0UnVsZVtdIHsKICByZXR1cm4gcnVsZXMubWFwKChydWxlKSA9PiAoeyAuLi5ydWxlLCBtb2RlbDogdHlwZW9mIHJ1bGUubW9kZWwgPT09ICJzdHJpbmciID8gcnVsZS5tb2RlbC50cmltKCkgOiBydWxlLm1vZGVsIH0pKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIG1vZGVsQnVkZ2V0UnVsZXNLZXkocnVsZXM6IE1vZGVsQnVkZ2V0UnVsZVtdKTogc3RyaW5nIHsKICByZXR1cm4gSlNPTi5zdHJpbmdpZnkobm9ybWFsaXplTW9kZWxCdWRnZXRSdWxlcyhydWxlcykpOwp9CgpleHBvcnQgZnVuY3Rpb24gbW9kZWxCdWRnZXRBbGVydExldmVsKGVudHJ5OiBNb2RlbEJ1ZGdldEVudHJ5KTogTW9kZWxCdWRnZXRBbGVydExldmVsIHwgbnVsbCB7CiAgY29uc3QgaW52YWxpZCA9ICFOdW1iZXIuaXNGaW5pdGUoZW50cnkucGVyY2VudCkgfHwgZW50cnkucGVyY2VudCA8IDAgfHwKICAgICFOdW1iZXIuaXNGaW5pdGUoZW50cnkudXNlZFRva2VucykgfHwgZW50cnkudXNlZFRva2VucyA8IDA7CiAgaWYgKGVudHJ5LnBhdXNlZCB8fCBlbnRyeS5taXNzaW5nVXNhZ2VSZXF1ZXN0cyA+IDAgfHwgaW52YWxpZCkgcmV0dXJuICJwYXVzZWQiOwogIHJldHVybiBlbnRyeS53YXJuaW5nID8gIndhcm5pbmciIDogbnVsbDsKfQoKLyoqIEtlZXAgYWN0aXZlIGFsZXJ0IGxldmVscyBhY3Jvc3MgcG9sbHMgc28gb25seSBuZXcgb3IgZXNjYWxhdGVkIGFsZXJ0cyBzdXJmYWNlLiAqLwpleHBvcnQgZnVuY3Rpb24gcmVjb25jaWxlTW9kZWxCdWRnZXRBbGVydHMoCiAgZW50cmllczogTW9kZWxCdWRnZXRFbnRyeVtdLAogIHByZXZpb3VzOiBSZWFkb25seU1hcDxzdHJpbmcsIE1vZGVsQnVkZ2V0QWxlcnRMZXZlbD4sCik6IHsgYWN0aXZlOiBNYXA8c3RyaW5nLCBNb2RlbEJ1ZGdldEFsZXJ0TGV2ZWw+OyBmcmVzaDogTW9kZWxCdWRnZXRBbGVydFtdIH0gewogIGNvbnN0IGFjdGl2ZSA9IG5ldyBNYXA8c3RyaW5nLCBNb2RlbEJ1ZGdldEFsZXJ0TGV2ZWw+KCk7CiAgY29uc3QgZnJlc2g6IE1vZGVsQnVkZ2V0QWxlcnRbXSA9IFtdOwogIGZvciAoY29uc3QgZW50cnkgb2YgZW50cmllcykgewogICAgY29uc3QgbGV2ZWwgPSBtb2RlbEJ1ZGdldEFsZXJ0TGV2ZWwoZW50cnkpOwogICAgaWYgKCFsZXZlbCkgY29udGludWU7CiAgICBjb25zdCBrZXkgPSBgJHtlbnRyeS51aWR9XHUwMDAwJHtlbnRyeS5tb2RlbH1gOwogICAgYWN0aXZlLnNldChrZXksIGxldmVsKTsKICAgIGNvbnN0IHByaW9yID0gcHJldmlvdXMuZ2V0KGtleSk7CiAgICBpZiAoIXByaW9yIHx8IChwcmlvciA9PT0gIndhcm5pbmciICYmIGxldmVsID09PSAicGF1c2VkIikpIHsKICAgICAgZnJlc2gucHVzaCh7IGtleSwgdWlkOiBlbnRyeS51aWQsIG1vZGVsOiBlbnRyeS5tb2RlbCwgbGV2ZWwgfSk7CiAgICB9CiAgfQogIHJldHVybiB7IGFjdGl2ZSwgZnJlc2ggfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHZhbGlkYXRlTW9kZWxCdWRnZXRSdWxlcyhydWxlczogTW9kZWxCdWRnZXRSdWxlW10pOiBzdHJpbmcgfCBudWxsIHsKICBpZiAoIUFycmF5LmlzQXJyYXkocnVsZXMpIHx8IHJ1bGVzLmxlbmd0aCA+IDEwMCkgcmV0dXJuIHQoIuacgOWkmumFjee9riAxMDAg5p2h5qih5Z6L6aKE566X6KeE5YiZ44CCIik7CiAgY29uc3QgbW9kZWxzID0gbmV3IFNldDxzdHJpbmc+KCk7CiAgZm9yIChjb25zdCBydWxlIG9mIHJ1bGVzKSB7CiAgICBjb25zdCBtb2RlbCA9IHR5cGVvZiBydWxlPy5tb2RlbCA9PT0gInN0cmluZyIgPyBydWxlLm1vZGVsLnRyaW0oKSA6ICIiOwogICAgaWYgKCFtb2RlbCkgcmV0dXJuIHQoIuivt+Whq+WGmeavj+adoemihOeul+inhOWImeeahOWujOaVtOaooeWeiyBJROOAgiIpOwogICAgaWYgKG1vZGVscy5oYXMobW9kZWwpKSByZXR1cm4gdCgi5ZCM5LiA5Liq5qih5Z6L5Y+q6IO96YWN572u5LiA5p2h6aKE566X6KeE5YiZ44CCIik7CiAgICBtb2RlbHMuYWRkKG1vZGVsKTsKICAgIGlmICghTnVtYmVyLmlzU2FmZUludGVnZXIocnVsZS5saW1pdF90b2tlbnMpIHx8IHJ1bGUubGltaXRfdG9rZW5zIDw9IDApIHsKICAgICAgcmV0dXJuIHQoIlRva2VuIOmineW6puW/hemhu+aYr+Wkp+S6jiAwIOeahOWuieWFqOaVtOaVsOOAgiIpOwogICAgfQogICAgaWYgKCFOdW1iZXIuaXNJbnRlZ2VyKHJ1bGUud2luZG93X2hvdXJzKSB8fCBydWxlLndpbmRvd19ob3VycyA8IDEgfHwgcnVsZS53aW5kb3dfaG91cnMgPiA3MjApIHsKICAgICAgcmV0dXJuIHQoIua7muWKqOeql+WPo+W/hemhu+aYryAxIOWIsCA3MjAg5LmL6Ze055qE5pW05pWw5bCP5pe244CCIik7CiAgICB9CiAgICBpZiAoIU51bWJlci5pc0ludGVnZXIocnVsZS53YXJuX3BlcmNlbnQpIHx8ICFOdW1iZXIuaXNJbnRlZ2VyKHJ1bGUucGF1c2VfcGVyY2VudCkgfHwKICAgICAgICBydWxlLndhcm5fcGVyY2VudCA8IDEgfHwgcnVsZS53YXJuX3BlcmNlbnQgPiBydWxlLnBhdXNlX3BlcmNlbnQgfHwgcnVsZS5wYXVzZV9wZXJjZW50ID4gMTAwKSB7CiAgICAgIHJldHVybiB0KCLmj5DphpLlkozmmoLlgZzpmIjlgLzlv4XpobvmmK8gMSDliLAgMTAwIOeahOaVtOaVsO+8jOaPkOmGkumYiOWAvOS4jeiDvemrmOS6juaaguWBnOmYiOWAvOOAgiIpOwogICAgfQogIH0KICByZXR1cm4gbnVsbDsKfQoKZXhwb3J0IGZ1bmN0aW9uIG1vZGVsQnVkZ2V0QmFyUGVyY2VudChwZXJjZW50OiBudW1iZXIpOiBudW1iZXIgewogIHJldHVybiBOdW1iZXIuaXNGaW5pdGUocGVyY2VudCkgPyBNYXRoLm1pbigxMDAsIE1hdGgubWF4KDAsIHBlcmNlbnQpKSA6IDA7Cn0KCi8qKiBSb3VuZCBkb3duIHNvIGFuIGFjdGl2ZSA5NC45OTklIGJ1ZGdldCBuZXZlciBhcHBlYXJzIHRvIGhhdmUgcmVhY2hlZCA5NSUuICovCmV4cG9ydCBmdW5jdGlvbiBtb2RlbEJ1ZGdldFBlcmNlbnRMYWJlbChwZXJjZW50OiBudW1iZXIsIGxvY2FsZTogc3RyaW5nKTogc3RyaW5nIHsKICBpZiAoIU51bWJlci5pc0Zpbml0ZShwZXJjZW50KSB8fCBwZXJjZW50IDwgMCkgcmV0dXJuICLigJQiOwogIHJldHVybiAoTWF0aC5mbG9vcihwZXJjZW50ICogMTAwKSAvIDEwMCkudG9Mb2NhbGVTdHJpbmcobG9jYWxlLCB7IG1heGltdW1GcmFjdGlvbkRpZ2l0czogMiB9KTsKfQo=
+import { t } from "@/lib/i18n";
+
+export interface ModelBudgetRule {
+  model: string;
+  limit_tokens: number;
+  window_hours: number;
+  warn_percent: number;
+  pause_percent: number;
+}
+
+export interface ModelBudgetEntry {
+  uid: string;
+  model: string;
+  usedTokens: number;
+  limitTokens: number;
+  windowHours: number;
+  warnPercent: number;
+  pausePercent: number;
+  percent: number;
+  warning: boolean;
+  paused: boolean;
+  resumeAt: number | null;
+  missingUsageRequests: number;
+}
+
+export interface ModelBudgetSnapshot {
+  edition: string;
+  generatedAt: number;
+  trackingSince: number | null;
+  error: string | null;
+  rules: ModelBudgetRule[];
+  entries: ModelBudgetEntry[];
+}
+
+export type ModelBudgetAvailability = "loading" | "error" | "unsupported" | "mismatch" | "ready";
+export type ModelBudgetAlertLevel = "warning" | "paused";
+
+export interface ModelBudgetAlert {
+  key: string;
+  uid: string;
+  model: string;
+  level: ModelBudgetAlertLevel;
+}
+
+export const MODEL_BUDGET_HANDOFF_PROMPT = "请先检查本项目已有的项目日志和交接文档：不存在则创建，存在则更新。请记录已完成工作、待办、验证命令与结果并保存变更，然后结束当前会话，等待确认后续安排。";
+
+export function newModelBudgetRule(): ModelBudgetRule {
+  return { model: "", limit_tokens: 0, window_hours: 24, warn_percent: 80, pause_percent: 95 };
+}
+
+export function normalizeModelBudgetRules(rules: ModelBudgetRule[]): ModelBudgetRule[] {
+  return rules.map((rule) => ({ ...rule, model: typeof rule.model === "string" ? rule.model.trim() : rule.model }));
+}
+
+export function modelBudgetRulesKey(rules: ModelBudgetRule[]): string {
+  return JSON.stringify(normalizeModelBudgetRules(rules));
+}
+
+export function modelBudgetAlertLevel(entry: ModelBudgetEntry): ModelBudgetAlertLevel | null {
+  const invalid = !Number.isFinite(entry.percent) || entry.percent < 0 ||
+    !Number.isFinite(entry.usedTokens) || entry.usedTokens < 0;
+  if (entry.paused || entry.missingUsageRequests > 0 || invalid) return "paused";
+  return entry.warning ? "warning" : null;
+}
+
+/** Keep active alert levels across polls so only new or escalated alerts surface. */
+export function reconcileModelBudgetAlerts(
+  entries: ModelBudgetEntry[],
+  previous: ReadonlyMap<string, ModelBudgetAlertLevel>,
+): { active: Map<string, ModelBudgetAlertLevel>; fresh: ModelBudgetAlert[] } {
+  const active = new Map<string, ModelBudgetAlertLevel>();
+  const fresh: ModelBudgetAlert[] = [];
+  for (const entry of entries) {
+    const level = modelBudgetAlertLevel(entry);
+    if (!level) continue;
+    const key = `${entry.uid}\u0000${entry.model}`;
+    active.set(key, level);
+    const prior = previous.get(key);
+    if (!prior || (prior === "warning" && level === "paused")) {
+      fresh.push({ key, uid: entry.uid, model: entry.model, level });
+    }
+  }
+  return { active, fresh };
+}
+
+export function validateModelBudgetRules(rules: ModelBudgetRule[]): string | null {
+  if (!Array.isArray(rules) || rules.length > 100) return t("最多配置 100 条模型预算规则。");
+  const models = new Set<string>();
+  for (const rule of rules) {
+    const model = typeof rule?.model === "string" ? rule.model.trim() : "";
+    if (!model) return t("请填写每条预算规则的完整模型 ID。");
+    if (models.has(model)) return t("同一个模型只能配置一条预算规则。");
+    models.add(model);
+    if (!Number.isSafeInteger(rule.limit_tokens) || rule.limit_tokens <= 0) {
+      return t("Token 额度必须是大于 0 的安全整数。");
+    }
+    if (!Number.isInteger(rule.window_hours) || rule.window_hours < 1 || rule.window_hours > 720) {
+      return t("滚动窗口必须是 1 到 720 之间的整数小时。");
+    }
+    if (!Number.isInteger(rule.warn_percent) || !Number.isInteger(rule.pause_percent) ||
+        rule.warn_percent < 1 || rule.warn_percent > rule.pause_percent || rule.pause_percent > 100) {
+      return t("提醒和暂停阈值必须是 1 到 100 的整数，提醒阈值不能高于暂停阈值。");
+    }
+  }
+  return null;
+}
+
+export function modelBudgetBarPercent(percent: number): number {
+  return Number.isFinite(percent) ? Math.min(100, Math.max(0, percent)) : 0;
+}
+
+/** Round down so an active 94.999% budget never appears to have reached 95%. */
+export function modelBudgetPercentLabel(percent: number, locale: string): string {
+  if (!Number.isFinite(percent) || percent < 0) return "—";
+  return (Math.floor(percent * 100) / 100).toLocaleString(locale, { maximumFractionDigits: 2 });
+}

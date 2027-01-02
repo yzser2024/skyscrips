@@ -1,1 +1,22 @@
-aW1wb3J0ICogYXMgUmVhY3QgZnJvbSAicmVhY3QiOwppbXBvcnQgKiBhcyBUYWJzUHJpbWl0aXZlIGZyb20gIkByYWRpeC11aS9yZWFjdC10YWJzIjsKCmltcG9ydCB7IGNuIH0gZnJvbSAiQC9saWIvdXRpbHMiOwoKZnVuY3Rpb24gVGFicyh7IGNsYXNzTmFtZSwgLi4ucHJvcHMgfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8dHlwZW9mIFRhYnNQcmltaXRpdmUuUm9vdD4pIHsKICByZXR1cm4gPFRhYnNQcmltaXRpdmUuUm9vdCBkYXRhLXNsb3Q9InRhYnMiIGNsYXNzTmFtZT17Y24oImZsZXggZmxleC1jb2wgZ2FwLTIiLCBjbGFzc05hbWUpfSB7Li4ucHJvcHN9IC8+Owp9CgpmdW5jdGlvbiBUYWJzTGlzdCh7IGNsYXNzTmFtZSwgLi4ucHJvcHMgfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8dHlwZW9mIFRhYnNQcmltaXRpdmUuTGlzdD4pIHsKICByZXR1cm4gPFRhYnNQcmltaXRpdmUuTGlzdCBkYXRhLXNsb3Q9InRhYnMtbGlzdCIgY2xhc3NOYW1lPXtjbigiaW5saW5lLWZsZXggaC05IHctZml0IGl0ZW1zLWNlbnRlciByb3VuZGVkLWxnIGJnLW11dGVkIHAtMSB0ZXh0LW11dGVkLWZvcmVncm91bmQiLCBjbGFzc05hbWUpfSB7Li4ucHJvcHN9IC8+Owp9CgpmdW5jdGlvbiBUYWJzVHJpZ2dlcih7IGNsYXNzTmFtZSwgLi4ucHJvcHMgfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8dHlwZW9mIFRhYnNQcmltaXRpdmUuVHJpZ2dlcj4pIHsKICByZXR1cm4gPFRhYnNQcmltaXRpdmUuVHJpZ2dlciBkYXRhLXNsb3Q9InRhYnMtdHJpZ2dlciIgY2xhc3NOYW1lPXtjbigiaW5saW5lLWZsZXggaC03IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciByb3VuZGVkLW1kIHB4LTMgdGV4dC14cyBmb250LW1lZGl1bSB3aGl0ZXNwYWNlLW5vd3JhcCBvdXRsaW5lLW5vbmUgaG92ZXI6dGV4dC1mb3JlZ3JvdW5kIGZvY3VzLXZpc2libGU6cmluZy0yIGZvY3VzLXZpc2libGU6cmluZy1yaW5nLzUwIGRpc2FibGVkOnBvaW50ZXItZXZlbnRzLW5vbmUgZGlzYWJsZWQ6b3BhY2l0eS01MCBkYXRhLVtzdGF0ZT1hY3RpdmVdOmJnLWNhcmQgZGF0YS1bc3RhdGU9YWN0aXZlXTp0ZXh0LWZvcmVncm91bmQgZGF0YS1bc3RhdGU9YWN0aXZlXTpzaGFkb3ctc20iLCBjbGFzc05hbWUpfSB7Li4ucHJvcHN9IC8+Owp9CgpmdW5jdGlvbiBUYWJzQ29udGVudCh7IGNsYXNzTmFtZSwgLi4ucHJvcHMgfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8dHlwZW9mIFRhYnNQcmltaXRpdmUuQ29udGVudD4pIHsKICByZXR1cm4gPFRhYnNQcmltaXRpdmUuQ29udGVudCBkYXRhLXNsb3Q9InRhYnMtY29udGVudCIgY2xhc3NOYW1lPXtjbigib3V0bGluZS1ub25lIiwgY2xhc3NOYW1lKX0gey4uLnByb3BzfSAvPjsKfQoKZXhwb3J0IHsgVGFicywgVGFic0xpc3QsIFRhYnNUcmlnZ2VyLCBUYWJzQ29udGVudCB9Owo=
+import * as React from "react";
+import * as TabsPrimitive from "@radix-ui/react-tabs";
+
+import { cn } from "@/lib/utils";
+
+function Tabs({ className, ...props }: React.ComponentProps<typeof TabsPrimitive.Root>) {
+  return <TabsPrimitive.Root data-slot="tabs" className={cn("flex flex-col gap-2", className)} {...props} />;
+}
+
+function TabsList({ className, ...props }: React.ComponentProps<typeof TabsPrimitive.List>) {
+  return <TabsPrimitive.List data-slot="tabs-list" className={cn("inline-flex h-9 w-fit items-center rounded-lg bg-muted p-1 text-muted-foreground", className)} {...props} />;
+}
+
+function TabsTrigger({ className, ...props }: React.ComponentProps<typeof TabsPrimitive.Trigger>) {
+  return <TabsPrimitive.Trigger data-slot="tabs-trigger" className={cn("inline-flex h-7 items-center justify-center rounded-md px-3 text-xs font-medium whitespace-nowrap outline-none hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-card data-[state=active]:text-foreground data-[state=active]:shadow-sm", className)} {...props} />;
+}
+
+function TabsContent({ className, ...props }: React.ComponentProps<typeof TabsPrimitive.Content>) {
+  return <TabsPrimitive.Content data-slot="tabs-content" className={cn("outline-none", className)} {...props} />;
+}
+
+export { Tabs, TabsList, TabsTrigger, TabsContent };

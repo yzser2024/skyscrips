@@ -1,1 +1,66 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBkZWZlcnJlZCwgbG9hZFByb3h5QXBpIH0gZnJvbSAiLi9oZWxwZXJzL3Byb3h5LWZpeHR1cmUubWpzIjsKCmZvciAoY29uc3QgdGF1cmkgb2YgW2ZhbHNlLCB0cnVlXSkgewogIGNvbnN0IGhvc3QgPSB0YXVyaSA/ICJEZXNrdG9wIiA6ICJXZWJVSSI7CiAgdGVzdChgJHtob3N0fTogYWNjb3VudCBncm91cGluZyBzdXBwb3J0cyBtb3ZpbmcgYW5kIGNsZWFyaW5nIGFuIGFjY291bnRgLCBhc3luYyAodCkgPT4gewogICAgY29uc3QgeyBhcGksIHJlc3BvbmQsIGNhbGxzIH0gPSBhd2FpdCBsb2FkUHJveHlBcGkodCwgdGF1cmkpOwogICAgcmVzcG9uZCgoeyBhcmdzIH0pID0+ICh7IG9rOiB0cnVlLCBpZDogYXJncy5hY2NvdW50SWQsIGdyb3VwOiBhcmdzLmdyb3VwIH0pKTsKICAgIGZvciAoY29uc3QgZ3JvdXAgb2YgWyJkZXNrdG9wIiwgInByb3h5IiwgIiJdKSB7CiAgICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IGFwaS5zZXRBY2NvdW50R3JvdXAoInNlbGVjdGVkIiwgZ3JvdXApOwogICAgICBhc3NlcnQuZXF1YWwocmVzdWx0Lmdyb3VwLCBncm91cCk7CiAgICAgIGFzc2VydC5kZWVwRXF1YWwoY2FsbHMuYXQoLTEpLCB7CiAgICAgICAgdGFyZ2V0OiB0YXVyaSA/ICJzZXRfYWNjb3VudF9ncm91cCIgOiAiL3NldC1hY2NvdW50LWdyb3VwIiwKICAgICAgICBhcmdzOiB7IGFjY291bnRJZDogInNlbGVjdGVkIiwgZ3JvdXAgfSwKICAgICAgfSk7CiAgICB9CiAgfSk7CgogIHRlc3QoYCR7aG9zdH06IGRpc3BsYXkgdXBkYXRlcyByZXR1cm4gdGhlIHNhbWUgYWNjb3VudCBlbnZlbG9wZWAsIGFzeW5jICh0KSA9PiB7CiAgICBjb25zdCB7IGFwaSwgcmVzcG9uZCB9ID0gYXdhaXQgbG9hZFByb3h5QXBpKHQsIHRhdXJpKTsKICAgIGNvbnN0IGFjY291bnQgPSB7IGlkOiAic2F2ZWQiLCBub3RlOiAidXBkYXRlZCIgfTsKICAgIHJlc3BvbmQoKCkgPT4gdGF1cmkgPyBhY2NvdW50IDogeyBvazogdHJ1ZSwgYWNjb3VudCB9KTsKICAgIGFzc2VydC5kZWVwRXF1YWwoYXdhaXQgYXBpLnVwZGF0ZUFjY291bnREaXNwbGF5KCJzYXZlZCIsIHsgbm90ZTogInVwZGF0ZWQiIH0pLCB7IG9rOiB0cnVlLCBhY2NvdW50IH0pOwogIH0pOwp9Cgpmb3IgKGNvbnN0IFttZXRob2QsIHJvdXRlLCBmaWVsZCwgZmlyc3QsIHNlY29uZF0gb2YgWwogIFsiZ2V0Q2hlY2tpblN0YXR1cyIsICIvY2hlY2tpbi9zdGF0dXMiLCAidG9kYXlDaGVja2VkSW4iLCB0cnVlLCBmYWxzZV0sCiAgWyJnZXRUcmF2ZWxTdGF0dXMiLCAiL3RyYXZlbC9zdGF0dXMiLCAibGFiZWwiLCAidHJhdmVsaW5nIiwgInVudHJhdmVsZWQiXSwKXSkgewogIHRlc3QoYFdlYlVJICR7bWV0aG9kfTogc2hhcmUgYSBwZW5kaW5nIGJhdGNoIG9ubHkgYW5kIG1hdGNoIGJ5IGFjY291bnQgSURgLCBhc3luYyAodCkgPT4gewogICAgY29uc3QgeyBhcGksIHJlc3BvbmQsIGNhbGxzIH0gPSBhd2FpdCBsb2FkUHJveHlBcGkodCwgZmFsc2UpOwogICAgY29uc3QgcmVhZCA9IGRlZmVycmVkKCk7CiAgICByZXNwb25kKCgpID0+IHJlYWQucHJvbWlzZSk7CiAgICBjb25zdCBwZW5kaW5nID0gUHJvbWlzZS5hbGwoW2FwaVttZXRob2RdKCJhIiksIGFwaVttZXRob2RdKCJiIildKTsKICAgIHJlYWQucmVzb2x2ZSh7IGFjY291bnRzOiBbCiAgICAgIHsgYWNjb3VudElkOiAiYiIsIG9rOiB0cnVlLCBbZmllbGRdOiBzZWNvbmQgfSwgeyBhY2NvdW50SWQ6ICJhIiwgb2s6IHRydWUsIFtmaWVsZF06IGZpcnN0IH0sCiAgICBdIH0pOwogICAgYXNzZXJ0LmRlZXBFcXVhbCgoYXdhaXQgcGVuZGluZykubWFwKChyKSA9PiByW2ZpZWxkXSksIFtmaXJzdCwgc2Vjb25kXSk7CiAgICBhc3NlcnQuZGVlcEVxdWFsKGNhbGxzLm1hcCgoYykgPT4gYy50YXJnZXQpLCBbcm91dGVdKTsKICAgIGF3YWl0IGFwaVttZXRob2RdKCJhIik7CiAgICBhc3NlcnQuZXF1YWwoY2FsbHMubGVuZ3RoLCAyLCAibm8gY2FjaGluZyBjb21wbGV0ZWQgc3RhdHVzIHJlYWRzIik7CiAgfSk7CgogIHRlc3QoYFdlYlVJICR7bWV0aG9kfTogYSB3cml0ZSBzZXBhcmF0ZXMgcGVuZGluZyBiYXRjaGVzLCBpbmNsdWRpbmcgZmFpbHVyZXNgLCBhc3luYyAodCkgPT4gewogICAgY29uc3QgeyBhcGksIHJlc3BvbmQsIGNhbGxzIH0gPSBhd2FpdCBsb2FkUHJveHlBcGkodCwgZmFsc2UpOwogICAgY29uc3Qgc2xvdyA9IGRlZmVycmVkKCk7CiAgICByZXNwb25kKCgpID0+IHNsb3cucHJvbWlzZSk7CiAgICBjb25zdCBzdGFsZSA9IGFwaVttZXRob2RdKCJhIik7CiAgICByZXNwb25kKGFzeW5jICgpID0+ICh7IG9rOiB0cnVlIH0pKTsKICAgIGF3YWl0IGFwaS5jaGVja2luKCJhIik7CiAgICBjb25zdCBuZXh0ID0gZGVmZXJyZWQoKTsKICAgIHJlc3BvbmQoKCkgPT4gbmV4dC5wcm9taXNlKTsKICAgIGNvbnN0IGN1cnJlbnQgPSBhcGlbbWV0aG9kXSgiYSIpOwogICAgc2xvdy5yZXNvbHZlKHsgYWNjb3VudHM6IFtdIH0pOwogICAgYXdhaXQgc3RhbGU7CiAgICBjb25zdCBqb2luZWQgPSBhcGlbbWV0aG9kXSgiYiIpOwogICAgbmV4dC5yZWplY3QobmV3IEVycm9yKCJvZmZsaW5lIikpOwogICAgY29uc3QgcmVzdWx0cyA9IGF3YWl0IFByb21pc2UuYWxsU2V0dGxlZChbY3VycmVudCwgam9pbmVkXSk7CiAgICBhc3NlcnQub2socmVzdWx0cy5ldmVyeSgoeyBzdGF0dXMgfSkgPT4gc3RhdHVzID09PSAicmVqZWN0ZWQiKSk7CiAgICByZXNwb25kKGFzeW5jICgpID0+ICh7IGFjY291bnRzOiBbeyBhY2NvdW50SWQ6ICJhIiwgb2s6IHRydWUsIFtmaWVsZF06IGZpcnN0IH1dIH0pKTsKICAgIGFzc2VydC5lcXVhbCgoYXdhaXQgYXBpW21ldGhvZF0oImEiKSlbZmllbGRdLCBmaXJzdCk7CiAgICBhc3NlcnQuZXF1YWwoY2FsbHMuZmlsdGVyKChjKSA9PiBjLnRhcmdldCA9PT0gcm91dGUpLmxlbmd0aCwgMyk7CiAgfSk7Cn0K
+import assert from "node:assert/strict";
+import test from "node:test";
+import { deferred, loadProxyApi } from "./helpers/proxy-fixture.mjs";
+
+for (const tauri of [false, true]) {
+  const host = tauri ? "Desktop" : "WebUI";
+  test(`${host}: account grouping supports moving and clearing an account`, async (t) => {
+    const { api, respond, calls } = await loadProxyApi(t, tauri);
+    respond(({ args }) => ({ ok: true, id: args.accountId, group: args.group }));
+    for (const group of ["desktop", "proxy", ""]) {
+      const result = await api.setAccountGroup("selected", group);
+      assert.equal(result.group, group);
+      assert.deepEqual(calls.at(-1), {
+        target: tauri ? "set_account_group" : "/set-account-group",
+        args: { accountId: "selected", group },
+      });
+    }
+  });
+
+  test(`${host}: display updates return the same account envelope`, async (t) => {
+    const { api, respond } = await loadProxyApi(t, tauri);
+    const account = { id: "saved", note: "updated" };
+    respond(() => tauri ? account : { ok: true, account });
+    assert.deepEqual(await api.updateAccountDisplay("saved", { note: "updated" }), { ok: true, account });
+  });
+}
+
+for (const [method, route, field, first, second] of [
+  ["getCheckinStatus", "/checkin/status", "todayCheckedIn", true, false],
+  ["getTravelStatus", "/travel/status", "label", "traveling", "untraveled"],
+]) {
+  test(`WebUI ${method}: share a pending batch only and match by account ID`, async (t) => {
+    const { api, respond, calls } = await loadProxyApi(t, false);
+    const read = deferred();
+    respond(() => read.promise);
+    const pending = Promise.all([api[method]("a"), api[method]("b")]);
+    read.resolve({ accounts: [
+      { accountId: "b", ok: true, [field]: second }, { accountId: "a", ok: true, [field]: first },
+    ] });
+    assert.deepEqual((await pending).map((r) => r[field]), [first, second]);
+    assert.deepEqual(calls.map((c) => c.target), [route]);
+    await api[method]("a");
+    assert.equal(calls.length, 2, "no caching completed status reads");
+  });
+
+  test(`WebUI ${method}: a write separates pending batches, including failures`, async (t) => {
+    const { api, respond, calls } = await loadProxyApi(t, false);
+    const slow = deferred();
+    respond(() => slow.promise);
+    const stale = api[method]("a");
+    respond(async () => ({ ok: true }));
+    await api.checkin("a");
+    const next = deferred();
+    respond(() => next.promise);
+    const current = api[method]("a");
+    slow.resolve({ accounts: [] });
+    await stale;
+    const joined = api[method]("b");
+    next.reject(new Error("offline"));
+    const results = await Promise.allSettled([current, joined]);
+    assert.ok(results.every(({ status }) => status === "rejected"));
+    respond(async () => ({ accounts: [{ accountId: "a", ok: true, [field]: first }] }));
+    assert.equal((await api[method]("a"))[field], first);
+    assert.equal(calls.filter((c) => c.target === route).length, 3);
+  });
+}

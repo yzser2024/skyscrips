@@ -1,1 +1,71 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHsgbW9kdWxlOiB7IGNyZWRpdFRyZW5kLCBjcmVkaXRTZWxlY3Rpb24gfSB9ID0gYXdhaXQgcnVubmVySW1wb3J0KCIuL3NyYy9saWIvY3JlZGl0LXRyZW5kLnRzIiwgeyBjb25maWdGaWxlOiBmYWxzZSB9KTsKCmZ1bmN0aW9uIHBvaW50KGRhdGUsIHVzYWdlLCBjcmVkaXRzKSB7CiAgcmV0dXJuIHsKICAgIGRhdGUsCiAgICB1c2FnZSwKICAgIG1vZGVsczogY3JlZGl0cyAmJiBPYmplY3QuZW50cmllcyhjcmVkaXRzKS5tYXAoKFttb2RlbCwgY3JlZGl0XSkgPT4gKHsgbW9kZWwsIGNyZWRpdCwgcmVxdWVzdENvdW50OiAxIH0pKSwKICB9Owp9Cgp0ZXN0KCJjaGFydCBhbmQgYnJlYWtkb3duIHVzZSBqdXN0IHRoZSBzZWxlY3RlZCBhY2NvdW50IGFuZCBpbmNsdXNpdmUgcGVyaW9kIiwgKCkgPT4gewogIGNvbnN0IHNvdXJjZSA9IHsKICAgIGRhaWx5OiBbcG9pbnQoIjIwMjYtMDEtMDEiLCAyMCwgeyBCOiAyMCB9KV0sCiAgICBhY2NvdW50czogWwogICAgICB7IGFjY291bnRJZDogIm9uZSIsIGRhaWx5OiBbcG9pbnQoIjIwMjYtMDEtMDEiLCAyKSwgcG9pbnQoIjIwMjYtMDEtMDIiLCAzLCB7IEE6IDMgfSksIHBvaW50KCIyMDI2LTAxLTAzIiwgOSldIH0sCiAgICAgIHsgYWNjb3VudElkOiAidHdvIiB9LAogICAgXSwKICB9OwogIGNvbnN0IGJvdW5kcyA9IHsgc3RhcnQ6ICIyMDI2LTAxLTAxIiwgZW5kOiAiMjAyNi0wMS0wMiIgfTsKICBjb25zdCBzZWxlY3RlZCA9IGNyZWRpdFNlbGVjdGlvbihzb3VyY2UsICJvbmUiLCBib3VuZHMpOwogIGFzc2VydC5kZWVwRXF1YWwoc2VsZWN0ZWQucG9pbnRzLm1hcCgocm93KSA9PiByb3cudG90YWwpLCBbMiwgM10pOwogIGFzc2VydC5lcXVhbChzZWxlY3RlZC50b3RhbCwgNSk7CiAgYXNzZXJ0LmVxdWFsKHNlbGVjdGVkLnVuYXNzaWduZWQsIDIpOwogIGFzc2VydC5kZWVwRXF1YWwoc2VsZWN0ZWQubW9kZWxzLCBbeyBtb2RlbDogIkEiLCBjcmVkaXQ6IDMsIHJlcXVlc3RDb3VudDogMSB9XSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChjcmVkaXRTZWxlY3Rpb24oc291cmNlLCAidHdvIiwgYm91bmRzKS5wb2ludHMsIFtdKTsKICBhc3NlcnQuZXF1YWwoY3JlZGl0U2VsZWN0aW9uKHNvdXJjZSwgbnVsbCwgYm91bmRzKS50b3RhbCwgMjApOwp9KTsKCnRlc3QoImFuIGFjY291bnQgd2l0aCB1c2FnZSBidXQgbm8gbW9kZWwgZGV0YWlsIHN0aWxsIGhhcyBhIHZpc2libGUgdG90YWwgc2VyaWVzIiwgKCkgPT4gewogIGNvbnN0IHsgc2VyaWVzLCBwb2ludHMgfSA9IGNyZWRpdFRyZW5kKFtwb2ludCgiMjAyNi0wMS0wMyIsIDQuNSldKTsKICBhc3NlcnQuZGVlcEVxdWFsKHNlcmllcy5tYXAoKHMpID0+IHBvaW50c1swXVtzLmtleV0pLCBbNC41XSk7CiAgYXNzZXJ0LmVxdWFsKHBvaW50c1swXS50b3RhbCwgNC41KTsKfSk7Cgp0ZXN0KCJtaXNzaW5nIG1vZGVsIGRhdGEgb24gYSBzaW5nbGUgZGF5IGRvZXMgbm90IGhpZGUgdGhhdCBkYXkncyB1c2FnZSIsICgpID0+IHsKICBjb25zdCBkYWlseSA9IFtwb2ludCgiMjAyNi0wMS0wMSIsIDQsIHsgQTogMywgQjogMSB9KSwgcG9pbnQoIjIwMjYtMDEtMDIiLCA4LCBbXSldOwogIGNvbnN0IHsgc2VyaWVzLCBwb2ludHMgfSA9IGNyZWRpdFRyZW5kKGRhaWx5KTsKICBhc3NlcnQuZGVlcEVxdWFsKHBvaW50cy5tYXAoKHJvdykgPT4gc2VyaWVzLnJlZHVjZSgoc3VtLCBzKSA9PiBzdW0gKyAocm93W3Mua2V5XSA/PyAwKSwgMCkpLCBbNCwgOF0pOwp9KTsKCnRlc3QoInBhcnRpYWwgbW9kZWwgZGV0YWlscyBrZWVwIHRoZSBtaXNzaW5nIGNyZWRpdHMgc2VwYXJhdGUgd2l0aG91dCBpbnZlbnRpbmcgcmVxdWVzdHMiLCAoKSA9PiB7CiAgY29uc3QgZGFpbHkgPSBbcG9pbnQoIjIwMjYtMDEtMDEiLCA0LjUsIHsgQTogMS41IH0pLCBwb2ludCgiMjAyNi0wMS0wMiIsIDIsIHsgQTogMiB9KV07CiAgY29uc3QgeyBzZXJpZXMsIHBvaW50cywgbW9kZWxzLCB0b3RhbCwgdW5hc3NpZ25lZCB9ID0gY3JlZGl0VHJlbmQoZGFpbHkpOwogIGFzc2VydC5kZWVwRXF1YWwoc2VyaWVzLm1hcCgocykgPT4gcG9pbnRzWzBdW3Mua2V5XSksIFsxLjUsIDNdKTsKICBhc3NlcnQuZXF1YWwodG90YWwsIDYuNSk7CiAgYXNzZXJ0LmVxdWFsKHVuYXNzaWduZWQsIDMpOwogIGFzc2VydC5kZWVwRXF1YWwobW9kZWxzLCBbeyBtb2RlbDogIkEiLCBjcmVkaXQ6IDMuNSwgcmVxdWVzdENvdW50OiAyIH1dKTsKfSk7Cgp0ZXN0KCJmbG9hdGluZyBwb2ludCByb3VuZGluZyBkb2VzIG5vdCBwcm9kdWNlIGEgcGhhbnRvbSBzZXJpZXMiLCAoKSA9PiB7CiAgY29uc3QgeyBzZXJpZXMsIHVuYXNzaWduZWQgfSA9IGNyZWRpdFRyZW5kKFtwb2ludCgiMjAyNi0wMS0wMSIsIDAuMSArIDAuMiwgeyBBOiAwLjMgfSldKTsKICBhc3NlcnQuZXF1YWwoc2VyaWVzLmxlbmd0aCwgMSk7CiAgYXNzZXJ0LmVxdWFsKHVuYXNzaWduZWQsIDApOwp9KTsKCnRlc3QoImluY29uc2lzdGVudCBtb2RlbCBhbW91bnRzIGNhbm5vdCBpbmZsYXRlIGEgZGFpbHkgYmFyIGJleW9uZCBpdHMgcmVwb3J0ZWQgdXNhZ2UiLCAoKSA9PiB7CiAgY29uc3QgeyBzZXJpZXMsIHBvaW50cyB9ID0gY3JlZGl0VHJlbmQoW3BvaW50KCIyMDI2LTAxLTAxIiwgMiwgeyBBOiAzIH0pXSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChzZXJpZXMubWFwKChzKSA9PiBwb2ludHNbMF1bcy5rZXldKSwgWzJdKTsKfSk7Cgp0ZXN0KCJ0aGUgdG9wIGZpdmUgbW9kZWxzIGFuZCByZW1haW5pbmcgdXNhZ2UgbmV2ZXIgb3ZlcndyaXRlIGRhdGVzIG9yIHRvdGFscyIsICgpID0+IHsKICBjb25zdCBkYWlseSA9IFtwb2ludCgiMjAyNi0wMS0wMSIsIDI4LCB7IHRvdGFsOiA3LCBkYXRlOiA2LCAibW9kZWwuMSI6IDUsIEQ6IDQsIEU6IDMsIEY6IDIsIEc6IDEgfSldOwogIGNvbnN0IHsgc2VyaWVzLCBwb2ludHMgfSA9IGNyZWRpdFRyZW5kKGRhaWx5KTsKICBhc3NlcnQuZXF1YWwocG9pbnRzWzBdLmRhdGUsICIyMDI2LTAxLTAxIik7CiAgYXNzZXJ0LmVxdWFsKHBvaW50c1swXS50b3RhbCwgMjgpOwogIGFzc2VydC5kZWVwRXF1YWwoc2VyaWVzLm1hcCgocykgPT4gcG9pbnRzWzBdW3Mua2V5XSksIFs3LCA2LCA1LCA0LCAzLCAzXSk7Cn0pOwo=
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const { module: { creditTrend, creditSelection } } = await runnerImport("./src/lib/credit-trend.ts", { configFile: false });
+
+function point(date, usage, credits) {
+  return {
+    date,
+    usage,
+    models: credits && Object.entries(credits).map(([model, credit]) => ({ model, credit, requestCount: 1 })),
+  };
+}
+
+test("chart and breakdown use just the selected account and inclusive period", () => {
+  const source = {
+    daily: [point("2026-01-01", 20, { B: 20 })],
+    accounts: [
+      { accountId: "one", daily: [point("2026-01-01", 2), point("2026-01-02", 3, { A: 3 }), point("2026-01-03", 9)] },
+      { accountId: "two" },
+    ],
+  };
+  const bounds = { start: "2026-01-01", end: "2026-01-02" };
+  const selected = creditSelection(source, "one", bounds);
+  assert.deepEqual(selected.points.map((row) => row.total), [2, 3]);
+  assert.equal(selected.total, 5);
+  assert.equal(selected.unassigned, 2);
+  assert.deepEqual(selected.models, [{ model: "A", credit: 3, requestCount: 1 }]);
+  assert.deepEqual(creditSelection(source, "two", bounds).points, []);
+  assert.equal(creditSelection(source, null, bounds).total, 20);
+});
+
+test("an account with usage but no model detail still has a visible total series", () => {
+  const { series, points } = creditTrend([point("2026-01-03", 4.5)]);
+  assert.deepEqual(series.map((s) => points[0][s.key]), [4.5]);
+  assert.equal(points[0].total, 4.5);
+});
+
+test("missing model data on a single day does not hide that day's usage", () => {
+  const daily = [point("2026-01-01", 4, { A: 3, B: 1 }), point("2026-01-02", 8, [])];
+  const { series, points } = creditTrend(daily);
+  assert.deepEqual(points.map((row) => series.reduce((sum, s) => sum + (row[s.key] ?? 0), 0)), [4, 8]);
+});
+
+test("partial model details keep the missing credits separate without inventing requests", () => {
+  const daily = [point("2026-01-01", 4.5, { A: 1.5 }), point("2026-01-02", 2, { A: 2 })];
+  const { series, points, models, total, unassigned } = creditTrend(daily);
+  assert.deepEqual(series.map((s) => points[0][s.key]), [1.5, 3]);
+  assert.equal(total, 6.5);
+  assert.equal(unassigned, 3);
+  assert.deepEqual(models, [{ model: "A", credit: 3.5, requestCount: 2 }]);
+});
+
+test("floating point rounding does not produce a phantom series", () => {
+  const { series, unassigned } = creditTrend([point("2026-01-01", 0.1 + 0.2, { A: 0.3 })]);
+  assert.equal(series.length, 1);
+  assert.equal(unassigned, 0);
+});
+
+test("inconsistent model amounts cannot inflate a daily bar beyond its reported usage", () => {
+  const { series, points } = creditTrend([point("2026-01-01", 2, { A: 3 })]);
+  assert.deepEqual(series.map((s) => points[0][s.key]), [2]);
+});
+
+test("the top five models and remaining usage never overwrite dates or totals", () => {
+  const daily = [point("2026-01-01", 28, { total: 7, date: 6, "model.1": 5, D: 4, E: 3, F: 2, G: 1 })];
+  const { series, points } = creditTrend(daily);
+  assert.equal(points[0].date, "2026-01-01");
+  assert.equal(points[0].total, 28);
+  assert.deepEqual(series.map((s) => points[0][s.key]), [7, 6, 5, 4, 3, 3]);
+});

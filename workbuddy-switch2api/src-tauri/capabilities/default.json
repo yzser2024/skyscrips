@@ -1,1 +1,16 @@
-ewogICIkc2NoZW1hIjogIi4uL2dlbi9zY2hlbWFzL2Rlc2t0b3Atc2NoZW1hLmpzb24iLAogICJpZGVudGlmaWVyIjogImRlZmF1bHQiLAogICJkZXNjcmlwdGlvbiI6ICJDYXBhYmlsaXR5IGZvciB0aGUgbWFpbiB3aW5kb3ciLAogICJ3aW5kb3dzIjogWyJtYWluIl0sCiAgInBlcm1pc3Npb25zIjogWwogICAgImNvcmU6ZGVmYXVsdCIsCiAgICAiY29yZTp3aW5kb3c6YWxsb3ctc3RhcnQtZHJhZ2dpbmciLAogICAgIm9wZW5lcjpkZWZhdWx0IiwKICAgICJ1cGRhdGVyOmRlZmF1bHQiLAogICAgIm5vdGlmaWNhdGlvbjpkZWZhdWx0IiwKICAgICJjbGlwYm9hcmQtbWFuYWdlcjphbGxvdy13cml0ZS10ZXh0IiwKICAgICJkaWFsb2c6ZGVmYXVsdCIsCiAgICAiZGlhbG9nOmFsbG93LXNhdmUiCiAgXQp9Cg==
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the main window",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-start-dragging",
+    "opener:default",
+    "updater:default",
+    "notification:default",
+    "clipboard-manager:allow-write-text",
+    "dialog:default",
+    "dialog:allow-save"
+  ]
+}

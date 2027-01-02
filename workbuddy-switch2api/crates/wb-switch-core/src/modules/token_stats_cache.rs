@@ -1,1 +1,328 @@
-Ly8hIFJldXNlIHRoZSB1c2FnZSBwcm9qZWN0aW9uIG9mIHVuY2hhbmdlZCBzZXNzaW9uIGZpbGVzIGFjcm9zcyBzY2FucyBhbmQgbGF1bmNoZXMuCi8vISBOZXZlciBwZXJzaXN0IG1lc3NhZ2UgYm9kaWVzLCBhcmd1bWVudHMsIG9yIHByb3ZpZGVyIHBheWxvYWRzLiBTb3VyY2UgZmlsZQovLyEgbG9jYXRpb25zIGFyZSBzdG9yZWQgYXMgb3BhcXVlIGtleXMgcmF0aGVyIHRoYW4gYWJzb2x1dGUgcGF0aHMuCgp1c2Ugc3VwZXI6OnsKICAgIGlkZV9yZXF1ZXN0X2ZpbmdlcnByaW50LCBpZGVfcmVxdWVzdF90aW1lc3RhbXAsIGlkZV9yZXF1ZXN0X3VzYWdlLCBtb2RlbCwgbm9uX2VtcHR5X3RleHQsCiAgICByZWNvcmRfcHJvamVjdCwgdGltZXN0YW1wLCB1c2FnZSwgVXNhZ2UsCn07CnVzZSBzZXJkZTo6e0Rlc2VyaWFsaXplLCBTZXJpYWxpemV9Owp1c2Ugc3RkOjpjb2xsZWN0aW9uczo6e0hhc2hNYXAsIEhhc2hTZXR9Owp1c2Ugc3RkOjppbzo6e0J1ZlJlYWQsIEJ1ZlJlYWRlcn07CnVzZSBzdGQ6OnBhdGg6OntQYXRoLCBQYXRoQnVmfTsKdXNlIHN0ZDo6c3luYzo6e011dGV4LCBPbmNlTG9ja307CgojW2Rlcml2ZShEZXNlcmlhbGl6ZSwgU2VyaWFsaXplKV0KcHViKHN1cGVyKSBzdHJ1Y3QgUmVjb3JkIHsKICAgIHB1YiB1c2FnZTogVXNhZ2UsCiAgICBwdWIgdGltZXN0YW1wOiBPcHRpb248aTY0PiwKICAgIHB1YiBtb2RlbDogU3RyaW5nLAogICAgcHViIHByb2plY3Q6IFN0cmluZywKfQoKI1tkZXJpdmUoRGVzZXJpYWxpemUsIFNlcmlhbGl6ZSldCnB1YihzdXBlcikgc3RydWN0IElkZVJlY29yZCB7CiAgICBwdWIgdXNhZ2U6IFVzYWdlLAogICAgcHViIHRpbWVzdGFtcDogT3B0aW9uPGk2ND4sCiAgICBwdWIgZmluZ2VycHJpbnQ6IE9wdGlvbjxTdHJpbmc+LAp9CgojW2Rlcml2ZShEZWZhdWx0LCBEZXNlcmlhbGl6ZSwgU2VyaWFsaXplKV0KcHViKHN1cGVyKSBzdHJ1Y3QgUHJvamVjdGlvbiB7CiAgICBwdWIgcmVjb3JkczogVmVjPFJlY29yZD4sCiAgICBwdWIgdGl0bGU6IE9wdGlvbjxTdHJpbmc+LAogICAgcHViIHN1bW1hcnk6IE9wdGlvbjxTdHJpbmc+LAogICAgcHViIHBhcnNlX2Vycm9yczogdTY0LAogICAgI1tzZXJkZShkZWZhdWx0LCBza2lwX3NlcmlhbGl6aW5nX2lmID0gIk9wdGlvbjo6aXNfbm9uZSIpXQogICAgcHViIGlkZV9yZWNvcmRzOiBPcHRpb248VmVjPElkZVJlY29yZD4+LAp9CgojW2Rlcml2ZShQYXJ0aWFsRXEsIEVxLCBEZXNlcmlhbGl6ZSwgU2VyaWFsaXplKV0Kc3RydWN0IFN0YW1wIHsKICAgIGxlbmd0aDogdTY0LAogICAgbW9kaWZpZWRfc2Vjb25kczogdTY0LAogICAgbW9kaWZpZWRfbmFub3M6IHUzMiwKfQoKaW1wbCBTdGFtcCB7CiAgICBmbiByZWFkKHBhdGg6ICZQYXRoKSAtPiBPcHRpb248U2VsZj4gewogICAgICAgIGxldCBtZXRhZGF0YSA9IHBhdGgubWV0YWRhdGEoKS5vaygpPzsKICAgICAgICBsZXQgbW9kaWZpZWQgPSBtZXRhZGF0YQogICAgICAgICAgICAubW9kaWZpZWQoKQogICAgICAgICAgICAub2soKT8KICAgICAgICAgICAgLmR1cmF0aW9uX3NpbmNlKHN0ZDo6dGltZTo6VU5JWF9FUE9DSCkKICAgICAgICAgICAgLm9rKCk/OwogICAgICAgIFNvbWUoU2VsZiB7CiAgICAgICAgICAgIGxlbmd0aDogbWV0YWRhdGEubGVuKCksCiAgICAgICAgICAgIG1vZGlmaWVkX3NlY29uZHM6IG1vZGlmaWVkLmFzX3NlY3MoKSwKICAgICAgICAgICAgbW9kaWZpZWRfbmFub3M6IG1vZGlmaWVkLnN1YnNlY19uYW5vcygpLAogICAgICAgIH0pCiAgICB9Cn0KCiNbZGVyaXZlKERlc2VyaWFsaXplLCBTZXJpYWxpemUpXQpzdHJ1Y3QgRW50cnkgewogICAgc3RhbXA6IFN0YW1wLAogICAgcHJvamVjdGlvbjogUHJvamVjdGlvbiwKfQoKI1tkZXJpdmUoRGVzZXJpYWxpemUsIFNlcmlhbGl6ZSldCnN0cnVjdCBTYXZlZCB7CiAgICB2ZXJzaW9uOiB1MzIsCiAgICBlbnRyaWVzOiBIYXNoTWFwPFN0cmluZywgRW50cnk+LAp9CgojW2Rlcml2ZShTZXJpYWxpemUpXQpzdHJ1Y3QgU2F2ZWRSZWY8J2E+IHsKICAgIHZlcnNpb246IHUzMiwKICAgIGVudHJpZXM6ICYnYSBIYXNoTWFwPFN0cmluZywgRW50cnk+LAp9CgojW2Rlcml2ZShEZWZhdWx0KV0KcHViKHN1cGVyKSBzdHJ1Y3QgU2NhbkNhY2hlIHsKICAgIHBhdGg6IE9wdGlvbjxQYXRoQnVmPiwKICAgIGVudHJpZXM6IEhhc2hNYXA8U3RyaW5nLCBFbnRyeT4sCiAgICBzZWVuOiBIYXNoU2V0PFN0cmluZz4sCiAgICBkaXJ0eTogYm9vbCwKICAgICNbY2ZnKHRlc3QpXQogICAgcHViIHJlYWRzOiB1c2l6ZSwKfQoKcHViKHN1cGVyKSBmbiBzaGFyZWQoKSAtPiAmJ3N0YXRpYyBNdXRleDxTY2FuQ2FjaGU+IHsKICAgIHN0YXRpYyBDQUNIRTogT25jZUxvY2s8TXV0ZXg8U2NhbkNhY2hlPj4gPSBPbmNlTG9jazo6bmV3KCk7CiAgICBDQUNIRS5nZXRfb3JfaW5pdChNdXRleDo6ZGVmYXVsdCkKfQoKaW1wbCBTY2FuQ2FjaGUgewogICAgcHViIGZuIGJlZ2luKCZtdXQgc2VsZiwgcGF0aDogUGF0aEJ1ZikgewogICAgICAgIGlmIHNlbGYucGF0aC5hc19yZWYoKSAhPSBTb21lKCZwYXRoKSB7CiAgICAgICAgICAgIHNlbGYuZW50cmllcyA9IHN0ZDo6ZnM6OnJlYWRfdG9fc3RyaW5nKCZwYXRoKQogICAgICAgICAgICAgICAgLm9rKCkKICAgICAgICAgICAgICAgIC5hbmRfdGhlbih8dGV4dHwgc2VyZGVfanNvbjo6ZnJvbV9zdHI6OjxTYXZlZD4oJnRleHQpLm9rKCkpCiAgICAgICAgICAgICAgICAuZmlsdGVyKHxzYXZlZHwgc2F2ZWQudmVyc2lvbiA9PSAxKQogICAgICAgICAgICAgICAgLm1hcCh8c2F2ZWR8IHNhdmVkLmVudHJpZXMpCiAgICAgICAgICAgICAgICAudW53cmFwX29yX2RlZmF1bHQoKTsKICAgICAgICAgICAgc2VsZi5wYXRoID0gU29tZShwYXRoKTsKICAgICAgICAgICAgc2VsZi5kaXJ0eSA9IGZhbHNlOwogICAgICAgIH0KICAgICAgICBzZWxmLnNlZW4uY2xlYXIoKTsKICAgIH0KCiAgICBwdWIgZm4gZmluaXNoKCZtdXQgc2VsZikgewogICAgICAgIGxldCBwcmV2aW91cyA9IHNlbGYuZW50cmllcy5sZW4oKTsKICAgICAgICBzZWxmLmVudHJpZXMucmV0YWluKHxrZXksIF98IHNlbGYuc2Vlbi5jb250YWlucyhrZXkpKTsKICAgICAgICBzZWxmLmRpcnR5IHw9IHByZXZpb3VzICE9IHNlbGYuZW50cmllcy5sZW4oKTsKICAgICAgICBpZiAhc2VsZi5kaXJ0eSB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgbGV0IFNvbWUocGF0aCkgPSAmc2VsZi5wYXRoIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBsZXQgc2F2ZWQgPSBTYXZlZFJlZiB7CiAgICAgICAgICAgIHZlcnNpb246IDEsCiAgICAgICAgICAgIGVudHJpZXM6ICZzZWxmLmVudHJpZXMsCiAgICAgICAgfTsKICAgICAgICBpZiBsZXQgKFNvbWUocGFyZW50KSwgT2sodGV4dCkpID0gKHBhdGgucGFyZW50KCksIHNlcmRlX2pzb246OnRvX3N0cmluZygmc2F2ZWQpKSB7CiAgICAgICAgICAgIGlmIHN0ZDo6ZnM6OmNyZWF0ZV9kaXJfYWxsKHBhcmVudCkuaXNfb2soKQogICAgICAgICAgICAgICAgJiYgY3JhdGU6Om1vZHVsZXM6OmNvbmZpZzo6YXRvbWljX3dyaXRlKHBhdGgsICZ0ZXh0KS5pc19vaygpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHNlbGYuZGlydHkgPSBmYWxzZTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwdWIgZm4gcmVhZCgmbXV0IHNlbGYsIHBhdGg6ICZQYXRoKSAtPiBPcHRpb248JlByb2plY3Rpb24+IHsKICAgICAgICBzZWxmLnJlYWRfa2luZChwYXRoLCBmYWxzZSkKICAgIH0KCiAgICBwdWIgZm4gcmVhZF9pZGUoJm11dCBzZWxmLCBwYXRoOiAmUGF0aCkgLT4gT3B0aW9uPCZQcm9qZWN0aW9uPiB7CiAgICAgICAgc2VsZi5yZWFkX2tpbmQocGF0aCwgdHJ1ZSkKICAgIH0KCiAgICBmbiByZWFkX2tpbmQoJm11dCBzZWxmLCBwYXRoOiAmUGF0aCwgaWRlOiBib29sKSAtPiBPcHRpb248JlByb2plY3Rpb24+IHsKICAgICAgICBsZXQgc3RhbXAgPSBTdGFtcDo6cmVhZChwYXRoKT87CiAgICAgICAgLy8gQSBzdGFibGUgb3BhcXVlIGtleSBsZXRzIHJlc3RhcnRzIHJldXNlIHByb2plY3Rpb25zIHdpdGhvdXQgcGVyc2lzdGluZwogICAgICAgIC8vIHRoZSB1c2VyJ3MgaG9tZSBkaXJlY3Rvcnkgb3IgZW5jb2RlZCBhYnNvbHV0ZSBwcm9qZWN0IHBhdGhzLgogICAgICAgIGxldCBrZXkgPSB1dWlkOjpVdWlkOjpuZXdfdjUoCiAgICAgICAgICAgICZ1dWlkOjpVdWlkOjpOQU1FU1BBQ0VfT0lELAogICAgICAgICAgICBwYXRoLmFzX29zX3N0cigpLmFzX2VuY29kZWRfYnl0ZXMoKSwKICAgICAgICApCiAgICAgICAgLnRvX3N0cmluZygpOwogICAgICAgIHNlbGYuc2Vlbi5pbnNlcnQoa2V5LmNsb25lKCkpOwogICAgICAgIGxldCB1bmNoYW5nZWQgPSBzZWxmCiAgICAgICAgICAgIC5lbnRyaWVzCiAgICAgICAgICAgIC5nZXQoJmtleSkKICAgICAgICAgICAgLmlzX3NvbWVfYW5kKHxlbnRyeXwgZW50cnkuc3RhbXAgPT0gc3RhbXApOwogICAgICAgIGlmICF1bmNoYW5nZWQgewogICAgICAgICAgICBsZXQgZmlsZSA9IHN0ZDo6ZnM6OkZpbGU6Om9wZW4ocGF0aCkub2soKT87CiAgICAgICAgICAgICNbY2ZnKHRlc3QpXQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBzZWxmLnJlYWRzICs9IDE7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgbGV0IG11dCBwcm9qZWN0aW9uID0gUHJvamVjdGlvbjo6ZGVmYXVsdCgpOwogICAgICAgICAgICBpZiBpZGUgewogICAgICAgICAgICAgICAgbGV0IHZhbHVlID0gc2VyZGVfanNvbjo6ZnJvbV9yZWFkZXI6OjxfLCBzZXJkZV9qc29uOjpWYWx1ZT4oZmlsZSk7CiAgICAgICAgICAgICAgICBtYXRjaCB2YWx1ZSB7CiAgICAgICAgICAgICAgICAgICAgT2sodmFsdWUpID0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgbGV0IHJlY29yZHMgPSB2YWx1ZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmdldCgicmVxdWVzdHMiKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmFuZF90aGVuKHNlcmRlX2pzb246OlZhbHVlOjphc19hcnJheSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5tYXAofHJlcXVlc3RzfCB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVxdWVzdHMKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLml0ZXIoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZmlsdGVyX21hcCh8cmVxdWVzdHwgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbGV0IHVzYWdlID0gaWRlX3JlcXVlc3RfdXNhZ2UocmVxdWVzdCk/OwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbGV0IHRpbWVzdGFtcCA9IGlkZV9yZXF1ZXN0X3RpbWVzdGFtcChyZXF1ZXN0KTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFNvbWUoSWRlUmVjb3JkIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1c2FnZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aW1lc3RhbXAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZmluZ2VycHJpbnQ6IGlkZV9yZXF1ZXN0X2ZpbmdlcnByaW50KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXF1ZXN0LCAmdXNhZ2UsIHRpbWVzdGFtcCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLmNvbGxlY3QoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC51bndyYXBfb3JfZGVmYXVsdCgpOwogICAgICAgICAgICAgICAgICAgICAgICBwcm9qZWN0aW9uLmlkZV9yZWNvcmRzID0gU29tZShyZWNvcmRzKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgRXJyKF8pID0+IHByb2plY3Rpb24ucGFyc2VfZXJyb3JzID0gMSwKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGZvciBsaW5lIGluIEJ1ZlJlYWRlcjo6bmV3KGZpbGUpLmxpbmVzKCkgewogICAgICAgICAgICAgICAgICAgIGxldCBPayhsaW5lKSA9IGxpbmUgZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHByb2plY3Rpb24ucGFyc2VfZXJyb3JzID0gcHJvamVjdGlvbi5wYXJzZV9lcnJvcnMuc2F0dXJhdGluZ19hZGQoMSk7CiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgICAgIH07CiAgICAgICAgICAgICAgICAgICAgbGV0IE9rKHZhbHVlKSA9IHNlcmRlX2pzb246OmZyb21fc3RyOjo8c2VyZGVfanNvbjo6VmFsdWU+KCZsaW5lKSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgcHJvamVjdGlvbi5wYXJzZV9lcnJvcnMgPSBwcm9qZWN0aW9uLnBhcnNlX2Vycm9ycy5zYXR1cmF0aW5nX2FkZCgxKTsKICAgICAgICAgICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgICAgICAgICAgfTsKICAgICAgICAgICAgICAgICAgICBpZiBsZXQgU29tZSh0aXRsZSkgPSBub25fZW1wdHlfdGV4dCh2YWx1ZS5nZXQoImFpVGl0bGUiKSkgewogICAgICAgICAgICAgICAgICAgICAgICBwcm9qZWN0aW9uLnRpdGxlID0gU29tZSh0aXRsZSk7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmIGxldCBTb21lKHN1bW1hcnkpID0gbm9uX2VtcHR5X3RleHQodmFsdWUuZ2V0KCJzdW1tYXJ5IikpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcHJvamVjdGlvbi5zdW1tYXJ5ID0gU29tZShzdW1tYXJ5KTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaWYgbGV0IFNvbWUodXNhZ2UpID0gdXNhZ2UoJnZhbHVlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHByb2plY3Rpb24ucmVjb3Jkcy5wdXNoKFJlY29yZCB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB1c2FnZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpbWVzdGFtcDogdGltZXN0YW1wKCZ2YWx1ZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RlbDogbW9kZWwoJnZhbHVlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByb2plY3Q6IHJlY29yZF9wcm9qZWN0KCZ2YWx1ZSwgIiIpLAogICAgICAgICAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgLy8gQSB3cml0ZXIgbWF5IGhhdmUgYXBwZW5kZWQgYSB0dXJuIHdoaWxlIGl0IHdhcyBiZWluZyByZWFkLiBUaGUKICAgICAgICAgICAgLy8gbmV4dCBzY2FuIG11c3QgcmVyZWFkIGl0IHJhdGhlciB0aGFuIHJldXNlIGEgcGFydGlhbCBwcm9qZWN0aW9uLgogICAgICAgICAgICBsZXQgc3RhYmxlID0gU3RhbXA6OnJlYWQocGF0aCkuYXNfcmVmKCkgPT0gU29tZSgmc3RhbXApOwogICAgICAgICAgICBzZWxmLmVudHJpZXMKICAgICAgICAgICAgICAgIC5pbnNlcnQoa2V5LmNsb25lKCksIEVudHJ5IHsgc3RhbXAsIHByb2plY3Rpb24gfSk7CiAgICAgICAgICAgIHNlbGYuZGlydHkgPSB0cnVlOwogICAgICAgICAgICBpZiAhc3RhYmxlIHsKICAgICAgICAgICAgICAgIC8vIEd1YXJhbnRlZSBhIG1pc3MgbmV4dCB0aW1lIHdoaWxlIGtlZXBpbmcgdGhpcyBzY2FuJ3MgdXNhZ2UuCiAgICAgICAgICAgICAgICBzZWxmLmVudHJpZXMuZ2V0X211dCgma2V5KT8uc3RhbXAubW9kaWZpZWRfbmFub3MgPSB1MzI6Ok1BWDsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBzZWxmLmVudHJpZXMuZ2V0KCZrZXkpLm1hcCh8ZW50cnl8ICZlbnRyeS5wcm9qZWN0aW9uKQogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBpZGVfcmVxdWVzdHNfYXJlX3Byb2plY3RlZF9vbmNlX3dpdGhvdXRfY29weWluZ19yZXF1ZXN0X2JvZGllcygpIHsKICAgICAgICBsZXQgcm9vdCA9IHN0ZDo6ZW52Ojp0ZW1wX2RpcigpLmpvaW4oZm9ybWF0ISgKICAgICAgICAgICAgIndiLWlkZS1jYWNoZS17fS17fSIsCiAgICAgICAgICAgIHN0ZDo6cHJvY2Vzczo6aWQoKSwKICAgICAgICAgICAgY3JhdGU6Om1vZHVsZXM6OmNvbmZpZzo6bm93X21zKCkKICAgICAgICApKTsKICAgICAgICBzdGQ6OmZzOjpjcmVhdGVfZGlyX2FsbCgmcm9vdCkudW53cmFwKCk7CiAgICAgICAgbGV0IHBhdGggPSByb290LmpvaW4oImluZGV4Lmpzb24iKTsKICAgICAgICBsZXQgY2FjaGVfZmlsZSA9IHJvb3Quam9pbigiY2FjaGUuanNvbiIpOwogICAgICAgIHN0ZDo6ZnM6OndyaXRlKAogICAgICAgICAgICAmcGF0aCwKICAgICAgICAgICAgc2VyZGVfanNvbjo6anNvbiEoeyAicmVxdWVzdHMiOiBbewogICAgICAgICAgICAiaWQiOiAiYSIsICJzdGFydGVkQXQiOiAxMjMsICJwcm9tcHQiOiAiUFJJVkFURS1JREUtUFJPTVBUIiwKICAgICAgICAgICAgInVzYWdlIjogeyAiaW5wdXRUb2tlbnMiOiAyMCwgIm91dHB1dFRva2VucyI6IDIgfQogICAgICAgIH1dIH0pCiAgICAgICAgICAgIC50b19zdHJpbmcoKSwKICAgICAgICApCiAgICAgICAgLnVud3JhcCgpOwogICAgICAgIGxldCBtdXQgY2FjaGUgPSBTY2FuQ2FjaGU6OmRlZmF1bHQoKTsKICAgICAgICBjYWNoZS5iZWdpbihjYWNoZV9maWxlLmNsb25lKCkpOwogICAgICAgIGxldCBwcm9qZWN0ZWQgPSBjYWNoZS5yZWFkX2lkZSgmcGF0aCkudW53cmFwKCkuaWRlX3JlY29yZHMuYXNfcmVmKCkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShwcm9qZWN0ZWQubGVuKCksIDEpOwogICAgICAgIGFzc2VydF9lcSEocHJvamVjdGVkWzBdLnRpbWVzdGFtcCwgU29tZSgxMjMpKTsKICAgICAgICBhc3NlcnRfZXEhKHByb2plY3RlZFswXS51c2FnZS5vdXRwdXQsIDIpOwogICAgICAgIGFzc2VydCEocHJvamVjdGVkWzBdLmZpbmdlcnByaW50LmlzX3NvbWUoKSk7CiAgICAgICAgY2FjaGUucmVhZF9pZGUoJnBhdGgpLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9lcSEoCiAgICAgICAgICAgIGNhY2hlLnJlYWRzLCAxLAogICAgICAgICAgICAiZHVwbGljYXRlIGdyb3VwaW5nIGFuZCBhZ2dyZWdhdGlvbiBtdXN0IHNoYXJlIG9uZSBwYXJzZSIKICAgICAgICApOwogICAgICAgIGNhY2hlLmZpbmlzaCgpOwogICAgICAgIGxldCBzYXZlZCA9IHN0ZDo6ZnM6OnJlYWRfdG9fc3RyaW5nKGNhY2hlX2ZpbGUpLnVud3JhcCgpOwogICAgICAgIGFzc2VydCEoIXNhdmVkLmNvbnRhaW5zKCJQUklWQVRFLUlERS1QUk9NUFQiKSk7CiAgICAgICAgc3RkOjpmczo6cmVtb3ZlX2Rpcl9hbGwocm9vdCkudW53cmFwKCk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdW5jaGFuZ2VkX2ZpbGVzX3N1cnZpdmVfcmVzdGFydF9hbmRfY2hhbmdlZF9maWxlc19hcmVfcmVwYXJzZWQoKSB7CiAgICAgICAgbGV0IHJvb3QgPSBzdGQ6OmVudjo6dGVtcF9kaXIoKS5qb2luKGZvcm1hdCEoCiAgICAgICAgICAgICJ3Yi10b2tlbi1jYWNoZS17fS17fSIsCiAgICAgICAgICAgIHN0ZDo6cHJvY2Vzczo6aWQoKSwKICAgICAgICAgICAgY3JhdGU6Om1vZHVsZXM6OmNvbmZpZzo6bm93X21zKCkKICAgICAgICApKTsKICAgICAgICBzdGQ6OmZzOjpjcmVhdGVfZGlyX2FsbCgmcm9vdCkudW53cmFwKCk7CiAgICAgICAgbGV0IHNlc3Npb24gPSByb290LmpvaW4oInNlc3Npb24uanNvbmwiKTsKICAgICAgICBsZXQgY2FjaGVfZmlsZSA9IHJvb3Quam9pbigiY2FjaGUuanNvbiIpOwogICAgICAgIGxldCB2YWx1ZSA9IHNlcmRlX2pzb246Ompzb24hKHsKICAgICAgICAgICAgInRpbWVzdGFtcCI6IDEyMywgImN3ZCI6ICIvcHJpdmF0ZS9hY2NvdW50L3Byb2plY3QiLAogICAgICAgICAgICAibWVzc2FnZSI6IHsgImNvbnRlbnQiOiAiUFJJVkFURS1QUk9NUFQiLCAidXNhZ2UiOiB7ICJpbnB1dF90b2tlbnMiOiAyMCB9IH0sCiAgICAgICAgICAgICJwcm92aWRlckRhdGEiOiB7ICJ0b2tlbiI6ICJQUklWQVRFLVRPS0VOIiB9CiAgICAgICAgfSk7CiAgICAgICAgc3RkOjpmczo6d3JpdGUoJnNlc3Npb24sIGZvcm1hdCEoInt2YWx1ZX1cbmludmFsaWRcbiIpKS51bndyYXAoKTsKICAgICAgICBsZXQgbXV0IGZpcnN0ID0gU2NhbkNhY2hlOjpkZWZhdWx0KCk7CiAgICAgICAgZmlyc3QuYmVnaW4oY2FjaGVfZmlsZS5jbG9uZSgpKTsKICAgICAgICBsZXQgcHJvamVjdGlvbiA9IGZpcnN0LnJlYWQoJnNlc3Npb24pLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9lcSEocHJvamVjdGlvbi5yZWNvcmRzWzBdLnVzYWdlLmlucHV0LCAyMCk7CiAgICAgICAgYXNzZXJ0X2VxIShwcm9qZWN0aW9uLnBhcnNlX2Vycm9ycywgMSk7CiAgICAgICAgZmlyc3QuZmluaXNoKCk7CiAgICAgICAgYXNzZXJ0X2VxIShmaXJzdC5yZWFkcywgMSk7CgogICAgICAgIGxldCBzYXZlZCA9IHN0ZDo6ZnM6OnJlYWRfdG9fc3RyaW5nKCZjYWNoZV9maWxlKS51bndyYXAoKTsKICAgICAgICBhc3NlcnQhKCFzYXZlZC5jb250YWlucygiUFJJVkFURS1QUk9NUFQiKSk7CiAgICAgICAgYXNzZXJ0ISghc2F2ZWQuY29udGFpbnMoIlBSSVZBVEUtVE9LRU4iKSk7CiAgICAgICAgYXNzZXJ0ISghc2F2ZWQuY29udGFpbnMoIi9wcml2YXRlL2FjY291bnQiKSk7CiAgICAgICAgYXNzZXJ0ISghc2F2ZWQuY29udGFpbnMoJnNlc3Npb24udG9fc3RyaW5nX2xvc3N5KCkudG9fc3RyaW5nKCkpKTsKCiAgICAgICAgbGV0IG11dCByZXN0YXJ0ZWQgPSBTY2FuQ2FjaGU6OmRlZmF1bHQoKTsKICAgICAgICByZXN0YXJ0ZWQuYmVnaW4oY2FjaGVfZmlsZS5jbG9uZSgpKTsKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICByZXN0YXJ0ZWQucmVhZCgmc2Vzc2lvbikudW53cmFwKCkucmVjb3Jkc1swXS50aW1lc3RhbXAsCiAgICAgICAgICAgIFNvbWUoMTIzKQogICAgICAgICk7CiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgcmVzdGFydGVkLnJlYWRzLCAwLAogICAgICAgICAgICAiYW4gdW5jaGFuZ2VkIHNlc3Npb24gbXVzdCBub3QgYmUgb3BlbmVkIGFnYWluIgogICAgICAgICk7CiAgICAgICAgc3RkOjpmczo6d3JpdGUoJnNlc3Npb24sIGZvcm1hdCEoInt2YWx1ZX1cbnt2YWx1ZX1cbiIpKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKHJlc3RhcnRlZC5yZWFkKCZzZXNzaW9uKS51bndyYXAoKS5yZWNvcmRzLmxlbigpLCAyKTsKICAgICAgICBhc3NlcnRfZXEhKHJlc3RhcnRlZC5yZWFkcywgMSk7CiAgICAgICAgcmVzdGFydGVkLmZpbmlzaCgpOwoKICAgICAgICByZXN0YXJ0ZWQuYmVnaW4oY2FjaGVfZmlsZS5jbG9uZSgpKTsKICAgICAgICByZXN0YXJ0ZWQuZmluaXNoKCk7CiAgICAgICAgYXNzZXJ0ISgKICAgICAgICAgICAgcmVzdGFydGVkLmVudHJpZXMuaXNfZW1wdHkoKSwKICAgICAgICAgICAgImRlbGV0ZWQgc2Vzc2lvbnMgbXVzdCBiZSBwcnVuZWQiCiAgICAgICAgKTsKICAgICAgICBzdGQ6OmZzOjp3cml0ZSgmY2FjaGVfZmlsZSwgImJyb2tlbiBjYWNoZSIpLnVud3JhcCgpOwogICAgICAgIGxldCBtdXQgcmVjb3ZlcmVkID0gU2NhbkNhY2hlOjpkZWZhdWx0KCk7CiAgICAgICAgcmVjb3ZlcmVkLmJlZ2luKGNhY2hlX2ZpbGUpOwogICAgICAgIGFzc2VydF9lcSEocmVjb3ZlcmVkLnJlYWQoJnNlc3Npb24pLnVud3JhcCgpLnJlY29yZHMubGVuKCksIDIpOwogICAgICAgIHN0ZDo6ZnM6OnJlbW92ZV9kaXJfYWxsKHJvb3QpLnVud3JhcCgpOwogICAgfQp9Cg==
+//! Reuse the usage projection of unchanged session files across scans and launches.
+//! Never persist message bodies, arguments, or provider payloads. Source file
+//! locations are stored as opaque keys rather than absolute paths.
+
+use super::{
+    ide_request_fingerprint, ide_request_timestamp, ide_request_usage, model, non_empty_text,
+    record_project, timestamp, usage, Usage,
+};
+use serde::{Deserialize, Serialize};
+use std::collections::{HashMap, HashSet};
+use std::io::{BufRead, BufReader};
+use std::path::{Path, PathBuf};
+use std::sync::{Mutex, OnceLock};
+
+#[derive(Deserialize, Serialize)]
+pub(super) struct Record {
+    pub usage: Usage,
+    pub timestamp: Option<i64>,
+    pub model: String,
+    pub project: String,
+}
+
+#[derive(Deserialize, Serialize)]
+pub(super) struct IdeRecord {
+    pub usage: Usage,
+    pub timestamp: Option<i64>,
+    pub fingerprint: Option<String>,
+}
+
+#[derive(Default, Deserialize, Serialize)]
+pub(super) struct Projection {
+    pub records: Vec<Record>,
+    pub title: Option<String>,
+    pub summary: Option<String>,
+    pub parse_errors: u64,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub ide_records: Option<Vec<IdeRecord>>,
+}
+
+#[derive(PartialEq, Eq, Deserialize, Serialize)]
+struct Stamp {
+    length: u64,
+    modified_seconds: u64,
+    modified_nanos: u32,
+}
+
+impl Stamp {
+    fn read(path: &Path) -> Option<Self> {
+        let metadata = path.metadata().ok()?;
+        let modified = metadata
+            .modified()
+            .ok()?
+            .duration_since(std::time::UNIX_EPOCH)
+            .ok()?;
+        Some(Self {
+            length: metadata.len(),
+            modified_seconds: modified.as_secs(),
+            modified_nanos: modified.subsec_nanos(),
+        })
+    }
+}
+
+#[derive(Deserialize, Serialize)]
+struct Entry {
+    stamp: Stamp,
+    projection: Projection,
+}
+
+#[derive(Deserialize, Serialize)]
+struct Saved {
+    version: u32,
+    entries: HashMap<String, Entry>,
+}
+
+#[derive(Serialize)]
+struct SavedRef<'a> {
+    version: u32,
+    entries: &'a HashMap<String, Entry>,
+}
+
+#[derive(Default)]
+pub(super) struct ScanCache {
+    path: Option<PathBuf>,
+    entries: HashMap<String, Entry>,
+    seen: HashSet<String>,
+    dirty: bool,
+    #[cfg(test)]
+    pub reads: usize,
+}
+
+pub(super) fn shared() -> &'static Mutex<ScanCache> {
+    static CACHE: OnceLock<Mutex<ScanCache>> = OnceLock::new();
+    CACHE.get_or_init(Mutex::default)
+}
+
+impl ScanCache {
+    pub fn begin(&mut self, path: PathBuf) {
+        if self.path.as_ref() != Some(&path) {
+            self.entries = std::fs::read_to_string(&path)
+                .ok()
+                .and_then(|text| serde_json::from_str::<Saved>(&text).ok())
+                .filter(|saved| saved.version == 1)
+                .map(|saved| saved.entries)
+                .unwrap_or_default();
+            self.path = Some(path);
+            self.dirty = false;
+        }
+        self.seen.clear();
+    }
+
+    pub fn finish(&mut self) {
+        let previous = self.entries.len();
+        self.entries.retain(|key, _| self.seen.contains(key));
+        self.dirty |= previous != self.entries.len();
+        if !self.dirty {
+            return;
+        }
+        let Some(path) = &self.path else { return };
+        let saved = SavedRef {
+            version: 1,
+            entries: &self.entries,
+        };
+        if let (Some(parent), Ok(text)) = (path.parent(), serde_json::to_string(&saved)) {
+            if std::fs::create_dir_all(parent).is_ok()
+                && crate::modules::config::atomic_write(path, &text).is_ok()
+            {
+                self.dirty = false;
+            }
+        }
+    }
+
+    pub fn read(&mut self, path: &Path) -> Option<&Projection> {
+        self.read_kind(path, false)
+    }
+
+    pub fn read_ide(&mut self, path: &Path) -> Option<&Projection> {
+        self.read_kind(path, true)
+    }
+
+    fn read_kind(&mut self, path: &Path, ide: bool) -> Option<&Projection> {
+        let stamp = Stamp::read(path)?;
+        // A stable opaque key lets restarts reuse projections without persisting
+        // the user's home directory or encoded absolute project paths.
+        let key = uuid::Uuid::new_v5(
+            &uuid::Uuid::NAMESPACE_OID,
+            path.as_os_str().as_encoded_bytes(),
+        )
+        .to_string();
+        self.seen.insert(key.clone());
+        let unchanged = self
+            .entries
+            .get(&key)
+            .is_some_and(|entry| entry.stamp == stamp);
+        if !unchanged {
+            let file = std::fs::File::open(path).ok()?;
+            #[cfg(test)]
+            {
+                self.reads += 1;
+            }
+            let mut projection = Projection::default();
+            if ide {
+                let value = serde_json::from_reader::<_, serde_json::Value>(file);
+                match value {
+                    Ok(value) => {
+                        let records = value
+                            .get("requests")
+                            .and_then(serde_json::Value::as_array)
+                            .map(|requests| {
+                                requests
+                                    .iter()
+                                    .filter_map(|request| {
+                                        let usage = ide_request_usage(request)?;
+                                        let timestamp = ide_request_timestamp(request);
+                                        Some(IdeRecord {
+                                            usage,
+                                            timestamp,
+                                            fingerprint: ide_request_fingerprint(
+                                                request, &usage, timestamp,
+                                            ),
+                                        })
+                                    })
+                                    .collect()
+                            })
+                            .unwrap_or_default();
+                        projection.ide_records = Some(records);
+                    }
+                    Err(_) => projection.parse_errors = 1,
+                }
+            } else {
+                for line in BufReader::new(file).lines() {
+                    let Ok(line) = line else {
+                        projection.parse_errors = projection.parse_errors.saturating_add(1);
+                        continue;
+                    };
+                    let Ok(value) = serde_json::from_str::<serde_json::Value>(&line) else {
+                        projection.parse_errors = projection.parse_errors.saturating_add(1);
+                        continue;
+                    };
+                    if let Some(title) = non_empty_text(value.get("aiTitle")) {
+                        projection.title = Some(title);
+                    }
+                    if let Some(summary) = non_empty_text(value.get("summary")) {
+                        projection.summary = Some(summary);
+                    }
+                    if let Some(usage) = usage(&value) {
+                        projection.records.push(Record {
+                            usage,
+                            timestamp: timestamp(&value),
+                            model: model(&value),
+                            project: record_project(&value, ""),
+                        });
+                    }
+                }
+            }
+            // A writer may have appended a turn while it was being read. The
+            // next scan must reread it rather than reuse a partial projection.
+            let stable = Stamp::read(path).as_ref() == Some(&stamp);
+            self.entries
+                .insert(key.clone(), Entry { stamp, projection });
+            self.dirty = true;
+            if !stable {
+                // Guarantee a miss next time while keeping this scan's usage.
+                self.entries.get_mut(&key)?.stamp.modified_nanos = u32::MAX;
+            }
+        }
+        self.entries.get(&key).map(|entry| &entry.projection)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn ide_requests_are_projected_once_without_copying_request_bodies() {
+        let root = std::env::temp_dir().join(format!(
+            "wb-ide-cache-{}-{}",
+            std::process::id(),
+            crate::modules::config::now_ms()
+        ));
+        std::fs::create_dir_all(&root).unwrap();
+        let path = root.join("index.json");
+        let cache_file = root.join("cache.json");
+        std::fs::write(
+            &path,
+            serde_json::json!({ "requests": [{
+            "id": "a", "startedAt": 123, "prompt": "PRIVATE-IDE-PROMPT",
+            "usage": { "inputTokens": 20, "outputTokens": 2 }
+        }] })
+            .to_string(),
+        )
+        .unwrap();
+        let mut cache = ScanCache::default();
+        cache.begin(cache_file.clone());
+        let projected = cache.read_ide(&path).unwrap().ide_records.as_ref().unwrap();
+        assert_eq!(projected.len(), 1);
+        assert_eq!(projected[0].timestamp, Some(123));
+        assert_eq!(projected[0].usage.output, 2);
+        assert!(projected[0].fingerprint.is_some());
+        cache.read_ide(&path).unwrap();
+        assert_eq!(
+            cache.reads, 1,
+            "duplicate grouping and aggregation must share one parse"
+        );
+        cache.finish();
+        let saved = std::fs::read_to_string(cache_file).unwrap();
+        assert!(!saved.contains("PRIVATE-IDE-PROMPT"));
+        std::fs::remove_dir_all(root).unwrap();
+    }
+
+    #[test]
+    fn unchanged_files_survive_restart_and_changed_files_are_reparsed() {
+        let root = std::env::temp_dir().join(format!(
+            "wb-token-cache-{}-{}",
+            std::process::id(),
+            crate::modules::config::now_ms()
+        ));
+        std::fs::create_dir_all(&root).unwrap();
+        let session = root.join("session.jsonl");
+        let cache_file = root.join("cache.json");
+        let value = serde_json::json!({
+            "timestamp": 123, "cwd": "/private/account/project",
+            "message": { "content": "PRIVATE-PROMPT", "usage": { "input_tokens": 20 } },
+            "providerData": { "token": "PRIVATE-TOKEN" }
+        });
+        std::fs::write(&session, format!("{value}\ninvalid\n")).unwrap();
+        let mut first = ScanCache::default();
+        first.begin(cache_file.clone());
+        let projection = first.read(&session).unwrap();
+        assert_eq!(projection.records[0].usage.input, 20);
+        assert_eq!(projection.parse_errors, 1);
+        first.finish();
+        assert_eq!(first.reads, 1);
+
+        let saved = std::fs::read_to_string(&cache_file).unwrap();
+        assert!(!saved.contains("PRIVATE-PROMPT"));
+        assert!(!saved.contains("PRIVATE-TOKEN"));
+        assert!(!saved.contains("/private/account"));
+        assert!(!saved.contains(&session.to_string_lossy().to_string()));
+
+        let mut restarted = ScanCache::default();
+        restarted.begin(cache_file.clone());
+        assert_eq!(
+            restarted.read(&session).unwrap().records[0].timestamp,
+            Some(123)
+        );
+        assert_eq!(
+            restarted.reads, 0,
+            "an unchanged session must not be opened again"
+        );
+        std::fs::write(&session, format!("{value}\n{value}\n")).unwrap();
+        assert_eq!(restarted.read(&session).unwrap().records.len(), 2);
+        assert_eq!(restarted.reads, 1);
+        restarted.finish();
+
+        restarted.begin(cache_file.clone());
+        restarted.finish();
+        assert!(
+            restarted.entries.is_empty(),
+            "deleted sessions must be pruned"
+        );
+        std::fs::write(&cache_file, "broken cache").unwrap();
+        let mut recovered = ScanCache::default();
+        recovered.begin(cache_file);
+        assert_eq!(recovered.read(&session).unwrap().records.len(), 2);
+        std::fs::remove_dir_all(root).unwrap();
+    }
+}

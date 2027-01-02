@@ -1,1 +1,68 @@
-Ly8vIOaMieWtl+iKguaUtum9kOS4gOihjOWQjuaJjeino+eggSBVVEYtOO+8m+WFvOWuuei3qOe9kee7nOWdl+eahCBDUkxGIOWSjOWkmuihjCBkYXRh44CCCiNbZGVyaXZlKERlZmF1bHQpXQpwdWIoc3VwZXIpIHN0cnVjdCBTc2VEZWNvZGVyIHsKICAgIGxpbmU6IFZlYzx1OD4sCiAgICBkYXRhOiBWZWM8U3RyaW5nPiwKICAgIHNraXBfbGY6IGJvb2wsCn0KCmltcGwgU3NlRGVjb2RlciB7CiAgICBwdWIoc3VwZXIpIGZuIHB1c2goJm11dCBzZWxmLCBjaHVuazogJlt1OF0pIC0+IFZlYzxTdHJpbmc+IHsKICAgICAgICBsZXQgbXV0IGV2ZW50cyA9IFZlYzo6bmV3KCk7CiAgICAgICAgZm9yICZieXRlIGluIGNodW5rIHsKICAgICAgICAgICAgaWYgc2VsZi5za2lwX2xmIHsKICAgICAgICAgICAgICAgIHNlbGYuc2tpcF9sZiA9IGZhbHNlOwogICAgICAgICAgICAgICAgaWYgYnl0ZSA9PSBiJ1xuJyB7CiAgICAgICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgYnl0ZSAhPSBiJ1xyJyAmJiBieXRlICE9IGInXG4nIHsKICAgICAgICAgICAgICAgIHNlbGYubGluZS5wdXNoKGJ5dGUpOwogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgc2VsZi5za2lwX2xmID0gYnl0ZSA9PSBiJ1xyJzsKICAgICAgICAgICAgaWYgc2VsZi5saW5lLmlzX2VtcHR5KCkgewogICAgICAgICAgICAgICAgaWYgIXNlbGYuZGF0YS5pc19lbXB0eSgpIHsKICAgICAgICAgICAgICAgICAgICBldmVudHMucHVzaChzZWxmLmRhdGEuam9pbigiXG4iKSk7CiAgICAgICAgICAgICAgICAgICAgc2VsZi5kYXRhLmNsZWFyKCk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSBpZiBsZXQgU29tZShkYXRhKSA9IHNlbGYubGluZS5zdHJpcF9wcmVmaXgoYiJkYXRhOiIpIHsKICAgICAgICAgICAgICAgIGxldCBkYXRhID0gZGF0YS5zdHJpcF9wcmVmaXgoYiIgIikudW53cmFwX29yKGRhdGEpOwogICAgICAgICAgICAgICAgc2VsZi5kYXRhLnB1c2goU3RyaW5nOjpmcm9tX3V0ZjhfbG9zc3koZGF0YSkuaW50b19vd25lZCgpKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBzZWxmLmxpbmUuY2xlYXIoKTsKICAgICAgICB9CiAgICAgICAgZXZlbnRzCiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIGJ5dGVfY2h1bmtzX2tlZXBfdXRmOF9hbmRfY3JsZl9ldmVudF9ib3VuZGFyaWVzKCkgewogICAgICAgIGxldCBtdXQgZGVjb2RlciA9IFNzZURlY29kZXI6OmRlZmF1bHQoKTsKICAgICAgICBsZXQgbXV0IGV2ZW50cyA9IFZlYzo6bmV3KCk7CiAgICAgICAgZm9yIGJ5dGUgaW4gImRhdGE6IOS9oOWlvfCfjI1cclxuXHJcbmRhdGE6IFtET05FXVxyXG5cclxuIi5hc19ieXRlcygpIHsKICAgICAgICAgICAgZXZlbnRzLmV4dGVuZChkZWNvZGVyLnB1c2goJlsqYnl0ZV0pKTsKICAgICAgICB9CiAgICAgICAgYXNzZXJ0X2VxIShldmVudHMsIFsi5L2g5aW98J+MjSIsICJbRE9ORV0iXSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gbXVsdGlsaW5lX2RhdGFfa2VlcHNfbmV3bGluZXNfYW5kX2lnbm9yZXNfY29tbWVudHMoKSB7CiAgICAgICAgbGV0IG11dCBkZWNvZGVyID0gU3NlRGVjb2Rlcjo6ZGVmYXVsdCgpOwogICAgICAgIGxldCBldmVudHMgPSBkZWNvZGVyLnB1c2goYiI6IGhlYXJ0YmVhdFxuZXZlbnQ6IG1lc3NhZ2VcbmRhdGE6IHtcImFcIjpcbmRhdGE6IDF9XG5cbmRhdGE6ICB0d28gc3BhY2VzXG5cbiIpOwogICAgICAgIGFzc2VydF9lcSEoZXZlbnRzLCBbIntcImFcIjpcbjF9IiwgIiB0d28gc3BhY2VzIl0pOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGluY29tcGxldGVfZXZlbnRzX3dhaXRfZm9yX3RoZV9uZXh0X2NodW5rKCkgewogICAgICAgIGxldCBtdXQgZGVjb2RlciA9IFNzZURlY29kZXI6OmRlZmF1bHQoKTsKICAgICAgICBhc3NlcnQhKGRlY29kZXIucHVzaChiImRhdGE6IGZpcnN0XG4iKS5pc19lbXB0eSgpKTsKICAgICAgICBhc3NlcnRfZXEhKGRlY29kZXIucHVzaChiIlxuZGF0YTogc2Vjb25kXHIiKSwgWyJmaXJzdCJdKTsKICAgICAgICBhc3NlcnRfZXEhKGRlY29kZXIucHVzaChiIlxyIiksIFsic2Vjb25kIl0pOwogICAgICAgIGFzc2VydCEoZGVjb2Rlci5wdXNoKGIiXG5kYXRhOiB1bmZpbmlzaGVkIikuaXNfZW1wdHkoKSk7CiAgICB9Cn0K
+/// 按字节收齐一行后才解码 UTF-8；兼容跨网络块的 CRLF 和多行 data。
+#[derive(Default)]
+pub(super) struct SseDecoder {
+    line: Vec<u8>,
+    data: Vec<String>,
+    skip_lf: bool,
+}
+
+impl SseDecoder {
+    pub(super) fn push(&mut self, chunk: &[u8]) -> Vec<String> {
+        let mut events = Vec::new();
+        for &byte in chunk {
+            if self.skip_lf {
+                self.skip_lf = false;
+                if byte == b'\n' {
+                    continue;
+                }
+            }
+            if byte != b'\r' && byte != b'\n' {
+                self.line.push(byte);
+                continue;
+            }
+            self.skip_lf = byte == b'\r';
+            if self.line.is_empty() {
+                if !self.data.is_empty() {
+                    events.push(self.data.join("\n"));
+                    self.data.clear();
+                }
+            } else if let Some(data) = self.line.strip_prefix(b"data:") {
+                let data = data.strip_prefix(b" ").unwrap_or(data);
+                self.data.push(String::from_utf8_lossy(data).into_owned());
+            }
+            self.line.clear();
+        }
+        events
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn byte_chunks_keep_utf8_and_crlf_event_boundaries() {
+        let mut decoder = SseDecoder::default();
+        let mut events = Vec::new();
+        for byte in "data: 你好🌍\r\n\r\ndata: [DONE]\r\n\r\n".as_bytes() {
+            events.extend(decoder.push(&[*byte]));
+        }
+        assert_eq!(events, ["你好🌍", "[DONE]"]);
+    }
+
+    #[test]
+    fn multiline_data_keeps_newlines_and_ignores_comments() {
+        let mut decoder = SseDecoder::default();
+        let events = decoder.push(b": heartbeat\nevent: message\ndata: {\"a\":\ndata: 1}\n\ndata:  two spaces\n\n");
+        assert_eq!(events, ["{\"a\":\n1}", " two spaces"]);
+    }
+
+    #[test]
+    fn incomplete_events_wait_for_the_next_chunk() {
+        let mut decoder = SseDecoder::default();
+        assert!(decoder.push(b"data: first\n").is_empty());
+        assert_eq!(decoder.push(b"\ndata: second\r"), ["first"]);
+        assert_eq!(decoder.push(b"\r"), ["second"]);
+        assert!(decoder.push(b"\ndata: unfinished").is_empty());
+    }
+}

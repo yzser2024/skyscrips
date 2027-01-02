@@ -1,1 +1,116 @@
-Ly8gRHJpdmUgdGhlIGFjdHVhbCBjb21wb25lbnQncyBob29rcyB3aXRob3V0IGEgRE9NIG9yIGEgUmVhY3QgdGVzdGluZyBkZXBlbmRlbmN5LgovLyBSZW5kZXJpbmcgYW5kIGNvbW1pdHRpbmcgYXJlIHNlcGFyYXRlIHNvIGV2ZXJ5IGVmZmVjdCBzZWVzIGl0cyByZW5kZXIncyBzbmFwc2hvdC4KZXhwb3J0IHsgbGF6eSwgU3VzcGVuc2UgfSBmcm9tICJyZWFjdCI7CgpsZXQgYWN0aXZlOwpsZXQgbG9jYXRpb24gPSB7IHBhdGhuYW1lOiAiLyIsIHNlYXJjaDogIiIsIGhhc2g6ICIiLCBzdGF0ZTogbnVsbCB9OwpsZXQgbmF2aWdhdGlvbnMgPSBbXTsKCmV4cG9ydCBmdW5jdGlvbiBnZXROYXZpZ2F0aW9ucygpIHsKICByZXR1cm4gbmF2aWdhdGlvbnM7Cn0KCmV4cG9ydCBmdW5jdGlvbiBjbGVhck5hdmlnYXRpb25zKCkgewogIG5hdmlnYXRpb25zID0gW107Cn0KCmZ1bmN0aW9uIHNsb3QoaW5pdGlhbCkgewogIGlmICghYWN0aXZlKSB0aHJvdyBuZXcgRXJyb3IoIlJlbmRlciBob29rcyB0aHJvdWdoIGNyZWF0ZUhvb2tEcml2ZXIiKTsKICBjb25zdCBpbmRleCA9IGFjdGl2ZS5jdXJzb3IrKzsKICByZXR1cm4gYWN0aXZlLnNsb3RzW2luZGV4XSA/Pz0gaW5pdGlhbCgpOwp9CgpleHBvcnQgZnVuY3Rpb24gdXNlU3RhdGUoaW5pdGlhbCkgewogIGNvbnN0IHN0YXRlID0gc2xvdCgoKSA9PiAoeyB2YWx1ZTogdHlwZW9mIGluaXRpYWwgPT09ICJmdW5jdGlvbiIgPyBpbml0aWFsKCkgOiBpbml0aWFsIH0pKTsKICByZXR1cm4gW3N0YXRlLnZhbHVlLCAobmV4dCkgPT4gewogICAgc3RhdGUudmFsdWUgPSB0eXBlb2YgbmV4dCA9PT0gImZ1bmN0aW9uIiA/IG5leHQoc3RhdGUudmFsdWUpIDogbmV4dDsKICB9XTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHVzZVJlZihpbml0aWFsKSB7CiAgcmV0dXJuIHNsb3QoKCkgPT4gKHsgY3VycmVudDogaW5pdGlhbCB9KSk7Cn0KCmV4cG9ydCBmdW5jdGlvbiB1c2VNZW1vKGZhY3RvcnksIGRlcGVuZGVuY2llcykgewogIGNvbnN0IHN0YXRlID0gc2xvdCgoKSA9PiAoe30pKTsKICBpZiAoIWRlcGVuZGVuY2llcyB8fCAhc3RhdGUuZGVwZW5kZW5jaWVzIHx8CiAgICAgIGRlcGVuZGVuY2llcy5zb21lKCh2YWx1ZSwgaW5kZXgpID0+ICFPYmplY3QuaXModmFsdWUsIHN0YXRlLmRlcGVuZGVuY2llc1tpbmRleF0pKSkgewogICAgc3RhdGUudmFsdWUgPSBmYWN0b3J5KCk7CiAgICBzdGF0ZS5kZXBlbmRlbmNpZXMgPSBkZXBlbmRlbmNpZXM7CiAgfQogIHJldHVybiBzdGF0ZS52YWx1ZTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHVzZUNhbGxiYWNrKGNhbGxiYWNrLCBkZXBlbmRlbmNpZXMpIHsKICByZXR1cm4gdXNlTWVtbygoKSA9PiBjYWxsYmFjaywgZGVwZW5kZW5jaWVzKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHVzZUVmZmVjdChlZmZlY3QsIGRlcGVuZGVuY2llcykgewogIGNvbnN0IGRyaXZlciA9IGFjdGl2ZTsKICBjb25zdCBzdGF0ZSA9IHNsb3QoKCkgPT4gKHt9KSk7CiAgaWYgKCFkZXBlbmRlbmNpZXMgfHwgIXN0YXRlLmRlcGVuZGVuY2llcyB8fAogICAgICBkZXBlbmRlbmNpZXMuc29tZSgodmFsdWUsIGluZGV4KSA9PiAhT2JqZWN0LmlzKHZhbHVlLCBzdGF0ZS5kZXBlbmRlbmNpZXNbaW5kZXhdKSkpIHsKICAgIGRyaXZlci5wZW5kaW5nLnB1c2goKCkgPT4gewogICAgICBzdGF0ZS5jbGVhbnVwPy4oKTsKICAgICAgc3RhdGUuZWZmZWN0ID0gZWZmZWN0OwogICAgICBzdGF0ZS5kZXBlbmRlbmNpZXMgPSBkZXBlbmRlbmNpZXM7CiAgICAgIHN0YXRlLmNsZWFudXAgPSBlZmZlY3QoKTsKICAgIH0pOwogIH0KfQoKZXhwb3J0IGNvbnN0IHVzZUxheW91dEVmZmVjdCA9IHVzZUVmZmVjdDsKZXhwb3J0IGNvbnN0IHVzZVN5bmNFeHRlcm5hbFN0b3JlID0gKF9zdWJzY3JpYmUsIHNuYXBzaG90KSA9PiBzbmFwc2hvdCgpOwoKZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZUhvb2tEcml2ZXIoQ29tcG9uZW50KSB7CiAgY29uc3QgZHJpdmVyID0geyBzbG90czogW10sIGN1cnNvcjogMCwgcGVuZGluZzogW10gfTsKICByZXR1cm4gewogICAgcmVuZGVyKCkgewogICAgICBkcml2ZXIuY3Vyc29yID0gMDsKICAgICAgYWN0aXZlID0gZHJpdmVyOwogICAgICB0cnkgewogICAgICAgIHJldHVybiBDb21wb25lbnQoKTsKICAgICAgfSBmaW5hbGx5IHsKICAgICAgICBhY3RpdmUgPSB1bmRlZmluZWQ7CiAgICAgIH0KICAgIH0sCiAgICBjb21taXQoKSB7CiAgICAgIGZvciAoY29uc3QgZWZmZWN0IG9mIGRyaXZlci5wZW5kaW5nLnNwbGljZSgwKSkgZWZmZWN0KCk7CiAgICB9LAogICAgLy8gUmVhY3QgU3RyaWN0TW9kZSByZXBsYXlzIHRoZSBjb21taXR0ZWQgZWZmZWN0cyB3aXRob3V0IHJlc2V0dGluZyByZWZzLgogICAgcmVwbGF5RWZmZWN0cygpIHsKICAgICAgZm9yIChjb25zdCBzdGF0ZSBvZiBkcml2ZXIuc2xvdHMpIHN0YXRlLmNsZWFudXA/LigpOwogICAgICBmb3IgKGNvbnN0IHN0YXRlIG9mIGRyaXZlci5zbG90cykgewogICAgICAgIGlmIChzdGF0ZS5lZmZlY3QpIHN0YXRlLmNsZWFudXAgPSBzdGF0ZS5lZmZlY3QoKTsKICAgICAgfQogICAgfSwKICAgIHVubW91bnQoKSB7CiAgICAgIGZvciAoY29uc3Qgc3RhdGUgb2YgZHJpdmVyLnNsb3RzKSBzdGF0ZS5jbGVhbnVwPy4oKTsKICAgIH0sCiAgfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHNldExvY2F0aW9uKG5leHQpIHsKICBsb2NhdGlvbiA9IHsgcGF0aG5hbWU6ICIvIiwgc2VhcmNoOiAiIiwgaGFzaDogIiIsIHN0YXRlOiBudWxsLCAuLi5uZXh0IH07Cn0KCmV4cG9ydCBmdW5jdGlvbiB1c2VMb2NhdGlvbigpIHsKICByZXR1cm4gbG9jYXRpb247Cn0KCmV4cG9ydCBmdW5jdGlvbiB1c2VOYXZpZ2F0ZSgpIHsKICByZXR1cm4gKC4uLmFyZ3MpID0+IG5hdmlnYXRpb25zLnB1c2goYXJncyk7Cn0KCmV4cG9ydCBmdW5jdGlvbiB1c2VTZWFyY2hQYXJhbXMoKSB7CiAgcmV0dXJuIFtuZXcgVVJMU2VhcmNoUGFyYW1zKGxvY2F0aW9uLnNlYXJjaCksICgpID0+IHt9XTsKfQoKZXhwb3J0IGNvbnN0IEJyb3dzZXJSb3V0ZXIgPSAoKSA9PiBudWxsOwpleHBvcnQgY29uc3QgSGFzaFJvdXRlciA9IEJyb3dzZXJSb3V0ZXI7CmV4cG9ydCBjb25zdCBMaW5rID0gQnJvd3NlclJvdXRlcjsKZXhwb3J0IGNvbnN0IE5hdmlnYXRlID0gQnJvd3NlclJvdXRlcjsKZXhwb3J0IGNvbnN0IE5hdkxpbmsgPSBCcm93c2VyUm91dGVyOwpleHBvcnQgY29uc3QgT3V0bGV0ID0gQnJvd3NlclJvdXRlcjsKZXhwb3J0IGNvbnN0IFJvdXRlID0gQnJvd3NlclJvdXRlcjsKZXhwb3J0IGNvbnN0IFJvdXRlcyA9IEJyb3dzZXJSb3V0ZXI7Cg==
+// Drive the actual component's hooks without a DOM or a React testing dependency.
+// Rendering and committing are separate so every effect sees its render's snapshot.
+export { lazy, Suspense } from "react";
+
+let active;
+let location = { pathname: "/", search: "", hash: "", state: null };
+let navigations = [];
+
+export function getNavigations() {
+  return navigations;
+}
+
+export function clearNavigations() {
+  navigations = [];
+}
+
+function slot(initial) {
+  if (!active) throw new Error("Render hooks through createHookDriver");
+  const index = active.cursor++;
+  return active.slots[index] ??= initial();
+}
+
+export function useState(initial) {
+  const state = slot(() => ({ value: typeof initial === "function" ? initial() : initial }));
+  return [state.value, (next) => {
+    state.value = typeof next === "function" ? next(state.value) : next;
+  }];
+}
+
+export function useRef(initial) {
+  return slot(() => ({ current: initial }));
+}
+
+export function useMemo(factory, dependencies) {
+  const state = slot(() => ({}));
+  if (!dependencies || !state.dependencies ||
+      dependencies.some((value, index) => !Object.is(value, state.dependencies[index]))) {
+    state.value = factory();
+    state.dependencies = dependencies;
+  }
+  return state.value;
+}
+
+export function useCallback(callback, dependencies) {
+  return useMemo(() => callback, dependencies);
+}
+
+export function useEffect(effect, dependencies) {
+  const driver = active;
+  const state = slot(() => ({}));
+  if (!dependencies || !state.dependencies ||
+      dependencies.some((value, index) => !Object.is(value, state.dependencies[index]))) {
+    driver.pending.push(() => {
+      state.cleanup?.();
+      state.effect = effect;
+      state.dependencies = dependencies;
+      state.cleanup = effect();
+    });
+  }
+}
+
+export const useLayoutEffect = useEffect;
+export const useSyncExternalStore = (_subscribe, snapshot) => snapshot();
+
+export function createHookDriver(Component) {
+  const driver = { slots: [], cursor: 0, pending: [] };
+  return {
+    render() {
+      driver.cursor = 0;
+      active = driver;
+      try {
+        return Component();
+      } finally {
+        active = undefined;
+      }
+    },
+    commit() {
+      for (const effect of driver.pending.splice(0)) effect();
+    },
+    // React StrictMode replays the committed effects without resetting refs.
+    replayEffects() {
+      for (const state of driver.slots) state.cleanup?.();
+      for (const state of driver.slots) {
+        if (state.effect) state.cleanup = state.effect();
+      }
+    },
+    unmount() {
+      for (const state of driver.slots) state.cleanup?.();
+    },
+  };
+}
+
+export function setLocation(next) {
+  location = { pathname: "/", search: "", hash: "", state: null, ...next };
+}
+
+export function useLocation() {
+  return location;
+}
+
+export function useNavigate() {
+  return (...args) => navigations.push(args);
+}
+
+export function useSearchParams() {
+  return [new URLSearchParams(location.search), () => {}];
+}
+
+export const BrowserRouter = () => null;
+export const HashRouter = BrowserRouter;
+export const Link = BrowserRouter;
+export const Navigate = BrowserRouter;
+export const NavLink = BrowserRouter;
+export const Outlet = BrowserRouter;
+export const Route = BrowserRouter;
+export const Routes = BrowserRouter;

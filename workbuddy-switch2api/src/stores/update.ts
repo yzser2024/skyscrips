@@ -1,1 +1,25 @@
-aW1wb3J0IHsgdXNlU3RvcmUgfSBmcm9tICJ6dXN0YW5kIjsKaW1wb3J0ICogYXMgYXBpIGZyb20gIkAvbGliL2FwaSI7CmltcG9ydCB7IGRlbW9Nb2RlRW5hYmxlZCB9IGZyb20gIkAvbGliL2RlbW8tbW9kZSI7CmltcG9ydCB7IHQgfSBmcm9tICJAL2xpYi9pMThuIjsKaW1wb3J0IHsgY3JlYXRlVXBkYXRlTWFuYWdlciB9IGZyb20gIkAvbGliL3VwZGF0ZS1tYW5hZ2VyIjsKaW1wb3J0IHsgcmVzb2x2ZVVwZGF0ZVByb3h5IH0gZnJvbSAiQC9saWIvdXBkYXRlIjsKaW1wb3J0IHsgVVBEQVRFX0NIRUNLRURfS0VZIH0gZnJvbSAiQC9saWIvdXBkYXRlLXNjaGVkdWxlIjsKCmV4cG9ydCBjb25zdCB1cGRhdGVTdG9yZSA9IGNyZWF0ZVVwZGF0ZU1hbmFnZXIoewogIGFzeW5jIGNoZWNrKHByb3h5LCBmb3JjZSkgewogICAgY29uc3QgaW5mbyA9IGF3YWl0IGFwaS5jaGVja1VwZGF0ZShwcm94eSwgZm9yY2UpOwogICAgaWYgKGluZm8ub2spIHsKICAgICAgdHJ5IHsgbG9jYWxTdG9yYWdlLnNldEl0ZW0oVVBEQVRFX0NIRUNLRURfS0VZLCBTdHJpbmcoRGF0ZS5ub3coKSkpOyB9IGNhdGNoIHsgLyogU2Vzc2lvbiBjaGVja3Mgc3RpbGwgd29yay4gKi8gfQogICAgfQogICAgcmV0dXJuIGluZm87CiAgfSwKICBhc3luYyBwYWNrYWdlKHByb3h5KSB7CiAgICBpZiAoIWFwaS5pc0Rlc2t0b3AoKSB8fCBkZW1vTW9kZUVuYWJsZWQpIHRocm93IG5ldyBFcnJvcih0KCLmtY/op4jlmaggd2VidWkg5qih5byP5LiN6IO955u05o6l5a6J6KOF5qGM6Z2i5pu05paw5YyFIikpOwogICAgY29uc3QgY29uZmlndXJlZCA9IHByb3h5ID09PSB1bmRlZmluZWQgPyAoYXdhaXQgYXBpLmdldEdpdGh1YkNvbmZpZygpKS5wcm94eSA6IHVuZGVmaW5lZDsKICAgIGNvbnN0IHsgY2hlY2sgfSA9IGF3YWl0IGltcG9ydCgiQHRhdXJpLWFwcHMvcGx1Z2luLXVwZGF0ZXIiKTsKICAgIHJldHVybiBjaGVjayh7IHByb3h5OiByZXNvbHZlVXBkYXRlUHJveHkocHJveHksIGNvbmZpZ3VyZWQpLCB0aW1lb3V0OiAyMF8wMDAgfSk7CiAgfSwKfSk7CgpleHBvcnQgZnVuY3Rpb24gdXNlVXBkYXRlKCkgeyByZXR1cm4gdXNlU3RvcmUodXBkYXRlU3RvcmUpOyB9Cg==
+import { useStore } from "zustand";
+import * as api from "@/lib/api";
+import { demoModeEnabled } from "@/lib/demo-mode";
+import { t } from "@/lib/i18n";
+import { createUpdateManager } from "@/lib/update-manager";
+import { resolveUpdateProxy } from "@/lib/update";
+import { UPDATE_CHECKED_KEY } from "@/lib/update-schedule";
+
+export const updateStore = createUpdateManager({
+  async check(proxy, force) {
+    const info = await api.checkUpdate(proxy, force);
+    if (info.ok) {
+      try { localStorage.setItem(UPDATE_CHECKED_KEY, String(Date.now())); } catch { /* Session checks still work. */ }
+    }
+    return info;
+  },
+  async package(proxy) {
+    if (!api.isDesktop() || demoModeEnabled) throw new Error(t("浏览器 webui 模式不能直接安装桌面更新包"));
+    const configured = proxy === undefined ? (await api.getGithubConfig()).proxy : undefined;
+    const { check } = await import("@tauri-apps/plugin-updater");
+    return check({ proxy: resolveUpdateProxy(proxy, configured), timeout: 20_000 });
+  },
+});
+
+export function useUpdate() { return useStore(updateStore); }

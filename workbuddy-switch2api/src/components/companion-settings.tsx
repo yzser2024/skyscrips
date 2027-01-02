@@ -1,1 +1,139 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSB9IGZyb20gInJlYWN0IjsNCmltcG9ydCB7IGludm9rZSB9IGZyb20gIkB0YXVyaS1hcHBzL2FwaS9jb3JlIjsNCmltcG9ydCB7IGNyZWF0ZUdpdGh1YkJyb3dzZXJMb2dpbiwgdHlwZSBHaXRodWJCcm93c2VyTG9naW4gfSBmcm9tICJAL2xpYi9naXRodWItYnJvd3Nlci1sb2dpbiI7DQppbXBvcnQgeyBDaGVjaywgTG9hZGVyMiwgTG9ja0tleWhvbGUsIFN0YXIgfSBmcm9tICJsdWNpZGUtcmVhY3QiOw0KaW1wb3J0IHsgdG9hc3QgfSBmcm9tICJzb25uZXIiOw0KaW1wb3J0IHsgQnV0dG9uIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2J1dHRvbiI7DQppbXBvcnQgeyBDYXJkLCBDYXJkQ29udGVudCB9IGZyb20gIkAvY29tcG9uZW50cy91aS9jYXJkIjsNCmltcG9ydCB7IFN3aXRjaCB9IGZyb20gIkAvY29tcG9uZW50cy91aS9zd2l0Y2giOw0KaW1wb3J0IHsgQ29tZXRDYXQgfSBmcm9tICIuL2NvbWV0LWNhdCI7DQppbXBvcnQgeyBEZXNrdG9wUGV0U2V0dGluZ3MgfSBmcm9tICIuL2Rlc2t0b3AtcGV0LXNldHRpbmdzIjsNCmltcG9ydCB7IGFjdGl2ZURheXMgfSBmcm9tICJAL2xpYi9jb21wYW5pb24iOw0KaW1wb3J0IHsgaXNEZXNrdG9wIH0gZnJvbSAiQC9saWIvYXBpIjsNCmltcG9ydCB7IGRlbW9Nb2RlRW5hYmxlZCB9IGZyb20gIkAvbGliL2RlbW8tbW9kZSI7DQppbXBvcnQgeyB0IH0gZnJvbSAiQC9saWIvaTE4biI7DQppbXBvcnQgeyByZWFkU3RhclBldENsYWltLCBTVEFSX1BFVFMgfSBmcm9tICJAL2xpYi9zdGFyLXBldCI7DQppbXBvcnQgeyBHSVRIVUJfUkVQT1NJVE9SWV9VUkwsIG9wZW5SZWxlYXNlVXJsIH0gZnJvbSAiQC9saWIvdXBkYXRlIjsNCmltcG9ydCB7IGNoYW5nZUNvbXBhbmlvbiwgY2hlY2tDb21wYW5pb25TdGFyLCBjbGVhckFjdGl2aXR5LCB1c2VDb21wYW5pb24gfSBmcm9tICJAL3N0b3Jlcy9jb21wYW5pb24iOw0KDQpleHBvcnQgZnVuY3Rpb24gU3RhclZlcmlmaWNhdGlvbigpIHsNCiAgY29uc3QgeyBzdGFyLCBjaGVja2luZyB9ID0gdXNlQ29tcGFuaW9uKCk7DQogIGNvbnN0IFtsb2dpbiwgc2V0TG9naW5dID0gdXNlU3RhdGU8R2l0aHViQnJvd3NlckxvZ2luIHwgbnVsbD4obnVsbCk7DQogIGNvbnN0IFtjb250cm9sbGVyXSA9IHVzZVN0YXRlKCgpID0+IGNyZWF0ZUdpdGh1YkJyb3dzZXJMb2dpbih7IGludm9rZSwgb25VcGRhdGU6IHNldExvZ2luLCBvbkNvbXBsZXRlOiAoKSA9PiB7IHZvaWQgY2hlY2tDb21wYW5pb25TdGFyKHRydWUpOyB9IH0pKTsNCiAgdXNlRWZmZWN0KCgpID0+ICgpID0+IGNvbnRyb2xsZXIuY2FuY2VsKCksIFtjb250cm9sbGVyXSk7DQogIGNvbnN0IGF1dGhvcml6aW5nID0gbG9naW4/LnBoYXNlID09PSAic3RhcnRpbmciIHx8IGxvZ2luPy5waGFzZSA9PT0gImF1dGhvcml6aW5nIjsNCiAgY29uc3QgdmVyaWZpZWQgPSB0cnVlOyAvLyDlhY0gU3RhciDpqozor4ENCiAgY29uc3QgbWVzc2FnZXMgPSB7DQogICAgbG9ja2VkOiB0KCLnu5npobnnm67ngrkgU3RhciDlkI7vvIzlnKjov5nph4zpqozor4Hlubbpooblj5blvZfmmJ/njKvjgIIiKSwNCiAgICBzdGFycmVkOiB0KCLlt7Lpqozor4EgR2l0SHViIFN0YXIiKSwNCiAgICB1bnN0YXJyZWQ6IHQoIuW9k+WJjSBHaXRIdWIg6LSm5Y+36L+Y5rKh57uZ6aG555uu54K5IFN0YXLvvIzngrnmmJ/lkI7ljbPlj6/pqozor4Hpooblj5bjgIIiKSwNCiAgICBtaXNzaW5nQ2xpOiB0KCLlsJrmnKrmib7liLAgR2l0SHViIOeZu+W9lee7hOS7tu+8jOWuieijheWQjuWNs+WPr+WcqOa1j+iniOWZqOS4reeZu+W9leOAgiIpLA0KICAgIGxvZ2luUmVxdWlyZWQ6IHQoIuivt+eZu+W9lSBHaXRIdWLvvIzlrozmiJDlkI7kvJroh6rliqjpqozor4EgU3RhciDnirbmgIHjgIIiKSwNCiAgICB1bmF2YWlsYWJsZTogdCgi5pqC5pe25peg5rOV6aqM6K+B77yM5Y+v5Lul5YWI55m75b2VIEdpdEh1YiDlkI7ph43or5XjgIIiKSwNCiAgfTsNCiAgY29uc3Qgb3BlbiA9ICh1cmw6IHN0cmluZykgPT4gdm9pZCBvcGVuUmVsZWFzZVVybCh1cmwpLmNhdGNoKCgpID0+IHRvYXN0LmVycm9yKHQoInNldHRpbmdzLnN0YXIub3BlbkZhaWxlZCIpKSk7DQogIHJldHVybiAoDQogICAgPGRpdiBjbGFzc05hbWU9ImZsZXggbWluLXctMCBmbGV4LXdyYXAgaXRlbXMtY2VudGVyIGdhcC0zIHB5LTQiPg0KICAgICAgPGRpdiBjbGFzc05hbWU9Im1pbi13LTAgZmxleC0xIGJhc2lzLTYwIj4NCiAgICAgICAgPHAgcm9sZT0ic3RhdHVzIiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0yIHRleHQtc20gZm9udC1tZWRpdW0iPg0KICAgICAgICAgIHt2ZXJpZmllZCA/IDxDaGVjayBjbGFzc05hbWU9InNpemUtNCBzaHJpbmstMCB0ZXh0LXByaW1hcnkiIGFyaWEtaGlkZGVuIC8+IDogPExvY2tLZXlob2xlIGNsYXNzTmFtZT0ic2l6ZS00IHNocmluay0wIiBhcmlhLWhpZGRlbiAvPn0NCiAgICAgICAgICB7YXV0aG9yaXppbmcgPyB0KCLmraPlnKjnrYnlvoUgR2l0SHViIOa1j+iniOWZqOaOiOadg+KApiIpIDogY2hlY2tpbmcgPyB0KCLmraPlnKjpqozor4EgR2l0SHViIFN0YXLigKYiKSA6IG1lc3NhZ2VzW3N0YXJdfQ0KICAgICAgICA8L3A+DQogICAgICAgIHt2ZXJpZmllZCAmJiA8cCBjbGFzc05hbWU9Im10LTEgdGV4dC14cyBsZWFkaW5nLTUgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57dCgi6aqM6K+B57uT5p6c5Zyo5pys5py65L+d55WZIDE1IOWkqe+8jOWIsOacn+WQjuiHquWKqOWkjeafpe+8jOaXoOmcgOavj+asoeeZu+W9leOAgiIpfTwvcD59DQogICAgICAgIHshdmVyaWZpZWQgJiYgPGRpdiBjbGFzc05hbWU9Im10LTEuNSBzcGFjZS15LTIgdGV4dC14cyBsZWFkaW5nLTUgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4NCiAgICAgICAgICA8cD57dCgi6YCa6L+H6buY6K6k5rWP6KeI5Zmo55m75b2VIEdpdEh1Yu+8jOaOiOadg+WujOaIkOWQjuiHquWKqOmqjOivgeacrOmhueebrueahCBTdGFyIOeKtuaAgeOAgiIpfTwvcD4NCiAgICAgICAgICB7bG9naW4/LnBoYXNlID09PSAic3RhcnRpbmciICYmIDxwIHJvbGU9InN0YXR1cyI+e3QoIuato+WcqOWHhuWkhyBHaXRIdWIg5rWP6KeI5Zmo55m75b2V4oCmIil9PC9wPn0NCiAgICAgICAgICB7bG9naW4/LnVzZXJDb2RlICYmIDxkaXYgcm9sZT0ic3RhdHVzIiBjbGFzc05hbWU9InNwYWNlLXktMiByb3VuZGVkLWxnIGJvcmRlciBib3JkZXItcHJpbWFyeS8yMCBiZy1wcmltYXJ5LzUgcC0zIj4NCiAgICAgICAgICAgIDxwPnt0KCLlnKggR2l0SHViIOmhtemdoui+k+WFpeiuvuWkh+egge+8jOeEtuWQjuehruiupOaOiOadg++8miIpfTwvcD4NCiAgICAgICAgICAgIDxjb2RlIGFyaWEtbGFiZWw9e3QoIkdpdEh1YiDorr7lpIfnoIEiKX0gY2xhc3NOYW1lPSJibG9jayBzZWxlY3QtYWxsIHRleHQtbGcgZm9udC1ib2xkIHRyYWNraW5nLXdpZGVzdCB0ZXh0LWZvcmVncm91bmQiPntsb2dpbi51c2VyQ29kZX08L2NvZGU+DQogICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPSJ0ZXh0LXByaW1hcnkgdW5kZXJsaW5lIHVuZGVybGluZS1vZmZzZXQtMiIgb25DbGljaz17KCkgPT4gb3BlbigiaHR0cHM6Ly9naXRodWIuY29tL2xvZ2luL2RldmljZSIpfT57dChsb2dpbi5icm93c2VyT3BlbmVkID8gIumHjeaWsOaJk+W8gCBHaXRIdWIg55m75b2V6aG1IiA6ICLmiZPlvIAgR2l0SHViIOeZu+W9lemhtSIpfTwvYnV0dG9uPg0KICAgICAgICAgIDwvZGl2Pn0NCiAgICAgICAgICB7bG9naW4gJiYgWyJmYWlsZWQiLCAiZXhwaXJlZCJdLmluY2x1ZGVzKGxvZ2luLnBoYXNlKSAmJiA8cCByb2xlPSJhbGVydCIgY2xhc3NOYW1lPSJ0ZXh0LWRlc3RydWN0aXZlIj57dChsb2dpbi5waGFzZSA9PT0gImV4cGlyZWQiID8gIkdpdEh1YiDmjojmnYPlt7LotoXml7bvvIzor7fph43mlrDnmbvlvZXjgIIiIDogIkdpdEh1YiDmjojmnYPmnKrlrozmiJDmiJbnvZHnu5zmmoLkuI3lj6/nlKjvvIzor7fph43or5XjgIIiKX08L3A+fQ0KICAgICAgICAgIHsoc3RhciA9PT0gIm1pc3NpbmdDbGkiIHx8IGxvZ2luPy5waGFzZSA9PT0gIm1pc3NpbmdDbGkiKSAmJiA8cD57dCgi5rWP6KeI5Zmo55m75b2V6ZyA6KaBIEdpdEh1YiBDTEkg55m75b2V57uE5Lu277yM5a6J6KOF5ZCO6L+U5Zue6L+Z6YeM6YeN6K+V5Y2z5Y+v44CCIil9IDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzc05hbWU9InRleHQtcHJpbWFyeSB1bmRlcmxpbmUgdW5kZXJsaW5lLW9mZnNldC0yIiBvbkNsaWNrPXsoKSA9PiBvcGVuKCJodHRwczovL2NsaS5naXRodWIuY29tLyIpfT57dCgi5a6J6KOFIEdpdEh1YiDnmbvlvZXnu4Tku7YiKX08L2J1dHRvbj48L3A+fQ0KICAgICAgICA8L2Rpdj59DQogICAgICA8L2Rpdj4NCiAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGZsZXgtd3JhcCBnYXAtMiI+DQogICAgICAgIHshdmVyaWZpZWQgJiYgPEJ1dHRvbiB0eXBlPSJidXR0b24iIHZhcmlhbnQ9Im91dGxpbmUiIHNpemU9InNtIiBkaXNhYmxlZD17Y2hlY2tpbmd9IG9uQ2xpY2s9eygpID0+IHsgaWYgKGF1dGhvcml6aW5nKSB7IGNvbnRyb2xsZXIuY2FuY2VsKCk7IHNldExvZ2luKG51bGwpOyB9IGVsc2Ugdm9pZCBjb250cm9sbGVyLnN0YXJ0KCk7IH19Pg0KICAgICAgICAgIHthdXRob3JpemluZyAmJiA8TG9hZGVyMiBhcmlhLWhpZGRlbiBjbGFzc05hbWU9ImFuaW1hdGUtc3BpbiIgLz59e3QoYXV0aG9yaXppbmcgPyAi5Y+W5raI55m75b2VIiA6ICLnmbvlvZUgR2l0SHViIil9DQogICAgICAgIDwvQnV0dG9uPn0NCiAgICAgICAgeyF2ZXJpZmllZCAmJiA8QnV0dG9uIHR5cGU9ImJ1dHRvbiIgdmFyaWFudD0ib3V0bGluZSIgc2l6ZT0ic20iIG9uQ2xpY2s9eygpID0+IG9wZW4oR0lUSFVCX1JFUE9TSVRPUllfVVJMKX0+DQogICAgICAgICAgPFN0YXIgYXJpYS1oaWRkZW4gLz57dCgi5Y67IEdpdEh1YiDngrkgU3RhciIpfQ0KICAgICAgICA8L0J1dHRvbj59DQogICAgICAgIDxCdXR0b24gdHlwZT0iYnV0dG9uIiBzaXplPSJzbSIgdmFyaWFudD17dmVyaWZpZWQgPyAiZ2hvc3QiIDogImRlZmF1bHQifSBkaXNhYmxlZD17Y2hlY2tpbmcgfHwgYXV0aG9yaXppbmd9IG9uQ2xpY2s9eygpID0+IHZvaWQgY2hlY2tDb21wYW5pb25TdGFyKHRydWUpfT4NCiAgICAgICAgICB7Y2hlY2tpbmcgJiYgPExvYWRlcjIgYXJpYS1oaWRkZW4gY2xhc3NOYW1lPSJhbmltYXRlLXNwaW4iIC8+fQ0KICAgICAgICAgIHt2ZXJpZmllZCA/IHQoIumHjeaWsOmqjOivgSIpIDogdCgi6aqM6K+B5bm26aKG5Y+WIil9DQogICAgICAgIDwvQnV0dG9uPg0KICAgICAgPC9kaXY+DQogICAgPC9kaXY+DQogICk7DQp9DQoNCmV4cG9ydCBmdW5jdGlvbiBDb21wYW5pb25TZXR0aW5ncygpIHsNCiAgY29uc3QgeyBjb21wYW5pb24sIHRlbXBvcmFyeSB9ID0gdXNlQ29tcGFuaW9uKCk7DQogIGNvbnN0IHVubG9ja2VkID0gdHJ1ZTsgLy8g5YWNIFN0YXIg6aqM6K+BDQogIGNvbnN0IGRlc2t0b3AgPSBpc0Rlc2t0b3AoKSAmJiAhZGVtb01vZGVFbmFibGVkOw0KICBjb25zdCBbY29uZmlybSwgc2V0Q29uZmlybV0gPSB1c2VTdGF0ZShmYWxzZSk7DQogIGNvbnN0IFtjbGFpbV0gPSB1c2VTdGF0ZSgoKSA9PiBkZW1vTW9kZUVuYWJsZWQgPyBudWxsIDogcmVhZFN0YXJQZXRDbGFpbSgpKTsNCiAgY29uc3QgcGV0ID0gU1RBUl9QRVRTLmZpbmQocCA9PiBwLmlkID09PSBjbGFpbT8ucGV0SWQpOw0KICBjb25zdCBkYXlzID0gYWN0aXZlRGF5cyhjb21wYW5pb24sIG5ldyBEYXRlKCkpOw0KICBpZiAoIWRlc2t0b3AgJiYgIWRheXMgJiYgIWNsYWltKSByZXR1cm4gbnVsbDsNCg0KICBhc3luYyBmdW5jdGlvbiBjbGVhckhpc3RvcnkoKSB7DQogICAgc2V0Q29uZmlybShmYWxzZSk7DQogICAgaWYgKCFhd2FpdCBjbGVhckFjdGl2aXR5KCkpIHsNCiAgICAgIHRvYXN0LmVycm9yKHQoIuacrOacuuWtmOWCqOS4jeWPr+WGme+8jOS7hea4heepuuS6huacrOasoeS8muivneeahOiusOW9leOAgiIpKTsNCiAgICB9DQogIH0NCg0KICBhc3luYyBmdW5jdGlvbiBzZXRFbmFibGVkKGVuYWJsZWQ6IGJvb2xlYW4pIHsNCiAgICBpZiAoIWF3YWl0IGNoYW5nZUNvbXBhbmlvbih7IGVuYWJsZWQgfSkpIHsNCiAgICAgIHRvYXN0LmVycm9yKHQoIuacrOacuuWtmOWCqOS4jeWPr+WGme+8jOatpOiuvue9ruS7heWcqOacrOasoeS8muivneeUn+aViOOAgiIpKTsNCiAgICB9DQogIH0NCg0KICByZXR1cm4gKA0KICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0ibWluLXctMCBzcGFjZS15LTIuNSIgYXJpYS1sYWJlbGxlZGJ5PSJzZXR0aW5ncy1jb21ldCI+DQogICAgICA8aDIgaWQ9InNldHRpbmdzLWNvbWV0IiBjbGFzc05hbWU9InB4LTEgdGV4dC1bMTNweF0gZm9udC1tZWRpdW0gbGVhZGluZy01Ij57dCgi5b2X5pif54yrIil9PC9oMj4NCiAgICAgIDxDYXJkIGNsYXNzTmFtZT0ibWluLXctMCBnYXAtMCByb3VuZGVkLXhsIHB5LTAgc2hhZG93LW5vbmUiPg0KICAgICAgICA8Q2FyZENvbnRlbnQgY2xhc3NOYW1lPSJkaXZpZGUteSBweC00IHNtOnB4LTUiPg0KICAgICAgICAgIHtkZXNrdG9wICYmIGNvbXBhbmlvbi5lbmFibGVkICYmIDxTdGFyVmVyaWZpY2F0aW9uIC8+fQ0KICAgICAgICAgIHtkZXNrdG9wICYmIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMyBweS00Ij4NCiAgICAgICAgICAgIHt1bmxvY2tlZCAmJiA8Q29tZXRDYXQgY2xhc3NOYW1lPSJzaXplLTEyIHNocmluay0wIiBzY2FyZj17Y29tcGFuaW9uLnNjYXJmfSBhY2Nlc3Nvcnk9e2NvbXBhbmlvbi5hY2Nlc3Nvcnl9IG1vb2Q9e2NvbXBhbmlvbi5lbmFibGVkID8gImF3YWtlIiA6ICJzbGVlcCJ9IC8+fQ0KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im1pbi13LTAgZmxleC0xIj4NCiAgICAgICAgICAgICAgPGxhYmVsIGh0bWxGb3I9ImNvbWV0LWVuYWJsZWQiIGNsYXNzTmFtZT0idGV4dC1zbSBmb250LW1lZGl1bSI+e3VubG9ja2VkID8gdCgi5Zyo6LSm5Y+3566h55CG6aG15pi+56S65b2X5pif54yrIikgOiB0KCLmmL7npLrlvZfmmJ/njKvpooblj5blhaXlj6MiKX08L2xhYmVsPg0KICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9Im10LTEgdGV4dC14cyBsZWFkaW5nLTUgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4NCiAgICAgICAgICAgICAgICB7dW5sb2NrZWQgPyB0KCLlnKjmnKzmnLrmjInlpKnmsYfmgLvliIfmjaLotKblj7fjgIHlpI3liLblkozlhbHkuqvlr7nor53nmoTmrKHmlbDjgILlhbPpl63lkI7mmoLlgZzorrDlvZXjgIIiKSA6IHQoIumihuWPluWQjuWPr+afpeeci+enr+WIhuWIsOacn+aPkOmGkuOAgeWIh+WPt+WRqOaKpeWSjOijheaJruOAguWFs+mXreWQjuaaguWBnOiHquWKqOWkjeafpeWSjOiusOW9leOAgiIpfQ0KICAgICAgICAgICAgICA8L3A+DQogICAgICAgICAgICAgIHsodGVtcG9yYXJ5IHx8IGRlbW9Nb2RlRW5hYmxlZCkgJiYgPHAgY2xhc3NOYW1lPSJtdC0xIHRleHQteHMgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57dCgi5LuF5Zyo5pys5qyh5Lya6K+d5L+d55WZIil9PC9wPn0NCiAgICAgICAgICAgIDwvZGl2Pg0KICAgICAgICAgICAgPFN3aXRjaCBpZD0iY29tZXQtZW5hYmxlZCIgY2hlY2tlZD17Y29tcGFuaW9uLmVuYWJsZWR9IG9uQ2hlY2tlZENoYW5nZT17c2V0RW5hYmxlZH0gLz4NCiAgICAgICAgICA8L2Rpdj59DQogICAgICAgICAge2Rlc2t0b3AgJiYgPERlc2t0b3BQZXRTZXR0aW5ncyAvPn0NCiAgICAgICAgICB7ZGF5cyA+IDAgJiYgKA0KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggZmxleC13cmFwIGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWJldHdlZW4gZ2FwLTIgcHktMyB0ZXh0LXhzIj4NCiAgICAgICAgICAgICAge2NvbmZpcm0gPyA8Pg0KICAgICAgICAgICAgICAgIDxzcGFuPnt0KCLnoa7lrprmuIXnqbrmnKzmnLrnmoTlvZfmmJ/njKvorrDlvZXvvJ/mraTmk43kvZzml6Dms5XmkqTplIDjgIIiKX08L3NwYW4+DQogICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggZ2FwLTIiPg0KICAgICAgICAgICAgICAgICAgPEJ1dHRvbiB2YXJpYW50PSJnaG9zdCIgc2l6ZT0ic20iIG9uQ2xpY2s9eygpID0+IHNldENvbmZpcm0oZmFsc2UpfT57dCgi5Y+W5raIIil9PC9CdXR0b24+DQogICAgICAgICAgICAgICAgICA8QnV0dG9uIHZhcmlhbnQ9ImRlc3RydWN0aXZlIiBzaXplPSJzbSIgb25DbGljaz17Y2xlYXJIaXN0b3J5fT57dCgi56Gu6K6k5riF56m6Iil9PC9CdXR0b24+DQogICAgICAgICAgICAgICAgPC9kaXY+DQogICAgICAgICAgICAgIDwvPiA6IDw+DQogICAgICAgICAgICAgICAgPHNwYW4+e3QoIuaciSB7bn0g5aSp5YiH6L+H6LSm5Y+3IiwgeyBuOiBkYXlzIH0pfTwvc3Bhbj4NCiAgICAgICAgICAgICAgICA8QnV0dG9uIHR5cGU9ImJ1dHRvbiIgc2l6ZT0ic20iIHZhcmlhbnQ9Im91dGxpbmUiIG9uQ2xpY2s9eygpID0+IHNldENvbmZpcm0odHJ1ZSl9Pnt0KCLmuIXnqbrnu5/orqHorrDlvZUiKX08L0J1dHRvbj4NCiAgICAgICAgICAgICAgPC8+fQ0KICAgICAgICAgICAgPC9kaXY+DQogICAgICAgICAgKX0NCiAgICAgICAgICB7cGV0ICYmIGNsYWltICYmIChwZXQuaWQgIT09ICJjb21ldC1jYXQiIHx8IHVubG9ja2VkKSAmJiAoDQogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTMgcHktMyI+DQogICAgICAgICAgICAgIDxzcGFuIGFyaWEtaGlkZGVuIGNsYXNzTmFtZT0idGV4dC0zeGwiPntwZXQuZW1vaml9PC9zcGFuPg0KICAgICAgICAgICAgICA8ZGl2Pg0KICAgICAgICAgICAgICAgIDxoMyBjbGFzc05hbWU9InRleHQtc20gZm9udC1tZWRpdW0iPnt0KCJzZXR0aW5ncy5zdGFyLnRpdGxlIil9IMK3IHt0KHBldC5uYW1lKX08L2gzPg0KICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC14cyB0ZXh0LW11dGVkLWZvcmVncm91bmQiPnt0KCLpooblj5bml7bpobnnm67lhbHmnIkge259IOS4qiBTdGFyIiwgeyBuOiBjbGFpbS5zdGFyc0F0Q2xhaW0gfSl9PC9wPg0KICAgICAgICAgICAgICA8L2Rpdj4NCiAgICAgICAgICAgIDwvZGl2Pg0KICAgICAgICAgICl9DQogICAgICAgIDwvQ2FyZENvbnRlbnQ+DQogICAgICA8L0NhcmQ+DQogICAgPC9zZWN0aW9uPg0KICApOw0KfQ0K
+import { useEffect, useState } from "react";
+import { invoke } from "@tauri-apps/api/core";
+import { createGithubBrowserLogin, type GithubBrowserLogin } from "@/lib/github-browser-login";
+import { Check, Loader2, LockKeyhole, Star } from "lucide-react";
+import { toast } from "sonner";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Switch } from "@/components/ui/switch";
+import { CometCat } from "./comet-cat";
+import { DesktopPetSettings } from "./desktop-pet-settings";
+import { activeDays } from "@/lib/companion";
+import { isDesktop } from "@/lib/api";
+import { demoModeEnabled } from "@/lib/demo-mode";
+import { t } from "@/lib/i18n";
+import { readStarPetClaim, STAR_PETS } from "@/lib/star-pet";
+import { GITHUB_REPOSITORY_URL, openReleaseUrl } from "@/lib/update";
+import { changeCompanion, checkCompanionStar, clearActivity, useCompanion } from "@/stores/companion";
+
+export function StarVerification() {
+  const { star, checking } = useCompanion();
+  const [login, setLogin] = useState<GithubBrowserLogin | null>(null);
+  const [controller] = useState(() => createGithubBrowserLogin({ invoke, onUpdate: setLogin, onComplete: () => { void checkCompanionStar(true); } }));
+  useEffect(() => () => controller.cancel(), [controller]);
+  const authorizing = login?.phase === "starting" || login?.phase === "authorizing";
+  const verified = true; // 免 Star 验证
+  const messages = {
+    locked: t("给项目点 Star 后，在这里验证并领取彗星猫。"),
+    starred: t("已验证 GitHub Star"),
+    unstarred: t("当前 GitHub 账号还没给项目点 Star，点星后即可验证领取。"),
+    missingCli: t("尚未找到 GitHub 登录组件，安装后即可在浏览器中登录。"),
+    loginRequired: t("请登录 GitHub，完成后会自动验证 Star 状态。"),
+    unavailable: t("暂时无法验证，可以先登录 GitHub 后重试。"),
+  };
+  const open = (url: string) => void openReleaseUrl(url).catch(() => toast.error(t("settings.star.openFailed")));
+  return (
+    <div className="flex min-w-0 flex-wrap items-center gap-3 py-4">
+      <div className="min-w-0 flex-1 basis-60">
+        <p role="status" className="flex items-center gap-2 text-sm font-medium">
+          {verified ? <Check className="size-4 shrink-0 text-primary" aria-hidden /> : <LockKeyhole className="size-4 shrink-0" aria-hidden />}
+          {authorizing ? t("正在等待 GitHub 浏览器授权…") : checking ? t("正在验证 GitHub Star…") : messages[star]}
+        </p>
+        {verified && <p className="mt-1 text-xs leading-5 text-muted-foreground">{t("验证结果在本机保留 15 天，到期后自动复查，无需每次登录。")}</p>}
+        {!verified && <div className="mt-1.5 space-y-2 text-xs leading-5 text-muted-foreground">
+          <p>{t("通过默认浏览器登录 GitHub，授权完成后自动验证本项目的 Star 状态。")}</p>
+          {login?.phase === "starting" && <p role="status">{t("正在准备 GitHub 浏览器登录…")}</p>}
+          {login?.userCode && <div role="status" className="space-y-2 rounded-lg border border-primary/20 bg-primary/5 p-3">
+            <p>{t("在 GitHub 页面输入设备码，然后确认授权：")}</p>
+            <code aria-label={t("GitHub 设备码")} className="block select-all text-lg font-bold tracking-widest text-foreground">{login.userCode}</code>
+            <button type="button" className="text-primary underline underline-offset-2" onClick={() => open("https://github.com/login/device")}>{t(login.browserOpened ? "重新打开 GitHub 登录页" : "打开 GitHub 登录页")}</button>
+          </div>}
+          {login && ["failed", "expired"].includes(login.phase) && <p role="alert" className="text-destructive">{t(login.phase === "expired" ? "GitHub 授权已超时，请重新登录。" : "GitHub 授权未完成或网络暂不可用，请重试。")}</p>}
+          {(star === "missingCli" || login?.phase === "missingCli") && <p>{t("浏览器登录需要 GitHub CLI 登录组件，安装后返回这里重试即可。")} <button type="button" className="text-primary underline underline-offset-2" onClick={() => open("https://cli.github.com/")}>{t("安装 GitHub 登录组件")}</button></p>}
+        </div>}
+      </div>
+      <div className="flex flex-wrap gap-2">
+        {!verified && <Button type="button" variant="outline" size="sm" disabled={checking} onClick={() => { if (authorizing) { controller.cancel(); setLogin(null); } else void controller.start(); }}>
+          {authorizing && <Loader2 aria-hidden className="animate-spin" />}{t(authorizing ? "取消登录" : "登录 GitHub")}
+        </Button>}
+        {!verified && <Button type="button" variant="outline" size="sm" onClick={() => open(GITHUB_REPOSITORY_URL)}>
+          <Star aria-hidden />{t("去 GitHub 点 Star")}
+        </Button>}
+        <Button type="button" size="sm" variant={verified ? "ghost" : "default"} disabled={checking || authorizing} onClick={() => void checkCompanionStar(true)}>
+          {checking && <Loader2 aria-hidden className="animate-spin" />}
+          {verified ? t("重新验证") : t("验证并领取")}
+        </Button>
+      </div>
+    </div>
+  );
+}
+
+export function CompanionSettings() {
+  const { companion, temporary } = useCompanion();
+  const unlocked = true; // 免 Star 验证
+  const desktop = isDesktop() && !demoModeEnabled;
+  const [confirm, setConfirm] = useState(false);
+  const [claim] = useState(() => demoModeEnabled ? null : readStarPetClaim());
+  const pet = STAR_PETS.find(p => p.id === claim?.petId);
+  const days = activeDays(companion, new Date());
+  if (!desktop && !days && !claim) return null;
+
+  async function clearHistory() {
+    setConfirm(false);
+    if (!await clearActivity()) {
+      toast.error(t("本机存储不可写，仅清空了本次会话的记录。"));
+    }
+  }
+
+  async function setEnabled(enabled: boolean) {
+    if (!await changeCompanion({ enabled })) {
+      toast.error(t("本机存储不可写，此设置仅在本次会话生效。"));
+    }
+  }
+
+  return (
+    <section className="min-w-0 space-y-2.5" aria-labelledby="settings-comet">
+      <h2 id="settings-comet" className="px-1 text-[13px] font-medium leading-5">{t("彗星猫")}</h2>
+      <Card className="min-w-0 gap-0 rounded-xl py-0 shadow-none">
+        <CardContent className="divide-y px-4 sm:px-5">
+          {desktop && companion.enabled && <StarVerification />}
+          {desktop && <div className="flex items-center gap-3 py-4">
+            {unlocked && <CometCat className="size-12 shrink-0" scarf={companion.scarf} accessory={companion.accessory} mood={companion.enabled ? "awake" : "sleep"} />}
+            <div className="min-w-0 flex-1">
+              <label htmlFor="comet-enabled" className="text-sm font-medium">{unlocked ? t("在账号管理页显示彗星猫") : t("显示彗星猫领取入口")}</label>
+              <p className="mt-1 text-xs leading-5 text-muted-foreground">
+                {unlocked ? t("在本机按天汇总切换账号、复制和共享对话的次数。关闭后暂停记录。") : t("领取后可查看积分到期提醒、切号周报和装扮。关闭后暂停自动复查和记录。")}
+              </p>
+              {(temporary || demoModeEnabled) && <p className="mt-1 text-xs text-muted-foreground">{t("仅在本次会话保留")}</p>}
+            </div>
+            <Switch id="comet-enabled" checked={companion.enabled} onCheckedChange={setEnabled} />
+          </div>}
+          {desktop && <DesktopPetSettings />}
+          {days > 0 && (
+            <div className="flex flex-wrap items-center justify-between gap-2 py-3 text-xs">
+              {confirm ? <>
+                <span>{t("确定清空本机的彗星猫记录？此操作无法撤销。")}</span>
+                <div className="flex gap-2">
+                  <Button variant="ghost" size="sm" onClick={() => setConfirm(false)}>{t("取消")}</Button>
+                  <Button variant="destructive" size="sm" onClick={clearHistory}>{t("确认清空")}</Button>
+                </div>
+              </> : <>
+                <span>{t("有 {n} 天切过账号", { n: days })}</span>
+                <Button type="button" size="sm" variant="outline" onClick={() => setConfirm(true)}>{t("清空统计记录")}</Button>
+              </>}
+            </div>
+          )}
+          {pet && claim && (pet.id !== "comet-cat" || unlocked) && (
+            <div className="flex items-center gap-3 py-3">
+              <span aria-hidden className="text-3xl">{pet.emoji}</span>
+              <div>
+                <h3 className="text-sm font-medium">{t("settings.star.title")} · {t(pet.name)}</h3>
+                <p className="text-xs text-muted-foreground">{t("领取时项目共有 {n} 个 Star", { n: claim.starsAtClaim })}</p>
+              </div>
+            </div>
+          )}
+        </CardContent>
+      </Card>
+    </section>
+  );
+}

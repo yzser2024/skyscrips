@@ -1,1 +1,232 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VSZWYsIHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBCdXR0b24gfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvYnV0dG9uIjsKaW1wb3J0IHsgSW5wdXQgfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvaW5wdXQiOwppbXBvcnQgeyBjb3B5VG9DbGlwYm9hcmQgfSBmcm9tICJAL2xpYi9jbGlwYm9hcmQiOwppbXBvcnQgeyBnZXRMYW5nLCB0IH0gZnJvbSAiQC9saWIvaTE4biI7CmltcG9ydCB7CiAgTU9ERUxfQlVER0VUX0hBTkRPRkZfUFJPTVBULCBtb2RlbEJ1ZGdldEJhclBlcmNlbnQsIG1vZGVsQnVkZ2V0UGVyY2VudExhYmVsLAogIG5ld01vZGVsQnVkZ2V0UnVsZSwgdmFsaWRhdGVNb2RlbEJ1ZGdldFJ1bGVzLAogIHR5cGUgTW9kZWxCdWRnZXRBdmFpbGFiaWxpdHksIHR5cGUgTW9kZWxCdWRnZXRFbnRyeSwgdHlwZSBNb2RlbEJ1ZGdldFJ1bGUsIHR5cGUgTW9kZWxCdWRnZXRTbmFwc2hvdCwKfSBmcm9tICJAL2xpYi9tb2RlbC1idWRnZXRzIjsKCmludGVyZmFjZSBTZXR0aW5nc1Byb3BzIHsKICBydWxlczogTW9kZWxCdWRnZXRSdWxlW107CiAgYnVzeTogYm9vbGVhbjsKICBvbkNoYW5nZTogKHJ1bGVzOiBNb2RlbEJ1ZGdldFJ1bGVbXSkgPT4gdm9pZDsKfQoKZXhwb3J0IGZ1bmN0aW9uIE1vZGVsQnVkZ2V0U2V0dGluZ3MoeyBydWxlcywgYnVzeSwgb25DaGFuZ2UgfTogU2V0dGluZ3NQcm9wcykgewogIGNvbnN0IGVycm9yID0gdmFsaWRhdGVNb2RlbEJ1ZGdldFJ1bGVzKHJ1bGVzKTsKICBmdW5jdGlvbiB1cGRhdGUoaW5kZXg6IG51bWJlciwgcGF0Y2g6IFBhcnRpYWw8TW9kZWxCdWRnZXRSdWxlPikgewogICAgb25DaGFuZ2UocnVsZXMubWFwKChydWxlLCBjdXJyZW50KSA9PiBjdXJyZW50ID09PSBpbmRleCA/IHsgLi4ucnVsZSwgLi4ucGF0Y2ggfSA6IHJ1bGUpKTsKICB9CiAgcmV0dXJuICgKICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0ibXgtNCBzcGFjZS15LTMgYm9yZGVyLWIgYm9yZGVyLWJvcmRlci81MCBweS00IHNtOm14LTUiIGFyaWEtbGFiZWw9e3QoIuaooeWei+eUqOmHj+S/neaKpCIpfT4KICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggZmxleC13cmFwIGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWJldHdlZW4gZ2FwLTIiPgogICAgICAgIDxoMiBjbGFzc05hbWU9InRleHQtc20gZm9udC1zZW1pYm9sZCI+e3QoIuaooeWei+eUqOmHj+S/neaKpCIpfTwvaDI+CiAgICAgICAgPEJ1dHRvbiB0eXBlPSJidXR0b24iIHZhcmlhbnQ9Im91dGxpbmUiIHNpemU9InNtIiBkaXNhYmxlZD17YnVzeSB8fCBydWxlcy5sZW5ndGggPj0gMTAwfQogICAgICAgICAgb25DbGljaz17KCkgPT4gb25DaGFuZ2UoWy4uLnJ1bGVzLCBuZXdNb2RlbEJ1ZGdldFJ1bGUoKV0pfT57dCgi5re75Yqg5qih5Z6L6aKE566XIil9PC9CdXR0b24+CiAgICAgIDwvZGl2PgogICAgICA8cCBjbGFzc05hbWU9InRleHQteHMgbGVhZGluZy01IHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAge3QoIuaMiei0puWPt+OAgeaooeWei+WIhuWIq+iuvue9ruacrOacuuWPjeS7o+mihOeul+OAgumineW6puWSjOeql+WPo+eUseS9oOWhq+WGme+8jOS4jeS7o+ihqOWumOaWuemZkOmineOAguS/neWtmOmFjee9ruWQjueUn+aViOOAgiIpfQogICAgICA8L3A+CiAgICAgIHtydWxlcy5sZW5ndGggPT09IDAgJiYgPHAgY2xhc3NOYW1lPSJyb3VuZGVkLWxnIGJvcmRlciBib3JkZXItZGFzaGVkIHAtMyB0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAge3QoIuWwmuacqumFjee9rumihOeul++8jOW9k+WJjeS7hemBteW+quS4iua4uOi/lOWbnueahOaooeWei+mZkOWItuOAgiIpfQogICAgICA8L3A+fQogICAgICB7cnVsZXMubWFwKChydWxlLCBpbmRleCkgPT4gKAogICAgICAgIDxmaWVsZHNldCBrZXk9e2luZGV4fSBkaXNhYmxlZD17YnVzeX0gY2xhc3NOYW1lPSJtaW4tdy0wIHNwYWNlLXktMyByb3VuZGVkLWxnIGJvcmRlciBib3JkZXItYm9yZGVyLzcwIHAtMyI+CiAgICAgICAgICA8bGVnZW5kIGNsYXNzTmFtZT0ic3Itb25seSI+e3QoIumihOeul+inhOWImSB7bn0iLCB7IG46IGluZGV4ICsgMSB9KX08L2xlZ2VuZD4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGZsZXgtd3JhcCBpdGVtcy1jZW50ZXIganVzdGlmeS1iZXR3ZWVuIGdhcC0yIj4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJ0ZXh0LXhzIGZvbnQtbWVkaXVtIj57dCgi6aKE566X6KeE5YiZIHtufSIsIHsgbjogaW5kZXggKyAxIH0pfTwvc3Bhbj4KICAgICAgICAgICAgPEJ1dHRvbiB0eXBlPSJidXR0b24iIHNpemU9InNtIiB2YXJpYW50PSJnaG9zdCIgY2xhc3NOYW1lPSJoLTcgcHgtMiB0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCIKICAgICAgICAgICAgICBhcmlhLWxhYmVsPXt0KCLliKDpmaTpooTnrpfop4TliJkge259IiwgeyBuOiBpbmRleCArIDEgfSl9CiAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gb25DaGFuZ2UocnVsZXMuZmlsdGVyKChfLCBjdXJyZW50KSA9PiBjdXJyZW50ICE9PSBpbmRleCkpfT57dCgi5Yig6Zmk6KeE5YiZIil9PC9CdXR0b24+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIG1pbi13LTAgZ2FwLTMgc206Z3JpZC1jb2xzLTIiPgogICAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPSJtaW4tdy0wIHNwYWNlLXktMS41IHRleHQteHMgc206Y29sLXNwYW4tMiI+CiAgICAgICAgICAgICAgPHNwYW4+e3QoIuWujOaVtOaooeWeiyBJRCIpfTwvc3Bhbj4KICAgICAgICAgICAgICA8SW5wdXQgY2xhc3NOYW1lPSJoLTggZm9udC1tb25vIHRleHQteHMiIHZhbHVlPXtydWxlLm1vZGVsfSBhdXRvQ29tcGxldGU9Im9mZiIgc3BlbGxDaGVjaz17ZmFsc2V9CiAgICAgICAgICAgICAgICBwbGFjZWhvbGRlcj17dCgi5aGr5YaZ5Y+N5Luj5a6e6ZmF6LCD55So55qE5qih5Z6LIElEIil9IGFyaWEtaW52YWxpZD17IXJ1bGUubW9kZWwudHJpbSgpfQogICAgICAgICAgICAgICAgb25DaGFuZ2U9e2V2ZW50ID0+IHVwZGF0ZShpbmRleCwgeyBtb2RlbDogZXZlbnQudGFyZ2V0LnZhbHVlIH0pfSAvPgogICAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPSJtaW4tdy0wIHNwYWNlLXktMS41IHRleHQteHMiPgogICAgICAgICAgICAgIDxzcGFuPnt0KCLoh6rlrpogVG9rZW4g6aKd5bqmIil9PC9zcGFuPgogICAgICAgICAgICAgIDxJbnB1dCBjbGFzc05hbWU9ImgtOCB0ZXh0LXhzIHRhYnVsYXItbnVtcyIgdHlwZT0ibnVtYmVyIiBpbnB1dE1vZGU9Im51bWVyaWMiIG1pbj17MX0gbWF4PXtOdW1iZXIuTUFYX1NBRkVfSU5URUdFUn0gc3RlcD17MX0KICAgICAgICAgICAgICAgIHBsYWNlaG9sZGVyPXt0KCLor7floavlhpnpop3luqYiKX0gdmFsdWU9e3J1bGUubGltaXRfdG9rZW5zIHx8ICIifQogICAgICAgICAgICAgICAgYXJpYS1pbnZhbGlkPXshTnVtYmVyLmlzU2FmZUludGVnZXIocnVsZS5saW1pdF90b2tlbnMpIHx8IHJ1bGUubGltaXRfdG9rZW5zIDw9IDB9CiAgICAgICAgICAgICAgICBvbkNoYW5nZT17ZXZlbnQgPT4gdXBkYXRlKGluZGV4LCB7IGxpbWl0X3Rva2VuczogTnVtYmVyLmlzTmFOKGV2ZW50LnRhcmdldC52YWx1ZUFzTnVtYmVyKSA/IDAgOiBldmVudC50YXJnZXQudmFsdWVBc051bWJlciB9KX0gLz4KICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT0ibWluLXctMCBzcGFjZS15LTEuNSB0ZXh0LXhzIj4KICAgICAgICAgICAgICA8c3Bhbj57dCgi5rua5Yqo56qX5Y+j77yI5bCP5pe277yJIil9PC9zcGFuPgogICAgICAgICAgICAgIDxJbnB1dCBjbGFzc05hbWU9ImgtOCB0ZXh0LXhzIHRhYnVsYXItbnVtcyIgdHlwZT0ibnVtYmVyIiBpbnB1dE1vZGU9Im51bWVyaWMiIG1pbj17MX0gbWF4PXs3MjB9IHN0ZXA9ezF9CiAgICAgICAgICAgICAgICB2YWx1ZT17cnVsZS53aW5kb3dfaG91cnMgfHwgIiJ9IGFyaWEtaW52YWxpZD17IU51bWJlci5pc0ludGVnZXIocnVsZS53aW5kb3dfaG91cnMpIHx8IHJ1bGUud2luZG93X2hvdXJzIDwgMSB8fCBydWxlLndpbmRvd19ob3VycyA+IDcyMH0KICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXtldmVudCA9PiB1cGRhdGUoaW5kZXgsIHsgd2luZG93X2hvdXJzOiBOdW1iZXIuaXNOYU4oZXZlbnQudGFyZ2V0LnZhbHVlQXNOdW1iZXIpID8gMCA6IGV2ZW50LnRhcmdldC52YWx1ZUFzTnVtYmVyIH0pfSAvPgogICAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPSJtaW4tdy0wIHNwYWNlLXktMS41IHRleHQteHMiPgogICAgICAgICAgICAgIDxzcGFuPnt0KCLmj5DphpLpmIjlgLzvvIgl77yJIil9PC9zcGFuPgogICAgICAgICAgICAgIDxJbnB1dCBjbGFzc05hbWU9ImgtOCB0ZXh0LXhzIHRhYnVsYXItbnVtcyIgdHlwZT0ibnVtYmVyIiBpbnB1dE1vZGU9Im51bWVyaWMiIG1pbj17MX0gbWF4PXtydWxlLnBhdXNlX3BlcmNlbnQgfHwgMTAwfSBzdGVwPXsxfQogICAgICAgICAgICAgICAgdmFsdWU9e3J1bGUud2Fybl9wZXJjZW50IHx8ICIifSBhcmlhLWludmFsaWQ9eyFOdW1iZXIuaXNJbnRlZ2VyKHJ1bGUud2Fybl9wZXJjZW50KSB8fCBydWxlLndhcm5fcGVyY2VudCA8IDEgfHwgcnVsZS53YXJuX3BlcmNlbnQgPiBydWxlLnBhdXNlX3BlcmNlbnR9CiAgICAgICAgICAgICAgICBvbkNoYW5nZT17ZXZlbnQgPT4gdXBkYXRlKGluZGV4LCB7IHdhcm5fcGVyY2VudDogTnVtYmVyLmlzTmFOKGV2ZW50LnRhcmdldC52YWx1ZUFzTnVtYmVyKSA/IDAgOiBldmVudC50YXJnZXQudmFsdWVBc051bWJlciB9KX0gLz4KICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT0ibWluLXctMCBzcGFjZS15LTEuNSB0ZXh0LXhzIj4KICAgICAgICAgICAgICA8c3Bhbj57dCgi5pqC5YGc6ZiI5YC877yIJe+8iSIpfTwvc3Bhbj4KICAgICAgICAgICAgICA8SW5wdXQgY2xhc3NOYW1lPSJoLTggdGV4dC14cyB0YWJ1bGFyLW51bXMiIHR5cGU9Im51bWJlciIgaW5wdXRNb2RlPSJudW1lcmljIiBtaW49e3J1bGUud2Fybl9wZXJjZW50IHx8IDF9IG1heD17MTAwfSBzdGVwPXsxfQogICAgICAgICAgICAgICAgdmFsdWU9e3J1bGUucGF1c2VfcGVyY2VudCB8fCAiIn0gYXJpYS1pbnZhbGlkPXshTnVtYmVyLmlzSW50ZWdlcihydWxlLnBhdXNlX3BlcmNlbnQpIHx8IHJ1bGUucGF1c2VfcGVyY2VudCA8IHJ1bGUud2Fybl9wZXJjZW50IHx8IHJ1bGUucGF1c2VfcGVyY2VudCA+IDEwMH0KICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXtldmVudCA9PiB1cGRhdGUoaW5kZXgsIHsgcGF1c2VfcGVyY2VudDogTnVtYmVyLmlzTmFOKGV2ZW50LnRhcmdldC52YWx1ZUFzTnVtYmVyKSA/IDAgOiBldmVudC50YXJnZXQudmFsdWVBc051bWJlciB9KX0gLz4KICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZmllbGRzZXQ+CiAgICAgICkpfQogICAgICB7ZXJyb3IgJiYgPHAgcm9sZT0iYWxlcnQiIGNsYXNzTmFtZT0idGV4dC14cyBsZWFkaW5nLTUgdGV4dC1kZXN0cnVjdGl2ZSI+e2Vycm9yfTwvcD59CiAgICAgIHtydWxlcy5sZW5ndGggPiAwICYmIDxwIGNsYXNzTmFtZT0idGV4dC14cyBsZWFkaW5nLTUgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4KICAgICAgICB7dCgi5oyJ5a6M5pW05qih5Z6LIElEIOeyvuehruWMuemFjeOAgui+vuWIsOaaguWBnOmYiOWAvOWQju+8jOS7heWBnOatouivpei0puWPt+WvueW6lOaooeWei+eahOaWsOivt+axgu+8jOato+WcqOi/m+ihjOeahOivt+axguS7jeWPr+iDvei2hei/h+mYiOWAvOOAgiIpfQogICAgICA8L3A+fQogICAgPC9zZWN0aW9uPgogICk7Cn0KCmludGVyZmFjZSBVc2FnZVByb3BzIHsKICBzbmFwc2hvdD86IE1vZGVsQnVkZ2V0U25hcHNob3QgfCBudWxsOwogIGFjY291bnRMYWJlbDogKHVpZDogc3RyaW5nKSA9PiBzdHJpbmc7CiAgbG9hZGluZzogYm9vbGVhbjsKICBhdmFpbGFiaWxpdHk6IE1vZGVsQnVkZ2V0QXZhaWxhYmlsaXR5OwogIGxvYWRFcnJvcj86IHN0cmluZyB8IG51bGw7CiAgZGlydHk6IGJvb2xlYW47CiAgb25SZWZyZXNoOiAoKSA9PiB2b2lkOwp9CgpmdW5jdGlvbiB0aW1lTGFiZWwodGltZXN0YW1wOiBudW1iZXIgfCBudWxsIHwgdW5kZWZpbmVkKTogc3RyaW5nIHwgbnVsbCB7CiAgaWYgKHRpbWVzdGFtcCA9PSBudWxsIHx8ICFOdW1iZXIuaXNGaW5pdGUodGltZXN0YW1wKSkgcmV0dXJuIG51bGw7CiAgY29uc3QgZGF0ZSA9IG5ldyBEYXRlKHRpbWVzdGFtcCk7CiAgcmV0dXJuIE51bWJlci5pc05hTihkYXRlLmdldFRpbWUoKSkgPyBudWxsIDogZGF0ZS50b0xvY2FsZVN0cmluZyhnZXRMYW5nKCksIHsKICAgIHllYXI6ICJudW1lcmljIiwgbW9udGg6ICIyLWRpZ2l0IiwgZGF5OiAiMi1kaWdpdCIsIGhvdXI6ICIyLWRpZ2l0IiwgbWludXRlOiAiMi1kaWdpdCIsCiAgfSk7Cn0KCmZ1bmN0aW9uIEJ1ZGdldEVudHJ5KHsgZW50cnksIGFjY291bnRMYWJlbCB9OiB7IGVudHJ5OiBNb2RlbEJ1ZGdldEVudHJ5OyBhY2NvdW50TGFiZWw6IFVzYWdlUHJvcHNbImFjY291bnRMYWJlbCJdIH0pIHsKICBjb25zdCBtaXNzaW5nID0gZW50cnkubWlzc2luZ1VzYWdlUmVxdWVzdHMgPiAwOwogIGNvbnN0IGludmFsaWQgPSAhTnVtYmVyLmlzRmluaXRlKGVudHJ5LnBlcmNlbnQpIHx8IGVudHJ5LnBlcmNlbnQgPCAwIHx8ICFOdW1iZXIuaXNGaW5pdGUoZW50cnkudXNlZFRva2VucykgfHwgZW50cnkudXNlZFRva2VucyA8IDA7CiAgY29uc3QgcGF1c2VkID0gZW50cnkucGF1c2VkIHx8IG1pc3NpbmcgfHwgaW52YWxpZDsKICBjb25zdCBwZXJjZW50ID0gbW9kZWxCdWRnZXRQZXJjZW50TGFiZWwoZW50cnkucGVyY2VudCwgZ2V0TGFuZygpKTsKICBjb25zdCByZXN1bWVBdCA9IHRpbWVMYWJlbChlbnRyeS5yZXN1bWVBdCk7CiAgY29uc3QgbGFiZWwgPSBhY2NvdW50TGFiZWwoZW50cnkudWlkKSB8fCBlbnRyeS51aWQ7CiAgY29uc3Qgc3RhdHVzID0gaW52YWxpZCB8fCBtaXNzaW5nID8gdCgi5L+d5oqk5oCn5pqC5YGcIikgOiBwYXVzZWQgPyB0KCLlt7LmmoLlgZzmlrDor7fmsYIiKSA6IGVudHJ5Lndhcm5pbmcgPyB0KCLmjqXov5HpooTnrpciKSA6IHQoIumihOeul+WGhSIpOwogIHJldHVybiAoCiAgICA8YXJ0aWNsZSBjbGFzc05hbWU9Im1pbi13LTAgc3BhY2UteS0yLjUgcm91bmRlZC1sZyBib3JkZXIgYm9yZGVyLWJvcmRlci83MCBwLTMiIGFyaWEtbGFiZWw9e3QoInthY2NvdW50fSDnmoQge21vZGVsfSDmqKHlnovpooTnrpciLCB7IGFjY291bnQ6IGxhYmVsLCBtb2RlbDogZW50cnkubW9kZWwgfSl9PgogICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBtaW4tdy0wIGZsZXgtd3JhcCBpdGVtcy1zdGFydCBqdXN0aWZ5LWJldHdlZW4gZ2FwLTIiPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtaW4tdy0wIGZsZXgtMSBzcGFjZS15LTEiPgogICAgICAgICAgPHAgY2xhc3NOYW1lPSJicmVhay1hbGwgdGV4dC14cyBmb250LW1lZGl1bSI+e2xhYmVsfTwvcD4KICAgICAgICAgIDxwIGNsYXNzTmFtZT0iYnJlYWstYWxsIGZvbnQtbW9ubyB0ZXh0LVsxMXB4XSB0ZXh0LW11dGVkLWZvcmVncm91bmQiPntlbnRyeS5tb2RlbH08L3A+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPHNwYW4gY2xhc3NOYW1lPXsic2hyaW5rLTAgcm91bmRlZC1mdWxsIHB4LTIgcHktMC41IHRleHQtWzExcHhdIGZvbnQtbWVkaXVtICIgKyAocGF1c2VkCiAgICAgICAgICA/ICJiZy1kZXN0cnVjdGl2ZS8xMCB0ZXh0LWRlc3RydWN0aXZlIiA6IGVudHJ5Lndhcm5pbmcgPyAiYmctYW1iZXItNTAwLzEwIHRleHQtYW1iZXItNzAwIGRhcms6dGV4dC1hbWJlci0zMDAiIDogImJnLW11dGVkIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCIpfT57c3RhdHVzfTwvc3Bhbj4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGZsZXgtd3JhcCBpdGVtcy1iYXNlbGluZSBqdXN0aWZ5LWJldHdlZW4gZ2FwLXgtMyBnYXAteS0xIHRleHQteHMiPgogICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iYnJlYWstd29yZHMgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57aW52YWxpZCA/IHQoIueUqOmHj+S4jeWPr+eUqCIpIDogbWlzc2luZwogICAgICAgICAgPyB0KCLlt7Lnn6Xoh7PlsJEge3VzZWR9IC8ge2xpbWl0fSBUb2tlbiIsIHsgdXNlZDogZW50cnkudXNlZFRva2Vucy50b0xvY2FsZVN0cmluZyhnZXRMYW5nKCkpLCBsaW1pdDogZW50cnkubGltaXRUb2tlbnMudG9Mb2NhbGVTdHJpbmcoZ2V0TGFuZygpKSB9KQogICAgICAgICAgOiB0KCJ7dXNlZH0gLyB7bGltaXR9IFRva2VuIiwgeyB1c2VkOiBlbnRyeS51c2VkVG9rZW5zLnRvTG9jYWxlU3RyaW5nKGdldExhbmcoKSksIGxpbWl0OiBlbnRyeS5saW1pdFRva2Vucy50b0xvY2FsZVN0cmluZyhnZXRMYW5nKCkpIH0pfTwvc3Bhbj4KICAgICAgICA8c3Ryb25nIGNsYXNzTmFtZT0idGFidWxhci1udW1zIj57aW52YWxpZCA/ICLigJQiIDogbWlzc2luZyA/IHQoIuiHs+WwkSB7cGVyY2VudH0lIiwgeyBwZXJjZW50IH0pIDogYCR7cGVyY2VudH0lYH08L3N0cm9uZz4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJoLTIgb3ZlcmZsb3ctaGlkZGVuIHJvdW5kZWQtZnVsbCBiZy1tdXRlZCIgcm9sZT0icHJvZ3Jlc3NiYXIiCiAgICAgICAgYXJpYS1sYWJlbD17dCgie21vZGVsfSDlt7LnlKjpooTnrpciLCB7IG1vZGVsOiBlbnRyeS5tb2RlbCB9KX0gYXJpYS12YWx1ZW1pbj17MH0gYXJpYS12YWx1ZW1heD17MTAwfQogICAgICAgIGFyaWEtdmFsdWVub3c9e2ludmFsaWQgPyB1bmRlZmluZWQgOiBtb2RlbEJ1ZGdldEJhclBlcmNlbnQoZW50cnkucGVyY2VudCl9CiAgICAgICAgYXJpYS12YWx1ZXRleHQ9e2ludmFsaWQgPyB0KCLnlKjph4/kuI3lj6/nlKjvvIzlt7Lkv53miqTmgKfmmoLlgZwiKSA6IG1pc3NpbmcKICAgICAgICAgID8gdCgi5bey55+l55So6YeP6Iez5bCRIHtwZXJjZW50fSXvvIzpg6jliIbor7fmsYLmnKrlm57kvKAgVG9rZW7jgIIiLCB7IHBlcmNlbnQgfSkgOiB0KCLlt7LnlKgge3BlcmNlbnR9JSIsIHsgcGVyY2VudCB9KX0+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9eyJoLWZ1bGwgcm91bmRlZC1mdWxsICIgKyAocGF1c2VkID8gImJnLWRlc3RydWN0aXZlIiA6IGVudHJ5Lndhcm5pbmcgPyAiYmctYW1iZXItNTAwIiA6ICJiZy1wcmltYXJ5Iil9CiAgICAgICAgICBzdHlsZT17eyB3aWR0aDogaW52YWxpZCA/ICIwJSIgOiBgJHttb2RlbEJ1ZGdldEJhclBlcmNlbnQoZW50cnkucGVyY2VudCl9JWAgfX0gLz4KICAgICAgPC9kaXY+CiAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC1bMTFweF0gbGVhZGluZy01IHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAge3QoIua7muWKqCB7aG91cnN9IOWwj+aXtiDCtyB7d2Fybn0lIOaPkOmGkiDCtyB7cGF1c2V9JSDmmoLlgZwiLCB7IGhvdXJzOiBlbnRyeS53aW5kb3dIb3Vycywgd2FybjogZW50cnkud2FyblBlcmNlbnQsIHBhdXNlOiBlbnRyeS5wYXVzZVBlcmNlbnQgfSl9CiAgICAgIDwvcD4KICAgICAge21pc3NpbmcgJiYgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIGxlYWRpbmctNSB0ZXh0LWRlc3RydWN0aXZlIj4KICAgICAgICB7dCgi5pyJIHtjb3VudH0g5qyh6K+35rGC5pyq5Zue5Lyg5pyJ5pWIIFRva2Vu77yM55So6YeP5LuF5Li65bey55+l5LiL6ZmQ77yM5bey5pqC5YGc5q2k6LSm5Y+35qih5Z6L55qE5paw6K+35rGC44CCIiwgeyBjb3VudDogZW50cnkubWlzc2luZ1VzYWdlUmVxdWVzdHMgfSl9CiAgICAgIDwvcD59CiAgICAgIHtpbnZhbGlkICYmIDxwIGNsYXNzTmFtZT0idGV4dC14cyBsZWFkaW5nLTUgdGV4dC1kZXN0cnVjdGl2ZSI+e3QoIueUqOmHj+aVsOaNruS4jeWPr+eUqO+8jOivt+WIt+aWsOaguOWvueOAgiIpfTwvcD59CiAgICAgIHsocGF1c2VkIHx8IGVudHJ5Lndhcm5pbmcpICYmIDxwIGNsYXNzTmFtZT0idGV4dC14cyBsZWFkaW5nLTUgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4KICAgICAgICB7dCgi6K+35Y+K5pe25L+d5a2Y5bel5L2c77yM5bm25pu05paw6aG555uu5pel5b+X5ZKM5Lqk5o6l5paH5qGj44CCIil9CiAgICAgIDwvcD59CiAgICAgIHtwYXVzZWQgJiYgPHAgY2xhc3NOYW1lPSJ0ZXh0LVsxMXB4XSBsZWFkaW5nLTUgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57cmVzdW1lQXQKICAgICAgICA/IHQoIumihOiuoSB7dGltZX0g5ZCO5oGi5aSN6aKE566X6LWE5qC877yM5LiK5ri46ZmQ5Yi25LuN5Y+v6IO957un57ut55Sf5pWI44CCIiwgeyB0aW1lOiByZXN1bWVBdCB9KQogICAgICAgIDogdCgi562J5b6F55So6YeP6K6w5b2V6L+H5pyf5oiW5pWw5o2u5oGi5aSN5ZCO6YeN5paw6K+E5Lyw77yM5LiK5ri46ZmQ5Yi25LuN54S255Sf5pWI44CCIil9PC9wPn0KICAgIDwvYXJ0aWNsZT4KICApOwp9CgpleHBvcnQgZnVuY3Rpb24gTW9kZWxCdWRnZXRVc2FnZSh7IHNuYXBzaG90LCBhY2NvdW50TGFiZWwsIGxvYWRpbmcsIGF2YWlsYWJpbGl0eSwgbG9hZEVycm9yLCBkaXJ0eSwgb25SZWZyZXNoIH06IFVzYWdlUHJvcHMpIHsKICBjb25zdCBbY29weVN0YXRlLCBzZXRDb3B5U3RhdGVdID0gdXNlU3RhdGU8ImlkbGUiIHwgImNvcGllZCIgfCAiZmFpbGVkIj4oImlkbGUiKTsKICBjb25zdCBjb3B5RXBvY2ggPSB1c2VSZWYoMCk7CiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGNvcHlFcG9jaC5jdXJyZW50ICs9IDE7CiAgICBzZXRDb3B5U3RhdGUoImlkbGUiKTsKICAgIHJldHVybiAoKSA9PiB7IGNvcHlFcG9jaC5jdXJyZW50ICs9IDE7IH07CiAgfSwgW3NuYXBzaG90Py5lZGl0aW9uXSk7CiAgYXN5bmMgZnVuY3Rpb24gY29weUhhbmRvZmYoKSB7CiAgICBjb25zdCBlcG9jaCA9ICsrY29weUVwb2NoLmN1cnJlbnQ7CiAgICB0cnkgewogICAgICBhd2FpdCBjb3B5VG9DbGlwYm9hcmQodChNT0RFTF9CVURHRVRfSEFORE9GRl9QUk9NUFQpKTsKICAgICAgaWYgKGNvcHlFcG9jaC5jdXJyZW50ID09PSBlcG9jaCkgc2V0Q29weVN0YXRlKCJjb3BpZWQiKTsKICAgIH0gY2F0Y2ggewogICAgICBpZiAoY29weUVwb2NoLmN1cnJlbnQgPT09IGVwb2NoKSBzZXRDb3B5U3RhdGUoImZhaWxlZCIpOwogICAgfQogIH0KICBjb25zdCBydWxlcyA9IHNuYXBzaG90Py5ydWxlcyA/PyBbXTsKICBjb25zdCBlbnRyaWVzID0gc25hcHNob3Q/LmVudHJpZXMgPz8gW107CiAgY29uc3QgdHJhY2tpbmdTaW5jZSA9IHRpbWVMYWJlbChzbmFwc2hvdD8udHJhY2tpbmdTaW5jZSk7CiAgY29uc3QgZ2VuZXJhdGVkQXQgPSB0aW1lTGFiZWwoc25hcHNob3Q/LmdlbmVyYXRlZEF0KTsKICByZXR1cm4gKAogICAgPHNlY3Rpb24gY2xhc3NOYW1lPSJtaW4tdy0wIHNwYWNlLXktMyByb3VuZGVkLXhsIGJvcmRlciBib3JkZXItYm9yZGVyLzcwIHAtMyBzbTpwLTQiIGFyaWEtbGFiZWw9e3QoIuaooeWei+mihOeul+i/m+W6piIpfSBhcmlhLWJ1c3k9e2xvYWRpbmcgfHwgYXZhaWxhYmlsaXR5ID09PSAibG9hZGluZyJ9PgogICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LXdyYXAgaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBnYXAtMiI+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9Im1pbi13LTAgc3BhY2UteS0xIj4KICAgICAgICAgIDxoMiBjbGFzc05hbWU9InRleHQtc20gZm9udC1zZW1pYm9sZCI+e3QoIuaooeWei+mihOeul+i/m+W6piIpfTwvaDI+CiAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtWzExcHhdIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+e3QoIuacrOacuuWPjeS7o+e7n+iuoSDCtyDoh6rlrprpooTnrpciKX08L3A+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPEJ1dHRvbiB0eXBlPSJidXR0b24iIHNpemU9InNtIiB2YXJpYW50PSJvdXRsaW5lIiBkaXNhYmxlZD17bG9hZGluZ30gb25DbGljaz17b25SZWZyZXNofT4KICAgICAgICAgIHtsb2FkaW5nID8gdCgi5Yqg6L295Lit4oCmIikgOiB0KCLliLfmlrDpooTnrpciKX0KICAgICAgICA8L0J1dHRvbj4KICAgICAgPC9kaXY+CiAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC14cyBsZWFkaW5nLTUgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4KICAgICAgICB7dCgi5LuF57uf6K6h57uP5pys5py65Y+N5Luj5Zue5Lyg55qEIFRva2Vu77yM5LiN5ZCr5YW25LuW6K6+5aSH5ZKM5a6i5oi356uv77yM5LiN5Luj6KGo5a6Y5pa555yf5a6e5Ymp5L2Z6aKd5bqm44CC5q2j5Zyo6L+b6KGM55qE6K+35rGC5Y+v6IO96LaF6L+H5pqC5YGc6ZiI5YC844CCIil9CiAgICAgIDwvcD4KICAgICAge2RpcnR5ICYmIGF2YWlsYWJpbGl0eSA9PT0gInJlYWR5IiAmJiAhc25hcHNob3Q/LmVycm9yICYmIDxwIHJvbGU9InN0YXR1cyIgY2xhc3NOYW1lPSJyb3VuZGVkLWxnIGJnLWFtYmVyLTUwMC8xMCBwLTIuNSB0ZXh0LXhzIGxlYWRpbmctNSB0ZXh0LWFtYmVyLTgwMCBkYXJrOnRleHQtYW1iZXItMzAwIj4KICAgICAgICB7dCgi6YWN572u5pyJ5pyq5L+d5a2Y5L+u5pS577yM5Lul5LiL6L+b5bqm5oyJ5bey5L+d5a2Y6KeE5YiZ6K6h566X44CCIil9CiAgICAgIDwvcD59CiAgICAgIHthdmFpbGFiaWxpdHkgPT09ICJlcnJvciIgPyA8ZGl2IHJvbGU9ImFsZXJ0IiBjbGFzc05hbWU9InNwYWNlLXktMSByb3VuZGVkLWxnIGJvcmRlciBib3JkZXItZGVzdHJ1Y3RpdmUvMjUgYmctZGVzdHJ1Y3RpdmUvNSBwLTMgdGV4dC14cyBsZWFkaW5nLTUgdGV4dC1kZXN0cnVjdGl2ZSI+CiAgICAgICAgPHA+e3QoIumihOeul+i/m+W6puWKoOi9veWksei0pe+8jOivt+mHjeivleOAgiIpfTwvcD4KICAgICAgICB7bG9hZEVycm9yICYmIDxwIGNsYXNzTmFtZT0iYnJlYWstYWxsIj57bG9hZEVycm9yfTwvcD59CiAgICAgIDwvZGl2PiA6IGF2YWlsYWJpbGl0eSA9PT0gImxvYWRpbmciID8gPHAgcm9sZT0ic3RhdHVzIiBjbGFzc05hbWU9InJvdW5kZWQtbGcgYmctbXV0ZWQvNTAgcC0zIHRleHQteHMgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4KICAgICAgICB7dCgi5q2j5Zyo6K+75Y+W6aKE566X6K6w5b2V4oCmIil9CiAgICAgIDwvcD4gOiBhdmFpbGFiaWxpdHkgPT09ICJ1bnN1cHBvcnRlZCIgPyA8cCByb2xlPSJzdGF0dXMiIGNsYXNzTmFtZT0icm91bmRlZC1sZyBiZy1tdXRlZC81MCBwLTMgdGV4dC14cyB0ZXh0LW11dGVkLWZvcmVncm91bmQiPgogICAgICAgIHt0KCLlvZPliY3mnI3liqHmnKrov5Tlm57mqKHlnovpooTnrpfov5vluqbjgIIiKX0KICAgICAgPC9wPiA6IGF2YWlsYWJpbGl0eSA9PT0gIm1pc21hdGNoIiA/IDxwIHJvbGU9InN0YXR1cyIgY2xhc3NOYW1lPSJyb3VuZGVkLWxnIGJnLW11dGVkLzUwIHAtMyB0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAge3QoIuaooeWei+mihOeul+i/m+W6pueahOeJiOacrOS4juW9k+WJjeWFpeWPo+S4jeWMuemFje+8jOivt+WIt+aWsOaguOWvueOAgiIpfQogICAgICA8L3A+IDogc25hcHNob3Q/LmVycm9yID8gPGRpdiByb2xlPSJhbGVydCIgY2xhc3NOYW1lPSJzcGFjZS15LTEuNSByb3VuZGVkLWxnIGJvcmRlciBib3JkZXItZGVzdHJ1Y3RpdmUvMjUgYmctZGVzdHJ1Y3RpdmUvNSBwLTMgdGV4dC14cyBsZWFkaW5nLTUgdGV4dC1kZXN0cnVjdGl2ZSI+CiAgICAgICAgPHA+e3QoIumihOeul+i0puacrOaaguS4jeWPr+eUqO+8jOWPl+S/neaKpOaooeWei+W3suaaguWBnOaWsOivt+axguOAgiIpfTwvcD4KICAgICAgICA8cCBjbGFzc05hbWU9ImJyZWFrLWFsbCI+e3NuYXBzaG90LmVycm9yfTwvcD4KICAgICAgICA8cD57dCgi6K+35L+u5aSN6LSm5pys5ZCO5Yi35paw77yM5b2T5YmN5LiN5pi+56S655So6YeP55m+5YiG5q+U44CCIil9PC9wPgogICAgICA8L2Rpdj4gOiAhc25hcHNob3QgPyA8cCByb2xlPSJzdGF0dXMiIGNsYXNzTmFtZT0icm91bmRlZC1sZyBiZy1tdXRlZC81MCBwLTMgdGV4dC14cyB0ZXh0LW11dGVkLWZvcmVncm91bmQiPgogICAgICAgIHt0KCLlvZPliY3mnI3liqHmnKrov5Tlm57mqKHlnovpooTnrpfov5vluqbjgIIiKX0KICAgICAgPC9wPiA6IHJ1bGVzLmxlbmd0aCA9PT0gMCA/IDxwIGNsYXNzTmFtZT0icm91bmRlZC1sZyBib3JkZXIgYm9yZGVyLWRhc2hlZCBwLTMgdGV4dC14cyBsZWFkaW5nLTUgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4KICAgICAgICB7dCgi5YmN5b6A44CM6YWN572u44CN5re75Yqg5qih5Z6L6aKE566X77yM5L+d5a2Y5ZCO5byA5aeL5L+d5oqk44CCIil9CiAgICAgIDwvcD4gOiBlbnRyaWVzLmxlbmd0aCA9PT0gMCA/IDxwIGNsYXNzTmFtZT0icm91bmRlZC1sZyBiZy1tdXRlZC81MCBwLTMgdGV4dC14cyBsZWFkaW5nLTUgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4KICAgICAgICB7dCgi5bey5L+d5a2Y6aKE566X6KeE5YiZ77yM5b2T5YmN5rKh5pyJ5Y+v57uf6K6h55qE5Y+C5LiO6LSm5Y+344CCIil9CiAgICAgIDwvcD4gOiA8ZGl2IGNsYXNzTmFtZT0iZ3JpZCBtaW4tdy0wIGdhcC0zIGxnOmdyaWQtY29scy0yIj4KICAgICAgICB7ZW50cmllcy5tYXAoZW50cnkgPT4gPEJ1ZGdldEVudHJ5IGtleT17YCR7ZW50cnkudWlkfVx1MDAwMCR7ZW50cnkubW9kZWx9YH0gZW50cnk9e2VudHJ5fSBhY2NvdW50TGFiZWw9e2FjY291bnRMYWJlbH0gLz4pfQogICAgICA8L2Rpdj59CiAgICAgIHtydWxlcy5sZW5ndGggPiAwICYmIDxkaXYgY2xhc3NOYW1lPSJzcGFjZS15LTIgYm9yZGVyLXQgYm9yZGVyLWJvcmRlci81MCBwdC0zIj4KICAgICAgICA8cCBjbGFzc05hbWU9InRleHQteHMgbGVhZGluZy01IHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAgICB7dCgi5bey57uR5a6a5Lya6K+d55qE6LSm5Y+36L6+5Yiw5pqC5YGc5p2h5Lu25ZCO77yM5bCG6L+U5ZueIDQyOSDlkozkuqTmjqXmj5DnpLrvvIzkuI3kvJroh6rliqjov4Hnp7vlt7LmnInlr7nor53jgILmlrDkvJror53lj6/kvb/nlKjlhbbku5bmnKrmmoLlgZzotKblj7fjgIIiKX0KICAgICAgICA8L3A+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggZmxleC13cmFwIGl0ZW1zLWNlbnRlciBnYXAtMiI+CiAgICAgICAgICA8QnV0dG9uIHR5cGU9ImJ1dHRvbiIgc2l6ZT0ic20iIHZhcmlhbnQ9InNlY29uZGFyeSIgb25DbGljaz17KCkgPT4geyB2b2lkIGNvcHlIYW5kb2ZmKCk7IH19Pnt0KCLlpI3liLbkuqTmjqXmj5DphpIiKX08L0J1dHRvbj4KICAgICAgICAgIDxzcGFuIHJvbGU9InN0YXR1cyIgYXJpYS1saXZlPSJwb2xpdGUiIGNsYXNzTmFtZT17InRleHQteHMgIiArIChjb3B5U3RhdGUgPT09ICJmYWlsZWQiID8gInRleHQtZGVzdHJ1Y3RpdmUiIDogInRleHQtbXV0ZWQtZm9yZWdyb3VuZCIpfT4KICAgICAgICAgICAge2NvcHlTdGF0ZSA9PT0gImNvcGllZCIgPyB0KCLkuqTmjqXmj5DphpLlt7LlpI3liLYiKSA6IGNvcHlTdGF0ZSA9PT0gImZhaWxlZCIgPyB0KCLlpI3liLblpLHotKXvvIzor7fph43or5UiKSA6ICIifQogICAgICAgICAgPC9zcGFuPgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj59CiAgICAgIHsodHJhY2tpbmdTaW5jZSB8fCBnZW5lcmF0ZWRBdCkgJiYgPGRpdiBjbGFzc05hbWU9InNwYWNlLXktMSB0ZXh0LVsxMXB4XSBsZWFkaW5nLTUgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4KICAgICAgICB7dHJhY2tpbmdTaW5jZSAmJiA8cD57dCgi5pys5py66K6w5b2V5aeL5LqOIHt0aW1lfe+8jOatpOWJjeeahOeUqOmHj+acquiuoeWFpeOAgiIsIHsgdGltZTogdHJhY2tpbmdTaW5jZSB9KX08L3A+fQogICAgICAgIHtnZW5lcmF0ZWRBdCAmJiA8cD57dCgi57uf6K6h5pu05paw5LqOIHt0aW1lfSIsIHsgdGltZTogZ2VuZXJhdGVkQXQgfSl9PC9wPn0KICAgICAgPC9kaXY+fQogICAgPC9zZWN0aW9uPgogICk7Cn0K
+import { useEffect, useRef, useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { copyToClipboard } from "@/lib/clipboard";
+import { getLang, t } from "@/lib/i18n";
+import {
+  MODEL_BUDGET_HANDOFF_PROMPT, modelBudgetBarPercent, modelBudgetPercentLabel,
+  newModelBudgetRule, validateModelBudgetRules,
+  type ModelBudgetAvailability, type ModelBudgetEntry, type ModelBudgetRule, type ModelBudgetSnapshot,
+} from "@/lib/model-budgets";
+
+interface SettingsProps {
+  rules: ModelBudgetRule[];
+  busy: boolean;
+  onChange: (rules: ModelBudgetRule[]) => void;
+}
+
+export function ModelBudgetSettings({ rules, busy, onChange }: SettingsProps) {
+  const error = validateModelBudgetRules(rules);
+  function update(index: number, patch: Partial<ModelBudgetRule>) {
+    onChange(rules.map((rule, current) => current === index ? { ...rule, ...patch } : rule));
+  }
+  return (
+    <section className="mx-4 space-y-3 border-b border-border/50 py-4 sm:mx-5" aria-label={t("模型用量保护")}>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h2 className="text-sm font-semibold">{t("模型用量保护")}</h2>
+        <Button type="button" variant="outline" size="sm" disabled={busy || rules.length >= 100}
+          onClick={() => onChange([...rules, newModelBudgetRule()])}>{t("添加模型预算")}</Button>
+      </div>
+      <p className="text-xs leading-5 text-muted-foreground">
+        {t("按账号、模型分别设置本机反代预算。额度和窗口由你填写，不代表官方限额。保存配置后生效。")}
+      </p>
+      {rules.length === 0 && <p className="rounded-lg border border-dashed p-3 text-xs text-muted-foreground">
+        {t("尚未配置预算，当前仅遵循上游返回的模型限制。")}
+      </p>}
+      {rules.map((rule, index) => (
+        <fieldset key={index} disabled={busy} className="min-w-0 space-y-3 rounded-lg border border-border/70 p-3">
+          <legend className="sr-only">{t("预算规则 {n}", { n: index + 1 })}</legend>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="text-xs font-medium">{t("预算规则 {n}", { n: index + 1 })}</span>
+            <Button type="button" size="sm" variant="ghost" className="h-7 px-2 text-xs text-muted-foreground"
+              aria-label={t("删除预算规则 {n}", { n: index + 1 })}
+              onClick={() => onChange(rules.filter((_, current) => current !== index))}>{t("删除规则")}</Button>
+          </div>
+          <div className="grid min-w-0 gap-3 sm:grid-cols-2">
+            <label className="min-w-0 space-y-1.5 text-xs sm:col-span-2">
+              <span>{t("完整模型 ID")}</span>
+              <Input className="h-8 font-mono text-xs" value={rule.model} autoComplete="off" spellCheck={false}
+                placeholder={t("填写反代实际调用的模型 ID")} aria-invalid={!rule.model.trim()}
+                onChange={event => update(index, { model: event.target.value })} />
+            </label>
+            <label className="min-w-0 space-y-1.5 text-xs">
+              <span>{t("自定 Token 额度")}</span>
+              <Input className="h-8 text-xs tabular-nums" type="number" inputMode="numeric" min={1} max={Number.MAX_SAFE_INTEGER} step={1}
+                placeholder={t("请填写额度")} value={rule.limit_tokens || ""}
+                aria-invalid={!Number.isSafeInteger(rule.limit_tokens) || rule.limit_tokens <= 0}
+                onChange={event => update(index, { limit_tokens: Number.isNaN(event.target.valueAsNumber) ? 0 : event.target.valueAsNumber })} />
+            </label>
+            <label className="min-w-0 space-y-1.5 text-xs">
+              <span>{t("滚动窗口（小时）")}</span>
+              <Input className="h-8 text-xs tabular-nums" type="number" inputMode="numeric" min={1} max={720} step={1}
+                value={rule.window_hours || ""} aria-invalid={!Number.isInteger(rule.window_hours) || rule.window_hours < 1 || rule.window_hours > 720}
+                onChange={event => update(index, { window_hours: Number.isNaN(event.target.valueAsNumber) ? 0 : event.target.valueAsNumber })} />
+            </label>
+            <label className="min-w-0 space-y-1.5 text-xs">
+              <span>{t("提醒阈值（%）")}</span>
+              <Input className="h-8 text-xs tabular-nums" type="number" inputMode="numeric" min={1} max={rule.pause_percent || 100} step={1}
+                value={rule.warn_percent || ""} aria-invalid={!Number.isInteger(rule.warn_percent) || rule.warn_percent < 1 || rule.warn_percent > rule.pause_percent}
+                onChange={event => update(index, { warn_percent: Number.isNaN(event.target.valueAsNumber) ? 0 : event.target.valueAsNumber })} />
+            </label>
+            <label className="min-w-0 space-y-1.5 text-xs">
+              <span>{t("暂停阈值（%）")}</span>
+              <Input className="h-8 text-xs tabular-nums" type="number" inputMode="numeric" min={rule.warn_percent || 1} max={100} step={1}
+                value={rule.pause_percent || ""} aria-invalid={!Number.isInteger(rule.pause_percent) || rule.pause_percent < rule.warn_percent || rule.pause_percent > 100}
+                onChange={event => update(index, { pause_percent: Number.isNaN(event.target.valueAsNumber) ? 0 : event.target.valueAsNumber })} />
+            </label>
+          </div>
+        </fieldset>
+      ))}
+      {error && <p role="alert" className="text-xs leading-5 text-destructive">{error}</p>}
+      {rules.length > 0 && <p className="text-xs leading-5 text-muted-foreground">
+        {t("按完整模型 ID 精确匹配。达到暂停阈值后，仅停止该账号对应模型的新请求，正在进行的请求仍可能超过阈值。")}
+      </p>}
+    </section>
+  );
+}
+
+interface UsageProps {
+  snapshot?: ModelBudgetSnapshot | null;
+  accountLabel: (uid: string) => string;
+  loading: boolean;
+  availability: ModelBudgetAvailability;
+  loadError?: string | null;
+  dirty: boolean;
+  onRefresh: () => void;
+}
+
+function timeLabel(timestamp: number | null | undefined): string | null {
+  if (timestamp == null || !Number.isFinite(timestamp)) return null;
+  const date = new Date(timestamp);
+  return Number.isNaN(date.getTime()) ? null : date.toLocaleString(getLang(), {
+    year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit",
+  });
+}
+
+function BudgetEntry({ entry, accountLabel }: { entry: ModelBudgetEntry; accountLabel: UsageProps["accountLabel"] }) {
+  const missing = entry.missingUsageRequests > 0;
+  const invalid = !Number.isFinite(entry.percent) || entry.percent < 0 || !Number.isFinite(entry.usedTokens) || entry.usedTokens < 0;
+  const paused = entry.paused || missing || invalid;
+  const percent = modelBudgetPercentLabel(entry.percent, getLang());
+  const resumeAt = timeLabel(entry.resumeAt);
+  const label = accountLabel(entry.uid) || entry.uid;
+  const status = invalid || missing ? t("保护性暂停") : paused ? t("已暂停新请求") : entry.warning ? t("接近预算") : t("预算内");
+  return (
+    <article className="min-w-0 space-y-2.5 rounded-lg border border-border/70 p-3" aria-label={t("{account} 的 {model} 模型预算", { account: label, model: entry.model })}>
+      <div className="flex min-w-0 flex-wrap items-start justify-between gap-2">
+        <div className="min-w-0 flex-1 space-y-1">
+          <p className="break-all text-xs font-medium">{label}</p>
+          <p className="break-all font-mono text-[11px] text-muted-foreground">{entry.model}</p>
+        </div>
+        <span className={"shrink-0 rounded-full px-2 py-0.5 text-[11px] font-medium " + (paused
+          ? "bg-destructive/10 text-destructive" : entry.warning ? "bg-amber-500/10 text-amber-700 dark:text-amber-300" : "bg-muted text-muted-foreground")}>{status}</span>
+      </div>
+      <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 text-xs">
+        <span className="break-words text-muted-foreground">{invalid ? t("用量不可用") : missing
+          ? t("已知至少 {used} / {limit} Token", { used: entry.usedTokens.toLocaleString(getLang()), limit: entry.limitTokens.toLocaleString(getLang()) })
+          : t("{used} / {limit} Token", { used: entry.usedTokens.toLocaleString(getLang()), limit: entry.limitTokens.toLocaleString(getLang()) })}</span>
+        <strong className="tabular-nums">{invalid ? "—" : missing ? t("至少 {percent}%", { percent }) : `${percent}%`}</strong>
+      </div>
+      <div className="h-2 overflow-hidden rounded-full bg-muted" role="progressbar"
+        aria-label={t("{model} 已用预算", { model: entry.model })} aria-valuemin={0} aria-valuemax={100}
+        aria-valuenow={invalid ? undefined : modelBudgetBarPercent(entry.percent)}
+        aria-valuetext={invalid ? t("用量不可用，已保护性暂停") : missing
+          ? t("已知用量至少 {percent}%，部分请求未回传 Token。", { percent }) : t("已用 {percent}%", { percent })}>
+        <div className={"h-full rounded-full " + (paused ? "bg-destructive" : entry.warning ? "bg-amber-500" : "bg-primary")}
+          style={{ width: invalid ? "0%" : `${modelBudgetBarPercent(entry.percent)}%` }} />
+      </div>
+      <p className="text-[11px] leading-5 text-muted-foreground">
+        {t("滚动 {hours} 小时 · {warn}% 提醒 · {pause}% 暂停", { hours: entry.windowHours, warn: entry.warnPercent, pause: entry.pausePercent })}
+      </p>
+      {missing && <p className="text-xs leading-5 text-destructive">
+        {t("有 {count} 次请求未回传有效 Token，用量仅为已知下限，已暂停此账号模型的新请求。", { count: entry.missingUsageRequests })}
+      </p>}
+      {invalid && <p className="text-xs leading-5 text-destructive">{t("用量数据不可用，请刷新核对。")}</p>}
+      {(paused || entry.warning) && <p className="text-xs leading-5 text-muted-foreground">
+        {t("请及时保存工作，并更新项目日志和交接文档。")}
+      </p>}
+      {paused && <p className="text-[11px] leading-5 text-muted-foreground">{resumeAt
+        ? t("预计 {time} 后恢复预算资格，上游限制仍可能继续生效。", { time: resumeAt })
+        : t("等待用量记录过期或数据恢复后重新评估，上游限制仍然生效。")}</p>}
+    </article>
+  );
+}
+
+export function ModelBudgetUsage({ snapshot, accountLabel, loading, availability, loadError, dirty, onRefresh }: UsageProps) {
+  const [copyState, setCopyState] = useState<"idle" | "copied" | "failed">("idle");
+  const copyEpoch = useRef(0);
+  useEffect(() => {
+    copyEpoch.current += 1;
+    setCopyState("idle");
+    return () => { copyEpoch.current += 1; };
+  }, [snapshot?.edition]);
+  async function copyHandoff() {
+    const epoch = ++copyEpoch.current;
+    try {
+      await copyToClipboard(t(MODEL_BUDGET_HANDOFF_PROMPT));
+      if (copyEpoch.current === epoch) setCopyState("copied");
+    } catch {
+      if (copyEpoch.current === epoch) setCopyState("failed");
+    }
+  }
+  const rules = snapshot?.rules ?? [];
+  const entries = snapshot?.entries ?? [];
+  const trackingSince = timeLabel(snapshot?.trackingSince);
+  const generatedAt = timeLabel(snapshot?.generatedAt);
+  return (
+    <section className="min-w-0 space-y-3 rounded-xl border border-border/70 p-3 sm:p-4" aria-label={t("模型预算进度")} aria-busy={loading || availability === "loading"}>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="min-w-0 space-y-1">
+          <h2 className="text-sm font-semibold">{t("模型预算进度")}</h2>
+          <p className="text-[11px] text-muted-foreground">{t("本机反代统计 · 自定预算")}</p>
+        </div>
+        <Button type="button" size="sm" variant="outline" disabled={loading} onClick={onRefresh}>
+          {loading ? t("加载中…") : t("刷新预算")}
+        </Button>
+      </div>
+      <p className="text-xs leading-5 text-muted-foreground">
+        {t("仅统计经本机反代回传的 Token，不含其他设备和客户端，不代表官方真实剩余额度。正在进行的请求可能超过暂停阈值。")}
+      </p>
+      {dirty && availability === "ready" && !snapshot?.error && <p role="status" className="rounded-lg bg-amber-500/10 p-2.5 text-xs leading-5 text-amber-800 dark:text-amber-300">
+        {t("配置有未保存修改，以下进度按已保存规则计算。")}
+      </p>}
+      {availability === "error" ? <div role="alert" className="space-y-1 rounded-lg border border-destructive/25 bg-destructive/5 p-3 text-xs leading-5 text-destructive">
+        <p>{t("预算进度加载失败，请重试。")}</p>
+        {loadError && <p className="break-all">{loadError}</p>}
+      </div> : availability === "loading" ? <p role="status" className="rounded-lg bg-muted/50 p-3 text-xs text-muted-foreground">
+        {t("正在读取预算记录…")}
+      </p> : availability === "unsupported" ? <p role="status" className="rounded-lg bg-muted/50 p-3 text-xs text-muted-foreground">
+        {t("当前服务未返回模型预算进度。")}
+      </p> : availability === "mismatch" ? <p role="status" className="rounded-lg bg-muted/50 p-3 text-xs text-muted-foreground">
+        {t("模型预算进度的版本与当前入口不匹配，请刷新核对。")}
+      </p> : snapshot?.error ? <div role="alert" className="space-y-1.5 rounded-lg border border-destructive/25 bg-destructive/5 p-3 text-xs leading-5 text-destructive">
+        <p>{t("预算账本暂不可用，受保护模型已暂停新请求。")}</p>
+        <p className="break-all">{snapshot.error}</p>
+        <p>{t("请修复账本后刷新，当前不显示用量百分比。")}</p>
+      </div> : !snapshot ? <p role="status" className="rounded-lg bg-muted/50 p-3 text-xs text-muted-foreground">
+        {t("当前服务未返回模型预算进度。")}
+      </p> : rules.length === 0 ? <p className="rounded-lg border border-dashed p-3 text-xs leading-5 text-muted-foreground">
+        {t("前往「配置」添加模型预算，保存后开始保护。")}
+      </p> : entries.length === 0 ? <p className="rounded-lg bg-muted/50 p-3 text-xs leading-5 text-muted-foreground">
+        {t("已保存预算规则，当前没有可统计的参与账号。")}
+      </p> : <div className="grid min-w-0 gap-3 lg:grid-cols-2">
+        {entries.map(entry => <BudgetEntry key={`${entry.uid}\u0000${entry.model}`} entry={entry} accountLabel={accountLabel} />)}
+      </div>}
+      {rules.length > 0 && <div className="space-y-2 border-t border-border/50 pt-3">
+        <p className="text-xs leading-5 text-muted-foreground">
+          {t("已绑定会话的账号达到暂停条件后，将返回 429 和交接提示，不会自动迁移已有对话。新会话可使用其他未暂停账号。")}
+        </p>
+        <div className="flex flex-wrap items-center gap-2">
+          <Button type="button" size="sm" variant="secondary" onClick={() => { void copyHandoff(); }}>{t("复制交接提醒")}</Button>
+          <span role="status" aria-live="polite" className={"text-xs " + (copyState === "failed" ? "text-destructive" : "text-muted-foreground")}>
+            {copyState === "copied" ? t("交接提醒已复制") : copyState === "failed" ? t("复制失败，请重试") : ""}
+          </span>
+        </div>
+      </div>}
+      {(trackingSince || generatedAt) && <div className="space-y-1 text-[11px] leading-5 text-muted-foreground">
+        {trackingSince && <p>{t("本机记录始于 {time}，此前的用量未计入。", { time: trackingSince })}</p>}
+        {generatedAt && <p>{t("统计更新于 {time}", { time: generatedAt })}</p>}
+      </div>}
+    </section>
+  );
+}

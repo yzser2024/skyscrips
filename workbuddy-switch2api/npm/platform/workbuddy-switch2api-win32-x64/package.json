@@ -1,1 +1,15 @@
-ewogICJuYW1lIjogIndvcmtidWRkeS1zd2l0Y2gyYXBpLXdpbjMyLXg2NCIsCiAgInZlcnNpb24iOiAiMS4xMC4wIiwKICAiZGVzY3JpcHRpb24iOiAid29ya2J1ZGR5LXN3aXRjaDJhcGkgcGxhdGZvcm0gYmluYXJ5ICh3aW4zMi14NjQpIiwKICAib3MiOiBbCiAgICAid2luMzIiCiAgXSwKICAiY3B1IjogWwogICAgIng2NCIKICBdLAogICJmaWxlcyI6IFsKICAgICJiaW4iCiAgXSwKICAibGljZW5zZSI6ICJNSVQiCn0K
+{
+  "name": "workbuddy-switch2api-win32-x64",
+  "version": "1.10.0",
+  "description": "workbuddy-switch2api platform binary (win32-x64)",
+  "os": [
+    "win32"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "files": [
+    "bin"
+  ],
+  "license": "MIT"
+}

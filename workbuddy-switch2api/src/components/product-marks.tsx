@@ -1,1 +1,102 @@
-aW1wb3J0IHsgY24gfSBmcm9tICJAL2xpYi91dGlscyI7CmltcG9ydCB3b3JrYnVkZHlJY29uIGZyb20gIkAvYXNzZXRzL3dvcmtidWRkeS1vZmZpY2lhbC1pY29uLnBuZyI7CmltcG9ydCBjb2RlYnVkZHlDbklkZUljb24gZnJvbSAiQC9hc3NldHMvY29kZWJ1ZGR5LWNuLWlkZS1pY29uLnBuZyI7Cgpjb25zdCBhcHBJY29uVXJsID0gYCR7aW1wb3J0Lm1ldGEuZW52LkJBU0VfVVJMfWljb24tdHJhbnNwYXJlbnQucG5nYDsKCmludGVyZmFjZSBNYXJrUHJvcHMgewogIHNpemU/OiBudW1iZXI7CiAgY2xhc3NOYW1lPzogc3RyaW5nOwp9CgovKioKICogV29ya0J1ZGR5IOWumOaWueW6lOeUqOWbvuagh++8iOS7jiBXb3JrQnVkZHkuYXBwIOeahCBpY29uLmljbnMg5o+Q5Y+W77yJ44CCCiAqIOS4jiBDb2RlQnVkZHkgSURFIOWbvuagh+WQjOS4uuagh+WHhiBtYWNPUyBhcHAgaWNvbiDpo47moLzvvIjnuqYgMTAlIOmAj+aYjui+uei3ne+8ie+8jAogKiDmlL7lpKcgMTE4JSDlsYXkuK3oo4HmjonpgI/mmI7lnIjlkI7kuI4gQ29kZUJ1ZGR5IOezu+WIl+Wbvuagh+inhuinieS4gOiHtOOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIFdvcmtCdWRkeU1hcmsoeyBzaXplID0gMzIsIGNsYXNzTmFtZSB9OiBNYXJrUHJvcHMpIHsKICByZXR1cm4gKAogICAgPHNwYW4KICAgICAgYXJpYS1oaWRkZW4KICAgICAgY2xhc3NOYW1lPXtjbigicmVsYXRpdmUgaW5saW5lLWZsZXggc2hyaW5rLTAgb3ZlcmZsb3ctaGlkZGVuIHJvdW5kZWQtWzIyJV0iLCBjbGFzc05hbWUpfQogICAgICBzdHlsZT17eyB3aWR0aDogc2l6ZSwgaGVpZ2h0OiBzaXplIH19CiAgICA+CiAgICAgIDxpbWcKICAgICAgICBzcmM9e3dvcmtidWRkeUljb259CiAgICAgICAgYWx0PSIiCiAgICAgICAgY2xhc3NOYW1lPSJhYnNvbHV0ZSBsZWZ0LTEvMiB0b3AtMS8yIHNpemUtWzExOCVdIG1heC13LW5vbmUgLXRyYW5zbGF0ZS14LTEvMiAtdHJhbnNsYXRlLXktMS8yIG9iamVjdC1jb3ZlciIKICAgICAgLz4KICAgIDwvc3Bhbj4KICApOwp9CgovKiog5bqU55So6Ieq6Lqr55qE6YCP5piO6KeS6Imy5Zu+5qCH77yb5qGM6Z2i5a6J6KOF5Zu+5qCH5LuN5L2/55SoIHB1YmxpYy9pY29uLnBuZ+OAgiAqLwpleHBvcnQgZnVuY3Rpb24gQXBwSWNvbk1hcmsoeyBzaXplID0gMzIsIGNsYXNzTmFtZSB9OiBNYXJrUHJvcHMpIHsKICByZXR1cm4gKAogICAgPHNwYW4KICAgICAgYXJpYS1oaWRkZW4KICAgICAgY2xhc3NOYW1lPXtjbigiaW5saW5lLWZsZXggc2hyaW5rLTAiLCBjbGFzc05hbWUpfQogICAgICBzdHlsZT17eyB3aWR0aDogc2l6ZSwgaGVpZ2h0OiBzaXplIH19CiAgICA+CiAgICAgIDxpbWcgc3JjPXthcHBJY29uVXJsfSBhbHQ9IiIgY2xhc3NOYW1lPSJzaXplLWZ1bGwgb2JqZWN0LWNvbnRhaW4iIC8+CiAgICA8L3NwYW4+CiAgKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIENvZGVCdWRkeU1hcmsoeyBzaXplID0gMzIsIGNsYXNzTmFtZSB9OiBNYXJrUHJvcHMpIHsKICBjb25zdCBpY29uID0gTWF0aC5tYXgoMTAsIE1hdGgucm91bmQoc2l6ZSkpOwogIHJldHVybiAoCiAgICA8c3BhbgogICAgICBhcmlhLWhpZGRlbgogICAgICBjbGFzc05hbWU9e2NuKAogICAgICAgICJpbmxpbmUtZmxleCBzaHJpbmstMCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgcm91bmRlZC1bMjIlXSBib3JkZXIgYm9yZGVyLXdoaXRlLzEwIGJnLXppbmMtOTUwIHRleHQtemluYy01MCBzaGFkb3ctc20iLAogICAgICAgIGNsYXNzTmFtZSwKICAgICAgKX0KICAgICAgc3R5bGU9e3sgd2lkdGg6IHNpemUsIGhlaWdodDogc2l6ZSwgZm9udFNpemU6IGljb24gfX0KICAgID4KICAgICAgPHN2ZwogICAgICAgIHZpZXdCb3g9IjAgMCAyNCAyNCIKICAgICAgICBmaWxsPSJub25lIgogICAgICAgIHN0cm9rZT0iY3VycmVudENvbG9yIgogICAgICAgIHN0cm9rZVdpZHRoPSIyLjIiCiAgICAgICAgc3Ryb2tlTGluZWNhcD0icm91bmQiCiAgICAgICAgc3Ryb2tlTGluZWpvaW49InJvdW5kIgogICAgICAgIGNsYXNzTmFtZT0ic2l6ZS1bMWVtXSIKICAgICAgPgogICAgICAgIDxwYXRoIGQ9Ik00LjQgNy40IDEwLjQgMTIgNC40IDE2LjYiIC8+CiAgICAgICAgPHBhdGggZD0iTTEzIDE2LjZoNyIgLz4KICAgICAgPC9zdmc+CiAgICA8L3NwYW4+CiAgKTsKfQoKLyoqCiAqIENvZGVCdWRkeSBJREXvvIjmoYzpnaLlrqLmiLfnq6/vvInlrpjmlrnlupTnlKjlm77moIfjgIIKICog5rqQ5Zu+5Zub5ZGo6Ieq5bim57qmIDklIOmAj+aYjui+uei3ne+8muato+aWueW9ouWbviArIG9iamVjdC1jb3ZlciDkuI3kvJrop6blj5Hku7vkvZXnvKnmlL7vvIwKICog5b+F6aG75YWI5oqK5Zu+5pS+5aSn5YiwIDEyMiUg5YaN5bGF5Lit6KOB5Ymq77yM5omN6IO95oqK6YCP5piO5ZyI6KOB5o6J5bm25LiOIFdvcmtCdWRkeSDnmoQKICog5YWo5bmFIGxvZ28g6L6+5Yiw5ZCM5qC355qE6KeG6KeJ5aSn5bCP77yI6KOB5Ymq5LuF6JC95Zyo6YCP5piO6L656Led5LiK77yM5Yeg5LmO5LiN5Lyk55S76Z2i77yJ44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gQ29kZUJ1ZGR5Q25JZGVNYXJrKHsgc2l6ZSA9IDMyLCBjbGFzc05hbWUgfTogTWFya1Byb3BzKSB7CiAgcmV0dXJuICgKICAgIDxzcGFuCiAgICAgIGFyaWEtaGlkZGVuCiAgICAgIGNsYXNzTmFtZT17Y24oInJlbGF0aXZlIGlubGluZS1mbGV4IHNocmluay0wIG92ZXJmbG93LWhpZGRlbiIsIGNsYXNzTmFtZSl9CiAgICAgIHN0eWxlPXt7IHdpZHRoOiBzaXplLCBoZWlnaHQ6IHNpemUgfX0KICAgID4KICAgICAgPGltZwogICAgICAgIHNyYz17Y29kZWJ1ZGR5Q25JZGVJY29ufQogICAgICAgIGFsdD0iIgogICAgICAgIGNsYXNzTmFtZT0iYWJzb2x1dGUgbGVmdC0xLzIgdG9wLTEvMiBzaXplLVsxMjIlXSBtYXgtdy1ub25lIC10cmFuc2xhdGUteC0xLzIgLXRyYW5zbGF0ZS15LTEvMiBvYmplY3QtY292ZXIiCiAgICAgIC8+CiAgICA8L3NwYW4+CiAgKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIFN0YXR1c0RvdCh7IG9uLCBjbGFzc05hbWUgfTogeyBvbjogYm9vbGVhbjsgY2xhc3NOYW1lPzogc3RyaW5nIH0pIHsKICByZXR1cm4gKAogICAgPHNwYW4KICAgICAgYXJpYS1oaWRkZW4KICAgICAgY2xhc3NOYW1lPXtjbigic2l6ZS0xLjUgc2hyaW5rLTAgcm91bmRlZC1mdWxsIiwgb24gPyAiYmctcHJpbWFyeSIgOiAiYmctbXV0ZWQtZm9yZWdyb3VuZC8zNSIsIGNsYXNzTmFtZSl9CiAgICAvPgogICk7Cn0K
+import { cn } from "@/lib/utils";
+import workbuddyIcon from "@/assets/workbuddy-official-icon.png";
+import codebuddyCnIdeIcon from "@/assets/codebuddy-cn-ide-icon.png";
+
+const appIconUrl = `${import.meta.env.BASE_URL}icon-transparent.png`;
+
+interface MarkProps {
+  size?: number;
+  className?: string;
+}
+
+/**
+ * WorkBuddy 官方应用图标（从 WorkBuddy.app 的 icon.icns 提取）。
+ * 与 CodeBuddy IDE 图标同为标准 macOS app icon 风格（约 10% 透明边距），
+ * 放大 118% 居中裁掉透明圈后与 CodeBuddy 系列图标视觉一致。
+ */
+export function WorkBuddyMark({ size = 32, className }: MarkProps) {
+  return (
+    <span
+      aria-hidden
+      className={cn("relative inline-flex shrink-0 overflow-hidden rounded-[22%]", className)}
+      style={{ width: size, height: size }}
+    >
+      <img
+        src={workbuddyIcon}
+        alt=""
+        className="absolute left-1/2 top-1/2 size-[118%] max-w-none -translate-x-1/2 -translate-y-1/2 object-cover"
+      />
+    </span>
+  );
+}
+
+/** 应用自身的透明角色图标；桌面安装图标仍使用 public/icon.png。 */
+export function AppIconMark({ size = 32, className }: MarkProps) {
+  return (
+    <span
+      aria-hidden
+      className={cn("inline-flex shrink-0", className)}
+      style={{ width: size, height: size }}
+    >
+      <img src={appIconUrl} alt="" className="size-full object-contain" />
+    </span>
+  );
+}
+
+export function CodeBuddyMark({ size = 32, className }: MarkProps) {
+  const icon = Math.max(10, Math.round(size));
+  return (
+    <span
+      aria-hidden
+      className={cn(
+        "inline-flex shrink-0 items-center justify-center rounded-[22%] border border-white/10 bg-zinc-950 text-zinc-50 shadow-sm",
+        className,
+      )}
+      style={{ width: size, height: size, fontSize: icon }}
+    >
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="size-[1em]"
+      >
+        <path d="M4.4 7.4 10.4 12 4.4 16.6" />
+        <path d="M13 16.6h7" />
+      </svg>
+    </span>
+  );
+}
+
+/**
+ * CodeBuddy IDE（桌面客户端）官方应用图标。
+ * 源图四周自带约 9% 透明边距：正方形图 + object-cover 不会触发任何缩放，
+ * 必须先把图放大到 122% 再居中裁剪，才能把透明圈裁掉并与 WorkBuddy 的
+ * 全幅 logo 达到同样的视觉大小（裁剪仅落在透明边距上，几乎不伤画面）。
+ */
+export function CodeBuddyCnIdeMark({ size = 32, className }: MarkProps) {
+  return (
+    <span
+      aria-hidden
+      className={cn("relative inline-flex shrink-0 overflow-hidden", className)}
+      style={{ width: size, height: size }}
+    >
+      <img
+        src={codebuddyCnIdeIcon}
+        alt=""
+        className="absolute left-1/2 top-1/2 size-[122%] max-w-none -translate-x-1/2 -translate-y-1/2 object-cover"
+      />
+    </span>
+  );
+}
+
+export function StatusDot({ on, className }: { on: boolean; className?: string }) {
+  return (
+    <span
+      aria-hidden
+      className={cn("size-1.5 shrink-0 rounded-full", on ? "bg-primary" : "bg-muted-foreground/35", className)}
+    />
+  );
+}

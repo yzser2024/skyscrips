@@ -1,1 +1,66 @@
-aW1wb3J0IHsgY2xvbmVFbGVtZW50LCBpc1ZhbGlkRWxlbWVudCwgdXNlU3RhdGUsIHR5cGUgUmVhY3RFbGVtZW50LCB0eXBlIFJlYWN0Tm9kZSB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgdG9hc3QgfSBmcm9tICJzb25uZXIiOwoKaW1wb3J0IHsgVG9vbHRpcCwgVG9vbHRpcENvbnRlbnQsIFRvb2x0aXBUcmlnZ2VyIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL3Rvb2x0aXAiOwppbXBvcnQgeyBERU1PX1VOQVZBSUxBQkxFX01FU1NBR0UsIGRlbW9Nb2RlRW5hYmxlZCB9IGZyb20gIkAvbGliL2RlbW8tbW9kZSI7CmltcG9ydCB7IHQgfSBmcm9tICJAL2xpYi9pMThuIjsKaW1wb3J0IHsgY24gfSBmcm9tICJAL2xpYi91dGlscyI7CgppbnRlcmZhY2UgRGVtb0FjdGlvblByb3BzIHsKICBjaGlsZHJlbjogUmVhY3RFbGVtZW50OwogIGNsYXNzTmFtZT86IHN0cmluZzsKfQoKLyoqCiAqIEtlZXBzIG9wZXJhdGlvbmFsIGNvbnRyb2xzIHZpc2libGUgaW4gdGhlIHB1YmxpYyBkZW1vIHdoaWxlIHByZXZlbnRpbmcgYWN0aXZhdGlvbi4KICogVGhlIHdyYXBwZXIgcmVtYWlucyBob3ZlcmFibGUgYW5kIGtleWJvYXJkIGZvY3VzYWJsZSBiZWNhdXNlIG5hdGl2ZSBkaXNhYmxlZCBjb250cm9scwogKiBjYW5ub3QgdHJpZ2dlciBhIHRvb2x0aXAgYnkgdGhlbXNlbHZlcy4KICovCmV4cG9ydCBmdW5jdGlvbiBEZW1vQWN0aW9uKHsgY2hpbGRyZW4sIGNsYXNzTmFtZSB9OiBEZW1vQWN0aW9uUHJvcHMpIHsKICBjb25zdCBbb3Blbiwgc2V0T3Blbl0gPSB1c2VTdGF0ZShmYWxzZSk7CgogIGlmICghZGVtb01vZGVFbmFibGVkKSByZXR1cm4gY2hpbGRyZW47CgogIGNvbnN0IGNoaWxkID0gaXNWYWxpZEVsZW1lbnQoY2hpbGRyZW4pCiAgICA/IGNsb25lRWxlbWVudChjaGlsZHJlbiBhcyBSZWFjdEVsZW1lbnQ8UmVjb3JkPHN0cmluZywgdW5rbm93bj4+LCB7CiAgICAgICAgZGlzYWJsZWQ6IHRydWUsCiAgICAgICAgImFyaWEtZGlzYWJsZWQiOiB0cnVlLAogICAgICAgIHRhYkluZGV4OiAtMSwKICAgICAgfSkKICAgIDogY2hpbGRyZW47CgogIGNvbnN0IG1lc3NhZ2UgPSB0KERFTU9fVU5BVkFJTEFCTEVfTUVTU0FHRSk7CiAgZnVuY3Rpb24gZXhwbGFpbigpIHsKICAgIHNldE9wZW4odHJ1ZSk7CiAgICB0b2FzdC5pbmZvKG1lc3NhZ2UpOwogIH0KCiAgcmV0dXJuICgKICAgIDxUb29sdGlwIG9wZW49e29wZW59IG9uT3BlbkNoYW5nZT17c2V0T3Blbn0+CiAgICAgIDxUb29sdGlwVHJpZ2dlciBhc0NoaWxkPgogICAgICAgIDxzcGFuCiAgICAgICAgICBjbGFzc05hbWU9e2NuKCJpbmxpbmUtZmxleCBtYXgtdy1mdWxsIiwgY2xhc3NOYW1lKX0KICAgICAgICAgIHJvbGU9ImJ1dHRvbiIKICAgICAgICAgIHRhYkluZGV4PXswfQogICAgICAgICAgYXJpYS1kaXNhYmxlZD0idHJ1ZSIKICAgICAgICAgIGFyaWEtbGFiZWw9e21lc3NhZ2V9CiAgICAgICAgICBvblBvaW50ZXJEb3duQ2FwdHVyZT17KGV2ZW50KSA9PiB7CiAgICAgICAgICAgIC8vIERpc2FibGVkIGZvcm0gY29udHJvbHMgZG8gbm90IHJlbGlhYmx5IGRpc3BhdGNoIGNsaWNrIGV2ZW50cyB0byBhbmNlc3RvcnMuCiAgICAgICAgICAgIC8vIFBvaW50ZXItZG93biBjYXB0dXJlIHN0aWxsIHJlcG9ydHMgdGhlIGF0dGVtcHRlZCBhY3RpdmF0aW9uIHdpdGhvdXQKICAgICAgICAgICAgLy8gYWxsb3dpbmcgdGhlIGNoaWxkIGNvbnRyb2wgdG8gcnVuIGl0cyBvd24gaGFuZGxlci4KICAgICAgICAgICAgZXZlbnQucHJldmVudERlZmF1bHQoKTsKICAgICAgICAgICAgZXhwbGFpbigpOwogICAgICAgICAgfX0KICAgICAgICAgIG9uS2V5RG93bj17KGV2ZW50KSA9PiB7CiAgICAgICAgICAgIGlmIChldmVudC5rZXkgIT09ICJFbnRlciIgJiYgZXZlbnQua2V5ICE9PSAiICIpIHJldHVybjsKICAgICAgICAgICAgZXZlbnQucHJldmVudERlZmF1bHQoKTsKICAgICAgICAgICAgZXhwbGFpbigpOwogICAgICAgICAgfX0KICAgICAgICA+CiAgICAgICAgICB7Y2hpbGQgYXMgUmVhY3ROb2RlfQogICAgICAgIDwvc3Bhbj4KICAgICAgPC9Ub29sdGlwVHJpZ2dlcj4KICAgICAgPFRvb2x0aXBDb250ZW50PnttZXNzYWdlfTwvVG9vbHRpcENvbnRlbnQ+CiAgICA8L1Rvb2x0aXA+CiAgKTsKfQo=
+import { cloneElement, isValidElement, useState, type ReactElement, type ReactNode } from "react";
+import { toast } from "sonner";
+
+import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
+import { DEMO_UNAVAILABLE_MESSAGE, demoModeEnabled } from "@/lib/demo-mode";
+import { t } from "@/lib/i18n";
+import { cn } from "@/lib/utils";
+
+interface DemoActionProps {
+  children: ReactElement;
+  className?: string;
+}
+
+/**
+ * Keeps operational controls visible in the public demo while preventing activation.
+ * The wrapper remains hoverable and keyboard focusable because native disabled controls
+ * cannot trigger a tooltip by themselves.
+ */
+export function DemoAction({ children, className }: DemoActionProps) {
+  const [open, setOpen] = useState(false);
+
+  if (!demoModeEnabled) return children;
+
+  const child = isValidElement(children)
+    ? cloneElement(children as ReactElement<Record<string, unknown>>, {
+        disabled: true,
+        "aria-disabled": true,
+        tabIndex: -1,
+      })
+    : children;
+
+  const message = t(DEMO_UNAVAILABLE_MESSAGE);
+  function explain() {
+    setOpen(true);
+    toast.info(message);
+  }
+
+  return (
+    <Tooltip open={open} onOpenChange={setOpen}>
+      <TooltipTrigger asChild>
+        <span
+          className={cn("inline-flex max-w-full", className)}
+          role="button"
+          tabIndex={0}
+          aria-disabled="true"
+          aria-label={message}
+          onPointerDownCapture={(event) => {
+            // Disabled form controls do not reliably dispatch click events to ancestors.
+            // Pointer-down capture still reports the attempted activation without
+            // allowing the child control to run its own handler.
+            event.preventDefault();
+            explain();
+          }}
+          onKeyDown={(event) => {
+            if (event.key !== "Enter" && event.key !== " ") return;
+            event.preventDefault();
+            explain();
+          }}
+        >
+          {child as ReactNode}
+        </span>
+      </TooltipTrigger>
+      <TooltipContent>{message}</TooltipContent>
+    </Tooltip>
+  );
+}

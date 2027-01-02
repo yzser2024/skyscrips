@@ -1,1 +1,51 @@
-IiIiZG1nYnVpbGQgc2V0dGluZ3MgZm9yIHRoZSBXb3JrQnVkZHkgU3dpdGNoIGRyYWctdG8tQXBwbGljYXRpb25zIGltYWdlLgoKVGhpcyBmaWxlIGlzIGV2YWx1YXRlZCBieSBgYGRtZ2J1aWxkYGAuICBLZWVwIHRoZSBpbWFnZSBjb250ZW50cyBkZWxpYmVyYXRlbHkKc21hbGw6IHRoZSBhcHAgYnVuZGxlIGFuZCBvbmUgQXBwbGljYXRpb25zIHN5bWxpbmsgYXJlIHRoZSBvbmx5IHVzZXItZmFjaW5nCml0ZW1zIGF0IHRoZSB2b2x1bWUgcm9vdC4gIGBgYnVpbHRpbi1hcnJvd2BgIGlzIHJlbmRlcmVkIGJ5IGRtZ2J1aWxkIGFzIGEKcmV0aW5hLWNhcGFibGUsIG5vbi1icmFuZGVkIGFycm93IGJldHdlZW4gdGhvc2UgaXRlbXMuCiIiIgoKaW1wb3J0IG9zCgoKYXBwbGljYXRpb24gPSBkZWZpbmVzLmdldCgiYXBwIikgICMgbm9xYTogRjgyMSAtIHByb3ZpZGVkIGJ5IGRtZ2J1aWxkCmlmIG5vdCBhcHBsaWNhdGlvbjoKICAgIHJhaXNlIFZhbHVlRXJyb3IoImRtZ2J1aWxkIHJlcXVpcmVzIC1EIGFwcD0vcGF0aC90by93b3JrYnVkZHktc3dpdGNoLmFwcCIpCgphcHBsaWNhdGlvbiA9IG9zLnBhdGguYWJzcGF0aChhcHBsaWNhdGlvbikKaWYgbm90IG9zLnBhdGguaXNkaXIoYXBwbGljYXRpb24pOgogICAgcmFpc2UgVmFsdWVFcnJvcihmImFwcGxpY2F0aW9uIGJ1bmRsZSBkb2VzIG5vdCBleGlzdDoge2FwcGxpY2F0aW9ufSIpCgphcHBuYW1lID0gb3MucGF0aC5iYXNlbmFtZShhcHBsaWNhdGlvbikKCiMgRXhhY3RseSB0d28gYWN0aW9uYWJsZSByb290IGl0ZW1zOiB0aGUgYXBwIGFuZCB0aGUgQXBwbGljYXRpb25zIHNob3J0Y3V0LgpmaWxlcyA9IFthcHBsaWNhdGlvbl0Kc3ltbGlua3MgPSB7IkFwcGxpY2F0aW9ucyI6ICIvQXBwbGljYXRpb25zIn0KCiMgRmluZGVyIGljb24gdmlldyBsYXlvdXQsIGluIHBvaW50cy4gIEtlZXAgZW5vdWdoIHNwYWNlIGFyb3VuZCB0aGUgYnVpbHQtaW4KIyBhcnJvdyBzbyBpdCBjYW5ub3Qgb3ZlcmxhcCBlaXRoZXIgaWNvbiBvciBpdHMgbGFiZWwuCmRlZmF1bHRfdmlldyA9ICJpY29uLXZpZXciCmluY2x1ZGVfaWNvbl92aWV3X3NldHRpbmdzID0gVHJ1ZQppY29uX3NpemUgPSAxMjgKbGFiZWxfcG9zID0gImJvdHRvbSIKdGV4dF9zaXplID0gMTYKaWNvbl9sb2NhdGlvbnMgPSB7CiAgICBhcHBuYW1lOiAoMjA1LCAyNzApLAogICAgIkFwcGxpY2F0aW9ucyI6ICg1NTUsIDI3MCksCn0KCiMgQ2xlYW4gRmluZGVyIHByZXNlbnRhdGlvbiB3aXRob3V0IGEgZGVjb3JhdGl2ZSBpbWFnZSBiYWNrZ3JvdW5kLiAgVGhlCiMgYnVpbHQtaW4gYXJyb3cgaXMgdGhlIG9ubHkgdmlzdWFsIGxheWVyIGJleW9uZCB0aGUgdHdvIGZpbGVzeXN0ZW0gaXRlbXMuCmJhY2tncm91bmQgPSAiYnVpbHRpbi1hcnJvdyIKc2hvd19zdGF0dXNfYmFyID0gRmFsc2UKc2hvd190YWJfdmlldyA9IEZhbHNlCnNob3dfdG9vbGJhciA9IEZhbHNlCnNob3dfcGF0aGJhciA9IEZhbHNlCnNob3dfc2lkZWJhciA9IEZhbHNlCgp3aW5kb3dfcmVjdCA9ICgoMTAwLCAxMDApLCAoNzYwLCA1MjUpKQoKIyBLZWVwIHRoZSBsb3ctbGV2ZWwgaW1hZ2UgZm9ybWF0IGV4cGxpY2l0IHNvIHRoaXMgcmVtYWlucyBlcXVpdmFsZW50IHRvIHRoZQojIHByZXZpb3VzIGhkaXV0aWwgLWZvcm1hdCBVRFpPIGludm9jYXRpb24uCmZvcm1hdCA9ICJVRFpPIgo=
+"""dmgbuild settings for the WorkBuddy Switch drag-to-Applications image.
+
+This file is evaluated by ``dmgbuild``.  Keep the image contents deliberately
+small: the app bundle and one Applications symlink are the only user-facing
+items at the volume root.  ``builtin-arrow`` is rendered by dmgbuild as a
+retina-capable, non-branded arrow between those items.
+"""
+
+import os
+
+
+application = defines.get("app")  # noqa: F821 - provided by dmgbuild
+if not application:
+    raise ValueError("dmgbuild requires -D app=/path/to/workbuddy-switch.app")
+
+application = os.path.abspath(application)
+if not os.path.isdir(application):
+    raise ValueError(f"application bundle does not exist: {application}")
+
+appname = os.path.basename(application)
+
+# Exactly two actionable root items: the app and the Applications shortcut.
+files = [application]
+symlinks = {"Applications": "/Applications"}
+
+# Finder icon view layout, in points.  Keep enough space around the built-in
+# arrow so it cannot overlap either icon or its label.
+default_view = "icon-view"
+include_icon_view_settings = True
+icon_size = 128
+label_pos = "bottom"
+text_size = 16
+icon_locations = {
+    appname: (205, 270),
+    "Applications": (555, 270),
+}
+
+# Clean Finder presentation without a decorative image background.  The
+# built-in arrow is the only visual layer beyond the two filesystem items.
+background = "builtin-arrow"
+show_status_bar = False
+show_tab_view = False
+show_toolbar = False
+show_pathbar = False
+show_sidebar = False
+
+window_rect = ((100, 100), (760, 525))
+
+# Keep the low-level image format explicit so this remains equivalent to the
+# previous hdiutil -format UDZO invocation.
+format = "UDZO"

@@ -1,1 +1,54 @@
-aW1wb3J0IHsgc2NhbkRhdGVLZXksIHN0YXRzRGF0ZUtleSB9IGZyb20gIi4vc3RhdHMtcmFuZ2UiOwppbXBvcnQgdHlwZSB7IENyZWRpdFN0YXRpc3RpY3MgfSBmcm9tICIuL3R5cGVzIjsKCmV4cG9ydCB0eXBlIENyZWRpdFN0YXRzQWN0aW9uID0gIm9wZW4iIHwgInJlZnJlc2giIHwgInJldHJ5IjsKCmV4cG9ydCBmdW5jdGlvbiBpc0NyZWRpdFNjYW5DdXJyZW50KHN0YXRzOiBDcmVkaXRTdGF0aXN0aWNzLCBub3cgPSBEYXRlLm5vdygpKSB7CiAgcmV0dXJuIHNjYW5EYXRlS2V5KHN0YXRzKSA9PT0gc3RhdHNEYXRlS2V5KG5vdywgc3RhdHMudXRjT2Zmc2V0TWludXRlcyk7Cn0KCi8qKiDlrpjmlrnnvJPlrZjlj6/ot6jov5vnqIvkv53nlZnjgILku4rml6XjgIHov5EgNyDlpKnlkozmnKzmnIjmsYfmgLvpg73nm7jlr7nkuo7ph4fpm4bml6XjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIG9mZmljaWFsVXNhZ2VGb3JTY2FuKHN0YXRzOiBDcmVkaXRTdGF0aXN0aWNzKSB7CiAgY29uc3Qgb2ZmaWNpYWwgPSBzdGF0cy5vZmZpY2lhbFVzYWdlOwogIHJldHVybiBvZmZpY2lhbD8ucmFuZ2VFbmQgPT09IHNjYW5EYXRlS2V5KHN0YXRzKSA/IG9mZmljaWFsIDogdW5kZWZpbmVkOwp9CgovKiog5Lya6K+d5YaF5aSN55So5LiK5qyh5oiQ5Yqf55qE57uT5p6c44CC5Yi35paw5aSx6LSl5ZCO77yM6YeN6K+V5b+F6aG757uV6L+H6L+Z5Lu957yT5a2Y44CCICovCmV4cG9ydCBmdW5jdGlvbiBjcmVhdGVDcmVkaXRTdGF0c0xvYWRlcigKICByZXF1ZXN0OiAocmVmcmVzaDogYm9vbGVhbikgPT4gUHJvbWlzZTxDcmVkaXRTdGF0aXN0aWNzPiwKICBtYXhBZ2VNcyA9IEluZmluaXR5LAopIHsKICBsZXQgY3VycmVudDogQ3JlZGl0U3RhdGlzdGljcyB8IG51bGwgPSBudWxsOwogIGxldCBsb2FkZWRBdCA9IDA7CiAgbGV0IHBlbmRpbmc6IFByb21pc2U8Q3JlZGl0U3RhdGlzdGljcz4gfCBudWxsID0gbnVsbDsKICBsZXQgbGFzdFJlZnJlc2ggPSBmYWxzZTsKCiAgZnVuY3Rpb24gbG9hZChhY3Rpb246IENyZWRpdFN0YXRzQWN0aW9uKTogUHJvbWlzZTxDcmVkaXRTdGF0aXN0aWNzPiB7CiAgICBpZiAocGVuZGluZykgcmV0dXJuIHBlbmRpbmc7CiAgICBjb25zdCBzdGFydGVkQXQgPSBEYXRlLm5vdygpOwogICAgY29uc3Qgc2FtZURheSA9IGN1cnJlbnQgIT09IG51bGwgJiYgaXNDcmVkaXRTY2FuQ3VycmVudChjdXJyZW50LCBzdGFydGVkQXQpOwogICAgaWYgKGFjdGlvbiA9PT0gIm9wZW4iICYmIGN1cnJlbnQgJiYgc2FtZURheSAmJiBzdGFydGVkQXQgLSBsb2FkZWRBdCA8IG1heEFnZU1zKSB7CiAgICAgIHJldHVybiBQcm9taXNlLnJlc29sdmUoY3VycmVudCk7CiAgICB9CiAgICAvLyBPcGVuaW5nL2V4cGlyaW5nIGEgc25hcHNob3QgaXMgYWx3YXlzIGEgbG9jYWwgcmVhZC4gT25seSBhbiBleHBsaWNpdAogICAgLy8gcmVmcmVzaCAob3IgcmV0cnlpbmcgdGhhdCBmYWlsZWQgcmVmcmVzaCkgc3luY2hyb25pemVzIHJlbW90ZSBoaXN0b3J5LgogICAgaWYgKGFjdGlvbiAhPT0gInJldHJ5IikgbGFzdFJlZnJlc2ggPSBhY3Rpb24gPT09ICJyZWZyZXNoIjsKICAgIHBlbmRpbmcgPSByZXF1ZXN0KGxhc3RSZWZyZXNoKQogICAgICAudGhlbihhc3luYyAobmV4dCkgPT4gewogICAgICAgIC8vIOmHh+mbhuacrOi6q+WPr+iDvei3qOi/h+WNiOWknOOAguWPquihpeivu+S4gOasoe+8jOmBv+WFjemHjeWkjeivt+axguWumOaWueaOpeWPo+OAggogICAgICAgIGlmIChpc0NyZWRpdFNjYW5DdXJyZW50KG5leHQsIHN0YXJ0ZWRBdCkgJiYgIWlzQ3JlZGl0U2NhbkN1cnJlbnQobmV4dCkpIHsKICAgICAgICAgIGxhc3RSZWZyZXNoID0gZmFsc2U7CiAgICAgICAgICBuZXh0ID0gYXdhaXQgcmVxdWVzdChmYWxzZSk7CiAgICAgICAgfQogICAgICAgIGN1cnJlbnQgPSBuZXh0OwogICAgICAgIGxvYWRlZEF0ID0gRGF0ZS5ub3coKTsKICAgICAgICByZXR1cm4gbmV4dDsKICAgICAgfSkKICAgICAgLmZpbmFsbHkoKCkgPT4gewogICAgICAgIHBlbmRpbmcgPSBudWxsOwogICAgICB9KTsKICAgIHJldHVybiBwZW5kaW5nOwogIH0KCiAgcmV0dXJuIHsgZ2V0IGN1cnJlbnQoKSB7IHJldHVybiBjdXJyZW50ICYmIGlzQ3JlZGl0U2NhbkN1cnJlbnQoY3VycmVudCkgPyBjdXJyZW50IDogbnVsbDsgfSwgbG9hZCB9Owp9Cg==
+import { scanDateKey, statsDateKey } from "./stats-range";
+import type { CreditStatistics } from "./types";
+
+export type CreditStatsAction = "open" | "refresh" | "retry";
+
+export function isCreditScanCurrent(stats: CreditStatistics, now = Date.now()) {
+  return scanDateKey(stats) === statsDateKey(now, stats.utcOffsetMinutes);
+}
+
+/** 官方缓存可跨进程保留。今日、近 7 天和本月汇总都相对于采集日。 */
+export function officialUsageForScan(stats: CreditStatistics) {
+  const official = stats.officialUsage;
+  return official?.rangeEnd === scanDateKey(stats) ? official : undefined;
+}
+
+/** 会话内复用上次成功的结果。刷新失败后，重试必须绕过这份缓存。 */
+export function createCreditStatsLoader(
+  request: (refresh: boolean) => Promise<CreditStatistics>,
+  maxAgeMs = Infinity,
+) {
+  let current: CreditStatistics | null = null;
+  let loadedAt = 0;
+  let pending: Promise<CreditStatistics> | null = null;
+  let lastRefresh = false;
+
+  function load(action: CreditStatsAction): Promise<CreditStatistics> {
+    if (pending) return pending;
+    const startedAt = Date.now();
+    const sameDay = current !== null && isCreditScanCurrent(current, startedAt);
+    if (action === "open" && current && sameDay && startedAt - loadedAt < maxAgeMs) {
+      return Promise.resolve(current);
+    }
+    // Opening/expiring a snapshot is always a local read. Only an explicit
+    // refresh (or retrying that failed refresh) synchronizes remote history.
+    if (action !== "retry") lastRefresh = action === "refresh";
+    pending = request(lastRefresh)
+      .then(async (next) => {
+        // 采集本身可能跨过午夜。只补读一次，避免重复请求官方接口。
+        if (isCreditScanCurrent(next, startedAt) && !isCreditScanCurrent(next)) {
+          lastRefresh = false;
+          next = await request(false);
+        }
+        current = next;
+        loadedAt = Date.now();
+        return next;
+      })
+      .finally(() => {
+        pending = null;
+      });
+    return pending;
+  }
+
+  return { get current() { return current && isCreditScanCurrent(current) ? current : null; }, load };
+}

@@ -1,1 +1,236 @@
-aW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwppbXBvcnQgeyB1c2VFZmZlY3QsIHVzZVJlZiwgdXNlU3RhdGUgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IEZpbGVVcCwgTG9hZGVyMiB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CgppbXBvcnQgeyBBbGVydCwgQWxlcnREZXNjcmlwdGlvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9hbGVydCI7CmltcG9ydCB7IEJhZGdlIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2JhZGdlIjsKaW1wb3J0IHsgQnV0dG9uIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2J1dHRvbiI7CmltcG9ydCB7CiAgRGlhbG9nLAogIERpYWxvZ0NvbnRlbnQsCiAgRGlhbG9nRGVzY3JpcHRpb24sCiAgRGlhbG9nRm9vdGVyLAogIERpYWxvZ0hlYWRlciwKICBEaWFsb2dUaXRsZSwKfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvZGlhbG9nIjsKaW1wb3J0ICogYXMgYXBpIGZyb20gIkAvbGliL2FwaSI7CmltcG9ydCB0eXBlIHsgSW1wb3J0UHJldmlld0FjY291bnQgfSBmcm9tICJAL2xpYi90eXBlcyI7CgppbnRlcmZhY2UgUHJvcHMgewogIG9wZW46IGJvb2xlYW47CiAgb25PcGVuQ2hhbmdlOiAob3BlbjogYm9vbGVhbikgPT4gdm9pZDsKICAvKiog5a+85YWl5a6M5oiQ5ZCO5Zue6LCD77yI5Y+C5pWw5Li65a+85YWl57uT5p6c6K6h5pWw77yJ44CCICovCiAgb25JbXBvcnRlZD86IChyZXN1bHQ6IHsgaW1wb3J0ZWQ6IG51bWJlcjsgc2tpcHBlZDogbnVtYmVyOyBvdmVyd3JpdHRlbjogbnVtYmVyIH0pID0+IHZvaWQ7Cn0KCi8qKiDlr7zlhaXpooTop4jotKblj7flsZXnpLrlkI3vvIjohLHmlY/lsZXnpLrvvJrmmLXnp7Av6YKu566xL3VpZO+8ieOAgiAqLwpmdW5jdGlvbiBwcmV2aWV3TGFiZWwoYTogSW1wb3J0UHJldmlld0FjY291bnQpOiBzdHJpbmcgewogIHJldHVybiBhLm5pY2tuYW1lIHx8IGEuZW1haWwgfHwgYS51aWQgfHwgdCgi56ysIHtwMH0g6aG5IiwgeyBwMDogKGEuaW5kZXggKyAxKSB9KTsKfQoKLyoqIOWvvOWFpei0puWPt+W8ueahhu+8mumAiSBKU09OIOaWh+S7tiDihpIg5ZCO56uv6Kej5p6Q6aKE6KeIIOKGkiDli77pgInotKblj7cg4oaSIOWvvOWFpeWQiOW5tuOAgiAqLwpleHBvcnQgZnVuY3Rpb24gSW1wb3J0QWNjb3VudHNEaWFsb2coeyBvcGVuLCBvbk9wZW5DaGFuZ2UsIG9uSW1wb3J0ZWQgfTogUHJvcHMpIHsKICBjb25zdCBmaWxlSW5wdXRSZWYgPSB1c2VSZWY8SFRNTElucHV0RWxlbWVudD4obnVsbCk7CiAgY29uc3QgW2ZpbGVOYW1lLCBzZXRGaWxlTmFtZV0gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW2ZpbGVUZXh0LCBzZXRGaWxlVGV4dF0gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW3ByZXZpZXcsIHNldFByZXZpZXddID0gdXNlU3RhdGU8SW1wb3J0UHJldmlld0FjY291bnRbXT4oW10pOwogIGNvbnN0IFtzZWxlY3RlZCwgc2V0U2VsZWN0ZWRdID0gdXNlU3RhdGU8U2V0PG51bWJlcj4+KG5ldyBTZXQoKSk7CiAgY29uc3QgW3BhcnNpbmcsIHNldFBhcnNpbmddID0gdXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IFtidXN5LCBzZXRCdXN5XSA9IHVzZVN0YXRlKGZhbHNlKTsKICBjb25zdCBbZXJyb3IsIHNldEVycm9yXSA9IHVzZVN0YXRlKCIiKTsKICBjb25zdCBlcG9jaCA9IHVzZVJlZigwKTsKICBjb25zdCBidXN5UmVmID0gdXNlUmVmKGZhbHNlKTsKICBjb25zdCByZWFkZXJSZWYgPSB1c2VSZWY8RmlsZVJlYWRlciB8IG51bGw+KG51bGwpOwogIC8vIFRoZSBhcHByb3ZlZCBwYXlsb2FkIGJlbG9uZ3MgdG8gZXhhY3RseSBvbmUgcHJldmlldywgbmV2ZXIgdG8gYSBwZW5kaW5nIHJlYWQuCiAgY29uc3QgcGFyc2VkUmVmID0gdXNlUmVmPHsgZXBvY2g6IG51bWJlcjsgdGV4dDogc3RyaW5nIH0gfCBudWxsPihudWxsKTsKCiAgZnVuY3Rpb24gaW52YWxpZGF0ZSgpIHsKICAgIGVwb2NoLmN1cnJlbnQrKzsKICAgIHBhcnNlZFJlZi5jdXJyZW50ID0gbnVsbDsKICAgIHJlYWRlclJlZi5jdXJyZW50Py5hYm9ydCgpOwogICAgcmVhZGVyUmVmLmN1cnJlbnQgPSBudWxsOwogIH0KCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGludmFsaWRhdGUoKTsKICAgIHNldEZpbGVOYW1lKCIiKTsKICAgIHNldEZpbGVUZXh0KCIiKTsKICAgIHNldFByZXZpZXcoW10pOwogICAgc2V0U2VsZWN0ZWQobmV3IFNldCgpKTsKICAgIHNldFBhcnNpbmcoZmFsc2UpOwogICAgc2V0RXJyb3IoIiIpOwogICAgcmV0dXJuIGludmFsaWRhdGU7CiAgfSwgW29wZW5dKTsKCiAgZnVuY3Rpb24gY2hhbmdlT3BlbihuZXh0OiBib29sZWFuKSB7CiAgICBpZiAoYnVzeVJlZi5jdXJyZW50KSByZXR1cm47CiAgICBpZiAoIW5leHQpIGludmFsaWRhdGUoKTsKICAgIG9uT3BlbkNoYW5nZShuZXh0KTsKICB9CgogIGZ1bmN0aW9uIGNob29zZUZpbGUoKSB7CiAgICBpZiAoIWJ1c3lSZWYuY3VycmVudCkgZmlsZUlucHV0UmVmLmN1cnJlbnQ/LmNsaWNrKCk7CiAgfQoKICBmdW5jdGlvbiBvbkZpbGVDaGFuZ2UoZTogUmVhY3QuQ2hhbmdlRXZlbnQ8SFRNTElucHV0RWxlbWVudD4pIHsKICAgIGNvbnN0IGZpbGUgPSBlLnRhcmdldC5maWxlcz8uWzBdOwogICAgZS50YXJnZXQudmFsdWUgPSAiIjsKICAgIGlmICghZmlsZSB8fCAhb3BlbiB8fCBidXN5UmVmLmN1cnJlbnQpIHJldHVybjsKICAgIGludmFsaWRhdGUoKTsKICAgIGNvbnN0IHZlcnNpb24gPSBlcG9jaC5jdXJyZW50OwogICAgY29uc3QgY3VycmVudCA9ICgpID0+IHZlcnNpb24gPT09IGVwb2NoLmN1cnJlbnQ7CiAgICBzZXRGaWxlTmFtZShmaWxlLm5hbWUpOwogICAgc2V0RmlsZVRleHQoIiIpOwogICAgc2V0UHJldmlldyhbXSk7CiAgICBzZXRTZWxlY3RlZChuZXcgU2V0KCkpOwogICAgc2V0UGFyc2luZyh0cnVlKTsKICAgIHNldEVycm9yKCIiKTsKICAgIGNvbnN0IHJlYWRlciA9IG5ldyBGaWxlUmVhZGVyKCk7CiAgICByZWFkZXJSZWYuY3VycmVudCA9IHJlYWRlcjsKICAgIHJlYWRlci5vbmVycm9yID0gKCkgPT4gewogICAgICBpZiAoIWN1cnJlbnQoKSkgcmV0dXJuOwogICAgICBzZXRFcnJvcihhcGkuYXNFcnJvcihyZWFkZXIuZXJyb3IgPz8gbmV3IEVycm9yKHQoIuivu+WPluaWh+S7tuWksei0pSIpKSkpOwogICAgICBzZXRQYXJzaW5nKGZhbHNlKTsKICAgIH07CiAgICByZWFkZXIub25sb2FkID0gKCkgPT4gewogICAgICBpZiAoIWN1cnJlbnQoKSkgcmV0dXJuOwogICAgICBjb25zdCB0ZXh0ID0gU3RyaW5nKHJlYWRlci5yZXN1bHQgPz8gIiIpOwogICAgICBhcGkucHJldmlld0ltcG9ydEFjY291bnRzKHRleHQpCiAgICAgICAgLnRoZW4oKHJlcykgPT4gewogICAgICAgICAgaWYgKCFjdXJyZW50KCkpIHJldHVybjsKICAgICAgICAgIHBhcnNlZFJlZi5jdXJyZW50ID0geyBlcG9jaDogdmVyc2lvbiwgdGV4dCB9OwogICAgICAgICAgc2V0RmlsZVRleHQodGV4dCk7CiAgICAgICAgICBzZXRQcmV2aWV3KHJlcy5hY2NvdW50cyk7CiAgICAgICAgICBzZXRTZWxlY3RlZChuZXcgU2V0KHJlcy5hY2NvdW50cy5tYXAoKGEpID0+IGEuaW5kZXgpKSk7CiAgICAgICAgfSkKICAgICAgICAuY2F0Y2goKGVycikgPT4gewogICAgICAgICAgaWYgKGN1cnJlbnQoKSkgc2V0RXJyb3IoYXBpLmFzRXJyb3IoZXJyKSk7CiAgICAgICAgfSkKICAgICAgICAuZmluYWxseSgoKSA9PiB7IGlmIChjdXJyZW50KCkpIHNldFBhcnNpbmcoZmFsc2UpOyB9KTsKICAgIH07CiAgICByZWFkZXIucmVhZEFzVGV4dChmaWxlKTsKICB9CgogIGNvbnN0IGFsbFNlbGVjdGVkID0gcHJldmlldy5sZW5ndGggPiAwICYmIHNlbGVjdGVkLnNpemUgPT09IHByZXZpZXcubGVuZ3RoOwoKICBmdW5jdGlvbiB0b2dnbGVBbGwoKSB7CiAgICBpZiAoYnVzeVJlZi5jdXJyZW50KSByZXR1cm47CiAgICBzZXRTZWxlY3RlZChhbGxTZWxlY3RlZCA/IG5ldyBTZXQoKSA6IG5ldyBTZXQocHJldmlldy5tYXAoKGEpID0+IGEuaW5kZXgpKSk7CiAgfQoKICBmdW5jdGlvbiB0b2dnbGUoaW5kZXg6IG51bWJlcikgewogICAgaWYgKGJ1c3lSZWYuY3VycmVudCkgcmV0dXJuOwogICAgc2V0U2VsZWN0ZWQoKHByZXYpID0+IHsKICAgICAgY29uc3QgbmV4dCA9IG5ldyBTZXQocHJldik7CiAgICAgIGlmIChuZXh0LmhhcyhpbmRleCkpIG5leHQuZGVsZXRlKGluZGV4KTsKICAgICAgZWxzZSBuZXh0LmFkZChpbmRleCk7CiAgICAgIHJldHVybiBuZXh0OwogICAgfSk7CiAgfQoKICBhc3luYyBmdW5jdGlvbiBkb0ltcG9ydCgpIHsKICAgIGNvbnN0IHBhcnNlZCA9IHBhcnNlZFJlZi5jdXJyZW50OwogICAgaWYgKGJ1c3lSZWYuY3VycmVudCB8fCBwYXJzaW5nIHx8ICFwYXJzZWQgfHwgcGFyc2VkLmVwb2NoICE9PSBlcG9jaC5jdXJyZW50IHx8IHBhcnNlZC50ZXh0ICE9PSBmaWxlVGV4dCB8fCBzZWxlY3RlZC5zaXplID09PSAwKSByZXR1cm47CiAgICBjb25zdCB2ZXJzaW9uID0gZXBvY2guY3VycmVudDsKICAgIGJ1c3lSZWYuY3VycmVudCA9IHRydWU7CiAgICBzZXRCdXN5KHRydWUpOwogICAgc2V0RXJyb3IoIiIpOwogICAgdHJ5IHsKICAgICAgY29uc3QgcmVzID0gYXdhaXQgYXBpLmltcG9ydEFjY291bnRzKHBhcnNlZC50ZXh0LCBbLi4uc2VsZWN0ZWRdKTsKICAgICAgaWYgKHZlcnNpb24gIT09IGVwb2NoLmN1cnJlbnQpIHJldHVybjsKICAgICAgb25JbXBvcnRlZD8uKHJlcyk7CiAgICAgIGludmFsaWRhdGUoKTsKICAgICAgb25PcGVuQ2hhbmdlKGZhbHNlKTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgaWYgKHZlcnNpb24gPT09IGVwb2NoLmN1cnJlbnQpIHNldEVycm9yKGFwaS5hc0Vycm9yKGUpKTsKICAgIH0gZmluYWxseSB7CiAgICAgIGJ1c3lSZWYuY3VycmVudCA9IGZhbHNlOwogICAgICBzZXRCdXN5KGZhbHNlKTsKICAgIH0KICB9CgogIHJldHVybiAoCiAgICA8RGlhbG9nIG9wZW49e29wZW59IG9uT3BlbkNoYW5nZT17Y2hhbmdlT3Blbn0+CiAgICAgIDxEaWFsb2dDb250ZW50IGNsYXNzTmFtZT0ibWluLXctMCBvdmVyZmxvdy14LWhpZGRlbiI+CiAgICAgICAgPERpYWxvZ0hlYWRlcj4KICAgICAgICAgIDxEaWFsb2dUaXRsZT57dCgi5a+85YWl6LSm5Y+3Iil9PC9EaWFsb2dUaXRsZT4KICAgICAgICAgIDxEaWFsb2dEZXNjcmlwdGlvbj57dCgi6YCJ5oupIEpTT04g5paH5Lu277yM5Yu+6YCJ6KaB5a+85YWl55qE6LSm5Y+344CCIil9PC9EaWFsb2dEZXNjcmlwdGlvbj4KICAgICAgICA8L0RpYWxvZ0hlYWRlcj4KCiAgICAgICAgPGlucHV0CiAgICAgICAgICByZWY9e2ZpbGVJbnB1dFJlZn0KICAgICAgICAgIHR5cGU9ImZpbGUiCiAgICAgICAgICBhY2NlcHQ9Ii5qc29uLGFwcGxpY2F0aW9uL2pzb24iCiAgICAgICAgICBjbGFzc05hbWU9ImhpZGRlbiIKICAgICAgICAgIG9uQ2hhbmdlPXtvbkZpbGVDaGFuZ2V9CiAgICAgICAgICBkaXNhYmxlZD17YnVzeX0KICAgICAgICAvPgoKICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTIiPgogICAgICAgICAgPEJ1dHRvbiB2YXJpYW50PSJvdXRsaW5lIiBvbkNsaWNrPXtjaG9vc2VGaWxlfSBkaXNhYmxlZD17YnVzeX0+CiAgICAgICAgICAgIDxGaWxlVXAgLz4KICAgICAgICAgICAge3QoIumAieaLqeaWh+S7tiIpfQogICAgICAgICAgPC9CdXR0b24+CiAgICAgICAgICB7ZmlsZU5hbWUgJiYgPHNwYW4gY2xhc3NOYW1lPSJ0cnVuY2F0ZSB0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+e2ZpbGVOYW1lfTwvc3Bhbj59CiAgICAgICAgPC9kaXY+CgogICAgICAgIHtwYXJzaW5nICYmICgKICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMiBweS00IHRleHQtc20gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4KICAgICAgICAgICAgPExvYWRlcjIgY2xhc3NOYW1lPSJhbmltYXRlLXNwaW4iIC8+IHt0KCLmraPlnKjop6PmnpDigKYiKX0KICAgICAgICAgIDwvZGl2PgogICAgICAgICl9CgogICAgICAgIHshcGFyc2luZyAmJiBwcmV2aWV3Lmxlbmd0aCA+IDAgJiYgKAogICAgICAgICAgPD4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiB0ZXh0LXNtIj4KICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAgICAgICAgICDlhbEge3ByZXZpZXcubGVuZ3RofSDkuKrotKblj7fvvIzlt7LpgIkge3NlbGVjdGVkLnNpemV9IOS4qgogICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPSJ0ZXh0LXByaW1hcnkgaG92ZXI6dW5kZXJsaW5lIiBvbkNsaWNrPXt0b2dnbGVBbGx9IGRpc2FibGVkPXtidXN5fT4KICAgICAgICAgICAgICAgIHthbGxTZWxlY3RlZCA/IHQoIuWPlua2iOWFqOmAiSIpIDogdCgi5YWo6YCJIil9CiAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibWF4LWgtNTYgc3BhY2UteS0xIG92ZXJmbG93LXktYXV0byBwci0xIj4KICAgICAgICAgICAgICB7cHJldmlldy5tYXAoKGEpID0+ICgKICAgICAgICAgICAgICAgIDxsYWJlbAogICAgICAgICAgICAgICAgICBrZXk9e2EuaW5kZXh9CiAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0iZmxleCBjdXJzb3ItcG9pbnRlciBpdGVtcy1jZW50ZXIgZ2FwLTMgcm91bmRlZC1tZCBib3JkZXIgcHgtMyBweS0yIGhvdmVyOmJnLWFjY2VudC81MCIKICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgPGlucHV0CiAgICAgICAgICAgICAgICAgICAgdHlwZT0iY2hlY2tib3giCiAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJzaXplLTQgYWNjZW50LXByaW1hcnkiCiAgICAgICAgICAgICAgICAgICAgY2hlY2tlZD17c2VsZWN0ZWQuaGFzKGEuaW5kZXgpfQogICAgICAgICAgICAgICAgICAgIGRpc2FibGVkPXtidXN5fQogICAgICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXsoKSA9PiB0b2dnbGUoYS5pbmRleCl9CiAgICAgICAgICAgICAgICAgIC8+CiAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0ibWluLXctMCBmbGV4LTEgdHJ1bmNhdGUgdGV4dC1zbSI+e3ByZXZpZXdMYWJlbChhKX08L3NwYW4+CiAgICAgICAgICAgICAgICAgIHshYS5oYXNUb2tlbiAmJiA8QmFkZ2UgdmFyaWFudD0ib3V0bGluZSI+e3QoIue8uuWwkSB0b2tlbiIpfTwvQmFkZ2U+fQogICAgICAgICAgICAgICAgICB7YS5oYXNUb2tlbiAmJiBhLmVuY3J5cHRlZCAmJiAoCiAgICAgICAgICAgICAgICAgICAgPEJhZGdlIHZhcmlhbnQ9InNlY29uZGFyeSIgdGl0bGU9e3QoIuWKoOWvhuWHreaNru+8muWPr+S7peWIh+aNoui0puWPt++8jOS9huWIt+aWsC/nrb7liLAv56ev5YiG6ZyA6KaB5piO5paHIHRva2VuIil9PgogICAgICAgICAgICAgICAgICAgICAge3QoIuWKoOWvhuWHreaNriIpfQogICAgICAgICAgICAgICAgICAgIDwvQmFkZ2U+CiAgICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgICAgICkpfQogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDwvPgogICAgICAgICl9CgogICAgICAgIHtlcnJvciAmJiAoCiAgICAgICAgICA8QWxlcnQgdmFyaWFudD0iZGVzdHJ1Y3RpdmUiPgogICAgICAgICAgICA8QWxlcnREZXNjcmlwdGlvbj57ZXJyb3J9PC9BbGVydERlc2NyaXB0aW9uPgogICAgICAgICAgPC9BbGVydD4KICAgICAgICApfQoKICAgICAgICA8RGlhbG9nRm9vdGVyPgogICAgICAgICAgPEJ1dHRvbiB2YXJpYW50PSJvdXRsaW5lIiBvbkNsaWNrPXsoKSA9PiBjaGFuZ2VPcGVuKGZhbHNlKX0gZGlzYWJsZWQ9e2J1c3l9PgogICAgICAgICAgICB7dCgi5Y+W5raIIil9CiAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICAgIDxCdXR0b24gb25DbGljaz17ZG9JbXBvcnR9IGRpc2FibGVkPXtidXN5IHx8IHBhcnNpbmcgfHwgc2VsZWN0ZWQuc2l6ZSA9PT0gMH0+CiAgICAgICAgICAgIHtidXN5ID8gdCgi5a+85YWl5Lit4oCmIikgOiB0KCLlr7zlhaXli77pgInotKblj7ciKX0KICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgIDwvRGlhbG9nRm9vdGVyPgogICAgICA8L0RpYWxvZ0NvbnRlbnQ+CiAgICA8L0RpYWxvZz4KICApOwp9Cg==
+import { t } from "@/lib/i18n";
+import { useEffect, useRef, useState } from "react";
+import { FileUp, Loader2 } from "lucide-react";
+
+import { Alert, AlertDescription } from "@/components/ui/alert";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
+import * as api from "@/lib/api";
+import type { ImportPreviewAccount } from "@/lib/types";
+
+interface Props {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  /** 导入完成后回调（参数为导入结果计数）。 */
+  onImported?: (result: { imported: number; skipped: number; overwritten: number }) => void;
+}
+
+/** 导入预览账号展示名（脱敏展示：昵称/邮箱/uid）。 */
+function previewLabel(a: ImportPreviewAccount): string {
+  return a.nickname || a.email || a.uid || t("第 {p0} 项", { p0: (a.index + 1) });
+}
+
+/** 导入账号弹框：选 JSON 文件 → 后端解析预览 → 勾选账号 → 导入合并。 */
+export function ImportAccountsDialog({ open, onOpenChange, onImported }: Props) {
+  const fileInputRef = useRef<HTMLInputElement>(null);
+  const [fileName, setFileName] = useState("");
+  const [fileText, setFileText] = useState("");
+  const [preview, setPreview] = useState<ImportPreviewAccount[]>([]);
+  const [selected, setSelected] = useState<Set<number>>(new Set());
+  const [parsing, setParsing] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const epoch = useRef(0);
+  const busyRef = useRef(false);
+  const readerRef = useRef<FileReader | null>(null);
+  // The approved payload belongs to exactly one preview, never to a pending read.
+  const parsedRef = useRef<{ epoch: number; text: string } | null>(null);
+
+  function invalidate() {
+    epoch.current++;
+    parsedRef.current = null;
+    readerRef.current?.abort();
+    readerRef.current = null;
+  }
+
+  useEffect(() => {
+    invalidate();
+    setFileName("");
+    setFileText("");
+    setPreview([]);
+    setSelected(new Set());
+    setParsing(false);
+    setError("");
+    return invalidate;
+  }, [open]);
+
+  function changeOpen(next: boolean) {
+    if (busyRef.current) return;
+    if (!next) invalidate();
+    onOpenChange(next);
+  }
+
+  function chooseFile() {
+    if (!busyRef.current) fileInputRef.current?.click();
+  }
+
+  function onFileChange(e: React.ChangeEvent<HTMLInputElement>) {
+    const file = e.target.files?.[0];
+    e.target.value = "";
+    if (!file || !open || busyRef.current) return;
+    invalidate();
+    const version = epoch.current;
+    const current = () => version === epoch.current;
+    setFileName(file.name);
+    setFileText("");
+    setPreview([]);
+    setSelected(new Set());
+    setParsing(true);
+    setError("");
+    const reader = new FileReader();
+    readerRef.current = reader;
+    reader.onerror = () => {
+      if (!current()) return;
+      setError(api.asError(reader.error ?? new Error(t("读取文件失败"))));
+      setParsing(false);
+    };
+    reader.onload = () => {
+      if (!current()) return;
+      const text = String(reader.result ?? "");
+      api.previewImportAccounts(text)
+        .then((res) => {
+          if (!current()) return;
+          parsedRef.current = { epoch: version, text };
+          setFileText(text);
+          setPreview(res.accounts);
+          setSelected(new Set(res.accounts.map((a) => a.index)));
+        })
+        .catch((err) => {
+          if (current()) setError(api.asError(err));
+        })
+        .finally(() => { if (current()) setParsing(false); });
+    };
+    reader.readAsText(file);
+  }
+
+  const allSelected = preview.length > 0 && selected.size === preview.length;
+
+  function toggleAll() {
+    if (busyRef.current) return;
+    setSelected(allSelected ? new Set() : new Set(preview.map((a) => a.index)));
+  }
+
+  function toggle(index: number) {
+    if (busyRef.current) return;
+    setSelected((prev) => {
+      const next = new Set(prev);
+      if (next.has(index)) next.delete(index);
+      else next.add(index);
+      return next;
+    });
+  }
+
+  async function doImport() {
+    const parsed = parsedRef.current;
+    if (busyRef.current || parsing || !parsed || parsed.epoch !== epoch.current || parsed.text !== fileText || selected.size === 0) return;
+    const version = epoch.current;
+    busyRef.current = true;
+    setBusy(true);
+    setError("");
+    try {
+      const res = await api.importAccounts(parsed.text, [...selected]);
+      if (version !== epoch.current) return;
+      onImported?.(res);
+      invalidate();
+      onOpenChange(false);
+    } catch (e) {
+      if (version === epoch.current) setError(api.asError(e));
+    } finally {
+      busyRef.current = false;
+      setBusy(false);
+    }
+  }
+
+  return (
+    <Dialog open={open} onOpenChange={changeOpen}>
+      <DialogContent className="min-w-0 overflow-x-hidden">
+        <DialogHeader>
+          <DialogTitle>{t("导入账号")}</DialogTitle>
+          <DialogDescription>{t("选择 JSON 文件，勾选要导入的账号。")}</DialogDescription>
+        </DialogHeader>
+
+        <input
+          ref={fileInputRef}
+          type="file"
+          accept=".json,application/json"
+          className="hidden"
+          onChange={onFileChange}
+          disabled={busy}
+        />
+
+        <div className="flex items-center gap-2">
+          <Button variant="outline" onClick={chooseFile} disabled={busy}>
+            <FileUp />
+            {t("选择文件")}
+          </Button>
+          {fileName && <span className="truncate text-xs text-muted-foreground">{fileName}</span>}
+        </div>
+
+        {parsing && (
+          <div className="flex items-center gap-2 py-4 text-sm text-muted-foreground">
+            <Loader2 className="animate-spin" /> {t("正在解析…")}
+          </div>
+        )}
+
+        {!parsing && preview.length > 0 && (
+          <>
+            <div className="flex items-center justify-between text-sm">
+              <span className="text-muted-foreground">
+                共 {preview.length} 个账号，已选 {selected.size} 个
+              </span>
+              <button type="button" className="text-primary hover:underline" onClick={toggleAll} disabled={busy}>
+                {allSelected ? t("取消全选") : t("全选")}
+              </button>
+            </div>
+            <div className="max-h-56 space-y-1 overflow-y-auto pr-1">
+              {preview.map((a) => (
+                <label
+                  key={a.index}
+                  className="flex cursor-pointer items-center gap-3 rounded-md border px-3 py-2 hover:bg-accent/50"
+                >
+                  <input
+                    type="checkbox"
+                    className="size-4 accent-primary"
+                    checked={selected.has(a.index)}
+                    disabled={busy}
+                    onChange={() => toggle(a.index)}
+                  />
+                  <span className="min-w-0 flex-1 truncate text-sm">{previewLabel(a)}</span>
+                  {!a.hasToken && <Badge variant="outline">{t("缺少 token")}</Badge>}
+                  {a.hasToken && a.encrypted && (
+                    <Badge variant="secondary" title={t("加密凭据：可以切换账号，但刷新/签到/积分需要明文 token")}>
+                      {t("加密凭据")}
+                    </Badge>
+                  )}
+                </label>
+              ))}
+            </div>
+          </>
+        )}
+
+        {error && (
+          <Alert variant="destructive">
+            <AlertDescription>{error}</AlertDescription>
+          </Alert>
+        )}
+
+        <DialogFooter>
+          <Button variant="outline" onClick={() => changeOpen(false)} disabled={busy}>
+            {t("取消")}
+          </Button>
+          <Button onClick={doImport} disabled={busy || parsing || selected.size === 0}>
+            {busy ? t("导入中…") : t("导入勾选账号")}
+          </Button>
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>
+  );
+}

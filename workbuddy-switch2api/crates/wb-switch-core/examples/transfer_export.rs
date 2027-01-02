@@ -1,1 +1,91 @@
-Ly8hIOerr+WIsOerr+WvvOWHuuS4gOS4quecn+WunueahOi/geenu+WMhe+8jOW5tuaJk+WNsOe7k+aenOS+m+WklumDqO+8iFB5dGhvbiB6aXBmaWxl77yJ5qCh6aqM44CCCi8vIQovLyEgYGNhcmdvIHJ1biAtLXJlbGVhc2UgLXAgd2Itc3dpdGNoLWNvcmUgLS1leGFtcGxlIHRyYW5zZmVyX2V4cG9ydCAtLSBbc2x1Z3xhdXRvXSBbb3V0LnppcF0gWy0td2l0aC1jb25maWddCgp1c2Ugc3RkOjpwYXRoOjpQYXRoQnVmOwoKdXNlIHdiX3N3aXRjaF9jb3JlOjptb2R1bGVzOjplZGl0aW9uOjpFZGl0aW9uOwp1c2Ugd2Jfc3dpdGNoX2NvcmU6Om1vZHVsZXM6OnRyYW5zZmVyOjp7c2VsZiwgRXhwb3J0T3B0aW9uc307CgpmbiBtYihuOiB1NjQpIC0+IFN0cmluZyB7CiAgICBmb3JtYXQhKCJ7Oi4yfSBNQiIsIG4gYXMgZjY0IC8gMTAyNC4wIC8gMTAyNC4wKQp9CgpmbiBtYWluKCkgewogICAgbGV0IGFyZ3M6IFZlYzxTdHJpbmc+ID0gc3RkOjplbnY6OmFyZ3MoKS5za2lwKDEpLmNvbGxlY3QoKTsKICAgIGxldCB3aXRoX2NvbmZpZyA9IGFyZ3MuaXRlcigpLmFueSh8YXwgYSA9PSAiLS13aXRoLWNvbmZpZyIpOwogICAgLy8g5Yet6K+B5Y2V54us5byA5YWz77ya6buY6K6k5LiN5bim77yI5YyF6YeM5bCx5piv5piO5paHIEpXVO+8jOS4jeivpemhuuaJi+W4puWHuuWOu++8iQogICAgbGV0IHdpdGhfY3JlZCA9IGFyZ3MuaXRlcigpLmFueSh8YXwgYSA9PSAiLS13aXRoLWNyZWQiKTsKICAgIC8vIOWHreivgeWNleeLrOW8gOWFs++8mum7mOiupOS4jeW4pu+8iOWMhemHjOWwseaYr+aYjuaWhyBKV1TvvIzkuI3or6XpobrmiYvluKblh7rljrvvvIkKICAgIGxldCBwb3NpdGlvbmFsOiBWZWM8JlN0cmluZz4gPSBhcmdzLml0ZXIoKS5maWx0ZXIofGF8ICFhLnN0YXJ0c193aXRoKCItLSIpKS5jb2xsZWN0KCk7CgogICAgbGV0IGVkaXRpb24gPSBFZGl0aW9uOjpEb21lc3RpYzsKICAgIGxldCBzY2FuID0gdHJhbnNmZXI6OnNjYW5fZXhwb3J0YWJsZShlZGl0aW9uKTsKCiAgICAvLyDmjJHkuIDkuKrmnIDlsI/kvYbpnZ7nqbrnmoTlt6XkvZzljLrlgZrpqozor4HvvIjlv6vvvIkKICAgIGxldCBzbHVnID0gbWF0Y2ggcG9zaXRpb25hbC5maXJzdCgpIHsKICAgICAgICBTb21lKHMpIGlmIHMuYXNfc3RyKCkgIT0gImF1dG8iID0+ICgqcykuY2xvbmUoKSwKICAgICAgICBfID0+IHsKICAgICAgICAgICAgbGV0IHdzID0gc2Nhblsid29ya3NwYWNlcyJdLmFzX2FycmF5KCkuY2xvbmVkKCkudW53cmFwX29yX2RlZmF1bHQoKTsKICAgICAgICAgICAgbGV0IG11dCBjYW5kOiBWZWM8Xz4gPSB3cwogICAgICAgICAgICAgICAgLml0ZXIoKQogICAgICAgICAgICAgICAgLmZpbHRlcih8d3wgd1sic2Vzc2lvbnMiXS5hc191NjQoKS51bndyYXBfb3IoMCkgPiAwKQogICAgICAgICAgICAgICAgLmNvbGxlY3QoKTsKICAgICAgICAgICAgY2FuZC5zb3J0X2J5X2tleSh8d3wgd1siYnl0ZXMiXS5hc191NjQoKS51bndyYXBfb3IodTY0OjpNQVgpKTsKICAgICAgICAgICAgbWF0Y2ggY2FuZC5maXJzdCgpIHsKICAgICAgICAgICAgICAgIFNvbWUodykgPT4gd1sic2x1ZyJdLmFzX3N0cigpLnVud3JhcF9vcigiIikudG9fc3RyaW5nKCksCiAgICAgICAgICAgICAgICBOb25lID0+IHsKICAgICAgICAgICAgICAgICAgICBlcHJpbnRsbiEoIuayoeacieWPr+eUqOeahOW3peS9nOWMuiIpOwogICAgICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH07CiAgICBwcmludGxuISgi6YCJ5Lit5bel5L2c5Yy6OiB7c2x1Z30iKTsKCiAgICBsZXQgb3V0ID0gcG9zaXRpb25hbAogICAgICAgIC5nZXQoMSkKICAgICAgICAubWFwKFBhdGhCdWY6OmZyb20pCiAgICAgICAgLnVud3JhcF9vcl9lbHNlKHx8IFBhdGhCdWY6OmZyb20oIkY6L3RtcC90cmFuc2Zlci10ZXN0LnppcCIpKTsKICAgIGlmIG91dC5leGlzdHMoKSB7CiAgICAgICAgc3RkOjpmczo6cmVtb3ZlX2ZpbGUoJm91dCkub2soKTsKICAgIH0KCiAgICBsZXQgb3B0cyA9IEV4cG9ydE9wdGlvbnMgewogICAgICAgIHNsdWdzOiB2ZWMhW3NsdWcuY2xvbmUoKV0sCiAgICAgICAgaW5jbHVkZV9jb25maWc6IHdpdGhfY29uZmlnLAogICAgICAgIGluY2x1ZGVfcGx1Z2luczogZmFsc2UsCiAgICAgICAgaW5jbHVkZV9maWxlX2hpc3Rvcnk6IGZhbHNlLAogICAgICAgIGluY2x1ZGVfd29ya3NwYWNlX3NuYXBzaG90czogZmFsc2UsCiAgICAgICAgaW5jbHVkZV9jcmVkZW50aWFsczogd2l0aF9jcmVkLAogICAgfTsKICAgIHByaW50bG4hKAogICAgICAgICLpgInpobk6IGNvbmZpZz17fSBjcmVkZW50aWFscz17fSIsCiAgICAgICAgb3B0cy5pbmNsdWRlX2NvbmZpZywgb3B0cy5pbmNsdWRlX2NyZWRlbnRpYWxzCiAgICApOwoKICAgIGxldCB0MCA9IHN0ZDo6dGltZTo6SW5zdGFudDo6bm93KCk7CiAgICBtYXRjaCB0cmFuc2Zlcjo6ZXhwb3J0X2J1bmRsZShlZGl0aW9uLCAmb3B0cywgJm91dCkgewogICAgICAgIE9rKHIpID0+IHsKICAgICAgICAgICAgcHJpbnRsbiEoIlxu5a+85Ye65oiQ5Yqf77yI6ICX5pe2IHs6LjF9c++8iSIsIHQwLmVsYXBzZWQoKS5hc19zZWNzX2Y2NCgpKTsKICAgICAgICAgICAgcHJpbnRsbiEoIiAg5YyF6Lev5b6EICAge30iLCByWyJwYXRoIl0uYXNfc3RyKCkudW53cmFwX29yKCI/IikpOwogICAgICAgICAgICBwcmludGxuISgiICDljIXlpKflsI8gICB7fSIsIG1iKHJbImJ5dGVzIl0uYXNfdTY0KCkudW53cmFwX29yKDApKSk7CiAgICAgICAgICAgIHByaW50bG4hKCIgIOWOn+Wni+S9k+enryB7fSIsIG1iKHJbInJhd0J5dGVzIl0uYXNfdTY0KCkudW53cmFwX29yKDApKSk7CiAgICAgICAgICAgIHByaW50bG4hKCIgIOS8muivnSAgICAge30iLCByWyJzZXNzaW9ucyJdLmFzX3U2NCgpLnVud3JhcF9vcigwKSk7CiAgICAgICAgICAgIHByaW50bG4hKCIgIOmZhOS7tiAgICAge30iLCByWyJibG9icyJdLmFzX3U2NCgpLnVud3JhcF9vcigwKSk7CiAgICAgICAgICAgIHByaW50bG4hKCIgIOadoeebriAgICAge30iLCByWyJmaWxlcyJdLmFzX3U2NCgpLnVud3JhcF9vcigwKSk7CiAgICAgICAgICAgIGlmIGxldCBTb21lKHNrKSA9IHJbInNraXBwZWQiXS5hc19hcnJheSgpIHsKICAgICAgICAgICAgICAgIGlmICFzay5pc19lbXB0eSgpIHsKICAgICAgICAgICAgICAgICAgICBwcmludGxuISgiICDot7Pov4cgICAgIHt9IOS4qiIsIHNrLmxlbigpKTsKICAgICAgICAgICAgICAgICAgICBmb3IgcyBpbiBzay5pdGVyKCkudGFrZSg1KSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHByaW50bG4hKCIgICAgICAgICAgIHt9Iiwgcy5hc19zdHIoKS51bndyYXBfb3IoIj8iKSk7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIEVycihlKSA9PiB7CiAgICAgICAgICAgIGVwcmludGxuISgiXG7lr7zlh7rlpLHotKU6IHtlfSIpOwogICAgICAgICAgICBzdGQ6OnByb2Nlc3M6OmV4aXQoMSk7CiAgICAgICAgfQogICAgfQp9Cg==
+//! 端到端导出一个真实的迁移包，并打印结果供外部（Python zipfile）校验。
+//!
+//! `cargo run --release -p wb-switch-core --example transfer_export -- [slug|auto] [out.zip] [--with-config]
+
+use std::path::PathBuf;
+
+use wb_switch_core::modules::edition::Edition;
+use wb_switch_core::modules::transfer::{self, ExportOptions};
+
+fn mb(n: u64) -> String {
+    format!("{:.2} MB", n as f64 / 1024.0 / 1024.0)
+}
+
+fn main() {
+    let args: Vec<String> = std::env::args().skip(1).collect();
+    let with_config = args.iter().any(|a| a == "--with-config");
+    // 凭证单独开关：默认不带（包里就是明文 JWT，不该顺手带出去）
+    let with_cred = args.iter().any(|a| a == "--with-cred");
+    // 凭证单独开关：默认不带（包里就是明文 JWT，不该顺手带出去）
+    let positional: Vec<&String> = args.iter().filter(|a| !a.starts_with("--")).collect();
+
+    let edition = Edition::Domestic;
+    let scan = transfer::scan_exportable(edition);
+
+    // 挑一个最小但非空的工作区做验证（快）
+    let slug = match positional.first() {
+        Some(s) if s.as_str() != "auto" => (*s).clone(),
+        _ => {
+            let ws = scan["workspaces"].as_array().cloned().unwrap_or_default();
+            let mut cand: Vec<_> = ws
+                .iter()
+                .filter(|w| w["sessions"].as_u64().unwrap_or(0) > 0)
+                .collect();
+            cand.sort_by_key(|w| w["bytes"].as_u64().unwrap_or(u64::MAX));
+            match cand.first() {
+                Some(w) => w["slug"].as_str().unwrap_or("").to_string(),
+                None => {
+                    eprintln!("没有可用的工作区");
+                    return;
+                }
+            }
+        }
+    };
+    println!("选中工作区: {slug}");
+
+    let out = positional
+        .get(1)
+        .map(PathBuf::from)
+        .unwrap_or_else(|| PathBuf::from("F:/tmp/transfer-test.zip"));
+    if out.exists() {
+        std::fs::remove_file(&out).ok();
+    }
+
+    let opts = ExportOptions {
+        slugs: vec![slug.clone()],
+        include_config: with_config,
+        include_plugins: false,
+        include_file_history: false,
+        include_workspace_snapshots: false,
+        include_credentials: with_cred,
+    };
+    println!(
+        "选项: config={} credentials={}",
+        opts.include_config, opts.include_credentials
+    );
+
+    let t0 = std::time::Instant::now();
+    match transfer::export_bundle(edition, &opts, &out) {
+        Ok(r) => {
+            println!("\n导出成功（耗时 {:.1}s）", t0.elapsed().as_secs_f64());
+            println!("  包路径   {}", r["path"].as_str().unwrap_or("?"));
+            println!("  包大小   {}", mb(r["bytes"].as_u64().unwrap_or(0)));
+            println!("  原始体积 {}", mb(r["rawBytes"].as_u64().unwrap_or(0)));
+            println!("  会话     {}", r["sessions"].as_u64().unwrap_or(0));
+            println!("  附件     {}", r["blobs"].as_u64().unwrap_or(0));
+            println!("  条目     {}", r["files"].as_u64().unwrap_or(0));
+            if let Some(sk) = r["skipped"].as_array() {
+                if !sk.is_empty() {
+                    println!("  跳过     {} 个", sk.len());
+                    for s in sk.iter().take(5) {
+                        println!("           {}", s.as_str().unwrap_or("?"));
+                    }
+                }
+            }
+        }
+        Err(e) => {
+            eprintln!("\n导出失败: {e}");
+            std::process::exit(1);
+        }
+    }
+}

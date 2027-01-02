@@ -1,1 +1,64 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovLyBDb2RlQnVkZHkgQ0xJIGFwaUtleUhlbHBlciBmb3Igd2Itc3dpdGNoLgovLwovLyDlj6rmiorlvZPliY3pgInkuK3otKblj7fnmoQgdG9rZW7vvIhCZWFyZXIgeHh477yJ5omT5Y2w5YiwIHN0ZG91dO+8jENvZGVCdWRkeSBDTEkg5Lya5oqK5a6DCi8vIOS9nOS4uiBBdXRob3JpemF0aW9uIOWktOS9v+eUqOOAguW9k+WJjemAieS4rei0puWPt+eUsSB3Yi1zd2l0Y2gg5YaZ5YWlCi8vIH4vLmNvZGVidWRkeS1yb3RhdGUvc3RhdGUuanNvbu+8iGFjdGl2ZUFjY291bnRJZCAvIGFjdGl2ZSDntKLlvJXvvInjgIIKLy8KLy8g55SoIE5vZGUg5a6e546w77yaQ29kZUJ1ZGR5IENMSSDmnKzouqvlsLHmmK8gTm9kZSDlupTnlKjvvIhucG0g5a6J6KOF77yMc2hlYmFuZyDlkIzmoLfmmK8KLy8gIyEvdXNyL2Jpbi9lbnYgbm9kZe+8ie+8jGhlbHBlciDnlLEgQ0xJIOaLiei1t+aXtiBub2RlIOW/heeEtuWPr+eUqOKAlOKAlOeUqOaIt+S4jemcgOimgeWuieijhQovLyBQeXRob24g562J5Lu75L2V6aKd5aSW546v5aKD44CCCiJ1c2Ugc3RyaWN0IjsKCmNvbnN0IGZzID0gcmVxdWlyZSgiZnMiKTsKY29uc3Qgb3MgPSByZXF1aXJlKCJvcyIpOwpjb25zdCBwYXRoID0gcmVxdWlyZSgicGF0aCIpOwoKY29uc3Qgcm90YXRlRGlyID0gcHJvY2Vzcy5lbnYuQ09ERUJVRERZX1JPVEFURV9ESVIgfHwgcGF0aC5qb2luKG9zLmhvbWVkaXIoKSwgIi5jb2RlYnVkZHktcm90YXRlIik7CmNvbnN0IGFjY291bnRzRmlsZSA9CiAgcHJvY2Vzcy5lbnYuV0JfU1dJVENIX0FDQ09VTlRTX0ZJTEUgfHwgcGF0aC5qb2luKG9zLmhvbWVkaXIoKSwgIi53Yi1zd2l0Y2giLCAiYWNjb3VudHMuanNvbiIpOwpjb25zdCBzdGF0ZUZpbGUgPSBwYXRoLmpvaW4ocm90YXRlRGlyLCAic3RhdGUuanNvbiIpOwoKZnVuY3Rpb24gZmFpbChtZXNzYWdlKSB7CiAgcHJvY2Vzcy5zdGRlcnIud3JpdGUoYHdiLXN3aXRjaDogJHttZXNzYWdlfVxuYCk7CiAgcHJvY2Vzcy5leGl0KDEpOwp9CgpmdW5jdGlvbiByZWFkSnNvbihmaWxlLCBmYWxsYmFjaykgewogIHRyeSB7CiAgICBjb25zdCB0ZXh0ID0gZnMucmVhZEZpbGVTeW5jKGZpbGUsICJ1dGY4IikucmVwbGFjZSgvXlx1RkVGRi8sICIiKTsKICAgIHJldHVybiBKU09OLnBhcnNlKHRleHQpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIGZhbGxiYWNrOwogIH0KfQoKY29uc3QgYWNjb3VudHMgPSByZWFkSnNvbihhY2NvdW50c0ZpbGUsIG51bGwpOwppZiAoIUFycmF5LmlzQXJyYXkoYWNjb3VudHMpIHx8IGFjY291bnRzLmxlbmd0aCA9PT0gMCkgewogIGZhaWwoIm5vIGFjY291bnRzIGF2YWlsYWJsZSIpOwp9CgpsZXQgc3RhdGUgPSByZWFkSnNvbihzdGF0ZUZpbGUsIHt9KTsKaWYgKHR5cGVvZiBzdGF0ZSAhPT0gIm9iamVjdCIgfHwgc3RhdGUgPT09IG51bGwgfHwgQXJyYXkuaXNBcnJheShzdGF0ZSkpIHsKICBzdGF0ZSA9IHt9Owp9CgpmdW5jdGlvbiByZXNvbHZlSW5kZXgoc3RhdGUsIGFjY291bnRzKSB7CiAgbGV0IGluZGV4ID0gMDsKICBjb25zdCBhY3RpdmVJZCA9IHR5cGVvZiBzdGF0ZS5hY3RpdmVBY2NvdW50SWQgPT09ICJzdHJpbmciID8gc3RhdGUuYWN0aXZlQWNjb3VudElkIDogIiI7CiAgaWYgKGFjdGl2ZUlkKSB7CiAgICBjb25zdCBmb3VuZCA9IGFjY291bnRzLmZpbmRJbmRleCgoYWNjb3VudCkgPT4gYWNjb3VudCAmJiBhY2NvdW50LmlkID09PSBhY3RpdmVJZCk7CiAgICBpZiAoZm91bmQgIT09IC0xKSByZXR1cm4gZm91bmQ7CiAgfQogIGNvbnN0IGxlZ2FjeSA9IE51bWJlci5wYXJzZUludChzdGF0ZS5hY3RpdmUsIDEwKTsKICBpZiAoTnVtYmVyLmlzRmluaXRlKGxlZ2FjeSkpIGluZGV4ID0gbGVnYWN5OwogIHJldHVybiAoKGluZGV4ICUgYWNjb3VudHMubGVuZ3RoKSArIGFjY291bnRzLmxlbmd0aCkgJSBhY2NvdW50cy5sZW5ndGg7Cn0KCmNvbnN0IGluZGV4ID0gcmVzb2x2ZUluZGV4KHN0YXRlLCBhY2NvdW50cyk7CmNvbnN0IGFjY291bnQgPSBhY2NvdW50c1tpbmRleF07CmNvbnN0IHRva2VuID0gYWNjb3VudCAmJiB0eXBlb2YgYWNjb3VudC5hY2Nlc3NfdG9rZW4gPT09ICJzdHJpbmciID8gYWNjb3VudC5hY2Nlc3NfdG9rZW4udHJpbSgpIDogIiI7CmlmICghdG9rZW4pIHsKICBmYWlsKCJzZWxlY3RlZCBhY2NvdW50IGhhcyBubyBhY2Nlc3MgdG9rZW4iKTsKfQpwcm9jZXNzLnN0ZG91dC53cml0ZShgQmVhcmVyICR7dG9rZW59XG5gKTsK
+#!/usr/bin/env node
+// CodeBuddy CLI apiKeyHelper for wb-switch.
+//
+// 只把当前选中账号的 token（Bearer xxx）打印到 stdout，CodeBuddy CLI 会把它
+// 作为 Authorization 头使用。当前选中账号由 wb-switch 写入
+// ~/.codebuddy-rotate/state.json（activeAccountId / active 索引）。
+//
+// 用 Node 实现：CodeBuddy CLI 本身就是 Node 应用（npm 安装，shebang 同样是
+// #!/usr/bin/env node），helper 由 CLI 拉起时 node 必然可用——用户不需要安装
+// Python 等任何额外环境。
+"use strict";
+
+const fs = require("fs");
+const os = require("os");
+const path = require("path");
+
+const rotateDir = process.env.CODEBUDDY_ROTATE_DIR || path.join(os.homedir(), ".codebuddy-rotate");
+const accountsFile =
+  process.env.WB_SWITCH_ACCOUNTS_FILE || path.join(os.homedir(), ".wb-switch", "accounts.json");
+const stateFile = path.join(rotateDir, "state.json");
+
+function fail(message) {
+  process.stderr.write(`wb-switch: ${message}\n`);
+  process.exit(1);
+}
+
+function readJson(file, fallback) {
+  try {
+    const text = fs.readFileSync(file, "utf8").replace(/^\uFEFF/, "");
+    return JSON.parse(text);
+  } catch {
+    return fallback;
+  }
+}
+
+const accounts = readJson(accountsFile, null);
+if (!Array.isArray(accounts) || accounts.length === 0) {
+  fail("no accounts available");
+}
+
+let state = readJson(stateFile, {});
+if (typeof state !== "object" || state === null || Array.isArray(state)) {
+  state = {};
+}
+
+function resolveIndex(state, accounts) {
+  let index = 0;
+  const activeId = typeof state.activeAccountId === "string" ? state.activeAccountId : "";
+  if (activeId) {
+    const found = accounts.findIndex((account) => account && account.id === activeId);
+    if (found !== -1) return found;
+  }
+  const legacy = Number.parseInt(state.active, 10);
+  if (Number.isFinite(legacy)) index = legacy;
+  return ((index % accounts.length) + accounts.length) % accounts.length;
+}
+
+const index = resolveIndex(state, accounts);
+const account = accounts[index];
+const token = account && typeof account.access_token === "string" ? account.access_token.trim() : "";
+if (!token) {
+  fail("selected account has no access token");
+}
+process.stdout.write(`Bearer ${token}\n`);

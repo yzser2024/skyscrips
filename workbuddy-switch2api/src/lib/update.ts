@@ -1,1 +1,29 @@
-ZXhwb3J0IGNvbnN0IEdJVEhVQl9PV05FUiA9ICJjdi1zdXBlcmRpbmciOwpleHBvcnQgY29uc3QgR0lUSFVCX1JFUE8gPSAiV29ya0J1ZGR5LVN3aXRjaDJhcGkiOwpleHBvcnQgY29uc3QgR0lUSFVCX1JFUE9TSVRPUllfVVJMID0gYGh0dHBzOi8vZ2l0aHViLmNvbS8ke0dJVEhVQl9PV05FUn0vJHtHSVRIVUJfUkVQT31gOwpleHBvcnQgY29uc3QgR0lUSFVCX1JFTEVBU0VfVVJMID0gYCR7R0lUSFVCX1JFUE9TSVRPUllfVVJMfS9yZWxlYXNlcy9sYXRlc3RgOwoKLyoqIFByZXNlcnZlIGFuIGV4cGxpY2l0bHkgY2xlYXJlZCBwcm94eSBzbyB0aGUgYmFja2VuZCBkb2VzIG5vdCByZXVzZSBhIHNhdmVkIG9uZS4gKi8KZXhwb3J0IGZ1bmN0aW9uIHVwZGF0ZUNoZWNrUHJveHlBcmcocHJveHk/OiBzdHJpbmcpOiBzdHJpbmcgfCBudWxsIHsKICByZXR1cm4gcHJveHkgPT09IHVuZGVmaW5lZCA/IG51bGwgOiBwcm94eS50cmltKCk7Cn0KCi8qKiBNYW51YWwgY2hlY2tzIGFuZCBpbnN0YWxsYXRpb24gdXNlIHRoZSBzYW1lIGV4cGxpY2l0IHByb3h5OyBzdGFydHVwIHVzZXMgc2F2ZWQgY29uZmlnLiAqLwpleHBvcnQgZnVuY3Rpb24gcmVzb2x2ZVVwZGF0ZVByb3h5KAogIGV4cGxpY2l0UHJveHk6IHN0cmluZyB8IHVuZGVmaW5lZCwKICBjb25maWd1cmVkUHJveHk6IHN0cmluZyB8IHVuZGVmaW5lZCwKKTogc3RyaW5nIHwgdW5kZWZpbmVkIHsKICBjb25zdCBzZWxlY3RlZCA9IGV4cGxpY2l0UHJveHkgPT09IHVuZGVmaW5lZCA/IGNvbmZpZ3VyZWRQcm94eSA6IGV4cGxpY2l0UHJveHk7CiAgcmV0dXJuIHNlbGVjdGVkPy50cmltKCkgfHwgdW5kZWZpbmVkOwp9CgovKiog5Zyo5qGM6Z2i56uv6YCa6L+HIFRhdXJpIG9wZW5lciDmiZPlvIDvvIzlnKggd2VidWkg56uv5omT5byA5paw5qCH562+6aG144CCICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBvcGVuUmVsZWFzZVVybCh1cmwgPSBHSVRIVUJfUkVMRUFTRV9VUkwpOiBQcm9taXNlPHZvaWQ+IHsKICBjb25zdCBpc1dlYnVpID0gdHlwZW9mIHdpbmRvdyAhPT0gInVuZGVmaW5lZCIgJiYgISgiX19UQVVSSV9JTlRFUk5BTFNfXyIgaW4gd2luZG93KTsKICBpZiAoaXNXZWJ1aSkgewogICAgd2luZG93Lm9wZW4odXJsLCAiX2JsYW5rIiwgIm5vb3BlbmVyLG5vcmVmZXJyZXIiKTsKICAgIHJldHVybjsKICB9CiAgY29uc3QgeyBvcGVuVXJsIH0gPSBhd2FpdCBpbXBvcnQoIkB0YXVyaS1hcHBzL3BsdWdpbi1vcGVuZXIiKTsKICBhd2FpdCBvcGVuVXJsKHVybCk7Cn0K
+export const GITHUB_OWNER = "cv-superding";
+export const GITHUB_REPO = "WorkBuddy-Switch2api";
+export const GITHUB_REPOSITORY_URL = `https://github.com/${GITHUB_OWNER}/${GITHUB_REPO}`;
+export const GITHUB_RELEASE_URL = `${GITHUB_REPOSITORY_URL}/releases/latest`;
+
+/** Preserve an explicitly cleared proxy so the backend does not reuse a saved one. */
+export function updateCheckProxyArg(proxy?: string): string | null {
+  return proxy === undefined ? null : proxy.trim();
+}
+
+/** Manual checks and installation use the same explicit proxy; startup uses saved config. */
+export function resolveUpdateProxy(
+  explicitProxy: string | undefined,
+  configuredProxy: string | undefined,
+): string | undefined {
+  const selected = explicitProxy === undefined ? configuredProxy : explicitProxy;
+  return selected?.trim() || undefined;
+}
+
+/** 在桌面端通过 Tauri opener 打开，在 webui 端打开新标签页。 */
+export async function openReleaseUrl(url = GITHUB_RELEASE_URL): Promise<void> {
+  const isWebui = typeof window !== "undefined" && !("__TAURI_INTERNALS__" in window);
+  if (isWebui) {
+    window.open(url, "_blank", "noopener,noreferrer");
+    return;
+  }
+  const { openUrl } = await import("@tauri-apps/plugin-opener");
+  await openUrl(url);
+}

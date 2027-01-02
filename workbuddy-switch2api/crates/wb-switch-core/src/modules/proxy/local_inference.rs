@@ -1,1 +1,226 @@
-Ly8hIE9wZW5BSS1jb21wYXRpYmxlIGluZmVyZW5jZSBvbiB0aGUgcHJveHkgaG9zdC4gTm8gY2FsbGVyLXN1cHBsaWVkIFVSTHMgb3IgaGVhZGVycy4KdXNlIHN1cGVyOjoqOwoKY29uc3QgU0VSVklDRVM6IFsoJnN0ciwgdTE2KTsgMl0gPSBbKCJvbGxhbWEiLCAxMTQzNCksICgibG1zdHVkaW8iLCAxMjM0KV07CgpmbiBzZXJ2aWNlcyhyb3V0aW5nOiAmTW9kZWxSb3V0aW5nKSAtPiBpbXBsIEl0ZXJhdG9yPEl0ZW0gPSAoJidzdGF0aWMgc3RyLCB1MTYpPiArICdfIHsKICAgIGxldCBzZXJ2aWNlcyA9IFNFUlZJQ0VTOwogICAgI1tjZmcodGVzdCldCiAgICBsZXQgc2VydmljZXMgPSBbKCJvbGxhbWEiLCByb3V0aW5nLnRlc3Rfb2xsYW1hX3BvcnQudW53cmFwX29yKHNlcnZpY2VzWzBdLjEpKSwgc2VydmljZXNbMV1dOwogICAgc2VydmljZXMuaW50b19pdGVyKCkuZmlsdGVyKHwobmFtZSwgXyl8IHsKICAgICAgICByb3V0aW5nLmhhc19sb2NhbCgpICYmIG1hdGNoICpuYW1lIHsKICAgICAgICAgICAgIm9sbGFtYSIgPT4gcm91dGluZy5vbGxhbWEsCiAgICAgICAgICAgICJsbXN0dWRpbyIgPT4gcm91dGluZy5sbXN0dWRpbywKICAgICAgICAgICAgXyA9PiBmYWxzZSwKICAgICAgICB9CiAgICB9KQp9CgpwdWIoc3VwZXIpIGZuIGlzX2xvY2FsKGlkOiAmc3RyKSAtPiBib29sIHsKICAgIGlkLnN0YXJ0c193aXRoKCJvbGxhbWEvIikgfHwgaWQuc3RhcnRzX3dpdGgoImxtc3R1ZGlvLyIpCn0KCmZuIHZhbGlkX25hbWUobmFtZTogJnN0cikgLT4gYm9vbCB7CiAgICBpZiBuYW1lLmlzX2VtcHR5KCkgfHwgbmFtZS5sZW4oKSA+IDUxMiB8fCBuYW1lLnRyaW0oKSAhPSBuYW1lIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgICBsZXQgbG93ZXIgPSBuYW1lLnRvX2FzY2lpX2xvd2VyY2FzZSgpOwogICAgIW5hbWUuY2hhcnMoKS5hbnkoY2hhcjo6aXNfY29udHJvbCkgJiYgIWxvd2VyLmNvbnRhaW5zKCI6Y2xvdWQiKSAmJiAhbG93ZXIuY29udGFpbnMoIi1jbG91ZCIpCn0KCmZuIHRhcmdldDwnYT4ocm91dGluZzogJk1vZGVsUm91dGluZywgaWQ6ICYnYSBzdHIpIC0+IE9wdGlvbjwodTE2LCAmJ2Egc3RyKT4gewogICAgbGV0IChwcm92aWRlciwgbmFtZSkgPSBpZC5zcGxpdF9vbmNlKCcvJyk/OwogICAgbGV0IChfLCBwb3J0KSA9IHNlcnZpY2VzKHJvdXRpbmcpLmZpbmQofChwLCBfKXwgKnAgPT0gcHJvdmlkZXIpPzsKICAgIHZhbGlkX25hbWUobmFtZSkudGhlbl9zb21lKChwb3J0LCBuYW1lKSkKfQoKaW1wbCBNb2RlbFJvdXRpbmcgewogICAgLy8vIExvY2FsIG1vZGVsIG5hbWVzIHVzZSB0aGUgcHJvdmlkZXIncyBieXRlIGxpbWl0LCBleGNsdWRpbmcgdGhlIHJvdXRpbmcgcHJlZml4LgogICAgcHViIGZuIGFjY2VwdHNfaW1wb3J0X2lkKCZzZWxmLCBpZDogJnN0cikgLT4gYm9vbCB7CiAgICAgICAgaWYgaXNfbG9jYWwoaWQpIHsKICAgICAgICAgICAgdGFyZ2V0KHNlbGYsIGlkKS5pc19zb21lKCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAhaWQuaXNfZW1wdHkoKSAmJiBpZC5sZW4oKSA8PSAyNTYgJiYgaWQudHJpbSgpID09IGlkCiAgICAgICAgfQogICAgfQp9CgpwdWIoc3VwZXIpIGZuIHZhbGlkYXRlKGNmZzogJlByb3h5Q29uZmlnKSAtPiBSZXN1bHQ8KCksIFN0cmluZz4gewogICAgZm9yIGVkaXRpb24gaW4gRWRpdGlvbjo6QUxMIHsKICAgICAgICBsZXQgcm91dGUgPSAmY2ZnLmVuZHBvaW50KGVkaXRpb24pLm1vZGVsX3JvdXRpbmc7CiAgICAgICAgaWYgcm91dGUubW9kZSA9PSBSb3V0aW5nTW9kZTo6TG9jYWwgJiYgIXJvdXRlLmhhc19sb2NhbCgpIHsKICAgICAgICAgICAgcmV0dXJuIEVycigi57qv5pys5Zyw5qih5byP6K+36Iez5bCR5ZCv55So5LiA6aG55pys5py65pyN5YqhIi5pbnRvKCkpOwogICAgICAgIH0KICAgICAgICBsZXQgcHJlZmVycmVkID0gcm91dGUubG9jYWxfbW9kZWwudHJpbSgpOwogICAgICAgIGlmIHJvdXRlLmhhc19sb2NhbCgpICYmICFwcmVmZXJyZWQuaXNfZW1wdHkoKSAmJiB0YXJnZXQocm91dGUsIHByZWZlcnJlZCkuaXNfbm9uZSgpIHsKICAgICAgICAgICAgcmV0dXJuIEVycigi6aaW6YCJ5pys5Zyw5qih5Z6L6ZyA5bGe5LqO5bey5ZCv55So55qE5pys5py65pyN5YqhIi5pbnRvKCkpOwogICAgICAgIH0KICAgICAgICBmb3IgKF8sIHBvcnQpIGluIHNlcnZpY2VzKHJvdXRlKSB7CiAgICAgICAgICAgIGZvciBvdGhlciBpbiBFZGl0aW9uOjpBTEwgewogICAgICAgICAgICAgICAgbGV0IGVwID0gY2ZnLmVuZHBvaW50KG90aGVyKTsKICAgICAgICAgICAgICAgIGlmIGVwLmVuYWJsZWQgJiYgZXAubGlzdGVuLnBhcnNlOjo8U29ja2V0QWRkcj4oKS5pc19va19hbmQofGFkZHJ8IGFkZHIucG9ydCgpID09IHBvcnQpIHsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gRXJyKGZvcm1hdCEoIuS7o+eQhuebkeWQrOerr+WPo+S4juacrOacuuaOqOeQhuacjeWKoSB7cG9ydH0g5Yay56qBIikpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgT2soKCkpCn0KCmZuIGNsaWVudCgpIC0+IFJlc3VsdDxyZXF3ZXN0OjpDbGllbnQsIFN0cmluZz4gewogICAgcmVxd2VzdDo6Q2xpZW50OjpidWlsZGVyKCkKICAgICAgICAubm9fcHJveHkoKQogICAgICAgIC5yZWRpcmVjdChyZXF3ZXN0OjpyZWRpcmVjdDo6UG9saWN5Ojpub25lKCkpCiAgICAgICAgLmNvbm5lY3RfdGltZW91dChEdXJhdGlvbjo6ZnJvbV9zZWNzKDIpKQogICAgICAgIC5yZWFkX3RpbWVvdXQoRHVyYXRpb246OmZyb21fc2VjcygxODApKQogICAgICAgIC5idWlsZCgpCiAgICAgICAgLm1hcF9lcnIofF98ICLml6Dms5XliJ3lp4vljJbmnKzmnLrov57mjqUiLmludG8oKSkKfQoKYXN5bmMgZm4gbW9kZWxzX2F0KGNsaWVudDogJnJlcXdlc3Q6OkNsaWVudCwgcHJvdmlkZXI6ICZzdHIsIHBvcnQ6IHUxNikgLT4gUmVzdWx0PFZlYzxTdHJpbmc+LCBTdHJpbmc+IHsKICAgIGxldCByZXNwb25zZSA9IGNsaWVudC5nZXQoZm9ybWF0ISgiaHR0cDovLzEyNy4wLjAuMTp7cG9ydH0vdjEvbW9kZWxzIikpCiAgICAgICAgLnRpbWVvdXQoRHVyYXRpb246OmZyb21fc2Vjcyg0KSkuc2VuZCgpLmF3YWl0CiAgICAgICAgLm1hcF9lcnIofF98IGZvcm1hdCEoIuaXoOazlei/nuaOpSB7cHJvdmlkZXJ9ICh7cG9ydH0pIikpPzsKICAgIGlmICFyZXNwb25zZS5zdGF0dXMoKS5pc19zdWNjZXNzKCkgewogICAgICAgIHJldHVybiBFcnIoZm9ybWF0ISgie3Byb3ZpZGVyfSDov5Tlm54ge30iLCByZXNwb25zZS5zdGF0dXMoKSkpOwogICAgfQogICAgbGV0IGNhdGFsb2cgPSByZXNwb25zZS5qc29uOjo8VmFsdWU+KCkuYXdhaXQubWFwX2Vycih8X3wgZm9ybWF0ISgie3Byb3ZpZGVyfSDnm67lvZXmoLzlvI/plJnor68iKSk/OwogICAgbGV0IG11dCBpZHMgPSBWZWM6Om5ldygpOwogICAgZm9yIGl0ZW0gaW4gY2F0YWxvZ1siZGF0YSJdLmFzX2FycmF5KCkuaW50b19pdGVyKCkuZmxhdHRlbigpIHsKICAgICAgICBpZiBsZXQgU29tZShpZCkgPSBpdGVtWyJpZCJdLmFzX3N0cigpLmZpbHRlcih8c3wgdmFsaWRfbmFtZShzKSAmJiAhaXNfbm9uX2NoYXRfbW9kZWwocykpIHsKICAgICAgICAgICAgcHVzaF91bmlxdWUoJm11dCBpZHMsICZmb3JtYXQhKCJ7cHJvdmlkZXJ9L3tpZH0iKSk7CiAgICAgICAgfQogICAgfQogICAgaWYgaWRzLmlzX2VtcHR5KCkgeyByZXR1cm4gRXJyKGZvcm1hdCEoIntwcm92aWRlcn0g5rKh5pyJ5Y+v55So55qE5pys5Zyw6IGK5aSp5qih5Z6LIikpOyB9CiAgICBPayhpZHMpCn0KCnB1YihzdXBlcikgYXN5bmMgZm4gZGlzY292ZXIocm91dGU6ICZNb2RlbFJvdXRpbmcpIC0+IFJlc3VsdDxWZWM8U3RyaW5nPiwgU3RyaW5nPiB7CiAgICBsZXQgY2xpZW50ID0gY2xpZW50KCk/OwogICAgbGV0IHJlcXVlc3RzID0gc2VydmljZXMocm91dGUpLm1hcCh8KG5hbWUsIHBvcnQpfCBtb2RlbHNfYXQoJmNsaWVudCwgbmFtZSwgcG9ydCkpOwogICAgbGV0IG11dCBpZHMgPSBWZWM6Om5ldygpOwogICAgbGV0IG11dCBlcnJvcnMgPSBWZWM6Om5ldygpOwogICAgZm9yIHJlc3VsdCBpbiBmdXR1cmVzOjpmdXR1cmU6OmpvaW5fYWxsKHJlcXVlc3RzKS5hd2FpdCB7CiAgICAgICAgbWF0Y2ggcmVzdWx0IHsKICAgICAgICAgICAgT2sobW9kZWxzKSA9PiBpZHMuZXh0ZW5kKG1vZGVscyksCiAgICAgICAgICAgIEVycihlcnJvcikgPT4gZXJyb3JzLnB1c2goZXJyb3IpLAogICAgICAgIH0KICAgIH0KICAgIGlmIGlkcy5pc19lbXB0eSgpIHsgRXJyKGVycm9ycy5qb2luKCLvvIwiKSkgfSBlbHNlIHsgT2soaWRzKSB9Cn0KCnB1YihzdXBlcikgYXN5bmMgZm4gY2hhdChyb3V0ZTogJk1vZGVsUm91dGluZywgaWQ6ICZzdHIsIGluY29taW5nOiBWYWx1ZSkgLT4gUmVzcG9uc2UgewogICAgbGV0IFNvbWUoKHBvcnQsIG5hbWUpKSA9IHRhcmdldChyb3V0ZSwgaWQpIGVsc2UgewogICAgICAgIHJldHVybiBlcnJvcihTdGF0dXNDb2RlOjpCQURfUkVRVUVTVCwgIuacrOacuuacjeWKoeacquWQr+eUqOaIluaooeWei+WQjeensOaXoOaViCIpOwogICAgfTsKICAgIGNoYXRfYXQocG9ydCwgbmFtZSwgaW5jb21pbmcpLmF3YWl0Cn0KCmZuIGVycm9yKHN0YXR1czogU3RhdHVzQ29kZSwgbWVzc2FnZTogJnN0cikgLT4gUmVzcG9uc2UgewogICAgKHN0YXR1cywgSnNvbihqc29uISh7ImVycm9yIjp7Im1lc3NhZ2UiOm1lc3NhZ2UsInR5cGUiOiJsb2NhbF9pbmZlcmVuY2UifX0pKSkuaW50b19yZXNwb25zZSgpCn0KCmFzeW5jIGZuIGNoYXRfYXQocG9ydDogdTE2LCBuYW1lOiAmc3RyLCBtdXQgaW5jb21pbmc6IFZhbHVlKSAtPiBSZXNwb25zZSB7CiAgICBsZXQgT2soY2xpZW50KSA9IGNsaWVudCgpIGVsc2UgeyByZXR1cm4gZXJyb3IoU3RhdHVzQ29kZTo6SU5URVJOQUxfU0VSVkVSX0VSUk9SLCAi5peg5rOV5Yid5aeL5YyW5pys5py66L+e5o6lIik7IH07CiAgICBpbmNvbWluZ1sibW9kZWwiXSA9IGpzb24hKG5hbWUpOwogICAgbGV0IHN0cmVhbSA9IGluY29taW5nWyJzdHJlYW0iXS5hc19ib29sKCkudW53cmFwX29yKGZhbHNlKTsKICAgIGxldCByZXN1bHQgPSBjbGllbnQucG9zdChmb3JtYXQhKCJodHRwOi8vMTI3LjAuMC4xOntwb3J0fS92MS9jaGF0L2NvbXBsZXRpb25zIikpCiAgICAgICAgLmpzb24oJmluY29taW5nKS5zZW5kKCkuYXdhaXQ7CiAgICBsZXQgT2socmVzcG9uc2UpID0gcmVzdWx0IGVsc2UgeyByZXR1cm4gZXJyb3IoU3RhdHVzQ29kZTo6QkFEX0dBVEVXQVksICLmnKzmnLrmjqjnkIbov57mjqXlpLHotKXvvIzor7fmo4Dmn6XmnI3liqHlkozmqKHlnosiKTsgfTsKICAgIGxldCBzdGF0dXMgPSByZXNwb25zZS5zdGF0dXMoKTsKICAgIGlmICFzdGF0dXMuaXNfc3VjY2VzcygpIHsKICAgICAgICBsZXQgY29kZSA9IGlmIHN0YXR1cy5pc19jbGllbnRfZXJyb3IoKSB8fCBzdGF0dXMuaXNfc2VydmVyX2Vycm9yKCkgeyBzdGF0dXMgfSBlbHNlIHsgU3RhdHVzQ29kZTo6QkFEX0dBVEVXQVkgfTsKICAgICAgICByZXR1cm4gZXJyb3IoY29kZSwgJmZvcm1hdCEoIuacrOacuuaOqOeQhuacjeWKoei/lOWbniB7c3RhdHVzfSIpKTsKICAgIH0KICAgIGxldCBjb250ZW50X3R5cGUgPSBpZiBzdHJlYW0geyAidGV4dC9ldmVudC1zdHJlYW0iIH0gZWxzZSB7ICJhcHBsaWNhdGlvbi9qc29uIiB9OwogICAgbGV0IGJvZHkgPSBheHVtOjpib2R5OjpCb2R5Ojpmcm9tX3N0cmVhbShyZXNwb25zZS5ieXRlc19zdHJlYW0oKSk7CiAgICAoWygiY29udGVudC10eXBlIiwgY29udGVudF90eXBlKSwgKCJjYWNoZS1jb250cm9sIiwgIm5vLWNhY2hlIildLCBib2R5KS5pbnRvX3Jlc3BvbnNlKCkKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0b2tpbzo6dGVzdF0KICAgIGFzeW5jIGZuIGVtcHR5X3Bvb2xfc2VydmVzX2xvY2FsX21vZGVsc19hbmRfY2hhdF93aXRob3V0X2ZvcndhcmRpbmdfaGVhZGVycygpIHsKICAgICAgICBsZXQgbGlzdGVuZXIgPSB0b2tpbzo6bmV0OjpUY3BMaXN0ZW5lcjo6YmluZCgiMTI3LjAuMC4xOjAiKS5hd2FpdC51bndyYXAoKTsKICAgICAgICBsZXQgcG9ydCA9IGxpc3RlbmVyLmxvY2FsX2FkZHIoKS51bndyYXAoKS5wb3J0KCk7CiAgICAgICAgbGV0IChyZWNlaXZlZCwgbXV0IHJlcXVlc3RzKSA9IHRva2lvOjpzeW5jOjptcHNjOjp1bmJvdW5kZWRfY2hhbm5lbCgpOwogICAgICAgIGxldCBldmVudHMgPSAiZGF0YToge1wiY2hvaWNlc1wiOlt7XCJkZWx0YVwiOntcImNvbnRlbnRcIjpcIm9rXCJ9fV19XG5cbmRhdGE6IFtET05FXVxuXG4iOwogICAgICAgIGxldCBhcHAgPSBSb3V0ZXI6Om5ldygpCiAgICAgICAgICAgIC5yb3V0ZSgiL3YxL21vZGVscyIsIGdldCh8fCBhc3luYyB7CiAgICAgICAgICAgICAgICBKc29uKGpzb24hKHsiZGF0YSI6W3siaWQiOiJtaW5pOmxhdGVzdCJ9LHsiaWQiOiJvdGhlcjpjbG91ZCJ9XX0pKQogICAgICAgICAgICB9KSkKICAgICAgICAgICAgLnJvdXRlKCIvdjEvY2hhdC9jb21wbGV0aW9ucyIsIHBvc3QobW92ZSB8aGVhZGVyczogSGVhZGVyTWFwLCBKc29uKGJvZHkpOiBKc29uPFZhbHVlPnwgYXN5bmMgbW92ZSB7CiAgICAgICAgICAgICAgICBsZXQgc3RyZWFtID0gYm9keVsic3RyZWFtIl0gPT0gdHJ1ZTsKICAgICAgICAgICAgICAgIHJlY2VpdmVkLnNlbmQoKGhlYWRlcnMsIGJvZHkpKS51bndyYXAoKTsKICAgICAgICAgICAgICAgIGlmIHN0cmVhbSB7CiAgICAgICAgICAgICAgICAgICAgKFsoImNvbnRlbnQtdHlwZSIsICJ0ZXh0L2V2ZW50LXN0cmVhbSIpXSwgZXZlbnRzKS5pbnRvX3Jlc3BvbnNlKCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgSnNvbihqc29uISh7ImNob2ljZXMiOlt7Im1lc3NhZ2UiOnsiY29udGVudCI6Im9rIn19XX0pKS5pbnRvX3Jlc3BvbnNlKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSkpOwogICAgICAgIGxldCBtb2NrID0gdG9raW86OnNwYXduKGFzeW5jIG1vdmUgeyBheHVtOjpzZXJ2ZShsaXN0ZW5lciwgYXBwKS5hd2FpdC51bndyYXAoKSB9KTsKICAgICAgICBsZXQgbXV0IGNmZyA9IFByb3h5Q29uZmlnOjpkZWZhdWx0KCk7CiAgICAgICAgbGV0IGVwID0gJm11dCBjZmcuZG9tZXN0aWM7CiAgICAgICAgZXAuZW5hYmxlZCA9IHRydWU7CiAgICAgICAgZXAubGlzdGVuID0gIjEyNy4wLjAuMTowIi5pbnRvKCk7CiAgICAgICAgZXAuYXBpX2tleSA9ICJ0ZXN0LWtleSIuaW50bygpOwogICAgICAgIGVwLm1vZGVsX3JvdXRpbmcgPSBNb2RlbFJvdXRpbmcgewogICAgICAgICAgICBtb2RlOiBSb3V0aW5nTW9kZTo6TG9jYWwsCiAgICAgICAgICAgIG9sbGFtYTogdHJ1ZSwKICAgICAgICAgICAgdGVzdF9vbGxhbWFfcG9ydDogU29tZShwb3J0KSwKICAgICAgICAgICAgLi5EZWZhdWx0OjpkZWZhdWx0KCkKICAgICAgICB9OwogICAgICAgIGVwLmV4dHJhX21vZGVscy5wdXNoKCJwYWlkIi5pbnRvKCkpOwogICAgICAgIGxldCAoc3RvcCwgc2h1dGRvd24pID0gdG9raW86OnN5bmM6Om9uZXNob3Q6OmNoYW5uZWwoKTsKICAgICAgICBsZXQgKHJlYWR5LCBzdGFydGVkKSA9IHN0ZDo6c3luYzo6bXBzYzo6Y2hhbm5lbCgpOwogICAgICAgIGxldCBwcm94eSA9IHRva2lvOjpzcGF3bihydW5fZW5kcG9pbnRfdW50aWwoCiAgICAgICAgICAgIEVkaXRpb246OkRvbWVzdGljLCBlcC5jbG9uZSgpLCBBcmM6Om5ldyhQb29sOjpuZXcodmVjIVtdKSksIEFyYzo6bmV3KGNmZyksIHNodXRkb3duLCByZWFkeSwKICAgICAgICApKTsKICAgICAgICBsZXQgYWRkciA9IHRva2lvOjp0YXNrOjpzcGF3bl9ibG9ja2luZyhtb3ZlIHx8IHN0YXJ0ZWQucmVjdl90aW1lb3V0KER1cmF0aW9uOjpmcm9tX3NlY3MoNSkpKQogICAgICAgICAgICAuYXdhaXQudW53cmFwKCkudW53cmFwKCkudW53cmFwKCk7CiAgICAgICAgbGV0IGJhc2UgPSBmb3JtYXQhKCJodHRwOi8ve2FkZHJ9L3YxIik7CiAgICAgICAgbGV0IGNsaWVudCA9IHJlcXdlc3Q6OkNsaWVudDo6YnVpbGRlcigpLm5vX3Byb3h5KCkudGltZW91dChEdXJhdGlvbjo6ZnJvbV9zZWNzKDUpKS5idWlsZCgpLnVud3JhcCgpOwogICAgICAgIGxldCBtb2RlbHMgPSBjbGllbnQuZ2V0KGZvcm1hdCEoIntiYXNlfS9tb2RlbHMiKSkuYmVhcmVyX2F1dGgoInRlc3Qta2V5IikKICAgICAgICAgICAgLnNlbmQoKS5hd2FpdC51bndyYXAoKS5lcnJvcl9mb3Jfc3RhdHVzKCkudW53cmFwKCkuanNvbjo6PFZhbHVlPigpLmF3YWl0LnVud3JhcCgpOwogICAgICAgIGxldCBlbnRyaWVzID0gbW9kZWxzWyJkYXRhIl0uYXNfYXJyYXkoKS51bndyYXAoKTsKICAgICAgICBhc3NlcnQhKGVudHJpZXMuaXRlcigpLmFueSh8bXwgbVsiaWQiXSA9PSAib2xsYW1hL21pbmk6bGF0ZXN0IiAmJiBtWyJsb2NhbCJdID09IHRydWUpKTsKICAgICAgICBhc3NlcnQhKGVudHJpZXMuaXRlcigpLmFueSh8bXwgbVsiaWQiXSA9PSAid29ya2J1ZGR5LWxvY2FsIikpOwogICAgICAgIGFzc2VydCEoZW50cmllcy5pdGVyKCkuYWxsKHxtfCBtWyJpZCJdICE9ICJwYWlkIiAmJiBtWyJpZCJdICE9ICJvbGxhbWEvb3RoZXI6Y2xvdWQiKSk7CiAgICAgICAgbGV0IGNoYXQgPSB8aWQ6ICZzdHIsIHN0cmVhbTogYm9vbHwgY2xpZW50LnBvc3QoZm9ybWF0ISgie2Jhc2V9L2NoYXQvY29tcGxldGlvbnMiKSkKICAgICAgICAgICAgLmJlYXJlcl9hdXRoKCJ0ZXN0LWtleSIpLmhlYWRlcigieC1jbGllbnQtdGVzdCIsICJwcml2YXRlIikKICAgICAgICAgICAgLmpzb24oJmpzb24hKHsibW9kZWwiOmlkLCJtZXNzYWdlcyI6W3sicm9sZSI6InVzZXIiLCJjb250ZW50IjoiaGVsbG8ifV0sInN0cmVhbSI6c3RyZWFtfSkpOwogICAgICAgIGFzc2VydF9lcSEoY2hhdCgicGFpZCIsIGZhbHNlKS5zZW5kKCkuYXdhaXQudW53cmFwKCkuc3RhdHVzKCksIFN0YXR1c0NvZGU6OkZPUkJJRERFTik7CiAgICAgICAgZm9yIChpZCwgc3RyZWFtKSBpbiBbKCJvbGxhbWEvbWluaTpsYXRlc3QiLCBmYWxzZSksICgid29ya2J1ZGR5LWxvY2FsIiwgdHJ1ZSldIHsKICAgICAgICAgICAgbGV0IHJlcGx5ID0gY2hhdChpZCwgc3RyZWFtKS5zZW5kKCkuYXdhaXQudW53cmFwKCkuZXJyb3JfZm9yX3N0YXR1cygpLnVud3JhcCgpOwogICAgICAgICAgICBpZiBzdHJlYW0gewogICAgICAgICAgICAgICAgYXNzZXJ0X2VxIShyZXBseS5oZWFkZXJzKClbImNvbnRlbnQtdHlwZSJdLCAidGV4dC9ldmVudC1zdHJlYW0iKTsKICAgICAgICAgICAgICAgIGFzc2VydF9lcSEocmVwbHkudGV4dCgpLmF3YWl0LnVud3JhcCgpLCBldmVudHMpOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgYXNzZXJ0X2VxIShyZXBseS5qc29uOjo8VmFsdWU+KCkuYXdhaXQudW53cmFwKClbImNob2ljZXMiXVswXVsibWVzc2FnZSJdWyJjb250ZW50Il0sICJvayIpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGxldCAoaGVhZGVycywgYm9keSkgPSByZXF1ZXN0cy50cnlfcmVjdigpLnVud3JhcCgpOwogICAgICAgICAgICBhc3NlcnQhKCFoZWFkZXJzLmNvbnRhaW5zX2tleSgiYXV0aG9yaXphdGlvbiIpICYmICFoZWFkZXJzLmNvbnRhaW5zX2tleSgieC1jbGllbnQtdGVzdCIpKTsKICAgICAgICAgICAgYXNzZXJ0X2VxIShib2R5WyJtb2RlbCJdLCAibWluaTpsYXRlc3QiKTsKICAgICAgICAgICAgYXNzZXJ0X2VxIShib2R5WyJtZXNzYWdlcyJdWzBdWyJjb250ZW50Il0sICJoZWxsbyIpOwogICAgICAgICAgICBhc3NlcnRfZXEhKGJvZHlbInN0cmVhbSJdLCBzdHJlYW0pOwogICAgICAgIH0KICAgICAgICBhc3NlcnQhKHJlcXVlc3RzLnRyeV9yZWN2KCkuaXNfZXJyKCkpOwoKICAgICAgICAvLyBBIHByZXZpb3VzbHkgYWR2ZXJ0aXNlZCBtb2RlbCBtdXN0IG5vdCBmYWxsIGJhY2sgdG8gY2xvdWQgYWZ0ZXIgdGhlIGxvY2FsIHNlcnZpY2UgZXhpdHMuCiAgICAgICAgbW9jay5hYm9ydCgpOwogICAgICAgIGFzc2VydCEobW9jay5hd2FpdC51bndyYXBfZXJyKCkuaXNfY2FuY2VsbGVkKCkpOwogICAgICAgIGZvciBpZCBpbiBbIm9sbGFtYS9taW5pOmxhdGVzdCIsICJ3b3JrYnVkZHktbG9jYWwiLCAid29ya2J1ZGR5LWF1dG8iLCAid29ya2J1ZGR5LWZyZWUiXSB7CiAgICAgICAgICAgIGxldCByZXBseSA9IGNoYXQoaWQsIGZhbHNlKS5zZW5kKCkuYXdhaXQudW53cmFwKCk7CiAgICAgICAgICAgIGFzc2VydF9lcSEocmVwbHkuc3RhdHVzKCksIFN0YXR1c0NvZGU6OkZPUkJJRERFTiwgIntpZH0iKTsKICAgICAgICAgICAgbGV0IGJvZHkgPSByZXBseS5qc29uOjo8VmFsdWU+KCkuYXdhaXQudW53cmFwKCk7CiAgICAgICAgICAgIGFzc2VydF9lcSEoYm9keVsiZXJyb3IiXVsidHlwZSJdLCAibW9kZWxfcm91dGluZyIpOwogICAgICAgICAgICBhc3NlcnQhKGJvZHlbImVycm9yIl1bIm1lc3NhZ2UiXS5hc19zdHIoKS51bndyYXAoKS5jb250YWlucygib2xsYW1hIikpOwogICAgICAgIH0KCiAgICAgICAgZHJvcChjbGllbnQpOwogICAgICAgIHN0b3Auc2VuZCgoKSkudW53cmFwKCk7CiAgICAgICAgcHJveHkuYXdhaXQudW53cmFwKCkudW53cmFwKCk7CiAgICB9Cn0K
+//! OpenAI-compatible inference on the proxy host. No caller-supplied URLs or headers.
+use super::*;
+
+const SERVICES: [(&str, u16); 2] = [("ollama", 11434), ("lmstudio", 1234)];
+
+fn services(routing: &ModelRouting) -> impl Iterator<Item = (&'static str, u16)> + '_ {
+    let services = SERVICES;
+    #[cfg(test)]
+    let services = [("ollama", routing.test_ollama_port.unwrap_or(services[0].1)), services[1]];
+    services.into_iter().filter(|(name, _)| {
+        routing.has_local() && match *name {
+            "ollama" => routing.ollama,
+            "lmstudio" => routing.lmstudio,
+            _ => false,
+        }
+    })
+}
+
+pub(super) fn is_local(id: &str) -> bool {
+    id.starts_with("ollama/") || id.starts_with("lmstudio/")
+}
+
+fn valid_name(name: &str) -> bool {
+    if name.is_empty() || name.len() > 512 || name.trim() != name {
+        return false;
+    }
+    let lower = name.to_ascii_lowercase();
+    !name.chars().any(char::is_control) && !lower.contains(":cloud") && !lower.contains("-cloud")
+}
+
+fn target<'a>(routing: &ModelRouting, id: &'a str) -> Option<(u16, &'a str)> {
+    let (provider, name) = id.split_once('/')?;
+    let (_, port) = services(routing).find(|(p, _)| *p == provider)?;
+    valid_name(name).then_some((port, name))
+}
+
+impl ModelRouting {
+    /// Local model names use the provider's byte limit, excluding the routing prefix.
+    pub fn accepts_import_id(&self, id: &str) -> bool {
+        if is_local(id) {
+            target(self, id).is_some()
+        } else {
+            !id.is_empty() && id.len() <= 256 && id.trim() == id
+        }
+    }
+}
+
+pub(super) fn validate(cfg: &ProxyConfig) -> Result<(), String> {
+    for edition in Edition::ALL {
+        let route = &cfg.endpoint(edition).model_routing;
+        if route.mode == RoutingMode::Local && !route.has_local() {
+            return Err("纯本地模式请至少启用一项本机服务".into());
+        }
+        let preferred = route.local_model.trim();
+        if route.has_local() && !preferred.is_empty() && target(route, preferred).is_none() {
+            return Err("首选本地模型需属于已启用的本机服务".into());
+        }
+        for (_, port) in services(route) {
+            for other in Edition::ALL {
+                let ep = cfg.endpoint(other);
+                if ep.enabled && ep.listen.parse::<SocketAddr>().is_ok_and(|addr| addr.port() == port) {
+                    return Err(format!("代理监听端口与本机推理服务 {port} 冲突"));
+                }
+            }
+        }
+    }
+    Ok(())
+}
+
+fn client() -> Result<reqwest::Client, String> {
+    reqwest::Client::builder()
+        .no_proxy()
+        .redirect(reqwest::redirect::Policy::none())
+        .connect_timeout(Duration::from_secs(2))
+        .read_timeout(Duration::from_secs(180))
+        .build()
+        .map_err(|_| "无法初始化本机连接".into())
+}
+
+async fn models_at(client: &reqwest::Client, provider: &str, port: u16) -> Result<Vec<String>, String> {
+    let response = client.get(format!("http://127.0.0.1:{port}/v1/models"))
+        .timeout(Duration::from_secs(4)).send().await
+        .map_err(|_| format!("无法连接 {provider} ({port})"))?;
+    if !response.status().is_success() {
+        return Err(format!("{provider} 返回 {}", response.status()));
+    }
+    let catalog = response.json::<Value>().await.map_err(|_| format!("{provider} 目录格式错误"))?;
+    let mut ids = Vec::new();
+    for item in catalog["data"].as_array().into_iter().flatten() {
+        if let Some(id) = item["id"].as_str().filter(|s| valid_name(s) && !is_non_chat_model(s)) {
+            push_unique(&mut ids, &format!("{provider}/{id}"));
+        }
+    }
+    if ids.is_empty() { return Err(format!("{provider} 没有可用的本地聊天模型")); }
+    Ok(ids)
+}
+
+pub(super) async fn discover(route: &ModelRouting) -> Result<Vec<String>, String> {
+    let client = client()?;
+    let requests = services(route).map(|(name, port)| models_at(&client, name, port));
+    let mut ids = Vec::new();
+    let mut errors = Vec::new();
+    for result in futures::future::join_all(requests).await {
+        match result {
+            Ok(models) => ids.extend(models),
+            Err(error) => errors.push(error),
+        }
+    }
+    if ids.is_empty() { Err(errors.join("，")) } else { Ok(ids) }
+}
+
+pub(super) async fn chat(route: &ModelRouting, id: &str, incoming: Value) -> Response {
+    let Some((port, name)) = target(route, id) else {
+        return error(StatusCode::BAD_REQUEST, "本机服务未启用或模型名称无效");
+    };
+    chat_at(port, name, incoming).await
+}
+
+fn error(status: StatusCode, message: &str) -> Response {
+    (status, Json(json!({"error":{"message":message,"type":"local_inference"}}))).into_response()
+}
+
+async fn chat_at(port: u16, name: &str, mut incoming: Value) -> Response {
+    let Ok(client) = client() else { return error(StatusCode::INTERNAL_SERVER_ERROR, "无法初始化本机连接"); };
+    incoming["model"] = json!(name);
+    let stream = incoming["stream"].as_bool().unwrap_or(false);
+    let result = client.post(format!("http://127.0.0.1:{port}/v1/chat/completions"))
+        .json(&incoming).send().await;
+    let Ok(response) = result else { return error(StatusCode::BAD_GATEWAY, "本机推理连接失败，请检查服务和模型"); };
+    let status = response.status();
+    if !status.is_success() {
+        let code = if status.is_client_error() || status.is_server_error() { status } else { StatusCode::BAD_GATEWAY };
+        return error(code, &format!("本机推理服务返回 {status}"));
+    }
+    let content_type = if stream { "text/event-stream" } else { "application/json" };
+    let body = axum::body::Body::from_stream(response.bytes_stream());
+    ([("content-type", content_type), ("cache-control", "no-cache")], body).into_response()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[tokio::test]
+    async fn empty_pool_serves_local_models_and_chat_without_forwarding_headers() {
+        let listener = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+        let port = listener.local_addr().unwrap().port();
+        let (received, mut requests) = tokio::sync::mpsc::unbounded_channel();
+        let events = "data: {\"choices\":[{\"delta\":{\"content\":\"ok\"}}]}\n\ndata: [DONE]\n\n";
+        let app = Router::new()
+            .route("/v1/models", get(|| async {
+                Json(json!({"data":[{"id":"mini:latest"},{"id":"other:cloud"}]}))
+            }))
+            .route("/v1/chat/completions", post(move |headers: HeaderMap, Json(body): Json<Value>| async move {
+                let stream = body["stream"] == true;
+                received.send((headers, body)).unwrap();
+                if stream {
+                    ([("content-type", "text/event-stream")], events).into_response()
+                } else {
+                    Json(json!({"choices":[{"message":{"content":"ok"}}]})).into_response()
+                }
+            }));
+        let mock = tokio::spawn(async move { axum::serve(listener, app).await.unwrap() });
+        let mut cfg = ProxyConfig::default();
+        let ep = &mut cfg.domestic;
+        ep.enabled = true;
+        ep.listen = "127.0.0.1:0".into();
+        ep.api_key = "test-key".into();
+        ep.model_routing = ModelRouting {
+            mode: RoutingMode::Local,
+            ollama: true,
+            test_ollama_port: Some(port),
+            ..Default::default()
+        };
+        ep.extra_models.push("paid".into());
+        let (stop, shutdown) = tokio::sync::oneshot::channel();
+        let (ready, started) = std::sync::mpsc::channel();
+        let proxy = tokio::spawn(run_endpoint_until(
+            Edition::Domestic, ep.clone(), Arc::new(Pool::new(vec![])), Arc::new(cfg), shutdown, ready,
+        ));
+        let addr = tokio::task::spawn_blocking(move || started.recv_timeout(Duration::from_secs(5)))
+            .await.unwrap().unwrap().unwrap();
+        let base = format!("http://{addr}/v1");
+        let client = reqwest::Client::builder().no_proxy().timeout(Duration::from_secs(5)).build().unwrap();
+        let models = client.get(format!("{base}/models")).bearer_auth("test-key")
+            .send().await.unwrap().error_for_status().unwrap().json::<Value>().await.unwrap();
+        let entries = models["data"].as_array().unwrap();
+        assert!(entries.iter().any(|m| m["id"] == "ollama/mini:latest" && m["local"] == true));
+        assert!(entries.iter().any(|m| m["id"] == "workbuddy-local"));
+        assert!(entries.iter().all(|m| m["id"] != "paid" && m["id"] != "ollama/other:cloud"));
+        let chat = |id: &str, stream: bool| client.post(format!("{base}/chat/completions"))
+            .bearer_auth("test-key").header("x-client-test", "private")
+            .json(&json!({"model":id,"messages":[{"role":"user","content":"hello"}],"stream":stream}));
+        assert_eq!(chat("paid", false).send().await.unwrap().status(), StatusCode::FORBIDDEN);
+        for (id, stream) in [("ollama/mini:latest", false), ("workbuddy-local", true)] {
+            let reply = chat(id, stream).send().await.unwrap().error_for_status().unwrap();
+            if stream {
+                assert_eq!(reply.headers()["content-type"], "text/event-stream");
+                assert_eq!(reply.text().await.unwrap(), events);
+            } else {
+                assert_eq!(reply.json::<Value>().await.unwrap()["choices"][0]["message"]["content"], "ok");
+            }
+            let (headers, body) = requests.try_recv().unwrap();
+            assert!(!headers.contains_key("authorization") && !headers.contains_key("x-client-test"));
+            assert_eq!(body["model"], "mini:latest");
+            assert_eq!(body["messages"][0]["content"], "hello");
+            assert_eq!(body["stream"], stream);
+        }
+        assert!(requests.try_recv().is_err());
+
+        // A previously advertised model must not fall back to cloud after the local service exits.
+        mock.abort();
+        assert!(mock.await.unwrap_err().is_cancelled());
+        for id in ["ollama/mini:latest", "workbuddy-local", "workbuddy-auto", "workbuddy-free"] {
+            let reply = chat(id, false).send().await.unwrap();
+            assert_eq!(reply.status(), StatusCode::FORBIDDEN, "{id}");
+            let body = reply.json::<Value>().await.unwrap();
+            assert_eq!(body["error"]["type"], "model_routing");
+            assert!(body["error"]["message"].as_str().unwrap().contains("ollama"));
+        }
+
+        drop(client);
+        stop.send(()).unwrap();
+        proxy.await.unwrap().unwrap();
+    }
+}

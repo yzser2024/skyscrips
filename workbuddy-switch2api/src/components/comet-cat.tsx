@@ -1,1 +1,126 @@
-aW1wb3J0IHsgdXNlSWQsIHR5cGUgUmVmIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBTQ0FSVkVTLCBTQ0VORV9NSUxFU1RPTkVTLCB0eXBlIENvbXBhbmlvbiB9IGZyb20gIkAvbGliL2NvbXBhbmlvbiI7CmltcG9ydCB0eXBlIHsgQ29tZXRNb29kIH0gZnJvbSAiQC9saWIvY29tZXQtYmVoYXZpb3IiOwppbXBvcnQgIi4vY29tZXQtY2F0LmNzcyI7Cgp0eXBlIFByb3BzID0gUGljazxDb21wYW5pb24sICJzY2FyZiIgfCAiYWNjZXNzb3J5Ij4gJiB7CiAgc2NlbmVEYXlzPzogbnVtYmVyOwogIG1vb2Q/OiBDb21ldE1vb2Q7CiAgYW5pbWF0ZWQ/OiBib29sZWFuOwogIHJlZHVjZWRNb3Rpb24/OiBib29sZWFuOwogIGNsYXNzTmFtZT86IHN0cmluZzsKICByZWY/OiBSZWY8U1ZHU1ZHRWxlbWVudD47Cn07CgovKiogVGhlIHNtYWxsIGxhdW5jaGVyIGFuZCB0aGUgaWxsdXN0cmF0ZWQgcmVwb3J0IHVzZSB0aGUgc2FtZSBjYXQuIEtlZXAgU1ZHIHJlZnMgbG9jYWwgdG8gZWFjaCBpbnN0YW5jZS4gKi8KZXhwb3J0IGZ1bmN0aW9uIENvbWV0Q2F0KHsgc2NhcmYsIGFjY2Vzc29yeSwgc2NlbmVEYXlzLCBtb29kID0gImF3YWtlIiwgYW5pbWF0ZWQgPSBmYWxzZSwgcmVkdWNlZE1vdGlvbiA9IGZhbHNlLCBjbGFzc05hbWUsIHJlZiB9OiBQcm9wcykgewogIGNvbnN0IGlkID0gdXNlSWQoKTsKICBjb25zdCBzY2VuZSA9IHNjZW5lRGF5cyAhPT0gdW5kZWZpbmVkOwogIGNvbnN0IFt0cmVlcywgY2FiaW4sIHN0YXJzXSA9IFNDRU5FX01JTEVTVE9ORVM7CiAgcmV0dXJuICgKICAgIDxzdmcgcmVmPXtyZWZ9IHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgYXJpYS1oaWRkZW49InRydWUiIGRhdGEtbW9vZD17bW9vZH0KICAgICAgY2xhc3NOYW1lPXtbY2xhc3NOYW1lLCBhbmltYXRlZCA/ICJjb21ldC1jaGFyYWN0ZXIiIDogIiIsIHJlZHVjZWRNb3Rpb24gPyAiY29tZXQtbW90aW9uLXJlZHVjZWQiIDogIiJdLmZpbHRlcihCb29sZWFuKS5qb2luKCIgIil9CiAgICAgIHZpZXdCb3g9e3NjZW5lID8gIjAgMCAyODggMjEwIiA6ICI0NiAwIDE5MyAyMDEifT4KICAgICAgPGRlZnM+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPXtgJHtpZH0taGlsbGB9PjxzdG9wIHN0b3BDb2xvcj0idmFyKC0tcGVhaykiIHN0b3BPcGFjaXR5PSIwIi8+PHN0b3Agb2Zmc2V0PSIuNDQiIHN0b3BDb2xvcj0idmFyKC0tcGVhaykiLz48L2xpbmVhckdyYWRpZW50PgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD17YCR7aWR9LWdvbGRgfSB4Mj0iMC4yNSIgeTI9IjEiPjxzdG9wIHN0b3BDb2xvcj0iI2ZmZjNhOCIvPjxzdG9wIG9mZnNldD0iLjYiIHN0b3BDb2xvcj0iI2ZmZDc1NCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcENvbG9yPSIjZmZiMTJkIi8+PC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8cmFkaWFsR3JhZGllbnQgaWQ9e2Ake2lkfS1oYWxvYH0+PHN0b3Agc3RvcENvbG9yPSIjZmZmM2E2IiBzdG9wT3BhY2l0eT0iLjk4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wQ29sb3I9IiNmZmY2YTIiIHN0b3BPcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD4KICAgICAgICA8cGF0aCBpZD17YCR7aWR9LXR3aW5rbGVgfSBkPSJNMC04UTEtMSA2IDBRMSAxIDAgOFEtMSAxLTYgMFEtMS0xIDAtOFoiLz4KICAgICAgICA8ZyBpZD17YCR7aWR9LXBpbmVgfT48cGF0aCBkPSJNMCAwVi0zMSIgc3Ryb2tlPSIjMzQ2YTUzIiBzdHJva2VXaWR0aD0iMi41Ii8+PHBhdGggZD0iTTAtNDhMMTAtMjZINkwxNC0xMFEwLTQtMTQtMTBMLTYtMjZILTEwWiIgZmlsbD0iIzU1OWE3NiIvPjxwYXRoIGQ9Ik0wLTQ4TC0xMC0yNkgtNkwtMTQtMTBRLTgtNyAwLTdaIiBmaWxsPSIjMzk3YzY4Ii8+PC9nPgogICAgICA8L2RlZnM+CiAgICAgIHtzY2VuZSAmJiA8PgogICAgICAgIDxjaXJjbGUgY3g9IjE0OSIgY3k9Ijk5IiByPSI4MiIgZmlsbD0idmFyKC0tc3VuKSIgb3BhY2l0eT0iLjY5Ii8+CiAgICAgICAgPHBhdGggZD0iTS0zMyAyMDlRMTYgMTcwIDUzIDE3MVQxNTMgMTYyUTE5NCAxNjMgMjI2IDEzOFQzMTUgMTI2VjIyMkgtMzNaIiBmaWxsPXtgdXJsKCMke2lkfS1oaWxsKWB9Lz4KICAgICAgICB7c2NlbmVEYXlzID49IHRyZWVzLmRheXMgJiYgKAogICAgICAgICAgPGcgb3BhY2l0eT0iLjk1Ij48dXNlIGhyZWY9e2AjJHtpZH0tcGluZWB9IHRyYW5zZm9ybT0idHJhbnNsYXRlKDI3OCAxNDUpIHNjYWxlKC44NykiLz48dXNlIGhyZWY9e2AjJHtpZH0tcGluZWB9IHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2NyAxNDkpIHNjYWxlKC41NikiLz48dXNlIGhyZWY9e2AjJHtpZH0tcGluZWB9IHRyYW5zZm9ybT0idHJhbnNsYXRlKDQxIDE3Nikgc2NhbGUoLjU1KSIvPjwvZz4KICAgICAgICApfQogICAgICAgIHtzY2VuZURheXMgPj0gY2FiaW4uZGF5cyAmJiAoCiAgICAgICAgICA8ZyBzdHJva2U9IiMzNzY1NTgiIHN0cm9rZUxpbmVjYXA9InJvdW5kIiBzdHJva2VMaW5lam9pbj0icm91bmQiIHN0cm9rZVdpZHRoPSIxLjUiPgogICAgICAgICAgICA8cGF0aCBkPSJNMjQxIDEyNlYxMDhIMjQ3VjEyNiIgZmlsbD0iIzY2OTI3YiIvPjxwYXRoIGQ9Ik0yMjQgMTQ2VjEyNkwyMzkgMTEyTDI1NCAxMjdWMTQ2WiIgZmlsbD0iI2ZmZWRiZCIvPgogICAgICAgICAgICA8cGF0aCBkPSJNMjIwIDEyN0wyMzggMTA5TDI1NyAxMjZMMjU0IDEyOUwyMzggMTE1TDIyMyAxMzBaIiBmaWxsPSIjNDY4NTcyIi8+PHJlY3QgeD0iMjM0IiB5PSIxMzAiIHdpZHRoPSI4IiBoZWlnaHQ9IjEyIiByeD0iMiIgZmlsbD0iI2ZmYzc1OCIvPgogICAgICAgICAgICA8cGF0aCBkPSJNMjQzIDEwMVEyMzcgOTcgMjQ0IDkzVDI0NSA4NiIgc3Ryb2tlPSJ2YXIoLS1zdW4pIiBmaWxsPSJub25lIiBzdHJva2VXaWR0aD0iMyIvPgogICAgICAgICAgPC9nPgogICAgICAgICl9CiAgICAgICAgPHBhdGggZD0iTTM4IDIxMFE3MSAxNzQgMTY2IDE2NlEyMTggMTM0IDI5NiAxMzlWMjE1WiIgZmlsbD0idmFyKC0tbG93KSIvPgogICAgICAgIHtzY2VuZURheXMgPj0gY2FiaW4uZGF5cyAmJiAoCiAgICAgICAgICA8cGF0aCBkPSJNMjM3IDE0M1EyMTEgMTUyIDIzNyAxNjBUMjQwIDE3M1EyMjcgMTc5IDIyOSAxODgiIHN0cm9rZT0idmFyKC0tc3VuKSIgZmlsbD0ibm9uZSIgc3Ryb2tlV2lkdGg9IjUiIG9wYWNpdHk9Ii42OSIvPgogICAgICAgICl9CiAgICAgICAgPGcgZmlsbD0idmFyKC0tc3BhcmspIj48dXNlIGhyZWY9e2AjJHtpZH0tdHdpbmtsZWB9IHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ3IDcyKSBzY2FsZSgxLjQpIi8+PHVzZSBocmVmPXtgIyR7aWR9LXR3aW5rbGVgfSB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMTIgNDkpIi8+PHVzZSBocmVmPXtgIyR7aWR9LXR3aW5rbGVgfSB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3OCAyNSkgc2NhbGUoLjgpIi8+PGNpcmNsZSBjeD0iNDIiIGN5PSIxMTMiIHI9IjIuOCIvPjxjaXJjbGUgY3g9IjE5OSIgY3k9IjIxIiByPSIyIi8+PGNpcmNsZSBjeD0iMjI5IiBjeT0iNjYiIHI9IjIuMiIvPjwvZz4KICAgICAgICB7c2NlbmVEYXlzID49IHN0YXJzLmRheXMgJiYgKAogICAgICAgICAgPGcgZmlsbD0idmFyKC0tc3VuKSI+PHVzZSBocmVmPXtgIyR7aWR9LXR3aW5rbGVgfSB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNDYgMjkpIHNjYWxlKDEuMikiLz48dXNlIGhyZWY9e2AjJHtpZH0tdHdpbmtsZWB9IHRyYW5zZm9ybT0idHJhbnNsYXRlKDU5IDEyOCkiLz48Y2lyY2xlIGN4PSIyMyIgY3k9Ijg3IiByPSIyIi8+PGNpcmNsZSBjeD0iMjIzIiBjeT0iOTQiIHI9IjIuNCIvPjwvZz4KICAgICAgICApfQogICAgICAgIDxlbGxpcHNlIGN4PSIxNTAiIGN5PSIxODkiIHJ4PSI4OSIgcnk9IjEwIiBmaWxsPSIjMjg2NDRkIiBvcGFjaXR5PSIuMjEiLz4KICAgICAgPC8+fQogICAgICA8ZyBjbGFzc05hbWU9ImNvbWV0LWFjdG9yIiBzdHJva2U9IiMzYzM1MmUiIHN0cm9rZUxpbmVjYXA9InJvdW5kIiBzdHJva2VMaW5lam9pbj0icm91bmQiIHN0cm9rZVdpZHRoPSIzLjEiPgogICAgICAgIDxnIGNsYXNzTmFtZT0iY29tZXQtdGFpbC1tb3Rpb24iPgogICAgICAgICAgPHBhdGggZD0iTTE1NyAxNjZRMTg4IDE4MCAyMDUgMTYyQzIxNyAxNTAgMTk3IDEzNCAyMTEgMTI4QzIzMSAxMTggMjQ1IDE1OCAyMjQgMTc2QzIwOCAxOTEgMTg2IDE5NCAxNTggMTg0WiIgZmlsbD0iI2Y1YTY1YiIvPgogICAgICAgICAgPHBhdGggZD0iTTIxMSAxNDRRMjE5IDEzOSAyMjkgMTQxQzIyMyAxMjAgMjAyIDEyNSAyMTEgMTQ0WiIgZmlsbD0iI2ZmZjRkOCIgc3Ryb2tlPSJub25lIi8+CiAgICAgICAgICA8cGF0aCBkPSJNMjA5IDE1NVEyMTYgMTUxIDIyMyAxNTdNMjAxIDE2NlEyMDkgMTY2IDIxMSAxNzUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M1NmIzOSIgc3Ryb2tlV2lkdGg9IjQiLz4KICAgICAgICA8L2c+CiAgICAgICAgPHBhdGggZD0iTTk2IDExNVE2OSAxMzUgNzUgMTY0UTYyIDE3NCA3MyAxODZDODAgMTkxIDEwMCAxODggMTA4IDE4NlExMzggMTkyIDE1NyAxODZDMTc2IDE5MSAxOTQgMTkwIDE5NCAxNzdRMTk0IDE2OCAxODYgMTYzUTE4OSAxMzMgMTY2IDExMVoiIGZpbGw9IiNmNWE2NWIiLz4KICAgICAgICA8ZWxsaXBzZSBjeD0iMTMxIiBjeT0iMTYyIiByeD0iNDAiIHJ5PSIyNSIgc3Ryb2tlPSJub25lIiBmaWxsPSIjZmZmNGQ4Ii8+CiAgICAgICAgPHBhdGggZD0iTTc5IDE2OUM1OSAxNjcgNTkgMTkzIDg0IDE5MEMxMDcgMTkyIDEwNiAxNzAgOTMgMTY4UTg1IDE2NSA3OSAxNjlaTTE2MyAxNjlDMTQ3IDE3NSAxNTUgMTkzIDE3NSAxOTBDMjAzIDE5MSAyMDAgMTY2IDE4MSAxNjhRMTcxIDE2NSAxNjMgMTY5WiIgZmlsbD0iI2ZmZjRkOCIvPgogICAgICAgIDxwYXRoIGQ9Ik03NiAxODhMNzcgMTg0TTg0IDE4OEw4NSAxODRNMTY5IDE4OEwxNjggMTg0TTE3NyAxODhMMTc3IDE4NCIgZmlsbD0ibm9uZSIgc3Ryb2tlV2lkdGg9IjEuOCIvPgogICAgICAgIDxwYXRoIGQ9Ik0xNzQgMTEyUTE5OSAxMDEgMjEzIDExMkwyMDMgMTE5TDIxMSAxMjZRMTkxIDEyOSAxNzYgMTIwWiIgZmlsbD17U0NBUlZFU1tzY2FyZl19Lz4KICAgICAgICA8cGF0aCBkPSJNOTAgMTA1UTczIDEyNCA5OCAxMzFRMTMxIDE0MSAxNzEgMTMwUTE5MyAxMjUgMTgxIDEwN1oiIGZpbGw9e1NDQVJWRVNbc2NhcmZdfS8+CiAgICAgICAgPHBhdGggZD0iTTg5IDEyMFExMzAgMTM1IDE3OCAxMTkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZU9wYWNpdHk9Ii40NSIgZmlsbD0ibm9uZSIgc3Ryb2tlV2lkdGg9IjIiLz4KICAgICAgICA8ZyBjbGFzc05hbWU9ImNvbWV0LWhlYWQtbW90aW9uIj4KICAgICAgICA8cGF0aCBkPSJNNzQgNjdRNjkgNDkgNzkgMzBRODMgMjAgMTAwIDM1TDExMCA0M1ExMzMgMzcgMTUxIDQzUTE3MCAyMyAxODAgMjVRMTg4IDI4IDE4OSA2NUMyMTAgOTcgMTg5IDEyMSAxMzQgMTIyQzgyIDEyNCA1MSAxMDQgNzQgNjdaIiBmaWxsPSIjZmZmNGQ4Ii8+CiAgICAgICAgPHBhdGggZD0iTTc1IDY5UTcxIDUxIDgxIDMwUTg1IDI1IDEwMCAzOEwxMDkgNDVRMTIyIDQyIDEzMCA0M1ExMjEgNjUgMTAzIDY4UTg2IDcwIDc1IDgxWiIgZmlsbD0iI2Y1YTY1YiIgc3Ryb2tlPSJub25lIi8+CiAgICAgICAgPHBhdGggZD0iTTE0MSA0M1ExNDUgNDQgMTUyIDQ1UTE3MiAyNyAxNzkgMjdRMTg3IDM0IDE4NyA2OEwxOTAgNzZRMTU5IDYyIDE0NiA2MFoiIGZpbGw9IiNmNWE2NWIiIHN0cm9rZT0ibm9uZSIvPgogICAgICAgIDxwYXRoIGQ9Ik04MiA1OEw4NSAzNkwxMDIgNTFaTTE2MSA1MUwxNzggMzVMMTgxIDU5WiIgZmlsbD0iI2YwOGU3OSIgc3Ryb2tlV2lkdGg9IjIuMSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xMTkgNDNMMTIxIDUxTTEzMCA0MkwxMzEgNTNNMTQxIDQzTDE0MCA1MCIgc3Ryb2tlPSIjY2M3MDM5IiBzdHJva2VXaWR0aD0iMy41Ii8+CiAgICAgICAgPHBhdGggZD0iTTgxIDg1TDYyIDgxTTgwIDkyTDYwIDk1TTE4NCA4NEwyMDQgODBNMTg1IDkxTDIwNSA5NCIgc3Ryb2tlV2lkdGg9IjIuMiIvPgogICAgICAgIDxnIHN0cm9rZT0ibm9uZSIgZmlsbD0iI2ZhOWI3ZSIgb3BhY2l0eT0iLjciPjxlbGxpcHNlIGN4PSI5NCIgY3k9Ijk0IiByeD0iOSIgcnk9IjQuNiIvPjxlbGxpcHNlIGN4PSIxNjgiIGN5PSI5NCIgcng9IjkiIHJ5PSI0LjYiLz48L2c+CiAgICAgICAge21vb2QgPT09ICJzbGVlcCIgfHwgbW9vZCA9PT0gImhhcHB5IiB8fCBtb29kID09PSAiZWF0IiB8fCBtb29kID09PSAic3RyZXRjaCIgPyAoCiAgICAgICAgICA8cGF0aCBkPXttb29kICE9PSAic2xlZXAiID8gIk05OCA4MlExMDUgNzEgMTEyIDgyTTE0OSA4MlExNTYgNzEgMTYzIDgyIiA6ICJNOTggODFRMTA1IDg5IDExMiA4MU0xNDkgODFRMTU2IDg5IDE2MyA4MSJ9IGZpbGw9Im5vbmUiIC8+CiAgICAgICAgKSA6ICgKICAgICAgICAgIDxnIGNsYXNzTmFtZT0iY29tZXQtZ2F6ZSI+PGcgY2xhc3NOYW1lPSJjb21ldC1leWVzIiBmaWxsPSIjM2MzNTJlIiBzdHJva2U9Im5vbmUiPjxlbGxpcHNlIGN4PSIxMDUiIGN5PSI4MSIgcng9IjUuMiIgcnk9IjcuNiIvPjxlbGxpcHNlIGN4PSIxNTYiIGN5PSI4MSIgcng9IjUuMiIgcnk9IjcuNiIvPjxnIGZpbGw9IndoaXRlIj48Y2lyY2xlIGN4PSIxMDMuNSIgY3k9Ijc4LjUiIHI9IjEuOCIvPjxjaXJjbGUgY3g9IjE1NC41IiBjeT0iNzguNSIgcj0iMS44Ii8+PC9nPjwvZz48L2c+CiAgICAgICAgKX0KICAgICAgICA8cGF0aCBkPSJNMTI3IDg4UTEzMSA4NyAxMzUgODhMMTMxIDkyWiIgZmlsbD0iI2U1ODA2NyIgc3Ryb2tlV2lkdGg9IjIiLz48cGF0aCBkPSJNMTMxIDkyQzEzMSA5OSAxMjEgMTAwIDEyMCA5NU0xMzEgOTJDMTMxIDk5IDE0MSAxMDAgMTQyIDk1IiBmaWxsPSJub25lIiBzdHJva2VXaWR0aD0iMi41Ii8+CiAgICAgICAge2FjY2Vzc29yeSA9PT0gImhhdCIgJiYgKAogICAgICAgICAgPGcgdHJhbnNmb3JtPSJyb3RhdGUoLTkgMTMwIDM2KSI+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik05MyAzOVE5NiAxMCAxMzEgMTBRMTY1IDEwIDE2OSAzOVoiIGZpbGw9e1NDQVJWRVNbc2NhcmZdfSAvPgogICAgICAgICAgICA8Y2lyY2xlIGN4PSIxMzMiIGN5PSI4IiByPSI1IiBmaWxsPSIjZmZjYzU2IiAvPgogICAgICAgICAgICA8cmVjdCB4PSI4OSIgeT0iMzQiIHdpZHRoPSI4NSIgaGVpZ2h0PSIxMyIgcng9IjYiIGZpbGw9e1NDQVJWRVNbc2NhcmZdfSAvPgogICAgICAgICAgPC9nPgogICAgICAgICl9CiAgICAgICAge2FjY2Vzc29yeSA9PT0gImdsYXNzZXMiICYmICgKICAgICAgICAgIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI2Mzg0MiI+CiAgICAgICAgICAgIDxjaXJjbGUgY3g9IjEwNCIgY3k9IjgxIiByPSIxNiIgLz48Y2lyY2xlIGN4PSIxNTciIGN5PSI4MSIgcj0iMTYiIC8+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0xMjAgODBRMTMxIDc0IDE0MSA4ME04OCA3OEw3NSA3Mk0xNzMgNzhMMTg3IDcyIiAvPgogICAgICAgICAgPC9nPgogICAgICAgICl9CiAgICAgICAgPC9nPgogICAgICAgIHttb29kID09PSAiYWxlcnQiID8gKAogICAgICAgICAgPGcgc3Ryb2tlPSIjOTA0ZjI0Ij4KICAgICAgICAgICAgPHJlY3QgeD0iOTUiIHk9IjEyNCIgd2lkdGg9IjczIiBoZWlnaHQ9IjU0IiByeD0iOSIgZmlsbD0iI2ZmZGM3MSIgLz4KICAgICAgICAgICAgPHBhdGggZD0iTTEzMSAxMzZWMTUxTTEzMSAxNjNWMTY0IiBzdHJva2VXaWR0aD0iNiIgLz4KICAgICAgICAgIDwvZz4KICAgICAgICApIDogYWNjZXNzb3J5ID09PSAibGFwdG9wIiB8fCBtb29kID09PSAid29ya2luZyIgPyAoCiAgICAgICAgICA8ZyBzdHJva2U9IiMzNjQ5NjYiPgogICAgICAgICAgICA8cGF0aCBkPSJNODEgMTI3SDE4MUwxNzMgMTc5SDg5WiIgZmlsbD0iI2I2Y2ZlZSIgLz4KICAgICAgICAgICAgPHBhdGggZD0iTTc1IDE3N0gxODdRMTg3IDE4NSAxNzkgMTg1SDgzUTc1IDE4NSA3NSAxNzdaIiBmaWxsPSIjZTJlYmZhIiAvPgogICAgICAgICAgICA8cGF0aCBkPSJNMTMxIDEzOUwxMzUgMTQ5TDE0NSAxNTNMMTM1IDE1N0wxMzEgMTY3TDEyNyAxNTdMMTE3IDE1M0wxMjcgMTQ5WiIgZmlsbD0iI2ZmZjNhYyIgc3Ryb2tlPSJub25lIiAvPgogICAgICAgICAgPC9nPgogICAgICAgICkgOiA8PgogICAgICAgICAgPGNpcmNsZSBjeD0iMTMxIiBjeT0iMTQ5IiByPSI1MSIgZmlsbD17YHVybCgjJHtpZH0taGFsbylgfSBzdHJva2U9Im5vbmUiLz4KICAgICAgICAgIDxwYXRoIGQ9Ik0xMjQgMTIxUTEzMSAxMDUgMTM5IDEyMkwxNDYgMTM0TDE2MyAxMzdRMTc1IDE0MCAxNjUgMTUxTDE1MyAxNjJMMTU1IDE3OVExNTUgMTkxIDE0NCAxODVMMTMxIDE3OEwxMTYgMTg1UTEwNCAxOTEgMTA2IDE3N0wxMDggMTYyTDk2IDE1MFE4NyAxMzkgMTAxIDEzN0wxMTcgMTM0WiIgZmlsbD17YHVybCgjJHtpZH0tZ29sZClgfSBzdHJva2U9IiNhODVlMjYiIHN0cm9rZVdpZHRoPSIyLjgiLz4KICAgICAgICAgIDxwYXRoIGQ9Ik0xMjQgMTM0TDEzMSAxMjJNMTE3IDE0MkwxMDYgMTQ0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZhZTMiIHN0cm9rZVdpZHRoPSIzLjYiLz4KICAgICAgICA8Lz59CiAgICAgICAgPGcgY2xhc3NOYW1lPSJjb21ldC1wYXdzIj48cGF0aCBkPSJNODcgMTM3QzEwMCAxMzAgMTEyIDEzOCAxMTEgMTQ4QzEwOSAxNjAgOTQgMTYzIDgzIDE1Mk0xNzMgMTM3QzE2MSAxMzAgMTQ5IDEzOCAxNTAgMTQ4QzE1MiAxNjAgMTY3IDE2MyAxNzkgMTUyIiBmaWxsPSIjZmZmNGQ4IiBzdHJva2VXaWR0aD0iMi44Ii8+CiAgICAgICAgPHBhdGggZD0iTTEwNiAxNDNMMTEwIDE0Mk0xMDYgMTUwTDExMCAxNTBNMTUxIDE0MkwxNTUgMTQzTTE1MSAxNTBMMTU1IDE1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlV2lkdGg9IjEuOCIvPjwvZz4KICAgICAgPC9nPgogICAgICA8ZyBjbGFzc05hbWU9ImNvbWV0LXByb3BzIj4KICAgICAgICB7bW9vZCA9PT0gInNsZWVwIiAmJiA8ZyBjbGFzc05hbWU9ImNvbWV0LXNsZWVwLXNpZ24iIGZpbGw9IiM3ODk2YWEiIGZvbnRGYW1pbHk9InN5c3RlbS11aSIgZm9udFdlaWdodD0iNzAwIj48dGV4dCB4PSIxOTIiIHk9IjY3IiBmb250U2l6ZT0iMTYiPno8L3RleHQ+PHRleHQgeD0iMjA3IiB5PSI0OSIgZm9udFNpemU9IjIzIj5aPC90ZXh0PjwvZz59CiAgICAgICAge21vb2QgPT09ICJoYXBweSIgJiYgPHBhdGggY2xhc3NOYW1lPSJjb21ldC1oZWFydCIgZD0iTTIwNyA2MUMxOTIgNTEgMTk2IDM5IDIwNCA0M1EyMDcgNDUgMjEwIDQyQzIxOSAzOSAyMjUgNTEgMjA3IDYxWiIgZmlsbD0iI2VlOGZhMyIvPn0KICAgICAgICB7bW9vZCA9PT0gImVhdCIgJiYgPGcgY2xhc3NOYW1lPSJjb21ldC1maXNoIiBmaWxsPSIjODFiOWM0IiBzdHJva2U9IiM0ZDhkOWUiIHN0cm9rZVdpZHRoPSIxLjQiPjxwYXRoIGQ9Ik03MyAxNDRRODcgMTI4IDEwMSAxNDRRODcgMTYwIDczIDE0NEw2NCAxMzRWMTU0WiIvPjxjaXJjbGUgY3g9Ijk1IiBjeT0iMTQyIiByPSIxLjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0ibm9uZSIvPjwvZz59CiAgICAgICAge21vb2QgPT09ICJwbGF5IiAmJiA8ZyBjbGFzc05hbWU9ImNvbWV0LWJhbGwiPjxjaXJjbGUgY3g9IjIwNiIgY3k9IjE3NCIgcj0iMTIiIGZpbGw9IiNlZmEzNmUiLz48cGF0aCBkPSJNMTk4IDE2NVEyMTEgMTc1IDE5OSAxODRNMjE1IDE2OEwxOTggMTc4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmU4YmYiIHN0cm9rZVdpZHRoPSIyIi8+PC9nPn0KICAgICAgICB7bW9vZCA9PT0gIndvcmtpbmciICYmIDxnIGNsYXNzTmFtZT0iY29tZXQtdGhpbmtpbmciIGZpbGw9IiM1NTliOGEiPjxjaXJjbGUgY3g9IjE5NSIgY3k9IjU2IiByPSIzIi8+PGNpcmNsZSBjeD0iMjA2IiBjeT0iNTAiIHI9IjMiLz48Y2lyY2xlIGN4PSIyMTciIGN5PSI0NSIgcj0iMyIvPjwvZz59CiAgICAgIDwvZz4KICAgICAge3NjZW5lICYmICgKICAgICAgICA8ZyBmaWxsPSJ2YXIoLS1zdW4pIj48dXNlIGhyZWY9e2AjJHtpZH0tdHdpbmtsZWB9IHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwIDE4Nykgc2NhbGUoLjY4KSIvPjx1c2UgaHJlZj17YCMke2lkfS10d2lua2xlYH0gdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjM5IDE4Mykgc2NhbGUoLjg0KSIvPjxjaXJjbGUgY3g9IjI0OCIgY3k9IjE3OSIgcj0iMiIvPjxjaXJjbGUgY3g9IjIwMSIgY3k9IjE5NCIgcj0iMS42Ii8+PC9nPgogICAgICApfQogICAgPC9zdmc+CiAgKTsKfQo=
+import { useId, type Ref } from "react";
+import { SCARVES, SCENE_MILESTONES, type Companion } from "@/lib/companion";
+import type { CometMood } from "@/lib/comet-behavior";
+import "./comet-cat.css";
+
+type Props = Pick<Companion, "scarf" | "accessory"> & {
+  sceneDays?: number;
+  mood?: CometMood;
+  animated?: boolean;
+  reducedMotion?: boolean;
+  className?: string;
+  ref?: Ref<SVGSVGElement>;
+};
+
+/** The small launcher and the illustrated report use the same cat. Keep SVG refs local to each instance. */
+export function CometCat({ scarf, accessory, sceneDays, mood = "awake", animated = false, reducedMotion = false, className, ref }: Props) {
+  const id = useId();
+  const scene = sceneDays !== undefined;
+  const [trees, cabin, stars] = SCENE_MILESTONES;
+  return (
+    <svg ref={ref} xmlns="http://www.w3.org/2000/svg" aria-hidden="true" data-mood={mood}
+      className={[className, animated ? "comet-character" : "", reducedMotion ? "comet-motion-reduced" : ""].filter(Boolean).join(" ")}
+      viewBox={scene ? "0 0 288 210" : "46 0 193 201"}>
+      <defs>
+        <linearGradient id={`${id}-hill`}><stop stopColor="var(--peak)" stopOpacity="0"/><stop offset=".44" stopColor="var(--peak)"/></linearGradient>
+        <linearGradient id={`${id}-gold`} x2="0.25" y2="1"><stop stopColor="#fff3a8"/><stop offset=".6" stopColor="#ffd754"/><stop offset="1" stopColor="#ffb12d"/></linearGradient>
+        <radialGradient id={`${id}-halo`}><stop stopColor="#fff3a6" stopOpacity=".98"/><stop offset="1" stopColor="#fff6a2" stopOpacity="0"/></radialGradient>
+        <path id={`${id}-twinkle`} d="M0-8Q1-1 6 0Q1 1 0 8Q-1 1-6 0Q-1-1 0-8Z"/>
+        <g id={`${id}-pine`}><path d="M0 0V-31" stroke="#346a53" strokeWidth="2.5"/><path d="M0-48L10-26H6L14-10Q0-4-14-10L-6-26H-10Z" fill="#559a76"/><path d="M0-48L-10-26H-6L-14-10Q-8-7 0-7Z" fill="#397c68"/></g>
+      </defs>
+      {scene && <>
+        <circle cx="149" cy="99" r="82" fill="var(--sun)" opacity=".69"/>
+        <path d="M-33 209Q16 170 53 171T153 162Q194 163 226 138T315 126V222H-33Z" fill={`url(#${id}-hill)`}/>
+        {sceneDays >= trees.days && (
+          <g opacity=".95"><use href={`#${id}-pine`} transform="translate(278 145) scale(.87)"/><use href={`#${id}-pine`} transform="translate(267 149) scale(.56)"/><use href={`#${id}-pine`} transform="translate(41 176) scale(.55)"/></g>
+        )}
+        {sceneDays >= cabin.days && (
+          <g stroke="#376558" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5">
+            <path d="M241 126V108H247V126" fill="#66927b"/><path d="M224 146V126L239 112L254 127V146Z" fill="#ffedbd"/>
+            <path d="M220 127L238 109L257 126L254 129L238 115L223 130Z" fill="#468572"/><rect x="234" y="130" width="8" height="12" rx="2" fill="#ffc758"/>
+            <path d="M243 101Q237 97 244 93T245 86" stroke="var(--sun)" fill="none" strokeWidth="3"/>
+          </g>
+        )}
+        <path d="M38 210Q71 174 166 166Q218 134 296 139V215Z" fill="var(--low)"/>
+        {sceneDays >= cabin.days && (
+          <path d="M237 143Q211 152 237 160T240 173Q227 179 229 188" stroke="var(--sun)" fill="none" strokeWidth="5" opacity=".69"/>
+        )}
+        <g fill="var(--spark)"><use href={`#${id}-twinkle`} transform="translate(47 72) scale(1.4)"/><use href={`#${id}-twinkle`} transform="translate(212 49)"/><use href={`#${id}-twinkle`} transform="translate(78 25) scale(.8)"/><circle cx="42" cy="113" r="2.8"/><circle cx="199" cy="21" r="2"/><circle cx="229" cy="66" r="2.2"/></g>
+        {sceneDays >= stars.days && (
+          <g fill="var(--sun)"><use href={`#${id}-twinkle`} transform="translate(246 29) scale(1.2)"/><use href={`#${id}-twinkle`} transform="translate(59 128)"/><circle cx="23" cy="87" r="2"/><circle cx="223" cy="94" r="2.4"/></g>
+        )}
+        <ellipse cx="150" cy="189" rx="89" ry="10" fill="#28644d" opacity=".21"/>
+      </>}
+      <g className="comet-actor" stroke="#3c352e" strokeLinecap="round" strokeLinejoin="round" strokeWidth="3.1">
+        <g className="comet-tail-motion">
+          <path d="M157 166Q188 180 205 162C217 150 197 134 211 128C231 118 245 158 224 176C208 191 186 194 158 184Z" fill="#f5a65b"/>
+          <path d="M211 144Q219 139 229 141C223 120 202 125 211 144Z" fill="#fff4d8" stroke="none"/>
+          <path d="M209 155Q216 151 223 157M201 166Q209 166 211 175" fill="none" stroke="#c56b39" strokeWidth="4"/>
+        </g>
+        <path d="M96 115Q69 135 75 164Q62 174 73 186C80 191 100 188 108 186Q138 192 157 186C176 191 194 190 194 177Q194 168 186 163Q189 133 166 111Z" fill="#f5a65b"/>
+        <ellipse cx="131" cy="162" rx="40" ry="25" stroke="none" fill="#fff4d8"/>
+        <path d="M79 169C59 167 59 193 84 190C107 192 106 170 93 168Q85 165 79 169ZM163 169C147 175 155 193 175 190C203 191 200 166 181 168Q171 165 163 169Z" fill="#fff4d8"/>
+        <path d="M76 188L77 184M84 188L85 184M169 188L168 184M177 188L177 184" fill="none" strokeWidth="1.8"/>
+        <path d="M174 112Q199 101 213 112L203 119L211 126Q191 129 176 120Z" fill={SCARVES[scarf]}/>
+        <path d="M90 105Q73 124 98 131Q131 141 171 130Q193 125 181 107Z" fill={SCARVES[scarf]}/>
+        <path d="M89 120Q130 135 178 119" stroke="white" strokeOpacity=".45" fill="none" strokeWidth="2"/>
+        <g className="comet-head-motion">
+        <path d="M74 67Q69 49 79 30Q83 20 100 35L110 43Q133 37 151 43Q170 23 180 25Q188 28 189 65C210 97 189 121 134 122C82 124 51 104 74 67Z" fill="#fff4d8"/>
+        <path d="M75 69Q71 51 81 30Q85 25 100 38L109 45Q122 42 130 43Q121 65 103 68Q86 70 75 81Z" fill="#f5a65b" stroke="none"/>
+        <path d="M141 43Q145 44 152 45Q172 27 179 27Q187 34 187 68L190 76Q159 62 146 60Z" fill="#f5a65b" stroke="none"/>
+        <path d="M82 58L85 36L102 51ZM161 51L178 35L181 59Z" fill="#f08e79" strokeWidth="2.1"/>
+        <path d="M119 43L121 51M130 42L131 53M141 43L140 50" stroke="#cc7039" strokeWidth="3.5"/>
+        <path d="M81 85L62 81M80 92L60 95M184 84L204 80M185 91L205 94" strokeWidth="2.2"/>
+        <g stroke="none" fill="#fa9b7e" opacity=".7"><ellipse cx="94" cy="94" rx="9" ry="4.6"/><ellipse cx="168" cy="94" rx="9" ry="4.6"/></g>
+        {mood === "sleep" || mood === "happy" || mood === "eat" || mood === "stretch" ? (
+          <path d={mood !== "sleep" ? "M98 82Q105 71 112 82M149 82Q156 71 163 82" : "M98 81Q105 89 112 81M149 81Q156 89 163 81"} fill="none" />
+        ) : (
+          <g className="comet-gaze"><g className="comet-eyes" fill="#3c352e" stroke="none"><ellipse cx="105" cy="81" rx="5.2" ry="7.6"/><ellipse cx="156" cy="81" rx="5.2" ry="7.6"/><g fill="white"><circle cx="103.5" cy="78.5" r="1.8"/><circle cx="154.5" cy="78.5" r="1.8"/></g></g></g>
+        )}
+        <path d="M127 88Q131 87 135 88L131 92Z" fill="#e58067" strokeWidth="2"/><path d="M131 92C131 99 121 100 120 95M131 92C131 99 141 100 142 95" fill="none" strokeWidth="2.5"/>
+        {accessory === "hat" && (
+          <g transform="rotate(-9 130 36)">
+            <path d="M93 39Q96 10 131 10Q165 10 169 39Z" fill={SCARVES[scarf]} />
+            <circle cx="133" cy="8" r="5" fill="#ffcc56" />
+            <rect x="89" y="34" width="85" height="13" rx="6" fill={SCARVES[scarf]} />
+          </g>
+        )}
+        {accessory === "glasses" && (
+          <g fill="none" stroke="#263842">
+            <circle cx="104" cy="81" r="16" /><circle cx="157" cy="81" r="16" />
+            <path d="M120 80Q131 74 141 80M88 78L75 72M173 78L187 72" />
+          </g>
+        )}
+        </g>
+        {mood === "alert" ? (
+          <g stroke="#904f24">
+            <rect x="95" y="124" width="73" height="54" rx="9" fill="#ffdc71" />
+            <path d="M131 136V151M131 163V164" strokeWidth="6" />
+          </g>
+        ) : accessory === "laptop" || mood === "working" ? (
+          <g stroke="#364966">
+            <path d="M81 127H181L173 179H89Z" fill="#b6cfee" />
+            <path d="M75 177H187Q187 185 179 185H83Q75 185 75 177Z" fill="#e2ebfa" />
+            <path d="M131 139L135 149L145 153L135 157L131 167L127 157L117 153L127 149Z" fill="#fff3ac" stroke="none" />
+          </g>
+        ) : <>
+          <circle cx="131" cy="149" r="51" fill={`url(#${id}-halo)`} stroke="none"/>
+          <path d="M124 121Q131 105 139 122L146 134L163 137Q175 140 165 151L153 162L155 179Q155 191 144 185L131 178L116 185Q104 191 106 177L108 162L96 150Q87 139 101 137L117 134Z" fill={`url(#${id}-gold)`} stroke="#a85e26" strokeWidth="2.8"/>
+          <path d="M124 134L131 122M117 142L106 144" fill="none" stroke="#fffae3" strokeWidth="3.6"/>
+        </>}
+        <g className="comet-paws"><path d="M87 137C100 130 112 138 111 148C109 160 94 163 83 152M173 137C161 130 149 138 150 148C152 160 167 163 179 152" fill="#fff4d8" strokeWidth="2.8"/>
+        <path d="M106 143L110 142M106 150L110 150M151 142L155 143M151 150L155 150" fill="none" strokeWidth="1.8"/></g>
+      </g>
+      <g className="comet-props">
+        {mood === "sleep" && <g className="comet-sleep-sign" fill="#7896aa" fontFamily="system-ui" fontWeight="700"><text x="192" y="67" fontSize="16">z</text><text x="207" y="49" fontSize="23">Z</text></g>}
+        {mood === "happy" && <path className="comet-heart" d="M207 61C192 51 196 39 204 43Q207 45 210 42C219 39 225 51 207 61Z" fill="#ee8fa3"/>}
+        {mood === "eat" && <g className="comet-fish" fill="#81b9c4" stroke="#4d8d9e" strokeWidth="1.4"><path d="M73 144Q87 128 101 144Q87 160 73 144L64 134V154Z"/><circle cx="95" cy="142" r="1.5" fill="#fff" stroke="none"/></g>}
+        {mood === "play" && <g className="comet-ball"><circle cx="206" cy="174" r="12" fill="#efa36e"/><path d="M198 165Q211 175 199 184M215 168L198 178" fill="none" stroke="#ffe8bf" strokeWidth="2"/></g>}
+        {mood === "working" && <g className="comet-thinking" fill="#559b8a"><circle cx="195" cy="56" r="3"/><circle cx="206" cy="50" r="3"/><circle cx="217" cy="45" r="3"/></g>}
+      </g>
+      {scene && (
+        <g fill="var(--sun)"><use href={`#${id}-twinkle`} transform="translate(50 187) scale(.68)"/><use href={`#${id}-twinkle`} transform="translate(239 183) scale(.84)"/><circle cx="248" cy="179" r="2"/><circle cx="201" cy="194" r="1.6"/></g>
+      )}
+    </svg>
+  );
+}

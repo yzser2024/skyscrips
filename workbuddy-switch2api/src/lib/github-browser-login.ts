@@ -1,1 +1,66 @@
-ZXhwb3J0IGludGVyZmFjZSBHaXRodWJCcm93c2VyTG9naW4gewogIGlkOiBzdHJpbmc7CiAgcGhhc2U6ICJzdGFydGluZyIgfCAiYXV0aG9yaXppbmciIHwgImNvbXBsZXRlIiB8ICJmYWlsZWQiIHwgIm1pc3NpbmdDbGkiIHwgImV4cGlyZWQiIHwgImNhbmNlbGxlZCI7CiAgdXNlckNvZGU6IHN0cmluZyB8IG51bGw7CiAgYnJvd3Nlck9wZW5lZDogYm9vbGVhbjsKfQp0eXBlIEludm9rZSA9IChjb21tYW5kOiBzdHJpbmcsIGFyZ3M/OiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPikgPT4gUHJvbWlzZTx1bmtub3duPjsKCi8vIFRoZSBjb250cm9sbGVyIG93bnMgb25lIGxvZ2luLiBDbG9zaW5nIGl0cyB2aWV3IGludmFsaWRhdGVzIGxhdGUgc3RhcnRzIGFuZCBwb2xscy4KZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZUdpdGh1YkJyb3dzZXJMb2dpbihvcHRpb25zOiB7CiAgaW52b2tlOiBJbnZva2U7CiAgb25VcGRhdGU6IChzdGF0ZTogR2l0aHViQnJvd3NlckxvZ2luKSA9PiB2b2lkOwogIG9uQ29tcGxldGU6ICgpID0+IHZvaWQ7CiAgc2NoZWR1bGU/OiB0eXBlb2Ygc2V0VGltZW91dDsKICB1bnNjaGVkdWxlPzogdHlwZW9mIGNsZWFyVGltZW91dDsKfSkgewogIGNvbnN0IHNjaGVkdWxlID0gb3B0aW9ucy5zY2hlZHVsZSA/PyBzZXRUaW1lb3V0OwogIGNvbnN0IHVuc2NoZWR1bGUgPSBvcHRpb25zLnVuc2NoZWR1bGUgPz8gY2xlYXJUaW1lb3V0OwogIGxldCBnZW5lcmF0aW9uID0gMDsKICBsZXQgYWN0aXZlID0gZmFsc2U7CiAgbGV0IGlkOiBzdHJpbmcgfCB1bmRlZmluZWQ7CiAgbGV0IHRpbWVyOiBSZXR1cm5UeXBlPHR5cGVvZiBzZXRUaW1lb3V0PiB8IHVuZGVmaW5lZDsKICBjb25zdCBjYW5jZWxOYXRpdmUgPSAoc2Vzc2lvbjogc3RyaW5nKSA9PiB2b2lkIG9wdGlvbnMuaW52b2tlKCJjYW5jZWxfY29tcGFuaW9uX2dpdGh1Yl9sb2dpbiIsIHsgaWQ6IHNlc3Npb24gfSkuY2F0Y2goKCkgPT4ge30pOwoKICBmdW5jdGlvbiBhY2NlcHQoc3RhdGU6IEdpdGh1YkJyb3dzZXJMb2dpbiwgcmVxdWVzdDogbnVtYmVyKSB7CiAgICBpZiAocmVxdWVzdCAhPT0gZ2VuZXJhdGlvbikgeyBpZiAoc3RhdGUuaWQpIGNhbmNlbE5hdGl2ZShzdGF0ZS5pZCk7IHJldHVybjsgfQogICAgaWQgPSBzdGF0ZS5pZDsKICAgIG9wdGlvbnMub25VcGRhdGUoc3RhdGUpOwogICAgaWYgKHN0YXRlLnBoYXNlID09PSAic3RhcnRpbmciIHx8IHN0YXRlLnBoYXNlID09PSAiYXV0aG9yaXppbmciKSB7CiAgICAgIHRpbWVyID0gc2NoZWR1bGUoKCkgPT4gdm9pZCBwb2xsKHJlcXVlc3QpLCAxMDAwKTsKICAgIH0gZWxzZSB7CiAgICAgIGFjdGl2ZSA9IGZhbHNlOwogICAgICBpZiAoc3RhdGUucGhhc2UgPT09ICJjb21wbGV0ZSIpIG9wdGlvbnMub25Db21wbGV0ZSgpOwogICAgfQogIH0KICBmdW5jdGlvbiBmYWlsKHJlcXVlc3Q6IG51bWJlcikgewogICAgaWYgKHJlcXVlc3QgIT09IGdlbmVyYXRpb24pIHJldHVybjsKICAgIGlmIChpZCkgY2FuY2VsTmF0aXZlKGlkKTsKICAgIGFjdGl2ZSA9IGZhbHNlOwogICAgb3B0aW9ucy5vblVwZGF0ZSh7IGlkOiBpZCA/PyAiIiwgcGhhc2U6ICJmYWlsZWQiLCB1c2VyQ29kZTogbnVsbCwgYnJvd3Nlck9wZW5lZDogZmFsc2UgfSk7CiAgfQogIGFzeW5jIGZ1bmN0aW9uIHBvbGwocmVxdWVzdDogbnVtYmVyKSB7CiAgICBpZiAocmVxdWVzdCAhPT0gZ2VuZXJhdGlvbiB8fCAhYWN0aXZlKSByZXR1cm47CiAgICB0cnkgeyBhY2NlcHQoYXdhaXQgb3B0aW9ucy5pbnZva2UoImdldF9jb21wYW5pb25fZ2l0aHViX2xvZ2luIiwgeyBpZCB9KSBhcyBHaXRodWJCcm93c2VyTG9naW4sIHJlcXVlc3QpOyB9CiAgICBjYXRjaCB7IGZhaWwocmVxdWVzdCk7IH0KICB9CiAgcmV0dXJuIHsKICAgIGFzeW5jIHN0YXJ0KCkgewogICAgICBpZiAoYWN0aXZlKSByZXR1cm47CiAgICAgIGFjdGl2ZSA9IHRydWU7CiAgICAgIGlkID0gdW5kZWZpbmVkOwogICAgICBjb25zdCByZXF1ZXN0ID0gKytnZW5lcmF0aW9uOwogICAgICBvcHRpb25zLm9uVXBkYXRlKHsgaWQ6ICIiLCBwaGFzZTogInN0YXJ0aW5nIiwgdXNlckNvZGU6IG51bGwsIGJyb3dzZXJPcGVuZWQ6IGZhbHNlIH0pOwogICAgICB0cnkgeyBhY2NlcHQoYXdhaXQgb3B0aW9ucy5pbnZva2UoInN0YXJ0X2NvbXBhbmlvbl9naXRodWJfbG9naW4iKSBhcyBHaXRodWJCcm93c2VyTG9naW4sIHJlcXVlc3QpOyB9CiAgICAgIGNhdGNoIHsgZmFpbChyZXF1ZXN0KTsgfQogICAgfSwKICAgIGNhbmNlbCgpIHsKICAgICAgKytnZW5lcmF0aW9uOwogICAgICBhY3RpdmUgPSBmYWxzZTsKICAgICAgaWYgKHRpbWVyICE9PSB1bmRlZmluZWQpIHVuc2NoZWR1bGUodGltZXIpOwogICAgICB0aW1lciA9IHVuZGVmaW5lZDsKICAgICAgaWYgKGlkKSBjYW5jZWxOYXRpdmUoaWQpOwogICAgICBpZCA9IHVuZGVmaW5lZDsKICAgIH0sCiAgfTsKfQo=
+export interface GithubBrowserLogin {
+  id: string;
+  phase: "starting" | "authorizing" | "complete" | "failed" | "missingCli" | "expired" | "cancelled";
+  userCode: string | null;
+  browserOpened: boolean;
+}
+type Invoke = (command: string, args?: Record<string, unknown>) => Promise<unknown>;
+
+// The controller owns one login. Closing its view invalidates late starts and polls.
+export function createGithubBrowserLogin(options: {
+  invoke: Invoke;
+  onUpdate: (state: GithubBrowserLogin) => void;
+  onComplete: () => void;
+  schedule?: typeof setTimeout;
+  unschedule?: typeof clearTimeout;
+}) {
+  const schedule = options.schedule ?? setTimeout;
+  const unschedule = options.unschedule ?? clearTimeout;
+  let generation = 0;
+  let active = false;
+  let id: string | undefined;
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const cancelNative = (session: string) => void options.invoke("cancel_companion_github_login", { id: session }).catch(() => {});
+
+  function accept(state: GithubBrowserLogin, request: number) {
+    if (request !== generation) { if (state.id) cancelNative(state.id); return; }
+    id = state.id;
+    options.onUpdate(state);
+    if (state.phase === "starting" || state.phase === "authorizing") {
+      timer = schedule(() => void poll(request), 1000);
+    } else {
+      active = false;
+      if (state.phase === "complete") options.onComplete();
+    }
+  }
+  function fail(request: number) {
+    if (request !== generation) return;
+    if (id) cancelNative(id);
+    active = false;
+    options.onUpdate({ id: id ?? "", phase: "failed", userCode: null, browserOpened: false });
+  }
+  async function poll(request: number) {
+    if (request !== generation || !active) return;
+    try { accept(await options.invoke("get_companion_github_login", { id }) as GithubBrowserLogin, request); }
+    catch { fail(request); }
+  }
+  return {
+    async start() {
+      if (active) return;
+      active = true;
+      id = undefined;
+      const request = ++generation;
+      options.onUpdate({ id: "", phase: "starting", userCode: null, browserOpened: false });
+      try { accept(await options.invoke("start_companion_github_login") as GithubBrowserLogin, request); }
+      catch { fail(request); }
+    },
+    cancel() {
+      ++generation;
+      active = false;
+      if (timer !== undefined) unschedule(timer);
+      timer = undefined;
+      if (id) cancelNative(id);
+      id = undefined;
+    },
+  };
+}

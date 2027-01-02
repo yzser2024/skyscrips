@@ -1,1 +1,64 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgZ2V0Q3VycmVudFdpbmRvdyB9IGZyb20gIkB0YXVyaS1hcHBzL2FwaS93aW5kb3ciOwppbXBvcnQgeyBDb3B5LCBNaW51cywgU3F1YXJlLCBYIH0gZnJvbSAibHVjaWRlLXJlYWN0IjsKaW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwoKZXhwb3J0IGZ1bmN0aW9uIFdpbmRvd3NUaXRsZUJhcigpIHsKICBjb25zdCBbd2luXSA9IHVzZVN0YXRlKGdldEN1cnJlbnRXaW5kb3cpOwogIGNvbnN0IFtyZWFkeSwgc2V0UmVhZHldID0gdXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IFttYXhpbWl6ZWQsIHNldE1heGltaXplZF0gPSB1c2VTdGF0ZShmYWxzZSk7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBsZXQgZGlzcG9zZWQgPSBmYWxzZTsKICAgIC8vIEtlZXAgdGhlIG5hdGl2ZSBjYXB0aW9uIHVudGlsIHRoZSB3ZWJ2aWV3IGNhbiBwcm92aWRlIHdvcmtpbmcgY29udHJvbHMuCiAgICB2b2lkIHdpbi5zZXREZWNvcmF0aW9ucyhmYWxzZSkudGhlbigoKSA9PiB7CiAgICAgIGlmICghZGlzcG9zZWQpIHNldFJlYWR5KHRydWUpOwogICAgfSkuY2F0Y2goKCkgPT4ge30pOwogICAgcmV0dXJuICgpID0+IHsgZGlzcG9zZWQgPSB0cnVlOyB9OwogIH0sIFt3aW5dKTsKCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGlmICghcmVhZHkpIHJldHVybjsKICAgIGxldCBsYXRlc3QgPSAwOwogICAgY29uc3Qgc3luYyA9ICgpID0+IHsKICAgICAgY29uc3QgcmVxdWVzdCA9ICsrbGF0ZXN0OwogICAgICB2b2lkIHdpbi5pc01heGltaXplZCgpLnRoZW4odmFsdWUgPT4gewogICAgICAgIGlmIChyZXF1ZXN0ID09PSBsYXRlc3QpIHNldE1heGltaXplZCh2YWx1ZSk7CiAgICAgIH0pLmNhdGNoKCgpID0+IHt9KTsKICAgIH07CiAgICB3aW5kb3cuYWRkRXZlbnRMaXN0ZW5lcigicmVzaXplIiwgc3luYyk7CiAgICBzeW5jKCk7CiAgICByZXR1cm4gKCkgPT4gewogICAgICArK2xhdGVzdDsKICAgICAgd2luZG93LnJlbW92ZUV2ZW50TGlzdGVuZXIoInJlc2l6ZSIsIHN5bmMpOwogICAgfTsKICB9LCBbcmVhZHksIHdpbl0pOwoKICBpZiAoIXJlYWR5KSByZXR1cm4gbnVsbDsKICBjb25zdCBjb250cm9scyA9IFsKICAgIHsgaWQ6ICJtaW5pbWl6ZSIsIGxhYmVsOiB0KCLmnIDlsI/ljJYiKSwgSWNvbjogTWludXMsIGFjdGlvbjogKCkgPT4gd2luLm1pbmltaXplKCkgfSwKICAgIHsgaWQ6ICJtYXhpbWl6ZSIsIGxhYmVsOiBtYXhpbWl6ZWQgPyB0KCLov5jljp/nqpflj6MiKSA6IHQoIuacgOWkp+WMliIpLCBJY29uOiBtYXhpbWl6ZWQgPyBDb3B5IDogU3F1YXJlLCBhY3Rpb246ICgpID0+IHdpbi50b2dnbGVNYXhpbWl6ZSgpIH0sCiAgICB7IGlkOiAiY2xvc2UiLCBsYWJlbDogdCgi5YWz6Zet56qX5Y+jIiksIEljb246IFgsIGFjdGlvbjogKCkgPT4gd2luLmNsb3NlKCkgfSwKICBdOwogIGFzeW5jIGZ1bmN0aW9uIHJlc3RvcmVDYXB0aW9uKCkgewogICAgdHJ5IHsKICAgICAgYXdhaXQgd2luLnNldERlY29yYXRpb25zKHRydWUpOwogICAgICBzZXRSZWFkeShmYWxzZSk7CiAgICB9IGNhdGNoIHsKICAgICAgLy8gS2VlcCB3b3JraW5nIGNvbnRyb2xzIGF2YWlsYWJsZSBpZiBXaW5kb3dzIGNhbm5vdCByZXN0b3JlIHRoZSBuYXRpdmUgY2FwdGlvbi4KICAgIH0KICB9CiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPSJyZWxhdGl2ZSB6LTIwIGZsZXggaC04IHNocmluay0wIHNlbGVjdC1ub25lIGJnLWJhY2tncm91bmQgdGV4dC1mb3JlZ3JvdW5kIj4KICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXgtMSIgZGF0YS10YXVyaS1kcmFnLXJlZ2lvbiBhcmlhLWhpZGRlbiAvPgogICAgICB7Y29udHJvbHMubWFwKCh7IGlkLCBsYWJlbCwgSWNvbiwgYWN0aW9uIH0pID0+ICgKICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIga2V5PXtpZH0KICAgICAgICAgIGNsYXNzTmFtZT0iZ3JpZCB3LVs0NnB4XSBwbGFjZS1pdGVtcy1jZW50ZXIgb3V0bGluZS1ub25lIGhvdmVyOmJnLWZvcmVncm91bmQvMTAgZm9jdXMtdmlzaWJsZTpyaW5nLTIgZm9jdXMtdmlzaWJsZTpyaW5nLWluc2V0IGZvY3VzLXZpc2libGU6cmluZy1yaW5nIGxhc3Q6aG92ZXI6YmctWyNjNDJiMWNdIGxhc3Q6aG92ZXI6dGV4dC13aGl0ZSIKICAgICAgICAgIHRpdGxlPXtsYWJlbH0gYXJpYS1sYWJlbD17bGFiZWx9CiAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB2b2lkIGFjdGlvbigpLmNhdGNoKHJlc3RvcmVDYXB0aW9uKX0+CiAgICAgICAgICA8SWNvbiBhcmlhLWhpZGRlbiBzaXplPXtJY29uID09PSBTcXVhcmUgPyAxMiA6IDE1fSBzdHJva2VXaWR0aD17MS41fSAvPgogICAgICAgIDwvYnV0dG9uPgogICAgICApKX0KICAgIDwvZGl2PgogICk7Cn0K
+import { useEffect, useState } from "react";
+import { getCurrentWindow } from "@tauri-apps/api/window";
+import { Copy, Minus, Square, X } from "lucide-react";
+import { t } from "@/lib/i18n";
+
+export function WindowsTitleBar() {
+  const [win] = useState(getCurrentWindow);
+  const [ready, setReady] = useState(false);
+  const [maximized, setMaximized] = useState(false);
+
+  useEffect(() => {
+    let disposed = false;
+    // Keep the native caption until the webview can provide working controls.
+    void win.setDecorations(false).then(() => {
+      if (!disposed) setReady(true);
+    }).catch(() => {});
+    return () => { disposed = true; };
+  }, [win]);
+
+  useEffect(() => {
+    if (!ready) return;
+    let latest = 0;
+    const sync = () => {
+      const request = ++latest;
+      void win.isMaximized().then(value => {
+        if (request === latest) setMaximized(value);
+      }).catch(() => {});
+    };
+    window.addEventListener("resize", sync);
+    sync();
+    return () => {
+      ++latest;
+      window.removeEventListener("resize", sync);
+    };
+  }, [ready, win]);
+
+  if (!ready) return null;
+  const controls = [
+    { id: "minimize", label: t("最小化"), Icon: Minus, action: () => win.minimize() },
+    { id: "maximize", label: maximized ? t("还原窗口") : t("最大化"), Icon: maximized ? Copy : Square, action: () => win.toggleMaximize() },
+    { id: "close", label: t("关闭窗口"), Icon: X, action: () => win.close() },
+  ];
+  async function restoreCaption() {
+    try {
+      await win.setDecorations(true);
+      setReady(false);
+    } catch {
+      // Keep working controls available if Windows cannot restore the native caption.
+    }
+  }
+  return (
+    <div className="relative z-20 flex h-8 shrink-0 select-none bg-background text-foreground">
+      <div className="flex-1" data-tauri-drag-region aria-hidden />
+      {controls.map(({ id, label, Icon, action }) => (
+        <button type="button" key={id}
+          className="grid w-[46px] place-items-center outline-none hover:bg-foreground/10 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring last:hover:bg-[#c42b1c] last:hover:text-white"
+          title={label} aria-label={label}
+          onClick={() => void action().catch(restoreCaption)}>
+          <Icon aria-hidden size={Icon === Square ? 12 : 15} strokeWidth={1.5} />
+        </button>
+      ))}
+    </div>
+  );
+}

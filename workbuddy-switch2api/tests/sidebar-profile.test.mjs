@@ -1,1 +1,117 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHsgbW9kdWxlOiBwcm9maWxlIH0gPSBhd2FpdCBydW5uZXJJbXBvcnQoIi4vc3JjL2xpYi9zaWRlYmFyLXByb2ZpbGUudHMiLCB7IGNvbmZpZ0ZpbGU6IGZhbHNlIH0pOwpjb25zdCB7IGRlZmF1bHRQcm9maWxlLCBwcm9maWxlTmFtZSwgcmVhZFByb2ZpbGUsIHNhdmVQcm9maWxlLCBhdmF0YXJUaHVtYm5haWwgfSA9IHByb2ZpbGU7CmNvbnN0IGtleSA9ICJ3Yi1zd2l0Y2guc2lkZWJhci1wcm9maWxlLnYxIjsKY29uc3QgcG5nID0gImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBQUVBQUFBQkNBUUFBQUMxSEF3Q0FBQUFDMGxFUVZSNDJtUDgveDhBQXdNQ0FPK2E2RklBQUFBQVNVVk9SSzVDWUlJPSI7CmNvbnN0IHdlYnAgPSAiZGF0YTppbWFnZS93ZWJwO2Jhc2U2NCxVa2xHUmlJQUFBQlhSVUpRVmxBNElCWUFBQUF3QVFDZEFTb0JBQUVBRHNEK0phUUFBM0FBQUFBQSI7CgpmdW5jdGlvbiBtb2NrR2xvYmFsKHQsIG5hbWUsIHZhbHVlKSB7CiAgY29uc3Qgb3JpZ2luYWwgPSBPYmplY3QuZ2V0T3duUHJvcGVydHlEZXNjcmlwdG9yKGdsb2JhbFRoaXMsIG5hbWUpOwogIE9iamVjdC5kZWZpbmVQcm9wZXJ0eShnbG9iYWxUaGlzLCBuYW1lLCB7IGNvbmZpZ3VyYWJsZTogdHJ1ZSwgdmFsdWUgfSk7CiAgdC5hZnRlcigoKSA9PiB7CiAgICBpZiAob3JpZ2luYWwpIE9iamVjdC5kZWZpbmVQcm9wZXJ0eShnbG9iYWxUaGlzLCBuYW1lLCBvcmlnaW5hbCk7CiAgICBlbHNlIGRlbGV0ZSBnbG9iYWxUaGlzW25hbWVdOwogIH0pOwp9CgpmdW5jdGlvbiBtb2NrU3RvcmFnZSh0KSB7CiAgY29uc3Qgc3RvcmFnZSA9IG5ldyBNYXAoKTsKICBtb2NrR2xvYmFsKHQsICJsb2NhbFN0b3JhZ2UiLCB7CiAgICBnZXRJdGVtOiBuYW1lID0+IHN0b3JhZ2UuZ2V0KG5hbWUpID8/IG51bGwsCiAgICBzZXRJdGVtOiAobmFtZSwgdmFsdWUpID0+IHN0b3JhZ2Uuc2V0KG5hbWUsIHZhbHVlKSwKICB9KTsKICByZXR1cm4gc3RvcmFnZTsKfQoKdGVzdCgic2F2aW5nIHRyaW1zIGEgY3VzdG9tIG5hbWUsIHByZXNlcnZlcyB0aGUgcGhvdG8gYWNyb3NzIHByZXNldHMgYW5kIG9taXRzIGV4dHJhIGZpZWxkcyIsIHQgPT4gewogIGNvbnN0IHN0b3JhZ2UgPSBtb2NrU3RvcmFnZSh0KTsKICBjb25zdCBzYXZlZCA9IHNhdmVQcm9maWxlKHsgZm9sbG93QWNjb3VudDogZmFsc2UsIGN1c3RvbU5hbWU6ICIgIEFkYSAgIiwgYXZhdGFyOiAicGhvdG8iLCBwaG90bzogd2VicCwgZXh0cmE6IHRydWUgfSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChzYXZlZCwgeyBmb2xsb3dBY2NvdW50OiBmYWxzZSwgY3VzdG9tTmFtZTogIkFkYSIsIGF2YXRhcjogInBob3RvIiwgcGhvdG86IHdlYnAgfSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChKU09OLnBhcnNlKHN0b3JhZ2UuZ2V0KGtleSkpLCBzYXZlZCk7CiAgYXNzZXJ0LmVxdWFsKHByb2ZpbGVOYW1lKHJlYWRQcm9maWxlKCksICJHcmFjZSIpLCAiQWRhIik7CiAgc2F2ZVByb2ZpbGUoeyAuLi5zYXZlZCwgZm9sbG93QWNjb3VudDogdHJ1ZSwgYXZhdGFyOiAibW9vbiIgfSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChyZWFkUHJvZmlsZSgpLCB7IC4uLnNhdmVkLCBmb2xsb3dBY2NvdW50OiB0cnVlLCBhdmF0YXI6ICJtb29uIiB9KTsKICBhc3NlcnQuZXF1YWwocHJvZmlsZU5hbWUocmVhZFByb2ZpbGUoKSwgIkdyYWNlIiksICJHcmFjZSIpOwogIGFzc2VydC5lcXVhbChwcm9maWxlTmFtZShyZWFkUHJvZmlsZSgpLCAiICAiKSwgIldvcmtCdWRkeSIpOwp9KTsKCnRlc3QoImludmFsaWQgcHJlZmVyZW5jZXMgYW5kIGZhaWxlZCB3cml0ZXMgbGVhdmUgdGhlIGxhc3Qgc2F2ZWQgcHJvZmlsZSBpbnRhY3QiLCB0ID0+IHsKICBtb2NrU3RvcmFnZSh0KTsKICBjb25zdCBvcmlnaW5hbCA9IHNhdmVQcm9maWxlKHsgLi4uZGVmYXVsdFByb2ZpbGUsIGN1c3RvbU5hbWU6ICJhIi5yZXBlYXQocHJvZmlsZS5NQVhfTkFNRV9MRU5HVEgpIH0pOwogIGZvciAoY29uc3QgaW52YWxpZCBvZiBbCiAgICB7IGZvbGxvd0FjY291bnQ6IGZhbHNlLCBjdXN0b21OYW1lOiAiICAgIiB9LCB7IGZvbGxvd0FjY291bnQ6ICJ0cnVlIiB9LCB7IGN1c3RvbU5hbWU6IDEgfSwKICAgIHsgY3VzdG9tTmFtZTogImEiLnJlcGVhdChwcm9maWxlLk1BWF9OQU1FX0xFTkdUSCArIDEpIH0sIHsgYXZhdGFyOiAidW5rbm93biIgfSwgeyBhdmF0YXI6ICJwaG90byIgfSwKICAgIHsgcGhvdG86ICJodHRwczovL2V4YW1wbGUub3JnL2F2YXRhci5wbmciIH0sIHsgcGhvdG86ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsIiArICJBIi5yZXBlYXQoMzIpIH0sCiAgICB7IHBob3RvOiBwbmcuc2xpY2UoMCwgLTEpIH0sIHsgcGhvdG86IHBuZyArICJBIi5yZXBlYXQoMjU2ICogMTAyNCkgfSwKICBdKSB7CiAgICBhc3NlcnQudGhyb3dzKCgpID0+IHNhdmVQcm9maWxlKHsgLi4uZGVmYXVsdFByb2ZpbGUsIC4uLmludmFsaWQgfSksIFR5cGVFcnJvcik7CiAgfQogIGxvY2FsU3RvcmFnZS5zZXRJdGVtID0gKCkgPT4geyB0aHJvdyBuZXcgRXJyb3IoInF1b3RhIGV4Y2VlZGVkIik7IH07CiAgYXNzZXJ0LnRocm93cygoKSA9PiBzYXZlUHJvZmlsZShkZWZhdWx0UHJvZmlsZSksIC9xdW90YSBleGNlZWRlZC8pOwogIGFzc2VydC5kZWVwRXF1YWwocmVhZFByb2ZpbGUoKSwgb3JpZ2luYWwpOwp9KTsKCnRlc3QoImRhbWFnZWQgc3RvcmVkIGZpZWxkcyByZWNvdmVyIGluZGVwZW5kZW50bHkgYW5kIGluYWNjZXNzaWJsZSBzdG9yYWdlIHVzZXMgZGVmYXVsdHMiLCB0ID0+IHsKICBjb25zdCBzdG9yYWdlID0gbW9ja1N0b3JhZ2UodCk7CiAgc3RvcmFnZS5zZXQoa2V5LCAie2Jyb2tlbiIpOwogIGFzc2VydC5kZWVwRXF1YWwocmVhZFByb2ZpbGUoKSwgZGVmYXVsdFByb2ZpbGUpOwogIHN0b3JhZ2Uuc2V0KGtleSwgSlNPTi5zdHJpbmdpZnkoeyBmb2xsb3dBY2NvdW50OiBmYWxzZSwgY3VzdG9tTmFtZTogIkFsaWNlIiwgYXZhdGFyOiAicGhvdG8iLCBwaG90bzogImJhZCIgfSkpOwogIGFzc2VydC5kZWVwRXF1YWwocmVhZFByb2ZpbGUoKSwgeyAuLi5kZWZhdWx0UHJvZmlsZSwgZm9sbG93QWNjb3VudDogZmFsc2UsIGN1c3RvbU5hbWU6ICJBbGljZSIgfSk7CiAgc3RvcmFnZS5zZXQoa2V5LCBKU09OLnN0cmluZ2lmeSh7IGZvbGxvd0FjY291bnQ6IGZhbHNlLCBjdXN0b21OYW1lOiAzLCBhdmF0YXI6ICJtb29uIiwgcGhvdG86IHBuZyB9KSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChyZWFkUHJvZmlsZSgpLCB7IC4uLmRlZmF1bHRQcm9maWxlLCBhdmF0YXI6ICJtb29uIiwgcGhvdG86IHBuZyB9KTsKICBsb2NhbFN0b3JhZ2UuZ2V0SXRlbSA9ICgpID0+IHsgdGhyb3cgbmV3IEVycm9yKCJzdG9yYWdlIGRpc2FibGVkIik7IH07CiAgYXNzZXJ0LmRlZXBFcXVhbChyZWFkUHJvZmlsZSgpLCBkZWZhdWx0UHJvZmlsZSk7Cn0pOwoKZnVuY3Rpb24gbW9ja0ltYWdlKHQpIHsKICBjb25zdCByZXZva2VkID0gW107CiAgY29uc3QgaW1hZ2UgPSB7IG5hdHVyYWxXaWR0aDogNDAwLCBuYXR1cmFsSGVpZ2h0OiAyMDAsIGFzeW5jIGRlY29kZSgpIHsgYXNzZXJ0LmVxdWFsKHRoaXMuc3JjLCAiYmxvYjphdmF0YXIiKTsgfSB9OwogIGNvbnN0IGNvbnRleHQgPSB7IGRyYXdJbWFnZTogdC5tb2NrLmZuKCkgfTsKICBjb25zdCBjYW52YXMgPSB7IGdldENvbnRleHQ6ICgpID0+IGNvbnRleHQsIHRvRGF0YVVSTDogKCkgPT4gd2VicCB9OwogIHQubW9jay5tZXRob2QoVVJMLCAiY3JlYXRlT2JqZWN0VVJMIiwgKCkgPT4gImJsb2I6YXZhdGFyIik7CiAgdC5tb2NrLm1ldGhvZChVUkwsICJyZXZva2VPYmplY3RVUkwiLCB1cmwgPT4gcmV2b2tlZC5wdXNoKHVybCkpOwogIG1vY2tHbG9iYWwodCwgIkltYWdlIiwgZnVuY3Rpb24gSW1hZ2UoKSB7IHJldHVybiBpbWFnZTsgfSk7CiAgbW9ja0dsb2JhbCh0LCAiZG9jdW1lbnQiLCB7IGNyZWF0ZUVsZW1lbnQ6IHRhZyA9PiB7IGFzc2VydC5lcXVhbCh0YWcsICJjYW52YXMiKTsgcmV0dXJuIGNhbnZhczsgfSB9KTsKICByZXR1cm4geyBpbWFnZSwgY29udGV4dCwgY2FudmFzLCByZXZva2VkIH07Cn0KCnRlc3QoImxhbmRzY2FwZSBhbmQgcG9ydHJhaXQgdGh1bWJuYWlscyB1c2UgYSBjZW50ZXJlZCBzcXVhcmUgYW5kIGFjY2VwdCBhIFBORyBlbmNvZGVyIGZhbGxiYWNrIiwgYXN5bmMgdCA9PiB7CiAgY29uc3QgeyBpbWFnZSwgY29udGV4dCwgY2FudmFzLCByZXZva2VkIH0gPSBtb2NrSW1hZ2UodCk7CiAgYXNzZXJ0LmVxdWFsKGF3YWl0IGF2YXRhclRodW1ibmFpbCh7IHR5cGU6ICJpbWFnZS9qcGVnIiwgc2l6ZTogcHJvZmlsZS5NQVhfQVZBVEFSX1NJWkUgfSksIHdlYnApOwogIGFzc2VydC5kZWVwRXF1YWwoW2NhbnZhcy53aWR0aCwgY2FudmFzLmhlaWdodF0sIFsxOTIsIDE5Ml0pOwogIGFzc2VydC5kZWVwRXF1YWwoY29udGV4dC5kcmF3SW1hZ2UubW9jay5jYWxsc1swXS5hcmd1bWVudHMsIFtpbWFnZSwgMTAwLCAwLCAyMDAsIDIwMCwgMCwgMCwgMTkyLCAxOTJdKTsKICBpbWFnZS5uYXR1cmFsSGVpZ2h0ID0gNjAwOwogIGNhbnZhcy50b0RhdGFVUkwgPSAoKSA9PiBwbmc7CiAgYXNzZXJ0LmVxdWFsKGF3YWl0IGF2YXRhclRodW1ibmFpbCh7IHR5cGU6ICJpbWFnZS9wbmciLCBzaXplOiAxMjMgfSksIHBuZyk7CiAgYXNzZXJ0LmRlZXBFcXVhbChjb250ZXh0LmRyYXdJbWFnZS5tb2NrLmNhbGxzWzFdLmFyZ3VtZW50cywgW2ltYWdlLCAwLCAxMDAsIDQwMCwgNDAwLCAwLCAwLCAxOTIsIDE5Ml0pOwogIGFzc2VydC5kZWVwRXF1YWwocmV2b2tlZCwgWyJibG9iOmF2YXRhciIsICJibG9iOmF2YXRhciJdKTsKfSk7Cgp0ZXN0KCJ1bnN1cHBvcnRlZCwgZW1wdHkgYW5kIG92ZXJzaXplZCB1cGxvYWRzIG5ldmVyIGFsbG9jYXRlIGFuIG9iamVjdCBVUkwiLCBhc3luYyB0ID0+IHsKICBjb25zdCBjcmVhdGUgPSB0Lm1vY2subWV0aG9kKFVSTCwgImNyZWF0ZU9iamVjdFVSTCIsICgpID0+IHsgdGhyb3cgbmV3IEVycm9yKCJ1bmV4cGVjdGVkIG9iamVjdCBVUkwiKTsgfSk7CiAgZm9yIChjb25zdCBmaWxlIG9mIFt7IHR5cGU6ICJpbWFnZS9zdmcreG1sIiwgc2l6ZTogMSB9LCB7IHR5cGU6ICJpbWFnZS9qcGVnIiwgc2l6ZTogMCB9LAogICAgeyB0eXBlOiAiaW1hZ2UvcG5nIiwgc2l6ZTogcHJvZmlsZS5NQVhfQVZBVEFSX1NJWkUgKyAxIH1dKSB7CiAgICBhd2FpdCBhc3NlcnQucmVqZWN0cyhhdmF0YXJUaHVtYm5haWwoZmlsZSksIC9JbnZhbGlkIGF2YXRhciBmaWxlLyk7CiAgfQogIGFzc2VydC5lcXVhbChjcmVhdGUubW9jay5jYWxsQ291bnQoKSwgMCk7Cn0pOwoKdGVzdCgiZGVjb2RlLCBkaW1lbnNpb24sIGNhbnZhcyBhbmQgZW5jb2RpbmcgZmFpbHVyZXMgYWxsIHJlbGVhc2UgdGhlaXIgb2JqZWN0IFVSTCIsIGFzeW5jIHQgPT4gewogIGNvbnN0IHsgaW1hZ2UsIGNhbnZhcywgcmV2b2tlZCB9ID0gbW9ja0ltYWdlKHQpOwogIGNvbnN0IHVwbG9hZCA9ICgpID0+IGF2YXRhclRodW1ibmFpbCh7IHR5cGU6ICJpbWFnZS93ZWJwIiwgc2l6ZTogMTIzIH0pOwogIGltYWdlLmRlY29kZSA9IGFzeW5jICgpID0+IHsgdGhyb3cgbmV3IEVycm9yKCJkZWNvZGUgZmFpbGVkIik7IH07CiAgYXdhaXQgYXNzZXJ0LnJlamVjdHModXBsb2FkKCksIC9kZWNvZGUgZmFpbGVkLyk7CiAgaW1hZ2UuZGVjb2RlID0gYXN5bmMgKCkgPT4ge307CiAgaW1hZ2UubmF0dXJhbFdpZHRoID0gODAwMDsKICBpbWFnZS5uYXR1cmFsSGVpZ2h0ID0gNjAwMDsKICBhd2FpdCBhc3NlcnQucmVqZWN0cyh1cGxvYWQoKSwgL0ludmFsaWQgaW1hZ2UgZGltZW5zaW9ucy8pOwogIGltYWdlLm5hdHVyYWxXaWR0aCA9IDIwMDsKICBjYW52YXMudG9EYXRhVVJMID0gKCkgPT4gImRhdGE6LCI7CiAgYXdhaXQgYXNzZXJ0LnJlamVjdHModXBsb2FkKCksIC9DYW5ub3QgZW5jb2RlIGF2YXRhci8pOwogIGNhbnZhcy5nZXRDb250ZXh0ID0gKCkgPT4gbnVsbDsKICBhd2FpdCBhc3NlcnQucmVqZWN0cyh1cGxvYWQoKSwgL0NhbnZhcyB1bmF2YWlsYWJsZS8pOwogIGFzc2VydC5kZWVwRXF1YWwocmV2b2tlZCwgQXJyYXkoNCkuZmlsbCgiYmxvYjphdmF0YXIiKSk7Cn0pOwo=
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const { module: profile } = await runnerImport("./src/lib/sidebar-profile.ts", { configFile: false });
+const { defaultProfile, profileName, readProfile, saveProfile, avatarThumbnail } = profile;
+const key = "wb-switch.sidebar-profile.v1";
+const png = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a6FIAAAAASUVORK5CYII=";
+const webp = "data:image/webp;base64,UklGRiIAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsD+JaQAA3AAAAAA";
+
+function mockGlobal(t, name, value) {
+  const original = Object.getOwnPropertyDescriptor(globalThis, name);
+  Object.defineProperty(globalThis, name, { configurable: true, value });
+  t.after(() => {
+    if (original) Object.defineProperty(globalThis, name, original);
+    else delete globalThis[name];
+  });
+}
+
+function mockStorage(t) {
+  const storage = new Map();
+  mockGlobal(t, "localStorage", {
+    getItem: name => storage.get(name) ?? null,
+    setItem: (name, value) => storage.set(name, value),
+  });
+  return storage;
+}
+
+test("saving trims a custom name, preserves the photo across presets and omits extra fields", t => {
+  const storage = mockStorage(t);
+  const saved = saveProfile({ followAccount: false, customName: "  Ada  ", avatar: "photo", photo: webp, extra: true });
+  assert.deepEqual(saved, { followAccount: false, customName: "Ada", avatar: "photo", photo: webp });
+  assert.deepEqual(JSON.parse(storage.get(key)), saved);
+  assert.equal(profileName(readProfile(), "Grace"), "Ada");
+  saveProfile({ ...saved, followAccount: true, avatar: "moon" });
+  assert.deepEqual(readProfile(), { ...saved, followAccount: true, avatar: "moon" });
+  assert.equal(profileName(readProfile(), "Grace"), "Grace");
+  assert.equal(profileName(readProfile(), "  "), "WorkBuddy");
+});
+
+test("invalid preferences and failed writes leave the last saved profile intact", t => {
+  mockStorage(t);
+  const original = saveProfile({ ...defaultProfile, customName: "a".repeat(profile.MAX_NAME_LENGTH) });
+  for (const invalid of [
+    { followAccount: false, customName: "   " }, { followAccount: "true" }, { customName: 1 },
+    { customName: "a".repeat(profile.MAX_NAME_LENGTH + 1) }, { avatar: "unknown" }, { avatar: "photo" },
+    { photo: "https://example.org/avatar.png" }, { photo: "data:image/png;base64," + "A".repeat(32) },
+    { photo: png.slice(0, -1) }, { photo: png + "A".repeat(256 * 1024) },
+  ]) {
+    assert.throws(() => saveProfile({ ...defaultProfile, ...invalid }), TypeError);
+  }
+  localStorage.setItem = () => { throw new Error("quota exceeded"); };
+  assert.throws(() => saveProfile(defaultProfile), /quota exceeded/);
+  assert.deepEqual(readProfile(), original);
+});
+
+test("damaged stored fields recover independently and inaccessible storage uses defaults", t => {
+  const storage = mockStorage(t);
+  storage.set(key, "{broken");
+  assert.deepEqual(readProfile(), defaultProfile);
+  storage.set(key, JSON.stringify({ followAccount: false, customName: "Alice", avatar: "photo", photo: "bad" }));
+  assert.deepEqual(readProfile(), { ...defaultProfile, followAccount: false, customName: "Alice" });
+  storage.set(key, JSON.stringify({ followAccount: false, customName: 3, avatar: "moon", photo: png }));
+  assert.deepEqual(readProfile(), { ...defaultProfile, avatar: "moon", photo: png });
+  localStorage.getItem = () => { throw new Error("storage disabled"); };
+  assert.deepEqual(readProfile(), defaultProfile);
+});
+
+function mockImage(t) {
+  const revoked = [];
+  const image = { naturalWidth: 400, naturalHeight: 200, async decode() { assert.equal(this.src, "blob:avatar"); } };
+  const context = { drawImage: t.mock.fn() };
+  const canvas = { getContext: () => context, toDataURL: () => webp };
+  t.mock.method(URL, "createObjectURL", () => "blob:avatar");
+  t.mock.method(URL, "revokeObjectURL", url => revoked.push(url));
+  mockGlobal(t, "Image", function Image() { return image; });
+  mockGlobal(t, "document", { createElement: tag => { assert.equal(tag, "canvas"); return canvas; } });
+  return { image, context, canvas, revoked };
+}
+
+test("landscape and portrait thumbnails use a centered square and accept a PNG encoder fallback", async t => {
+  const { image, context, canvas, revoked } = mockImage(t);
+  assert.equal(await avatarThumbnail({ type: "image/jpeg", size: profile.MAX_AVATAR_SIZE }), webp);
+  assert.deepEqual([canvas.width, canvas.height], [192, 192]);
+  assert.deepEqual(context.drawImage.mock.calls[0].arguments, [image, 100, 0, 200, 200, 0, 0, 192, 192]);
+  image.naturalHeight = 600;
+  canvas.toDataURL = () => png;
+  assert.equal(await avatarThumbnail({ type: "image/png", size: 123 }), png);
+  assert.deepEqual(context.drawImage.mock.calls[1].arguments, [image, 0, 100, 400, 400, 0, 0, 192, 192]);
+  assert.deepEqual(revoked, ["blob:avatar", "blob:avatar"]);
+});
+
+test("unsupported, empty and oversized uploads never allocate an object URL", async t => {
+  const create = t.mock.method(URL, "createObjectURL", () => { throw new Error("unexpected object URL"); });
+  for (const file of [{ type: "image/svg+xml", size: 1 }, { type: "image/jpeg", size: 0 },
+    { type: "image/png", size: profile.MAX_AVATAR_SIZE + 1 }]) {
+    await assert.rejects(avatarThumbnail(file), /Invalid avatar file/);
+  }
+  assert.equal(create.mock.callCount(), 0);
+});
+
+test("decode, dimension, canvas and encoding failures all release their object URL", async t => {
+  const { image, canvas, revoked } = mockImage(t);
+  const upload = () => avatarThumbnail({ type: "image/webp", size: 123 });
+  image.decode = async () => { throw new Error("decode failed"); };
+  await assert.rejects(upload(), /decode failed/);
+  image.decode = async () => {};
+  image.naturalWidth = 8000;
+  image.naturalHeight = 6000;
+  await assert.rejects(upload(), /Invalid image dimensions/);
+  image.naturalWidth = 200;
+  canvas.toDataURL = () => "data:,";
+  await assert.rejects(upload(), /Cannot encode avatar/);
+  canvas.getContext = () => null;
+  await assert.rejects(upload(), /Canvas unavailable/);
+  assert.deepEqual(revoked, Array(4).fill("blob:avatar"));
+});

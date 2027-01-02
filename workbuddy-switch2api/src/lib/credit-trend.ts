@@ -1,1 +1,71 @@
-aW1wb3J0IHsgaW5SYW5nZSwgdHlwZSBEYXRlQm91bmRzIH0gZnJvbSAiLi9zdGF0cy1yYW5nZSI7CmltcG9ydCB0eXBlIHsgQ3JlZGl0T2ZmaWNpYWxVc2FnZSwgQ3JlZGl0T2ZmaWNpYWxVc2FnZU1vZGVsLCBDcmVkaXRTdGF0aXN0aWNzLCBDcmVkaXRTdGF0c0RhaWx5UG9pbnQgfSBmcm9tICIuL3R5cGVzIjsKCmV4cG9ydCBmdW5jdGlvbiBjcmVkaXRTZWxlY3Rpb24oCiAgc291cmNlOiBDcmVkaXRTdGF0aXN0aWNzIHwgQ3JlZGl0T2ZmaWNpYWxVc2FnZSwKICBhY2NvdW50SWQ6IHN0cmluZyB8IG51bGwsCiAgYm91bmRzOiBEYXRlQm91bmRzLAopIHsKICBjb25zdCBhY2NvdW50ID0gc291cmNlLmFjY291bnRzLmZpbmQoKGl0ZW0pID0+IGl0ZW0uYWNjb3VudElkID09PSBhY2NvdW50SWQpOwogIGNvbnN0IHVuYXZhaWxhYmxlID0gYWNjb3VudCAmJiAib2siIGluIGFjY291bnQgJiYgIWFjY291bnQub2s7CiAgY29uc3QgZGFpbHkgPSBhY2NvdW50ID8gYWNjb3VudC5kYWlseSA/PyBbXSA6IHNvdXJjZS5kYWlseTsKICBjb25zdCBwb2ludHMgPSB1bmF2YWlsYWJsZSA/IFtdIDogZGFpbHkuZmlsdGVyKChwb2ludCkgPT4gaW5SYW5nZShwb2ludC5kYXRlLCBib3VuZHMpKTsKICByZXR1cm4geyBhY2NvdW50LCB1bmF2YWlsYWJsZSwgLi4uY3JlZGl0VHJlbmQocG9pbnRzKSB9Owp9CgpleHBvcnQgaW50ZXJmYWNlIENyZWRpdENoYXJ0UG9pbnQgewogIGRhdGU6IHN0cmluZzsKICB0b3RhbDogbnVtYmVyOwogIFtrZXk6IHN0cmluZ106IG51bWJlciB8IHN0cmluZzsKfQoKdHlwZSBDcmVkaXRTZXJpZXMgPSB7IGtleTogc3RyaW5nOyBtb2RlbD86IHN0cmluZyB9Owpjb25zdCBNQVhfTU9ERUxTID0gNTsKCi8qKiDlj6rmjqXmlLblvZPliY3otKblj7fjgIHlvZPliY3ml6XmnJ/ojIPlm7TnmoTpgJDml6XmlbDmja7jgILku6Xmr4/ml6XnlKjph4/kuLrlh4bvvIzkuI3nlKjmiKrmlq3nmoTor7fmsYLliJfooajmjqjnrpfjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGNyZWRpdFRyZW5kKGRhaWx5OiBDcmVkaXRTdGF0c0RhaWx5UG9pbnRbXSkgewogIGNvbnN0IGJ5TW9kZWwgPSBuZXcgTWFwPHN0cmluZywgQ3JlZGl0T2ZmaWNpYWxVc2FnZU1vZGVsPigpOwogIGxldCB0b3RhbCA9IDA7CiAgbGV0IHVuYXNzaWduZWQgPSAwOwogIGNvbnN0IHJvd3MgPSBkYWlseS5tYXAoKHsgZGF0ZSwgdXNhZ2UsIG1vZGVscyA9IFtdIH0pID0+IHsKICAgIHRvdGFsICs9IHVzYWdlOwogICAgY29uc3QgZGV0YWlsZWQgPSBtb2RlbHMucmVkdWNlKChzdW0sIGl0ZW0pID0+IHN1bSArIGl0ZW0uY3JlZGl0LCAwKTsKICAgIGNvbnN0IHRvbGVyYW5jZSA9IDFlLTkgKiBNYXRoLm1heCgxLCB1c2FnZSk7CiAgICAvLyDmmI7nu4botoXov4flvZPml6XnlKjph4/ml7bml6Dms5Xlj6/pnaDmi4bliIbvvIzmlbTlpKnmjInmnKrliIbphY3lpITnkIbjgIIKICAgIGNvbnN0IGl0ZW1zID0gZGV0YWlsZWQgPiB1c2FnZSArIHRvbGVyYW5jZSA/IFtdIDogbW9kZWxzOwogICAgY29uc3QgZGlmZmVyZW5jZSA9IGl0ZW1zLmxlbmd0aCA/IHVzYWdlIC0gZGV0YWlsZWQgOiB1c2FnZTsKICAgIGNvbnN0IG1pc3NpbmcgPSBkaWZmZXJlbmNlID4gdG9sZXJhbmNlID8gZGlmZmVyZW5jZSA6IDA7CiAgICB1bmFzc2lnbmVkICs9IG1pc3Npbmc7CiAgICBmb3IgKGNvbnN0IGl0ZW0gb2YgaXRlbXMpIHsKICAgICAgY29uc3QgZW50cnkgPSBieU1vZGVsLmdldChpdGVtLm1vZGVsKSA/PyB7IG1vZGVsOiBpdGVtLm1vZGVsLCBjcmVkaXQ6IDAsIHJlcXVlc3RDb3VudDogMCB9OwogICAgICBlbnRyeS5jcmVkaXQgKz0gaXRlbS5jcmVkaXQ7CiAgICAgIGVudHJ5LnJlcXVlc3RDb3VudCArPSBpdGVtLnJlcXVlc3RDb3VudDsKICAgICAgYnlNb2RlbC5zZXQoaXRlbS5tb2RlbCwgZW50cnkpOwogICAgfQogICAgcmV0dXJuIHsgZGF0ZSwgdXNhZ2UsIGl0ZW1zLCBtaXNzaW5nIH07CiAgfSk7CgogIGNvbnN0IG1vZGVscyA9IFsuLi5ieU1vZGVsLnZhbHVlcygpXS5zb3J0KChhLCBiKSA9PgogICAgYi5jcmVkaXQgLSBhLmNyZWRpdCB8fCBiLnJlcXVlc3RDb3VudCAtIGEucmVxdWVzdENvdW50IHx8IGEubW9kZWwubG9jYWxlQ29tcGFyZShiLm1vZGVsKSwKICApOwogIC8vIOaooeWei+WQjeensOWPqueUqOS6juWxleekuu+8jOmBv+WFjeS4jiBkYXRl44CBdG90YWwg5oiW5Zu+6KGo5pWw5o2u6Lev5b6E5Yay56qB44CCCiAgY29uc3QgcGFpZCA9IG1vZGVscy5maWx0ZXIoKGl0ZW0pID0+IGl0ZW0uY3JlZGl0ID4gMCk7CiAgY29uc3QgdG9wID0gcGFpZC5zbGljZSgwLCBNQVhfTU9ERUxTKTsKICBjb25zdCBrZXlzID0gbmV3IE1hcCh0b3AubWFwKCh7IG1vZGVsIH0sIGluZGV4KSA9PiBbbW9kZWwsIGBtb2RlbCR7aW5kZXh9YF0pKTsKICBjb25zdCBzZXJpZXM6IENyZWRpdFNlcmllc1tdID0gQXJyYXkuZnJvbShrZXlzLCAoW21vZGVsLCBrZXldKSA9PiAoeyBrZXksIG1vZGVsIH0pKTsKICBpZiAoIXRvcC5sZW5ndGgpIHNlcmllcy5wdXNoKHsga2V5OiAidG90YWwiIH0pOwogIGlmIChwYWlkLmxlbmd0aCA+IE1BWF9NT0RFTFMpIHNlcmllcy5wdXNoKHsga2V5OiAib3RoZXIiIH0pOwogIGlmICh0b3AubGVuZ3RoICYmIHVuYXNzaWduZWQgPiAwKSBzZXJpZXMucHVzaCh7IGtleTogInVuYXNzaWduZWQiIH0pOwoKICBjb25zdCBwb2ludHMgPSByb3dzLm1hcCgoeyBkYXRlLCB1c2FnZSwgaXRlbXMsIG1pc3NpbmcgfSkgPT4gewogICAgY29uc3QgcG9pbnQ6IENyZWRpdENoYXJ0UG9pbnQgPSB7IGRhdGUsIHRvdGFsOiB1c2FnZSB9OwogICAgZm9yIChjb25zdCBpdGVtIG9mIGl0ZW1zKSB7CiAgICAgIGlmIChpdGVtLmNyZWRpdCA9PT0gMCkgY29udGludWU7CiAgICAgIGNvbnN0IGtleSA9IGtleXMuZ2V0KGl0ZW0ubW9kZWwpID8/ICJvdGhlciI7CiAgICAgIHBvaW50W2tleV0gPSBOdW1iZXIocG9pbnRba2V5XSA/PyAwKSArIGl0ZW0uY3JlZGl0OwogICAgfQogICAgaWYgKHRvcC5sZW5ndGggJiYgbWlzc2luZyA+IDApIHBvaW50LnVuYXNzaWduZWQgPSBtaXNzaW5nOwogICAgcmV0dXJuIHBvaW50OwogIH0pOwogIHJldHVybiB7IHNlcmllcywgcG9pbnRzLCBtb2RlbHMsIHRvdGFsLCB1bmFzc2lnbmVkIH07Cn0K
+import { inRange, type DateBounds } from "./stats-range";
+import type { CreditOfficialUsage, CreditOfficialUsageModel, CreditStatistics, CreditStatsDailyPoint } from "./types";
+
+export function creditSelection(
+  source: CreditStatistics | CreditOfficialUsage,
+  accountId: string | null,
+  bounds: DateBounds,
+) {
+  const account = source.accounts.find((item) => item.accountId === accountId);
+  const unavailable = account && "ok" in account && !account.ok;
+  const daily = account ? account.daily ?? [] : source.daily;
+  const points = unavailable ? [] : daily.filter((point) => inRange(point.date, bounds));
+  return { account, unavailable, ...creditTrend(points) };
+}
+
+export interface CreditChartPoint {
+  date: string;
+  total: number;
+  [key: string]: number | string;
+}
+
+type CreditSeries = { key: string; model?: string };
+const MAX_MODELS = 5;
+
+/** 只接收当前账号、当前日期范围的逐日数据。以每日用量为准，不用截断的请求列表推算。 */
+export function creditTrend(daily: CreditStatsDailyPoint[]) {
+  const byModel = new Map<string, CreditOfficialUsageModel>();
+  let total = 0;
+  let unassigned = 0;
+  const rows = daily.map(({ date, usage, models = [] }) => {
+    total += usage;
+    const detailed = models.reduce((sum, item) => sum + item.credit, 0);
+    const tolerance = 1e-9 * Math.max(1, usage);
+    // 明细超过当日用量时无法可靠拆分，整天按未分配处理。
+    const items = detailed > usage + tolerance ? [] : models;
+    const difference = items.length ? usage - detailed : usage;
+    const missing = difference > tolerance ? difference : 0;
+    unassigned += missing;
+    for (const item of items) {
+      const entry = byModel.get(item.model) ?? { model: item.model, credit: 0, requestCount: 0 };
+      entry.credit += item.credit;
+      entry.requestCount += item.requestCount;
+      byModel.set(item.model, entry);
+    }
+    return { date, usage, items, missing };
+  });
+
+  const models = [...byModel.values()].sort((a, b) =>
+    b.credit - a.credit || b.requestCount - a.requestCount || a.model.localeCompare(b.model),
+  );
+  // 模型名称只用于展示，避免与 date、total 或图表数据路径冲突。
+  const paid = models.filter((item) => item.credit > 0);
+  const top = paid.slice(0, MAX_MODELS);
+  const keys = new Map(top.map(({ model }, index) => [model, `model${index}`]));
+  const series: CreditSeries[] = Array.from(keys, ([model, key]) => ({ key, model }));
+  if (!top.length) series.push({ key: "total" });
+  if (paid.length > MAX_MODELS) series.push({ key: "other" });
+  if (top.length && unassigned > 0) series.push({ key: "unassigned" });
+
+  const points = rows.map(({ date, usage, items, missing }) => {
+    const point: CreditChartPoint = { date, total: usage };
+    for (const item of items) {
+      if (item.credit === 0) continue;
+      const key = keys.get(item.model) ?? "other";
+      point[key] = Number(point[key] ?? 0) + item.credit;
+    }
+    if (top.length && missing > 0) point.unassigned = missing;
+    return point;
+  });
+  return { series, points, models, total, unassigned };
+}

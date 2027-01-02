@@ -1,1 +1,40 @@
-aW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwppbXBvcnQgeyBhY2NvdW50QWNjZXNzTm90aWNlLCB0eXBlIEFjY291bnRBY2Nlc3MgfSBmcm9tICIuL2FjY291bnQtYWNjZXNzIjsKCi8qKiBBdm9pZCBleHBvc2luZyByYXcgcmVxd2VzdCB0cmFuc3BvcnQgZXJyb3JzIGFuZCBnYXRld2F5IEhUTUwgaW4gYWNjb3VudCBjYXJkcy4gKi8KZXhwb3J0IGZ1bmN0aW9uIGNsZWFuQ3JlZGl0RXJyb3JNZXNzYWdlKG1lc3NhZ2U6IHN0cmluZyB8IG51bGwgfCB1bmRlZmluZWQpOiBzdHJpbmcgewogIGNvbnN0IHRleHQgPSAobWVzc2FnZSA/PyAiIikudHJpbSgpOwogIGlmICghdGV4dCkgcmV0dXJuIHQoIuenr+WIhuafpeivouWksei0pSIpOwoKICBpZiAoCiAgICAvZXJyb3Igc2VuZGluZyByZXF1ZXN0IGZvciB1cmxccypcKC9pLnRlc3QodGV4dCkgfHwKICAgIC9eKD86ZXJyb3IgdHJ5aW5nIHRvIGNvbm5lY3R8ZmFpbGVkIHRvIGNvbm5lY3R8ZG5zIGVycm9yfGNvbm5lY3Rpb24gKD86cmVmdXNlZHxyZXNldHxhYm9ydGVkKXxyZXF1ZXN0IHRpbWVkIG91dHxvcGVyYXRpb24gdGltZWQgb3V0KVxiL2kudGVzdCh0ZXh0KQogICkgewogICAgcmV0dXJuIHQoIui/nuaOpeS4iua4uOacjeWKoeWksei0pe+8jOivt+ajgOafpee9kee7nOaIluS7o+eQhuiuvue9ruWQjumHjeivleOAgiIpOwogIH0KCiAgaWYgKCEvXjwoIWRvY3R5cGV8aHRtbHxoZWFkKS9pLnRlc3QodGV4dCkpIHJldHVybiB0ZXh0OwogIGNvbnN0IHRpdGxlID0gLzx0aXRsZT4oW148XSopPFwvdGl0bGU+L2kuZXhlYyh0ZXh0KT8uWzFdPy50cmltKCk7CiAgcmV0dXJuIHRpdGxlID8gdCgi5pyN5Yqh56uv5ouS57ud5LqG6K+35rGC77yae3AwfSIsIHsgcDA6IHRpdGxlIH0pIDogdCgi5pyN5Yqh56uv6L+U5Zue5LqG5peg5rOV6Kej5p6Q55qE6ZSZ6K+v5ZON5bqUIik7Cn0KCi8qKiDnp6/liIbooqvmi5LkuI3nrYnkuo7mlbTkuKrnmbvlvZXmgIHlpLHmlYjjgILku4XotKblj7fkv6Hmga/lt7Lnoa7orqTpnIDopoHph43nmbvml7bmiY3lu7rorq7miavnoIHjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGNyZWRpdEZhaWx1cmVNZXNzYWdlKG1lc3NhZ2U/OiBzdHJpbmcgfCBudWxsLCBhY2NvdW50OiBBY2NvdW50QWNjZXNzID0ge30pOiBzdHJpbmcgewogIGNvbnN0IG5vdGljZSA9IGFjY291bnRBY2Nlc3NOb3RpY2UoYWNjb3VudCk7CiAgaWYgKG5vdGljZSAmJiAoYWNjb3VudC5jcmVkZW50aWFsc0VuY3J5cHRlZCB8fCBpc0NyZWRpdEF1dGhFcnJvcihtZXNzYWdlKSkpIHJldHVybiBub3RpY2UubWVzc2FnZTsKICBpZiAoIWlzVW5hdXRob3JpemVkRXJyb3IobWVzc2FnZSkpIHJldHVybiBjbGVhbkNyZWRpdEVycm9yTWVzc2FnZShtZXNzYWdlKTsKICByZXR1cm4gLyhefFxEKTQwMyhcRHwkKS8udGVzdChtZXNzYWdlID8/ICIiKQogICAgPyB0KCLnp6/liIbmn6Xor6Looqvmi5Lnu53vvIhIVFRQIDQwM++8ie+8jOivt+aguOWvuei0puWPt+adg+mZkOOAgiIpCiAgICA6IHQoIuenr+WIhuafpeivouacqumAmui/h+iupOivge+8iEhUVFAgNDAx77yJ77yM6K+356iN5ZCO6YeN6K+V44CCIik7Cn0KCi8qKiDnp6/liIbmjqXlj6PmnInml7blj6rkv53nlZnkuIrmuLjplJnor6/mlofmnKzjgILmmK/lkKbpnIDopoHph43mlrDmjojmnYPku43nlLHotKblj7flupPliKTmlq3jgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGlzQ3JlZGl0QXV0aEVycm9yKG1lc3NhZ2U/OiBzdHJpbmcgfCBudWxsKTogYm9vbGVhbiB7CiAgcmV0dXJuIGlzVW5hdXRob3JpemVkRXJyb3IobWVzc2FnZSkgfHwgL2ludmFsaWRfZ3JhbnR8cmVmcmVzaCB0b2tlbiByZXZva2VkfOW3suWQiumUgC9pLnRlc3QobWVzc2FnZSA/PyAiIik7Cn0KCi8qKiDliKTmlq3mn6Xor6LmmK/lkKbooqvmi5Lnu53vvIzkuI3mja7mraTkv67mlLnotKblj7fnirbmgIHjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGlzVW5hdXRob3JpemVkRXJyb3IobWVzc2FnZT86IHN0cmluZyB8IG51bGwpOiBib29sZWFuIHsKICBpZiAoIW1lc3NhZ2UpIHJldHVybiBmYWxzZTsKICByZXR1cm4gLyhefFxEKSg0MDF8NDAzKShcRHwkKXx1bmF1dGhvcml6ZWR8YXV0aG9yaXphdGlvbiByZXF1aXJlZC9pLnRlc3QobWVzc2FnZSk7Cn0K
+import { t } from "@/lib/i18n";
+import { accountAccessNotice, type AccountAccess } from "./account-access";
+
+/** Avoid exposing raw reqwest transport errors and gateway HTML in account cards. */
+export function cleanCreditErrorMessage(message: string | null | undefined): string {
+  const text = (message ?? "").trim();
+  if (!text) return t("积分查询失败");
+
+  if (
+    /error sending request for url\s*\(/i.test(text) ||
+    /^(?:error trying to connect|failed to connect|dns error|connection (?:refused|reset|aborted)|request timed out|operation timed out)\b/i.test(text)
+  ) {
+    return t("连接上游服务失败，请检查网络或代理设置后重试。");
+  }
+
+  if (!/^<(!doctype|html|head)/i.test(text)) return text;
+  const title = /<title>([^<]*)<\/title>/i.exec(text)?.[1]?.trim();
+  return title ? t("服务端拒绝了请求：{p0}", { p0: title }) : t("服务端返回了无法解析的错误响应");
+}
+
+/** 积分被拒不等于整个登录态失效。仅账号信息已确认需要重登时才建议扫码。 */
+export function creditFailureMessage(message?: string | null, account: AccountAccess = {}): string {
+  const notice = accountAccessNotice(account);
+  if (notice && (account.credentialsEncrypted || isCreditAuthError(message))) return notice.message;
+  if (!isUnauthorizedError(message)) return cleanCreditErrorMessage(message);
+  return /(^|\D)403(\D|$)/.test(message ?? "")
+    ? t("积分查询被拒绝（HTTP 403），请核对账号权限。")
+    : t("积分查询未通过认证（HTTP 401），请稍后重试。");
+}
+
+/** 积分接口有时只保留上游错误文本。是否需要重新授权仍由账号库判断。 */
+export function isCreditAuthError(message?: string | null): boolean {
+  return isUnauthorizedError(message) || /invalid_grant|refresh token revoked|已吊销/i.test(message ?? "");
+}
+
+/** 判断查询是否被拒绝，不据此修改账号状态。 */
+export function isUnauthorizedError(message?: string | null): boolean {
+  if (!message) return false;
+  return /(^|\D)(401|403)(\D|$)|unauthorized|authorization required/i.test(message);
+}

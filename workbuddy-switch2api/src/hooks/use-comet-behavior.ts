@@ -1,1 +1,96 @@
-aW1wb3J0IHsgdXNlQ2FsbGJhY2ssIHVzZUVmZmVjdCwgdXNlUmVmLCB1c2VTdGF0ZSwgdHlwZSBQb2ludGVyRXZlbnQgfSBmcm9tICdyZWFjdCc7CmltcG9ydCB7IEFHRU5UX1JFQUNUSU9OX01TLCBDQVJFX01PT0RTLCBDQVJFX1JFQUNUSU9OX01TLCBNT09EX0xBQkVMUywgYWdlbnRNb29kLCBjb21ldE1vb2QsIGhhc1JlY2VudEFnZW50QWN0aXZpdHksIHJlYWN0aW9uUmVtYWluaW5nLCB0eXBlIENvbWV0TW9vZCB9IGZyb20gJ0AvbGliL2NvbWV0LWJlaGF2aW9yJzsKaW1wb3J0IHR5cGUgeyBDYXJlQWN0aW9uIH0gZnJvbSAnQC9saWIvY29tcGFuaW9uLWNhcmUnOwppbXBvcnQgeyB1c2VBZ2VudFdhdGNoIH0gZnJvbSAnQC9zdG9yZXMvYWdlbnQtd2F0Y2gnOwppbXBvcnQgeyB1c2VDb21wYW5pb25DYXJlIH0gZnJvbSAnQC9zdG9yZXMvY29tcGFuaW9uLWNhcmUnOwppbXBvcnQgeyB1cGRhdGVQZXQsIHVzZURlc2t0b3BQZXQgfSBmcm9tICdAL3N0b3Jlcy9kZXNrdG9wLXBldCc7CgovKiogVHJhbnNpZW50IHJlYWN0aW9ucyBleHBpcmUgaW5kZXBlbmRlbnRseSBvZiB0aGUgdW5kZXJseWluZyB3b3JrIG9yIHNsZWVwIHN0YXRlLiAqLwpleHBvcnQgZnVuY3Rpb24gdXNlQ29tZXRCZWhhdmlvcihkcmFnZ2luZyA9IGZhbHNlLCByZXN0aW5nID0gZmFsc2UpIHsKICBjb25zdCBwcmVmcyA9IHVzZURlc2t0b3BQZXQocyA9PiBzLnByZWZzKTsKICBjb25zdCB7IGxhdGVzdCwgc25hcHNob3QsIHByZWZzOiBhbGVydHMgfSA9IHVzZUFnZW50V2F0Y2goKTsKICBjb25zdCBjYXJlID0gdXNlQ29tcGFuaW9uQ2FyZShzID0+IHMuY2FyZSk7CiAgY29uc3QgY2F0UmVmID0gdXNlUmVmPFNWR1NWR0VsZW1lbnQ+KG51bGwpOwogIGNvbnN0IFtub3RpY2UsIHNldE5vdGljZV0gPSB1c2VTdGF0ZTx0eXBlb2YgbGF0ZXN0PihudWxsKTsKICBjb25zdCBbaW50ZXJhY3Rpb24sIHNldEludGVyYWN0aW9uXSA9IHVzZVN0YXRlPHsgbW9vZDogQ29tZXRNb29kOyBhdDogbnVtYmVyOyBpZDogbnVtYmVyIH0gfCBudWxsPihudWxsKTsKICBjb25zdCBbc3RyZXRjaGluZywgc2V0U3RyZXRjaGluZ10gPSB1c2VTdGF0ZShmYWxzZSk7CiAgY29uc3QgW2Nsb2NrLCBzZXRDbG9ja10gPSB1c2VTdGF0ZShEYXRlLm5vdyk7CiAgY29uc3QgW3N5c3RlbVJlZHVjZWRNb3Rpb24sIHNldFN5c3RlbVJlZHVjZWRNb3Rpb25dID0gdXNlU3RhdGUoKCkgPT4gd2luZG93Lm1hdGNoTWVkaWE/LignKHByZWZlcnMtcmVkdWNlZC1tb3Rpb246IHJlZHVjZSknKS5tYXRjaGVzID8/IGZhbHNlKTsKICBjb25zdCByZWR1Y2VkTW90aW9uID0gcHJlZnMucmVkdWNlZE1vdGlvbiB8fCBzeXN0ZW1SZWR1Y2VkTW90aW9uOwogIGNvbnN0IHNlcXVlbmNlID0gdXNlUmVmKDApOwogIGNvbnN0IGludGVyYWN0ID0gdXNlQ2FsbGJhY2soKGFjdGlvbjogQ2FyZUFjdGlvbiwgYXQgPSBEYXRlLm5vdygpKSA9PiB7CiAgICBzZXRJbnRlcmFjdGlvbih7IG1vb2Q6IENBUkVfTU9PRFNbYWN0aW9uXSwgYXQsIGlkOiArK3NlcXVlbmNlLmN1cnJlbnQgfSk7CiAgICBzZXRTdHJldGNoaW5nKGZhbHNlKTsKICB9LCBbXSk7CiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGNvbnN0IG1lZGlhID0gd2luZG93Lm1hdGNoTWVkaWE/LignKHByZWZlcnMtcmVkdWNlZC1tb3Rpb246IHJlZHVjZSknKTsKICAgIGlmICghbWVkaWEpIHJldHVybjsKICAgIGNvbnN0IHN5bmMgPSAoKSA9PiBzZXRTeXN0ZW1SZWR1Y2VkTW90aW9uKG1lZGlhLm1hdGNoZXMpOwogICAgc3luYygpOwogICAgbWVkaWEuYWRkRXZlbnRMaXN0ZW5lcignY2hhbmdlJywgc3luYyk7CiAgICByZXR1cm4gKCkgPT4gbWVkaWEucmVtb3ZlRXZlbnRMaXN0ZW5lcignY2hhbmdlJywgc3luYyk7CiAgfSwgW10pOwoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY29uc3QgcmVtYWluaW5nID0gbGF0ZXN0ICYmIGFsZXJ0cy5lbmFibGVkID8gcmVhY3Rpb25SZW1haW5pbmcobGF0ZXN0LmF0LCBBR0VOVF9SRUFDVElPTl9NUykgOiAwOwogICAgc2V0Tm90aWNlKHJlbWFpbmluZyA/IGxhdGVzdCA6IG51bGwpOwogICAgaWYgKCFyZW1haW5pbmcpIHJldHVybjsKICAgIGNvbnN0IHRpbWVyID0gd2luZG93LnNldFRpbWVvdXQoKCkgPT4gc2V0Tm90aWNlKG51bGwpLCByZW1haW5pbmcpOwogICAgcmV0dXJuICgpID0+IHdpbmRvdy5jbGVhclRpbWVvdXQodGltZXIpOwogIH0sIFtsYXRlc3Q/LmlkLCBsYXRlc3Q/LmF0LCBsYXRlc3Q/LmtpbmQsIGFsZXJ0cy5lbmFibGVkXSk7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAoIWludGVyYWN0aW9uKSByZXR1cm47CiAgICBjb25zdCB0aW1lciA9IHdpbmRvdy5zZXRUaW1lb3V0KCgpID0+IHNldEludGVyYWN0aW9uKG51bGwpLCByZWFjdGlvblJlbWFpbmluZyhpbnRlcmFjdGlvbi5hdCwgQ0FSRV9SRUFDVElPTl9NUykpOwogICAgcmV0dXJuICgpID0+IHdpbmRvdy5jbGVhclRpbWVvdXQodGltZXIpOwogIH0sIFtpbnRlcmFjdGlvbl0pOwoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY29uc3QgYWN0aW9ucyA9IFtbJ2ZlZWQnLCBjYXJlLmxhc3RGZWRdLCBbJ3BsYXknLCBjYXJlLmxhc3RQbGF5ZWRdLCBbJ3BhdCcsIGNhcmUubGFzdFBhdHRlZF1dIGFzIGNvbnN0OwogICAgY29uc3QgcmVjZW50ID0gWy4uLmFjdGlvbnNdLnNvcnQoKGEsIGIpID0+IGJbMV0gLSBhWzFdKVswXTsKICAgIGlmIChyZWFjdGlvblJlbWFpbmluZyhyZWNlbnRbMV0sIENBUkVfUkVBQ1RJT05fTVMpKSBpbnRlcmFjdChyZWNlbnRbMF0sIHJlY2VudFsxXSk7CiAgfSwgW2NhcmUubGFzdEZlZCwgY2FyZS5sYXN0UGxheWVkLCBjYXJlLmxhc3RQYXR0ZWQsIGludGVyYWN0XSk7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBzZXRDbG9jayhEYXRlLm5vdygpKTsKICAgIGNvbnN0IHJlbWFpbmluZyA9IHJlYWN0aW9uUmVtYWluaW5nKHNuYXBzaG90LmNoZWNrZWRBdCwgOTBfMDAwKTsKICAgIGlmICghcmVtYWluaW5nKSByZXR1cm47CiAgICBjb25zdCB0aW1lciA9IHdpbmRvdy5zZXRUaW1lb3V0KCgpID0+IHNldENsb2NrKERhdGUubm93KCkpLCByZW1haW5pbmcgKyAxKTsKICAgIHJldHVybiAoKSA9PiB3aW5kb3cuY2xlYXJUaW1lb3V0KHRpbWVyKTsKICB9LCBbc25hcHNob3QuY2hlY2tlZEF0XSk7CgogIGNvbnN0IGFjdGl2ZSA9IGFsZXJ0cy5lbmFibGVkICYmIGhhc1JlY2VudEFnZW50QWN0aXZpdHkoc25hcHNob3QuY2hlY2tlZEF0LCBzbmFwc2hvdC5zb3VyY2VzLCBjbG9jayk7CiAgY29uc3Qgc2xlZXBpbmcgPSBwcmVmcy5zbGVlcGluZyB8fCByZXN0aW5nOwogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBzZXRTdHJldGNoaW5nKGZhbHNlKTsKICAgIGlmICghcHJlZnMuaWRsZU1vdGlvbiB8fCByZWR1Y2VkTW90aW9uIHx8IHNsZWVwaW5nIHx8IGFjdGl2ZSB8fCBkcmFnZ2luZyB8fCBpbnRlcmFjdGlvbiB8fCBub3RpY2UpIHJldHVybjsKICAgIGxldCBwYXVzZTogbnVtYmVyIHwgdW5kZWZpbmVkOwogICAgbGV0IHJlc2V0OiBudW1iZXIgfCB1bmRlZmluZWQ7CiAgICBjb25zdCBzdHJldGNoID0gKCkgPT4gewogICAgICBzZXRTdHJldGNoaW5nKHRydWUpOwogICAgICByZXNldCA9IHdpbmRvdy5zZXRUaW1lb3V0KCgpID0+IHsgc2V0U3RyZXRjaGluZyhmYWxzZSk7IHBhdXNlID0gd2luZG93LnNldFRpbWVvdXQoc3RyZXRjaCwgMzJfMDAwKTsgfSwgMjAwMCk7CiAgICB9OwogICAgcGF1c2UgPSB3aW5kb3cuc2V0VGltZW91dChzdHJldGNoLCAzMl8wMDApOwogICAgcmV0dXJuICgpID0+IHsgd2luZG93LmNsZWFyVGltZW91dChwYXVzZSk7IHdpbmRvdy5jbGVhclRpbWVvdXQocmVzZXQpOyB9OwogIH0sIFtwcmVmcy5pZGxlTW90aW9uLCByZWR1Y2VkTW90aW9uLCBzbGVlcGluZywgYWN0aXZlLCBkcmFnZ2luZywgaW50ZXJhY3Rpb24sIG5vdGljZV0pOwoKICBjb25zdCBtb29kID0gY29tZXRNb29kKHsgZHJhZ2dpbmcsIGludGVyYWN0aW9uOiBpbnRlcmFjdGlvbj8ubW9vZCA/PyBudWxsLCByZWFjdGlvbjogbm90aWNlID8gYWdlbnRNb29kKG5vdGljZS5raW5kKSA6IG51bGwsIHNsZWVwaW5nLCBhY3RpdmUsIHN0cmV0Y2hpbmcgfSk7CiAgY29uc3QgbG9va0F0ID0gdXNlQ2FsbGJhY2soKGV2ZW50OiBQb2ludGVyRXZlbnQ8SFRNTEVsZW1lbnQ+KSA9PiB7CiAgICBpZiAoIWNhdFJlZi5jdXJyZW50IHx8IHJlZHVjZWRNb3Rpb24gfHwgZXZlbnQucG9pbnRlclR5cGUgIT09ICdtb3VzZScpIHJldHVybjsKICAgIGNvbnN0IGJvdW5kcyA9IGV2ZW50LmN1cnJlbnRUYXJnZXQuZ2V0Qm91bmRpbmdDbGllbnRSZWN0KCk7CiAgICBjb25zdCBnYXplID0gY2F0UmVmLmN1cnJlbnQucXVlcnlTZWxlY3RvcjxTVkdHRWxlbWVudD4oJy5jb21ldC1nYXplJyk7CiAgICBpZiAoIWdhemUpIHJldHVybjsKICAgIGNvbnN0IHggPSBNYXRoLm1heCgtMywgTWF0aC5taW4oMywgKGV2ZW50LmNsaWVudFggLSBib3VuZHMubGVmdCAtIGJvdW5kcy53aWR0aCAvIDIpIC8gYm91bmRzLndpZHRoICogNikpOwogICAgY29uc3QgeSA9IE1hdGgubWF4KC0yLCBNYXRoLm1pbigyLCAoZXZlbnQuY2xpZW50WSAtIGJvdW5kcy50b3AgLSBib3VuZHMuaGVpZ2h0IC8gMikgLyBib3VuZHMuaGVpZ2h0ICogNCkpOwogICAgZ2F6ZS5zdHlsZS50cmFuc2Zvcm0gPSBgdHJhbnNsYXRlKCR7eH1weCwgJHt5fXB4KWA7CiAgfSwgW3JlZHVjZWRNb3Rpb25dKTsKICBjb25zdCBsb29rQXdheSA9IHVzZUNhbGxiYWNrKCgpID0+IHsKICAgIGNhdFJlZi5jdXJyZW50Py5xdWVyeVNlbGVjdG9yPFNWR0dFbGVtZW50PignLmNvbWV0LWdhemUnKT8uc3R5bGUucmVtb3ZlUHJvcGVydHkoJ3RyYW5zZm9ybScpOwogIH0sIFtdKTsKICBjb25zdCB0b2dnbGVTbGVlcCA9ICgpID0+IHsKICAgIHNldEludGVyYWN0aW9uKG51bGwpOwogICAgc2V0U3RyZXRjaGluZyhmYWxzZSk7CiAgICB1cGRhdGVQZXQoeyBzbGVlcGluZzogIXByZWZzLnNsZWVwaW5nIH0pOwogIH07CiAgcmV0dXJuIHsgbW9vZCwgbGFiZWw6IG5vdGljZSAmJiAhaW50ZXJhY3Rpb24gJiYgIWRyYWdnaW5nID8gJ+S7u+WKoeacieaWsOeKtuaAgScgOiBNT09EX0xBQkVMU1ttb29kXSwgbm90aWNlOiBhbGVydHMuYnViYmxlcyA/IG5vdGljZSA6IG51bGwsIGRpc21pc3NOb3RpY2U6ICgpID0+IHNldE5vdGljZShudWxsKSwgaW50ZXJhY3QsIHRvZ2dsZVNsZWVwLCByZWR1Y2VkTW90aW9uLCBjYXRSZWYsIGxvb2tBdCwgbG9va0F3YXkgfTsKfQo=
+import { useCallback, useEffect, useRef, useState, type PointerEvent } from 'react';
+import { AGENT_REACTION_MS, CARE_MOODS, CARE_REACTION_MS, MOOD_LABELS, agentMood, cometMood, hasRecentAgentActivity, reactionRemaining, type CometMood } from '@/lib/comet-behavior';
+import type { CareAction } from '@/lib/companion-care';
+import { useAgentWatch } from '@/stores/agent-watch';
+import { useCompanionCare } from '@/stores/companion-care';
+import { updatePet, useDesktopPet } from '@/stores/desktop-pet';
+
+/** Transient reactions expire independently of the underlying work or sleep state. */
+export function useCometBehavior(dragging = false, resting = false) {
+  const prefs = useDesktopPet(s => s.prefs);
+  const { latest, snapshot, prefs: alerts } = useAgentWatch();
+  const care = useCompanionCare(s => s.care);
+  const catRef = useRef<SVGSVGElement>(null);
+  const [notice, setNotice] = useState<typeof latest>(null);
+  const [interaction, setInteraction] = useState<{ mood: CometMood; at: number; id: number } | null>(null);
+  const [stretching, setStretching] = useState(false);
+  const [clock, setClock] = useState(Date.now);
+  const [systemReducedMotion, setSystemReducedMotion] = useState(() => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false);
+  const reducedMotion = prefs.reducedMotion || systemReducedMotion;
+  const sequence = useRef(0);
+  const interact = useCallback((action: CareAction, at = Date.now()) => {
+    setInteraction({ mood: CARE_MOODS[action], at, id: ++sequence.current });
+    setStretching(false);
+  }, []);
+  useEffect(() => {
+    const media = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+    if (!media) return;
+    const sync = () => setSystemReducedMotion(media.matches);
+    sync();
+    media.addEventListener('change', sync);
+    return () => media.removeEventListener('change', sync);
+  }, []);
+
+  useEffect(() => {
+    const remaining = latest && alerts.enabled ? reactionRemaining(latest.at, AGENT_REACTION_MS) : 0;
+    setNotice(remaining ? latest : null);
+    if (!remaining) return;
+    const timer = window.setTimeout(() => setNotice(null), remaining);
+    return () => window.clearTimeout(timer);
+  }, [latest?.id, latest?.at, latest?.kind, alerts.enabled]);
+
+  useEffect(() => {
+    if (!interaction) return;
+    const timer = window.setTimeout(() => setInteraction(null), reactionRemaining(interaction.at, CARE_REACTION_MS));
+    return () => window.clearTimeout(timer);
+  }, [interaction]);
+
+  useEffect(() => {
+    const actions = [['feed', care.lastFed], ['play', care.lastPlayed], ['pat', care.lastPatted]] as const;
+    const recent = [...actions].sort((a, b) => b[1] - a[1])[0];
+    if (reactionRemaining(recent[1], CARE_REACTION_MS)) interact(recent[0], recent[1]);
+  }, [care.lastFed, care.lastPlayed, care.lastPatted, interact]);
+
+  useEffect(() => {
+    setClock(Date.now());
+    const remaining = reactionRemaining(snapshot.checkedAt, 90_000);
+    if (!remaining) return;
+    const timer = window.setTimeout(() => setClock(Date.now()), remaining + 1);
+    return () => window.clearTimeout(timer);
+  }, [snapshot.checkedAt]);
+
+  const active = alerts.enabled && hasRecentAgentActivity(snapshot.checkedAt, snapshot.sources, clock);
+  const sleeping = prefs.sleeping || resting;
+  useEffect(() => {
+    setStretching(false);
+    if (!prefs.idleMotion || reducedMotion || sleeping || active || dragging || interaction || notice) return;
+    let pause: number | undefined;
+    let reset: number | undefined;
+    const stretch = () => {
+      setStretching(true);
+      reset = window.setTimeout(() => { setStretching(false); pause = window.setTimeout(stretch, 32_000); }, 2000);
+    };
+    pause = window.setTimeout(stretch, 32_000);
+    return () => { window.clearTimeout(pause); window.clearTimeout(reset); };
+  }, [prefs.idleMotion, reducedMotion, sleeping, active, dragging, interaction, notice]);
+
+  const mood = cometMood({ dragging, interaction: interaction?.mood ?? null, reaction: notice ? agentMood(notice.kind) : null, sleeping, active, stretching });
+  const lookAt = useCallback((event: PointerEvent<HTMLElement>) => {
+    if (!catRef.current || reducedMotion || event.pointerType !== 'mouse') return;
+    const bounds = event.currentTarget.getBoundingClientRect();
+    const gaze = catRef.current.querySelector<SVGGElement>('.comet-gaze');
+    if (!gaze) return;
+    const x = Math.max(-3, Math.min(3, (event.clientX - bounds.left - bounds.width / 2) / bounds.width * 6));
+    const y = Math.max(-2, Math.min(2, (event.clientY - bounds.top - bounds.height / 2) / bounds.height * 4));
+    gaze.style.transform = `translate(${x}px, ${y}px)`;
+  }, [reducedMotion]);
+  const lookAway = useCallback(() => {
+    catRef.current?.querySelector<SVGGElement>('.comet-gaze')?.style.removeProperty('transform');
+  }, []);
+  const toggleSleep = () => {
+    setInteraction(null);
+    setStretching(false);
+    updatePet({ sleeping: !prefs.sleeping });
+  };
+  return { mood, label: notice && !interaction && !dragging ? '任务有新状态' : MOOD_LABELS[mood], notice: alerts.bubbles ? notice : null, dismissNotice: () => setNotice(null), interact, toggleSleep, reducedMotion, catRef, lookAt, lookAway };
+}

@@ -1,1 +1,45 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHJvb3QgPSBmaWxlVVJMVG9QYXRoKG5ldyBVUkwoIi4uLyIsIGltcG9ydC5tZXRhLnVybCkpLnJlcGxhY2VBbGwoIlxcIiwgIi8iKS5yZXBsYWNlKC9cLyQvLCAiIik7Cgp0ZXN0KCJhY2NvdW50IGRpc3BsYXkgbmFtZXMgbWFzayBsb2NhbGx5IGVudGVyZWQgcGhvbmUgbnVtYmVycyBieSBkZWZhdWx0IiwgYXN5bmMgKCkgPT4gewogIGNvbnN0IHsgbW9kdWxlOiBkaXNwbGF5IH0gPSBhd2FpdCBydW5uZXJJbXBvcnQoIi4vc3JjL2xpYi9hY2NvdW50LWRpc3BsYXkudHMiLCB7CiAgICByb290LAogICAgY29uZmlnRmlsZTogZmFsc2UsCiAgICByZXNvbHZlOiB7IGFsaWFzOiB7ICJAIjogYCR7cm9vdH0vc3JjYCB9IH0sCiAgfSk7CgogIGFzc2VydC5lcXVhbCgKICAgIGRpc3BsYXkuZGlzcGxheU5hbWUoeyBub3RlOiAiV29yayIsIHBob25lTm90ZTogIjEzODAwMTM4MDAwIiB9KSwKICAgICJXb3JrIDEzOCoqKio4MDAwIiwKICApOwogIGFzc2VydC5lcXVhbCgKICAgIGRpc3BsYXkuZGlzcGxheU5hbWUoeyBub3RlOiAiV29yayIsIHBob25lTm90ZTogIjEzODAwMTM4MDAwIiB9LCB7IG1hc2tQaG9uZTogZmFsc2UgfSksCiAgICAiV29yayAxMzgwMDEzODAwMCIsCiAgKTsKICBhc3NlcnQuZXF1YWwoCiAgICBkaXNwbGF5LmRpc3BsYXlOYW1lKHsgbm90ZTogIldvcmsiLCBwaG9uZU51bWJlcjogIjE4MSoqKio1MzI2IiB9KSwKICAgICJXb3JrIDE4MSoqKio1MzI2IiwKICApOwp9KTsKCnRlc3QoInNob3J0IHBob25lIG51bWJlcnMgYXJlIG1hc2tlZCBpbnN0ZWFkIG9mIHJldmVhbGVkIiwgYXN5bmMgKCkgPT4gewogIGNvbnN0IHsgbW9kdWxlOiBkaXNwbGF5IH0gPSBhd2FpdCBydW5uZXJJbXBvcnQoIi4vc3JjL2xpYi9hY2NvdW50LWRpc3BsYXkudHMiLCB7CiAgICByb290LAogICAgY29uZmlnRmlsZTogZmFsc2UsCiAgICByZXNvbHZlOiB7IGFsaWFzOiB7ICJAIjogYCR7cm9vdH0vc3JjYCB9IH0sCiAgfSk7CgogIC8vIDfigJMxMCDkvY3lj7fnoIHlv4Xpobvpga7kvY/kuK3pl7TvvIzkuI3og73ljp/moLflsZXnpLrjgIIKICBhc3NlcnQuZXF1YWwoZGlzcGxheS5kaXNwbGF5TmFtZSh7IG5vdGU6ICJTaG9ydCIsIHBob25lTm90ZTogIjEyMzQ1NjciIH0pLCAiU2hvcnQgMTIqKio2NyIpOwogIGFzc2VydC5lcXVhbChkaXNwbGF5LmRpc3BsYXlOYW1lKHsgbm90ZTogIlNob3J0IiwgcGhvbmVOb3RlOiAiMTIzNDU2NzgiIH0pLCAiU2hvcnQgMTIqKioqNzgiKTsKICBhc3NlcnQuZXF1YWwoCiAgICBkaXNwbGF5LmRpc3BsYXlOYW1lKHsgbm90ZTogIlNob3J0IiwgcGhvbmVOb3RlOiAiMTIzNDU2Nzg5MCIgfSksCiAgICAiU2hvcnQgMTIqKioqKio5MCIsCiAgKTsKICAvLyDkuI3otrMgNyDkvY3mjInljp/moLfov5Tlm57vvIjkuI3mmK/miYvmnLrlj7flvaLmgIHvvInjgIIKICBhc3NlcnQuZXF1YWwoZGlzcGxheS5kaXNwbGF5TmFtZSh7IG5vdGU6ICJTaG9ydCIsIHBob25lTm90ZTogIjEyMzQ1IiB9KSwgIlNob3J0IDEyMzQ1Iik7Cn0pOwo=
+import assert from "node:assert/strict";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+import { runnerImport } from "vite";
+
+const root = fileURLToPath(new URL("../", import.meta.url)).replaceAll("\\", "/").replace(/\/$/, "");
+
+test("account display names mask locally entered phone numbers by default", async () => {
+  const { module: display } = await runnerImport("./src/lib/account-display.ts", {
+    root,
+    configFile: false,
+    resolve: { alias: { "@": `${root}/src` } },
+  });
+
+  assert.equal(
+    display.displayName({ note: "Work", phoneNote: "13800138000" }),
+    "Work 138****8000",
+  );
+  assert.equal(
+    display.displayName({ note: "Work", phoneNote: "13800138000" }, { maskPhone: false }),
+    "Work 13800138000",
+  );
+  assert.equal(
+    display.displayName({ note: "Work", phoneNumber: "181****5326" }),
+    "Work 181****5326",
+  );
+});
+
+test("short phone numbers are masked instead of revealed", async () => {
+  const { module: display } = await runnerImport("./src/lib/account-display.ts", {
+    root,
+    configFile: false,
+    resolve: { alias: { "@": `${root}/src` } },
+  });
+
+  // 7–10 位号码必须遮住中间，不能原样展示。
+  assert.equal(display.displayName({ note: "Short", phoneNote: "1234567" }), "Short 12***67");
+  assert.equal(display.displayName({ note: "Short", phoneNote: "12345678" }), "Short 12****78");
+  assert.equal(
+    display.displayName({ note: "Short", phoneNote: "1234567890" }),
+    "Short 12******90",
+  );
+  // 不足 7 位按原样返回（不是手机号形态）。
+  assert.equal(display.displayName({ note: "Short", phoneNote: "12345" }), "Short 12345");
+});

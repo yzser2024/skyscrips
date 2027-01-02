@@ -1,1 +1,302 @@
-aW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwppbXBvcnQgeyBjcmVhdGUgfSBmcm9tICJ6dXN0YW5kIjsKaW1wb3J0ICogYXMgYXBpIGZyb20gIkAvbGliL2FwaSI7CmltcG9ydCB7IGlzQ3JlZGl0QXV0aEVycm9yIH0gZnJvbSAiQC9saWIvY3JlZGl0LWVycm9yIjsKaW1wb3J0IHR5cGUgewogIEFjY291bnRNZXRhLAogIEFwcFN0YXR1cywKICBDb2RlQnVkZHlDbGlTdGF0dXMsCiAgQ29kZUJ1ZGR5Q25JZGVTdGF0dXMsCiAgQ3JlZGl0RXhwaXJ5LAp9IGZyb20gIkAvbGliL3R5cGVzIjsKCi8qKiBJbi1mbGlnaHQgY3JlZGl0IGZldGNoZXMsIHNoYXJlZCBzbyBhIHJlbW91bnQgZG9lcyBub3Qgc3RhcnQgYSBzZWNvbmQgcm91bmQuICovCmNvbnN0IGNyZWRpdEluZmxpZ2h0ID0gbmV3IE1hcDxzdHJpbmcsIFByb21pc2U8dm9pZD4+KCk7CmNvbnN0IHZpc2libGVDcmVkaXRSZWZyZXNoZXMgPSBuZXcgU2V0PHN0cmluZz4oKTsKLy8g5om56YeP562+5Yiw562J5byC5q2l5pON5L2c5Y+v6IO95bim5Zue5penIGlk44CC5Y+q5o6S6Zmk5bey55+l56e76Zmk55qE6LSm5Y+377yM5YWB6K645YiX6KGo5aSW55qE5Y2V54us5p+l6K+i44CCCmNvbnN0IHJlbW92ZWRBY2NvdW50SWRzID0gbmV3IFNldDxzdHJpbmc+KCk7CmxldCBzdGF0dXNJbmZsaWdodDogUHJvbWlzZTxBcHBTdGF0dXM+IHwgdW5kZWZpbmVkOwovKiogT25seSB0aGUgbGF0ZXN0IGZ1bGwgbG9hZCBtYXkgY29tbWl0IGl0cyBzbmFwc2hvdCBvciBjb21wbGV0aW9uIHN0YXRlLiAqLwpsZXQgYWNjb3VudHNMb2FkVmVyc2lvbiA9IDA7CgpmdW5jdGlvbiBmZXRjaFN0YXR1cygpOiBQcm9taXNlPEFwcFN0YXR1cz4gewogIGlmICghc3RhdHVzSW5mbGlnaHQpIHsKICAgIHN0YXR1c0luZmxpZ2h0ID0gYXBpLmdldFN0YXR1cygpLmZpbmFsbHkoKCkgPT4gewogICAgICBzdGF0dXNJbmZsaWdodCA9IHVuZGVmaW5lZDsKICAgIH0pOwogIH0KICByZXR1cm4gc3RhdHVzSW5mbGlnaHQ7Cn0KCmZ1bmN0aW9uIGVycm9yTWVzc2FnZShlcnJvcjogdW5rbm93bik6IHN0cmluZyB7CiAgdHJ5IHsKICAgIHJldHVybiBhcGkuYXNFcnJvcihlcnJvcikgfHwgdCgi5pyq55+l6ZSZ6K+vIik7CiAgfSBjYXRjaCB7CiAgICAvLyDlrr/kuLvnmoTmi5Lnu53lgLzkuI3kuIDlrprog73ooqsgSlNPTi5zdHJpbmdpZnkg5bqP5YiX5YyW77yM5LiN6IO95Zug5q2k6Lez6L+HIGxvYWRpbmcg5riF55CG44CCCiAgICByZXR1cm4gdCgi5pyq55+l6ZSZ6K+vIik7CiAgfQp9Cgphc3luYyBmdW5jdGlvbiBmZXRjaENyZWRpdEV4cGlyeShpZDogc3RyaW5nKTogUHJvbWlzZTxDcmVkaXRFeHBpcnk+IHsKICB0cnkgewogICAgcmV0dXJuIGF3YWl0IGFwaS5nZXRDcmVkaXRFeHBpcnkoaWQpOwogIH0gY2F0Y2ggKGUpIHsKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgZXJyb3I6IGVycm9yTWVzc2FnZShlKSB9OwogIH0KfQoKLyoqCiAqIOWuouaIt+err++8iENvZGVCdWRkeSBDTEkgLyBDb2RlQnVkZHkgSURF77yJ54q25oCB44CCCiAqCiAqIOaUvuWcqCBzdG9yZSDogIzkuI3mmK/pobXpnaLlsYDpg6ggc3RhdGXvvJrotKblj7fpobXmr4/mrKHov5vlhaXpg73kvJrph43mjILovb3vvIzlsYDpg6ggc3RhdGUg6KKr6YeN572u5oiQCiAqIGBudWxsYO+8jOeVjOmdouWFiOaMieOAjOacquaOpeWFpeOAjea4suafk+OAgeetieaOoua1i+WbnuadpeaJjeaUueWPo+OAguaOoua1i+imgeivu+mSpeWMmeS4siAvIFNhZmUgU3RvcmFnZSAvCiAqIOazqOWGjOihqCAvIOi/m+eoi++8jOaFoueahOaXtuWAmeacieWHoOenku+8jOeUqOaIt+WwseS8mueci+WIsOOAjOWFiOaYvuekuuacquaOpeWFpeOAgei/h+WHoOenkuaUueWPo+OAje+8iOS4iua4uCBpc3N1ZSAjODTvvInjgIIKICovCmV4cG9ydCBpbnRlcmZhY2UgQ2xpZW50U3RhdHVzU3RhdGUgewogIGNvZGVidWRkeUNsaTogQ29kZUJ1ZGR5Q2xpU3RhdHVzIHwgbnVsbDsKICBjb2RlYnVkZHlDbklkZTogQ29kZUJ1ZGR5Q25JZGVTdGF0dXMgfCBudWxsOwp9CgppbnRlcmZhY2UgQWNjb3VudHNTdGF0ZSB7CiAgYWNjb3VudHM6IEFjY291bnRNZXRhW107CiAgaW5pdGlhbGl6ZWQ6IGJvb2xlYW47CiAgc3RhdHVzOiBBcHBTdGF0dXMgfCBudWxsOwogIGxvYWRpbmc6IGJvb2xlYW47CiAgZXJyb3I6IHN0cmluZyB8IG51bGw7CiAgY3JlZGl0TWFwOiBSZWNvcmQ8c3RyaW5nLCBDcmVkaXRFeHBpcnk+OwogIGNyZWRpdExvYWRpbmdNYXA6IFJlY29yZDxzdHJpbmcsIGJvb2xlYW4+OwogIC8qKiDotKblj7cgaWQgLT4g5pyA6L+R5LiA5qyh56ev5YiG5p+l6K+i5a6M5oiQ5pe26Ze077yI5oiQ5YqfL+Wksei0pemDveiusOW9le+8iSAqLwogIGNyZWRpdFVwZGF0ZWRBdE1hcDogUmVjb3JkPHN0cmluZywgbnVtYmVyPjsKICByZWZyZXNoaW5nQ3JlZGl0czogYm9vbGVhbjsKICBsYXN0Q3JlZGl0UmVmcmVzaEF0OiBudW1iZXI7CiAgLyoqIOWQhOWuouaIt+err+eKtuaAge+8iOWFiOaMieS4iuasoee7k+aenOa4suafk++8jOWQjuWPsOWIt+aWsOWbnuadpeiHqueEtuimhueblu+8ieOAgiAqLwogIGNsaWVudFN0YXR1czogQ2xpZW50U3RhdHVzU3RhdGU7CiAgLyoqIOWxgOmDqOabtOaWsOWuouaIt+err+eKtuaAge+8jOmBv+WFjeS4uuS4gOi3r+eKtuaAgemHjeiuvuWPpuWkluWHoOi3r+OAgiAqLwogIHNldENsaWVudFN0YXR1czogKHBhdGNoOiBQYXJ0aWFsPENsaWVudFN0YXR1c1N0YXRlPikgPT4gdm9pZDsKICBmZXRjaEFsbDogKGZyZXNoPzogYm9vbGVhbikgPT4gUHJvbWlzZTx2b2lkPjsKICByZWZyZXNoU3RhdHVzOiAoc2lnbmFsPzogQWJvcnRTaWduYWwpID0+IFByb21pc2U8dm9pZD47CiAgZGVsZXRlQWNjb3VudDogKGlkOiBzdHJpbmcpID0+IFByb21pc2U8dm9pZD47CiAgLyoqIOacrOWcsOWwseWcsOabtOaWsOi0puWPt+WIhue7hO+8iOS4jemHjeaWsOaLieWIl+ihqO+8jOmBv+WFjeaVtOmhtSBsb2FkaW5n77yJ44CCICovCiAgc2V0QWNjb3VudEdyb3VwTG9jYWw6IChpZDogc3RyaW5nLCBncm91cDogc3RyaW5nKSA9PiB2b2lkOwogIC8qKiBGZXRjaCBjcmVkaXRzIG9ubHkgZm9yIGlkcyBub3QgYWxyZWFkeSBjYWNoZWQuICovCiAgZW5zdXJlQ3JlZGl0czogKGFjY291bnRJZHM6IHN0cmluZ1tdKSA9PiBQcm9taXNlPHZvaWQ+OwogIC8qKiBGb3JjZS1yZWZyZXNoIGNyZWRpdHMuIGBzaWxlbnRgIHNraXBzIHRvb2xiYXIvY2FyZCBsb2FkaW5nIGZsaWNrZXIgKHRpbWVyKS4gKi8KICByZWZyZXNoQ3JlZGl0czogKGFjY291bnRJZHM6IHN0cmluZ1tdLCBvcHRzPzogeyBzaWxlbnQ/OiBib29sZWFuIH0pID0+IFByb21pc2U8dm9pZD47CiAgLyoqCiAgICog5a+85YWl5pys5py66LSm5Y+344CCCiAgICogLSDkuI3kvKAgYGVkaXRpb25g77ya5ZCM5pe25omr5Zu95YaF54mIICsg5Zu96ZmF54mI77yM6KOF5LqG5ZOq5Liq5bCx5a+85ZOq5Liq44CCCiAgICogLSDkvKAgYGVkaXRpb25g77ya5Y+q5a+86K+l5qGj5L2N77yI6LSm5Y+36aG155qE44CM5a+85YWl5pys5py66LSm5Y+344CN5oyJ6ZKu5oyJ5b2T5YmN5qCH562+6aG15Lyg77yJ44CCCiAgICovCiAgaW1wb3J0TG9jYWw6IChlZGl0aW9uPzogc3RyaW5nKSA9PiBQcm9taXNlPEFjY291bnRNZXRhPjsKICByZWNvbmNpbGVBY2NvdW50czogKHJlbmV3ZWRJZHM/OiBzdHJpbmdbXSkgPT4gUHJvbWlzZTx2b2lkPjsKfQoKZnVuY3Rpb24gaW52YWxpZGF0ZUNyZWRpdHMoc3RhdGU6IEFjY291bnRzU3RhdGUsIGlkczogc3RyaW5nW10pIHsKICBpZiAoIWlkcy5sZW5ndGgpIHJldHVybiB7fTsKICBjb25zdCBjcmVkaXRNYXAgPSB7IC4uLnN0YXRlLmNyZWRpdE1hcCB9OwogIGNvbnN0IGNyZWRpdExvYWRpbmdNYXAgPSB7IC4uLnN0YXRlLmNyZWRpdExvYWRpbmdNYXAgfTsKICBjb25zdCBjcmVkaXRVcGRhdGVkQXRNYXAgPSB7IC4uLnN0YXRlLmNyZWRpdFVwZGF0ZWRBdE1hcCB9OwogIGZvciAoY29uc3QgaWQgb2YgaWRzKSB7CiAgICBjcmVkaXRJbmZsaWdodC5kZWxldGUoaWQpOwogICAgdmlzaWJsZUNyZWRpdFJlZnJlc2hlcy5kZWxldGUoaWQpOwogICAgZGVsZXRlIGNyZWRpdE1hcFtpZF07CiAgICBkZWxldGUgY3JlZGl0TG9hZGluZ01hcFtpZF07CiAgICBkZWxldGUgY3JlZGl0VXBkYXRlZEF0TWFwW2lkXTsKICB9CiAgcmV0dXJuIHsgY3JlZGl0TWFwLCBjcmVkaXRMb2FkaW5nTWFwLCBjcmVkaXRVcGRhdGVkQXRNYXAsIHJlZnJlc2hpbmdDcmVkaXRzOiB2aXNpYmxlQ3JlZGl0UmVmcmVzaGVzLnNpemUgPiAwIH07Cn0KCi8vIOWQjOS4gCBpZCDlj6/ooqvph43mlrDlr7zlhaXmiJbmjojmnYPvvJvmmLXnp7DjgIHlpIfms6jjgIHliIbnu4TnrYnlsZXnpLrlrZfmrrXkuI3lvbHlk43np6/liIbor7fmsYLjgIIKZnVuY3Rpb24gY3JlZGl0Q29udGV4dENoYW5nZWQoYmVmb3JlOiBBY2NvdW50TWV0YSwgYWZ0ZXI6IEFjY291bnRNZXRhKSB7CiAgcmV0dXJuIGJlZm9yZS51aWQgIT09IGFmdGVyLnVpZCB8fCAoYmVmb3JlLmVkaXRpb24gPz8gImRvbWVzdGljIikgIT09IChhZnRlci5lZGl0aW9uID8/ICJkb21lc3RpYyIpIHx8CiAgICBiZWZvcmUuY3JlYXRlZEF0ICE9PSBhZnRlci5jcmVhdGVkQXQgfHwgYmVmb3JlLnJlZnJlc2hlZEF0ICE9PSBhZnRlci5yZWZyZXNoZWRBdCB8fAogICAgYmVmb3JlLmV4cGlyZXNBdCAhPT0gYWZ0ZXIuZXhwaXJlc0F0IHx8IGJlZm9yZS5yZWZyZXNoRXhwaXJlc0F0ICE9PSBhZnRlci5yZWZyZXNoRXhwaXJlc0F0IHx8CiAgICAhIWJlZm9yZS5jcmVkZW50aWFsc0VuY3J5cHRlZCAhPT0gISFhZnRlci5jcmVkZW50aWFsc0VuY3J5cHRlZCB8fAogICAgISFiZWZvcmUuYXBpUmVmcmVzaFJlamVjdGVkICE9PSAhIWFmdGVyLmFwaVJlZnJlc2hSZWplY3RlZCB8fAogICAgISFiZWZvcmUubmVlZHNSZWxvZ2luICE9PSAhIWFmdGVyLm5lZWRzUmVsb2dpbiB8fCAhIWJlZm9yZS5zZXNzaW9uUmV2b2tlZCAhPT0gISFhZnRlci5zZXNzaW9uUmV2b2tlZDsKfQoKZnVuY3Rpb24gYWNjb3VudFNuYXBzaG90KHN0YXRlOiBBY2NvdW50c1N0YXRlLCBhY2NvdW50czogQWNjb3VudE1ldGFbXSkgewogIGNvbnN0IG5leHQgPSBuZXcgTWFwKGFjY291bnRzLm1hcCgoYSkgPT4gW2EuaWQsIGFdKSk7CiAgZm9yIChjb25zdCBpZCBvZiBuZXh0LmtleXMoKSkgcmVtb3ZlZEFjY291bnRJZHMuZGVsZXRlKGlkKTsKICBjb25zdCBpbnZhbGlkYXRlZDogc3RyaW5nW10gPSBbXTsKICBmb3IgKGNvbnN0IGJlZm9yZSBvZiBzdGF0ZS5hY2NvdW50cykgewogICAgY29uc3QgYWZ0ZXIgPSBuZXh0LmdldChiZWZvcmUuaWQpOwogICAgaWYgKCFhZnRlcikgcmVtb3ZlZEFjY291bnRJZHMuYWRkKGJlZm9yZS5pZCk7CiAgICBpZiAoIWFmdGVyIHx8IGNyZWRpdENvbnRleHRDaGFuZ2VkKGJlZm9yZSwgYWZ0ZXIpKSBpbnZhbGlkYXRlZC5wdXNoKGJlZm9yZS5pZCk7CiAgfQogIHJldHVybiB7IGFjY291bnRzLCBpbml0aWFsaXplZDogdHJ1ZSwgbG9hZGluZzogZmFsc2UsIGVycm9yOiBudWxsLCAuLi5pbnZhbGlkYXRlQ3JlZGl0cyhzdGF0ZSwgaW52YWxpZGF0ZWQpIH07Cn0KCmV4cG9ydCBjb25zdCB1c2VBY2NvdW50c1N0b3JlID0gY3JlYXRlPEFjY291bnRzU3RhdGU+KChzZXQsIGdldCkgPT4gKHsKICBhY2NvdW50czogW10sCiAgaW5pdGlhbGl6ZWQ6IGZhbHNlLAogIHN0YXR1czogbnVsbCwKICBsb2FkaW5nOiBmYWxzZSwKICBlcnJvcjogbnVsbCwKICBjcmVkaXRNYXA6IHt9LAogIGNyZWRpdExvYWRpbmdNYXA6IHt9LAogIGNyZWRpdFVwZGF0ZWRBdE1hcDoge30sCiAgcmVmcmVzaGluZ0NyZWRpdHM6IGZhbHNlLAogIGxhc3RDcmVkaXRSZWZyZXNoQXQ6IDAsCiAgY2xpZW50U3RhdHVzOiB7IGNvZGVidWRkeUNsaTogbnVsbCwgY29kZWJ1ZGR5Q25JZGU6IG51bGwgfSwKCiAgc2V0Q2xpZW50U3RhdHVzKHBhdGNoKSB7CiAgICBzZXQoKHMpID0+ICh7IGNsaWVudFN0YXR1czogeyAuLi5zLmNsaWVudFN0YXR1cywgLi4ucGF0Y2ggfSB9KSk7CiAgfSwKCiAgYXN5bmMgZmV0Y2hBbGwoZnJlc2ggPSBmYWxzZSkgewogICAgY29uc3QgdmVyc2lvbiA9ICsrYWNjb3VudHNMb2FkVmVyc2lvbjsKICAgIHNldCh7IGxvYWRpbmc6ICFnZXQoKS5pbml0aWFsaXplZCAmJiBnZXQoKS5hY2NvdW50cy5sZW5ndGggPT09IDAsIGVycm9yOiBudWxsIH0pOwogICAgY29uc3QgcHJldmlvdXNTdGF0dXMgPSBnZXQoKS5zdGF0dXM7CiAgICAvLyBDbGllbnQgZGlzY292ZXJ5IGNhbiBiZSBzbG93OyBpdCBtdXN0IG5vdCBkZWxheSB0aGUgbG9jYWwgYWNjb3VudCBsaWJyYXJ5LgogICAgdm9pZCBmZXRjaFN0YXR1cygpLnRoZW4oKHN0YXR1cykgPT4gewogICAgICBpZiAodmVyc2lvbiA9PT0gYWNjb3VudHNMb2FkVmVyc2lvbiAmJiBnZXQoKS5zdGF0dXMgPT09IHByZXZpb3VzU3RhdHVzKSBzZXQoeyBzdGF0dXMgfSk7CiAgICB9KS5jYXRjaCgoKSA9PiB7IC8qIEtlZXAgdGhlIGxhc3Qgc3RhdHVzIHdoZW4gYSBiYWNrZ3JvdW5kIHByb2JlIGZhaWxzLiAqLyB9KTsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHsgYWNjb3VudHMgfSA9IGF3YWl0IGFwaS5nZXRBY2NvdW50cyhmcmVzaCk7CiAgICAgIGlmICh2ZXJzaW9uICE9PSBhY2NvdW50c0xvYWRWZXJzaW9uKSByZXR1cm47CiAgICAgIHNldCgoc3RhdGUpID0+IGFjY291bnRTbmFwc2hvdChzdGF0ZSwgYWNjb3VudHMpKTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgaWYgKHZlcnNpb24gIT09IGFjY291bnRzTG9hZFZlcnNpb24pIHJldHVybjsKICAgICAgc2V0KHsgZXJyb3I6IGVycm9yTWVzc2FnZShlKSwgbG9hZGluZzogZmFsc2UgfSk7CiAgICB9CiAgfSwKCiAgYXN5bmMgcmVmcmVzaFN0YXR1cyhzaWduYWwpIHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHN0YXR1cyA9IGF3YWl0IGZldGNoU3RhdHVzKCk7CiAgICAgIGlmICghc2lnbmFsPy5hYm9ydGVkKSBzZXQoeyBzdGF0dXMgfSk7CiAgICB9IGNhdGNoIHsKICAgICAgLy8g5ZCO5Y+w5o6i5rWL5aSx6LSl5pe25L+d55WZ5pyA5ZCO5LiA5qyh5oiQ5Yqf54q25oCB77yM5LiL5LiA6L2u6L2u6K+i57un57ut5bCd6K+V44CCCiAgICB9CiAgfSwKCiAgLyoqIOWwseWcsOabtOaWsOafkOS4qui0puWPt+eahOWIhue7hO+8m+S4jeWPkeivt+axguOAgeS4jeinpuWPkeaVtOmhtSBsb2FkaW5n44CCICovCiAgc2V0QWNjb3VudEdyb3VwTG9jYWwoaWQsIGdyb3VwKSB7CiAgICBhY2NvdW50c0xvYWRWZXJzaW9uKys7CiAgICBzZXQoKHMpID0+ICh7CiAgICAgIGxvYWRpbmc6IGZhbHNlLAogICAgICBhY2NvdW50czogcy5hY2NvdW50cy5tYXAoKGEpID0+IChhLmlkID09PSBpZCA/IHsgLi4uYSwgZ3JvdXAgfSA6IGEpKSwKICAgIH0pKTsKICB9LAoKICBhc3luYyBkZWxldGVBY2NvdW50KGlkOiBzdHJpbmcpIHsKICAgIGF3YWl0IGFwaS5kZWxldGVBY2NvdW50KGlkKTsKICAgIGFjY291bnRzTG9hZFZlcnNpb24rKzsKICAgIHJlbW92ZWRBY2NvdW50SWRzLmFkZChpZCk7CiAgICBjb25zdCBzdGF0ZSA9IGdldCgpOwogICAgc2V0KHsKICAgICAgbG9hZGluZzogZmFsc2UsCiAgICAgIGFjY291bnRzOiBzdGF0ZS5hY2NvdW50cy5maWx0ZXIoKGEpID0+IGEuaWQgIT09IGlkKSwKICAgICAgLi4uaW52YWxpZGF0ZUNyZWRpdHMoc3RhdGUsIFtpZF0pLAogICAgfSk7CiAgfSwKCiAgYXN5bmMgZW5zdXJlQ3JlZGl0cyhhY2NvdW50SWRzKSB7CiAgICBhd2FpdCBsb2FkQ3JlZGl0cyhhY2NvdW50SWRzLCBmYWxzZSwgZmFsc2UpOwogIH0sCgogIGFzeW5jIHJlZnJlc2hDcmVkaXRzKGFjY291bnRJZHMsIG9wdHMpIHsKICAgIGF3YWl0IGxvYWRDcmVkaXRzKGFjY291bnRJZHMsIHRydWUsIG9wdHM/LnNpbGVudCA9PT0gdHJ1ZSk7CiAgfSwKCiAgYXN5bmMgaW1wb3J0TG9jYWwoZWRpdGlvbikgewogICAgY29uc3QgaW1wb3J0ZWQgPSBlZGl0aW9uID8gWyhhd2FpdCBhcGkuaW1wb3J0TG9jYWwoZWRpdGlvbikpLmFjY291bnRdIDogYXdhaXQgYXBpLmltcG9ydExvY2FsQWxsRWRpdGlvbnMoKTsKICAgIGlmICghaW1wb3J0ZWQubGVuZ3RoKSB7CiAgICAgIHRocm93IG5ldyBFcnJvcih0KCLmnKror7vliLDmnKzmnLrku7vkuIDniYjmnKznmoTnmbvlvZXkv6Hmga/vvIjlm73lhoXniYggLyDlm73pmYXniYjpg73mnKrnmbvlvZXmiJbmnKrlronoo4XvvIkiKSk7CiAgICB9CiAgICBhd2FpdCBnZXQoKS5yZWNvbmNpbGVBY2NvdW50cyhpbXBvcnRlZC5tYXAoKGEpID0+IGEuaWQpKTsKICAgIHJldHVybiBpbXBvcnRlZFswXTsKICB9LAoKICBhc3luYyByZWNvbmNpbGVBY2NvdW50cyhyZW5ld2VkSWRzID0gW10pIHsKICAgIGNvbnN0IHZlcnNpb24gPSArK2FjY291bnRzTG9hZFZlcnNpb247CiAgICB0cnkgewogICAgICAvLyBPQXV0aCDova7or6LmmK/lrp7ml7bor7vvvIzkuI3kvJroh6rliqjmuIXpmaTmjojmnYPmnJ/pl7TnvJPlrZjnmoTotKblj7fliJfooajjgIIKICAgICAgYXBpLmludmFsaWRhdGVBcGlDYWNoZT8uKCk7CiAgICAgIC8vIOacrOacuuWvvOWFpeaIluaJq+eggeW3suWGmeWFpe+8jOWFg+aVsOaNruebuOWQjOaIluWIl+ihqOWbnuivu+Wksei0peaXtuS5n+S4jeiDveWkjeeUqOaXp+enr+WIhuOAggogICAgICBpZiAocmVuZXdlZElkcy5sZW5ndGgpIHsKICAgICAgICBmb3IgKGNvbnN0IGlkIG9mIHJlbmV3ZWRJZHMpIHJlbW92ZWRBY2NvdW50SWRzLmRlbGV0ZShpZCk7CiAgICAgICAgc2V0KGludmFsaWRhdGVDcmVkaXRzKGdldCgpLCByZW5ld2VkSWRzKSk7CiAgICAgIH0KICAgICAgY29uc3QgeyBhY2NvdW50cyB9ID0gYXdhaXQgYXBpLmdldEFjY291bnRzKCk7CiAgICAgIGlmICh2ZXJzaW9uID09PSBhY2NvdW50c0xvYWRWZXJzaW9uKSBzZXQoYWNjb3VudFNuYXBzaG90KGdldCgpLCBhY2NvdW50cykpOwogICAgfSBjYXRjaCAoZSkgewogICAgICBpZiAodmVyc2lvbiAhPT0gYWNjb3VudHNMb2FkVmVyc2lvbikgcmV0dXJuOwogICAgICBzZXQoeyBsb2FkaW5nOiBmYWxzZSwgZXJyb3I6IGVycm9yTWVzc2FnZShlKSB9KTsKICAgICAgdGhyb3cgZTsKICAgIH0KICB9LAp9KSk7CgovKiog5oOw5oCn5Yi35paw5Y+v6IO95Yia5YaZ5YWl5ouS57ud5qCH6K6w44CC5q+P5om55Y+q5Zue6K+75LiA5qyh77yM5LiN5qC55o2uIDQwMSDmjqjmlq3lkIrplIDmiJbph43lj5Hnp6/liIbor7fmsYLjgIIgKi8KYXN5bmMgZnVuY3Rpb24gc3luY0NyZWRpdEZhaWx1cmVzKGZhaWxlZDogTWFwPHN0cmluZywgQ3JlZGl0RXhwaXJ5PikgewogIGNvbnN0IHZlcnNpb24gPSBhY2NvdW50c0xvYWRWZXJzaW9uOwogIGNvbnN0IGN1cnJlbnQgPSAoczogQWNjb3VudHNTdGF0ZSwgYTogQWNjb3VudE1ldGEpID0+CiAgICBmYWlsZWQuaGFzKGEuaWQpICYmIGZhaWxlZC5nZXQoYS5pZCkgPT09IHMuY3JlZGl0TWFwW2EuaWRdICYmICFjcmVkaXRJbmZsaWdodC5oYXMoYS5pZCkgJiYKICAgICFhLnNlc3Npb25SZXZva2VkICYmICFhLm5lZWRzUmVsb2dpbiAmJiAhYS5jcmVkZW50aWFsc0VuY3J5cHRlZCAmJiAhYS5hcGlSZWZyZXNoUmVqZWN0ZWQ7CiAgY29uc3Qgc3RhdGUgPSB1c2VBY2NvdW50c1N0b3JlLmdldFN0YXRlKCk7CiAgaWYgKCFzdGF0ZS5hY2NvdW50cy5zb21lKChhKSA9PiBjdXJyZW50KHN0YXRlLCBhKSkpIHJldHVybjsKICBjb25zdCByZXN1bHQgPSBhd2FpdCBhcGkuZ2V0QWNjb3VudHModHJ1ZSkuY2F0Y2goKCkgPT4gbnVsbCk7CiAgaWYgKCFBcnJheS5pc0FycmF5KHJlc3VsdD8uYWNjb3VudHMpIHx8IHZlcnNpb24gIT09IGFjY291bnRzTG9hZFZlcnNpb24pIHJldHVybjsKICBjb25zdCBieUlkID0gbmV3IE1hcChyZXN1bHQuYWNjb3VudHMubWFwKChhKSA9PiBbYS5pZCwgYV0pKTsKICB1c2VBY2NvdW50c1N0b3JlLnNldFN0YXRlKChzKSA9PiB7CiAgICBsZXQgY2hhbmdlZCA9IGZhbHNlOwogICAgY29uc3QgYWNjb3VudHMgPSBzLmFjY291bnRzLm1hcCgoYSkgPT4gewogICAgICBjb25zdCBuZXh0ID0gYnlJZC5nZXQoYS5pZCk7CiAgICAgIGlmICghbmV4dCB8fCAhY3VycmVudChzLCBhKSB8fCBhLnVpZCAhPT0gbmV4dC51aWQgfHwKICAgICAgICAgIChhLmVkaXRpb24gPz8gImRvbWVzdGljIikgIT09IChuZXh0LmVkaXRpb24gPz8gImRvbWVzdGljIikpIHJldHVybiBhOwogICAgICBjb25zdCB7IHNlc3Npb25SZXZva2VkLCBuZWVkc1JlbG9naW4sIG5lZWRzUmVsb2dpblJlYXNvbiwgYXBpUmVmcmVzaFJlamVjdGVkIH0gPSBuZXh0OwogICAgICBpZiAoIXNlc3Npb25SZXZva2VkICYmICFuZWVkc1JlbG9naW4gJiYgIWFwaVJlZnJlc2hSZWplY3RlZCkgcmV0dXJuIGE7CiAgICAgIGNoYW5nZWQgPSB0cnVlOwogICAgICByZXR1cm4geyAuLi5hLCBzZXNzaW9uUmV2b2tlZCwgbmVlZHNSZWxvZ2luLCBuZWVkc1JlbG9naW5SZWFzb24sIGFwaVJlZnJlc2hSZWplY3RlZCB9OwogICAgfSk7CiAgICByZXR1cm4gY2hhbmdlZCA/IHsgYWNjb3VudHMgfSA6IHM7CiAgfSk7Cn0KCmFzeW5jIGZ1bmN0aW9uIGxvYWRDcmVkaXRzKGFjY291bnRJZHM6IHN0cmluZ1tdLCBmb3JjZTogYm9vbGVhbiwgc2lsZW50OiBib29sZWFuKSB7CiAgY29uc3QgaWRzID0gWy4uLm5ldyBTZXQoYWNjb3VudElkcy5maWx0ZXIoKGlkKSA9PiBpZCAmJiAhcmVtb3ZlZEFjY291bnRJZHMuaGFzKGlkKSkpXTsKICBjb25zdCBzdGF0ZSA9IHVzZUFjY291bnRzU3RvcmUuZ2V0U3RhdGUoKTsKICBjb25zdCBuZWVkZWQgPSBmb3JjZSA/IGlkcyA6IGlkcy5maWx0ZXIoKGlkKSA9PiBzdGF0ZS5jcmVkaXRNYXBbaWRdID09PSB1bmRlZmluZWQgfHwgY3JlZGl0SW5mbGlnaHQuaGFzKGlkKSk7CiAgaWYgKG5lZWRlZC5sZW5ndGggPT09IDApIHJldHVybjsKCiAgY29uc3QgZmFpbGVkID0gbmV3IE1hcDxzdHJpbmcsIENyZWRpdEV4cGlyeT4oKTsKICBjb25zdCByZXF1ZXN0cyA9IG5lZWRlZC5tYXAoKGlkKSA9PiB7CiAgICBpZiAoZm9yY2UgJiYgIXNpbGVudCkgdmlzaWJsZUNyZWRpdFJlZnJlc2hlcy5hZGQoaWQpOwogICAgY29uc3QgZXhpc3RpbmcgPSBjcmVkaXRJbmZsaWdodC5nZXQoaWQpOwogICAgaWYgKGV4aXN0aW5nKSByZXR1cm4gZXhpc3Rpbmc7CiAgICBjb25zdCBwZW5kaW5nID0gZmV0Y2hDcmVkaXRFeHBpcnkoaWQpLnRoZW4oKHJlc3VsdCkgPT4gewogICAgICBpZiAoY3JlZGl0SW5mbGlnaHQuZ2V0KGlkKSAhPT0gcGVuZGluZykgcmV0dXJuOwogICAgICBpZiAoIXJlc3VsdC5vayAmJiBpc0NyZWRpdEF1dGhFcnJvcihyZXN1bHQuZXJyb3IpKSBmYWlsZWQuc2V0KGlkLCByZXN1bHQpOwogICAgICAvLyDlhYjph4rmlL7plIHlho3pgJrnn6XorqLpmIXogIXvvIzlhYHorrjlnKjmlLbliLDlpLHotKXnu5Pmnpzml7bnq4vljbPph43or5XjgIIKICAgICAgY3JlZGl0SW5mbGlnaHQuZGVsZXRlKGlkKTsKICAgICAgdmlzaWJsZUNyZWRpdFJlZnJlc2hlcy5kZWxldGUoaWQpOwogICAgICBjb25zdCBub3cgPSBEYXRlLm5vdygpOwogICAgICB1c2VBY2NvdW50c1N0b3JlLnNldFN0YXRlKChzKSA9PiAoewogICAgICAgIGNyZWRpdE1hcDogeyAuLi5zLmNyZWRpdE1hcCwgW2lkXTogcmVzdWx0IH0sCiAgICAgICAgY3JlZGl0VXBkYXRlZEF0TWFwOiB7IC4uLnMuY3JlZGl0VXBkYXRlZEF0TWFwLCBbaWRdOiBub3cgfSwKICAgICAgICBjcmVkaXRMb2FkaW5nTWFwOiB7IC4uLnMuY3JlZGl0TG9hZGluZ01hcCwgW2lkXTogZmFsc2UgfSwKICAgICAgICByZWZyZXNoaW5nQ3JlZGl0czogdmlzaWJsZUNyZWRpdFJlZnJlc2hlcy5zaXplID4gMCwKICAgICAgICBsYXN0Q3JlZGl0UmVmcmVzaEF0OiBub3csCiAgICAgIH0pKTsKICAgIH0pOwogICAgY3JlZGl0SW5mbGlnaHQuc2V0KGlkLCBwZW5kaW5nKTsKICAgIHJldHVybiBwZW5kaW5nOwogIH0pOwogIGlmICghc2lsZW50KSB7CiAgICB1c2VBY2NvdW50c1N0b3JlLnNldFN0YXRlKChzKSA9PiB7CiAgICAgIC8vIOmdniBmb3JjZSDnmoTooaXmn6Xlj6rpkojlr7nnvLrmlbDmja4v6L+b6KGM5Lit55qE6LSm5Y+377ya5bey5pyJ5pWw5o2u55qE5Y2h54mH5LiN6IO96KKr5YiH5Zue44CM5p+l6K+i5Lit4oCm44CN44CCCiAgICAgIGNvbnN0IGxvYWRpbmdJZHMgPSBmb3JjZSA/IG5lZWRlZCA6IG5lZWRlZC5maWx0ZXIoKGlkKSA9PiBzLmNyZWRpdE1hcFtpZF0gPT09IHVuZGVmaW5lZCk7CiAgICAgIHJldHVybiB7CiAgICAgICAgY3JlZGl0TG9hZGluZ01hcDogbG9hZGluZ0lkcy5sZW5ndGgKICAgICAgICAgID8geyAuLi5zLmNyZWRpdExvYWRpbmdNYXAsIC4uLk9iamVjdC5mcm9tRW50cmllcyhsb2FkaW5nSWRzLm1hcCgoaWQpID0+IFtpZCwgdHJ1ZV0pKSB9CiAgICAgICAgICA6IHMuY3JlZGl0TG9hZGluZ01hcCwKICAgICAgICByZWZyZXNoaW5nQ3JlZGl0czogdmlzaWJsZUNyZWRpdFJlZnJlc2hlcy5zaXplID4gMCwKICAgICAgfTsKICAgIH0pOwogIH0KICBhd2FpdCBQcm9taXNlLmFsbChyZXF1ZXN0cyk7CiAgaWYgKGZhaWxlZC5zaXplKSBhd2FpdCBzeW5jQ3JlZGl0RmFpbHVyZXMoZmFpbGVkKTsKfQo=
+import { t } from "@/lib/i18n";
+import { create } from "zustand";
+import * as api from "@/lib/api";
+import { isCreditAuthError } from "@/lib/credit-error";
+import type {
+  AccountMeta,
+  AppStatus,
+  CodeBuddyCliStatus,
+  CodeBuddyCnIdeStatus,
+  CreditExpiry,
+} from "@/lib/types";
+
+/** In-flight credit fetches, shared so a remount does not start a second round. */
+const creditInflight = new Map<string, Promise<void>>();
+const visibleCreditRefreshes = new Set<string>();
+// 批量签到等异步操作可能带回旧 id。只排除已知移除的账号，允许列表外的单独查询。
+const removedAccountIds = new Set<string>();
+let statusInflight: Promise<AppStatus> | undefined;
+/** Only the latest full load may commit its snapshot or completion state. */
+let accountsLoadVersion = 0;
+
+function fetchStatus(): Promise<AppStatus> {
+  if (!statusInflight) {
+    statusInflight = api.getStatus().finally(() => {
+      statusInflight = undefined;
+    });
+  }
+  return statusInflight;
+}
+
+function errorMessage(error: unknown): string {
+  try {
+    return api.asError(error) || t("未知错误");
+  } catch {
+    // 宿主的拒绝值不一定能被 JSON.stringify 序列化，不能因此跳过 loading 清理。
+    return t("未知错误");
+  }
+}
+
+async function fetchCreditExpiry(id: string): Promise<CreditExpiry> {
+  try {
+    return await api.getCreditExpiry(id);
+  } catch (e) {
+    return { ok: false, error: errorMessage(e) };
+  }
+}
+
+/**
+ * 客户端（CodeBuddy CLI / CodeBuddy IDE）状态。
+ *
+ * 放在 store 而不是页面局部 state：账号页每次进入都会重挂载，局部 state 被重置成
+ * `null`，界面先按「未接入」渲染、等探测回来才改口。探测要读钥匙串 / Safe Storage /
+ * 注册表 / 进程，慢的时候有几秒，用户就会看到「先显示未接入、过几秒改口」（上游 issue #84）。
+ */
+export interface ClientStatusState {
+  codebuddyCli: CodeBuddyCliStatus | null;
+  codebuddyCnIde: CodeBuddyCnIdeStatus | null;
+}
+
+interface AccountsState {
+  accounts: AccountMeta[];
+  initialized: boolean;
+  status: AppStatus | null;
+  loading: boolean;
+  error: string | null;
+  creditMap: Record<string, CreditExpiry>;
+  creditLoadingMap: Record<string, boolean>;
+  /** 账号 id -> 最近一次积分查询完成时间（成功/失败都记录） */
+  creditUpdatedAtMap: Record<string, number>;
+  refreshingCredits: boolean;
+  lastCreditRefreshAt: number;
+  /** 各客户端状态（先按上次结果渲染，后台刷新回来自然覆盖）。 */
+  clientStatus: ClientStatusState;
+  /** 局部更新客户端状态，避免为一路状态重设另外几路。 */
+  setClientStatus: (patch: Partial<ClientStatusState>) => void;
+  fetchAll: (fresh?: boolean) => Promise<void>;
+  refreshStatus: (signal?: AbortSignal) => Promise<void>;
+  deleteAccount: (id: string) => Promise<void>;
+  /** 本地就地更新账号分组（不重新拉列表，避免整页 loading）。 */
+  setAccountGroupLocal: (id: string, group: string) => void;
+  /** Fetch credits only for ids not already cached. */
+  ensureCredits: (accountIds: string[]) => Promise<void>;
+  /** Force-refresh credits. `silent` skips toolbar/card loading flicker (timer). */
+  refreshCredits: (accountIds: string[], opts?: { silent?: boolean }) => Promise<void>;
+  /**
+   * 导入本机账号。
+   * - 不传 `edition`：同时扫国内版 + 国际版，装了哪个就导哪个。
+   * - 传 `edition`：只导该档位（账号页的「导入本机账号」按钮按当前标签页传）。
+   */
+  importLocal: (edition?: string) => Promise<AccountMeta>;
+  reconcileAccounts: (renewedIds?: string[]) => Promise<void>;
+}
+
+function invalidateCredits(state: AccountsState, ids: string[]) {
+  if (!ids.length) return {};
+  const creditMap = { ...state.creditMap };
+  const creditLoadingMap = { ...state.creditLoadingMap };
+  const creditUpdatedAtMap = { ...state.creditUpdatedAtMap };
+  for (const id of ids) {
+    creditInflight.delete(id);
+    visibleCreditRefreshes.delete(id);
+    delete creditMap[id];
+    delete creditLoadingMap[id];
+    delete creditUpdatedAtMap[id];
+  }
+  return { creditMap, creditLoadingMap, creditUpdatedAtMap, refreshingCredits: visibleCreditRefreshes.size > 0 };
+}
+
+// 同一 id 可被重新导入或授权；昵称、备注、分组等展示字段不影响积分请求。
+function creditContextChanged(before: AccountMeta, after: AccountMeta) {
+  return before.uid !== after.uid || (before.edition ?? "domestic") !== (after.edition ?? "domestic") ||
+    before.createdAt !== after.createdAt || before.refreshedAt !== after.refreshedAt ||
+    before.expiresAt !== after.expiresAt || before.refreshExpiresAt !== after.refreshExpiresAt ||
+    !!before.credentialsEncrypted !== !!after.credentialsEncrypted ||
+    !!before.apiRefreshRejected !== !!after.apiRefreshRejected ||
+    !!before.needsRelogin !== !!after.needsRelogin || !!before.sessionRevoked !== !!after.sessionRevoked;
+}
+
+function accountSnapshot(state: AccountsState, accounts: AccountMeta[]) {
+  const next = new Map(accounts.map((a) => [a.id, a]));
+  for (const id of next.keys()) removedAccountIds.delete(id);
+  const invalidated: string[] = [];
+  for (const before of state.accounts) {
+    const after = next.get(before.id);
+    if (!after) removedAccountIds.add(before.id);
+    if (!after || creditContextChanged(before, after)) invalidated.push(before.id);
+  }
+  return { accounts, initialized: true, loading: false, error: null, ...invalidateCredits(state, invalidated) };
+}
+
+export const useAccountsStore = create<AccountsState>((set, get) => ({
+  accounts: [],
+  initialized: false,
+  status: null,
+  loading: false,
+  error: null,
+  creditMap: {},
+  creditLoadingMap: {},
+  creditUpdatedAtMap: {},
+  refreshingCredits: false,
+  lastCreditRefreshAt: 0,
+  clientStatus: { codebuddyCli: null, codebuddyCnIde: null },
+
+  setClientStatus(patch) {
+    set((s) => ({ clientStatus: { ...s.clientStatus, ...patch } }));
+  },
+
+  async fetchAll(fresh = false) {
+    const version = ++accountsLoadVersion;
+    set({ loading: !get().initialized && get().accounts.length === 0, error: null });
+    const previousStatus = get().status;
+    // Client discovery can be slow; it must not delay the local account library.
+    void fetchStatus().then((status) => {
+      if (version === accountsLoadVersion && get().status === previousStatus) set({ status });
+    }).catch(() => { /* Keep the last status when a background probe fails. */ });
+    try {
+      const { accounts } = await api.getAccounts(fresh);
+      if (version !== accountsLoadVersion) return;
+      set((state) => accountSnapshot(state, accounts));
+    } catch (e) {
+      if (version !== accountsLoadVersion) return;
+      set({ error: errorMessage(e), loading: false });
+    }
+  },
+
+  async refreshStatus(signal) {
+    try {
+      const status = await fetchStatus();
+      if (!signal?.aborted) set({ status });
+    } catch {
+      // 后台探测失败时保留最后一次成功状态，下一轮轮询继续尝试。
+    }
+  },
+
+  /** 就地更新某个账号的分组；不发请求、不触发整页 loading。 */
+  setAccountGroupLocal(id, group) {
+    accountsLoadVersion++;
+    set((s) => ({
+      loading: false,
+      accounts: s.accounts.map((a) => (a.id === id ? { ...a, group } : a)),
+    }));
+  },
+
+  async deleteAccount(id: string) {
+    await api.deleteAccount(id);
+    accountsLoadVersion++;
+    removedAccountIds.add(id);
+    const state = get();
+    set({
+      loading: false,
+      accounts: state.accounts.filter((a) => a.id !== id),
+      ...invalidateCredits(state, [id]),
+    });
+  },
+
+  async ensureCredits(accountIds) {
+    await loadCredits(accountIds, false, false);
+  },
+
+  async refreshCredits(accountIds, opts) {
+    await loadCredits(accountIds, true, opts?.silent === true);
+  },
+
+  async importLocal(edition) {
+    const imported = edition ? [(await api.importLocal(edition)).account] : await api.importLocalAllEditions();
+    if (!imported.length) {
+      throw new Error(t("未读到本机任一版本的登录信息（国内版 / 国际版都未登录或未安装）"));
+    }
+    await get().reconcileAccounts(imported.map((a) => a.id));
+    return imported[0];
+  },
+
+  async reconcileAccounts(renewedIds = []) {
+    const version = ++accountsLoadVersion;
+    try {
+      // OAuth 轮询是实时读，不会自动清除授权期间缓存的账号列表。
+      api.invalidateApiCache?.();
+      // 本机导入或扫码已写入，元数据相同或列表回读失败时也不能复用旧积分。
+      if (renewedIds.length) {
+        for (const id of renewedIds) removedAccountIds.delete(id);
+        set(invalidateCredits(get(), renewedIds));
+      }
+      const { accounts } = await api.getAccounts();
+      if (version === accountsLoadVersion) set(accountSnapshot(get(), accounts));
+    } catch (e) {
+      if (version !== accountsLoadVersion) return;
+      set({ loading: false, error: errorMessage(e) });
+      throw e;
+    }
+  },
+}));
+
+/** 惰性刷新可能刚写入拒绝标记。每批只回读一次，不根据 401 推断吊销或重发积分请求。 */
+async function syncCreditFailures(failed: Map<string, CreditExpiry>) {
+  const version = accountsLoadVersion;
+  const current = (s: AccountsState, a: AccountMeta) =>
+    failed.has(a.id) && failed.get(a.id) === s.creditMap[a.id] && !creditInflight.has(a.id) &&
+    !a.sessionRevoked && !a.needsRelogin && !a.credentialsEncrypted && !a.apiRefreshRejected;
+  const state = useAccountsStore.getState();
+  if (!state.accounts.some((a) => current(state, a))) return;
+  const result = await api.getAccounts(true).catch(() => null);
+  if (!Array.isArray(result?.accounts) || version !== accountsLoadVersion) return;
+  const byId = new Map(result.accounts.map((a) => [a.id, a]));
+  useAccountsStore.setState((s) => {
+    let changed = false;
+    const accounts = s.accounts.map((a) => {
+      const next = byId.get(a.id);
+      if (!next || !current(s, a) || a.uid !== next.uid ||
+          (a.edition ?? "domestic") !== (next.edition ?? "domestic")) return a;
+      const { sessionRevoked, needsRelogin, needsReloginReason, apiRefreshRejected } = next;
+      if (!sessionRevoked && !needsRelogin && !apiRefreshRejected) return a;
+      changed = true;
+      return { ...a, sessionRevoked, needsRelogin, needsReloginReason, apiRefreshRejected };
+    });
+    return changed ? { accounts } : s;
+  });
+}
+
+async function loadCredits(accountIds: string[], force: boolean, silent: boolean) {
+  const ids = [...new Set(accountIds.filter((id) => id && !removedAccountIds.has(id)))];
+  const state = useAccountsStore.getState();
+  const needed = force ? ids : ids.filter((id) => state.creditMap[id] === undefined || creditInflight.has(id));
+  if (needed.length === 0) return;
+
+  const failed = new Map<string, CreditExpiry>();
+  const requests = needed.map((id) => {
+    if (force && !silent) visibleCreditRefreshes.add(id);
+    const existing = creditInflight.get(id);
+    if (existing) return existing;
+    const pending = fetchCreditExpiry(id).then((result) => {
+      if (creditInflight.get(id) !== pending) return;
+      if (!result.ok && isCreditAuthError(result.error)) failed.set(id, result);
+      // 先释放锁再通知订阅者，允许在收到失败结果时立即重试。
+      creditInflight.delete(id);
+      visibleCreditRefreshes.delete(id);
+      const now = Date.now();
+      useAccountsStore.setState((s) => ({
+        creditMap: { ...s.creditMap, [id]: result },
+        creditUpdatedAtMap: { ...s.creditUpdatedAtMap, [id]: now },
+        creditLoadingMap: { ...s.creditLoadingMap, [id]: false },
+        refreshingCredits: visibleCreditRefreshes.size > 0,
+        lastCreditRefreshAt: now,
+      }));
+    });
+    creditInflight.set(id, pending);
+    return pending;
+  });
+  if (!silent) {
+    useAccountsStore.setState((s) => {
+      // 非 force 的补查只针对缺数据/进行中的账号：已有数据的卡片不能被切回「查询中…」。
+      const loadingIds = force ? needed : needed.filter((id) => s.creditMap[id] === undefined);
+      return {
+        creditLoadingMap: loadingIds.length
+          ? { ...s.creditLoadingMap, ...Object.fromEntries(loadingIds.map((id) => [id, true])) }
+          : s.creditLoadingMap,
+        refreshingCredits: visibleCreditRefreshes.size > 0,
+      };
+    });
+  }
+  await Promise.all(requests);
+  if (failed.size) await syncCreditFailures(failed);
+}

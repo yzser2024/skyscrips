@@ -1,1 +1,85 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBDaGlsZHJlbiwgaXNWYWxpZEVsZW1lbnQgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IGxvYWRGcm9udGVuZCB9IGZyb20gIi4vaGVscGVycy9mcm9udGVuZC1maXh0dXJlLm1qcyI7CgpmdW5jdGlvbiBmaW5kQm91bmRhcnkoZWxlbWVudCkgewogIGlmICghaXNWYWxpZEVsZW1lbnQoZWxlbWVudCkpIHJldHVybjsKICBpZiAodHlwZW9mIGVsZW1lbnQudHlwZT8uZ2V0RGVyaXZlZFN0YXRlRnJvbUVycm9yID09PSAiZnVuY3Rpb24iKSByZXR1cm4gZWxlbWVudDsKICBmb3IgKGNvbnN0IGNoaWxkIG9mIENoaWxkcmVuLnRvQXJyYXkoZWxlbWVudC5wcm9wcy5jaGlsZHJlbikpIHsKICAgIGNvbnN0IGZvdW5kID0gZmluZEJvdW5kYXJ5KGNoaWxkKTsKICAgIGlmIChmb3VuZCkgcmV0dXJuIGZvdW5kOwogIH0KfQoKYXN5bmMgZnVuY3Rpb24gbGF5b3V0KHQpIHsKICBjb25zdCBmaXh0dXJlID0gYXdhaXQgbG9hZEZyb250ZW5kKHQpOwogIGZpeHR1cmUubW9ja0FwaSgiZ2V0U3RhdHVzIiwgYXN5bmMgKCkgPT4gKHsgcnVubmluZzogZmFsc2UgfSkpOwogIGNvbnN0IGRyaXZlciA9IGZpeHR1cmUuY3JlYXRlSG9va0RyaXZlcihmaXh0dXJlLkxheW91dCk7CiAgcmV0dXJuIHsKICAgIHJlbmRlcihwYXRobmFtZSwgc2VhcmNoID0gIiIpIHsKICAgICAgZml4dHVyZS5zZXRMb2NhdGlvbih7IHBhdGhuYW1lLCBzZWFyY2ggfSk7CiAgICAgIGNvbnN0IGJvdW5kYXJ5ID0gZmluZEJvdW5kYXJ5KGRyaXZlci5yZW5kZXIoKSk7CiAgICAgIGFzc2VydC5vayhib3VuZGFyeSwgInRoZSBhY3R1YWwgTGF5b3V0IG11c3Qgd3JhcCBpdHMgcm91dGUgb3V0bGV0IGluIGFuIGVycm9yIGJvdW5kYXJ5Iik7CiAgICAgIHJldHVybiBib3VuZGFyeTsKICAgIH0sCiAgfTsKfQoKLy8gQ2hlY2sgdGhlIHJlYWwgTGF5b3V0J3MgUmVhY3QgcmVjb25jaWxpYXRpb24gaWRlbnRpdHksIG5vdCBzb3VyY2UtY29kZSB0ZXh0LgovLyBSZWFjdCByZXBsYWNlcyBhIGNsYXNzIGluc3RhbmNlIHdoZW4gaXRzIGVsZW1lbnQncyBrZXkgb3IgdHlwZSBjaGFuZ2VzLgpmdW5jdGlvbiByZWNvbmNpbGUocHJldmlvdXMsIGVsZW1lbnQpIHsKICBpZiAoIXByZXZpb3VzIHx8IHByZXZpb3VzLmtleSAhPT0gZWxlbWVudC5rZXkgfHwgcHJldmlvdXMudHlwZSAhPT0gZWxlbWVudC50eXBlKSB7CiAgICByZXR1cm4geyBrZXk6IGVsZW1lbnQua2V5LCB0eXBlOiBlbGVtZW50LnR5cGUsIGluc3RhbmNlOiBuZXcgZWxlbWVudC50eXBlKGVsZW1lbnQucHJvcHMpIH07CiAgfQogIHByZXZpb3VzLmluc3RhbmNlLnByb3BzID0gZWxlbWVudC5wcm9wczsKICByZXR1cm4gcHJldmlvdXM7Cn0KCnRlc3QoImxlYXZpbmcgYSBjcmFzaGVkIHJvdXRlIGdpdmVzIGEgaGVhbHRoeSByb3V0ZSBhIGZyZXNoIGVycm9yIGJvdW5kYXJ5IHdpdGhvdXQgY2xpY2tpbmcgUmV0cnkiLCBhc3luYyAodCkgPT4gewogIGNvbnN0IHsgcmVuZGVyIH0gPSBhd2FpdCBsYXlvdXQodCk7CiAgY29uc3QgYnJva2VuID0gcmVuZGVyKCIvY3JlZGl0LXN0YXRzIik7CiAgbGV0IG1vdW50ZWQgPSByZWNvbmNpbGUobnVsbCwgYnJva2VuKTsKICBjb25zdCBlcnJvciA9IG5ldyBFcnJvcigic3ludGhldGljIHJlbmRlciBmYWlsdXJlIik7CiAgbW91bnRlZC5pbnN0YW5jZS5zdGF0ZSA9IGJyb2tlbi50eXBlLmdldERlcml2ZWRTdGF0ZUZyb21FcnJvcihlcnJvcik7CiAgYXNzZXJ0LmVxdWFsKG1vdW50ZWQuaW5zdGFuY2UucmVuZGVyKCkucHJvcHMucm9sZSwgImFsZXJ0Iik7CgogIGNvbnN0IGhlYWx0aHkgPSByZW5kZXIoIi9zZXR0aW5ncyIpOwogIG1vdW50ZWQgPSByZWNvbmNpbGUobW91bnRlZCwgaGVhbHRoeSk7CiAgYXNzZXJ0LmVxdWFsKG1vdW50ZWQuaW5zdGFuY2Uuc3RhdGUuZXJyb3IsIG51bGwpOwogIGFzc2VydC5lcXVhbChtb3VudGVkLmluc3RhbmNlLnJlbmRlcigpLCBoZWFsdGh5LnByb3BzLmNoaWxkcmVuKTsKfSk7Cgp0ZXN0KCJyZXJlbmRlcmluZyBvciBjaGFuZ2luZyBhIHF1ZXJ5IG9uIHRoZSBzYW1lIHJvdXRlIHByZXNlcnZlcyBpdHMgYm91bmRhcnkgYW5kIGVycm9yIHN0YXRlIiwgYXN5bmMgKHQpID0+IHsKICBjb25zdCB7IHJlbmRlciB9ID0gYXdhaXQgbGF5b3V0KHQpOwogIGNvbnN0IGVsZW1lbnQgPSByZW5kZXIoIi8iKTsKICBjb25zdCBtb3VudGVkID0gcmVjb25jaWxlKG51bGwsIGVsZW1lbnQpOwogIGNvbnN0IGVycm9yID0gbmV3IEVycm9yKCJzYW1lIHJvdXRlIik7CiAgbW91bnRlZC5pbnN0YW5jZS5zdGF0ZSA9IGVsZW1lbnQudHlwZS5nZXREZXJpdmVkU3RhdGVGcm9tRXJyb3IoZXJyb3IpOwogIGNvbnN0IG5leHQgPSByZWNvbmNpbGUobW91bnRlZCwgcmVuZGVyKCIvIiwgIj90YWI9aW50ZXJuYXRpb25hbCIpKTsKICBhc3NlcnQuZXF1YWwobmV4dC5pbnN0YW5jZSwgbW91bnRlZC5pbnN0YW5jZSk7CiAgYXNzZXJ0LmVxdWFsKG5leHQuaW5zdGFuY2Uuc3RhdGUuZXJyb3IsIGVycm9yKTsKfSk7Cgp0ZXN0KCJtYW51YWwgUmV0cnkgc3RpbGwgY2xlYXJzIGEgc2FtZS1yb3V0ZSBlcnJvciIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgeyByZW5kZXIgfSA9IGF3YWl0IGxheW91dCh0KTsKICBjb25zdCBlbGVtZW50ID0gcmVuZGVyKCIvY3JlZGl0LXN0YXRzIik7CiAgY29uc3QgeyBpbnN0YW5jZSB9ID0gcmVjb25jaWxlKG51bGwsIGVsZW1lbnQpOwogIGluc3RhbmNlLnN0YXRlID0gZWxlbWVudC50eXBlLmdldERlcml2ZWRTdGF0ZUZyb21FcnJvcihuZXcgRXJyb3IoInJldHJ5YWJsZSIpKTsKICAvLyBDbGFzcyBzZXRTdGF0ZSBub3JtYWxseSBkZWxlZ2F0ZXMgdG8gUmVhY3QncyByZW5kZXJlcjsgYXBwbHkgaXRzIHN0YXRlIHBhdGNoIGhlcmUuCiAgaW5zdGFuY2Uuc2V0U3RhdGUgPSAocGF0Y2gpID0+IHsgaW5zdGFuY2Uuc3RhdGUgPSB7IC4uLmluc3RhbmNlLnN0YXRlLCAuLi5wYXRjaCB9OyB9OwogIGNvbnN0IGFsZXJ0ID0gaW5zdGFuY2UucmVuZGVyKCk7CiAgZnVuY3Rpb24gcmV0cnlCdXR0b24obm9kZSkgewogICAgaWYgKCFpc1ZhbGlkRWxlbWVudChub2RlKSkgcmV0dXJuOwogICAgaWYgKENoaWxkcmVuLnRvQXJyYXkobm9kZS5wcm9wcy5jaGlsZHJlbikuaW5jbHVkZXMoIumHjeivlSIpKSByZXR1cm4gbm9kZTsKICAgIGZvciAoY29uc3QgY2hpbGQgb2YgQ2hpbGRyZW4udG9BcnJheShub2RlLnByb3BzLmNoaWxkcmVuKSkgewogICAgICBjb25zdCBmb3VuZCA9IHJldHJ5QnV0dG9uKGNoaWxkKTsKICAgICAgaWYgKGZvdW5kKSByZXR1cm4gZm91bmQ7CiAgICB9CiAgfQogIGNvbnN0IHJldHJ5ID0gcmV0cnlCdXR0b24oYWxlcnQpOwogIGFzc2VydC5vayhyZXRyeSk7CiAgcmV0cnkucHJvcHMub25DbGljaygpOwogIGFzc2VydC5lcXVhbChpbnN0YW5jZS5zdGF0ZS5lcnJvciwgbnVsbCk7CiAgYXNzZXJ0LmVxdWFsKGluc3RhbmNlLnJlbmRlcigpLCBlbGVtZW50LnByb3BzLmNoaWxkcmVuKTsKfSk7Cg==
+import assert from "node:assert/strict";
+import test from "node:test";
+import { Children, isValidElement } from "react";
+import { loadFrontend } from "./helpers/frontend-fixture.mjs";
+
+function findBoundary(element) {
+  if (!isValidElement(element)) return;
+  if (typeof element.type?.getDerivedStateFromError === "function") return element;
+  for (const child of Children.toArray(element.props.children)) {
+    const found = findBoundary(child);
+    if (found) return found;
+  }
+}
+
+async function layout(t) {
+  const fixture = await loadFrontend(t);
+  fixture.mockApi("getStatus", async () => ({ running: false }));
+  const driver = fixture.createHookDriver(fixture.Layout);
+  return {
+    render(pathname, search = "") {
+      fixture.setLocation({ pathname, search });
+      const boundary = findBoundary(driver.render());
+      assert.ok(boundary, "the actual Layout must wrap its route outlet in an error boundary");
+      return boundary;
+    },
+  };
+}
+
+// Check the real Layout's React reconciliation identity, not source-code text.
+// React replaces a class instance when its element's key or type changes.
+function reconcile(previous, element) {
+  if (!previous || previous.key !== element.key || previous.type !== element.type) {
+    return { key: element.key, type: element.type, instance: new element.type(element.props) };
+  }
+  previous.instance.props = element.props;
+  return previous;
+}
+
+test("leaving a crashed route gives a healthy route a fresh error boundary without clicking Retry", async (t) => {
+  const { render } = await layout(t);
+  const broken = render("/credit-stats");
+  let mounted = reconcile(null, broken);
+  const error = new Error("synthetic render failure");
+  mounted.instance.state = broken.type.getDerivedStateFromError(error);
+  assert.equal(mounted.instance.render().props.role, "alert");
+
+  const healthy = render("/settings");
+  mounted = reconcile(mounted, healthy);
+  assert.equal(mounted.instance.state.error, null);
+  assert.equal(mounted.instance.render(), healthy.props.children);
+});
+
+test("rerendering or changing a query on the same route preserves its boundary and error state", async (t) => {
+  const { render } = await layout(t);
+  const element = render("/");
+  const mounted = reconcile(null, element);
+  const error = new Error("same route");
+  mounted.instance.state = element.type.getDerivedStateFromError(error);
+  const next = reconcile(mounted, render("/", "?tab=international"));
+  assert.equal(next.instance, mounted.instance);
+  assert.equal(next.instance.state.error, error);
+});
+
+test("manual Retry still clears a same-route error", async (t) => {
+  const { render } = await layout(t);
+  const element = render("/credit-stats");
+  const { instance } = reconcile(null, element);
+  instance.state = element.type.getDerivedStateFromError(new Error("retryable"));
+  // Class setState normally delegates to React's renderer; apply its state patch here.
+  instance.setState = (patch) => { instance.state = { ...instance.state, ...patch }; };
+  const alert = instance.render();
+  function retryButton(node) {
+    if (!isValidElement(node)) return;
+    if (Children.toArray(node.props.children).includes("重试")) return node;
+    for (const child of Children.toArray(node.props.children)) {
+      const found = retryButton(child);
+      if (found) return found;
+    }
+  }
+  const retry = retryButton(alert);
+  assert.ok(retry);
+  retry.props.onClick();
+  assert.equal(instance.state.error, null);
+  assert.equal(instance.render(), element.props.children);
+});

@@ -1,1 +1,8 @@
-Ly8hIHdiLXN3aXRjaCDmoLjlv4PpgLvovpHlupPvvIjnuq8gUnVzdO+8jOS4jeS+nei1liBUYXVyae+8ieOAggovLyEKLy8hIOWPr+iiq+S4ieenjeWuv+S4u+WkjeeUqO+8mgovLyEgLSDmoYzpnaIgQXBw77yIYHNyYy10YXVyaWDvvInvvJrpgJrov4cgVGF1cmkgY29tbWFuZHMg6LCD55SoCi8vISAtIEhUVFAgc2VydmVy77yIYHdiLXN3aXRjaC1zZXJ2ZXJg77yJ77yaYXh1bSDot6/nlLHnm7TmjqXosIPnlKgKLy8hIC0gQ0xJ77ya57uI56uv5ZG95Luk55u05o6l6LCD55SoCgpwdWIgbW9kIG1vZHVsZXM7Cg==
+//! wb-switch 核心逻辑库（纯 Rust，不依赖 Tauri）。
+//!
+//! 可被三种宿主复用：
+//! - 桌面 App（`src-tauri`）：通过 Tauri commands 调用
+//! - HTTP server（`wb-switch-server`）：axum 路由直接调用
+//! - CLI：终端命令直接调用
+
+pub mod modules;

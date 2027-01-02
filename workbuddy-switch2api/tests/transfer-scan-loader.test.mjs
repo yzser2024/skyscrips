@@ -1,1 +1,71 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHsgbW9kdWxlOiB7IGNyZWF0ZVRyYW5zZmVyU2NhbkxvYWRlciB9IH0gPSBhd2FpdCBydW5uZXJJbXBvcnQoIi4vc3JjL2xpYi90cmFuc2Zlci1zY2FuLWxvYWRlci50cyIsIHsgY29uZmlnRmlsZTogZmFsc2UgfSk7CgpmdW5jdGlvbiBkZWZlcnJlZCgpIHsKICBsZXQgcmVzb2x2ZTsKICBjb25zdCBwcm9taXNlID0gbmV3IFByb21pc2UoKHllcykgPT4geyByZXNvbHZlID0geWVzOyB9KTsKICByZXR1cm4geyBwcm9taXNlLCByZXNvbHZlIH07Cn0KCnRlc3QoIm1pZ3JhdGlvbiBzY2FuIGNhY2hlIGlzIGVkaXRpb24tc3BlY2lmaWMsIGV4cGlyZXMsIGFuZCBhbGxvd3MgYW4gZXhwbGljaXQgcmVzY2FuIiwgYXN5bmMgKHQpID0+IHsKICBsZXQgbm93ID0gMTAwMDsKICB0Lm1vY2subWV0aG9kKERhdGUsICJub3ciLCAoKSA9PiBub3cpOwogIGNvbnN0IHJlcXVlc3RzID0gW107CiAgY29uc3QgbG9hZGVyID0gY3JlYXRlVHJhbnNmZXJTY2FuTG9hZGVyKGFzeW5jIChlZGl0aW9uKSA9PiB7CiAgICByZXF1ZXN0cy5wdXNoKGVkaXRpb24pOwogICAgcmV0dXJuIHsgZWRpdGlvbiwgc2Nhbm5lZEF0OiByZXF1ZXN0cy5sZW5ndGggfTsKICB9LCA2MF8wMDApOwogIGNvbnN0IGRvbWVzdGljID0gYXdhaXQgbG9hZGVyLmxvYWQoImRvbWVzdGljIik7CiAgY29uc3QgaW50ZXJuYXRpb25hbCA9IGF3YWl0IGxvYWRlci5sb2FkKCJpbnRlcm5hdGlvbmFsIik7CiAgbm93ICs9IDU5Xzk5OTsKICBhc3NlcnQuZXF1YWwoYXdhaXQgbG9hZGVyLmxvYWQoImRvbWVzdGljIiksIGRvbWVzdGljKTsKICBhc3NlcnQuZXF1YWwobG9hZGVyLmN1cnJlbnQoImludGVybmF0aW9uYWwiKSwgaW50ZXJuYXRpb25hbCk7CiAgbm93ICs9IDE7CiAgYXNzZXJ0LmVxdWFsKChhd2FpdCBsb2FkZXIubG9hZCgiZG9tZXN0aWMiKSkuc2Nhbm5lZEF0LCAzKTsKICBhc3NlcnQuZXF1YWwoKGF3YWl0IGxvYWRlci5sb2FkKCJkb21lc3RpYyIsIHRydWUpKS5zY2FubmVkQXQsIDQpOwogIGFzc2VydC5kZWVwRXF1YWwocmVxdWVzdHMsIFsiZG9tZXN0aWMiLCAiaW50ZXJuYXRpb25hbCIsICJkb21lc3RpYyIsICJkb21lc3RpYyJdKTsKfSk7Cgp0ZXN0KCJjb25jdXJyZW50IG9wZW5pbmdzIGFuZCByZXNjYW5zIHNoYXJlIHRoZSBzYW1lIHBlbmRpbmcgZGlyZWN0b3J5IHRyYXZlcnNhbCIsIGFzeW5jICgpID0+IHsKICBjb25zdCBwZW5kaW5nID0gZGVmZXJyZWQoKTsKICBsZXQgcmVxdWVzdHMgPSAwOwogIGNvbnN0IGxvYWRlciA9IGNyZWF0ZVRyYW5zZmVyU2NhbkxvYWRlcigoKSA9PiB7IHJlcXVlc3RzICs9IDE7IHJldHVybiBwZW5kaW5nLnByb21pc2U7IH0pOwogIGNvbnN0IGZpcnN0ID0gbG9hZGVyLmxvYWQoImRvbWVzdGljIik7CiAgY29uc3Qgc2Vjb25kID0gbG9hZGVyLmxvYWQoImRvbWVzdGljIiwgdHJ1ZSk7CiAgYXNzZXJ0LmVxdWFsKHJlcXVlc3RzLCAxKTsKICBwZW5kaW5nLnJlc29sdmUoeyBlZGl0aW9uOiAiZG9tZXN0aWMiLCBzY2FubmVkQXQ6IDEgfSk7CiAgYXNzZXJ0LmVxdWFsKGF3YWl0IGZpcnN0LCBhd2FpdCBzZWNvbmQpOwp9KTsKCnRlc3QoImEgZmFpbGVkIHNjYW4gY2FuIHJldHJ5IHdpdGhvdXQgZGlzY2FyZGluZyBhIHByZXZpb3VzbHkgc3VjY2Vzc2Z1bCByZXN1bHQiLCBhc3luYyAoKSA9PiB7CiAgbGV0IHJlcXVlc3RzID0gMDsKICBjb25zdCBsb2FkZXIgPSBjcmVhdGVUcmFuc2ZlclNjYW5Mb2FkZXIoYXN5bmMgKGVkaXRpb24pID0+IHsKICAgIHJlcXVlc3RzICs9IDE7CiAgICBpZiAocmVxdWVzdHMgPT09IDIpIHRocm93IG5ldyBFcnJvcigiZGlzayBidXN5Iik7CiAgICByZXR1cm4geyBlZGl0aW9uLCBzY2FubmVkQXQ6IHJlcXVlc3RzIH07CiAgfSk7CiAgY29uc3Qgb3JpZ2luYWwgPSBhd2FpdCBsb2FkZXIubG9hZCgiZG9tZXN0aWMiKTsKICBhd2FpdCBhc3NlcnQucmVqZWN0cyhsb2FkZXIubG9hZCgiZG9tZXN0aWMiLCB0cnVlKSwgL2Rpc2sgYnVzeS8pOwogIGFzc2VydC5lcXVhbChsb2FkZXIuY3VycmVudCgiZG9tZXN0aWMiKSwgb3JpZ2luYWwpOwogIGFzc2VydC5lcXVhbCgoYXdhaXQgbG9hZGVyLmxvYWQoImRvbWVzdGljIiwgdHJ1ZSkpLnNjYW5uZWRBdCwgMyk7Cn0pOwoKdGVzdCgiaW1wb3J0IGludmFsaWRhdGlvbiBwcmV2ZW50cyBhIHByZS1pbXBvcnQgc2NhbiBmcm9tIHJlcG9wdWxhdGluZyB0aGUgY3VycmVudCBjYWNoZSIsIGFzeW5jICgpID0+IHsKICBjb25zdCBzdGFsZSA9IGRlZmVycmVkKCk7CiAgbGV0IHJlcXVlc3RzID0gMDsKICBjb25zdCBsb2FkZXIgPSBjcmVhdGVUcmFuc2ZlclNjYW5Mb2FkZXIoYXN5bmMgKGVkaXRpb24pID0+IHsKICAgIHJlcXVlc3RzICs9IDE7CiAgICBpZiAocmVxdWVzdHMgPT09IDEpIHJldHVybiBzdGFsZS5wcm9taXNlOwogICAgcmV0dXJuIHsgZWRpdGlvbiwgc2Nhbm5lZEF0OiAyIH07CiAgfSk7CiAgY29uc3Qgb2xkID0gbG9hZGVyLmxvYWQoImRvbWVzdGljIik7CiAgbG9hZGVyLmludmFsaWRhdGUoImRvbWVzdGljIik7CiAgYXNzZXJ0LmVxdWFsKGxvYWRlci5jdXJyZW50KCJkb21lc3RpYyIpLCBudWxsKTsKICBhd2FpdCBsb2FkZXIubG9hZCgiZG9tZXN0aWMiKTsKICBzdGFsZS5yZXNvbHZlKHsgZWRpdGlvbjogImRvbWVzdGljIiwgc2Nhbm5lZEF0OiAxIH0pOwogIGF3YWl0IG9sZDsKICBhc3NlcnQuZXF1YWwobG9hZGVyLmN1cnJlbnQoImRvbWVzdGljIikuc2Nhbm5lZEF0LCAyKTsKfSk7Cg==
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const { module: { createTransferScanLoader } } = await runnerImport("./src/lib/transfer-scan-loader.ts", { configFile: false });
+
+function deferred() {
+  let resolve;
+  const promise = new Promise((yes) => { resolve = yes; });
+  return { promise, resolve };
+}
+
+test("migration scan cache is edition-specific, expires, and allows an explicit rescan", async (t) => {
+  let now = 1000;
+  t.mock.method(Date, "now", () => now);
+  const requests = [];
+  const loader = createTransferScanLoader(async (edition) => {
+    requests.push(edition);
+    return { edition, scannedAt: requests.length };
+  }, 60_000);
+  const domestic = await loader.load("domestic");
+  const international = await loader.load("international");
+  now += 59_999;
+  assert.equal(await loader.load("domestic"), domestic);
+  assert.equal(loader.current("international"), international);
+  now += 1;
+  assert.equal((await loader.load("domestic")).scannedAt, 3);
+  assert.equal((await loader.load("domestic", true)).scannedAt, 4);
+  assert.deepEqual(requests, ["domestic", "international", "domestic", "domestic"]);
+});
+
+test("concurrent openings and rescans share the same pending directory traversal", async () => {
+  const pending = deferred();
+  let requests = 0;
+  const loader = createTransferScanLoader(() => { requests += 1; return pending.promise; });
+  const first = loader.load("domestic");
+  const second = loader.load("domestic", true);
+  assert.equal(requests, 1);
+  pending.resolve({ edition: "domestic", scannedAt: 1 });
+  assert.equal(await first, await second);
+});
+
+test("a failed scan can retry without discarding a previously successful result", async () => {
+  let requests = 0;
+  const loader = createTransferScanLoader(async (edition) => {
+    requests += 1;
+    if (requests === 2) throw new Error("disk busy");
+    return { edition, scannedAt: requests };
+  });
+  const original = await loader.load("domestic");
+  await assert.rejects(loader.load("domestic", true), /disk busy/);
+  assert.equal(loader.current("domestic"), original);
+  assert.equal((await loader.load("domestic", true)).scannedAt, 3);
+});
+
+test("import invalidation prevents a pre-import scan from repopulating the current cache", async () => {
+  const stale = deferred();
+  let requests = 0;
+  const loader = createTransferScanLoader(async (edition) => {
+    requests += 1;
+    if (requests === 1) return stale.promise;
+    return { edition, scannedAt: 2 };
+  });
+  const old = loader.load("domestic");
+  loader.invalidate("domestic");
+  assert.equal(loader.current("domestic"), null);
+  await loader.load("domestic");
+  stale.resolve({ edition: "domestic", scannedAt: 1 });
+  await old;
+  assert.equal(loader.current("domestic").scannedAt, 2);
+});

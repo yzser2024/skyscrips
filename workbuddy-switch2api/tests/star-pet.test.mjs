@@ -1,1 +1,35 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmFzeW5jIGZ1bmN0aW9uIGxvYWRNb2R1bGUodCkgewogIGNvbnN0IG9yaWdpbmFsID0gT2JqZWN0LmdldE93blByb3BlcnR5RGVzY3JpcHRvcihnbG9iYWxUaGlzLCAibG9jYWxTdG9yYWdlIik7CiAgY29uc3QgdmFsdWVzID0gbmV3IE1hcCgpOwogIE9iamVjdC5kZWZpbmVQcm9wZXJ0eShnbG9iYWxUaGlzLCAibG9jYWxTdG9yYWdlIiwgewogICAgY29uZmlndXJhYmxlOiB0cnVlLAogICAgdmFsdWU6IHsKICAgICAgZ2V0SXRlbTogKGtleSkgPT4gdmFsdWVzLmdldChrZXkpID8/IG51bGwsCiAgICB9LAogIH0pOwogIHQuYWZ0ZXIoKCkgPT4gewogICAgaWYgKG9yaWdpbmFsKSBPYmplY3QuZGVmaW5lUHJvcGVydHkoZ2xvYmFsVGhpcywgImxvY2FsU3RvcmFnZSIsIG9yaWdpbmFsKTsKICAgIGVsc2UgZGVsZXRlIGdsb2JhbFRoaXMubG9jYWxTdG9yYWdlOwogIH0pOwogIGNvbnN0IHsgbW9kdWxlIH0gPSBhd2FpdCBydW5uZXJJbXBvcnQoIi4vc3JjL2xpYi9zdGFyLXBldC50cyIsIHsgY29uZmlnRmlsZTogZmFsc2UgfSk7CiAgcmV0dXJuIHsgLi4ubW9kdWxlLCB2YWx1ZXMgfTsKfQoKdGVzdCgiZXhpc3Rpbmcga2VlcHNha2VzIHJldGFpbiB0aGVpciBvcmlnaW5hbCBwZXQgYW5kIHN0YXIgY291bnQgd2l0aG91dCBhIHdyaXRlIiwgYXN5bmMgKHQpID0+IHsKICBjb25zdCBmID0gYXdhaXQgbG9hZE1vZHVsZSh0KTsKICBmb3IgKGNvbnN0IHBldElkIG9mIFsiY29tZXQtY2F0IiwgIm5lYnVsYS1wdXAiLCAibW9vbi1yYWJiaXQiLCAib3JiaXQtZm94IiwgInN0YXJsaWdodC1kcmFnb24iXSkgewogICAgY29uc3QgY2xhaW0gPSB7IGNsYWltZWRBdDogIjIwMjYtMTItMjBUMDA6MDA6MDAuMDAwWiIsIHN0YXJzQXRDbGFpbTogNDIsIHBldElkIH07CiAgICBmLnZhbHVlcy5zZXQoIndiLXN3aXRjaDpzdGFyLXBldDp2MSIsIEpTT04uc3RyaW5naWZ5KGNsYWltKSk7CiAgICBhc3NlcnQuZGVlcEVxdWFsKGYucmVhZFN0YXJQZXRDbGFpbSgpLCBjbGFpbSk7CiAgfQp9KTsKCnRlc3QoInN0YXIgcGV0IHJlamVjdHMgbWFsZm9ybWVkIGxvY2FsIGNsYWltcyIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgZiA9IGF3YWl0IGxvYWRNb2R1bGUodCk7CiAgZi52YWx1ZXMuc2V0KGYuU1RBUl9QRVRfU1RPUkFHRV9LRVksIEpTT04uc3RyaW5naWZ5KHsgc3RhcnNBdENsYWltOiAtMSwgcGV0SWQ6ICJ1bmtub3duIiB9KSk7CiAgYXNzZXJ0LmVxdWFsKGYucmVhZFN0YXJQZXRDbGFpbSgpLCBudWxsKTsKfSk7Cg==
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+async function loadModule(t) {
+  const original = Object.getOwnPropertyDescriptor(globalThis, "localStorage");
+  const values = new Map();
+  Object.defineProperty(globalThis, "localStorage", {
+    configurable: true,
+    value: {
+      getItem: (key) => values.get(key) ?? null,
+    },
+  });
+  t.after(() => {
+    if (original) Object.defineProperty(globalThis, "localStorage", original);
+    else delete globalThis.localStorage;
+  });
+  const { module } = await runnerImport("./src/lib/star-pet.ts", { configFile: false });
+  return { ...module, values };
+}
+
+test("existing keepsakes retain their original pet and star count without a write", async (t) => {
+  const f = await loadModule(t);
+  for (const petId of ["comet-cat", "nebula-pup", "moon-rabbit", "orbit-fox", "starlight-dragon"]) {
+    const claim = { claimedAt: "2026-12-20T00:00:00.000Z", starsAtClaim: 42, petId };
+    f.values.set("wb-switch:star-pet:v1", JSON.stringify(claim));
+    assert.deepEqual(f.readStarPetClaim(), claim);
+  }
+});
+
+test("star pet rejects malformed local claims", async (t) => {
+  const f = await loadModule(t);
+  f.values.set(f.STAR_PET_STORAGE_KEY, JSON.stringify({ starsAtClaim: -1, petId: "unknown" }));
+  assert.equal(f.readStarPetClaim(), null);
+});

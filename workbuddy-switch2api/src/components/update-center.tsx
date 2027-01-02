@@ -1,1 +1,170 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VSZWYsIHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBBcnJvd1VwQ2lyY2xlLCBDaGVjaywgRG93bmxvYWQsIExvYWRlcjIsIFJlZnJlc2hDdyB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IEJ1dHRvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9idXR0b24iOwppbXBvcnQgeyBVcGRhdGVEb3dubG9hZFByb2dyZXNzLCBVcGRhdGVJbnN0YWxsRGlhbG9nLCBVcGRhdGVSZWxlYXNlTm90ZXMgfSBmcm9tICJAL2NvbXBvbmVudHMvdXBkYXRlLWluc3RhbGwtZGlhbG9nIjsKaW1wb3J0ICogYXMgYXBpIGZyb20gIkAvbGliL2FwaSI7CmltcG9ydCB7IGRlbW9Nb2RlRW5hYmxlZCB9IGZyb20gIkAvbGliL2RlbW8tbW9kZSI7CmltcG9ydCB7IHQgfSBmcm9tICJAL2xpYi9pMThuIjsKaW1wb3J0IHsgc3Vic2NyaWJlV29ya2J1ZGR5UmVmcmVzaCB9IGZyb20gIkAvbGliL3VzZS13b3JrYnVkZHktc3RhdHVzLXJlZnJlc2giOwppbXBvcnQgeyBkb3dubG9hZFBlcmNlbnQsIHVwZGF0ZUJ1c3kgfSBmcm9tICJAL2xpYi91cGRhdGUtbWFuYWdlciI7CmltcG9ydCB7IGNuIH0gZnJvbSAiQC9saWIvdXRpbHMiOwppbXBvcnQgeyB1cGRhdGVTdG9yZSwgdXNlVXBkYXRlIH0gZnJvbSAiQC9zdG9yZXMvdXBkYXRlIjsKaW1wb3J0IHsgU2VsZWN0LCBTZWxlY3RDb250ZW50LCBTZWxlY3RJdGVtLCBTZWxlY3RUcmlnZ2VyLCBTZWxlY3RWYWx1ZSB9IGZyb20gIkAvY29tcG9uZW50cy91aS9zZWxlY3QiOwppbXBvcnQgeyByZWFkTGFzdFVwZGF0ZUNoZWNrLCByZWFkVXBkYXRlU2NoZWR1bGUsIHVwZGF0ZUNoZWNrRHVlLCBVUERBVEVfU0NIRURVTEVfRVZFTlQsIFVQREFURV9TQ0hFRFVMRV9LRVksIHR5cGUgVXBkYXRlU2NoZWR1bGUgfSBmcm9tICJAL2xpYi91cGRhdGUtc2NoZWR1bGUiOwoKY29uc3QgUkVNSU5ERVJfREVMQVkgPSAyNCAqIDYwICogNjAgKiAxMDAwOwpjb25zdCByZW1pbmRlcnMgPSBuZXcgTWFwPHN0cmluZywgbnVtYmVyPigpOwoKZnVuY3Rpb24gcmVtaW5kZXJLZXkodmVyc2lvbj86IHN0cmluZykgewogIGNvbnN0IG5vcm1hbGl6ZWQgPSB2ZXJzaW9uPy5yZXBsYWNlKC9edi8sICIiKTsKICByZXR1cm4gbm9ybWFsaXplZCA/ICJ3Yi1zd2l0Y2g6dXBkYXRlLXJlbWluZDoiICsgbm9ybWFsaXplZCA6IG51bGw7Cn0KCmZ1bmN0aW9uIHJlbWluZGVyRHVlKHZlcnNpb24/OiBzdHJpbmcpIHsKICBjb25zdCBrZXkgPSByZW1pbmRlcktleSh2ZXJzaW9uKTsKICBpZiAoIWtleSkgcmV0dXJuIGZhbHNlOwogIGxldCB1bnRpbCA9IHJlbWluZGVycy5nZXQoa2V5KSA/PyAwOwogIHRyeSB7CiAgICBjb25zdCBzYXZlZCA9IE51bWJlcihsb2NhbFN0b3JhZ2UuZ2V0SXRlbShrZXkpKTsKICAgIGlmIChOdW1iZXIuaXNGaW5pdGUoc2F2ZWQpKSB1bnRpbCA9IE1hdGgubWF4KHVudGlsLCBzYXZlZCk7CiAgfSBjYXRjaCB7IC8qIE1lbW9yeSByZW1haW5zIGF2YWlsYWJsZS4gKi8gfQogIHJldHVybiBEYXRlLm5vdygpID49IHVudGlsOwp9CgpmdW5jdGlvbiByZW1pbmRVcGRhdGUoKSB7CiAgY29uc3Qgc3RhdGUgPSB1cGRhdGVTdG9yZS5nZXRTdGF0ZSgpOwogIGlmIChzdGF0ZS5pbmZvPy5oYXNVcGRhdGUgJiYgc3RhdGUucGhhc2UgPT09ICJpZGxlIiAmJiAhc3RhdGUuY2hlY2tpbmcgJiYgIXN0YXRlLm9wZW4gJiYgcmVtaW5kZXJEdWUoc3RhdGUuaW5mby5sYXRlc3QpKSBzdGF0ZS5zaG93KCk7Cn0KCmZ1bmN0aW9uIGRpc21pc3NVcGRhdGUodmVyc2lvbj86IHN0cmluZykgewogIGNvbnN0IHN0YXRlID0gdXBkYXRlU3RvcmUuZ2V0U3RhdGUoKTsKICAvLyBBIGNsb3NlIGhhbmRsZXIgcmVuZGVyZWQgZm9yIGFuIG9sZGVyIHJlbGVhc2UgY2Fubm90IHNub296ZSBhIG5ld2VyIG9uZS4KICBpZiAocmVtaW5kZXJLZXkodmVyc2lvbikgIT09IHJlbWluZGVyS2V5KHN0YXRlLmluZm8/LmxhdGVzdCkpIHJldHVybjsKICBjb25zdCBrZXkgPSByZW1pbmRlcktleSh2ZXJzaW9uKTsKICBpZiAoa2V5KSB7CiAgICBjb25zdCB1bnRpbCA9IERhdGUubm93KCkgKyBSRU1JTkRFUl9ERUxBWTsKICAgIHJlbWluZGVycy5zZXQoa2V5LCB1bnRpbCk7CiAgICB0cnkgeyBsb2NhbFN0b3JhZ2Uuc2V0SXRlbShrZXksIFN0cmluZyh1bnRpbCkpOyB9IGNhdGNoIHsgLyogS2VlcCB0aGUgc2Vzc2lvbiByZW1pbmRlci4gKi8gfQogIH0KICBzdGF0ZS5oaWRlKCk7Cn0KCi8qKiBNb3VudGVkIG9uY2Ugb3V0c2lkZSB0aGUgc2lkZWJhciBwcm9maWxlIGFuZCByb3V0ZSBjb250ZW50LiAqLwpleHBvcnQgZnVuY3Rpb24gQXBwbGljYXRpb25VcGRhdGVIb3N0KCkgewogIGNvbnN0IHsgaW5mbywgcGhhc2UsIG9wZW4sIGNoZWNraW5nIH0gPSB1c2VVcGRhdGUoKTsKICBjb25zdCBhY3RpdmUgPSB1c2VSZWY8QWJvcnRTaWduYWwgfCB1bmRlZmluZWQ+KHVuZGVmaW5lZCk7CiAgY29uc3QgY2hlY2tlZFRoaXNSdW4gPSB1c2VSZWYoZmFsc2UpOwogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAoZGVtb01vZGVFbmFibGVkIHx8ICFhcGkuaXNEZXNrdG9wKCkpIHJldHVybjsKICAgIGZ1bmN0aW9uIHJlZnJlc2goc2lnbmFsPzogQWJvcnRTaWduYWwpIHsKICAgICAgaWYgKCFzaWduYWwpIHNpZ25hbCA9IGFjdGl2ZS5jdXJyZW50OwogICAgICBpZiAoIXNpZ25hbCkgcmV0dXJuOwogICAgICBpZiAoc2lnbmFsLmFib3J0ZWQpIHJldHVybjsKICAgICAgYWN0aXZlLmN1cnJlbnQgPSBzaWduYWw7CiAgICAgIGNvbnN0IHN0YXRlID0gdXBkYXRlU3RvcmUuZ2V0U3RhdGUoKTsKICAgICAgY29uc3QgbGFzdENoZWNrZWQgPSBNYXRoLm1heChzdGF0ZS5sYXN0Q2hlY2tlZCA/PyAwLCByZWFkTGFzdFVwZGF0ZUNoZWNrKCkpOwogICAgICBjb25zdCByZXRyeWluZyA9IHN0YXRlLmNoZWNrRXJyb3IgJiYgcmVhZFVwZGF0ZVNjaGVkdWxlKCkgIT09ICJvZmYiICYmIERhdGUubm93KCkgLSAoc3RhdGUubGFzdENoZWNrZWQgPz8gMCkgPj0gMiAqIDYwXzAwMDsKICAgICAgaWYgKCFzdGF0ZS5jaGVja2luZyAmJiAocmV0cnlpbmcgfHwgdXBkYXRlQ2hlY2tEdWUocmVhZFVwZGF0ZVNjaGVkdWxlKCksIGxhc3RDaGVja2VkLCBjaGVja2VkVGhpc1J1bi5jdXJyZW50KSkpIHsKICAgICAgICBjaGVja2VkVGhpc1J1bi5jdXJyZW50ID0gdHJ1ZTsKICAgICAgICB2b2lkIHN0YXRlLmNoZWNrKCk7CiAgICAgIH0KICAgICAgLy8gRm9jdXMgY2FuIHJlc3VtZSB3aXRoIHVuY2hhbmdlZCBtZXRhZGF0YSwgc28gcmVtaW5kIGluIHRoaXMgY2FsbGJhY2sgdG9vLgogICAgICByZW1pbmRVcGRhdGUoKTsKICAgIH0KICAgIGNvbnN0IHVuc3Vic2NyaWJlID0gc3Vic2NyaWJlV29ya2J1ZGR5UmVmcmVzaChyZWZyZXNoKTsKICAgIGNvbnN0IGNoYW5nZWQgPSAoKSA9PiB7IGNoZWNrZWRUaGlzUnVuLmN1cnJlbnQgPSBmYWxzZTsgcmVmcmVzaCgpOyB9OwogICAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoVVBEQVRFX1NDSEVEVUxFX0VWRU5ULCBjaGFuZ2VkKTsKICAgIHJldHVybiAoKSA9PiB7IGFjdGl2ZS5jdXJyZW50ID0gdW5kZWZpbmVkOyB1bnN1YnNjcmliZSgpOyB3aW5kb3cucmVtb3ZlRXZlbnRMaXN0ZW5lcihVUERBVEVfU0NIRURVTEVfRVZFTlQsIGNoYW5nZWQpOyB9OwogIH0sIFtdKTsKICB1c2VFZmZlY3QoKCkgPT4gewogICAgaWYgKCFkZW1vTW9kZUVuYWJsZWQgJiYgYXBpLmlzRGVza3RvcCgpICYmIGFjdGl2ZS5jdXJyZW50ICYmICFhY3RpdmUuY3VycmVudC5hYm9ydGVkKSByZW1pbmRVcGRhdGUoKTsKICB9LCBbaW5mbywgcGhhc2UsIG9wZW4sIGNoZWNraW5nXSk7CiAgcmV0dXJuIDxVcGRhdGVJbnN0YWxsRGlhbG9nIG9uQ2xvc2U9eygpID0+IGRpc21pc3NVcGRhdGUoaW5mbz8ubGF0ZXN0KX0gLz47Cn0KCmV4cG9ydCBmdW5jdGlvbiBVcGRhdGVTY2hlZHVsZVNldHRpbmdzKCkgewogIGNvbnN0IFtzY2hlZHVsZSwgc2V0U2NoZWR1bGVdID0gdXNlU3RhdGUocmVhZFVwZGF0ZVNjaGVkdWxlKTsKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY29uc3Qgc3luYyA9ICgpID0+IHNldFNjaGVkdWxlKHJlYWRVcGRhdGVTY2hlZHVsZSgpKTsKICAgIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCJzdG9yYWdlIiwgc3luYyk7CiAgICByZXR1cm4gKCkgPT4gd2luZG93LnJlbW92ZUV2ZW50TGlzdGVuZXIoInN0b3JhZ2UiLCBzeW5jKTsKICB9LCBbXSk7CiAgZnVuY3Rpb24gY2hhbmdlKHZhbHVlOiBzdHJpbmcpIHsKICAgIHRyeSB7IGxvY2FsU3RvcmFnZS5zZXRJdGVtKFVQREFURV9TQ0hFRFVMRV9LRVksIHZhbHVlKTsgfSBjYXRjaCB7IHJldHVybjsgfQogICAgc2V0U2NoZWR1bGUodmFsdWUgYXMgVXBkYXRlU2NoZWR1bGUpOwogICAgd2luZG93LmRpc3BhdGNoRXZlbnQobmV3IEV2ZW50KFVQREFURV9TQ0hFRFVMRV9FVkVOVCkpOwogIH0KICByZXR1cm4gPGRpdiBjbGFzc05hbWU9ImZsZXggZmxleC13cmFwIGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWJldHdlZW4gZ2FwLTMgYm9yZGVyLWIgYm9yZGVyLWJvcmRlci82MCBweC00IHB5LTMgc206cHgtNSI+CiAgICA8ZGl2IGNsYXNzTmFtZT0ibWluLXctMCBmbGV4LTEiPjxsYWJlbCBodG1sRm9yPSJ1cGRhdGUtc2NoZWR1bGUiIGNsYXNzTmFtZT0idGV4dC1zbSBmb250LW1lZGl1bSI+e3QoIuiHquWKqOajgOafpeabtOaWsCIpfTwvbGFiZWw+PHAgY2xhc3NOYW1lPSJtdC0xIHRleHQteHMgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57dCgi6buY6K6k5q+P5qyh5ZCv5Yqo5pe25qOA5p+l77yM5Lmf5Y+v5Lul5oyJ5aSp5oiW5oyJ5ZGo5qOA5p+l44CCIil9PC9wPjwvZGl2PgogICAgPFNlbGVjdCB2YWx1ZT17c2NoZWR1bGV9IG9uVmFsdWVDaGFuZ2U9e2NoYW5nZX0+PFNlbGVjdFRyaWdnZXIgaWQ9InVwZGF0ZS1zY2hlZHVsZSIgY2xhc3NOYW1lPSJ3LTQ0Ij48U2VsZWN0VmFsdWUgLz48L1NlbGVjdFRyaWdnZXI+PFNlbGVjdENvbnRlbnQ+CiAgICAgIDxTZWxlY3RJdGVtIHZhbHVlPSJzdGFydHVwIj57dCgi5q+P5qyh5ZCv5Yqo5pe2Iil9PC9TZWxlY3RJdGVtPjxTZWxlY3RJdGVtIHZhbHVlPSJkYWlseSI+e3QoIuavj+WkqeS4gOasoSIpfTwvU2VsZWN0SXRlbT48U2VsZWN0SXRlbSB2YWx1ZT0id2Vla2x5Ij57dCgi5q+P5ZGo5LiA5qyhIil9PC9TZWxlY3RJdGVtPjxTZWxlY3RJdGVtIHZhbHVlPSJvZmYiPnt0KCLlhbPpl63oh6rliqjmo4Dmn6UiKX08L1NlbGVjdEl0ZW0+CiAgICA8L1NlbGVjdENvbnRlbnQ+PC9TZWxlY3Q+CiAgPC9kaXY+Owp9CgpleHBvcnQgZnVuY3Rpb24gVXBkYXRlU3RhdHVzKHsgY29sbGFwc2VkID0gZmFsc2UgfTogeyBjb2xsYXBzZWQ/OiBib29sZWFuIH0pIHsKICBjb25zdCBzdGF0ZSA9IHVzZVVwZGF0ZSgpOwogIGNvbnN0IHsgcGhhc2UsIGluZm8sIGNoZWNraW5nLCByZWNlaXZlZCwgdG90YWwsIGNoZWNrRXJyb3IgfSA9IHN0YXRlOwogIGNvbnN0IGRvd25sb2FkaW5nID0gcGhhc2UgPT09ICJkb3dubG9hZGluZyIgfHwgcGhhc2UgPT09ICJ2ZXJpZnlpbmciOwogIGNvbnN0IHJlYWR5ID0gcGhhc2UgPT09ICJyZWFkeSIgfHwgcGhhc2UgPT09ICJpbnN0YWxsZWQiOwogIGNvbnN0IHBlcmNlbnQgPSBkb3dubG9hZFBlcmNlbnQocmVjZWl2ZWQsIHRvdGFsKTsKICBjb25zdCBhdmFpbGFibGUgPSBCb29sZWFuKGluZm8/Lmhhc1VwZGF0ZSk7CiAgbGV0IGxhYmVsID0gdCgi5qOA5p+l5pu05pawIik7CiAgaWYgKGNoZWNraW5nIHx8IHBoYXNlID09PSAiY2hlY2tpbmciKSBsYWJlbCA9IHQoIuato+WcqOajgOafpeabtOaWsCIpOwogIGlmIChhdmFpbGFibGUpIGxhYmVsID0gdCgi5paw54mIIHZ7dmVyc2lvbn0iLCB7IHZlcnNpb246IGluZm8/LmxhdGVzdD8ucmVwbGFjZSgvXnYvLCAiIikgfSk7CiAgaWYgKGRvd25sb2FkaW5nKSBsYWJlbCA9IHBoYXNlID09PSAidmVyaWZ5aW5nIiA/IHQoIuato+WcqOagoemqjOetvuWQjeKApiIpIDogdCgi5LiL6L295pu05pawIHtwcm9ncmVzc30iLCB7IHByb2dyZXNzOiBwZXJjZW50ID09PSB1bmRlZmluZWQgPyAi4oCmIiA6IHBlcmNlbnQgKyAiJSIgfSk7CiAgaWYgKHJlYWR5KSBsYWJlbCA9IHBoYXNlID09PSAiaW5zdGFsbGVkIiA/IHQoIumHjeWQr+WujOaIkOabtOaWsCIpIDogdCgi5pu05paw5bey5YeG5aSH5aW9Iik7CiAgaWYgKHBoYXNlID09PSAiaW5zdGFsbGluZyIpIGxhYmVsID0gdCgi5q2j5Zyo5a6J6KOF5pu05pawIik7CiAgaWYgKHBoYXNlID09PSAiZXJyb3IiIHx8IChjaGVja0Vycm9yICYmICFhdmFpbGFibGUpKSBsYWJlbCA9IHQoIuabtOaWsOWksei0pe+8jOeCueWHu+mHjeivlSIpOwogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtMyBtaW4tdy0wIHNocmluay0wIHNob3J0LXdpbmRvdzptdC0xIj4KICAgICAgPEJ1dHRvbiB2YXJpYW50PXthdmFpbGFibGUgfHwgcmVhZHkgPyAib3V0bGluZSIgOiAiZ2hvc3QifSBzaXplPSJzbSIKICAgICAgICBjbGFzc05hbWU9e2NuKCJoLWF1dG8gbWluLWgtOCB3LWZ1bGwgbWluLXctMCBqdXN0aWZ5LXN0YXJ0IHdoaXRlc3BhY2Utbm9ybWFsIHJvdW5kZWQtbGcgdGV4dC1sZWZ0IHRleHQteHMiLCBjb2xsYXBzZWQgJiYgImp1c3RpZnktY2VudGVyIHB4LTEiLCAoYXZhaWxhYmxlIHx8IHJlYWR5KSAmJiAiYm9yZGVyLXByaW1hcnkvMjUgYmctcHJpbWFyeS81IHRleHQtcHJpbWFyeSIpfQogICAgICAgIHRpdGxlPXtsYWJlbH0gYXJpYS1sYWJlbD17bGFiZWx9CiAgICAgICAgb25DbGljaz17KCkgPT4gewogICAgICAgICAgY29uc3QgY3VycmVudCA9IHVwZGF0ZVN0b3JlLmdldFN0YXRlKCk7CiAgICAgICAgICBjdXJyZW50LnNob3coKTsKICAgICAgICAgIGlmICghY3VycmVudC5pbmZvPy5oYXNVcGRhdGUgJiYgIWN1cnJlbnQuY2hlY2tpbmcgJiYgIXVwZGF0ZUJ1c3koY3VycmVudC5waGFzZSkpIHZvaWQgY3VycmVudC5jaGVjayhjdXJyZW50LnByb3h5LCB0cnVlKTsKICAgICAgICB9fT4KICAgICAgICB7dXBkYXRlQnVzeShwaGFzZSkgfHwgY2hlY2tpbmcgPyA8TG9hZGVyMiBjbGFzc05hbWU9Im1vdGlvbi1zYWZlOmFuaW1hdGUtc3BpbiIgYXJpYS1oaWRkZW4gLz4gOiByZWFkeSA/IDxDaGVjayBhcmlhLWhpZGRlbiAvPiA6IGF2YWlsYWJsZSA/IDxEb3dubG9hZCBhcmlhLWhpZGRlbiAvPiA6IDxBcnJvd1VwQ2lyY2xlIGFyaWEtaGlkZGVuIC8+fQogICAgICAgIHtjb2xsYXBzZWQgPyA8c3BhbiBjbGFzc05hbWU9InNyLW9ubHkiPntsYWJlbH08L3NwYW4+IDogPHNwYW4gY2xhc3NOYW1lPSJtaW4tdy0wIHRydW5jYXRlIj57bGFiZWx9PC9zcGFuPn0KICAgICAgPC9CdXR0b24+CiAgICAgIHtkb3dubG9hZGluZyAmJiA8ZGl2IGNsYXNzTmFtZT17Y24oIm10LTIgcHgtMiIsIGNvbGxhcHNlZCAmJiAicHgtMCIpfT48VXBkYXRlRG93bmxvYWRQcm9ncmVzcyBjb21wYWN0PXtjb2xsYXBzZWR9IC8+PC9kaXY+fQogICAgPC9kaXY+CiAgKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIFVwZGF0ZVNldHRpbmdzKHsgcHJveHkgfTogeyBwcm94eTogc3RyaW5nIH0pIHsKICBjb25zdCBzdGF0ZSA9IHVzZVVwZGF0ZSgpOwogIGNvbnN0IGJ1c3kgPSB1cGRhdGVCdXN5KHN0YXRlLnBoYXNlKSB8fCBzdGF0ZS5waGFzZSA9PT0gInJlYWR5IiB8fCBzdGF0ZS5waGFzZSA9PT0gImluc3RhbGxlZCI7CiAgYXN5bmMgZnVuY3Rpb24gdmlld1VwZGF0ZSgpIHsKICAgIGNvbnN0IGN1cnJlbnQgPSB1cGRhdGVTdG9yZS5nZXRTdGF0ZSgpOwogICAgaWYgKHVwZGF0ZUJ1c3koY3VycmVudC5waGFzZSkgfHwgY3VycmVudC5waGFzZSA9PT0gInJlYWR5IiB8fCBjdXJyZW50LnBoYXNlID09PSAiaW5zdGFsbGVkIikgeyBjdXJyZW50LnNob3coKTsgcmV0dXJuOyB9CiAgICBjb25zdCBzZWxlY3RlZFByb3h5ID0gcHJveHkudHJpbSgpOwogICAgLy8gSW5zcGVjdGluZyB0aGUgcmVsZWFzZSBmcm9tIHNldHRpbmdzIGFsc28gYmluZHMgYSBjaGFuZ2VkIGRyYWZ0IHByb3h5IHRvIGl0LgogICAgaWYgKGN1cnJlbnQucHJveHkgPT09IHVuZGVmaW5lZCB8fCBjdXJyZW50LnByb3h5LnRyaW0oKSAhPT0gc2VsZWN0ZWRQcm94eSB8fCBjdXJyZW50LmNoZWNrRXJyb3IpIHsKICAgICAgYXdhaXQgY3VycmVudC5jaGVjayhzZWxlY3RlZFByb3h5LCB0cnVlKTsKICAgICAgY29uc3QgY2hlY2tlZCA9IHVwZGF0ZVN0b3JlLmdldFN0YXRlKCk7CiAgICAgIGlmIChjaGVja2VkLmNoZWNraW5nIHx8IGNoZWNrZWQuY2hlY2tFcnJvciB8fCBjaGVja2VkLnByb3h5Py50cmltKCkgIT09IHNlbGVjdGVkUHJveHkpIHJldHVybjsKICAgIH0KICAgIHVwZGF0ZVN0b3JlLmdldFN0YXRlKCkuc2hvdygpOwogIH0KICByZXR1cm4gKAogICAgPGRpdiBjbGFzc05hbWU9Im1pbi13LTAgc3BhY2UteS0zIHB4LTQgcHktNCBzbTpweC01Ij4KICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggZmxleC13cmFwIGdhcC0yIFsmPmJ1dHRvbl06aC1hdXRvIFsmPmJ1dHRvbl06bWluLWgtOCBbJj5idXR0b25dOm1heC13LWZ1bGwgWyY+YnV0dG9uXTp3aGl0ZXNwYWNlLW5vcm1hbCI+CiAgICAgICAgPEJ1dHRvbiBzaXplPSJzbSIgdmFyaWFudD0ib3V0bGluZSIgZGlzYWJsZWQ9e3N0YXRlLmNoZWNraW5nIHx8IGJ1c3l9IG9uQ2xpY2s9eygpID0+IHZvaWQgc3RhdGUuY2hlY2socHJveHkudHJpbSgpLCB0cnVlKX0+CiAgICAgICAgICA8UmVmcmVzaEN3IGFyaWEtaGlkZGVuIGNsYXNzTmFtZT17c3RhdGUuY2hlY2tpbmcgPyAibW90aW9uLXNhZmU6YW5pbWF0ZS1zcGluIiA6ICIifSAvPnt0KCJzZXR0aW5ncy51cGRhdGUuY2hlY2tVcGRhdGUiKX0KICAgICAgICA8L0J1dHRvbj4KICAgICAgICB7KHN0YXRlLmluZm8/Lmhhc1VwZGF0ZSB8fCBidXN5IHx8IHN0YXRlLnBoYXNlID09PSAiZXJyb3IiKSAmJiA8QnV0dG9uIHNpemU9InNtIiBvbkNsaWNrPXsoKSA9PiB2b2lkIHZpZXdVcGRhdGUoKX0gZGlzYWJsZWQ9e3N0YXRlLmNoZWNraW5nfT4KICAgICAgICAgIDxEb3dubG9hZCBhcmlhLWhpZGRlbiAvPntidXN5ID8gdCgi5p+l55yL5pu05paw6L+b5bqmIikgOiB0KCLmn6XnnIvmlrDniYjmnKwiKX0KICAgICAgICA8L0J1dHRvbj59CiAgICAgIDwvZGl2PgogICAgICB7KHN0YXRlLmNoZWNrRXJyb3IgfHwgc3RhdGUuZXJyb3IpICYmIDxwIHJvbGU9ImFsZXJ0IiBjbGFzc05hbWU9ImJyZWFrLXdvcmRzIFtvdmVyZmxvdy13cmFwOmFueXdoZXJlXSB0ZXh0LXNtIHRleHQtZGVzdHJ1Y3RpdmUiPntzdGF0ZS5jaGVja0Vycm9yIHx8IHN0YXRlLmVycm9yfTwvcD59CiAgICAgIHshc3RhdGUuY2hlY2tpbmcgJiYgIXN0YXRlLmNoZWNrRXJyb3IgJiYgc3RhdGUuaW5mbz8ub2sgJiYgPHAgcm9sZT0ic3RhdHVzIiBjbGFzc05hbWU9ImJyZWFrLXdvcmRzIFtvdmVyZmxvdy13cmFwOmFueXdoZXJlXSB0ZXh0LXNtIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+e3N0YXRlLmluZm8uaGFzVXBkYXRlCiAgICAgICAgPyB0KCJzZXR0aW5ncy51cGRhdGUubmV3VmVyc2lvbkRldGFpbCIsIHsgbGF0ZXN0OiBzdGF0ZS5pbmZvLmxhdGVzdCwgY3VycmVudDogc3RhdGUuaW5mby5jdXJyZW50IH0pCiAgICAgICAgOiB0KCJzZXR0aW5ncy51cGRhdGUudXBUb0RhdGUiLCB7IGN1cnJlbnQ6IHN0YXRlLmluZm8uY3VycmVudCB9KX08L3A+fQogICAgICB7c3RhdGUuaW5mbz8uaGFzVXBkYXRlICYmIDxVcGRhdGVSZWxlYXNlTm90ZXMgbm90ZXM9e3N0YXRlLmluZm8ubm90ZXN9IC8+fQogICAgICB7KHN0YXRlLnBoYXNlID09PSAiZG93bmxvYWRpbmciIHx8IHN0YXRlLnBoYXNlID09PSAidmVyaWZ5aW5nIikgJiYgPFVwZGF0ZURvd25sb2FkUHJvZ3Jlc3MgLz59CiAgICA8L2Rpdj4KICApOwp9Cg==
+import { useEffect, useRef, useState } from "react";
+import { ArrowUpCircle, Check, Download, Loader2, RefreshCw } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { UpdateDownloadProgress, UpdateInstallDialog, UpdateReleaseNotes } from "@/components/update-install-dialog";
+import * as api from "@/lib/api";
+import { demoModeEnabled } from "@/lib/demo-mode";
+import { t } from "@/lib/i18n";
+import { subscribeWorkbuddyRefresh } from "@/lib/use-workbuddy-status-refresh";
+import { downloadPercent, updateBusy } from "@/lib/update-manager";
+import { cn } from "@/lib/utils";
+import { updateStore, useUpdate } from "@/stores/update";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { readLastUpdateCheck, readUpdateSchedule, updateCheckDue, UPDATE_SCHEDULE_EVENT, UPDATE_SCHEDULE_KEY, type UpdateSchedule } from "@/lib/update-schedule";
+
+const REMINDER_DELAY = 24 * 60 * 60 * 1000;
+const reminders = new Map<string, number>();
+
+function reminderKey(version?: string) {
+  const normalized = version?.replace(/^v/, "");
+  return normalized ? "wb-switch:update-remind:" + normalized : null;
+}
+
+function reminderDue(version?: string) {
+  const key = reminderKey(version);
+  if (!key) return false;
+  let until = reminders.get(key) ?? 0;
+  try {
+    const saved = Number(localStorage.getItem(key));
+    if (Number.isFinite(saved)) until = Math.max(until, saved);
+  } catch { /* Memory remains available. */ }
+  return Date.now() >= until;
+}
+
+function remindUpdate() {
+  const state = updateStore.getState();
+  if (state.info?.hasUpdate && state.phase === "idle" && !state.checking && !state.open && reminderDue(state.info.latest)) state.show();
+}
+
+function dismissUpdate(version?: string) {
+  const state = updateStore.getState();
+  // A close handler rendered for an older release cannot snooze a newer one.
+  if (reminderKey(version) !== reminderKey(state.info?.latest)) return;
+  const key = reminderKey(version);
+  if (key) {
+    const until = Date.now() + REMINDER_DELAY;
+    reminders.set(key, until);
+    try { localStorage.setItem(key, String(until)); } catch { /* Keep the session reminder. */ }
+  }
+  state.hide();
+}
+
+/** Mounted once outside the sidebar profile and route content. */
+export function ApplicationUpdateHost() {
+  const { info, phase, open, checking } = useUpdate();
+  const active = useRef<AbortSignal | undefined>(undefined);
+  const checkedThisRun = useRef(false);
+  useEffect(() => {
+    if (demoModeEnabled || !api.isDesktop()) return;
+    function refresh(signal?: AbortSignal) {
+      if (!signal) signal = active.current;
+      if (!signal) return;
+      if (signal.aborted) return;
+      active.current = signal;
+      const state = updateStore.getState();
+      const lastChecked = Math.max(state.lastChecked ?? 0, readLastUpdateCheck());
+      const retrying = state.checkError && readUpdateSchedule() !== "off" && Date.now() - (state.lastChecked ?? 0) >= 2 * 60_000;
+      if (!state.checking && (retrying || updateCheckDue(readUpdateSchedule(), lastChecked, checkedThisRun.current))) {
+        checkedThisRun.current = true;
+        void state.check();
+      }
+      // Focus can resume with unchanged metadata, so remind in this callback too.
+      remindUpdate();
+    }
+    const unsubscribe = subscribeWorkbuddyRefresh(refresh);
+    const changed = () => { checkedThisRun.current = false; refresh(); };
+    window.addEventListener(UPDATE_SCHEDULE_EVENT, changed);
+    return () => { active.current = undefined; unsubscribe(); window.removeEventListener(UPDATE_SCHEDULE_EVENT, changed); };
+  }, []);
+  useEffect(() => {
+    if (!demoModeEnabled && api.isDesktop() && active.current && !active.current.aborted) remindUpdate();
+  }, [info, phase, open, checking]);
+  return <UpdateInstallDialog onClose={() => dismissUpdate(info?.latest)} />;
+}
+
+export function UpdateScheduleSettings() {
+  const [schedule, setSchedule] = useState(readUpdateSchedule);
+  useEffect(() => {
+    const sync = () => setSchedule(readUpdateSchedule());
+    window.addEventListener("storage", sync);
+    return () => window.removeEventListener("storage", sync);
+  }, []);
+  function change(value: string) {
+    try { localStorage.setItem(UPDATE_SCHEDULE_KEY, value); } catch { return; }
+    setSchedule(value as UpdateSchedule);
+    window.dispatchEvent(new Event(UPDATE_SCHEDULE_EVENT));
+  }
+  return <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border/60 px-4 py-3 sm:px-5">
+    <div className="min-w-0 flex-1"><label htmlFor="update-schedule" className="text-sm font-medium">{t("自动检查更新")}</label><p className="mt-1 text-xs text-muted-foreground">{t("默认每次启动时检查，也可以按天或按周检查。")}</p></div>
+    <Select value={schedule} onValueChange={change}><SelectTrigger id="update-schedule" className="w-44"><SelectValue /></SelectTrigger><SelectContent>
+      <SelectItem value="startup">{t("每次启动时")}</SelectItem><SelectItem value="daily">{t("每天一次")}</SelectItem><SelectItem value="weekly">{t("每周一次")}</SelectItem><SelectItem value="off">{t("关闭自动检查")}</SelectItem>
+    </SelectContent></Select>
+  </div>;
+}
+
+export function UpdateStatus({ collapsed = false }: { collapsed?: boolean }) {
+  const state = useUpdate();
+  const { phase, info, checking, received, total, checkError } = state;
+  const downloading = phase === "downloading" || phase === "verifying";
+  const ready = phase === "ready" || phase === "installed";
+  const percent = downloadPercent(received, total);
+  const available = Boolean(info?.hasUpdate);
+  let label = t("检查更新");
+  if (checking || phase === "checking") label = t("正在检查更新");
+  if (available) label = t("新版 v{version}", { version: info?.latest?.replace(/^v/, "") });
+  if (downloading) label = phase === "verifying" ? t("正在校验签名…") : t("下载更新 {progress}", { progress: percent === undefined ? "…" : percent + "%" });
+  if (ready) label = phase === "installed" ? t("重启完成更新") : t("更新已准备好");
+  if (phase === "installing") label = t("正在安装更新");
+  if (phase === "error" || (checkError && !available)) label = t("更新失败，点击重试");
+  return (
+    <div className="mt-3 min-w-0 shrink-0 short-window:mt-1">
+      <Button variant={available || ready ? "outline" : "ghost"} size="sm"
+        className={cn("h-auto min-h-8 w-full min-w-0 justify-start whitespace-normal rounded-lg text-left text-xs", collapsed && "justify-center px-1", (available || ready) && "border-primary/25 bg-primary/5 text-primary")}
+        title={label} aria-label={label}
+        onClick={() => {
+          const current = updateStore.getState();
+          current.show();
+          if (!current.info?.hasUpdate && !current.checking && !updateBusy(current.phase)) void current.check(current.proxy, true);
+        }}>
+        {updateBusy(phase) || checking ? <Loader2 className="motion-safe:animate-spin" aria-hidden /> : ready ? <Check aria-hidden /> : available ? <Download aria-hidden /> : <ArrowUpCircle aria-hidden />}
+        {collapsed ? <span className="sr-only">{label}</span> : <span className="min-w-0 truncate">{label}</span>}
+      </Button>
+      {downloading && <div className={cn("mt-2 px-2", collapsed && "px-0")}><UpdateDownloadProgress compact={collapsed} /></div>}
+    </div>
+  );
+}
+
+export function UpdateSettings({ proxy }: { proxy: string }) {
+  const state = useUpdate();
+  const busy = updateBusy(state.phase) || state.phase === "ready" || state.phase === "installed";
+  async function viewUpdate() {
+    const current = updateStore.getState();
+    if (updateBusy(current.phase) || current.phase === "ready" || current.phase === "installed") { current.show(); return; }
+    const selectedProxy = proxy.trim();
+    // Inspecting the release from settings also binds a changed draft proxy to it.
+    if (current.proxy === undefined || current.proxy.trim() !== selectedProxy || current.checkError) {
+      await current.check(selectedProxy, true);
+      const checked = updateStore.getState();
+      if (checked.checking || checked.checkError || checked.proxy?.trim() !== selectedProxy) return;
+    }
+    updateStore.getState().show();
+  }
+  return (
+    <div className="min-w-0 space-y-3 px-4 py-4 sm:px-5">
+      <div className="flex flex-wrap gap-2 [&>button]:h-auto [&>button]:min-h-8 [&>button]:max-w-full [&>button]:whitespace-normal">
+        <Button size="sm" variant="outline" disabled={state.checking || busy} onClick={() => void state.check(proxy.trim(), true)}>
+          <RefreshCw aria-hidden className={state.checking ? "motion-safe:animate-spin" : ""} />{t("settings.update.checkUpdate")}
+        </Button>
+        {(state.info?.hasUpdate || busy || state.phase === "error") && <Button size="sm" onClick={() => void viewUpdate()} disabled={state.checking}>
+          <Download aria-hidden />{busy ? t("查看更新进度") : t("查看新版本")}
+        </Button>}
+      </div>
+      {(state.checkError || state.error) && <p role="alert" className="break-words [overflow-wrap:anywhere] text-sm text-destructive">{state.checkError || state.error}</p>}
+      {!state.checking && !state.checkError && state.info?.ok && <p role="status" className="break-words [overflow-wrap:anywhere] text-sm text-muted-foreground">{state.info.hasUpdate
+        ? t("settings.update.newVersionDetail", { latest: state.info.latest, current: state.info.current })
+        : t("settings.update.upToDate", { current: state.info.current })}</p>}
+      {state.info?.hasUpdate && <UpdateReleaseNotes notes={state.info.notes} />}
+      {(state.phase === "downloading" || state.phase === "verifying") && <UpdateDownloadProgress />}
+    </div>
+  );
+}

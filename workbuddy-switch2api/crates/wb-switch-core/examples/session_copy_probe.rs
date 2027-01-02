@@ -1,1 +1,35 @@
-Ly8hIOi0puWPt+mXtOWkjeWItuS8muivneeahOerr+WIsOerr+aOoumSiOOAggovLyEKLy8hIOeUqOazle+8mgovLyEgICBjYXJnbyBydW4gLS1yZWxlYXNlIC1wIHdiLXN3aXRjaC1jb3JlIC0tZXhhbXBsZSBzZXNzaW9uX2NvcHlfcHJvYmUgLS0gPGNufGFpPiA8Y2lkPiA8c3JjX3VpZD4gPGRzdF91aWQ+Ci8vIQovLyEg4pqg77iPIOS8muecn+eahOivu+WGmeaVsOaNruebruW9leOAgumqjOivgeaXtuaKiiBgV0JfU1dJVENIX0hPTUVfT1ZFUlJJREVgIOaMh+WQkeS4tOaXtuebruW9leOAggoKdXNlIHdiX3N3aXRjaF9jb3JlOjptb2R1bGVzOjpjb25maWc6OmhvbWVfZGlyOwp1c2Ugd2Jfc3dpdGNoX2NvcmU6Om1vZHVsZXM6OmVkaXRpb246OkVkaXRpb247CnVzZSB3Yl9zd2l0Y2hfY29yZTo6bW9kdWxlczo6c2Vzc2lvbjo6Y29weV9zZXNzaW9uX3RvX3VzZXJfZm9yOwoKZm4gbWFpbigpIHsKICAgIGxldCBhcmdzOiBWZWM8U3RyaW5nPiA9IHN0ZDo6ZW52OjphcmdzKCkuc2tpcCgxKS5jb2xsZWN0KCk7CiAgICBpZiBhcmdzLmxlbigpIDwgNCB7CiAgICAgICAgZXByaW50bG4hKCLnlKjms5U6IHNlc3Npb25fY29weV9wcm9iZSA8Y258YWk+IDxjaWQ+IDxzcmNfdWlkPiA8ZHN0X3VpZD4iKTsKICAgICAgICBzdGQ6OnByb2Nlc3M6OmV4aXQoMik7CiAgICB9CiAgICBsZXQgZWRpdGlvbiA9IG1hdGNoIGFyZ3NbMF0uYXNfc3RyKCkgewogICAgICAgICJhaSIgfCAiaW50ZXJuYXRpb25hbCIgPT4gRWRpdGlvbjo6SW50ZXJuYXRpb25hbCwKICAgICAgICBfID0+IEVkaXRpb246OkRvbWVzdGljLAogICAgfTsKICAgIHByaW50bG4hKCJob21lICAgPSB7fSIsIGhvbWVfZGlyKCkuZGlzcGxheSgpKTsKICAgIHByaW50bG4hKCJkYXRhRGlyPSB7fSIsIGVkaXRpb24uZGF0YV9kaXIoKS5kaXNwbGF5KCkpOwogICAgbWF0Y2ggY29weV9zZXNzaW9uX3RvX3VzZXJfZm9yKGVkaXRpb24sICZhcmdzWzFdLCAmYXJnc1syXSwgJmFyZ3NbM10pIHsKICAgICAgICBPayh2KSA9PiB7CiAgICAgICAgICAgIC8vIOaKiuaWsCBpZCDljZXni6zmiZPkuIDooYzvvIzmlrnkvr/ohJrmnKzmipMKICAgICAgICAgICAgcHJpbnRsbiEoIk5FV0lEPXt9Iiwgdi5nZXQoIm5ld0lkIikuYW5kX3RoZW4ofHh8IHguYXNfc3RyKCkpLnVud3JhcF9vcigiIikpOwogICAgICAgICAgICBwcmludGxuISgie30iLCBzZXJkZV9qc29uOjp0b19zdHJpbmdfcHJldHR5KCZ2KS51bndyYXAoKSk7CiAgICAgICAgfQogICAgICAgIEVycihlKSA9PiB7CiAgICAgICAgICAgIGVwcmludGxuISgi5aSN5Yi25aSx6LSlOiB7ZX0iKTsKICAgICAgICAgICAgc3RkOjpwcm9jZXNzOjpleGl0KDEpOwogICAgICAgIH0KICAgIH0KfQo=
+//! 账号间复制会话的端到端探针。
+//!
+//! 用法：
+//!   cargo run --release -p wb-switch-core --example session_copy_probe -- <cn|ai> <cid> <src_uid> <dst_uid>
+//!
+//! ⚠️ 会真的读写数据目录。验证时把 `WB_SWITCH_HOME_OVERRIDE` 指向临时目录。
+
+use wb_switch_core::modules::config::home_dir;
+use wb_switch_core::modules::edition::Edition;
+use wb_switch_core::modules::session::copy_session_to_user_for;
+
+fn main() {
+    let args: Vec<String> = std::env::args().skip(1).collect();
+    if args.len() < 4 {
+        eprintln!("用法: session_copy_probe <cn|ai> <cid> <src_uid> <dst_uid>");
+        std::process::exit(2);
+    }
+    let edition = match args[0].as_str() {
+        "ai" | "international" => Edition::International,
+        _ => Edition::Domestic,
+    };
+    println!("home   = {}", home_dir().display());
+    println!("dataDir= {}", edition.data_dir().display());
+    match copy_session_to_user_for(edition, &args[1], &args[2], &args[3]) {
+        Ok(v) => {
+            // 把新 id 单独打一行，方便脚本抓
+            println!("NEWID={}", v.get("newId").and_then(|x| x.as_str()).unwrap_or(""));
+            println!("{}", serde_json::to_string_pretty(&v).unwrap());
+        }
+        Err(e) => {
+            eprintln!("复制失败: {e}");
+            std::process::exit(1);
+        }
+    }
+}

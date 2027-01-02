@@ -1,1 +1,19 @@
-W3BhY2thZ2VdCm5hbWUgPSAid2Itc3dpdGNoLXNlcnZlciIKdmVyc2lvbi53b3Jrc3BhY2UgPSB0cnVlCmVkaXRpb24gPSAiMjAyMSIKYXV0aG9ycyA9IFsiY3Ytc3VwZXJkaW5nIl0KcmVwb3NpdG9yeSA9ICJodHRwczovL2dpdGh1Yi5jb20vY3Ytc3VwZXJkaW5nL1dvcmtCdWRkeS1Td2l0Y2gyYXBpIgpsaWNlbnNlID0gIk1JVCIKZGVzY3JpcHRpb24gPSAid2Itc3dpdGNoIEhUVFAgc2VydmVyICsgQ0xJ77yIbnBtIOWuieijheW9ouaAge+8mndiLXN3aXRjaCDlkb3ku6TlkK/liqjmnKzlnLAgd2VidWnvvIkiCgpbW2Jpbl1dCm5hbWUgPSAid2Itc3dpdGNoIgpwYXRoID0gInNyYy9tYWluLnJzIgoKW2RlcGVuZGVuY2llc10Kd2Itc3dpdGNoLWNvcmUgPSB7IHBhdGggPSAiLi4vd2Itc3dpdGNoLWNvcmUiIH0KYXh1bSA9ICIwLjciCnRva2lvID0geyB2ZXJzaW9uID0gIjEiLCBmZWF0dXJlcyA9IFsicnQtbXVsdGktdGhyZWFkIiwgIm1hY3JvcyIsICJzeW5jIl0gfQpzZXJkZV9qc29uID0gIjEiCnJ1c3QtZW1iZWQgPSAiOCIK
+[package]
+name = "wb-switch-server"
+version.workspace = true
+edition = "2021"
+authors = ["cv-superding"]
+repository = "https://github.com/cv-superding/WorkBuddy-Switch2api"
+license = "MIT"
+description = "wb-switch HTTP server + CLI（npm 安装形态：wb-switch 命令启动本地 webui）"
+
+[[bin]]
+name = "wb-switch"
+path = "src/main.rs"
+
+[dependencies]
+wb-switch-core = { path = "../wb-switch-core" }
+axum = "0.7"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync"] }
+serde_json = "1"
+rust-embed = "8"

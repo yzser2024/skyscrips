@@ -1,1 +1,141 @@
-Ly8hIE9uLWRlbWFuZCByZWFkLW9ubHkgY2hlY2tzLiBOZXZlciBvcGVuIGFuIGFjY291bnQgZmlsZSBvciBkYXRhYmFzZS4KdXNlIHNlcmRlOjpTZXJpYWxpemU7CnVzZSBzdGQ6OntmcywgaW86OkVycm9yS2luZCwgcGF0aDo6UGF0aCwgcHJvY2Vzczo6U3RkaW8sIHRpbWU6OkR1cmF0aW9ufTsKdXNlIHRva2lvOjp7cHJvY2Vzczo6Q29tbWFuZCwgdGltZTo6dGltZW91dH07CnVzZSB3Yl9zd2l0Y2hfY29yZTo6bW9kdWxlczo6e2NvbmZpZywgZWRpdGlvbjo6RWRpdGlvbn07CgojW2Rlcml2ZShEZWJ1ZywgU2VyaWFsaXplLCBQYXJ0aWFsRXEpXQojW3NlcmRlKHJlbmFtZV9hbGwgPSAiY2FtZWxDYXNlIildCmVudW0gUHJvYmUgewogICAgRm91bmQsCiAgICBNaXNzaW5nLAogICAgRW1wdHksCiAgICBJbmFjY2Vzc2libGUsCiAgICBVbmtub3duLAp9CgojW2Rlcml2ZShTZXJpYWxpemUpXQojW3NlcmRlKHJlbmFtZV9hbGwgPSAiY2FtZWxDYXNlIildCnB1YiBzdHJ1Y3QgRW52aXJvbm1lbnQgewogICAgb3M6ICYnc3RhdGljIHN0ciwKICAgIG9zX3ZlcnNpb246IE9wdGlvbjxTdHJpbmc+LAogICAgdmVyc2lvbjogJidzdGF0aWMgc3RyLAogICAgc3RvcmU6IFByb2JlLAogICAgZG9tZXN0aWNfZGI6IFByb2JlLAogICAgaW50ZXJuYXRpb25hbF9kYjogUHJvYmUsCiAgICBnaXRodWJfY2xpOiBQcm9iZSwKfQoKZm4gc3RvcmFnZV9wcm9iZShwYXRoOiAmUGF0aCwgZGlyZWN0b3J5OiBib29sKSAtPiBQcm9iZSB7CiAgICBtYXRjaCBmczo6bWV0YWRhdGEocGF0aCkgewogICAgICAgIEVycihlcnJvcikgaWYgZXJyb3Iua2luZCgpID09IEVycm9yS2luZDo6Tm90Rm91bmQgPT4gUHJvYmU6Ok1pc3NpbmcsCiAgICAgICAgRXJyKF8pID0+IFByb2JlOjpJbmFjY2Vzc2libGUsCiAgICAgICAgT2sobWV0YSkgaWYgZGlyZWN0b3J5ICYmIG1ldGEuaXNfZGlyKCkgJiYgZnM6OnJlYWRfZGlyKHBhdGgpLmlzX29rKCkgPT4gUHJvYmU6OkZvdW5kLAogICAgICAgIE9rKG1ldGEpIGlmICFkaXJlY3RvcnkgJiYgbWV0YS5pc19maWxlKCkgPT4gewogICAgICAgICAgICBpZiBtZXRhLmxlbigpID4gMCB7CiAgICAgICAgICAgICAgICBQcm9iZTo6Rm91bmQKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIFByb2JlOjpFbXB0eQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIF8gPT4gUHJvYmU6OkluYWNjZXNzaWJsZSwKICAgIH0KfQoKI1tjZmcod2luZG93cyldCmZuIG9zX3ZlcnNpb24oKSAtPiBPcHRpb248U3RyaW5nPiB7CiAgICB1c2Ugd2lucmVnOjp7ZW51bXM6OkhLRVlfTE9DQUxfTUFDSElORSwgUmVnS2V5fTsKICAgIGxldCBrZXkgPSBSZWdLZXk6OnByZWRlZihIS0VZX0xPQ0FMX01BQ0hJTkUpCiAgICAgICAgLm9wZW5fc3Via2V5KHIiU09GVFdBUkVcTWljcm9zb2Z0XFdpbmRvd3MgTlRcQ3VycmVudFZlcnNpb24iKQogICAgICAgIC5vaygpPzsKICAgIGxldCBidWlsZDogU3RyaW5nID0ga2V5LmdldF92YWx1ZSgiQ3VycmVudEJ1aWxkTnVtYmVyIikub2soKT87CiAgICBTb21lKGJ1aWxkLnBhcnNlOjo8dTMyPigpLm9rKCk/LnRvX3N0cmluZygpKQp9CgojW2NmZyhub3Qod2luZG93cykpXQpmbiBvc192ZXJzaW9uKCkgLT4gT3B0aW9uPFN0cmluZz4gewogICAgI1tjZmcodGFyZ2V0X29zID0gIm1hY29zIildCiAgICBsZXQgcmVsZWFzZSA9IHsKICAgICAgICBsZXQgb3V0cHV0ID0gc3RkOjpwcm9jZXNzOjpDb21tYW5kOjpuZXcoIi91c3IvYmluL3N3X3ZlcnMiKQogICAgICAgICAgICAuYXJnKCItcHJvZHVjdFZlcnNpb24iKQogICAgICAgICAgICAub3V0cHV0KCkKICAgICAgICAgICAgLm9rKCk/OwogICAgICAgIGlmICFvdXRwdXQuc3RhdHVzLnN1Y2Nlc3MoKSB7CiAgICAgICAgICAgIHJldHVybiBOb25lOwogICAgICAgIH0KICAgICAgICBTdHJpbmc6OmZyb21fdXRmOChvdXRwdXQuc3Rkb3V0KS5vaygpPwogICAgfTsKICAgICNbY2ZnKG5vdCh0YXJnZXRfb3MgPSAibWFjb3MiKSldCiAgICBsZXQgcmVsZWFzZSA9IGZzOjpyZWFkX3RvX3N0cmluZygiL3Byb2Mvc3lzL2tlcm5lbC9vc3JlbGVhc2UiKS5vaygpPzsKICAgIC8vIEtlcm5lbCBzdWZmaXhlcyBjYW4gaW5jbHVkZSBtYWNoaW5lLXNwZWNpZmljIGJ1aWxkIG5hbWVzLgogICAgbGV0IHZlcnNpb24gPSByZWxlYXNlLnRyaW0oKS5zcGxpdCgnLScpLm5leHQoKT87CiAgICB2ZXJzaW9uCiAgICAgICAgLnNwbGl0KCcuJykKICAgICAgICAuYWxsKHxwYXJ0fCBwYXJ0LnBhcnNlOjo8dTMyPigpLmlzX29rKCkpCiAgICAgICAgLnRoZW4ofHwgdmVyc2lvbi50b19vd25lZCgpKQp9Cgphc3luYyBmbiBnaXRodWJfY2xpKCkgLT4gUHJvYmUgewogICAgbGV0IG11dCBjbWQgPSBDb21tYW5kOjpuZXcoY3JhdGU6OmNvbXBhbmlvbl9zdGFyOjpnaXRodWJfY2xpKCkpOwogICAgY21kLmFyZygiLS12ZXJzaW9uIikKICAgICAgICAuZW52KCJHSF9QUk9NUFRfRElTQUJMRUQiLCAiMSIpCiAgICAgICAgLmVudigiR0hfTk9fVVBEQVRFX05PVElGSUVSIiwgIjEiKQogICAgICAgIC5lbnZfcmVtb3ZlKCJHSF9UT0tFTiIpCiAgICAgICAgLmVudl9yZW1vdmUoIkdJVEhVQl9UT0tFTiIpCiAgICAgICAgLnN0ZGluKFN0ZGlvOjpudWxsKCkpCiAgICAgICAgLnN0ZG91dChTdGRpbzo6bnVsbCgpKQogICAgICAgIC5zdGRlcnIoU3RkaW86Om51bGwoKSkKICAgICAgICAua2lsbF9vbl9kcm9wKHRydWUpOwogICAgI1tjZmcod2luZG93cyldCiAgICBjbWQuY3JlYXRpb25fZmxhZ3MoMHgwODAwXzAwMDApOyAvLyBDUkVBVEVfTk9fV0lORE9XCiAgICBtYXRjaCB0aW1lb3V0KER1cmF0aW9uOjpmcm9tX3NlY3MoMyksIGNtZC5zdGF0dXMoKSkuYXdhaXQgewogICAgICAgIE9rKE9rKHN0YXR1cykpIGlmIHN0YXR1cy5zdWNjZXNzKCkgPT4gUHJvYmU6OkZvdW5kLAogICAgICAgIE9rKEVycihlcnJvcikpIGlmIGVycm9yLmtpbmQoKSA9PSBFcnJvcktpbmQ6Ok5vdEZvdW5kID0+IFByb2JlOjpNaXNzaW5nLAogICAgICAgIF8gPT4gUHJvYmU6OlVua25vd24sCiAgICB9Cn0KCiNbdGF1cmk6OmNvbW1hbmRdCnB1YiBhc3luYyBmbiBnZXRfZW52aXJvbm1lbnRfZGlhZ25vc3RpY3Mod2luZG93OiB0YXVyaTo6V2Vidmlld1dpbmRvdykgLT4gT3B0aW9uPEVudmlyb25tZW50PiB7CiAgICBpZiAhY2ZnIShkZXNrdG9wKSB8fCB3aW5kb3cubGFiZWwoKSAhPSAibWFpbiIgfHwgY3JhdGU6OmlzX3NjcmVlbnNob3RfZGVtbygpIHsKICAgICAgICByZXR1cm4gTm9uZTsKICAgIH0KICAgIGxldCBuYXRpdmUgPSB0YXVyaTo6YXN5bmNfcnVudGltZTo6c3Bhd25fYmxvY2tpbmcofHwgRW52aXJvbm1lbnQgewogICAgICAgIG9zOiBzdGQ6OmVudjo6Y29uc3RzOjpPUywKICAgICAgICBvc192ZXJzaW9uOiBvc192ZXJzaW9uKCksCiAgICAgICAgdmVyc2lvbjogZW52ISgiQ0FSR09fUEtHX1ZFUlNJT04iKSwKICAgICAgICBzdG9yZTogc3RvcmFnZV9wcm9iZSgmY29uZmlnOjpzdG9yZV9kaXIoKSwgdHJ1ZSksCiAgICAgICAgZG9tZXN0aWNfZGI6IHN0b3JhZ2VfcHJvYmUoJkVkaXRpb246OkRvbWVzdGljLmRiX3BhdGgoKSwgZmFsc2UpLAogICAgICAgIGludGVybmF0aW9uYWxfZGI6IHN0b3JhZ2VfcHJvYmUoJkVkaXRpb246OkludGVybmF0aW9uYWwuZGJfcGF0aCgpLCBmYWxzZSksCiAgICAgICAgZ2l0aHViX2NsaTogUHJvYmU6OlVua25vd24sCiAgICB9KTsKICAgIGxldCBjbGkgPSBnaXRodWJfY2xpKCkuYXdhaXQ7CiAgICBsZXQgbXV0IHJlc3VsdCA9IG5hdGl2ZS5hd2FpdC5vaygpPzsKICAgIHJlc3VsdC5naXRodWJfY2xpID0gY2xpOwogICAgU29tZShyZXN1bHQpCn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIG1ldGFkYXRhX2NoZWNrc19uZXZlcl9jcmVhdGVfbWlzc2luZ19maWxlc19vcl9jaGFuZ2VfZXhpc3RpbmdfZmlsZXMoKSB7CiAgICAgICAgbGV0IGRpciA9IHN0ZDo6ZW52Ojp0ZW1wX2RpcigpLmpvaW4oZm9ybWF0ISgiZGlhZ25vc3RpY3Mte30iLCB1dWlkOjpVdWlkOjpuZXdfdjQoKSkpOwogICAgICAgIGFzc2VydF9lcSEoc3RvcmFnZV9wcm9iZSgmZGlyLCB0cnVlKSwgUHJvYmU6Ok1pc3NpbmcpOwogICAgICAgIGZzOjpjcmVhdGVfZGlyKCZkaXIpLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9lcSEoc3RvcmFnZV9wcm9iZSgmZGlyLCB0cnVlKSwgUHJvYmU6OkZvdW5kKTsKICAgICAgICBhc3NlcnRfZXEhKHN0b3JhZ2VfcHJvYmUoJmRpciwgZmFsc2UpLCBQcm9iZTo6SW5hY2Nlc3NpYmxlKTsKICAgICAgICBsZXQgZmlsZSA9IGRpci5qb2luKCJtb2NrLmRiIik7CiAgICAgICAgYXNzZXJ0X2VxIShzdG9yYWdlX3Byb2JlKCZmaWxlLCBmYWxzZSksIFByb2JlOjpNaXNzaW5nKTsKICAgICAgICBhc3NlcnQhKCFmaWxlLmV4aXN0cygpKTsKICAgICAgICBmczo6d3JpdGUoJmZpbGUsIFtdKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKHN0b3JhZ2VfcHJvYmUoJmZpbGUsIGZhbHNlKSwgUHJvYmU6OkVtcHR5KTsKICAgICAgICBmczo6d3JpdGUoJmZpbGUsIGIiZml4dHVyZSIpLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9lcSEoc3RvcmFnZV9wcm9iZSgmZmlsZSwgZmFsc2UpLCBQcm9iZTo6Rm91bmQpOwogICAgICAgIGFzc2VydF9lcSEoc3RvcmFnZV9wcm9iZSgmZmlsZSwgdHJ1ZSksIFByb2JlOjpJbmFjY2Vzc2libGUpOwogICAgICAgIGFzc2VydF9lcSEoZnM6OnJlYWQoJmZpbGUpLnVud3JhcCgpLCBiImZpeHR1cmUiKTsKICAgICAgICBmczo6cmVtb3ZlX2ZpbGUoZmlsZSkudW53cmFwKCk7CiAgICAgICAgZnM6OnJlbW92ZV9kaXIoZGlyKS51bndyYXAoKTsKICAgIH0KfQo=
+//! On-demand read-only checks. Never open an account file or database.
+use serde::Serialize;
+use std::{fs, io::ErrorKind, path::Path, process::Stdio, time::Duration};
+use tokio::{process::Command, time::timeout};
+use wb_switch_core::modules::{config, edition::Edition};
+
+#[derive(Debug, Serialize, PartialEq)]
+#[serde(rename_all = "camelCase")]
+enum Probe {
+    Found,
+    Missing,
+    Empty,
+    Inaccessible,
+    Unknown,
+}
+
+#[derive(Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct Environment {
+    os: &'static str,
+    os_version: Option<String>,
+    version: &'static str,
+    store: Probe,
+    domestic_db: Probe,
+    international_db: Probe,
+    github_cli: Probe,
+}
+
+fn storage_probe(path: &Path, directory: bool) -> Probe {
+    match fs::metadata(path) {
+        Err(error) if error.kind() == ErrorKind::NotFound => Probe::Missing,
+        Err(_) => Probe::Inaccessible,
+        Ok(meta) if directory && meta.is_dir() && fs::read_dir(path).is_ok() => Probe::Found,
+        Ok(meta) if !directory && meta.is_file() => {
+            if meta.len() > 0 {
+                Probe::Found
+            } else {
+                Probe::Empty
+            }
+        }
+        _ => Probe::Inaccessible,
+    }
+}
+
+#[cfg(windows)]
+fn os_version() -> Option<String> {
+    use winreg::{enums::HKEY_LOCAL_MACHINE, RegKey};
+    let key = RegKey::predef(HKEY_LOCAL_MACHINE)
+        .open_subkey(r"SOFTWARE\Microsoft\Windows NT\CurrentVersion")
+        .ok()?;
+    let build: String = key.get_value("CurrentBuildNumber").ok()?;
+    Some(build.parse::<u32>().ok()?.to_string())
+}
+
+#[cfg(not(windows))]
+fn os_version() -> Option<String> {
+    #[cfg(target_os = "macos")]
+    let release = {
+        let output = std::process::Command::new("/usr/bin/sw_vers")
+            .arg("-productVersion")
+            .output()
+            .ok()?;
+        if !output.status.success() {
+            return None;
+        }
+        String::from_utf8(output.stdout).ok()?
+    };
+    #[cfg(not(target_os = "macos"))]
+    let release = fs::read_to_string("/proc/sys/kernel/osrelease").ok()?;
+    // Kernel suffixes can include machine-specific build names.
+    let version = release.trim().split('-').next()?;
+    version
+        .split('.')
+        .all(|part| part.parse::<u32>().is_ok())
+        .then(|| version.to_owned())
+}
+
+async fn github_cli() -> Probe {
+    let mut cmd = Command::new(crate::companion_star::github_cli());
+    cmd.arg("--version")
+        .env("GH_PROMPT_DISABLED", "1")
+        .env("GH_NO_UPDATE_NOTIFIER", "1")
+        .env_remove("GH_TOKEN")
+        .env_remove("GITHUB_TOKEN")
+        .stdin(Stdio::null())
+        .stdout(Stdio::null())
+        .stderr(Stdio::null())
+        .kill_on_drop(true);
+    #[cfg(windows)]
+    cmd.creation_flags(0x0800_0000); // CREATE_NO_WINDOW
+    match timeout(Duration::from_secs(3), cmd.status()).await {
+        Ok(Ok(status)) if status.success() => Probe::Found,
+        Ok(Err(error)) if error.kind() == ErrorKind::NotFound => Probe::Missing,
+        _ => Probe::Unknown,
+    }
+}
+
+#[tauri::command]
+pub async fn get_environment_diagnostics(window: tauri::WebviewWindow) -> Option<Environment> {
+    if !cfg!(desktop) || window.label() != "main" || crate::is_screenshot_demo() {
+        return None;
+    }
+    let native = tauri::async_runtime::spawn_blocking(|| Environment {
+        os: std::env::consts::OS,
+        os_version: os_version(),
+        version: env!("CARGO_PKG_VERSION"),
+        store: storage_probe(&config::store_dir(), true),
+        domestic_db: storage_probe(&Edition::Domestic.db_path(), false),
+        international_db: storage_probe(&Edition::International.db_path(), false),
+        github_cli: Probe::Unknown,
+    });
+    let cli = github_cli().await;
+    let mut result = native.await.ok()?;
+    result.github_cli = cli;
+    Some(result)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn metadata_checks_never_create_missing_files_or_change_existing_files() {
+        let dir = std::env::temp_dir().join(format!("diagnostics-{}", uuid::Uuid::new_v4()));
+        assert_eq!(storage_probe(&dir, true), Probe::Missing);
+        fs::create_dir(&dir).unwrap();
+        assert_eq!(storage_probe(&dir, true), Probe::Found);
+        assert_eq!(storage_probe(&dir, false), Probe::Inaccessible);
+        let file = dir.join("mock.db");
+        assert_eq!(storage_probe(&file, false), Probe::Missing);
+        assert!(!file.exists());
+        fs::write(&file, []).unwrap();
+        assert_eq!(storage_probe(&file, false), Probe::Empty);
+        fs::write(&file, b"fixture").unwrap();
+        assert_eq!(storage_probe(&file, false), Probe::Found);
+        assert_eq!(storage_probe(&file, true), Probe::Inaccessible);
+        assert_eq!(fs::read(&file).unwrap(), b"fixture");
+        fs::remove_file(file).unwrap();
+        fs::remove_dir(dir).unwrap();
+    }
+}

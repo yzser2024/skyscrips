@@ -1,1 +1,32 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgdXNlUHJpdmFjeU1vZGUgfSBmcm9tICJAL3N0b3Jlcy9wcml2YWN5IjsKCmV4cG9ydCBpbnRlcmZhY2UgUHJpdmFjeU92ZXJsYXlQcm9wcyB7CiAgb3Blbj86IGJvb2xlYW47CiAgZGVmYXVsdE9wZW4/OiBib29sZWFuOwogIG9uT3BlbkNoYW5nZT86IChvcGVuOiBib29sZWFuKSA9PiB2b2lkOwogIC8qKiBPbmx5IGNvbnRlbnQgYXVkaXRlZCB0byBleGNsdWRlIG5hbWVzLCBjcmVkZW50aWFscywgcGF0aHMgYW5kIHJhdyBlcnJvcnMuICovCiAgcHJpdmFjeVNhZmU/OiBib29sZWFuOwp9CgovLyBSYWRpeCBwb3J0YWxzIGxpdmUgb3V0c2lkZSB0aGUgaW5lcnQgd29ya3NwYWNlLiBDbG9zZSB0aGVtIHRocm91Z2ggdGhlaXIgUm9vdAovLyByYXRoZXIgdGhhbiBoaWRpbmcgcG9ydGFsIERPTSwgd2hpY2ggd291bGQgbGVhdmUgbW9kYWwgc2Nyb2xsL2ZvY3VzIGxvY2tzLgpleHBvcnQgZnVuY3Rpb24gdXNlUHJpdmFjeU92ZXJsYXkoeyBvcGVuLCBkZWZhdWx0T3Blbiwgb25PcGVuQ2hhbmdlLCBwcml2YWN5U2FmZSA9IGZhbHNlIH06IFByaXZhY3lPdmVybGF5UHJvcHMpIHsKICBjb25zdCBwcml2YWN5ID0gdXNlUHJpdmFjeU1vZGUoKTsKICBjb25zdCBibG9ja2VkID0gcHJpdmFjeSAmJiAhcHJpdmFjeVNhZmU7CiAgY29uc3QgW2ludGVybmFsT3Blbiwgc2V0SW50ZXJuYWxPcGVuXSA9IHVzZVN0YXRlKGRlZmF1bHRPcGVuID8/IGZhbHNlKTsKICBjb25zdCBjdXJyZW50ID0gb3BlbiA/PyBpbnRlcm5hbE9wZW47CiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGlmICghYmxvY2tlZCkgcmV0dXJuOwogICAgc2V0SW50ZXJuYWxPcGVuKGZhbHNlKTsKICAgIGlmIChvcGVuKSBvbk9wZW5DaGFuZ2U/LihmYWxzZSk7CiAgfSwgW2Jsb2NrZWQsIG9wZW4sIG9uT3BlbkNoYW5nZV0pOwogIHJldHVybiB7CiAgICBvcGVuOiBibG9ja2VkID8gZmFsc2UgOiBjdXJyZW50LAogICAgb25PcGVuQ2hhbmdlKG5leHQ6IGJvb2xlYW4pIHsKICAgICAgaWYgKGJsb2NrZWQgJiYgbmV4dCkgcmV0dXJuOwogICAgICBzZXRJbnRlcm5hbE9wZW4obmV4dCk7CiAgICAgIG9uT3BlbkNoYW5nZT8uKG5leHQpOwogICAgfSwKICB9Owp9Cg==
+import { useEffect, useState } from "react";
+import { usePrivacyMode } from "@/stores/privacy";
+
+export interface PrivacyOverlayProps {
+  open?: boolean;
+  defaultOpen?: boolean;
+  onOpenChange?: (open: boolean) => void;
+  /** Only content audited to exclude names, credentials, paths and raw errors. */
+  privacySafe?: boolean;
+}
+
+// Radix portals live outside the inert workspace. Close them through their Root
+// rather than hiding portal DOM, which would leave modal scroll/focus locks.
+export function usePrivacyOverlay({ open, defaultOpen, onOpenChange, privacySafe = false }: PrivacyOverlayProps) {
+  const privacy = usePrivacyMode();
+  const blocked = privacy && !privacySafe;
+  const [internalOpen, setInternalOpen] = useState(defaultOpen ?? false);
+  const current = open ?? internalOpen;
+  useEffect(() => {
+    if (!blocked) return;
+    setInternalOpen(false);
+    if (open) onOpenChange?.(false);
+  }, [blocked, open, onOpenChange]);
+  return {
+    open: blocked ? false : current,
+    onOpenChange(next: boolean) {
+      if (blocked && next) return;
+      setInternalOpen(next);
+      onOpenChange?.(next);
+    },
+  };
+}

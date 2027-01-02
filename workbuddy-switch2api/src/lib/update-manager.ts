@@ -1,1 +1,178 @@
-aW1wb3J0IHsgY3JlYXRlU3RvcmUgfSBmcm9tICJ6dXN0YW5kL3ZhbmlsbGEiOwppbXBvcnQgdHlwZSB7IERvd25sb2FkRXZlbnQgfSBmcm9tICJAdGF1cmktYXBwcy9wbHVnaW4tdXBkYXRlciI7CmltcG9ydCB0eXBlIHsgVXBkYXRlSW5mbyB9IGZyb20gIi4vdHlwZXMiOwoKZXhwb3J0IHR5cGUgVXBkYXRlUGhhc2UgPSAiaWRsZSIgfCAiY2hlY2tpbmciIHwgImRvd25sb2FkaW5nIiB8ICJ2ZXJpZnlpbmciIHwgInJlYWR5IiB8ICJpbnN0YWxsaW5nIiB8ICJpbnN0YWxsZWQiIHwgImVycm9yIjsKCmV4cG9ydCBpbnRlcmZhY2UgVXBkYXRlUGFja2FnZSB7CiAgdmVyc2lvbjogc3RyaW5nOwogIGN1cnJlbnRWZXJzaW9uOiBzdHJpbmc7CiAgYm9keT86IHN0cmluZzsKICBkb3dubG9hZDogKG9uRXZlbnQ6IChldmVudDogRG93bmxvYWRFdmVudCkgPT4gdm9pZCwgb3B0aW9uczogeyB0aW1lb3V0OiBudW1iZXIgfSkgPT4gUHJvbWlzZTx2b2lkPjsKICBpbnN0YWxsOiAoKSA9PiBQcm9taXNlPHZvaWQ+OwogIGNsb3NlOiAoKSA9PiBQcm9taXNlPHZvaWQ+Owp9CgppbnRlcmZhY2UgVXBkYXRlRGVwZW5kZW5jaWVzIHsKICBjaGVjazogKHByb3h5Pzogc3RyaW5nLCBmb3JjZT86IGJvb2xlYW4pID0+IFByb21pc2U8VXBkYXRlSW5mbz47CiAgcGFja2FnZTogKHByb3h5Pzogc3RyaW5nKSA9PiBQcm9taXNlPFVwZGF0ZVBhY2thZ2UgfCBudWxsPjsKICBub3c/OiAoKSA9PiBudW1iZXI7Cn0KCmV4cG9ydCBpbnRlcmZhY2UgVXBkYXRlU3RhdGUgewogIGluZm86IFVwZGF0ZUluZm8gfCBudWxsOwogIHBoYXNlOiBVcGRhdGVQaGFzZTsKICBjaGVja2luZzogYm9vbGVhbjsKICBlcnJvcjogc3RyaW5nIHwgbnVsbDsKICBjaGVja0Vycm9yOiBzdHJpbmcgfCBudWxsOwogIHJlY2VpdmVkOiBudW1iZXI7CiAgdG90YWw6IG51bWJlcjsKICBsYXN0Q2hlY2tlZDogbnVtYmVyOwogIG9wZW46IGJvb2xlYW47CiAgcHJveHk/OiBzdHJpbmc7CiAgc2hvdzogKCkgPT4gdm9pZDsKICBoaWRlOiAoKSA9PiB2b2lkOwogIGNoZWNrOiAocHJveHk/OiBzdHJpbmcsIGZvcmNlPzogYm9vbGVhbikgPT4gUHJvbWlzZTx2b2lkPjsKICBkb3dubG9hZDogKCkgPT4gUHJvbWlzZTx2b2lkPjsKICBpbnN0YWxsOiAoKSA9PiBQcm9taXNlPHZvaWQ+Owp9CgpleHBvcnQgZnVuY3Rpb24gdXBkYXRlQnVzeShwaGFzZTogVXBkYXRlUGhhc2UpIHsKICByZXR1cm4gcGhhc2UgPT09ICJjaGVja2luZyIgfHwgcGhhc2UgPT09ICJkb3dubG9hZGluZyIgfHwgcGhhc2UgPT09ICJ2ZXJpZnlpbmciIHx8IHBoYXNlID09PSAiaW5zdGFsbGluZyI7Cn0KCmV4cG9ydCBmdW5jdGlvbiBkb3dubG9hZFBlcmNlbnQocmVjZWl2ZWQ6IG51bWJlciwgdG90YWw6IG51bWJlcik6IG51bWJlciB8IHVuZGVmaW5lZCB7CiAgcmV0dXJuIHRvdGFsID4gMCA/IE1hdGgubWluKDEwMCwgTWF0aC5tYXgoMCwgTWF0aC5mbG9vcihyZWNlaXZlZCAvIHRvdGFsICogMTAwKSkpIDogdW5kZWZpbmVkOwp9Cgpjb25zdCBlcnJvclRleHQgPSAoZXJyb3I6IHVua25vd24pID0+IGVycm9yIGluc3RhbmNlb2YgRXJyb3IgPyBlcnJvci5tZXNzYWdlIDogU3RyaW5nKGVycm9yKTsKCi8qKiBPd25zIHRoZSBuYXRpdmUgdXBkYXRlIHJlc291cmNlIGluZGVwZW5kZW50bHkgb2YgcGFnZXMgYW5kIGRpYWxvZ3MuICovCmV4cG9ydCBmdW5jdGlvbiBjcmVhdGVVcGRhdGVNYW5hZ2VyKGRlcHM6IFVwZGF0ZURlcGVuZGVuY2llcykgewogIGxldCBjYW5kaWRhdGU6IFVwZGF0ZVBhY2thZ2UgfCBudWxsID0gbnVsbDsKICBsZXQgb3BlcmF0aW9uOiBQcm9taXNlPHZvaWQ+IHwgdW5kZWZpbmVkOwogIGxldCBjaGVja1NlcXVlbmNlID0gMDsKICBsZXQgY2hlY2tSZXF1ZXN0OiB7IHByb3h5Pzogc3RyaW5nOyBmb3JjZTogYm9vbGVhbjsgcHJvbWlzZTogUHJvbWlzZTx2b2lkPiB9IHwgdW5kZWZpbmVkOwogIGNvbnN0IG5vdyA9IGRlcHMubm93ID8/IERhdGUubm93OwoKICBjb25zdCBzdG9yZSA9IGNyZWF0ZVN0b3JlPFVwZGF0ZVN0YXRlPigoc2V0LCBnZXQpID0+ICh7CiAgICBpbmZvOiBudWxsLAogICAgcGhhc2U6ICJpZGxlIiwKICAgIGNoZWNraW5nOiBmYWxzZSwKICAgIGVycm9yOiBudWxsLAogICAgY2hlY2tFcnJvcjogbnVsbCwKICAgIHJlY2VpdmVkOiAwLAogICAgdG90YWw6IDAsCiAgICBsYXN0Q2hlY2tlZDogMCwKICAgIG9wZW46IGZhbHNlLAogICAgc2hvdzogKCkgPT4gc2V0KHsgb3BlbjogdHJ1ZSB9KSwKICAgIGhpZGU6ICgpID0+IHNldCh7IG9wZW46IGZhbHNlIH0pLAogICAgY2hlY2socHJveHksIGZvcmNlID0gZmFsc2UpIHsKICAgICAgY29uc3QgcGhhc2UgPSBnZXQoKS5waGFzZTsKICAgICAgaWYgKG9wZXJhdGlvbiB8fCBwaGFzZSA9PT0gInJlYWR5IiB8fCBwaGFzZSA9PT0gImluc3RhbGxlZCIpIHJldHVybiBQcm9taXNlLnJlc29sdmUoKTsKICAgICAgaWYgKGNoZWNrUmVxdWVzdCAmJiBjaGVja1JlcXVlc3QucHJveHkgPT09IHByb3h5ICYmIChjaGVja1JlcXVlc3QuZm9yY2UgfHwgIWZvcmNlKSkgcmV0dXJuIGNoZWNrUmVxdWVzdC5wcm9taXNlOwogICAgICBjb25zdCBzZXF1ZW5jZSA9ICsrY2hlY2tTZXF1ZW5jZTsKICAgICAgY29uc3QgcHJvbWlzZSA9IFByb21pc2UucmVzb2x2ZSgpLnRoZW4oYXN5bmMgKCkgPT4gewogICAgICAgIHRyeSB7CiAgICAgICAgICBjb25zdCBpbmZvID0gYXdhaXQgZGVwcy5jaGVjayhwcm94eSwgZm9yY2UpOwogICAgICAgICAgaWYgKHNlcXVlbmNlICE9PSBjaGVja1NlcXVlbmNlKSByZXR1cm47CiAgICAgICAgICBpZiAoIWluZm8ub2spIHRocm93IG5ldyBFcnJvcihpbmZvLm1lc3NhZ2UgfHwgaW5mby5lcnJvciB8fCAi5qOA5p+l5pu05paw5aSx6LSl77yM6K+35qOA5p+l572R57uc5ZKM5pu05paw5Luj55CG6K6+572uIik7CiAgICAgICAgICBzZXQoeyBpbmZvLCBwcm94eSwgcGhhc2U6ICJpZGxlIiwgZXJyb3I6IG51bGwsIGxhc3RDaGVja2VkOiBub3coKSB9KTsKICAgICAgICB9IGNhdGNoIChlcnJvcikgewogICAgICAgICAgaWYgKHNlcXVlbmNlID09PSBjaGVja1NlcXVlbmNlKSBzZXQoeyBjaGVja0Vycm9yOiBlcnJvclRleHQoZXJyb3IpLCBsYXN0Q2hlY2tlZDogbm93KCkgfSk7CiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgIGlmIChzZXF1ZW5jZSA9PT0gY2hlY2tTZXF1ZW5jZSkgewogICAgICAgICAgICBjaGVja1JlcXVlc3QgPSB1bmRlZmluZWQ7CiAgICAgICAgICAgIHNldCh7IGNoZWNraW5nOiBmYWxzZSB9KTsKICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIH0pOwogICAgICBjaGVja1JlcXVlc3QgPSB7IHByb3h5LCBmb3JjZSwgcHJvbWlzZSB9OwogICAgICAvLyBTdWJzY3JpYmVycyBydW4gc3luY2hyb25vdXNseSwgc28gcmVzZXJ2ZSB0aGUgcmVxdWVzdCBiZWZvcmUgcHVibGlzaGluZyBpdC4KICAgICAgc2V0KHsgY2hlY2tpbmc6IHRydWUsIGNoZWNrRXJyb3I6IG51bGwgfSk7CiAgICAgIHJldHVybiBwcm9taXNlOwogICAgfSwKICAgIGRvd25sb2FkKCkgewogICAgICBpZiAob3BlcmF0aW9uKSByZXR1cm4gb3BlcmF0aW9uOwogICAgICBpZiAoZ2V0KCkucGhhc2UgPT09ICJyZWFkeSIgfHwgZ2V0KCkucGhhc2UgPT09ICJpbnN0YWxsZWQiKSByZXR1cm4gUHJvbWlzZS5yZXNvbHZlKCk7CiAgICAgIC8vIEFuIG9sZGVyIHZlcnNpb24gY2hlY2sgbXVzdCBub3QgcmVwbGFjZSBtZXRhZGF0YSBmb3IgYSBkb3dubG9hZCBpbiBwcm9ncmVzcy4KICAgICAgKytjaGVja1NlcXVlbmNlOwogICAgICBjaGVja1JlcXVlc3QgPSB1bmRlZmluZWQ7CiAgICAgIGNvbnN0IHByb3h5ID0gZ2V0KCkucHJveHk7CiAgICAgIG9wZXJhdGlvbiA9IFByb21pc2UucmVzb2x2ZSgpLnRoZW4oYXN5bmMgKCkgPT4gewogICAgICAgIHRyeSB7CiAgICAgICAgICBjb25zdCBwcmV2aW91c0NhbmRpZGF0ZSA9IGNhbmRpZGF0ZTsKICAgICAgICAgIGNhbmRpZGF0ZSA9IG51bGw7CiAgICAgICAgICBhd2FpdCBwcmV2aW91c0NhbmRpZGF0ZT8uY2xvc2UoKS5jYXRjaCgoKSA9PiB7fSk7CiAgICAgICAgICBjb25zdCB1cGRhdGUgPSBhd2FpdCBkZXBzLnBhY2thZ2UocHJveHkpOwogICAgICAgICAgaWYgKCF1cGRhdGUpIHRocm93IG5ldyBFcnJvcigi5Y+R546w5paw54mI5pys77yM5L2GIEdpdEh1YiBSZWxlYXNlIOaaguaXoOWPr+eUqOeahOetvuWQjeabtOaWsOWMhSIpOwogICAgICAgICAgY2FuZGlkYXRlID0gdXBkYXRlOwogICAgICAgICAgY29uc3QgcHJldmlvdXMgPSBnZXQoKS5pbmZvOwogICAgICAgICAgY29uc3Qgc2FtZVZlcnNpb24gPSBwcmV2aW91cz8ubGF0ZXN0Py5yZXBsYWNlKC9edi8sICIiKSA9PT0gdXBkYXRlLnZlcnNpb24ucmVwbGFjZSgvXnYvLCAiIik7CiAgICAgICAgICBzZXQoewogICAgICAgICAgICBpbmZvOiB7CiAgICAgICAgICAgICAgb2s6IHRydWUsIGhhc1VwZGF0ZTogdHJ1ZSwgY3VycmVudDogdXBkYXRlLmN1cnJlbnRWZXJzaW9uLAogICAgICAgICAgICAgIGxhdGVzdDogdXBkYXRlLnZlcnNpb24sIGxhdGVzdFRhZzogInYiICsgdXBkYXRlLnZlcnNpb24ucmVwbGFjZSgvXnYvLCAiIiksCiAgICAgICAgICAgICAgcmVsZWFzZU5hbWU6IHNhbWVWZXJzaW9uID8gcHJldmlvdXM/LnJlbGVhc2VOYW1lIDogdW5kZWZpbmVkLAogICAgICAgICAgICAgIG5vdGVzOiB1cGRhdGUuYm9keSB8fCAoc2FtZVZlcnNpb24gPyBwcmV2aW91cz8ubm90ZXMgOiAiIiksCiAgICAgICAgICAgICAgcmVsZWFzZVVybDogc2FtZVZlcnNpb24gPyBwcmV2aW91cz8ucmVsZWFzZVVybCA6IHVuZGVmaW5lZCwKICAgICAgICAgICAgICBwdWJsaXNoZWRBdDogc2FtZVZlcnNpb24gPyBwcmV2aW91cz8ucHVibGlzaGVkQXQgOiB1bmRlZmluZWQsCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIHBoYXNlOiAiZG93bmxvYWRpbmciLAogICAgICAgICAgfSk7CiAgICAgICAgICBsZXQgYWNjZXB0aW5nRXZlbnRzID0gdHJ1ZTsKICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgIGF3YWl0IHVwZGF0ZS5kb3dubG9hZChldmVudCA9PiB7CiAgICAgICAgICAgICAgaWYgKCFhY2NlcHRpbmdFdmVudHMgfHwgY2FuZGlkYXRlICE9PSB1cGRhdGUpIHJldHVybjsKICAgICAgICAgICAgICBpZiAoZXZlbnQuZXZlbnQgPT09ICJTdGFydGVkIikgewogICAgICAgICAgICAgICAgY29uc3QgbGVuZ3RoID0gZXZlbnQuZGF0YS5jb250ZW50TGVuZ3RoOwogICAgICAgICAgICAgICAgc2V0KHsgdG90YWw6IHR5cGVvZiBsZW5ndGggPT09ICJudW1iZXIiICYmIE51bWJlci5pc0Zpbml0ZShsZW5ndGgpICYmIGxlbmd0aCA+IDAgPyBsZW5ndGggOiAwLCByZWNlaXZlZDogMCB9KTsKICAgICAgICAgICAgICB9IGVsc2UgaWYgKGV2ZW50LmV2ZW50ID09PSAiUHJvZ3Jlc3MiKSB7CiAgICAgICAgICAgICAgICBjb25zdCBsZW5ndGggPSBldmVudC5kYXRhLmNodW5rTGVuZ3RoOwogICAgICAgICAgICAgICAgaWYgKE51bWJlci5pc0Zpbml0ZShsZW5ndGgpICYmIGxlbmd0aCA+IDApIHNldChzdGF0ZSA9PiAoeyByZWNlaXZlZDogc3RhdGUucmVjZWl2ZWQgKyBsZW5ndGggfSkpOwogICAgICAgICAgICAgIH0gZWxzZSBpZiAoZXZlbnQuZXZlbnQgPT09ICJGaW5pc2hlZCIpIHsKICAgICAgICAgICAgICAgIGFjY2VwdGluZ0V2ZW50cyA9IGZhbHNlOwogICAgICAgICAgICAgICAgc2V0KHsgcGhhc2U6ICJ2ZXJpZnlpbmciIH0pOwogICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSwgeyB0aW1lb3V0OiAzMCAqIDYwICogMTAwMCB9KTsKICAgICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIC8vIE5hdGl2ZSBjaGFubmVscyBjYW4gc3RpbGwgZGVsaXZlciBxdWV1ZWQgZXZlbnRzIGFmdGVyIHRoZWlyIGNvbW1hbmQgc2V0dGxlcy4KICAgICAgICAgICAgYWNjZXB0aW5nRXZlbnRzID0gZmFsc2U7CiAgICAgICAgICB9CiAgICAgICAgICAvLyBGaW5pc2hlZCBwcmVjZWRlcyBuYXRpdmUgc2lnbmF0dXJlIHZlcmlmaWNhdGlvbi4gT25seSByZXNvbHV0aW9uIG1lYW5zIHJlYWR5LgogICAgICAgICAgc2V0KHsgcGhhc2U6ICJyZWFkeSIsIGVycm9yOiBudWxsIH0pOwogICAgICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgICAgICBjb25zdCBmYWlsZWQgPSBjYW5kaWRhdGU7CiAgICAgICAgICBjYW5kaWRhdGUgPSBudWxsOwogICAgICAgICAgYXdhaXQgZmFpbGVkPy5jbG9zZSgpLmNhdGNoKCgpID0+IHt9KTsKICAgICAgICAgIHNldCh7IHBoYXNlOiAiZXJyb3IiLCBlcnJvcjogZXJyb3JUZXh0KGVycm9yKSB9KTsKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgb3BlcmF0aW9uID0gdW5kZWZpbmVkOwogICAgICAgIH0KICAgICAgfSk7CiAgICAgIHNldCh7IHBoYXNlOiAiY2hlY2tpbmciLCBlcnJvcjogbnVsbCwgY2hlY2tpbmc6IGZhbHNlLCByZWNlaXZlZDogMCwgdG90YWw6IDAgfSk7CiAgICAgIHJldHVybiBvcGVyYXRpb247CiAgICB9LAogICAgaW5zdGFsbCgpIHsKICAgICAgaWYgKG9wZXJhdGlvbikgcmV0dXJuIG9wZXJhdGlvbjsKICAgICAgaWYgKGdldCgpLnBoYXNlICE9PSAicmVhZHkiIHx8ICFjYW5kaWRhdGUpIHJldHVybiBQcm9taXNlLnJlc29sdmUoKTsKICAgICAgY29uc3QgdXBkYXRlID0gY2FuZGlkYXRlOwogICAgICBvcGVyYXRpb24gPSBQcm9taXNlLnJlc29sdmUoKS50aGVuKGFzeW5jICgpID0+IHsKICAgICAgICB0cnkgewogICAgICAgICAgYXdhaXQgdXBkYXRlLmluc3RhbGwoKTsKICAgICAgICAgIGNhbmRpZGF0ZSA9IG51bGw7CiAgICAgICAgICBhd2FpdCB1cGRhdGUuY2xvc2UoKS5jYXRjaCgoKSA9PiB7fSk7CiAgICAgICAgICBzZXQoeyBwaGFzZTogImluc3RhbGxlZCIgfSk7CiAgICAgICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICAgIC8vIEtlZXAgdGhlIHZlcmlmaWVkIHBhY2thZ2Ugc28gaW5zdGFsbGF0aW9uIGNhbiBiZSByZXRyaWVkIHdpdGhvdXQgcmVkb3dubG9hZGluZy4KICAgICAgICAgIHNldCh7IHBoYXNlOiAicmVhZHkiLCBlcnJvcjogZXJyb3JUZXh0KGVycm9yKSB9KTsKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgb3BlcmF0aW9uID0gdW5kZWZpbmVkOwogICAgICAgIH0KICAgICAgfSk7CiAgICAgIHNldCh7IHBoYXNlOiAiaW5zdGFsbGluZyIsIGVycm9yOiBudWxsIH0pOwogICAgICByZXR1cm4gb3BlcmF0aW9uOwogICAgfSwKICB9KSk7CiAgcmV0dXJuIHN0b3JlOwp9Cg==
+import { createStore } from "zustand/vanilla";
+import type { DownloadEvent } from "@tauri-apps/plugin-updater";
+import type { UpdateInfo } from "./types";
+
+export type UpdatePhase = "idle" | "checking" | "downloading" | "verifying" | "ready" | "installing" | "installed" | "error";
+
+export interface UpdatePackage {
+  version: string;
+  currentVersion: string;
+  body?: string;
+  download: (onEvent: (event: DownloadEvent) => void, options: { timeout: number }) => Promise<void>;
+  install: () => Promise<void>;
+  close: () => Promise<void>;
+}
+
+interface UpdateDependencies {
+  check: (proxy?: string, force?: boolean) => Promise<UpdateInfo>;
+  package: (proxy?: string) => Promise<UpdatePackage | null>;
+  now?: () => number;
+}
+
+export interface UpdateState {
+  info: UpdateInfo | null;
+  phase: UpdatePhase;
+  checking: boolean;
+  error: string | null;
+  checkError: string | null;
+  received: number;
+  total: number;
+  lastChecked: number;
+  open: boolean;
+  proxy?: string;
+  show: () => void;
+  hide: () => void;
+  check: (proxy?: string, force?: boolean) => Promise<void>;
+  download: () => Promise<void>;
+  install: () => Promise<void>;
+}
+
+export function updateBusy(phase: UpdatePhase) {
+  return phase === "checking" || phase === "downloading" || phase === "verifying" || phase === "installing";
+}
+
+export function downloadPercent(received: number, total: number): number | undefined {
+  return total > 0 ? Math.min(100, Math.max(0, Math.floor(received / total * 100))) : undefined;
+}
+
+const errorText = (error: unknown) => error instanceof Error ? error.message : String(error);
+
+/** Owns the native update resource independently of pages and dialogs. */
+export function createUpdateManager(deps: UpdateDependencies) {
+  let candidate: UpdatePackage | null = null;
+  let operation: Promise<void> | undefined;
+  let checkSequence = 0;
+  let checkRequest: { proxy?: string; force: boolean; promise: Promise<void> } | undefined;
+  const now = deps.now ?? Date.now;
+
+  const store = createStore<UpdateState>((set, get) => ({
+    info: null,
+    phase: "idle",
+    checking: false,
+    error: null,
+    checkError: null,
+    received: 0,
+    total: 0,
+    lastChecked: 0,
+    open: false,
+    show: () => set({ open: true }),
+    hide: () => set({ open: false }),
+    check(proxy, force = false) {
+      const phase = get().phase;
+      if (operation || phase === "ready" || phase === "installed") return Promise.resolve();
+      if (checkRequest && checkRequest.proxy === proxy && (checkRequest.force || !force)) return checkRequest.promise;
+      const sequence = ++checkSequence;
+      const promise = Promise.resolve().then(async () => {
+        try {
+          const info = await deps.check(proxy, force);
+          if (sequence !== checkSequence) return;
+          if (!info.ok) throw new Error(info.message || info.error || "检查更新失败，请检查网络和更新代理设置");
+          set({ info, proxy, phase: "idle", error: null, lastChecked: now() });
+        } catch (error) {
+          if (sequence === checkSequence) set({ checkError: errorText(error), lastChecked: now() });
+        } finally {
+          if (sequence === checkSequence) {
+            checkRequest = undefined;
+            set({ checking: false });
+          }
+        }
+      });
+      checkRequest = { proxy, force, promise };
+      // Subscribers run synchronously, so reserve the request before publishing it.
+      set({ checking: true, checkError: null });
+      return promise;
+    },
+    download() {
+      if (operation) return operation;
+      if (get().phase === "ready" || get().phase === "installed") return Promise.resolve();
+      // An older version check must not replace metadata for a download in progress.
+      ++checkSequence;
+      checkRequest = undefined;
+      const proxy = get().proxy;
+      operation = Promise.resolve().then(async () => {
+        try {
+          const previousCandidate = candidate;
+          candidate = null;
+          await previousCandidate?.close().catch(() => {});
+          const update = await deps.package(proxy);
+          if (!update) throw new Error("发现新版本，但 GitHub Release 暂无可用的签名更新包");
+          candidate = update;
+          const previous = get().info;
+          const sameVersion = previous?.latest?.replace(/^v/, "") === update.version.replace(/^v/, "");
+          set({
+            info: {
+              ok: true, hasUpdate: true, current: update.currentVersion,
+              latest: update.version, latestTag: "v" + update.version.replace(/^v/, ""),
+              releaseName: sameVersion ? previous?.releaseName : undefined,
+              notes: update.body || (sameVersion ? previous?.notes : ""),
+              releaseUrl: sameVersion ? previous?.releaseUrl : undefined,
+              publishedAt: sameVersion ? previous?.publishedAt : undefined,
+            },
+            phase: "downloading",
+          });
+          let acceptingEvents = true;
+          try {
+            await update.download(event => {
+              if (!acceptingEvents || candidate !== update) return;
+              if (event.event === "Started") {
+                const length = event.data.contentLength;
+                set({ total: typeof length === "number" && Number.isFinite(length) && length > 0 ? length : 0, received: 0 });
+              } else if (event.event === "Progress") {
+                const length = event.data.chunkLength;
+                if (Number.isFinite(length) && length > 0) set(state => ({ received: state.received + length }));
+              } else if (event.event === "Finished") {
+                acceptingEvents = false;
+                set({ phase: "verifying" });
+              }
+            }, { timeout: 30 * 60 * 1000 });
+          } finally {
+            // Native channels can still deliver queued events after their command settles.
+            acceptingEvents = false;
+          }
+          // Finished precedes native signature verification. Only resolution means ready.
+          set({ phase: "ready", error: null });
+        } catch (error) {
+          const failed = candidate;
+          candidate = null;
+          await failed?.close().catch(() => {});
+          set({ phase: "error", error: errorText(error) });
+        } finally {
+          operation = undefined;
+        }
+      });
+      set({ phase: "checking", error: null, checking: false, received: 0, total: 0 });
+      return operation;
+    },
+    install() {
+      if (operation) return operation;
+      if (get().phase !== "ready" || !candidate) return Promise.resolve();
+      const update = candidate;
+      operation = Promise.resolve().then(async () => {
+        try {
+          await update.install();
+          candidate = null;
+          await update.close().catch(() => {});
+          set({ phase: "installed" });
+        } catch (error) {
+          // Keep the verified package so installation can be retried without redownloading.
+          set({ phase: "ready", error: errorText(error) });
+        } finally {
+          operation = undefined;
+        }
+      });
+      set({ phase: "installing", error: null });
+      return operation;
+    },
+  }));
+  return store;
+}

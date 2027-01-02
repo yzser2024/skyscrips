@@ -1,1 +1,226 @@
-dXNlIHN1cGVyOjoqOwp1c2Ugc3RkOjpmczsKCmZuIGZpeHR1cmUoKSAtPiAocHJveHk6OkVuZHBvaW50LCBJbXBvcnRSZXF1ZXN0KSB7CiAgICBsZXQgZXAgPSBwcm94eTo6RW5kcG9pbnQgewogICAgICAgIGVuYWJsZWQ6IHRydWUsCiAgICAgICAgbGlzdGVuOiAiMC4wLjAuMDoxNzg2MyIuaW50bygpLAogICAgICAgIGFwaV9rZXk6ICJ0ZXN0LW1haW4iLmludG8oKSwKICAgICAgICBhcGlfa2V5czogdmVjIVsKICAgICAgICAgICAgcHJveHk6OkFwaUtleUVudHJ5IHsga2V5OiAidGVzdC1saW1pdGVkIi5pbnRvKCksIG1vZGVsczogdmVjIVsiZGVtby0qIi5pbnRvKCldLCAuLkRlZmF1bHQ6OmRlZmF1bHQoKSB9LAogICAgICAgICAgICBwcm94eTo6QXBpS2V5RW50cnkgeyBrZXk6ICJ0ZXN0LW90aGVyIi5pbnRvKCksIC4uRGVmYXVsdDo6ZGVmYXVsdCgpIH0sCiAgICAgICAgXSwKICAgICAgICBhbGlhc2VzOiBbKCJmYXN0Ii5pbnRvKCksICJkZW1vLWZhc3QiLmludG8oKSksICgic2xvdyIuaW50bygpLCAiZGlmZmVyZW50Ii5pbnRvKCkpXS5pbnRvKCksCiAgICAgICAgLi5EZWZhdWx0OjpkZWZhdWx0KCkKICAgIH07CiAgICBsZXQgcmVxdWVzdCA9IEltcG9ydFJlcXVlc3QgewogICAgICAgIGFnZW50OiBBZ2VudDo6T3BlbmNvZGUsCiAgICAgICAgZWRpdGlvbjogRWRpdGlvbjo6RG9tZXN0aWMsCiAgICAgICAgbGlzdGVuOiBlcC5saXN0ZW4uY2xvbmUoKSwKICAgICAgICBtb2RlbDogImZhc3QiLmludG8oKSwKICAgICAgICBrZXlfaW5kZXg6IFNvbWUoMCksCiAgICAgICAgcmV2aXNpb246IGVwLmltcG9ydF9yZXZpc2lvbihFZGl0aW9uOjpEb21lc3RpYyksCiAgICAgICAgcmVwbGFjZV9leGlzdGluZzogZmFsc2UsCiAgICAgICAgY2FwYWJpbGl0aWVzOiBOb25lLAogICAgfTsKICAgIChlcCwgcmVxdWVzdCkKfQoKI1t0ZXN0XQpmbiBzdGFsZV9rZXlfb3JkZXJfb3JfYWxpYXNfZmFpbHNfYmVmb3JlX2NyZWF0aW5nX2FfZmlsZSgpIHsKICAgIGxldCAobXV0IGVwLCByZXF1ZXN0KSA9IGZpeHR1cmUoKTsKICAgIGxldCBwYXRoID0gc3RkOjplbnY6OnRlbXBfZGlyKCkuam9pbihmb3JtYXQhKCJ3Yi17fS5qc29uIiwgdXVpZDo6VXVpZDo6bmV3X3Y0KCkpKTsKICAgIGxldCByZWxvYWRlZDogcHJveHk6OkVuZHBvaW50ID0gc2VyZGVfanNvbjo6ZnJvbV92YWx1ZShqc29uISgmZXApKS51bndyYXAoKTsKICAgIGFzc2VydF9lcSEocmVsb2FkZWQuaW1wb3J0X3JldmlzaW9uKHJlcXVlc3QuZWRpdGlvbiksIHJlcXVlc3QucmV2aXNpb24pOwogICAgYXNzZXJ0X25lIShlcC5pbXBvcnRfcmV2aXNpb24oRWRpdGlvbjo6SW50ZXJuYXRpb25hbCksIHJlcXVlc3QucmV2aXNpb24pOwogICAgZXAuYXBpX2tleXMuc3dhcCgwLCAxKTsKICAgIGFzc2VydF9lcSEod3JpdGVfcHJvZmlsZShwYXRoLmNsb25lKCksICZyZXF1ZXN0LCAmZXApLmVycigpLCBTb21lKCJjaGFuZ2VkIikpOwogICAgZXAuYXBpX2tleXMuc3dhcCgwLCAxKTsKICAgIGVwLmFsaWFzZXMuaW5zZXJ0KCJmYXN0Ii5pbnRvKCksICJkZW1vLW5ldyIuaW50bygpKTsKICAgIGFzc2VydF9lcSEod3JpdGVfcHJvZmlsZShwYXRoLmNsb25lKCksICZyZXF1ZXN0LCAmZXApLmVycigpLCBTb21lKCJjaGFuZ2VkIikpOwogICAgYXNzZXJ0ISghcGF0aC5leGlzdHMoKSk7Cn0KCiNbdGVzdF0KZm4ga2V5c19yZXNwZWN0X2FsaWFzZXNfYW5kX3JlZnVzZV9hbWJpZ3VvdXNfc2VsZWN0aW9uKCkgewogICAgbGV0IChtdXQgZXAsIG11dCByZXF1ZXN0KSA9IGZpeHR1cmUoKTsKICAgIGFzc2VydF9lcSEoc2VsZWN0ZWRfa2V5KCZyZXF1ZXN0LCAmZXApLCBPaygidGVzdC1saW1pdGVkIikpOwogICAgcmVxdWVzdC5tb2RlbCA9ICJzbG93Ii5pbnRvKCk7CiAgICBhc3NlcnRfZXEhKHNlbGVjdGVkX2tleSgmcmVxdWVzdCwgJmVwKSwgRXJyKCJyZXN0cmljdGVkIikpOwogICAgZXAuYXBpX2tleXNbMF0ua2V5ID0gZXAuYXBpX2tleS5jbG9uZSgpOwogICAgYXNzZXJ0X2VxIShzZWxlY3RlZF9rZXkoJnJlcXVlc3QsICZlcCksIEVycigiZHVwbGljYXRlS2V5IikpOwogICAgcmVxdWVzdC5rZXlfaW5kZXggPSBOb25lOwogICAgZXAuYXBpX2tleS5jbGVhcigpOwogICAgYXNzZXJ0X2VxIShzZWxlY3RlZF9rZXkoJnJlcXVlc3QsICZlcCksIEVycigiY2hhbmdlZCIpKTsKICAgIGVwLmFwaV9rZXlzLmNsZWFyKCk7CiAgICBhc3NlcnRfZXEhKHNlbGVjdGVkX2tleSgmcmVxdWVzdCwgJmVwKSwgT2soIndiLWxvY2FsIikpOwp9CgojW3Rlc3RdCmZuIHByb2ZpbGVzX2tlZXBfdXNlcl9vcHRpb25zX2FuZF91c2VfdGhlX2NvcnJlY3RfcHJvdG9jb2woKSB7CiAgICBsZXQgKGVwLCBtdXQgcmVxdWVzdCkgPSBmaXh0dXJlKCk7CiAgICBsZXQgb3JpZ2luID0gbG9jYWxfb3JpZ2luKCZlcC5saXN0ZW4pLnVud3JhcCgpOwogICAgYXNzZXJ0X2VxIShsb2NhbF9vcmlnaW4oIls6Ol06Nzg2NCIpLCBPaygiaHR0cDovL1s6OjFdOjc4NjQiLmludG8oKSkpOwogICAgYXNzZXJ0X2VxIShsb2NhbF9vcmlnaW4oIjE5Mi4wLjIuMTo3ODYzIiksIEVycigiYWRkcmVzcyIpKTsKICAgIGxldCBtdXQgcm9vdCA9IGpzb24hKHsibW9kZWwiOiJvdGhlci9kZWZhdWx0IiwgInByb3ZpZGVyIjp7Im90aGVyIjogeyJuYW1lIjoiRXhpc3RpbmcifX19KTsKICAgIG1lcmdlX29wZW5jb2RlKCZtdXQgcm9vdCwgJnJlcXVlc3QsICZvcmlnaW4sIHNlbGVjdGVkX2tleSgmcmVxdWVzdCwgJmVwKS51bndyYXAoKSkudW53cmFwKCk7CiAgICBsZXQgZmlyc3QgPSByb290LmNsb25lKCk7CiAgICBtZXJnZV9vcGVuY29kZSgmbXV0IHJvb3QsICZyZXF1ZXN0LCAmb3JpZ2luLCAidGVzdC1saW1pdGVkIikudW53cmFwKCk7CiAgICBhc3NlcnRfZXEhKHJvb3QsIGZpcnN0KTsKICAgIHJlcXVlc3Qua2V5X2luZGV4ID0gTm9uZTsKICAgIG1lcmdlX29wZW5jb2RlKCZtdXQgcm9vdCwgJnJlcXVlc3QsICZvcmlnaW4sICJ0ZXN0LW1haW4iKS51bndyYXAoKTsKICAgIGFzc2VydF9lcSEocm9vdFsibW9kZWwiXSwgIm90aGVyL2RlZmF1bHQiKTsKICAgIGFzc2VydF9lcSEocm9vdFsicHJvdmlkZXIiXVsib3RoZXIiXVsibmFtZSJdLCAiRXhpc3RpbmciKTsKICAgIGxldCBvcHRpb25zID0gJnJvb3RbInByb3ZpZGVyIl1bIndiLXN3aXRjaC1kb21lc3RpYy1rZXktMSJdWyJvcHRpb25zIl07CiAgICBhc3NlcnRfZXEhKG9wdGlvbnNbImJhc2VVUkwiXSwgImh0dHA6Ly8xMjcuMC4wLjE6MTc4NjMvdjEiKTsKICAgIGFzc2VydF9lcSEob3B0aW9uc1siYXBpS2V5Il0sICJ0ZXN0LWxpbWl0ZWQiKTsKICAgIGxldCBtdXQgY2xhdWRlID0ganNvbiEoeyJlbnYiOnsiTEFORyI6ImVuIn19KTsKICAgIG1lcmdlX2NsYXVkZSgmbXV0IGNsYXVkZSwgImZhc3QiLCAmb3JpZ2luLCAidGVzdC1tYWluIikudW53cmFwKCk7CiAgICBhc3NlcnRfZXEhKGNsYXVkZVsiZW52Il1bIkxBTkciXSwgImVuIik7CiAgICBhc3NlcnRfZXEhKGNsYXVkZVsiZW52Il1bIkFOVEhST1BJQ19CQVNFX1VSTCJdLCAiaHR0cDovLzEyNy4wLjAuMToxNzg2MyIpOwogICAgYXNzZXJ0X2VxIShjbGF1ZGVbImVudiJdWyJBTlRIUk9QSUNfQVVUSF9UT0tFTiJdLCAidGVzdC1tYWluIik7CiAgICBhc3NlcnRfZXEhKGNsYXVkZVsibW9kZWwiXSwgImZhc3QiKTsKfQoKI1t0ZXN0XQpmbiBpbXBvcnRfd3JpdGVzX2JvdGhfZWRpdGlvbnNfYW5kX2lkZW1wb3RlbnRfcmVwZWF0cygpIHsKICAgIGxldCB0ZW1wID0gc3RkOjplbnY6OnRlbXBfZGlyKCk7CiAgICAjW2NmZyh1bml4KV0KICAgIGxldCB0ZW1wID0gdGVtcC5jYW5vbmljYWxpemUoKS51bndyYXAoKTsKICAgIGxldCBkaXIgPSB0ZW1wLmpvaW4oZm9ybWF0ISgid2ItYWdlbnQte30iLCB1dWlkOjpVdWlkOjpuZXdfdjQoKSkpOwogICAgbGV0IHBhdGggPSBkaXIuam9pbigib3BlbmNvZGUuanNvbiIpOwogICAgbGV0IChtdXQgZXAsIG11dCByZXF1ZXN0KSA9IGZpeHR1cmUoKTsKICAgIGZvciBlZGl0aW9uIGluIEVkaXRpb246OkFMTCB7CiAgICAgICAgcmVxdWVzdC5lZGl0aW9uID0gZWRpdGlvbjsKICAgICAgICByZXF1ZXN0LmtleV9pbmRleCA9IE5vbmU7CiAgICAgICAgcmVxdWVzdC5tb2RlbCA9IGZvcm1hdCEoImRlbW8te30iLCBlZGl0aW9uLmtleSgpKTsKICAgICAgICBlcC5saXN0ZW4gPSBwcm94eTo6ZGVmYXVsdF9saXN0ZW5fb2YoZWRpdGlvbikuaW50bygpOwogICAgICAgIHJlcXVlc3QubGlzdGVuID0gZXAubGlzdGVuLmNsb25lKCk7CiAgICAgICAgcmVxdWVzdC5yZXZpc2lvbiA9IGVwLmltcG9ydF9yZXZpc2lvbihlZGl0aW9uKTsKICAgICAgICB3cml0ZV9wcm9maWxlKHBhdGguY2xvbmUoKSwgJnJlcXVlc3QsICZlcCkudW53cmFwKCk7CiAgICAgICAgbGV0IHJlcGVhdCA9IHdyaXRlX3Byb2ZpbGUocGF0aC5jbG9uZSgpLCAmcmVxdWVzdCwgJmVwKS51bndyYXAoKTsKICAgICAgICBhc3NlcnQhKHJlcGVhdC5iYWNrdXAuaXNfbm9uZSgpKTsKICAgICAgICByZXF1ZXN0LmFnZW50ID0gQWdlbnQ6OkNsYXVkZTsKICAgICAgICB3cml0ZV9wcm9maWxlKGRpci5qb2luKGZvcm1hdCEoImNsYXVkZS17fS5qc29uIiwgZWRpdGlvbi5rZXkoKSkpLCAmcmVxdWVzdCwgJmVwKS51bndyYXAoKTsKICAgICAgICByZXF1ZXN0LmFnZW50ID0gQWdlbnQ6Ok9wZW5jb2RlOwogICAgfQogICAgbGV0IGNvbmZpZzogVmFsdWUgPSBzZXJkZV9qc29uOjpmcm9tX3NsaWNlKCZmczo6cmVhZCgmcGF0aCkudW53cmFwKCkpLnVud3JhcCgpOwogICAgYXNzZXJ0X2VxIShjb25maWdbInByb3ZpZGVyIl0uYXNfb2JqZWN0KCkudW53cmFwKCkubGVuKCksIDIpOwogICAgZnM6OnJlbW92ZV9kaXJfYWxsKGRpcikudW53cmFwKCk7Cn0KCiNbdGVzdF0KZm4gbG9jYWxfbW9kZWxfaWRzX3JvdW5kX3RyaXBfd2l0aF90aGVpcl9wcm92aWRlcl9hbmRfZnVsbF9uYW1lKCkgewogICAgbGV0IHRlbXAgPSBzdGQ6OmVudjo6dGVtcF9kaXIoKTsKICAgICNbY2ZnKHVuaXgpXQogICAgbGV0IHRlbXAgPSB0ZW1wLmNhbm9uaWNhbGl6ZSgpLnVud3JhcCgpOwogICAgbGV0IGRpciA9IHRlbXAuam9pbihmb3JtYXQhKCJ3Yi1sb2NhbC1tb2RlbC17fSIsIHV1aWQ6OlV1aWQ6Om5ld192NCgpKSk7CiAgICBsZXQgKG11dCBlcCwgbXV0IHJlcXVlc3QpID0gZml4dHVyZSgpOwogICAgZXAubW9kZWxfcm91dGluZy5tb2RlID0gcHJveHk6OlJvdXRpbmdNb2RlOjpMb2NhbDsKICAgIGVwLm1vZGVsX3JvdXRpbmcub2xsYW1hID0gdHJ1ZTsKICAgIGVwLm1vZGVsX3JvdXRpbmcubG1zdHVkaW8gPSB0cnVlOwogICAgcmVxdWVzdC5rZXlfaW5kZXggPSBOb25lOwogICAgcmVxdWVzdC5yZXZpc2lvbiA9IGVwLmltcG9ydF9yZXZpc2lvbihyZXF1ZXN0LmVkaXRpb24pOwogICAgbGV0IG5hbWUgPSBmb3JtYXQhKCJvcmcve306cTQiLCAiYSIucmVwZWF0KDUwNSkpOwogICAgYXNzZXJ0X2VxIShuYW1lLmxlbigpLCA1MTIpOwoKICAgIGZvciBwcm92aWRlciBpbiBbIm9sbGFtYSIsICJsbXN0dWRpbyJdIHsKICAgICAgICByZXF1ZXN0Lm1vZGVsID0gZm9ybWF0ISgie3Byb3ZpZGVyfS97bmFtZX0iKTsKICAgICAgICBmb3IgYWdlbnQgaW4gW0FnZW50OjpPcGVuY29kZSwgQWdlbnQ6OkNsYXVkZSwgQWdlbnQ6OkNvZGVidWRkeSwgQWdlbnQ6OkNvZGVidWRkeUNsaSwgQWdlbnQ6OldvcmtidWRkeV0gewogICAgICAgICAgICByZXF1ZXN0LmFnZW50ID0gYWdlbnQ7CiAgICAgICAgICAgIGxldCBwYXRoID0gZGlyLmpvaW4obWF0Y2ggYWdlbnQgewogICAgICAgICAgICAgICAgQWdlbnQ6Ok9wZW5jb2RlID0+IGZvcm1hdCEoIntwcm92aWRlcn0tb3BlbmNvZGUuanNvbiIpLAogICAgICAgICAgICAgICAgQWdlbnQ6OkNsYXVkZSA9PiBmb3JtYXQhKCJ7cHJvdmlkZXJ9LWNsYXVkZS5qc29uIiksCiAgICAgICAgICAgICAgICBBZ2VudDo6Q29kZWJ1ZGR5ID0+IGZvcm1hdCEoIntwcm92aWRlcn0tY29kZWJ1ZGR5Lmpzb24iKSwKICAgICAgICAgICAgICAgIEFnZW50OjpDb2RlYnVkZHlDbGkgPT4gZm9ybWF0ISgie3Byb3ZpZGVyfS1jb2RlYnVkZHktY2xpLmpzb24iKSwKICAgICAgICAgICAgICAgIEFnZW50OjpXb3JrYnVkZHkgPT4gZm9ybWF0ISgie3Byb3ZpZGVyfS13b3JrYnVkZHkuanNvbiIpLAogICAgICAgICAgICB9KTsKICAgICAgICAgICAgd3JpdGVfcHJvZmlsZShwYXRoLmNsb25lKCksICZyZXF1ZXN0LCAmZXApLnVud3JhcCgpOwogICAgICAgICAgICBsZXQgY29uZmlnOiBWYWx1ZSA9IHNlcmRlX2pzb246OmZyb21fc2xpY2UoJmZzOjpyZWFkKHBhdGgpLnVud3JhcCgpKS51bndyYXAoKTsKICAgICAgICAgICAgbWF0Y2ggYWdlbnQgewogICAgICAgICAgICAgICAgQWdlbnQ6Ok9wZW5jb2RlID0+IHsKICAgICAgICAgICAgICAgICAgICBsZXQgbW9kZWxzID0gJmNvbmZpZ1sicHJvdmlkZXIiXVsid2Itc3dpdGNoLWRvbWVzdGljIl1bIm1vZGVscyJdOwogICAgICAgICAgICAgICAgICAgIGFzc2VydF9lcSEobW9kZWxzWyZyZXF1ZXN0Lm1vZGVsXVsibmFtZSJdLCByZXF1ZXN0Lm1vZGVsKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIEFnZW50OjpDbGF1ZGUgPT4gewogICAgICAgICAgICAgICAgICAgIGFzc2VydF9lcSEoY29uZmlnWyJtb2RlbCJdLCByZXF1ZXN0Lm1vZGVsKTsKICAgICAgICAgICAgICAgICAgICBhc3NlcnRfZXEhKGNvbmZpZ1siZW52Il1bIkFOVEhST1BJQ19NT0RFTCJdLCByZXF1ZXN0Lm1vZGVsKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIEFnZW50OjpDb2RlYnVkZHkgfCBBZ2VudDo6Q29kZWJ1ZGR5Q2xpIHwgQWdlbnQ6OldvcmtidWRkeSA9PiB7CiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0X2VxIShjb25maWdbIm1vZGVscyJdWzBdWyJpZCJdLCByZXF1ZXN0Lm1vZGVsKTsKICAgICAgICAgICAgICAgICAgICBhc3NlcnRfZXEhKGNvbmZpZ1sibW9kZWxzIl1bMF1bInVybCJdLCAiaHR0cDovLzEyNy4wLjAuMToxNzg2My92MS9jaGF0L2NvbXBsZXRpb25zIik7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICBsZXQgcmVqZWN0ZWQgPSBkaXIuam9pbigicmVqZWN0ZWQuanNvbiIpOwogICAgZm9yIGludmFsaWQgaW4gW2Zvcm1hdCEoIm9sbGFtYS97bmFtZX14IiksICJjIi5yZXBlYXQoMjU3KSwgIm9sbGFtYS97ZW52OkVYQU1QTEV9Ii5pbnRvKCldIHsKICAgICAgICByZXF1ZXN0Lm1vZGVsID0gaW52YWxpZDsKICAgICAgICBhc3NlcnRfZXEhKHdyaXRlX3Byb2ZpbGUocmVqZWN0ZWQuY2xvbmUoKSwgJnJlcXVlc3QsICZlcCkuZXJyKCksIFNvbWUoImludmFsaWRNb2RlbCIpKTsKICAgIH0KICAgIGFzc2VydCEoIXJlamVjdGVkLmV4aXN0cygpKTsKICAgIGZzOjpyZW1vdmVfZGlyX2FsbChkaXIpLnVud3JhcCgpOwp9CgojW3Rlc3RdCmZuIHNhdmVkX2xpc3RlbmVyX2FuZF9pbXBvcnRfcmV2aXNpb25fdXNlX3RoZV9zYW1lX2Nhbm9uaWNhbF9hZGRyZXNzKCkgewogICAgbGV0IChtdXQgZXAsIHJlcSkgPSBmaXh0dXJlKCk7CiAgICBlcC5saXN0ZW4gPSAiWzA6MDowOjA6MDowOjA6MV06MDc4NjMiLmludG8oKTsKICAgIGVwLm5vcm1hbGl6ZV9saXN0ZW4ocmVxLmVkaXRpb24pLnVud3JhcCgpOwogICAgYXNzZXJ0X2VxIShlcC5saXN0ZW4sICJbOjoxXTo3ODYzIik7CiAgICBsZXQgcmV2aXNpb24gPSBlcC5pbXBvcnRfcmV2aXNpb24ocmVxLmVkaXRpb24pOwogICAgZXAubm9ybWFsaXplX2xpc3RlbihyZXEuZWRpdGlvbikudW53cmFwKCk7CiAgICBhc3NlcnRfZXEhKGVwLmltcG9ydF9yZXZpc2lvbihyZXEuZWRpdGlvbiksIHJldmlzaW9uKTsKICAgIGFzc2VydF9lcSEobG9jYWxfb3JpZ2luKCZlcC5saXN0ZW4pLnVud3JhcCgpLCAiaHR0cDovL1s6OjFdOjc4NjMiKTsKfQoKI1t0ZXN0XQpmbiBjdXN0b21fbW9kZWxfZmlsZXNfcHJlc2VydmVfbGVnYWN5X2FycmF5c19hbmRfYmFja3VwX2NvbmZsaWN0aW5nX3JlcGxhY2VtZW50cygpIHsKICAgIGxldCB0ZW1wID0gc3RkOjplbnY6OnRlbXBfZGlyKCk7CiAgICAjW2NmZyh1bml4KV0KICAgIGxldCB0ZW1wID0gdGVtcC5jYW5vbmljYWxpemUoKS51bndyYXAoKTsKICAgIGxldCBkaXIgPSB0ZW1wLmpvaW4oZm9ybWF0ISgid2ItY3VzdG9tLW1vZGVsLXt9IiwgdXVpZDo6VXVpZDo6bmV3X3Y0KCkpKTsKICAgIGZzOjpjcmVhdGVfZGlyKCZkaXIpLnVud3JhcCgpOwogICAgbGV0IChtdXQgZXAsIG11dCByZXF1ZXN0KSA9IGZpeHR1cmUoKTsKICAgIHJlcXVlc3Qua2V5X2luZGV4ID0gTm9uZTsKICAgIHJlcXVlc3QuYWdlbnQgPSBBZ2VudDo6V29ya2J1ZGR5OwogICAgZm9yIGFnZW50IGluIFtBZ2VudDo6V29ya2J1ZGR5LCBBZ2VudDo6Q29kZWJ1ZGR5XSB7CiAgICAgICAgcmVxdWVzdC5hZ2VudCA9IGFnZW50OwogICAgICAgIHJlcXVlc3QucmVwbGFjZV9leGlzdGluZyA9IGZhbHNlOwogICAgICAgIGxldCBwYXRoID0gZGlyLmpvaW4oaWYgbWF0Y2hlcyEoYWdlbnQsIEFnZW50OjpXb3JrYnVkZHkpIHsgIndvcmtidWRkeS5qc29uIiB9IGVsc2UgeyAiY29kZWJ1ZGR5Lmpzb24iIH0pOwogICAgICAgIGxldCBvcmlnaW5hbCA9IGIiW3tcImlkXCI6XCJwZXJzb25hbFwiLFwibm90ZVwiOlwicmV0YWluXCJ9XSI7CiAgICAgICAgZnM6OndyaXRlKCZwYXRoLCBvcmlnaW5hbCkudW53cmFwKCk7CiAgICAgICAgbGV0IGZpcnN0ID0gd3JpdGVfcHJvZmlsZShwYXRoLmNsb25lKCksICZyZXF1ZXN0LCAmZXApLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9lcSEoZnM6OnJlYWQoZmlyc3QuYmFja3VwLnVud3JhcCgpKS51bndyYXAoKSwgb3JpZ2luYWwpOwogICAgICAgIGxldCBzYXZlZCA9IGZzOjpyZWFkKCZwYXRoKS51bndyYXAoKTsKICAgICAgICBsZXQgcmVwZWF0ID0gd3JpdGVfcHJvZmlsZShwYXRoLmNsb25lKCksICZyZXF1ZXN0LCAmZXApLnVud3JhcCgpOwogICAgICAgIGFzc2VydCEocmVwZWF0LmJhY2t1cC5pc19ub25lKCkpOwogICAgICAgIGVwLmFwaV9rZXkgPSAicmVwbGFjZW1lbnQta2V5Ii5pbnRvKCk7CiAgICAgICAgcmVxdWVzdC5yZXZpc2lvbiA9IGVwLmltcG9ydF9yZXZpc2lvbihyZXF1ZXN0LmVkaXRpb24pOwogICAgICAgIGFzc2VydF9lcSEod3JpdGVfcHJvZmlsZShwYXRoLmNsb25lKCksICZyZXF1ZXN0LCAmZXApLmVycigpLCBTb21lKCJtb2RlbENvbmZsaWN0IikpOwogICAgICAgIGFzc2VydF9lcSEoZnM6OnJlYWQoJnBhdGgpLnVud3JhcCgpLCBzYXZlZCk7CiAgICAgICAgcmVxdWVzdC5yZXBsYWNlX2V4aXN0aW5nID0gdHJ1ZTsKICAgICAgICBsZXQgcmVwbGFjZWQgPSB3cml0ZV9wcm9maWxlKHBhdGguY2xvbmUoKSwgJnJlcXVlc3QsICZlcCkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShmczo6cmVhZChyZXBsYWNlZC5iYWNrdXAudW53cmFwKCkpLnVud3JhcCgpLCBzYXZlZCk7CiAgICAgICAgbGV0IGNvbmZpZzogVmFsdWUgPSBzZXJkZV9qc29uOjpmcm9tX3NsaWNlKCZmczo6cmVhZCgmcGF0aCkudW53cmFwKCkpLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9lcSEoY29uZmlnWyJtb2RlbHMiXVswXVsibm90ZSJdLCAicmV0YWluIik7CiAgICAgICAgYXNzZXJ0X2VxIShjb25maWdbIm1vZGVscyJdWzFdWyJhcGlLZXkiXSwgInJlcGxhY2VtZW50LWtleSIpOwogICAgICAgIGVwLmFwaV9rZXkgPSAidGVzdC1tYWluIi5pbnRvKCk7CiAgICAgICAgcmVxdWVzdC5yZXZpc2lvbiA9IGVwLmltcG9ydF9yZXZpc2lvbihyZXF1ZXN0LmVkaXRpb24pOwogICAgfQogICAgZnM6OnJlbW92ZV9kaXJfYWxsKGRpcikudW53cmFwKCk7Cn0KCiNbdGVzdF0KZm4gY3VzdG9tX2NvbmZpZ3VyYXRpb25fcGF0aHNfbWF0Y2hfY2xpZW50X2hvbWVfZXhwYW5zaW9uKCkgewogICAgbGV0IGhvbWUgPSBzdGQ6OmVudjo6Y3VycmVudF9kaXIoKS51bndyYXAoKS5qb2luKCJmaXh0dXJlLWhvbWUiKTsKICAgIGxldCBhYnNvbHV0ZSA9IGhvbWUuam9pbigiY2xpZW50LWNvbmZpZyIpOwogICAgYXNzZXJ0X2VxIShyZXNvbHZlX2NvbmZpZ19kaXJlY3RvcnkoJmhvbWUsIGFic29sdXRlLmNsb25lKCksIHRydWUpLCBPayhhYnNvbHV0ZS5jbG9uZSgpKSk7CiAgICBhc3NlcnRfZXEhKHJlc29sdmVfY29uZmlnX2RpcmVjdG9yeSgmaG9tZSwgYWJzb2x1dGUuY2xvbmUoKSwgZmFsc2UpLCBPayhhYnNvbHV0ZSkpOwogICAgYXNzZXJ0X2VxIShyZXNvbHZlX2NvbmZpZ19kaXJlY3RvcnkoJmhvbWUsIFBhdGhCdWY6OmZyb20oIn4vY3VzdG9tIiksIHRydWUpLCBPayhob21lLmpvaW4oImN1c3RvbSIpKSk7CiAgICBhc3NlcnRfZXEhKHJlc29sdmVfY29uZmlnX2RpcmVjdG9yeSgmaG9tZSwgUGF0aEJ1Zjo6ZnJvbSgifiIpLCB0cnVlKSwgT2soaG9tZS5jbG9uZSgpKSk7CiAgICBmb3IgcmVsYXRpdmUgaW4gWyJ+L2N1c3RvbSIsICJjb25maWciLCAiIl0gewogICAgICAgIGFzc2VydF9lcSEocmVzb2x2ZV9jb25maWdfZGlyZWN0b3J5KCZob21lLCByZWxhdGl2ZS5pbnRvKCksIGZhbHNlKSwgRXJyKCJjb25maWdEaXJlY3RvcnkiKSk7CiAgICB9CiAgICBhc3NlcnRfZXEhKHJlc29sdmVfY29uZmlnX2RpcmVjdG9yeSgmaG9tZSwgImNvbmZpZyIuaW50bygpLCB0cnVlKSwgRXJyKCJjb25maWdEaXJlY3RvcnkiKSk7Cn0K
+use super::*;
+use std::fs;
+
+fn fixture() -> (proxy::Endpoint, ImportRequest) {
+    let ep = proxy::Endpoint {
+        enabled: true,
+        listen: "0.0.0.0:17863".into(),
+        api_key: "test-main".into(),
+        api_keys: vec![
+            proxy::ApiKeyEntry { key: "test-limited".into(), models: vec!["demo-*".into()], ..Default::default() },
+            proxy::ApiKeyEntry { key: "test-other".into(), ..Default::default() },
+        ],
+        aliases: [("fast".into(), "demo-fast".into()), ("slow".into(), "different".into())].into(),
+        ..Default::default()
+    };
+    let request = ImportRequest {
+        agent: Agent::Opencode,
+        edition: Edition::Domestic,
+        listen: ep.listen.clone(),
+        model: "fast".into(),
+        key_index: Some(0),
+        revision: ep.import_revision(Edition::Domestic),
+        replace_existing: false,
+        capabilities: None,
+    };
+    (ep, request)
+}
+
+#[test]
+fn stale_key_order_or_alias_fails_before_creating_a_file() {
+    let (mut ep, request) = fixture();
+    let path = std::env::temp_dir().join(format!("wb-{}.json", uuid::Uuid::new_v4()));
+    let reloaded: proxy::Endpoint = serde_json::from_value(json!(&ep)).unwrap();
+    assert_eq!(reloaded.import_revision(request.edition), request.revision);
+    assert_ne!(ep.import_revision(Edition::International), request.revision);
+    ep.api_keys.swap(0, 1);
+    assert_eq!(write_profile(path.clone(), &request, &ep).err(), Some("changed"));
+    ep.api_keys.swap(0, 1);
+    ep.aliases.insert("fast".into(), "demo-new".into());
+    assert_eq!(write_profile(path.clone(), &request, &ep).err(), Some("changed"));
+    assert!(!path.exists());
+}
+
+#[test]
+fn keys_respect_aliases_and_refuse_ambiguous_selection() {
+    let (mut ep, mut request) = fixture();
+    assert_eq!(selected_key(&request, &ep), Ok("test-limited"));
+    request.model = "slow".into();
+    assert_eq!(selected_key(&request, &ep), Err("restricted"));
+    ep.api_keys[0].key = ep.api_key.clone();
+    assert_eq!(selected_key(&request, &ep), Err("duplicateKey"));
+    request.key_index = None;
+    ep.api_key.clear();
+    assert_eq!(selected_key(&request, &ep), Err("changed"));
+    ep.api_keys.clear();
+    assert_eq!(selected_key(&request, &ep), Ok("wb-local"));
+}
+
+#[test]
+fn profiles_keep_user_options_and_use_the_correct_protocol() {
+    let (ep, mut request) = fixture();
+    let origin = local_origin(&ep.listen).unwrap();
+    assert_eq!(local_origin("[::]:7864"), Ok("http://[::1]:7864".into()));
+    assert_eq!(local_origin("192.0.2.1:7863"), Err("address"));
+    let mut root = json!({"model":"other/default", "provider":{"other": {"name":"Existing"}}});
+    merge_opencode(&mut root, &request, &origin, selected_key(&request, &ep).unwrap()).unwrap();
+    let first = root.clone();
+    merge_opencode(&mut root, &request, &origin, "test-limited").unwrap();
+    assert_eq!(root, first);
+    request.key_index = None;
+    merge_opencode(&mut root, &request, &origin, "test-main").unwrap();
+    assert_eq!(root["model"], "other/default");
+    assert_eq!(root["provider"]["other"]["name"], "Existing");
+    let options = &root["provider"]["wb-switch-domestic-key-1"]["options"];
+    assert_eq!(options["baseURL"], "http://127.0.0.1:17863/v1");
+    assert_eq!(options["apiKey"], "test-limited");
+    let mut claude = json!({"env":{"LANG":"en"}});
+    merge_claude(&mut claude, "fast", &origin, "test-main").unwrap();
+    assert_eq!(claude["env"]["LANG"], "en");
+    assert_eq!(claude["env"]["ANTHROPIC_BASE_URL"], "http://127.0.0.1:17863");
+    assert_eq!(claude["env"]["ANTHROPIC_AUTH_TOKEN"], "test-main");
+    assert_eq!(claude["model"], "fast");
+}
+
+#[test]
+fn import_writes_both_editions_and_idempotent_repeats() {
+    let temp = std::env::temp_dir();
+    #[cfg(unix)]
+    let temp = temp.canonicalize().unwrap();
+    let dir = temp.join(format!("wb-agent-{}", uuid::Uuid::new_v4()));
+    let path = dir.join("opencode.json");
+    let (mut ep, mut request) = fixture();
+    for edition in Edition::ALL {
+        request.edition = edition;
+        request.key_index = None;
+        request.model = format!("demo-{}", edition.key());
+        ep.listen = proxy::default_listen_of(edition).into();
+        request.listen = ep.listen.clone();
+        request.revision = ep.import_revision(edition);
+        write_profile(path.clone(), &request, &ep).unwrap();
+        let repeat = write_profile(path.clone(), &request, &ep).unwrap();
+        assert!(repeat.backup.is_none());
+        request.agent = Agent::Claude;
+        write_profile(dir.join(format!("claude-{}.json", edition.key())), &request, &ep).unwrap();
+        request.agent = Agent::Opencode;
+    }
+    let config: Value = serde_json::from_slice(&fs::read(&path).unwrap()).unwrap();
+    assert_eq!(config["provider"].as_object().unwrap().len(), 2);
+    fs::remove_dir_all(dir).unwrap();
+}
+
+#[test]
+fn local_model_ids_round_trip_with_their_provider_and_full_name() {
+    let temp = std::env::temp_dir();
+    #[cfg(unix)]
+    let temp = temp.canonicalize().unwrap();
+    let dir = temp.join(format!("wb-local-model-{}", uuid::Uuid::new_v4()));
+    let (mut ep, mut request) = fixture();
+    ep.model_routing.mode = proxy::RoutingMode::Local;
+    ep.model_routing.ollama = true;
+    ep.model_routing.lmstudio = true;
+    request.key_index = None;
+    request.revision = ep.import_revision(request.edition);
+    let name = format!("org/{}:q4", "a".repeat(505));
+    assert_eq!(name.len(), 512);
+
+    for provider in ["ollama", "lmstudio"] {
+        request.model = format!("{provider}/{name}");
+        for agent in [Agent::Opencode, Agent::Claude, Agent::Codebuddy, Agent::CodebuddyCli, Agent::Workbuddy] {
+            request.agent = agent;
+            let path = dir.join(match agent {
+                Agent::Opencode => format!("{provider}-opencode.json"),
+                Agent::Claude => format!("{provider}-claude.json"),
+                Agent::Codebuddy => format!("{provider}-codebuddy.json"),
+                Agent::CodebuddyCli => format!("{provider}-codebuddy-cli.json"),
+                Agent::Workbuddy => format!("{provider}-workbuddy.json"),
+            });
+            write_profile(path.clone(), &request, &ep).unwrap();
+            let config: Value = serde_json::from_slice(&fs::read(path).unwrap()).unwrap();
+            match agent {
+                Agent::Opencode => {
+                    let models = &config["provider"]["wb-switch-domestic"]["models"];
+                    assert_eq!(models[&request.model]["name"], request.model);
+                }
+                Agent::Claude => {
+                    assert_eq!(config["model"], request.model);
+                    assert_eq!(config["env"]["ANTHROPIC_MODEL"], request.model);
+                }
+                Agent::Codebuddy | Agent::CodebuddyCli | Agent::Workbuddy => {
+                    assert_eq!(config["models"][0]["id"], request.model);
+                    assert_eq!(config["models"][0]["url"], "http://127.0.0.1:17863/v1/chat/completions");
+                }
+            }
+        }
+    }
+    let rejected = dir.join("rejected.json");
+    for invalid in [format!("ollama/{name}x"), "c".repeat(257), "ollama/{env:EXAMPLE}".into()] {
+        request.model = invalid;
+        assert_eq!(write_profile(rejected.clone(), &request, &ep).err(), Some("invalidModel"));
+    }
+    assert!(!rejected.exists());
+    fs::remove_dir_all(dir).unwrap();
+}
+
+#[test]
+fn saved_listener_and_import_revision_use_the_same_canonical_address() {
+    let (mut ep, req) = fixture();
+    ep.listen = "[0:0:0:0:0:0:0:1]:07863".into();
+    ep.normalize_listen(req.edition).unwrap();
+    assert_eq!(ep.listen, "[::1]:7863");
+    let revision = ep.import_revision(req.edition);
+    ep.normalize_listen(req.edition).unwrap();
+    assert_eq!(ep.import_revision(req.edition), revision);
+    assert_eq!(local_origin(&ep.listen).unwrap(), "http://[::1]:7863");
+}
+
+#[test]
+fn custom_model_files_preserve_legacy_arrays_and_backup_conflicting_replacements() {
+    let temp = std::env::temp_dir();
+    #[cfg(unix)]
+    let temp = temp.canonicalize().unwrap();
+    let dir = temp.join(format!("wb-custom-model-{}", uuid::Uuid::new_v4()));
+    fs::create_dir(&dir).unwrap();
+    let (mut ep, mut request) = fixture();
+    request.key_index = None;
+    request.agent = Agent::Workbuddy;
+    for agent in [Agent::Workbuddy, Agent::Codebuddy] {
+        request.agent = agent;
+        request.replace_existing = false;
+        let path = dir.join(if matches!(agent, Agent::Workbuddy) { "workbuddy.json" } else { "codebuddy.json" });
+        let original = b"[{\"id\":\"personal\",\"note\":\"retain\"}]";
+        fs::write(&path, original).unwrap();
+        let first = write_profile(path.clone(), &request, &ep).unwrap();
+        assert_eq!(fs::read(first.backup.unwrap()).unwrap(), original);
+        let saved = fs::read(&path).unwrap();
+        let repeat = write_profile(path.clone(), &request, &ep).unwrap();
+        assert!(repeat.backup.is_none());
+        ep.api_key = "replacement-key".into();
+        request.revision = ep.import_revision(request.edition);
+        assert_eq!(write_profile(path.clone(), &request, &ep).err(), Some("modelConflict"));
+        assert_eq!(fs::read(&path).unwrap(), saved);
+        request.replace_existing = true;
+        let replaced = write_profile(path.clone(), &request, &ep).unwrap();
+        assert_eq!(fs::read(replaced.backup.unwrap()).unwrap(), saved);
+        let config: Value = serde_json::from_slice(&fs::read(&path).unwrap()).unwrap();
+        assert_eq!(config["models"][0]["note"], "retain");
+        assert_eq!(config["models"][1]["apiKey"], "replacement-key");
+        ep.api_key = "test-main".into();
+        request.revision = ep.import_revision(request.edition);
+    }
+    fs::remove_dir_all(dir).unwrap();
+}
+
+#[test]
+fn custom_configuration_paths_match_client_home_expansion() {
+    let home = std::env::current_dir().unwrap().join("fixture-home");
+    let absolute = home.join("client-config");
+    assert_eq!(resolve_config_directory(&home, absolute.clone(), true), Ok(absolute.clone()));
+    assert_eq!(resolve_config_directory(&home, absolute.clone(), false), Ok(absolute));
+    assert_eq!(resolve_config_directory(&home, PathBuf::from("~/custom"), true), Ok(home.join("custom")));
+    assert_eq!(resolve_config_directory(&home, PathBuf::from("~"), true), Ok(home.clone()));
+    for relative in ["~/custom", "config", ""] {
+        assert_eq!(resolve_config_directory(&home, relative.into(), false), Err("configDirectory"));
+    }
+    assert_eq!(resolve_config_directory(&home, "config".into(), true), Err("configDirectory"));
+}

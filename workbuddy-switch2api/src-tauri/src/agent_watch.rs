@@ -1,1 +1,172 @@
-Ly8hIEJhY2tncm91bmQtb25seSwgc2FuaXRpemVkIGFjdGl2aXR5LiBOZXZlciByZWFkcyBvciBlbWl0cyBjb252ZXJzYXRpb24gY29udGVudC4KdXNlIHNlcmRlOjp7RGVzZXJpYWxpemUsIFNlcmlhbGl6ZX07CnVzZSBzdGQ6OnN5bmM6Ok11dGV4Owp1c2UgdGF1cmk6OntFbWl0dGVyLCBNYW5hZ2VyfTsKdXNlIHRhdXJpX3BsdWdpbl9ub3RpZmljYXRpb246Ok5vdGlmaWNhdGlvbkV4dDsKdXNlIHdiX3N3aXRjaF9jb3JlOjptb2R1bGVzOjp0b2tlbl9zdGF0czo6YWN0aXZpdHk6OntBZ2VudE1vbml0b3IsIFNuYXBzaG90fTsKCiNbZGVyaXZlKENsb25lLCBTZXJpYWxpemUsIERlc2VyaWFsaXplKV0KI1tzZXJkZShkZWZhdWx0LCByZW5hbWVfYWxsID0gImNhbWVsQ2FzZSIpXQpwdWIgc3RydWN0IFByZWZlcmVuY2VzIHsKICAgIHB1YiBlbmFibGVkOiBib29sLAogICAgcHViIGJ1YmJsZXM6IGJvb2wsCiAgICBwdWIgbm90aWZpY2F0aW9uczogYm9vbCwKfQppbXBsIERlZmF1bHQgZm9yIFByZWZlcmVuY2VzIHsKICAgIGZuIGRlZmF1bHQoKSAtPiBTZWxmIHsKICAgICAgICBTZWxmIHsKICAgICAgICAgICAgZW5hYmxlZDogdHJ1ZSwKICAgICAgICAgICAgYnViYmxlczogdHJ1ZSwKICAgICAgICAgICAgbm90aWZpY2F0aW9uczogZmFsc2UsCiAgICAgICAgfQogICAgfQp9CiNbZGVyaXZlKENsb25lLCBEZWZhdWx0LCBTZXJpYWxpemUpXQojW3NlcmRlKHJlbmFtZV9hbGwgPSAiY2FtZWxDYXNlIildCnB1YiBzdHJ1Y3QgV2F0Y2hTdGF0ZSB7CiAgICBwcmVmczogUHJlZmVyZW5jZXMsCiAgICBzbmFwc2hvdDogU25hcHNob3QsCiAgICBlcnJvcjogT3B0aW9uPFN0cmluZz4sCn0KZm4gcGF0aCgpIC0+IHN0ZDo6cGF0aDo6UGF0aEJ1ZiB7CiAgICB3Yl9zd2l0Y2hfY29yZTo6bW9kdWxlczo6Y29uZmlnOjpzdG9yZV9kaXIoKS5qb2luKCJjb21wYW5pb24td2F0Y2guanNvbiIpCn0KZm4gbm93KCkgLT4gaTY0IHsKICAgIHN0ZDo6dGltZTo6U3lzdGVtVGltZTo6bm93KCkKICAgICAgICAuZHVyYXRpb25fc2luY2Uoc3RkOjp0aW1lOjpVTklYX0VQT0NIKQogICAgICAgIC51bndyYXBfb3JfZGVmYXVsdCgpCiAgICAgICAgLmFzX21pbGxpcygpIGFzIGk2NAp9CgpwdWIgZm4gc3RhcnQoYXBwOiB0YXVyaTo6QXBwSGFuZGxlKSB7CiAgICBsZXQgbG9hZGVkID0gbWF0Y2ggc3RkOjpmczo6cmVhZChwYXRoKCkpIHsKICAgICAgICBPayhieXRlcykgPT4gc2VyZGVfanNvbjo6ZnJvbV9zbGljZSgmYnl0ZXMpLm1hcF9lcnIofF98ICLku7vliqHmj5DphpLorr7nva7ml6Dms5Xor7vlj5YiKSwKICAgICAgICBFcnIoZSkgaWYgZS5raW5kKCkgPT0gc3RkOjppbzo6RXJyb3JLaW5kOjpOb3RGb3VuZCA9PiBPayhQcmVmZXJlbmNlczo6ZGVmYXVsdCgpKSwKICAgICAgICBFcnIoXykgPT4gRXJyKCLku7vliqHmj5DphpLorr7nva7ml6Dms5Xor7vlj5YiKSwKICAgIH07CiAgICBsZXQgKHByZWZzLCBlcnJvcikgPSBtYXRjaCBsb2FkZWQgewogICAgICAgIE9rKHApID0+IChwLCBOb25lKSwKICAgICAgICBFcnIoZSkgPT4gKFByZWZlcmVuY2VzOjpkZWZhdWx0KCksIFNvbWUoZS5pbnRvKCkpKSwKICAgIH07CiAgICBhcHAubWFuYWdlKE11dGV4OjpuZXcoV2F0Y2hTdGF0ZSB7CiAgICAgICAgcHJlZnMsCiAgICAgICAgZXJyb3IsCiAgICAgICAgLi5EZWZhdWx0OjpkZWZhdWx0KCkKICAgIH0pKTsKICAgIHN0ZDo6dGhyZWFkOjpzcGF3bihtb3ZlIHx8IHsKICAgICAgICBsZXQgbXV0IG1vbml0b3IgPSBOb25lOwogICAgICAgIGxvb3AgewogICAgICAgICAgICBpZiB0YXVyaTo6YXN5bmNfcnVudGltZTo6YmxvY2tfb24oY3JhdGU6OmRlc2t0b3BfcGV0OjpyZXF1aXJlX2FjY2VzcygmYXBwKSkuaXNfZXJyKCkgewogICAgICAgICAgICAgICAgLy8gVW5sb2NraW5nIGVzdGFibGlzaGVzIGEgbmV3IGJhc2VsaW5lIGluc3RlYWQgb2YgcmVwbGF5aW5nIGxvY2tlZCBhY3Rpdml0eS4KICAgICAgICAgICAgICAgIG1vbml0b3IgPSBOb25lOwogICAgICAgICAgICAgICAgbGV0IHN0YXRlID0gYXBwLnN0YXRlOjo8TXV0ZXg8V2F0Y2hTdGF0ZT4+KCk7CiAgICAgICAgICAgICAgICBpZiBsZXQgT2sobXV0IHN0YXRlKSA9IHN0YXRlLmxvY2soKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgc3RhdGUuc25hcHNob3QuY2hlY2tlZF9hdCAhPSAwIHsKICAgICAgICAgICAgICAgICAgICAgICAgc3RhdGUuc25hcHNob3QgPSBTbmFwc2hvdDo6ZGVmYXVsdCgpOwogICAgICAgICAgICAgICAgICAgICAgICBsZXQgXyA9IGFwcC5lbWl0KCJhZ2VudC13YXRjaC11cGRhdGVkIiwgJipzdGF0ZSk7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgc3RkOjp0aHJlYWQ6OnNsZWVwKHN0ZDo6dGltZTo6RHVyYXRpb246OmZyb21fc2Vjcyg0KSk7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBsZXQgbW9uaXRvciA9IG1vbml0b3IuZ2V0X29yX2luc2VydF93aXRoKHx8IEFnZW50TW9uaXRvcjo6bmV3KG5vdygpKSk7CiAgICAgICAgICAgIGxldCAoc25hcHNob3QsIGZyZXNoKSA9IG1vbml0b3IucG9sbChub3coKSk7CiAgICAgICAgICAgIGlmIHRhdXJpOjphc3luY19ydW50aW1lOjpibG9ja19vbihjcmF0ZTo6ZGVza3RvcF9wZXQ6OnJlcXVpcmVfYWNjZXNzKCZhcHApKS5pc19lcnIoKSB7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBsZXQgc3RhdGUgPSBhcHAuc3RhdGU6OjxNdXRleDxXYXRjaFN0YXRlPj4oKTsKICAgICAgICAgICAgbGV0IHByZWZzID0gewogICAgICAgICAgICAgICAgbGV0IE9rKG11dCBzdGF0ZSkgPSBzdGF0ZS5sb2NrKCkgZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICAgICAgfTsKICAgICAgICAgICAgICAgIHN0YXRlLnNuYXBzaG90ID0gc25hcHNob3Q7CiAgICAgICAgICAgICAgICBzdGF0ZS5wcmVmcy5jbG9uZSgpCiAgICAgICAgICAgIH07CiAgICAgICAgICAgIGZvciBldmVudCBpbiBmcmVzaCB7CiAgICAgICAgICAgICAgICBpZiAhcHJlZnMuZW5hYmxlZCB7CiAgICAgICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiBwcmVmcy5idWJibGVzIHsKICAgICAgICAgICAgICAgICAgICBsZXQgXyA9IGFwcC5lbWl0KCJhZ2VudC10YXNrLWZpbmlzaGVkIiwgJmV2ZW50KTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIHByZWZzLm5vdGlmaWNhdGlvbnMgewogICAgICAgICAgICAgICAgICAgIGxldCBzb3VyY2UgPSBtYXRjaCBldmVudC5zb3VyY2UuYXNfc3RyKCkgewogICAgICAgICAgICAgICAgICAgICAgICAid29ya2J1ZGR5IiA9PiAiV29ya0J1ZGR5IOWbveWGheeJiCIsCiAgICAgICAgICAgICAgICAgICAgICAgICJ3b3JrYnVkZHktYWkiID0+ICJXb3JrQnVkZHkg5Zu96ZmF54mIIiwKICAgICAgICAgICAgICAgICAgICAgICAgImNvZGVidWRkeS1jbGkiID0+ICJDb2RlQnVkZHkgQ0xJIiwKICAgICAgICAgICAgICAgICAgICAgICAgXyA9PiAiQ29kZUJ1ZGR5IElERSIsCiAgICAgICAgICAgICAgICAgICAgfTsKICAgICAgICAgICAgICAgICAgICBsZXQgc3RhdHVzID0gbWF0Y2ggZXZlbnQua2luZC5hc19zdHIoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICJjb21wbGV0ZSIgPT4gIuS7u+WKoeWujOaIkCIsCiAgICAgICAgICAgICAgICAgICAgICAgICJyZXBseSIgPT4gIuW3suWbnuWkjSIsCiAgICAgICAgICAgICAgICAgICAgICAgICJjYW5jZWxsZWQiID0+ICLlt7Llj5bmtogiLAogICAgICAgICAgICAgICAgICAgICAgICBfID0+ICLku7vliqHlh7rplJkiLAogICAgICAgICAgICAgICAgICAgIH07CiAgICAgICAgICAgICAgICAgICAgbGV0IHVzYWdlID0gZXZlbnQKICAgICAgICAgICAgICAgICAgICAgICAgLnRva2VucwogICAgICAgICAgICAgICAgICAgICAgICAubWFwKHx2fCBmb3JtYXQhKCIgwrcge3Z9IHRva2VucyIpKQogICAgICAgICAgICAgICAgICAgICAgICAudW53cmFwX29yX2RlZmF1bHQoKTsKICAgICAgICAgICAgICAgICAgICBpZiBhcHAKICAgICAgICAgICAgICAgICAgICAgICAgLm5vdGlmaWNhdGlvbigpCiAgICAgICAgICAgICAgICAgICAgICAgIC5idWlsZGVyKCkKICAgICAgICAgICAgICAgICAgICAgICAgLnRpdGxlKCLlvZfmmJ/llrUgwrcgQWdlbnQg5o+Q6YaSIikKICAgICAgICAgICAgICAgICAgICAgICAgLmJvZHkoZm9ybWF0ISgie3NvdXJjZX0gwrcge3N0YXR1c317dXNhZ2V9IikpCiAgICAgICAgICAgICAgICAgICAgICAgIC5zaG93KCkKICAgICAgICAgICAgICAgICAgICAgICAgLmlzX2VycigpCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBpZiBsZXQgT2sobXV0IHMpID0gc3RhdGUubG9jaygpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHMuZXJyb3IgPSBTb21lKCLns7vnu5/pgJrnn6Xlj5HpgIHlpLHotKXvvIzor7fmo4Dmn6Xns7vnu5/pgJrnn6Xorr7nva4iLmludG8oKSk7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgbGV0IE9rKHMpID0gc3RhdGUubG9jaygpIHsKICAgICAgICAgICAgICAgIGxldCBfID0gYXBwLmVtaXQoImFnZW50LXdhdGNoLXVwZGF0ZWQiLCAmKnMpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHN0ZDo6dGhyZWFkOjpzbGVlcChzdGQ6OnRpbWU6OkR1cmF0aW9uOjpmcm9tX3NlY3MoNCkpOwogICAgICAgIH0KICAgIH0pOwp9CgojW3RhdXJpOjpjb21tYW5kXQpwdWIgYXN5bmMgZm4gZ2V0X2FnZW50X3dhdGNoKHdpbmRvdzogdGF1cmk6OldlYnZpZXdXaW5kb3cpIC0+IFJlc3VsdDxXYXRjaFN0YXRlLCBTdHJpbmc+IHsKICAgIGlmIGNyYXRlOjppc19zY3JlZW5zaG90X2RlbW8oKSB8fCAhbWF0Y2hlcyEod2luZG93LmxhYmVsKCksICJtYWluIiB8ICJkZXNrdG9wLXBldCIpIHsKICAgICAgICByZXR1cm4gRXJyKCJ1bmF2YWlsYWJsZSIuaW50bygpKTsKICAgIH0KICAgIGNyYXRlOjpkZXNrdG9wX3BldDo6cmVxdWlyZV9hY2Nlc3Mod2luZG93LmFwcF9oYW5kbGUoKSkKICAgICAgICAuYXdhaXQKICAgICAgICAubWFwX2Vycih8X3wgIuivt+WFiOmqjOivgSBHaXRIdWIgU3RhciIudG9fc3RyaW5nKCkpPzsKICAgIHdpbmRvdwogICAgICAgIC5zdGF0ZTo6PE11dGV4PFdhdGNoU3RhdGU+PigpCiAgICAgICAgLmxvY2soKQogICAgICAgIC5tYXAofHN8IHMuY2xvbmUoKSkKICAgICAgICAubWFwX2Vycih8X3wgInVuYXZhaWxhYmxlIi5pbnRvKCkpCn0KCiNbdGF1cmk6OmNvbW1hbmRdCnB1YiBhc3luYyBmbiBzYXZlX2FnZW50X3dhdGNoKAogICAgd2luZG93OiB0YXVyaTo6V2Vidmlld1dpbmRvdywKICAgIHByZWZzOiBQcmVmZXJlbmNlcywKKSAtPiBSZXN1bHQ8V2F0Y2hTdGF0ZSwgU3RyaW5nPiB7CiAgICBpZiB3aW5kb3cubGFiZWwoKSAhPSAibWFpbiIgfHwgY3JhdGU6OmlzX3NjcmVlbnNob3RfZGVtbygpIHsKICAgICAgICByZXR1cm4gRXJyKCJ1bmF2YWlsYWJsZSIuaW50bygpKTsKICAgIH0KICAgIGNyYXRlOjpkZXNrdG9wX3BldDo6cmVxdWlyZV9hY2Nlc3Mod2luZG93LmFwcF9oYW5kbGUoKSkKICAgICAgICAuYXdhaXQKICAgICAgICAubWFwX2Vycih8X3wgIuivt+WFiOmqjOivgSBHaXRIdWIgU3RhciIudG9fc3RyaW5nKCkpPzsKICAgIGxldCBzaGFyZWQgPSB3aW5kb3cuc3RhdGU6OjxNdXRleDxXYXRjaFN0YXRlPj4oKTsKICAgIGxldCBtdXQgcyA9IHNoYXJlZC5sb2NrKCkubWFwX2Vycih8X3wgInVuYXZhaWxhYmxlIik/OwogICAgbGV0IGRlc3QgPSBwYXRoKCk7CiAgICBsZXQgc2F2ZSA9IHx8IC0+IFJlc3VsdDwoKSwgQm94PGR5biBzdGQ6OmVycm9yOjpFcnJvcj4+IHsKICAgICAgICBzdGQ6OmZzOjpjcmVhdGVfZGlyX2FsbChkZXN0LnBhcmVudCgpLm9rX29yKCJpbnZhbGlkIHBhdGgiKT8pPzsKICAgICAgICBsZXQgdGVtcCA9IGRlc3Qud2l0aF9leHRlbnNpb24oImpzb24udG1wIik7CiAgICAgICAgc3RkOjpmczo6d3JpdGUoJnRlbXAsIHNlcmRlX2pzb246OnRvX3ZlYygmcHJlZnMpPyk/OwogICAgICAgIHN0ZDo6ZnM6OnJlbmFtZSh0ZW1wLCBkZXN0KT87CiAgICAgICAgT2soKCkpCiAgICB9OwogICAgc2F2ZSgpLm1hcF9lcnIofF98ICLml6Dms5Xkv53lrZjku7vliqHmj5DphpLorr7nva4iLnRvX3N0cmluZygpKT87CiAgICBzLnByZWZzID0gcHJlZnM7CiAgICBzLmVycm9yID0gTm9uZTsKICAgIGxldCBfID0gd2luZG93LmFwcF9oYW5kbGUoKS5lbWl0KCJhZ2VudC13YXRjaC11cGRhdGVkIiwgJipzKTsKICAgIE9rKHMuY2xvbmUoKSkKfQo=
+//! Background-only, sanitized activity. Never reads or emits conversation content.
+use serde::{Deserialize, Serialize};
+use std::sync::Mutex;
+use tauri::{Emitter, Manager};
+use tauri_plugin_notification::NotificationExt;
+use wb_switch_core::modules::token_stats::activity::{AgentMonitor, Snapshot};
+
+#[derive(Clone, Serialize, Deserialize)]
+#[serde(default, rename_all = "camelCase")]
+pub struct Preferences {
+    pub enabled: bool,
+    pub bubbles: bool,
+    pub notifications: bool,
+}
+impl Default for Preferences {
+    fn default() -> Self {
+        Self {
+            enabled: true,
+            bubbles: true,
+            notifications: false,
+        }
+    }
+}
+#[derive(Clone, Default, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct WatchState {
+    prefs: Preferences,
+    snapshot: Snapshot,
+    error: Option<String>,
+}
+fn path() -> std::path::PathBuf {
+    wb_switch_core::modules::config::store_dir().join("companion-watch.json")
+}
+fn now() -> i64 {
+    std::time::SystemTime::now()
+        .duration_since(std::time::UNIX_EPOCH)
+        .unwrap_or_default()
+        .as_millis() as i64
+}
+
+pub fn start(app: tauri::AppHandle) {
+    let loaded = match std::fs::read(path()) {
+        Ok(bytes) => serde_json::from_slice(&bytes).map_err(|_| "任务提醒设置无法读取"),
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => Ok(Preferences::default()),
+        Err(_) => Err("任务提醒设置无法读取"),
+    };
+    let (prefs, error) = match loaded {
+        Ok(p) => (p, None),
+        Err(e) => (Preferences::default(), Some(e.into())),
+    };
+    app.manage(Mutex::new(WatchState {
+        prefs,
+        error,
+        ..Default::default()
+    }));
+    std::thread::spawn(move || {
+        let mut monitor = None;
+        loop {
+            if tauri::async_runtime::block_on(crate::desktop_pet::require_access(&app)).is_err() {
+                // Unlocking establishes a new baseline instead of replaying locked activity.
+                monitor = None;
+                let state = app.state::<Mutex<WatchState>>();
+                if let Ok(mut state) = state.lock() {
+                    if state.snapshot.checked_at != 0 {
+                        state.snapshot = Snapshot::default();
+                        let _ = app.emit("agent-watch-updated", &*state);
+                    }
+                }
+                std::thread::sleep(std::time::Duration::from_secs(4));
+                continue;
+            }
+            let monitor = monitor.get_or_insert_with(|| AgentMonitor::new(now()));
+            let (snapshot, fresh) = monitor.poll(now());
+            if tauri::async_runtime::block_on(crate::desktop_pet::require_access(&app)).is_err() {
+                continue;
+            }
+            let state = app.state::<Mutex<WatchState>>();
+            let prefs = {
+                let Ok(mut state) = state.lock() else {
+                    return;
+                };
+                state.snapshot = snapshot;
+                state.prefs.clone()
+            };
+            for event in fresh {
+                if !prefs.enabled {
+                    continue;
+                }
+                if prefs.bubbles {
+                    let _ = app.emit("agent-task-finished", &event);
+                }
+                if prefs.notifications {
+                    let source = match event.source.as_str() {
+                        "workbuddy" => "WorkBuddy 国内版",
+                        "workbuddy-ai" => "WorkBuddy 国际版",
+                        "codebuddy-cli" => "CodeBuddy CLI",
+                        _ => "CodeBuddy IDE",
+                    };
+                    let status = match event.kind.as_str() {
+                        "complete" => "任务完成",
+                        "reply" => "已回复",
+                        "cancelled" => "已取消",
+                        _ => "任务出错",
+                    };
+                    let usage = event
+                        .tokens
+                        .map(|v| format!(" · {v} tokens"))
+                        .unwrap_or_default();
+                    if app
+                        .notification()
+                        .builder()
+                        .title("彗星喵 · Agent 提醒")
+                        .body(format!("{source} · {status}{usage}"))
+                        .show()
+                        .is_err()
+                    {
+                        if let Ok(mut s) = state.lock() {
+                            s.error = Some("系统通知发送失败，请检查系统通知设置".into());
+                        }
+                    }
+                }
+            }
+            if let Ok(s) = state.lock() {
+                let _ = app.emit("agent-watch-updated", &*s);
+            }
+            std::thread::sleep(std::time::Duration::from_secs(4));
+        }
+    });
+}
+
+#[tauri::command]
+pub async fn get_agent_watch(window: tauri::WebviewWindow) -> Result<WatchState, String> {
+    if crate::is_screenshot_demo() || !matches!(window.label(), "main" | "desktop-pet") {
+        return Err("unavailable".into());
+    }
+    crate::desktop_pet::require_access(window.app_handle())
+        .await
+        .map_err(|_| "请先验证 GitHub Star".to_string())?;
+    window
+        .state::<Mutex<WatchState>>()
+        .lock()
+        .map(|s| s.clone())
+        .map_err(|_| "unavailable".into())
+}
+
+#[tauri::command]
+pub async fn save_agent_watch(
+    window: tauri::WebviewWindow,
+    prefs: Preferences,
+) -> Result<WatchState, String> {
+    if window.label() != "main" || crate::is_screenshot_demo() {
+        return Err("unavailable".into());
+    }
+    crate::desktop_pet::require_access(window.app_handle())
+        .await
+        .map_err(|_| "请先验证 GitHub Star".to_string())?;
+    let shared = window.state::<Mutex<WatchState>>();
+    let mut s = shared.lock().map_err(|_| "unavailable")?;
+    let dest = path();
+    let save = || -> Result<(), Box<dyn std::error::Error>> {
+        std::fs::create_dir_all(dest.parent().ok_or("invalid path")?)?;
+        let temp = dest.with_extension("json.tmp");
+        std::fs::write(&temp, serde_json::to_vec(&prefs)?)?;
+        std::fs::rename(temp, dest)?;
+        Ok(())
+    };
+    save().map_err(|_| "无法保存任务提醒设置".to_string())?;
+    s.prefs = prefs;
+    s.error = None;
+    let _ = window.app_handle().emit("agent-watch-updated", &*s);
+    Ok(s.clone())
+}

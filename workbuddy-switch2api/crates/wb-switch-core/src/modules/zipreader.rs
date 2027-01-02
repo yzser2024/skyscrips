@@ -1,1 +1,447 @@
-Ly8hIOaegeeugCBaSVAgKiror7vlj5blmagqKu+8iOWPquivu++8jOaXoCBaSVA2NO+8ieOAggovLyEKLy8hIOS4jiBbYHN1cGVyOjp6aXB3cml0ZXJgXSDlr7nnp7DvvJrpgqPovrnlhpnjgIHov5novrnor7vjgILkuYvmiYDku6XkuI3lvJXlhaUgYHppcGAgY3JhdGUg4oCU4oCUCi8vISDlroPnmoTpu5jorqTnibnmgKfkvJrmi4kgYHpvcGZsaWDvvIzmnKzmnLrnprvnur/oo4XkuI3kuIrvvIjop4Egemlwd3JpdGVyIOWktOmDqOazqOmHiu+8ieOAggovLyEKLy8hIOaUr+aMge+8mgovLyEgLSBgc3RvcmVkYCgwKSDkuI4gYGRlZmxhdGVgKDgpIOS4pOenjeaWueazle+8iFpJUCDph4wgOTklIOaYr+i/meS4pOenje+8iQovLyEgLSBVVEYtOCDmnaHnm67lkI3vvIhmbGFnIGJpdCAxMe+8ie+8m+WFtuS9mee8lueggeaMieWOn+Wtl+iKguWwveWKm+i/mOWOnwovLyEgLSAqKuavj+asoeivu+WPlumDveagoemqjCBDUkMzMioqIOKAlOKAlCDljIXmjZ/lnY/lv4Xpobvlk43kuq7lnLDlpLHotKXvvIwKLy8hICAg5LiN6IO95oqK5Y2K5Liq5paH5Lu25oKE5oKE5a+86L+b55So5oi355qE5pWw5o2u55uu5b2VCi8vISAtIOino+WOi+S9k+enr+S4iumZkO+8jOmYsuWOi+e8qeeCuOW8uQovLyEKLy8hICoq5LiN5pSv5oyBKirvvJpaSVA2NOOAgeWKoOWvhuOAgeWkmuWNt+OAgXpzdGQvYnppcDIvbHptYSDmlrnms5XjgILpgYfliLDml7bov5Tlm57mmI7noa7plJnor6/vvIwKLy8hIOiAjOS4jeaYr+eMnOS4gOS4quWPr+iDvemUmeeahOe7k+aenOOAggoKdXNlIHN0ZDo6Y29sbGVjdGlvbnM6OkJUcmVlTWFwOwp1c2Ugc3RkOjpmczo6RmlsZTsKdXNlIHN0ZDo6aW86OntzZWxmLCBSZWFkLCBTZWVrLCBTZWVrRnJvbX07CnVzZSBzdGQ6OnBhdGg6OntQYXRoLCBQYXRoQnVmfTsKCnVzZSBmbGF0ZTI6OnJlYWQ6OkRlZmxhdGVEZWNvZGVyOwoKY29uc3QgU0lHX0xGSDogdTMyID0gMHgwNDAzXzRiNTA7CmNvbnN0IFNJR19DRDogdTMyID0gMHgwMjAxXzRiNTA7CmNvbnN0IFNJR19FT0NEOiB1MzIgPSAweDA2MDVfNGI1MDsKY29uc3QgU0lHX1pJUDY0X0VPQ0RfTE9DOiB1MzIgPSAweDA3MDZfNGI1MDsKY29uc3QgTUVUSE9EX1NUT1JFRDogdTE2ID0gMDsKY29uc3QgTUVUSE9EX0RFRkxBVEU6IHUxNiA9IDg7CgovLy8g5Y2V5Liq5p2h55uu55qE6Kej5Y6L5LiK6ZmQ77yINTEyIE1pQu+8ieOAggovLy8KLy8vIOWMheaYr+aIkeS7rOiHquW3seS6p+eahO+8jOato+W4uOi/nOWwj+S6juatpO+8m+S9huivuyoq5Yir5Lq655qEKirljIXml7blv4XpobvmnInov5npgZPpl7gg4oCU4oCUCi8vLyBkZWZsYXRlIOiDveaKiiAxIEtCIOeCuOaIkCAxIEdC44CCCnB1YiBjb25zdCBERUZBVUxUX01BWF9FTlRSWTogdTY0ID0gNTEyICogMTAyNCAqIDEwMjQ7CgpmbiBiYWQ8VD4obXNnOiBpbXBsIEludG88U3RyaW5nPikgLT4gaW86OlJlc3VsdDxUPiB7CiAgICBFcnIoaW86OkVycm9yOjpuZXcoaW86OkVycm9yS2luZDo6SW52YWxpZERhdGEsIG1zZy5pbnRvKCkpKQp9CgojW2Rlcml2ZShEZWJ1ZywgQ2xvbmUpXQpwdWIgc3RydWN0IFppcEVudHJ5IHsKICAgIHB1YiBuYW1lOiBTdHJpbmcsCiAgICBwdWIgbWV0aG9kOiB1MTYsCiAgICBwdWIgY3JjOiB1MzIsCiAgICBwdWIgY29tcF9zaXplOiB1NjQsCiAgICAvLy8g5Lit5aSu55uu5b2V6YeM5aOw5piO55qE5Y6f5aeL5aSn5bCP77yI5LuF5L2c5Y+C6ICD77yb5a6e6ZmF5Lul6Kej5Ye65p2l55qE5Li65YeG77yJ44CCCiAgICBwdWIgdW5jb21wX3NpemU6IHU2NCwKICAgIGxvY2FsX29mZnNldDogdTY0LAp9CgppbXBsIFppcEVudHJ5IHsKICAgIHB1YiBmbiBpc19kaXIoJnNlbGYpIC0+IGJvb2wgewogICAgICAgIHNlbGYubmFtZS5lbmRzX3dpdGgoJy8nKQogICAgfQp9CgpwdWIgc3RydWN0IFppcFJlYWRlciB7CiAgICBwYXRoOiBQYXRoQnVmLAogICAgLy8vIOadoeebrumhuuW6j+S/neeVme+8iG1hbmlmZXN0IOWcqOacgOWJje+8jOS+v+S6jua1geW8j+ivu+aXtuWFiOeci+WIsO+8ieOAggogICAgZW50cmllczogVmVjPFppcEVudHJ5PiwKICAgIGluZGV4OiBCVHJlZU1hcDxTdHJpbmcsIHVzaXplPiwKfQoKaW1wbCBaaXBSZWFkZXIgewogICAgcHViIGZuIG9wZW4ocGF0aDogJlBhdGgpIC0+IGlvOjpSZXN1bHQ8U2VsZj4gewogICAgICAgIGxldCBtdXQgZiA9IEZpbGU6Om9wZW4ocGF0aCk/OwogICAgICAgIGxldCBzaXplID0gZi5tZXRhZGF0YSgpPy5sZW4oKTsKICAgICAgICBpZiBzaXplIDwgMjIgewogICAgICAgICAgICByZXR1cm4gYmFkKCLmlofku7blsI/kuo4gMjIg5a2X6IqC77yM5LiN5Y+v6IO95pivIHppcCIpOwogICAgICAgIH0KCiAgICAgICAgLy8gLS0tLSAxKSDku47lsL7pg6jmib4gRU9DRO+8iOazqOmHiuacgOmVvyA2NCBLaULvvIktLS0tCiAgICAgICAgbGV0IHRhaWxfbGVuID0gc2l6ZS5taW4oNjVfNTU3KSBhcyB1c2l6ZTsKICAgICAgICBsZXQgbXV0IHRhaWwgPSB2ZWMhWzB1ODsgdGFpbF9sZW5dOwogICAgICAgIGYuc2VlayhTZWVrRnJvbTo6U3RhcnQoc2l6ZSAtIHRhaWxfbGVuIGFzIHU2NCkpPzsKICAgICAgICBmLnJlYWRfZXhhY3QoJm11dCB0YWlsKT87CgogICAgICAgIGxldCBtdXQgZW9jZF9hdCA9IE5vbmU7CiAgICAgICAgLy8g5LuO5ZCO5b6A5YmN5om+56ys5LiA5Liq562+5ZCN77yI5qCH5YeG5YGa5rOV77ya5Y+W5pyA5ZCO5LiA5Liq77yM5Zug5Li65rOo6YeK6YeM5Y+v6IO95ZCr5Lyq562+5ZCN77yJ44CCCiAgICAgICAgZm9yIGkgaW4gKDAuLnRhaWwubGVuKCkuc2F0dXJhdGluZ19zdWIoMjEpKS5yZXYoKSB7CiAgICAgICAgICAgIGlmIHUzMjo6ZnJvbV9sZV9ieXRlcyhbdGFpbFtpXSwgdGFpbFtpICsgMV0sIHRhaWxbaSArIDJdLCB0YWlsW2kgKyAzXV0pID09IFNJR19FT0NEIHsKICAgICAgICAgICAgICAgIGVvY2RfYXQgPSBTb21lKGkpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgbGV0IGUgPSBlb2NkX2F0Lm9rX29yX2Vsc2UofHwgewogICAgICAgICAgICBpbzo6RXJyb3I6Om5ldygKICAgICAgICAgICAgICAgIGlvOjpFcnJvcktpbmQ6OkludmFsaWREYXRhLAogICAgICAgICAgICAgICAgIuaJvuS4jeWIsCBFT0NEIOagh+iusCDigJTigJQg5LiN5pivIHppcCDmlofku7bvvIzmiJbogIXkuIvovb3kuI3lrozmlbQiLAogICAgICAgICAgICApCiAgICAgICAgfSk/OwogICAgICAgIGxldCByMTYgPSB8bzogdXNpemV8IHUxNjo6ZnJvbV9sZV9ieXRlcyhbdGFpbFtvXSwgdGFpbFtvICsgMV1dKSBhcyB1NjQ7CiAgICAgICAgbGV0IHIzMiA9IHxvOiB1c2l6ZXwgdTMyOjpmcm9tX2xlX2J5dGVzKFt0YWlsW29dLCB0YWlsW28gKyAxXSwgdGFpbFtvICsgMl0sIHRhaWxbbyArIDNdXSkgYXMgdTY0OwoKICAgICAgICAvLyBaSVA2NCDmjqLmtYvlmajvvJpFT0NEIOWJjSAyMCDlrZfoioLoi6XmmK8gbG9jYXRvciDnrb7lkI3vvIzor7TmmI7nlKjkuoYgWklQNjTjgIIKICAgICAgICBpZiBlID49IDIwIHsKICAgICAgICAgICAgbGV0IHogPSBlIC0gMjA7CiAgICAgICAgICAgIGlmIHUzMjo6ZnJvbV9sZV9ieXRlcyhbdGFpbFt6XSwgdGFpbFt6ICsgMV0sIHRhaWxbeiArIDJdLCB0YWlsW3ogKyAzXV0pID09IFNJR19aSVA2NF9FT0NEX0xPQwogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICByZXR1cm4gYmFkKCLov5nkuKrljIXnlKjkuoYgWklQNjTvvIjotoXov4cgNCBHaUIg5oiW5p2h55uu5pWw6LaFIDY1NTM177yJ77yM5b2T5YmN54mI5pys5LiN5pSv5oyBIik7CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGxldCB0b3RhbCA9IHIxNihlICsgMTApOwogICAgICAgIGxldCBjZF9zaXplID0gcjMyKGUgKyAxMik7CiAgICAgICAgbGV0IGNkX29mZiA9IHIzMihlICsgMTYpOwogICAgICAgIGlmIGNkX29mZiA9PSAweEZGRkZfRkZGRiB8fCBjZF9zaXplID09IDB4RkZGRl9GRkZGIHsKICAgICAgICAgICAgcmV0dXJuIGJhZCgi5YyF5YaF5YGP56e75YaZ5oiQIFpJUDY0IOWTqOWFteWAvO+8jOW9k+WJjeeJiOacrOS4jeaUr+aMgSIpOwogICAgICAgIH0KCiAgICAgICAgLy8gLS0tLSAyKSDor7vkuK3lpK7nm67lvZUgLS0tLQogICAgICAgIGlmIGNkX29mZiArIGNkX3NpemUgPiBzaXplIHsKICAgICAgICAgICAgcmV0dXJuIGJhZCgi5Lit5aSu55uu5b2V6LaK55WMIOKAlOKAlCDmlofku7booqvmiKrmlq0iKTsKICAgICAgICB9CiAgICAgICAgbGV0IG11dCBjZCA9IHZlYyFbMHU4OyBjZF9zaXplIGFzIHVzaXplXTsKICAgICAgICBmLnNlZWsoU2Vla0Zyb206OlN0YXJ0KGNkX29mZikpPzsKICAgICAgICBmLnJlYWRfZXhhY3QoJm11dCBjZCk/OwoKICAgICAgICBsZXQgbXV0IGVudHJpZXM6IFZlYzxaaXBFbnRyeT4gPSBWZWM6OndpdGhfY2FwYWNpdHkodG90YWwgYXMgdXNpemUpOwogICAgICAgIGxldCBtdXQgcCA9IDB1c2l6ZTsKICAgICAgICB3aGlsZSBwICsgNDYgPD0gY2QubGVuKCkgewogICAgICAgICAgICBsZXQgc2lnID0gdTMyOjpmcm9tX2xlX2J5dGVzKFtjZFtwXSwgY2RbcCArIDFdLCBjZFtwICsgMl0sIGNkW3AgKyAzXV0pOwogICAgICAgICAgICBpZiBzaWcgIT0gU0lHX0NEIHsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGxldCBnMTYgPSB8bzogdXNpemV8IHUxNjo6ZnJvbV9sZV9ieXRlcyhbY2RbcCArIG9dLCBjZFtwICsgbyArIDFdXSkgYXMgdXNpemU7CiAgICAgICAgICAgIGxldCBnMzIgPSB8bzogdXNpemV8IHUzMjo6ZnJvbV9sZV9ieXRlcyhbY2RbcCArIG9dLCBjZFtwICsgbyArIDFdLCBjZFtwICsgbyArIDJdLCBjZFtwICsgbyArIDNdXSk7CiAgICAgICAgICAgIGxldCBtZXRob2QgPSB1MTY6OmZyb21fbGVfYnl0ZXMoW2NkW3AgKyAxMF0sIGNkW3AgKyAxMV1dKTsKICAgICAgICAgICAgbGV0IGNyYyA9IGczMigxNik7CiAgICAgICAgICAgIGxldCBjb21wX3NpemUgPSBnMzIoMjApIGFzIHU2NDsKICAgICAgICAgICAgbGV0IHVuY29tcF9zaXplID0gZzMyKDI0KSBhcyB1NjQ7CiAgICAgICAgICAgIGxldCBubGVuID0gZzE2KDI4KTsKICAgICAgICAgICAgbGV0IGVsZW4gPSBnMTYoMzApOwogICAgICAgICAgICBsZXQgY2xlbiA9IGcxNigzMik7CiAgICAgICAgICAgIGxldCBsb2NhbF9vZmZzZXQgPSBnMzIoNDIpIGFzIHU2NDsKCiAgICAgICAgICAgIGlmIHAgKyA0NiArIG5sZW4gKyBlbGVuICsgY2xlbiA+IGNkLmxlbigpIHsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGxldCBuYW1lX2J5dGVzID0gJmNkW3AgKyA0Ni4ucCArIDQ2ICsgbmxlbl07CiAgICAgICAgICAgIGxldCBuYW1lID0gU3RyaW5nOjpmcm9tX3V0ZjhfbG9zc3kobmFtZV9ieXRlcykudG9fc3RyaW5nKCk7CgogICAgICAgICAgICBlbnRyaWVzLnB1c2goWmlwRW50cnkgewogICAgICAgICAgICAgICAgbmFtZSwKICAgICAgICAgICAgICAgIG1ldGhvZCwKICAgICAgICAgICAgICAgIGNyYywKICAgICAgICAgICAgICAgIGNvbXBfc2l6ZSwKICAgICAgICAgICAgICAgIHVuY29tcF9zaXplLAogICAgICAgICAgICAgICAgbG9jYWxfb2Zmc2V0LAogICAgICAgICAgICB9KTsKICAgICAgICAgICAgcCArPSA0NiArIG5sZW4gKyBlbGVuICsgY2xlbjsKICAgICAgICB9CiAgICAgICAgaWYgZW50cmllcy5pc19lbXB0eSgpIHsKICAgICAgICAgICAgcmV0dXJuIGJhZCgi5YyF5piv56m655qE77yI5Lit5aSu55uu5b2V6YeM5rKh5pyJ5p2h55uu77yJIik7CiAgICAgICAgfQoKICAgICAgICBsZXQgaW5kZXggPSBlbnRyaWVzCiAgICAgICAgICAgIC5pdGVyKCkKICAgICAgICAgICAgLmVudW1lcmF0ZSgpCiAgICAgICAgICAgIC5tYXAofChpLCBlKXwgKGUubmFtZS5jbG9uZSgpLCBpKSkKICAgICAgICAgICAgLmNvbGxlY3QoKTsKCiAgICAgICAgT2soU2VsZiB7CiAgICAgICAgICAgIHBhdGg6IHBhdGgudG9fcGF0aF9idWYoKSwKICAgICAgICAgICAgZW50cmllcywKICAgICAgICAgICAgaW5kZXgsCiAgICAgICAgfSkKICAgIH0KCiAgICBwdWIgZm4gbGVuKCZzZWxmKSAtPiB1c2l6ZSB7CiAgICAgICAgc2VsZi5lbnRyaWVzLmxlbigpCiAgICB9CgogICAgcHViIGZuIGlzX2VtcHR5KCZzZWxmKSAtPiBib29sIHsKICAgICAgICBzZWxmLmVudHJpZXMuaXNfZW1wdHkoKQogICAgfQoKICAgIHB1YiBmbiBwYXRoKCZzZWxmKSAtPiAmUGF0aCB7CiAgICAgICAgJnNlbGYucGF0aAogICAgfQoKICAgIHB1YiBmbiBlbnRyaWVzKCZzZWxmKSAtPiAmW1ppcEVudHJ5XSB7CiAgICAgICAgJnNlbGYuZW50cmllcwogICAgfQoKICAgIC8vLyDlhajpg6jmnaHnm67lkI3vvIjkv53nlZnljIXlhoXpobrluo/vvInjgIIKICAgIHB1YiBmbiBuYW1lcygmc2VsZikgLT4gVmVjPCZzdHI+IHsKICAgICAgICBzZWxmLmVudHJpZXMuaXRlcigpLm1hcCh8ZXwgZS5uYW1lLmFzX3N0cigpKS5jb2xsZWN0KCkKICAgIH0KCiAgICAvLy8g5Lul5p+Q5YmN57yA5byA5aS055qE5p2h55uu5ZCN44CCCiAgICBwdWIgZm4gbmFtZXNfd2l0aF9wcmVmaXg8J2E+KCYnYSBzZWxmLCBwcmVmaXg6ICZzdHIpIC0+IFZlYzwmJ2Egc3RyPiB7CiAgICAgICAgc2VsZi5lbnRyaWVzCiAgICAgICAgICAgIC5pdGVyKCkKICAgICAgICAgICAgLmZpbHRlcih8ZXwgZS5uYW1lLnN0YXJ0c193aXRoKHByZWZpeCkpCiAgICAgICAgICAgIC5tYXAofGV8IGUubmFtZS5hc19zdHIoKSkKICAgICAgICAgICAgLmNvbGxlY3QoKQogICAgfQoKICAgIHB1YiBmbiBjb250YWlucygmc2VsZiwgbmFtZTogJnN0cikgLT4gYm9vbCB7CiAgICAgICAgc2VsZi5pbmRleC5jb250YWluc19rZXkobmFtZSkKICAgIH0KCiAgICBwdWIgZm4gZW50cnkoJnNlbGYsIG5hbWU6ICZzdHIpIC0+IE9wdGlvbjwmWmlwRW50cnk+IHsKICAgICAgICBzZWxmLmluZGV4LmdldChuYW1lKS5tYXAofGl8ICZzZWxmLmVudHJpZXNbKmldKQogICAgfQoKICAgIC8vLyDlj5bkuIDmnaHnm67nmoQqKuWOi+e8qeaAgSoq5Y6f5aeL5a2X6IqC77yI5LiN5YGa6Kej5Y6L77yJ44CCCiAgICBmbiByYXcoJnNlbGYsIGU6ICZaaXBFbnRyeSkgLT4gaW86OlJlc3VsdDxWZWM8dTg+PiB7CiAgICAgICAgbGV0IG11dCBmID0gRmlsZTo6b3Blbigmc2VsZi5wYXRoKT87CiAgICAgICAgZi5zZWVrKFNlZWtGcm9tOjpTdGFydChlLmxvY2FsX29mZnNldCkpPzsKCiAgICAgICAgbGV0IG11dCBoID0gWzB1ODsgMzBdOwogICAgICAgIGYucmVhZF9leGFjdCgmbXV0IGgpPzsKICAgICAgICBpZiB1MzI6OmZyb21fbGVfYnl0ZXMoW2hbMF0sIGhbMV0sIGhbMl0sIGhbM11dKSAhPSBTSUdfTEZIIHsKICAgICAgICAgICAgcmV0dXJuIGJhZChmb3JtYXQhKCLmnaHnm64ge30g55qE5pys5Zyw5aS0562+5ZCN5LiN5a+5IiwgZS5uYW1lKSk7CiAgICAgICAgfQogICAgICAgIC8vIOKaoO+4jyDlv4XpobvnlKgqKuacrOWcsOWktCoq55qEIG5hbWUvZXh0cmEg6ZW/5bqm5p2l5a6a5L2N5pWw5o2u6LW354K577yaCiAgICAgICAgLy8g5Lit5aSu55uu5b2V5LiO5pys5Zyw5aS055qEIGV4dHJhIOWtl+autemVv+W6puWFgeiuuOS4jeWQjO+8iFppcDY0L1ppcDMyIOaJqeWxleW4uOinge+8ieOAggogICAgICAgIGxldCBubGVuID0gdTE2Ojpmcm9tX2xlX2J5dGVzKFtoWzI2XSwgaFsyN11dKSBhcyBpNjQ7CiAgICAgICAgbGV0IGVsZW4gPSB1MTY6OmZyb21fbGVfYnl0ZXMoW2hbMjhdLCBoWzI5XV0pIGFzIGk2NDsKICAgICAgICBmLnNlZWsoU2Vla0Zyb206OkN1cnJlbnQobmxlbiArIGVsZW4pKT87CgogICAgICAgIGlmIGUuY29tcF9zaXplID4gREVGQVVMVF9NQVhfRU5UUlkgKiA0IHsKICAgICAgICAgICAgcmV0dXJuIGJhZChmb3JtYXQhKCLmnaHnm64ge30g5Y6L57yp5oCB5bCx5pyJIHt9IOWtl+iKgu+8jOaLkue7neivu+WFpeWGheWtmCIsIGUubmFtZSwgZS5jb21wX3NpemUpKTsKICAgICAgICB9CiAgICAgICAgbGV0IG11dCBidWYgPSB2ZWMhWzB1ODsgZS5jb21wX3NpemUgYXMgdXNpemVdOwogICAgICAgIGYucmVhZF9leGFjdCgmbXV0IGJ1Zik/OwogICAgICAgIE9rKGJ1ZikKICAgIH0KCiAgICAvLy8g6K+75LiA5Liq5p2h55uu5bm25oyJIENSQzMyIOagoemqjOOAggogICAgcHViIGZuIHJlYWQoJnNlbGYsIG5hbWU6ICZzdHIpIC0+IGlvOjpSZXN1bHQ8VmVjPHU4Pj4gewogICAgICAgIHNlbGYucmVhZF9saW1pdGVkKG5hbWUsIERFRkFVTFRfTUFYX0VOVFJZKQogICAgfQoKICAgIC8vLyDlkIwgW2BTZWxmOjpyZWFkYF3vvIzkvYbpmZDliLbop6PljovlkI7nmoTkvZPnp6/jgIIKICAgIHB1YiBmbiByZWFkX2xpbWl0ZWQoJnNlbGYsIG5hbWU6ICZzdHIsIG1heDogdTY0KSAtPiBpbzo6UmVzdWx0PFZlYzx1OD4+IHsKICAgICAgICBsZXQgZSA9IHNlbGYKICAgICAgICAgICAgLmVudHJ5KG5hbWUpCiAgICAgICAgICAgIC5va19vcl9lbHNlKHx8IHsKICAgICAgICAgICAgICAgIGlvOjpFcnJvcjo6bmV3KGlvOjpFcnJvcktpbmQ6Ok5vdEZvdW5kLCBmb3JtYXQhKCLljIXph4zmsqHmnIkge25hbWV9IikpCiAgICAgICAgICAgIH0pPwogICAgICAgICAgICAuY2xvbmUoKTsKICAgICAgICBpZiBlLnVuY29tcF9zaXplID4gbWF4IHsKICAgICAgICAgICAgcmV0dXJuIGJhZChmb3JtYXQhKAogICAgICAgICAgICAgICAgIuadoeebriB7fSDop6PljovlkI4ge30g5a2X6IqC77yM6LaF6L+H5LiK6ZmQIHt9IOWtl+iKgiIsCiAgICAgICAgICAgICAgICBuYW1lLCBlLnVuY29tcF9zaXplLCBtYXgKICAgICAgICAgICAgKSk7CiAgICAgICAgfQogICAgICAgIGxldCByYXcgPSBzZWxmLnJhdygmZSk/OwogICAgICAgIGxldCBkYXRhID0gbWF0Y2ggZS5tZXRob2QgewogICAgICAgICAgICBNRVRIT0RfU1RPUkVEID0+IHJhdywKICAgICAgICAgICAgTUVUSE9EX0RFRkxBVEUgPT4gewogICAgICAgICAgICAgICAgbGV0IG11dCBkID0gRGVmbGF0ZURlY29kZXI6Om5ldygmcmF3Wy4uXSk7CiAgICAgICAgICAgICAgICBsZXQgbXV0IG91dDogVmVjPHU4PiA9IFZlYzo6d2l0aF9jYXBhY2l0eShlLnVuY29tcF9zaXplLm1pbihtYXgpIGFzIHVzaXplKTsKICAgICAgICAgICAgICAgIGxldCBtdXQgY2h1bmsgPSBbMHU4OyA2NCAqIDEwMjRdOwogICAgICAgICAgICAgICAgbG9vcCB7CiAgICAgICAgICAgICAgICAgICAgbGV0IG4gPSBkLnJlYWQoJm11dCBjaHVuayk/OwogICAgICAgICAgICAgICAgICAgIGlmIG4gPT0gMCB7CiAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiBvdXQubGVuKCkgYXMgdTY0ICsgbiBhcyB1NjQgPiBtYXggewogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gYmFkKGZvcm1hdCEoIntuYW1lfSDop6PljovotoXov4fkuIrpmZAge21heH0g5a2X6IqC77yI55aR5Ly85Y6L57yp54K45by577yJIikpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBvdXQuZXh0ZW5kX2Zyb21fc2xpY2UoJmNodW5rWy4ubl0pOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgb3V0CiAgICAgICAgICAgIH0KICAgICAgICAgICAgbSA9PiB7CiAgICAgICAgICAgICAgICByZXR1cm4gYmFkKGZvcm1hdCEoCiAgICAgICAgICAgICAgICAgICAgIntuYW1lfSDnlKjkuobkuI3mlK/mjIHnmoTljovnvKnmlrnms5Uge21977yI5Y+q5pSv5oyBIHN0b3JlZD0wIC8gZGVmbGF0ZT0477yJIgogICAgICAgICAgICAgICAgKSkKICAgICAgICAgICAgfQogICAgICAgIH07CiAgICAgICAgbGV0IGNyYyA9IGNyYzMyZmFzdDo6aGFzaCgmZGF0YSk7CiAgICAgICAgaWYgY3JjICE9IGUuY3JjIHsKICAgICAgICAgICAgcmV0dXJuIGJhZChmb3JtYXQhKAogICAgICAgICAgICAgICAgIntuYW1lfSDnmoQgQ1JDMzIg5LiN5Yy56YWN77ya5YyF5YaF5aOw5piOIHs6MDh4fe+8jOWunumZheeul+WHuiB7OjA4eH0g4oCU4oCUIOaWh+S7tuWPr+iDveW3suaNn+WdjyIsCiAgICAgICAgICAgICAgICBlLmNyYywgY3JjCiAgICAgICAgICAgICkpOwogICAgICAgIH0KICAgICAgICBPayhkYXRhKQogICAgfQoKICAgIC8vLyDor7vmiJAgVVRGLTgg5paH5pys77yI6Z2e5rOV5a2X6IqC5oyJ5pu/5o2i5a2X56ym5aSE55CG77yM5LiN5aSx6LSl77yJ44CCCiAgICBwdWIgZm4gcmVhZF90ZXh0KCZzZWxmLCBuYW1lOiAmc3RyKSAtPiBpbzo6UmVzdWx0PFN0cmluZz4gewogICAgICAgIGxldCBiID0gc2VsZi5yZWFkKG5hbWUpPzsKICAgICAgICBPayhTdHJpbmc6OmZyb21fdXRmOF9sb3NzeSgmYikudG9fc3RyaW5nKCkpCiAgICB9CgogICAgLy8vIOivu+aIkCBKU09O44CCCiAgICBwdWIgZm4gcmVhZF9qc29uKCZzZWxmLCBuYW1lOiAmc3RyKSAtPiBpbzo6UmVzdWx0PHNlcmRlX2pzb246OlZhbHVlPiB7CiAgICAgICAgbGV0IHQgPSBzZWxmLnJlYWRfdGV4dChuYW1lKT87CiAgICAgICAgc2VyZGVfanNvbjo6ZnJvbV9zdHIoJnQpLm1hcF9lcnIofGVycnwgewogICAgICAgICAgICBpbzo6RXJyb3I6Om5ldygKICAgICAgICAgICAgICAgIGlvOjpFcnJvcktpbmQ6OkludmFsaWREYXRhLAogICAgICAgICAgICAgICAgZm9ybWF0ISgie25hbWV9IOS4jeaYr+WQiOazlSBKU09O77yae2Vycn0iKSwKICAgICAgICAgICAgKQogICAgICAgIH0pCiAgICB9CgogICAgLy8vIOaKiuS4gOadoeebruiQveWIsCBgZGVzdGDvvIjoh6rliqjlu7rniLbnm67lvZXvvInjgILov5Tlm57lhpnlhaXlrZfoioLmlbDjgIIKICAgIC8vLwogICAgLy8vIOWPqui0n+i0o+WGmeaWh+S7tu+8jCoq5LiN5YGa6Lev5b6E5ou85o6lKiog4oCU4oCUIOiQveeCueeUseiwg+eUqOaWuee7meWHuu+8jAogICAgLy8vIOi/meagtyBgYmxvYnMve2hofS97aGFzaH1gIOi/meexu+inhOWImeWPr+S7peiHquW3seaOp+WItuOAggogICAgcHViIGZuIGV4dHJhY3RfdG8oJnNlbGYsIG5hbWU6ICZzdHIsIGRlc3Q6ICZQYXRoKSAtPiBpbzo6UmVzdWx0PHU2ND4gewogICAgICAgIGxldCBkYXRhID0gc2VsZi5yZWFkKG5hbWUpPzsKICAgICAgICBpZiBsZXQgU29tZShwYXJlbnQpID0gZGVzdC5wYXJlbnQoKSB7CiAgICAgICAgICAgIHN0ZDo6ZnM6OmNyZWF0ZV9kaXJfYWxsKHBhcmVudCk/OwogICAgICAgIH0KICAgICAgICBzdGQ6OmZzOjp3cml0ZShkZXN0LCAmZGF0YSk/OwogICAgICAgIE9rKGRhdGEubGVuKCkgYXMgdTY0KQogICAgfQp9CgovLy8g5oqK5b2S5qGj6YeM55qE55u45a+56Lev5b6E5ou85Yiw5qC555uu5b2V5LiL77yMKirmi5Lnu53nm67lvZXnqb/otooqKuOAggovLy8KLy8vIOivu+WIq+S6uueahOWMheaXtuW/hemhu+i/h+i/meS4gOWFs++8mmAuLi8uLi9XaW5kb3dzL1N5c3RlbTMyLy4uLmAg6L+Z56eN5p2h55uuCi8vLyDkuIDml6bnm7TmjqXmi7zot6/lvoTlsLHmmK/ku7vmhI/mlofku7blhpnlhaXjgIIKcHViIGZuIHNhZmVfam9pbihyb290OiAmUGF0aCwgcmVsOiAmc3RyKSAtPiBpbzo6UmVzdWx0PFBhdGhCdWY+IHsKICAgIGxldCByZWwgPSByZWwucmVwbGFjZSgnXFwnLCAiLyIpOwogICAgbGV0IHRyaW1tZWQgPSByZWwudHJpbV9zdGFydF9tYXRjaGVzKCcvJyk7CiAgICBpZiB0cmltbWVkLmlzX2VtcHR5KCkgewogICAgICAgIHJldHVybiBiYWQoIuadoeebruWQjeS4uuepuiIpOwogICAgfQogICAgbGV0IG11dCBvdXQgPSByb290LnRvX3BhdGhfYnVmKCk7CiAgICBmb3IgcGFydCBpbiB0cmltbWVkLnNwbGl0KCcvJykgewogICAgICAgIGlmIHBhcnQuaXNfZW1wdHkoKSB8fCBwYXJ0ID09ICIuIiB7CiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgIH0KICAgICAgICBpZiBwYXJ0ID09ICIuLiIgewogICAgICAgICAgICByZXR1cm4gYmFkKGZvcm1hdCEoIuadoeebruWQjeWQq+S4iue6p+ebruW9leW8leeUqO+8jOW3suaLkue7ne+8mntyZWx9IikpOwogICAgICAgIH0KICAgICAgICAvLyBXaW5kb3dzIOS4iui/mOimgeaMoeaOieebmOespuS4juWGkuWPt++8iGBDOmZvb2Ag5Lya6KKr5b2T5oiQ55u45a+555uY6Lev5b6E77yJ44CCCiAgICAgICAgaWYgcGFydC5jb250YWlucygnOicpIHsKICAgICAgICAgICAgcmV0dXJuIGJhZChmb3JtYXQhKCLmnaHnm67lkI3lkKvpnZ7ms5XlrZfnrKbvvIzlt7Lmi5Lnu53vvJp7cmVsfSIpKTsKICAgICAgICB9CiAgICAgICAgb3V0LnB1c2gocGFydCk7CiAgICB9CiAgICBPayhvdXQpCn0KCi8vLyDpgJLlvZLlu7rnm67lvZXvvIjkuI3kvp3otZYgd2Fsa2Rpcu+8jOS/neaMgembtumineWkluS+nei1lu+8ieOAggpwdWIgZm4gZW5zdXJlX2RpcihkaXI6ICZQYXRoKSAtPiBpbzo6UmVzdWx0PCgpPiB7CiAgICBzdGQ6OmZzOjpjcmVhdGVfZGlyX2FsbChkaXIpCn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwogICAgdXNlIGNyYXRlOjptb2R1bGVzOjp6aXB3cml0ZXI6OlppcFdyaXRlcjsKCiAgICBmbiB0bXAobmFtZTogJnN0cikgLT4gUGF0aEJ1ZiB7CiAgICAgICAgbGV0IG11dCBwID0gc3RkOjplbnY6OnRlbXBfZGlyKCk7CiAgICAgICAgcC5wdXNoKGZvcm1hdCEoIndiLXppcHJlYWRlci17fS17fSIsIG5hbWUsIHN0ZDo6cHJvY2Vzczo6aWQoKSkpOwogICAgICAgIHAKICAgIH0KCiAgICAvLy8g5YWz6ZSu5Zue5b2S77yaKiror7vlm57oh6rlt7HlhpnnmoTljIUqKu+8jOmAkOadoeavlOWvueWGheWuueS4juebruW9leOAggogICAgI1t0ZXN0XQogICAgZm4gcmVhZHNfYmFja19vd25fYXJjaGl2ZSgpIHsKICAgICAgICBsZXQgcCA9IHRtcCgicm91bmR0cmlwLnppcCIpOwogICAgICAgIGxldCBfID0gc3RkOjpmczo6cmVtb3ZlX2ZpbGUoJnApOwoKICAgICAgICBsZXQgYmlnOiBWZWM8dTg+ID0gYiJhYmNkZWZnaCIuaXRlcigpLmN5Y2xlKCkudGFrZSgyMDBfMDAwKS5jb3BpZWQoKS5jb2xsZWN0KCk7CiAgICAgICAgbGV0IG5vaXNlOiBWZWM8dTg+ID0gKDAuLjQwOTZ1MzIpLm1hcCh8aXwgKGkud3JhcHBpbmdfbXVsKDI2NTQ0MzU3NjEpID4+IDI0KSBhcyB1OCkuY29sbGVjdCgpOwoKICAgICAgICB7CiAgICAgICAgICAgIGxldCBtdXQgeiA9IFppcFdyaXRlcjo6Y3JlYXRlKCZwKS51bndyYXAoKTsKICAgICAgICAgICAgei5hZGRfZGlyKCJkaXIiKS51bndyYXAoKTsKICAgICAgICAgICAgei5hZGRfZmlsZSgiZGlyL2EudHh0IiwgYiJoZWxsb1xuIiwgdHJ1ZSkudW53cmFwKCk7CiAgICAgICAgICAgIHouYWRkX2ZpbGUoIuS4reaWhy/mlofku7YudHh0IiwgIuS4reaWh+WGheWuuVxuIi5hc19ieXRlcygpLCB0cnVlKS51bndyYXAoKTsKICAgICAgICAgICAgei5hZGRfZmlsZSgiYmlnLmJpbiIsICZiaWcsIHRydWUpLnVud3JhcCgpOwogICAgICAgICAgICB6LmFkZF9maWxlKCJub2lzZS5iaW4iLCAmbm9pc2UsIGZhbHNlKS51bndyYXAoKTsKICAgICAgICAgICAgei5hZGRfZmlsZSgiZW1wdHkudHh0IiwgYiIiLCB0cnVlKS51bndyYXAoKTsKICAgICAgICAgICAgei5hZGRfZGlyKCJvbmx5LWRpci8iKS51bndyYXAoKTsKICAgICAgICAgICAgei5maW5pc2goKS51bndyYXAoKTsKICAgICAgICB9CgogICAgICAgIGxldCByID0gWmlwUmVhZGVyOjpvcGVuKCZwKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKHIubGVuKCksIDcsICLmnaHnm67mlbDvvJp7fSIsIHIubGVuKCkpOwogICAgICAgIGFzc2VydF9lcSEoci5yZWFkKCJkaXIvYS50eHQiKS51bndyYXAoKSwgYiJoZWxsb1xuIik7CiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgU3RyaW5nOjpmcm9tX3V0Zjgoci5yZWFkKCLkuK3mlocv5paH5Lu2LnR4dCIpLnVud3JhcCgpKS51bndyYXAoKSwKICAgICAgICAgICAgIuS4reaWh+WGheWuuVxuIgogICAgICAgICk7CiAgICAgICAgYXNzZXJ0X2VxIShyLnJlYWQoImJpZy5iaW4iKS51bndyYXAoKSwgYmlnKTsKICAgICAgICBhc3NlcnRfZXEhKHIucmVhZCgibm9pc2UuYmluIikudW53cmFwKCksIG5vaXNlKTsKICAgICAgICBhc3NlcnRfZXEhKHIucmVhZCgiZW1wdHkudHh0IikudW53cmFwKCksIGIiIik7CiAgICAgICAgYXNzZXJ0IShyLmVudHJ5KCJkaXIvIikudW53cmFwKCkuaXNfZGlyKCkpOwogICAgICAgIGFzc2VydCEoci5lbnRyeSgib25seS1kaXIvIikudW53cmFwKCkuaXNfZGlyKCkpOwogICAgICAgIGFzc2VydCEoIXIuY29udGFpbnMoIm5vcGUudHh0IikpOwoKICAgICAgICAvLyDljovnvKnnoa7lrp7nlJ/mlYjkuobvvIhiaWcg6auY5bqm5Y+v5Y6L77yJCiAgICAgICAgbGV0IGUgPSByLmVudHJ5KCJiaWcuYmluIikudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0IShlLmNvbXBfc2l6ZSA8IDEwXzAwMCwgImJpZy5iaW4g5Y6L57yp5ZCOIHt9IOWtl+iKgu+8jGRlZmxhdGUg5rKh55Sf5pWI77yfIiwgZS5jb21wX3NpemUpOwogICAgICAgIGFzc2VydF9lcSEoZS51bmNvbXBfc2l6ZSwgMjAwXzAwMCk7CgogICAgICAgIGxldCBfID0gc3RkOjpmczo6cmVtb3ZlX2ZpbGUoJnApOwogICAgfQoKICAgIC8vLyDmjZ/lnY/nmoTljIXlv4XpobvmiqXplJnvvIzogIzkuI3mmK/ov5Tlm57plJnor6/mlbDmja7jgIIKICAgICNbdGVzdF0KICAgIGZuIGRldGVjdHNfY29ycnVwdGlvbigpIHsKICAgICAgICBsZXQgcCA9IHRtcCgiY29ycnVwdC56aXAiKTsKICAgICAgICBsZXQgXyA9IHN0ZDo6ZnM6OnJlbW92ZV9maWxlKCZwKTsKICAgICAgICB7CiAgICAgICAgICAgIGxldCBtdXQgeiA9IFppcFdyaXRlcjo6Y3JlYXRlKCZwKS51bndyYXAoKTsKICAgICAgICAgICAgei5hZGRfZmlsZSgiYS50eHQiLCAmdmVjIVtiJ3gnOyA1MDAwXSwgdHJ1ZSkudW53cmFwKCk7CiAgICAgICAgICAgIHouZmluaXNoKCkudW53cmFwKCk7CiAgICAgICAgfQogICAgICAgIC8vIOaUueaOieaVsOaNruWMuumHjOeahOS4gOS4quWtl+iKgu+8iGRlZmxhdGUg5rWB5Zyo5pys5Zyw5aS05LmL5ZCO77yM6Lez6L+HIDMwK+WQjemVv++8ieOAggogICAgICAgIGxldCBtdXQgYnl0ZXMgPSBzdGQ6OmZzOjpyZWFkKCZwKS51bndyYXAoKTsKICAgICAgICBsZXQgZmxpcCA9IDMwICsgNSArIDQwOyAvLyDlkI3plb8gNeOAgeWktCAzMO+8jOWGjeW+gOmHjCA0MCDlrZfoioIg4oCU4oCUIOeos+iQveWcqOWOi+e8qeaVsOaNrumHjAogICAgICAgIGJ5dGVzW2ZsaXBdIF49IDB4RkY7CiAgICAgICAgc3RkOjpmczo6d3JpdGUoJnAsICZieXRlcykudW53cmFwKCk7CgogICAgICAgIGxldCByID0gWmlwUmVhZGVyOjpvcGVuKCZwKS51bndyYXAoKTsKICAgICAgICBsZXQgZXJyID0gci5yZWFkKCJhLnR4dCIpLnVud3JhcF9lcnIoKTsKICAgICAgICBhc3NlcnRfZXEhKGVyci5raW5kKCksIGlvOjpFcnJvcktpbmQ6OkludmFsaWREYXRhKTsKICAgICAgICBsZXQgXyA9IHN0ZDo6ZnM6OnJlbW92ZV9maWxlKCZwKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByZWplY3RzX3RyYXZlcnNhbCgpIHsKICAgICAgICBsZXQgcm9vdCA9IFBhdGg6Om5ldygiQzovYmFzZSIpOwogICAgICAgIGFzc2VydCEoc2FmZV9qb2luKHJvb3QsICJvay9hLnR4dCIpLmlzX29rKCkpOwogICAgICAgIGFzc2VydCEoc2FmZV9qb2luKHJvb3QsICJhXFxiLnR4dCIpLmlzX29rKCkpOwogICAgICAgIGFzc2VydF9lcSEoc2FmZV9qb2luKHJvb3QsICJvay9hLnR4dCIpLnVud3JhcCgpLCByb290LmpvaW4oIm9rIikuam9pbigiYS50eHQiKSk7CiAgICAgICAgYXNzZXJ0IShzYWZlX2pvaW4ocm9vdCwgIi4uL2V2aWwudHh0IikuaXNfZXJyKCkpOwogICAgICAgIGFzc2VydCEoc2FmZV9qb2luKHJvb3QsICJhLy4uLy4uL2V2aWwudHh0IikuaXNfZXJyKCkpOwogICAgICAgIGFzc2VydCEoc2FmZV9qb2luKHJvb3QsICJDOi9ldmlsLnR4dCIpLmlzX2VycigpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByZWplY3RzX25vbl96aXAoKSB7CiAgICAgICAgbGV0IHAgPSB0bXAoIm5vdHppcC5iaW4iKTsKICAgICAgICBzdGQ6OmZzOjp3cml0ZSgmcCwgYiJ0aGlzIGlzIGRlZmluaXRlbHkgbm90IGEgemlwIGZpbGUsIGp1c3QgdGV4dCIpLnVud3JhcCgpOwogICAgICAgIC8vIFppcFJlYWRlciDmsqHmnIkgRGVidWfvvIjlkKvmlofku7blj6Xmn4TvvInvvIzmiYDku6XkuI3og73nlKggdW53cmFwX2VycuOAggogICAgICAgIG1hdGNoIFppcFJlYWRlcjo6b3BlbigmcCkgewogICAgICAgICAgICBPayhfKSA9PiBwYW5pYyEoIue6r+aWh+acrOiiq+W9k+aIkOS6hiB6aXAiKSwKICAgICAgICAgICAgRXJyKGUpID0+IGFzc2VydF9lcSEoZS5raW5kKCksIGlvOjpFcnJvcktpbmQ6OkludmFsaWREYXRhLCAi6ZSZ6K+v57G75Z6LOiB7ZX0iKSwKICAgICAgICB9CiAgICAgICAgbGV0IF8gPSBzdGQ6OmZzOjpyZW1vdmVfZmlsZSgmcCk7CiAgICB9Cn0K
+//! 极简 ZIP **读取器**（只读，无 ZIP64）。
+//!
+//! 与 [`super::zipwriter`] 对称：那边写、这边读。之所以不引入 `zip` crate ——
+//! 它的默认特性会拉 `zopfli`，本机离线装不上（见 zipwriter 头部注释）。
+//!
+//! 支持：
+//! - `stored`(0) 与 `deflate`(8) 两种方法（ZIP 里 99% 是这两种）
+//! - UTF-8 条目名（flag bit 11）；其余编码按原字节尽力还原
+//! - **每次读取都校验 CRC32** —— 包损坏必须响亮地失败，
+//!   不能把半个文件悄悄导进用户的数据目录
+//! - 解压体积上限，防压缩炸弹
+//!
+//! **不支持**：ZIP64、加密、多卷、zstd/bzip2/lzma 方法。遇到时返回明确错误，
+//! 而不是猜一个可能错的结果。
+
+use std::collections::BTreeMap;
+use std::fs::File;
+use std::io::{self, Read, Seek, SeekFrom};
+use std::path::{Path, PathBuf};
+
+use flate2::read::DeflateDecoder;
+
+const SIG_LFH: u32 = 0x0403_4b50;
+const SIG_CD: u32 = 0x0201_4b50;
+const SIG_EOCD: u32 = 0x0605_4b50;
+const SIG_ZIP64_EOCD_LOC: u32 = 0x0706_4b50;
+const METHOD_STORED: u16 = 0;
+const METHOD_DEFLATE: u16 = 8;
+
+/// 单个条目的解压上限（512 MiB）。
+///
+/// 包是我们自己产的，正常远小于此；但读**别人的**包时必须有这道闸 ——
+/// deflate 能把 1 KB 炸成 1 GB。
+pub const DEFAULT_MAX_ENTRY: u64 = 512 * 1024 * 1024;
+
+fn bad<T>(msg: impl Into<String>) -> io::Result<T> {
+    Err(io::Error::new(io::ErrorKind::InvalidData, msg.into()))
+}
+
+#[derive(Debug, Clone)]
+pub struct ZipEntry {
+    pub name: String,
+    pub method: u16,
+    pub crc: u32,
+    pub comp_size: u64,
+    /// 中央目录里声明的原始大小（仅作参考；实际以解出来的为准）。
+    pub uncomp_size: u64,
+    local_offset: u64,
+}
+
+impl ZipEntry {
+    pub fn is_dir(&self) -> bool {
+        self.name.ends_with('/')
+    }
+}
+
+pub struct ZipReader {
+    path: PathBuf,
+    /// 条目顺序保留（manifest 在最前，便于流式读时先看到）。
+    entries: Vec<ZipEntry>,
+    index: BTreeMap<String, usize>,
+}
+
+impl ZipReader {
+    pub fn open(path: &Path) -> io::Result<Self> {
+        let mut f = File::open(path)?;
+        let size = f.metadata()?.len();
+        if size < 22 {
+            return bad("文件小于 22 字节，不可能是 zip");
+        }
+
+        // ---- 1) 从尾部找 EOCD（注释最长 64 KiB）----
+        let tail_len = size.min(65_557) as usize;
+        let mut tail = vec![0u8; tail_len];
+        f.seek(SeekFrom::Start(size - tail_len as u64))?;
+        f.read_exact(&mut tail)?;
+
+        let mut eocd_at = None;
+        // 从后往前找第一个签名（标准做法：取最后一个，因为注释里可能含伪签名）。
+        for i in (0..tail.len().saturating_sub(21)).rev() {
+            if u32::from_le_bytes([tail[i], tail[i + 1], tail[i + 2], tail[i + 3]]) == SIG_EOCD {
+                eocd_at = Some(i);
+                break;
+            }
+        }
+        let e = eocd_at.ok_or_else(|| {
+            io::Error::new(
+                io::ErrorKind::InvalidData,
+                "找不到 EOCD 标记 —— 不是 zip 文件，或者下载不完整",
+            )
+        })?;
+        let r16 = |o: usize| u16::from_le_bytes([tail[o], tail[o + 1]]) as u64;
+        let r32 = |o: usize| u32::from_le_bytes([tail[o], tail[o + 1], tail[o + 2], tail[o + 3]]) as u64;
+
+        // ZIP64 探测器：EOCD 前 20 字节若是 locator 签名，说明用了 ZIP64。
+        if e >= 20 {
+            let z = e - 20;
+            if u32::from_le_bytes([tail[z], tail[z + 1], tail[z + 2], tail[z + 3]]) == SIG_ZIP64_EOCD_LOC
+            {
+                return bad("这个包用了 ZIP64（超过 4 GiB 或条目数超 65535），当前版本不支持");
+            }
+        }
+
+        let total = r16(e + 10);
+        let cd_size = r32(e + 12);
+        let cd_off = r32(e + 16);
+        if cd_off == 0xFFFF_FFFF || cd_size == 0xFFFF_FFFF {
+            return bad("包内偏移写成 ZIP64 哨兵值，当前版本不支持");
+        }
+
+        // ---- 2) 读中央目录 ----
+        if cd_off + cd_size > size {
+            return bad("中央目录越界 —— 文件被截断");
+        }
+        let mut cd = vec![0u8; cd_size as usize];
+        f.seek(SeekFrom::Start(cd_off))?;
+        f.read_exact(&mut cd)?;
+
+        let mut entries: Vec<ZipEntry> = Vec::with_capacity(total as usize);
+        let mut p = 0usize;
+        while p + 46 <= cd.len() {
+            let sig = u32::from_le_bytes([cd[p], cd[p + 1], cd[p + 2], cd[p + 3]]);
+            if sig != SIG_CD {
+                break;
+            }
+            let g16 = |o: usize| u16::from_le_bytes([cd[p + o], cd[p + o + 1]]) as usize;
+            let g32 = |o: usize| u32::from_le_bytes([cd[p + o], cd[p + o + 1], cd[p + o + 2], cd[p + o + 3]]);
+            let method = u16::from_le_bytes([cd[p + 10], cd[p + 11]]);
+            let crc = g32(16);
+            let comp_size = g32(20) as u64;
+            let uncomp_size = g32(24) as u64;
+            let nlen = g16(28);
+            let elen = g16(30);
+            let clen = g16(32);
+            let local_offset = g32(42) as u64;
+
+            if p + 46 + nlen + elen + clen > cd.len() {
+                break;
+            }
+            let name_bytes = &cd[p + 46..p + 46 + nlen];
+            let name = String::from_utf8_lossy(name_bytes).to_string();
+
+            entries.push(ZipEntry {
+                name,
+                method,
+                crc,
+                comp_size,
+                uncomp_size,
+                local_offset,
+            });
+            p += 46 + nlen + elen + clen;
+        }
+        if entries.is_empty() {
+            return bad("包是空的（中央目录里没有条目）");
+        }
+
+        let index = entries
+            .iter()
+            .enumerate()
+            .map(|(i, e)| (e.name.clone(), i))
+            .collect();
+
+        Ok(Self {
+            path: path.to_path_buf(),
+            entries,
+            index,
+        })
+    }
+
+    pub fn len(&self) -> usize {
+        self.entries.len()
+    }
+
+    pub fn is_empty(&self) -> bool {
+        self.entries.is_empty()
+    }
+
+    pub fn path(&self) -> &Path {
+        &self.path
+    }
+
+    pub fn entries(&self) -> &[ZipEntry] {
+        &self.entries
+    }
+
+    /// 全部条目名（保留包内顺序）。
+    pub fn names(&self) -> Vec<&str> {
+        self.entries.iter().map(|e| e.name.as_str()).collect()
+    }
+
+    /// 以某前缀开头的条目名。
+    pub fn names_with_prefix<'a>(&'a self, prefix: &str) -> Vec<&'a str> {
+        self.entries
+            .iter()
+            .filter(|e| e.name.starts_with(prefix))
+            .map(|e| e.name.as_str())
+            .collect()
+    }
+
+    pub fn contains(&self, name: &str) -> bool {
+        self.index.contains_key(name)
+    }
+
+    pub fn entry(&self, name: &str) -> Option<&ZipEntry> {
+        self.index.get(name).map(|i| &self.entries[*i])
+    }
+
+    /// 取一条目的**压缩态**原始字节（不做解压）。
+    fn raw(&self, e: &ZipEntry) -> io::Result<Vec<u8>> {
+        let mut f = File::open(&self.path)?;
+        f.seek(SeekFrom::Start(e.local_offset))?;
+
+        let mut h = [0u8; 30];
+        f.read_exact(&mut h)?;
+        if u32::from_le_bytes([h[0], h[1], h[2], h[3]]) != SIG_LFH {
+            return bad(format!("条目 {} 的本地头签名不对", e.name));
+        }
+        // ⚠️ 必须用**本地头**的 name/extra 长度来定位数据起点：
+        // 中央目录与本地头的 extra 字段长度允许不同（Zip64/Zip32 扩展常见）。
+        let nlen = u16::from_le_bytes([h[26], h[27]]) as i64;
+        let elen = u16::from_le_bytes([h[28], h[29]]) as i64;
+        f.seek(SeekFrom::Current(nlen + elen))?;
+
+        if e.comp_size > DEFAULT_MAX_ENTRY * 4 {
+            return bad(format!("条目 {} 压缩态就有 {} 字节，拒绝读入内存", e.name, e.comp_size));
+        }
+        let mut buf = vec![0u8; e.comp_size as usize];
+        f.read_exact(&mut buf)?;
+        Ok(buf)
+    }
+
+    /// 读一个条目并按 CRC32 校验。
+    pub fn read(&self, name: &str) -> io::Result<Vec<u8>> {
+        self.read_limited(name, DEFAULT_MAX_ENTRY)
+    }
+
+    /// 同 [`Self::read`]，但限制解压后的体积。
+    pub fn read_limited(&self, name: &str, max: u64) -> io::Result<Vec<u8>> {
+        let e = self
+            .entry(name)
+            .ok_or_else(|| {
+                io::Error::new(io::ErrorKind::NotFound, format!("包里没有 {name}"))
+            })?
+            .clone();
+        if e.uncomp_size > max {
+            return bad(format!(
+                "条目 {} 解压后 {} 字节，超过上限 {} 字节",
+                name, e.uncomp_size, max
+            ));
+        }
+        let raw = self.raw(&e)?;
+        let data = match e.method {
+            METHOD_STORED => raw,
+            METHOD_DEFLATE => {
+                let mut d = DeflateDecoder::new(&raw[..]);
+                let mut out: Vec<u8> = Vec::with_capacity(e.uncomp_size.min(max) as usize);
+                let mut chunk = [0u8; 64 * 1024];
+                loop {
+                    let n = d.read(&mut chunk)?;
+                    if n == 0 {
+                        break;
+                    }
+                    if out.len() as u64 + n as u64 > max {
+                        return bad(format!("{name} 解压超过上限 {max} 字节（疑似压缩炸弹）"));
+                    }
+                    out.extend_from_slice(&chunk[..n]);
+                }
+                out
+            }
+            m => {
+                return bad(format!(
+                    "{name} 用了不支持的压缩方法 {m}（只支持 stored=0 / deflate=8）"
+                ))
+            }
+        };
+        let crc = crc32fast::hash(&data);
+        if crc != e.crc {
+            return bad(format!(
+                "{name} 的 CRC32 不匹配：包内声明 {:08x}，实际算出 {:08x} —— 文件可能已损坏",
+                e.crc, crc
+            ));
+        }
+        Ok(data)
+    }
+
+    /// 读成 UTF-8 文本（非法字节按替换字符处理，不失败）。
+    pub fn read_text(&self, name: &str) -> io::Result<String> {
+        let b = self.read(name)?;
+        Ok(String::from_utf8_lossy(&b).to_string())
+    }
+
+    /// 读成 JSON。
+    pub fn read_json(&self, name: &str) -> io::Result<serde_json::Value> {
+        let t = self.read_text(name)?;
+        serde_json::from_str(&t).map_err(|err| {
+            io::Error::new(
+                io::ErrorKind::InvalidData,
+                format!("{name} 不是合法 JSON：{err}"),
+            )
+        })
+    }
+
+    /// 把一条目落到 `dest`（自动建父目录）。返回写入字节数。
+    ///
+    /// 只负责写文件，**不做路径拼接** —— 落点由调用方给出，
+    /// 这样 `blobs/{hh}/{hash}` 这类规则可以自己控制。
+    pub fn extract_to(&self, name: &str, dest: &Path) -> io::Result<u64> {
+        let data = self.read(name)?;
+        if let Some(parent) = dest.parent() {
+            std::fs::create_dir_all(parent)?;
+        }
+        std::fs::write(dest, &data)?;
+        Ok(data.len() as u64)
+    }
+}
+
+/// 把归档里的相对路径拼到根目录下，**拒绝目录穿越**。
+///
+/// 读别人的包时必须过这一关：`../../Windows/System32/...` 这种条目
+/// 一旦直接拼路径就是任意文件写入。
+pub fn safe_join(root: &Path, rel: &str) -> io::Result<PathBuf> {
+    let rel = rel.replace('\\', "/");
+    let trimmed = rel.trim_start_matches('/');
+    if trimmed.is_empty() {
+        return bad("条目名为空");
+    }
+    let mut out = root.to_path_buf();
+    for part in trimmed.split('/') {
+        if part.is_empty() || part == "." {
+            continue;
+        }
+        if part == ".." {
+            return bad(format!("条目名含上级目录引用，已拒绝：{rel}"));
+        }
+        // Windows 上还要挡掉盘符与冒号（`C:foo` 会被当成相对盘路径）。
+        if part.contains(':') {
+            return bad(format!("条目名含非法字符，已拒绝：{rel}"));
+        }
+        out.push(part);
+    }
+    Ok(out)
+}
+
+/// 递归建目录（不依赖 walkdir，保持零额外依赖）。
+pub fn ensure_dir(dir: &Path) -> io::Result<()> {
+    std::fs::create_dir_all(dir)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::modules::zipwriter::ZipWriter;
+
+    fn tmp(name: &str) -> PathBuf {
+        let mut p = std::env::temp_dir();
+        p.push(format!("wb-zipreader-{}-{}", name, std::process::id()));
+        p
+    }
+
+    /// 关键回归：**读回自己写的包**，逐条比对内容与目录。
+    #[test]
+    fn reads_back_own_archive() {
+        let p = tmp("roundtrip.zip");
+        let _ = std::fs::remove_file(&p);
+
+        let big: Vec<u8> = b"abcdefgh".iter().cycle().take(200_000).copied().collect();
+        let noise: Vec<u8> = (0..4096u32).map(|i| (i.wrapping_mul(2654435761) >> 24) as u8).collect();
+
+        {
+            let mut z = ZipWriter::create(&p).unwrap();
+            z.add_dir("dir").unwrap();
+            z.add_file("dir/a.txt", b"hello\n", true).unwrap();
+            z.add_file("中文/文件.txt", "中文内容\n".as_bytes(), true).unwrap();
+            z.add_file("big.bin", &big, true).unwrap();
+            z.add_file("noise.bin", &noise, false).unwrap();
+            z.add_file("empty.txt", b"", true).unwrap();
+            z.add_dir("only-dir/").unwrap();
+            z.finish().unwrap();
+        }
+
+        let r = ZipReader::open(&p).unwrap();
+        assert_eq!(r.len(), 7, "条目数：{}", r.len());
+        assert_eq!(r.read("dir/a.txt").unwrap(), b"hello\n");
+        assert_eq!(
+            String::from_utf8(r.read("中文/文件.txt").unwrap()).unwrap(),
+            "中文内容\n"
+        );
+        assert_eq!(r.read("big.bin").unwrap(), big);
+        assert_eq!(r.read("noise.bin").unwrap(), noise);
+        assert_eq!(r.read("empty.txt").unwrap(), b"");
+        assert!(r.entry("dir/").unwrap().is_dir());
+        assert!(r.entry("only-dir/").unwrap().is_dir());
+        assert!(!r.contains("nope.txt"));
+
+        // 压缩确实生效了（big 高度可压）
+        let e = r.entry("big.bin").unwrap();
+        assert!(e.comp_size < 10_000, "big.bin 压缩后 {} 字节，deflate 没生效？", e.comp_size);
+        assert_eq!(e.uncomp_size, 200_000);
+
+        let _ = std::fs::remove_file(&p);
+    }
+
+    /// 损坏的包必须报错，而不是返回错误数据。
+    #[test]
+    fn detects_corruption() {
+        let p = tmp("corrupt.zip");
+        let _ = std::fs::remove_file(&p);
+        {
+            let mut z = ZipWriter::create(&p).unwrap();
+            z.add_file("a.txt", &vec![b'x'; 5000], true).unwrap();
+            z.finish().unwrap();
+        }
+        // 改掉数据区里的一个字节（deflate 流在本地头之后，跳过 30+名长）。
+        let mut bytes = std::fs::read(&p).unwrap();
+        let flip = 30 + 5 + 40; // 名长 5、头 30，再往里 40 字节 —— 稳落在压缩数据里
+        bytes[flip] ^= 0xFF;
+        std::fs::write(&p, &bytes).unwrap();
+
+        let r = ZipReader::open(&p).unwrap();
+        let err = r.read("a.txt").unwrap_err();
+        assert_eq!(err.kind(), io::ErrorKind::InvalidData);
+        let _ = std::fs::remove_file(&p);
+    }
+
+    #[test]
+    fn rejects_traversal() {
+        let root = Path::new("C:/base");
+        assert!(safe_join(root, "ok/a.txt").is_ok());
+        assert!(safe_join(root, "a\\b.txt").is_ok());
+        assert_eq!(safe_join(root, "ok/a.txt").unwrap(), root.join("ok").join("a.txt"));
+        assert!(safe_join(root, "../evil.txt").is_err());
+        assert!(safe_join(root, "a/../../evil.txt").is_err());
+        assert!(safe_join(root, "C:/evil.txt").is_err());
+    }
+
+    #[test]
+    fn rejects_non_zip() {
+        let p = tmp("notzip.bin");
+        std::fs::write(&p, b"this is definitely not a zip file, just text").unwrap();
+        // ZipReader 没有 Debug（含文件句柄），所以不能用 unwrap_err。
+        match ZipReader::open(&p) {
+            Ok(_) => panic!("纯文本被当成了 zip"),
+            Err(e) => assert_eq!(e.kind(), io::ErrorKind::InvalidData, "错误类型: {e}"),
+        }
+        let _ = std::fs::remove_file(&p);
+    }
+}

@@ -1,1 +1,26 @@
-aW1wb3J0ICogYXMgUmVhY3QgZnJvbSAicmVhY3QiOwppbXBvcnQgKiBhcyBTd2l0Y2hQcmltaXRpdmUgZnJvbSAiQHJhZGl4LXVpL3JlYWN0LXN3aXRjaCI7CgppbXBvcnQgeyBjbiB9IGZyb20gIkAvbGliL3V0aWxzIjsKCmZ1bmN0aW9uIFN3aXRjaCh7IGNsYXNzTmFtZSwgLi4ucHJvcHMgfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8dHlwZW9mIFN3aXRjaFByaW1pdGl2ZS5Sb290PikgewogIHJldHVybiAoCiAgICA8U3dpdGNoUHJpbWl0aXZlLlJvb3QKICAgICAgZGF0YS1zbG90PSJzd2l0Y2giCiAgICAgIGNsYXNzTmFtZT17Y24oCiAgICAgICAgInBlZXIgZGF0YS1bc3RhdGU9Y2hlY2tlZF06YmctcHJpbWFyeSBkYXRhLVtzdGF0ZT11bmNoZWNrZWRdOmJnLWlucHV0IGZvY3VzLXZpc2libGU6Ym9yZGVyLXJpbmcgZm9jdXMtdmlzaWJsZTpyaW5nLXJpbmcvNTAgaW5saW5lLWZsZXggaC01IHctOSBzaHJpbmstMCBjdXJzb3ItcG9pbnRlciBpdGVtcy1jZW50ZXIgcm91bmRlZC1mdWxsIGJvcmRlciBib3JkZXItdHJhbnNwYXJlbnQgcHgtMC41IHNoYWRvdy14cyBvdXRsaW5lLW5vbmUgZm9jdXMtdmlzaWJsZTpyaW5nLVszcHhdIGRpc2FibGVkOmN1cnNvci1ub3QtYWxsb3dlZCBkaXNhYmxlZDpvcGFjaXR5LTUwIiwKICAgICAgICBjbGFzc05hbWUsCiAgICAgICl9CiAgICAgIHsuLi5wcm9wc30KICAgID4KICAgICAgPFN3aXRjaFByaW1pdGl2ZS5UaHVtYgogICAgICAgIGRhdGEtc2xvdD0ic3dpdGNoLXRodW1iIgogICAgICAgIGNsYXNzTmFtZT17Y24oCiAgICAgICAgICAicG9pbnRlci1ldmVudHMtbm9uZSBibG9jayBzaXplLTQgcm91bmRlZC1mdWxsIGJnLXdoaXRlIHNoYWRvdy1zbSBkYXRhLVtzdGF0ZT1jaGVja2VkXTp0cmFuc2xhdGUteC0zLjUgZGF0YS1bc3RhdGU9Y2hlY2tlZF06YmctcHJpbWFyeS1mb3JlZ3JvdW5kIGRhdGEtW3N0YXRlPXVuY2hlY2tlZF06dHJhbnNsYXRlLXgtMCIsCiAgICAgICAgKX0KICAgICAgLz4KICAgIDwvU3dpdGNoUHJpbWl0aXZlLlJvb3Q+CiAgKTsKfQoKZXhwb3J0IHsgU3dpdGNoIH07Cg==
+import * as React from "react";
+import * as SwitchPrimitive from "@radix-ui/react-switch";
+
+import { cn } from "@/lib/utils";
+
+function Switch({ className, ...props }: React.ComponentProps<typeof SwitchPrimitive.Root>) {
+  return (
+    <SwitchPrimitive.Root
+      data-slot="switch"
+      className={cn(
+        "peer data-[state=checked]:bg-primary data-[state=unchecked]:bg-input focus-visible:border-ring focus-visible:ring-ring/50 inline-flex h-5 w-9 shrink-0 cursor-pointer items-center rounded-full border border-transparent px-0.5 shadow-xs outline-none focus-visible:ring-[3px] disabled:cursor-not-allowed disabled:opacity-50",
+        className,
+      )}
+      {...props}
+    >
+      <SwitchPrimitive.Thumb
+        data-slot="switch-thumb"
+        className={cn(
+          "pointer-events-none block size-4 rounded-full bg-white shadow-sm data-[state=checked]:translate-x-3.5 data-[state=checked]:bg-primary-foreground data-[state=unchecked]:translate-x-0",
+        )}
+      />
+    </SwitchPrimitive.Root>
+  );
+}
+
+export { Switch };

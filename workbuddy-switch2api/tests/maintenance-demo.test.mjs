@@ -1,1 +1,72 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmFzeW5jIGZ1bmN0aW9uIGRlbW8odCkgewogIHQubW9jay5tZXRob2QoZ2xvYmFsVGhpcywgImZldGNoIiwgKCkgPT4geyB0aHJvdyBuZXcgRXJyb3IoIkRlbW8gbXVzdCBub3QgY29udGFjdCBhIHJlYWwgc2VydmljZSIpOyB9KTsKICBjb25zdCB7IG1vZHVsZSB9ID0gYXdhaXQgcnVubmVySW1wb3J0KGZpbGVVUkxUb1BhdGgobmV3IFVSTCgiLi4vc3JjL2xpYi9zY3JlZW5zaG90LWRlbW8udHMiLCBpbXBvcnQubWV0YS51cmwpKSwgeyBjb25maWdGaWxlOiBmYWxzZSwgZW52RmlsZTogZmFsc2UgfSk7CiAgcmV0dXJuIG1vZHVsZS5zY3JlZW5zaG90RGVtb1Jlc3BvbnNlOwp9Cgp0ZXN0KCJkZW1vIGd1YXJkIHN0YXRlIGlzIGludGVybmFsbHkgY29uc2lzdGVudCBhYm91dCBhY3RpdmUgcGFja2FnZXMgYW5kIGluc3RhbGwgcGF0Y2hlcyIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBkZW1vKHQpOwogIGNvbnN0IHN0YXR1cyA9IHJlc3BvbnNlKCJ1cGRhdGVfZ3VhcmRfc3RhdHVzIik7CiAgaWYgKHN0YXR1cy5kaXNhYmxlZCkgewogICAgYXNzZXJ0LmVxdWFsKHN0YXR1cy5jYWNoZUFjdGl2ZSwgZmFsc2UpOwogICAgYXNzZXJ0LmVxdWFsKHN0YXR1cy5jYWNoZUZyb3plbiwgdHJ1ZSk7CiAgICBhc3NlcnQuZXF1YWwoc3RhdHVzLmluc3RhbGxzTmVlZGluZ1BhdGNoLCAwKTsKICAgIGFzc2VydC5vayhzdGF0dXMuaW5zdGFsbHMuZXZlcnkoKGl0ZW0pID0+IGl0ZW0uc3RhcnR1cFVwZGF0ZSA9PT0gZmFsc2UgJiYgaXRlbS51c2VyRmxhZyA9PT0gZmFsc2UpKTsKICB9CiAgYXNzZXJ0LmVxdWFsKHN0YXR1cy5pbnN0YWxsc05lZWRpbmdQYXRjaCwgc3RhdHVzLmluc3RhbGxzLmZpbHRlcigoaXRlbSkgPT4gaXRlbS5zdGFydHVwVXBkYXRlICE9PSBmYWxzZSB8fCBpdGVtLnVzZXJGbGFnID09PSB0cnVlKS5sZW5ndGgpOwp9KTsKCnRlc3QoImRlbW8gZWRpdGlvbiBzYXZlIG1lcmdlcyBvbmx5IGl0cyB0YXJnZXQgYW5kIHByZXNlcnZlcyBhbiBvbWl0dGVkIHNoYXJlZCB1cHN0cmVhbSBwcm94eSIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBkZW1vKHQpOwogIGNvbnN0IGJlZm9yZSA9IHJlc3BvbnNlKCJnZXRfcHJveHlfY29uZmlnIik7CiAgY29uc3QgZG9tZXN0aWMgPSB7IC4uLmJlZm9yZS5kb21lc3RpYywgbGlzdGVuOiAiMTI3LjAuMC4xOjE5MDAxIiwgYXBpX2tleTogImRlbW8tZG9tZXN0aWMtbmV3IiB9OwogIGNvbnN0IGZpcnN0ID0gcmVzcG9uc2UoInNhdmVfcHJveHlfZWRpdGlvbl9jb25maWciLCB7IGVkaXRpb246ICJkb21lc3RpYyIsIGVuZHBvaW50OiBkb21lc3RpYywgdXBzdHJlYW1fcHJveHk6ICJodHRwOi8vMTI3LjAuMC4xOjgwODAiIH0pOwogIGFzc2VydC5lcXVhbChmaXJzdC5vaywgdHJ1ZSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChmaXJzdC5lbmRwb2ludHMubWFwKChlbmRwb2ludCkgPT4gZW5kcG9pbnQuZWRpdGlvbiksIFsiZG9tZXN0aWMiXSk7CiAgY29uc3QgYWZ0ZXJEb21lc3RpYyA9IHJlc3BvbnNlKCJnZXRfcHJveHlfY29uZmlnIik7CiAgYXNzZXJ0LmRlZXBFcXVhbChhZnRlckRvbWVzdGljLmRvbWVzdGljLCBkb21lc3RpYyk7CiAgYXNzZXJ0LmRlZXBFcXVhbChhZnRlckRvbWVzdGljLmludGVybmF0aW9uYWwsIGJlZm9yZS5pbnRlcm5hdGlvbmFsKTsKICBhc3NlcnQuZXF1YWwoYWZ0ZXJEb21lc3RpYy51cHN0cmVhbV9wcm94eSwgImh0dHA6Ly8xMjcuMC4wLjE6ODA4MCIpOwoKICBjb25zdCBpbnRlcm5hdGlvbmFsID0geyAuLi5iZWZvcmUuaW50ZXJuYXRpb25hbCwgbGlzdGVuOiAiMTI3LjAuMC4xOjE5MDAyIiB9OwogIHJlc3BvbnNlKCJzYXZlX3Byb3h5X2VkaXRpb25fY29uZmlnIiwgeyBlZGl0aW9uOiAiaW50ZXJuYXRpb25hbCIsIGVuZHBvaW50OiBpbnRlcm5hdGlvbmFsIH0pOwogIGNvbnN0IGFmdGVySW50ZXJuYXRpb25hbCA9IHJlc3BvbnNlKCJnZXRfcHJveHlfY29uZmlnIik7CiAgYXNzZXJ0LmRlZXBFcXVhbChhZnRlckludGVybmF0aW9uYWwuZG9tZXN0aWMsIGRvbWVzdGljKTsKICBhc3NlcnQuZGVlcEVxdWFsKGFmdGVySW50ZXJuYXRpb25hbC5pbnRlcm5hdGlvbmFsLCBpbnRlcm5hdGlvbmFsKTsKICBhc3NlcnQuZXF1YWwoYWZ0ZXJJbnRlcm5hdGlvbmFsLnVwc3RyZWFtX3Byb3h5LCAiaHR0cDovLzEyNy4wLjAuMTo4MDgwIik7CgogIHJlc3BvbnNlKCJzYXZlX3Byb3h5X2VkaXRpb25fY29uZmlnIiwgeyBlZGl0aW9uOiAiaW50ZXJuYXRpb25hbCIsIGVuZHBvaW50OiBpbnRlcm5hdGlvbmFsLCB1cHN0cmVhbV9wcm94eTogbnVsbCB9KTsKICBhc3NlcnQuZXF1YWwocmVzcG9uc2UoImdldF9wcm94eV9jb25maWciKS51cHN0cmVhbV9wcm94eSwgbnVsbCk7Cn0pOwoKdGVzdCgiZGVtbyBleHBpcnkgcmVhZHMgbmV2ZXIgc2NhbiBhbmQgb25seSByZXR1cm4gYSBtYXRjaGluZyBzYXZlZCBzZWxlY3Rpb24gYW5kIHBlci1wYWNrIHRocmVzaG9sZCIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBkZW1vKHQpOwogIGNvbnN0IGVkaXRpb24gPSAiZG9tZXN0aWMiLCBkZWFkbGluZSA9ICIyMDk5LTEyLTMxIiwgYWNjb3VudHMgPSBbImRlbW8tdXNlci0wMDIiXTsKICBjb25zdCBzYXZlID0gKGxvd19jcmVkaXRfdGhyZXNob2xkKSA9PiByZXNwb25zZSgic2F2ZV9wcm94eV9lZGl0aW9uX2NvbmZpZyIsIHsKICAgIGVkaXRpb24sIGVuZHBvaW50OiB7IGFjY291bnRzLCBleHBpcnlfcHJpb3JpdHk6IHsgZW5hYmxlZDogdHJ1ZSwgZGVhZGxpbmUsIGxvd19jcmVkaXRfdGhyZXNob2xkIH0gfSwKICB9KTsKICBjb25zdCByZWFkID0gKCkgPT4gcmVzcG9uc2UoImdldF9wcm94eV9leHBpcnlfcHJpb3JpdHlfc25hcHNob3QiLCB7IGVkaXRpb24sIGRlYWRsaW5lIH0pOwogIGNvbnN0IHNjYW4gPSAobG93Q3JlZGl0VGhyZXNob2xkKSA9PiByZXNwb25zZSgic2Nhbl9wcm94eV9leHBpcnlfcHJpb3JpdHkiLCB7IGVkaXRpb24sIGFjY291bnRzLCBkZWFkbGluZSwgbG93Q3JlZGl0VGhyZXNob2xkIH0pOwogIHNhdmUoOTA1LjUpOwogIGFzc2VydC5lcXVhbChyZWFkKCksIG51bGwpOwogIGFzc2VydC50aHJvd3MoKCkgPT4gc2NhbigwKSwgL+S4jeWMuemFjS8pOwogIGNvbnN0IGZpcnN0ID0gc2Nhbig5MDUuNSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChmaXJzdC5zZWxlY3RlZF91aWRzLCBhY2NvdW50cyk7CiAgYXNzZXJ0LmVxdWFsKGZpcnN0Lmxvd19jcmVkaXRfdGhyZXNob2xkLCA5MDUuNSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChmaXJzdC5hY2NvdW50cy5tYXAoKGEpID0+IGEuYWNjb3VudF9pZCksIGFjY291bnRzKTsKICBhc3NlcnQuZGVlcEVxdWFsKGZpcnN0LmFjY291bnRzWzBdLmJ1Y2tldHMubWFwKChiKSA9PiBiLnRvdGFsKSwgWzI0NjguMl0pOwogIGFzc2VydC5kZWVwRXF1YWwocmVhZCgpLCBmaXJzdCk7CiAgYXNzZXJ0LmVxdWFsKHJlc3BvbnNlKCJnZXRfcHJveHlfZXhwaXJ5X3ByaW9yaXR5X3NuYXBzaG90IiwgeyBlZGl0aW9uOiAiaW50ZXJuYXRpb25hbCIsIGRlYWRsaW5lIH0pLCBudWxsKTsKICBjb25zdCBwcmV2aWV3ID0gcmVzcG9uc2UoImdldF9wcm94eV9leHBpcnlfcHJpb3JpdHlfcHJldmlldyIsIHsgZWRpdGlvbiB9KTsKICBhc3NlcnQuZXF1YWwocHJldmlldy5uZXh0X3VpZCwgYWNjb3VudHNbMF0pOwogIGFzc2VydC5kZWVwRXF1YWwocHJldmlldy5zZWxlY3RlZF91aWRzLCBhY2NvdW50cyk7CiAgYXNzZXJ0LmVxdWFsKHByZXZpZXcubG93X2NyZWRpdF90aHJlc2hvbGQsIDkwNS41KTsKICBzYXZlKDApOwogIGFzc2VydC5lcXVhbChyZWFkKCksIG51bGwpOwogIGFzc2VydC5lcXVhbChzY2FuKDApLmFjY291bnRzWzBdLmJ1Y2tldHMubGVuZ3RoLCA1KTsKfSk7Cg==
+import assert from "node:assert/strict";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+import { runnerImport } from "vite";
+
+async function demo(t) {
+  t.mock.method(globalThis, "fetch", () => { throw new Error("Demo must not contact a real service"); });
+  const { module } = await runnerImport(fileURLToPath(new URL("../src/lib/screenshot-demo.ts", import.meta.url)), { configFile: false, envFile: false });
+  return module.screenshotDemoResponse;
+}
+
+test("demo guard state is internally consistent about active packages and install patches", async (t) => {
+  const response = await demo(t);
+  const status = response("update_guard_status");
+  if (status.disabled) {
+    assert.equal(status.cacheActive, false);
+    assert.equal(status.cacheFrozen, true);
+    assert.equal(status.installsNeedingPatch, 0);
+    assert.ok(status.installs.every((item) => item.startupUpdate === false && item.userFlag === false));
+  }
+  assert.equal(status.installsNeedingPatch, status.installs.filter((item) => item.startupUpdate !== false || item.userFlag === true).length);
+});
+
+test("demo edition save merges only its target and preserves an omitted shared upstream proxy", async (t) => {
+  const response = await demo(t);
+  const before = response("get_proxy_config");
+  const domestic = { ...before.domestic, listen: "127.0.0.1:19001", api_key: "demo-domestic-new" };
+  const first = response("save_proxy_edition_config", { edition: "domestic", endpoint: domestic, upstream_proxy: "http://127.0.0.1:8080" });
+  assert.equal(first.ok, true);
+  assert.deepEqual(first.endpoints.map((endpoint) => endpoint.edition), ["domestic"]);
+  const afterDomestic = response("get_proxy_config");
+  assert.deepEqual(afterDomestic.domestic, domestic);
+  assert.deepEqual(afterDomestic.international, before.international);
+  assert.equal(afterDomestic.upstream_proxy, "http://127.0.0.1:8080");
+
+  const international = { ...before.international, listen: "127.0.0.1:19002" };
+  response("save_proxy_edition_config", { edition: "international", endpoint: international });
+  const afterInternational = response("get_proxy_config");
+  assert.deepEqual(afterInternational.domestic, domestic);
+  assert.deepEqual(afterInternational.international, international);
+  assert.equal(afterInternational.upstream_proxy, "http://127.0.0.1:8080");
+
+  response("save_proxy_edition_config", { edition: "international", endpoint: international, upstream_proxy: null });
+  assert.equal(response("get_proxy_config").upstream_proxy, null);
+});
+
+test("demo expiry reads never scan and only return a matching saved selection and per-pack threshold", async (t) => {
+  const response = await demo(t);
+  const edition = "domestic", deadline = "2099-12-31", accounts = ["demo-user-002"];
+  const save = (low_credit_threshold) => response("save_proxy_edition_config", {
+    edition, endpoint: { accounts, expiry_priority: { enabled: true, deadline, low_credit_threshold } },
+  });
+  const read = () => response("get_proxy_expiry_priority_snapshot", { edition, deadline });
+  const scan = (lowCreditThreshold) => response("scan_proxy_expiry_priority", { edition, accounts, deadline, lowCreditThreshold });
+  save(905.5);
+  assert.equal(read(), null);
+  assert.throws(() => scan(0), /不匹配/);
+  const first = scan(905.5);
+  assert.deepEqual(first.selected_uids, accounts);
+  assert.equal(first.low_credit_threshold, 905.5);
+  assert.deepEqual(first.accounts.map((a) => a.account_id), accounts);
+  assert.deepEqual(first.accounts[0].buckets.map((b) => b.total), [2468.2]);
+  assert.deepEqual(read(), first);
+  assert.equal(response("get_proxy_expiry_priority_snapshot", { edition: "international", deadline }), null);
+  const preview = response("get_proxy_expiry_priority_preview", { edition });
+  assert.equal(preview.next_uid, accounts[0]);
+  assert.deepEqual(preview.selected_uids, accounts);
+  assert.equal(preview.low_credit_threshold, 905.5);
+  save(0);
+  assert.equal(read(), null);
+  assert.equal(scan(0).accounts[0].buckets.length, 5);
+});

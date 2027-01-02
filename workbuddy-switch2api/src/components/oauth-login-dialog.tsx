@@ -1,1 +1,221 @@
-aW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwppbXBvcnQgeyB1c2VFZmZlY3QsIHVzZVJlZiwgdXNlU3RhdGUgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IEV4dGVybmFsTGluayB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CgppbXBvcnQgeyBBbGVydCwgQWxlcnREZXNjcmlwdGlvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9hbGVydCI7CmltcG9ydCB7IEJ1dHRvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9idXR0b24iOwppbXBvcnQgewogIERpYWxvZywKICBEaWFsb2dDb250ZW50LAogIERpYWxvZ0Rlc2NyaXB0aW9uLAogIERpYWxvZ0Zvb3RlciwKICBEaWFsb2dIZWFkZXIsCiAgRGlhbG9nVGl0bGUsCn0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2RpYWxvZyI7CmltcG9ydCAqIGFzIGFwaSBmcm9tICJAL2xpYi9hcGkiOwppbXBvcnQgeyBkaXNwbGF5TmFtZSB9IGZyb20gIkAvbGliL2FjY291bnQtZGlzcGxheSI7CmltcG9ydCB7IGVkaXRpb25MYWJlbCwgdHlwZSBBY2NvdW50TWV0YSB9IGZyb20gIkAvbGliL3R5cGVzIjsKaW1wb3J0IHsgdXNlQWNjb3VudHNTdG9yZSB9IGZyb20gIkAvc3RvcmVzL2FjY291bnRzIjsKCmludGVyZmFjZSBQcm9wcyB7CiAgb3BlbjogYm9vbGVhbjsKICBvbk9wZW5DaGFuZ2U6IChvcGVuOiBib29sZWFuKSA9PiB2b2lkOwogIC8qKgogICAqIOebruagh+aho+S9je+8mmAiZG9tZXN0aWMiYO+8iOe8uuecge+8ieaIliBgImludGVybmF0aW9uYWwiYOOAggogICAqIOS4pOaho+S9jei1sOS4jeWQjOWfn+WQjeS4jiBgcGxhdGZvcm1gIOWPguaVsO+8jOeZu+W9leaAgeS4jemAmueUqOOAggogICAqLwogIGVkaXRpb24/OiBzdHJpbmc7Cn0KCi8qKiBPQXV0aCDmiavnoIHnmbvlvZXph4fpm4bvvJrlj5Hotbcg4oaSIOaJk+W8gOa1j+iniOWZqCDihpIg6L2u6K+i6YeH6ZuG57uT5p6cIOKGkiDlhaXlupPjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIE9BdXRoTG9naW5EaWFsb2coeyBvcGVuLCBvbk9wZW5DaGFuZ2UsIGVkaXRpb24gPSAiZG9tZXN0aWMiIH06IFByb3BzKSB7CiAgY29uc3QgcmVjb25jaWxlQWNjb3VudHMgPSB1c2VBY2NvdW50c1N0b3JlKChzKSA9PiBzLnJlY29uY2lsZUFjY291bnRzKTsKCiAgY29uc3QgW2J1c3ksIHNldEJ1c3ldID0gdXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IFtsb2dpbklkLCBzZXRMb2dpbklkXSA9IHVzZVN0YXRlPHN0cmluZyB8IG51bGw+KG51bGwpOwogIGNvbnN0IFt1cmksIHNldFVyaV0gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW2Vycm9yLCBzZXRFcnJvcl0gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW3Jlc3VsdCwgc2V0UmVzdWx0XSA9IHVzZVN0YXRlPEFjY291bnRNZXRhIHwgbnVsbD4obnVsbCk7CgogIGNvbnN0IHRhcmdldExhYmVsID0gZWRpdGlvbkxhYmVsKGVkaXRpb24pOwoKICBjb25zdCBnZW5lcmF0aW9uID0gdXNlUmVmKDApOwogIGNvbnN0IHNlc3Npb24gPSB1c2VSZWY8eyBpZDogc3RyaW5nOyBnZW5lcmF0aW9uOiBudW1iZXI7IGVkaXRpb246IHN0cmluZyB9IHwgbnVsbD4obnVsbCk7CiAgY29uc3Qgc3RhcnRpbmcgPSB1c2VSZWYoZmFsc2UpOwoKICBmdW5jdGlvbiBjYW5jZWxTZXNzaW9uKCkgewogICAgZ2VuZXJhdGlvbi5jdXJyZW50Kys7CiAgICBzdGFydGluZy5jdXJyZW50ID0gZmFsc2U7CiAgICAvLyBPQXV0aCBoYXMgbm8gcmVtb3RlIGNhbmNlbCBBUEk7IGRpc2NhcmRpbmcgdGhlIGdlbmVyYXRpb24gYWxzbyBzdG9wcyBhbGwgcG9sbGluZy4KICAgIHNlc3Npb24uY3VycmVudCA9IG51bGw7CiAgfQoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY2FuY2VsU2Vzc2lvbigpOwogICAgc2V0QnVzeShmYWxzZSk7CiAgICBzZXRMb2dpbklkKG51bGwpOwogICAgc2V0VXJpKCIiKTsKICAgIHNldEVycm9yKCIiKTsKICAgIHNldFJlc3VsdChudWxsKTsKICAgIHJldHVybiBjYW5jZWxTZXNzaW9uOwogIH0sIFtvcGVuLCBlZGl0aW9uXSk7CgogIGZ1bmN0aW9uIGNoYW5nZU9wZW4obmV4dDogYm9vbGVhbikgewogICAgaWYgKCFuZXh0KSBjYW5jZWxTZXNzaW9uKCk7CiAgICBvbk9wZW5DaGFuZ2UobmV4dCk7CiAgfQoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY29uc3QgYWN0aXZlID0gc2Vzc2lvbi5jdXJyZW50OwogICAgaWYgKCFvcGVuIHx8ICFsb2dpbklkIHx8ICFhY3RpdmUgfHwgYWN0aXZlLmlkICE9PSBsb2dpbklkIHx8IGFjdGl2ZS5lZGl0aW9uICE9PSBlZGl0aW9uKSByZXR1cm47CiAgICBsZXQgdGltZXI6IG51bWJlciB8IHVuZGVmaW5lZDsKICAgIGxldCBjYW5jZWxsZWQgPSBmYWxzZTsKICAgIGNvbnN0IGN1cnJlbnQgPSAoKSA9PiAhY2FuY2VsbGVkICYmIGFjdGl2ZS5nZW5lcmF0aW9uID09PSBnZW5lcmF0aW9uLmN1cnJlbnQgJiYgc2Vzc2lvbi5jdXJyZW50ID09PSBhY3RpdmU7CiAgICBjb25zdCBwb2xsID0gYXN5bmMgKCkgPT4gewogICAgICBpZiAoIWN1cnJlbnQoKSkgcmV0dXJuOwogICAgICB0cnkgewogICAgICAgIGNvbnN0IHJlcyA9IGF3YWl0IGFwaS5vYXV0aFN0YXR1cyhhY3RpdmUuaWQpOwogICAgICAgIGlmICghY3VycmVudCgpKSByZXR1cm47CiAgICAgICAgaWYgKHJlcy5kb25lKSB7CiAgICAgICAgICBzZXNzaW9uLmN1cnJlbnQgPSBudWxsOwogICAgICAgICAgaWYgKHJlcy5yZXN1bHQpIHsKICAgICAgICAgICAgc2V0UmVzdWx0KHJlcy5yZXN1bHQpOwogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgIGF3YWl0IHJlY29uY2lsZUFjY291bnRzKFtyZXMucmVzdWx0LmlkXSk7CiAgICAgICAgICAgIH0gY2F0Y2ggewogICAgICAgICAgICAgIGlmICghY2FuY2VsbGVkICYmIGFjdGl2ZS5nZW5lcmF0aW9uID09PSBnZW5lcmF0aW9uLmN1cnJlbnQpIHsKICAgICAgICAgICAgICAgIHNldEVycm9yKHQoIui0puWPt+W3suS/neWtmO+8jOi0puWPt+WIl+ihqOWKoOi9veWksei0peOAguivt+mHjeaWsOaJk+W8gOi0puWPt+mhteOAgiIpKTsKICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHNldExvZ2luSWQobnVsbCk7CiAgICAgICAgICAgIHNldEVycm9yKHJlcy5lcnJvciB8fCB0KCLnmbvlvZXlpLHotKUiKSk7CiAgICAgICAgICB9CiAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGlmIChjdXJyZW50KCkpIHRpbWVyID0gd2luZG93LnNldFRpbWVvdXQocG9sbCwgMTUwMCk7CiAgICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgICBpZiAoY3VycmVudCgpKSBzZXRFcnJvcihhcGkuYXNFcnJvcihlKSk7CiAgICAgIH0KICAgIH07CiAgICB2b2lkIHBvbGwoKTsKICAgIHJldHVybiAoKSA9PiB7CiAgICAgIGNhbmNlbGxlZCA9IHRydWU7CiAgICAgIGlmICh0aW1lciAhPT0gdW5kZWZpbmVkKSB3aW5kb3cuY2xlYXJUaW1lb3V0KHRpbWVyKTsKICAgIH07CiAgfSwgW29wZW4sIGVkaXRpb24sIGxvZ2luSWQsIHJlY29uY2lsZUFjY291bnRzXSk7CgogIGFzeW5jIGZ1bmN0aW9uIHN0YXJ0KCkgewogICAgaWYgKCFvcGVuIHx8IHN0YXJ0aW5nLmN1cnJlbnQgfHwgc2Vzc2lvbi5jdXJyZW50KSByZXR1cm47CiAgICBjb25zdCB2ZXJzaW9uID0gKytnZW5lcmF0aW9uLmN1cnJlbnQ7CiAgICBzdGFydGluZy5jdXJyZW50ID0gdHJ1ZTsKICAgIHNldEJ1c3kodHJ1ZSk7CiAgICBzZXRFcnJvcigiIik7CiAgICB0cnkgewogICAgICBjb25zdCByZXMgPSBhd2FpdCBhcGkub2F1dGhTdGFydChlZGl0aW9uKTsKICAgICAgaWYgKHZlcnNpb24gIT09IGdlbmVyYXRpb24uY3VycmVudCkgcmV0dXJuOwogICAgICBzZXNzaW9uLmN1cnJlbnQgPSB7IGlkOiByZXMubG9naW5JZCwgZ2VuZXJhdGlvbjogdmVyc2lvbiwgZWRpdGlvbiB9OwogICAgICBzZXRMb2dpbklkKHJlcy5sb2dpbklkKTsKICAgICAgc2V0VXJpKHJlcy52ZXJpZmljYXRpb25VcmkpOwogICAgICBhd2FpdCBvcGVuSW5Ccm93c2VyKHJlcy52ZXJpZmljYXRpb25VcmkpOwogICAgfSBjYXRjaCAoZSkgewogICAgICBpZiAodmVyc2lvbiA9PT0gZ2VuZXJhdGlvbi5jdXJyZW50KSBzZXRFcnJvcihhcGkuYXNFcnJvcihlKSk7CiAgICB9IGZpbmFsbHkgewogICAgICBpZiAodmVyc2lvbiA9PT0gZ2VuZXJhdGlvbi5jdXJyZW50KSB7CiAgICAgICAgc3RhcnRpbmcuY3VycmVudCA9IGZhbHNlOwogICAgICAgIHNldEJ1c3koZmFsc2UpOwogICAgICB9CiAgICB9CiAgfQoKICByZXR1cm4gKAogICAgPERpYWxvZyBvcGVuPXtvcGVufSBvbk9wZW5DaGFuZ2U9e2NoYW5nZU9wZW59PgogICAgICA8RGlhbG9nQ29udGVudD4KICAgICAgICA8RGlhbG9nSGVhZGVyPgogICAgICAgICAgPERpYWxvZ1RpdGxlPk9BdXRoIOaJq+eggeeZu+W9lSDCtyB7dGFyZ2V0TGFiZWx9PC9EaWFsb2dUaXRsZT4KICAgICAgICAgIDxEaWFsb2dEZXNjcmlwdGlvbj4KICAgICAgICAgICAg5Zyo5rWP6KeI5Zmo5Lit5omT5byA6aqM6K+B6ZO+5o6l77yM5omr56CB5o6I5p2D5ZCO5bCG6Ieq5Yqo6YeH6ZuG6LSm5Y+35bm25YWl5bqT44CCCiAgICAgICAgICAgIOW9k+WJjeaho+S9jeS4uiA8c3BhbiBjbGFzc05hbWU9ImZvbnQtbWVkaXVtIHRleHQtZm9yZWdyb3VuZCI+e3RhcmdldExhYmVsfTwvc3Bhbj7vvIwKICAgICAgICAgICAg55m75b2V5oCB5LiO5Y+m5LiA5Liq54mI5pys5LiN6YCa55So44CCCiAgICAgICAgICA8L0RpYWxvZ0Rlc2NyaXB0aW9uPgogICAgICAgIDwvRGlhbG9nSGVhZGVyPgoKICAgICAgICB7IWxvZ2luSWQgJiYgIXJlc3VsdCAmJiAoCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic3BhY2UteS0zIj4KICAgICAgICAgICAgPEJ1dHRvbiBvbkNsaWNrPXtzdGFydH0gZGlzYWJsZWQ9e2J1c3l9IGNsYXNzTmFtZT0idy1mdWxsIj4KICAgICAgICAgICAgICB7YnVzeSA/IHQoIuato+WcqOWPkei1t+eZu+W9leKApiIpIDogdCgi5byA5aeL5omr56CB55m75b2V77yIe3Awfe+8iSIsIHsgcDA6ICh0YXJnZXRMYWJlbCkgfSl9CiAgICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgKX0KCiAgICAgICAge2xvZ2luSWQgJiYgIXJlc3VsdCAmJiAoCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic3BhY2UteS0zIj4KICAgICAgICAgICAgPEFsZXJ0PgogICAgICAgICAgICAgIDxFeHRlcm5hbExpbmsgY2xhc3NOYW1lPSJzaXplLTQiIC8+CiAgICAgICAgICAgICAgPEFsZXJ0RGVzY3JpcHRpb24gY2xhc3NOYW1lPSJicmVhay1hbGwiPgogICAgICAgICAgICAgICAgPGEKICAgICAgICAgICAgICAgICAgaHJlZj17dXJpfQogICAgICAgICAgICAgICAgICB0YXJnZXQ9Il9ibGFuayIKICAgICAgICAgICAgICAgICAgcmVsPSJub3JlZmVycmVyIgogICAgICAgICAgICAgICAgICBjbGFzc05hbWU9InRleHQtcHJpbWFyeSB1bmRlcmxpbmUtb2Zmc2V0LTIgaG92ZXI6dW5kZXJsaW5lIgogICAgICAgICAgICAgICAgICBvbkNsaWNrPXsoZSkgPT4gewogICAgICAgICAgICAgICAgICAgIC8vIFdlYlVJIOebtOaOpeS9v+eUqOa1j+iniOWZqOm7mOiupOmTvuaOpeihjOS4uu+8jOehruS/neWNs+S9v+iHquWKqOW8ueeql+iiq+aLpuaIqgogICAgICAgICAgICAgICAgICAgIC8vIOS5n+iDvemAmui/h+eUqOaIt+eCueWHu+aJk+W8gOmqjOivgemhteOAggogICAgICAgICAgICAgICAgICAgIGlmIChhcGkuaXNXZWJ1aSgpKSByZXR1cm47CiAgICAgICAgICAgICAgICAgICAgZS5wcmV2ZW50RGVmYXVsdCgpOwogICAgICAgICAgICAgICAgICAgIHZvaWQgb3BlbkluQnJvd3Nlcih1cmkpOwogICAgICAgICAgICAgICAgICB9fQogICAgICAgICAgICAgICAgPgogICAgICAgICAgICAgICAgICB7dXJpfQogICAgICAgICAgICAgICAgPC9hPgogICAgICAgICAgICAgIDwvQWxlcnREZXNjcmlwdGlvbj4KICAgICAgICAgICAgPC9BbGVydD4KICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXNtIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAgICAgICAge3QoIuato+WcqOetieW+heaJq+eggeaOiOadg++8jOivt+WcqOa1j+iniOWZqOWujOaIkOaTjeS9nOKApiIpfQogICAgICAgICAgICA8L3A+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICApfQoKICAgICAgICB7cmVzdWx0ICYmICgKICAgICAgICAgIDxBbGVydD4KICAgICAgICAgICAgPEFsZXJ0RGVzY3JpcHRpb24+CiAgICAgICAgICAgICAge3QoIuW3sumHh+mbhui0puWPt++8mntwMH0iLCB7IHAwOiBkaXNwbGF5TmFtZShyZXN1bHQpIH0pfQogICAgICAgICAgICA8L0FsZXJ0RGVzY3JpcHRpb24+CiAgICAgICAgICA8L0FsZXJ0PgogICAgICAgICl9CgogICAgICAgIHtlcnJvciAmJiAoCiAgICAgICAgICA8QWxlcnQgdmFyaWFudD0iZGVzdHJ1Y3RpdmUiPgogICAgICAgICAgICA8QWxlcnREZXNjcmlwdGlvbj57ZXJyb3J9PC9BbGVydERlc2NyaXB0aW9uPgogICAgICAgICAgPC9BbGVydD4KICAgICAgICApfQoKICAgICAgICA8RGlhbG9nRm9vdGVyPgogICAgICAgICAgPEJ1dHRvbiB2YXJpYW50PSJvdXRsaW5lIiBvbkNsaWNrPXsoKSA9PiBjaGFuZ2VPcGVuKGZhbHNlKX0+CiAgICAgICAgICAgIHt0KCLlhbPpl60iKX0KICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgICAge3Jlc3VsdCAmJiAoCiAgICAgICAgICAgIDxCdXR0b24gb25DbGljaz17KCkgPT4gY2hhbmdlT3BlbihmYWxzZSl9Pnt0KCLlrozmiJAiKX08L0J1dHRvbj4KICAgICAgICAgICl9CiAgICAgICAgPC9EaWFsb2dGb290ZXI+CiAgICAgIDwvRGlhbG9nQ29udGVudD4KICAgIDwvRGlhbG9nPgogICk7Cn0KCi8qKiBXZWJVSSDkvb/nlKjmtY/op4jlmajmlrDmoIfnrb7pobXvvIxUYXVyaSDkvb/nlKjns7vnu58gb3BlbmVy44CCICovCmFzeW5jIGZ1bmN0aW9uIG9wZW5JbkJyb3dzZXIodXJsOiBzdHJpbmcpOiBQcm9taXNlPHZvaWQ+IHsKICBpZiAoYXBpLmlzV2VidWkoKSkgewogICAgLy8g5rWP6KeI5Zmo546v5aKD5rKh5pyJIFRhdXJpIOazqOWFpeeahCBpbnZva2XvvJt3aW5kb3cub3BlbiDooqvmi6bmiKrml7bnlLHlvLnnqpfkuK3nmoQKICAgIC8vIOWOn+eUn+mTvuaOpeS9nOS4uuWFnOW6le+8jOWboOatpOi/memHjOS4jeaKiuaLpuaIquinhuS4uiBPQXV0aCDlpLHotKXjgIIKICAgIHRyeSB7CiAgICAgIHdpbmRvdy5vcGVuKHVybCwgIl9ibGFuayIsICJub29wZW5lcixub3JlZmVycmVyIik7CiAgICB9IGNhdGNoIHsKICAgICAgLy8g5b+955Wl6Ieq5Yqo5by556qX5aSx6LSl77yb5by556qX5Lit5bey5bGV56S655qE5Y6f55Sf6ZO+5o6l5LuN5Y+v54K55Ye744CCCiAgICB9CiAgICByZXR1cm47CiAgfQoKICBjb25zdCB7IG9wZW5VcmwgfSA9IGF3YWl0IGltcG9ydCgiQHRhdXJpLWFwcHMvcGx1Z2luLW9wZW5lciIpOwogIHJldHVybiBvcGVuVXJsKHVybCk7Cn0K
+import { t } from "@/lib/i18n";
+import { useEffect, useRef, useState } from "react";
+import { ExternalLink } from "lucide-react";
+
+import { Alert, AlertDescription } from "@/components/ui/alert";
+import { Button } from "@/components/ui/button";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
+import * as api from "@/lib/api";
+import { displayName } from "@/lib/account-display";
+import { editionLabel, type AccountMeta } from "@/lib/types";
+import { useAccountsStore } from "@/stores/accounts";
+
+interface Props {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  /**
+   * 目标档位：`"domestic"`（缺省）或 `"international"`。
+   * 两档位走不同域名与 `platform` 参数，登录态不通用。
+   */
+  edition?: string;
+}
+
+/** OAuth 扫码登录采集：发起 → 打开浏览器 → 轮询采集结果 → 入库。 */
+export function OAuthLoginDialog({ open, onOpenChange, edition = "domestic" }: Props) {
+  const reconcileAccounts = useAccountsStore((s) => s.reconcileAccounts);
+
+  const [busy, setBusy] = useState(false);
+  const [loginId, setLoginId] = useState<string | null>(null);
+  const [uri, setUri] = useState("");
+  const [error, setError] = useState("");
+  const [result, setResult] = useState<AccountMeta | null>(null);
+
+  const targetLabel = editionLabel(edition);
+
+  const generation = useRef(0);
+  const session = useRef<{ id: string; generation: number; edition: string } | null>(null);
+  const starting = useRef(false);
+
+  function cancelSession() {
+    generation.current++;
+    starting.current = false;
+    // OAuth has no remote cancel API; discarding the generation also stops all polling.
+    session.current = null;
+  }
+
+  useEffect(() => {
+    cancelSession();
+    setBusy(false);
+    setLoginId(null);
+    setUri("");
+    setError("");
+    setResult(null);
+    return cancelSession;
+  }, [open, edition]);
+
+  function changeOpen(next: boolean) {
+    if (!next) cancelSession();
+    onOpenChange(next);
+  }
+
+  useEffect(() => {
+    const active = session.current;
+    if (!open || !loginId || !active || active.id !== loginId || active.edition !== edition) return;
+    let timer: number | undefined;
+    let cancelled = false;
+    const current = () => !cancelled && active.generation === generation.current && session.current === active;
+    const poll = async () => {
+      if (!current()) return;
+      try {
+        const res = await api.oauthStatus(active.id);
+        if (!current()) return;
+        if (res.done) {
+          session.current = null;
+          if (res.result) {
+            setResult(res.result);
+            try {
+              await reconcileAccounts([res.result.id]);
+            } catch {
+              if (!cancelled && active.generation === generation.current) {
+                setError(t("账号已保存，账号列表加载失败。请重新打开账号页。"));
+              }
+            }
+          } else {
+            setLoginId(null);
+            setError(res.error || t("登录失败"));
+          }
+          return;
+        }
+        if (current()) timer = window.setTimeout(poll, 1500);
+      } catch (e) {
+        if (current()) setError(api.asError(e));
+      }
+    };
+    void poll();
+    return () => {
+      cancelled = true;
+      if (timer !== undefined) window.clearTimeout(timer);
+    };
+  }, [open, edition, loginId, reconcileAccounts]);
+
+  async function start() {
+    if (!open || starting.current || session.current) return;
+    const version = ++generation.current;
+    starting.current = true;
+    setBusy(true);
+    setError("");
+    try {
+      const res = await api.oauthStart(edition);
+      if (version !== generation.current) return;
+      session.current = { id: res.loginId, generation: version, edition };
+      setLoginId(res.loginId);
+      setUri(res.verificationUri);
+      await openInBrowser(res.verificationUri);
+    } catch (e) {
+      if (version === generation.current) setError(api.asError(e));
+    } finally {
+      if (version === generation.current) {
+        starting.current = false;
+        setBusy(false);
+      }
+    }
+  }
+
+  return (
+    <Dialog open={open} onOpenChange={changeOpen}>
+      <DialogContent>
+        <DialogHeader>
+          <DialogTitle>OAuth 扫码登录 · {targetLabel}</DialogTitle>
+          <DialogDescription>
+            在浏览器中打开验证链接，扫码授权后将自动采集账号并入库。
+            当前档位为 <span className="font-medium text-foreground">{targetLabel}</span>，
+            登录态与另一个版本不通用。
+          </DialogDescription>
+        </DialogHeader>
+
+        {!loginId && !result && (
+          <div className="space-y-3">
+            <Button onClick={start} disabled={busy} className="w-full">
+              {busy ? t("正在发起登录…") : t("开始扫码登录（{p0}）", { p0: (targetLabel) })}
+            </Button>
+          </div>
+        )}
+
+        {loginId && !result && (
+          <div className="space-y-3">
+            <Alert>
+              <ExternalLink className="size-4" />
+              <AlertDescription className="break-all">
+                <a
+                  href={uri}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-primary underline-offset-2 hover:underline"
+                  onClick={(e) => {
+                    // WebUI 直接使用浏览器默认链接行为，确保即使自动弹窗被拦截
+                    // 也能通过用户点击打开验证页。
+                    if (api.isWebui()) return;
+                    e.preventDefault();
+                    void openInBrowser(uri);
+                  }}
+                >
+                  {uri}
+                </a>
+              </AlertDescription>
+            </Alert>
+            <p className="text-sm text-muted-foreground">
+              {t("正在等待扫码授权，请在浏览器完成操作…")}
+            </p>
+          </div>
+        )}
+
+        {result && (
+          <Alert>
+            <AlertDescription>
+              {t("已采集账号：{p0}", { p0: displayName(result) })}
+            </AlertDescription>
+          </Alert>
+        )}
+
+        {error && (
+          <Alert variant="destructive">
+            <AlertDescription>{error}</AlertDescription>
+          </Alert>
+        )}
+
+        <DialogFooter>
+          <Button variant="outline" onClick={() => changeOpen(false)}>
+            {t("关闭")}
+          </Button>
+          {result && (
+            <Button onClick={() => changeOpen(false)}>{t("完成")}</Button>
+          )}
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>
+  );
+}
+
+/** WebUI 使用浏览器新标签页，Tauri 使用系统 opener。 */
+async function openInBrowser(url: string): Promise<void> {
+  if (api.isWebui()) {
+    // 浏览器环境没有 Tauri 注入的 invoke；window.open 被拦截时由弹窗中的
+    // 原生链接作为兜底，因此这里不把拦截视为 OAuth 失败。
+    try {
+      window.open(url, "_blank", "noopener,noreferrer");
+    } catch {
+      // 忽略自动弹窗失败；弹窗中已展示的原生链接仍可点击。
+    }
+    return;
+  }
+
+  const { openUrl } = await import("@tauri-apps/plugin-opener");
+  return openUrl(url);
+}

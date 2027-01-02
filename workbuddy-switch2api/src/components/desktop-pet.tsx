@@ -1,1 +1,188 @@
-aW1wb3J0IHsgdXNlQ2FsbGJhY2ssIHVzZUVmZmVjdCwgdXNlUmVmLCB1c2VTdGF0ZSwgdHlwZSBQb2ludGVyRXZlbnQgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IGludm9rZSB9IGZyb20gIkB0YXVyaS1hcHBzL2FwaS9jb3JlIjsKaW1wb3J0IHsgZ2V0Q3VycmVudFdpbmRvdyB9IGZyb20gIkB0YXVyaS1hcHBzL2FwaS93aW5kb3ciOwppbXBvcnQgeyBGaXNoLCBHYW1lcGFkMiwgSGVhcnQsIEhvdXNlLCBNb29uLCBTdW4sIFBpbiwgUGluT2ZmLCBYLCBDaGV2cm9uRG93biwgQWN0aXZpdHkgfSBmcm9tICJsdWNpZGUtcmVhY3QiOwppbXBvcnQgeyBDT01QQU5JT05fS0VZLCBwYXJzZUNvbXBhbmlvbiB9IGZyb20gIkAvbGliL2NvbXBhbmlvbiI7CmltcG9ydCB7IExBTkdTLCBzZXRMYW5nLCB0LCB1c2VMYW5nIH0gZnJvbSAiQC9saWIvaTE4biI7CmltcG9ydCB7IGNsb3NlRGVza3RvcFBldCwgc2F2ZVBldFBvc2l0aW9uLCBzeW5jUGV0UHJlZmVyZW5jZXMsIHVwZGF0ZVBldCwgdXNlRGVza3RvcFBldCB9IGZyb20gIkAvc3RvcmVzL2Rlc2t0b3AtcGV0IjsKaW1wb3J0IHsgY2FyZUZvckNvbXBhbmlvbiwgdXNlQ29tcGFuaW9uQ2FyZSwgd2F0Y2hDb21wYW5pb25DYXJlIH0gZnJvbSAiQC9zdG9yZXMvY29tcGFuaW9uLWNhcmUiOwppbXBvcnQgeyBjYXJlU3RhdHMsIHR5cGUgQ2FyZUFjdGlvbiB9IGZyb20gIkAvbGliL2NvbXBhbmlvbi1jYXJlIjsKaW1wb3J0IHsgYWdlbnROYW1lcywgZXZlbnRMYWJlbHMsIGZvcm1hdFRva2VucywgdG9kYXlUb2tlbnMsIHRvZGF5VXNhZ2UsIHVzYWdlTGFiZWwsIHVzYWdlVGltZSwgdXNlQWdlbnRXYXRjaCwgd2F0Y2hBZ2VudHMgfSBmcm9tICJAL3N0b3Jlcy9hZ2VudC13YXRjaCI7CmltcG9ydCB7IENvbWV0Q2F0IH0gZnJvbSAiLi9jb21ldC1jYXQiOwppbXBvcnQgeyB1c2VDb21ldEJlaGF2aW9yIH0gZnJvbSAiQC9ob29rcy91c2UtY29tZXQtYmVoYXZpb3IiOwppbXBvcnQgIi4vZGVza3RvcC1wZXQuY3NzIjsKCmZ1bmN0aW9uIHJlYWRPdXRmaXQoKSB7CiAgdHJ5IHsgcmV0dXJuIHBhcnNlQ29tcGFuaW9uKGxvY2FsU3RvcmFnZS5nZXRJdGVtKENPTVBBTklPTl9LRVkpLCBuZXcgRGF0ZSgpKTsgfQogIGNhdGNoIHsgcmV0dXJuIG51bGw7IH0KfQoKZnVuY3Rpb24gYWN0aW9uKGFjdGlvbjogInJlYWR5IiB8ICJvcGVuIikgewogIHJldHVybiBpbnZva2U8dm9pZD4oImRlc2t0b3BfcGV0X2FjdGlvbiIsIHsgYWN0aW9uIH0pOwp9CgovKiogVGhlIG5hdGl2ZSBzaWRlIGNyZWF0ZXMgdGhlIHdpbmRvdyBoaWRkZW4sIGFuZCBjaGVja3MgdGhlIGxlYXNlIGFnYWluIGJlZm9yZSBzaG93aW5nIGl0LiAqLwpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBEZXNrdG9wUGV0KCkgewogIHVzZUxhbmcoKTsKICBjb25zdCBwcmVmcyA9IHVzZURlc2t0b3BQZXQocyA9PiBzLnByZWZzKTsKICBjb25zdCBbb3V0Zml0LCBzZXRPdXRmaXRdID0gdXNlU3RhdGUocmVhZE91dGZpdCk7CiAgY29uc3QgW3JlYWR5LCBzZXRSZWFkeV0gPSB1c2VTdGF0ZShmYWxzZSk7CiAgY29uc3QgW21lbnUsIHNldE1lbnVdID0gdXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IFtyZXN0aW5nLCBzZXRSZXN0aW5nXSA9IHVzZVN0YXRlKGZhbHNlKTsKICBjb25zdCBbZHJhZ2dpbmcsIHNldERyYWdnaW5nXSA9IHVzZVN0YXRlKGZhbHNlKTsKICBjb25zdCBbcGF0cywgc2V0UGF0c10gPSB1c2VTdGF0ZSgwKTsKICBjb25zdCBbZmVlZGJhY2ssIHNldEZlZWRiYWNrXSA9IHVzZVN0YXRlKCIiKTsKICBjb25zdCB3YXRjaCA9IHVzZUFnZW50V2F0Y2goKTsKICBjb25zdCBiZWhhdmlvciA9IHVzZUNvbWV0QmVoYXZpb3IoZHJhZ2dpbmcsIHJlc3RpbmcpOwogIHVzZUVmZmVjdCh3YXRjaEFnZW50cywgW10pOwogIGNvbnN0IGNhcmUgPSB1c2VDb21wYW5pb25DYXJlKHN0YXRlID0+IHN0YXRlLmNhcmUpOwogIGNvbnN0IGxldmVsID0gY2FyZVN0YXRzKGNhcmUpLmxldmVsOwogIHVzZUVmZmVjdCh3YXRjaENvbXBhbmlvbkNhcmUsIFtdKTsKICBjb25zdCBvcmlnaW4gPSB1c2VSZWY8W251bWJlciwgbnVtYmVyXSB8IG51bGw+KG51bGwpOwogIGNvbnN0IGRyYWdnZWQgPSB1c2VSZWYoZmFsc2UpOwogIGNvbnN0IGNhcnJ5VGltZXIgPSB1c2VSZWY8bnVtYmVyIHwgdW5kZWZpbmVkPih1bmRlZmluZWQpOwogIGNvbnN0IG1hcmtNb3ZpbmcgPSB1c2VDYWxsYmFjaygoKSA9PiB7CiAgICBzZXREcmFnZ2luZyh0cnVlKTsKICAgIHdpbmRvdy5jbGVhclRpbWVvdXQoY2FycnlUaW1lci5jdXJyZW50KTsKICAgIGNhcnJ5VGltZXIuY3VycmVudCA9IHdpbmRvdy5zZXRUaW1lb3V0KCgpID0+IHNldERyYWdnaW5nKGZhbHNlKSwgNDAwKTsKICB9LCBbXSk7CiAgY29uc3QgY2F0ID0gdXNlUmVmPEhUTUxCdXR0b25FbGVtZW50PihudWxsKTsKICBjb25zdCBmaXJzdCA9IHVzZVJlZjxIVE1MQnV0dG9uRWxlbWVudD4obnVsbCk7CiAgY29uc3QgZW5hYmxlZCA9IHByZWZzLmVuYWJsZWQgJiYgISFvdXRmaXQ/LmVuYWJsZWQ7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAoIWVuYWJsZWQpIHJldHVybjsKICAgIGxldCBsaXZlID0gdHJ1ZTsKICAgIC8vIEEgaGlkZGVuIFdlYlZpZXcgY2FuIHN1c3BlbmQgYW5pbWF0aW9uIGZyYW1lcy4gVGhlIG5hdGl2ZSB3aW5kb3cgaXMgaGlkZGVuIHVudGlsIHJlYWR5LgogICAgcXVldWVNaWNyb3Rhc2soKCkgPT4gewogICAgICBpZiAobGl2ZSkgdm9pZCBhY3Rpb24oInJlYWR5IikudGhlbigoKSA9PiB7IGlmIChsaXZlKSBzZXRSZWFkeSh0cnVlKTsgfSkuY2F0Y2goKCkgPT4gc2V0UmVhZHkoZmFsc2UpKTsKICAgIH0pOwogICAgY29uc3QgdW5saXN0ZW4gPSBnZXRDdXJyZW50V2luZG93KCkub25Nb3ZlZCgoeyBwYXlsb2FkIH0pID0+IHsKICAgICAgc2F2ZVBldFBvc2l0aW9uKHBheWxvYWQueCwgcGF5bG9hZC55KTsKICAgICAgaWYgKGRyYWdnZWQuY3VycmVudCkgbWFya01vdmluZygpOwogICAgfSkKICAgICAgLmNhdGNoKCgpID0+IHVuZGVmaW5lZCk7CiAgICBjb25zdCBzeW5jID0gKGV2ZW50OiBTdG9yYWdlRXZlbnQpID0+IHsKICAgICAgc3luY1BldFByZWZlcmVuY2VzKGV2ZW50KTsKICAgICAgaWYgKGV2ZW50LmtleSA9PT0gbnVsbCB8fCBldmVudC5rZXkgPT09IENPTVBBTklPTl9LRVkpIHNldE91dGZpdChyZWFkT3V0Zml0KCkpOwogICAgICBpZiAoZXZlbnQua2V5ID09PSAid2Itc3dpdGNoOmxhbmd1YWdlIikgewogICAgICAgIGNvbnN0IGxhbmcgPSBMQU5HUy5maW5kKGl0ZW0gPT4gaXRlbS5pZCA9PT0gZXZlbnQubmV3VmFsdWUpOwogICAgICAgIGlmIChsYW5nKSBzZXRMYW5nKGxhbmcuaWQpOwogICAgICB9CiAgICB9OwogICAgY29uc3QgZGlzbWlzcyA9ICgpID0+IHNldE1lbnUoZmFsc2UpOwogICAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoInN0b3JhZ2UiLCBzeW5jKTsKICAgIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCJibHVyIiwgZGlzbWlzcyk7CiAgICByZXR1cm4gKCkgPT4gewogICAgICBsaXZlID0gZmFsc2U7CiAgICAgIHdpbmRvdy5jbGVhclRpbWVvdXQoY2FycnlUaW1lci5jdXJyZW50KTsKICAgICAgd2luZG93LnJlbW92ZUV2ZW50TGlzdGVuZXIoInN0b3JhZ2UiLCBzeW5jKTsKICAgICAgd2luZG93LnJlbW92ZUV2ZW50TGlzdGVuZXIoImJsdXIiLCBkaXNtaXNzKTsKICAgICAgdm9pZCB1bmxpc3Rlbi50aGVuKHN0b3AgPT4gc3RvcD8uKCkpOwogICAgfTsKICB9LCBbZW5hYmxlZCwgbWFya01vdmluZ10pOwoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgaWYgKG1lbnUpIGZpcnN0LmN1cnJlbnQ/LmZvY3VzKCk7CiAgfSwgW21lbnVdKTsKICB1c2VFZmZlY3QoKCkgPT4gewogICAgc2V0UmVzdGluZyhmYWxzZSk7CiAgICBpZiAoIXByZWZzLnJlc3QgfHwgIXJlYWR5KSByZXR1cm47CiAgICBjb25zdCB0aW1lciA9IHdpbmRvdy5zZXRJbnRlcnZhbCgoKSA9PiBzZXRSZXN0aW5nKHRydWUpLCBwcmVmcy5yZXN0ICogNjBfMDAwKTsKICAgIHJldHVybiAoKSA9PiB3aW5kb3cuY2xlYXJJbnRlcnZhbCh0aW1lcik7CiAgfSwgW3JlYWR5LCBwcmVmcy5yZXN0XSk7CiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGlmICghcmVzdGluZykgcmV0dXJuOwogICAgY29uc3QgdGltZXIgPSB3aW5kb3cuc2V0VGltZW91dCgoKSA9PiBzZXRSZXN0aW5nKGZhbHNlKSwgMzBfMDAwKTsKICAgIHJldHVybiAoKSA9PiB3aW5kb3cuY2xlYXJUaW1lb3V0KHRpbWVyKTsKICB9LCBbcmVzdGluZ10pOwogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAoIXBhdHMpIHJldHVybjsKICAgIGNvbnN0IHRpbWVyID0gd2luZG93LnNldFRpbWVvdXQoKCkgPT4gc2V0UGF0cygwKSwgMTQwMCk7CiAgICByZXR1cm4gKCkgPT4gd2luZG93LmNsZWFyVGltZW91dCh0aW1lcik7CiAgfSwgW3BhdHNdKTsKCiAgZnVuY3Rpb24gZHJhZyhldmVudDogUG9pbnRlckV2ZW50PEhUTUxCdXR0b25FbGVtZW50PikgewogICAgaWYgKCFvcmlnaW4uY3VycmVudCB8fCAhKGV2ZW50LmJ1dHRvbnMgJiAxKSkgcmV0dXJuOwogICAgaWYgKE1hdGguaHlwb3QoZXZlbnQuc2NyZWVuWCAtIG9yaWdpbi5jdXJyZW50WzBdLCBldmVudC5zY3JlZW5ZIC0gb3JpZ2luLmN1cnJlbnRbMV0pIDwgNSkgcmV0dXJuOwogICAgb3JpZ2luLmN1cnJlbnQgPSBudWxsOwogICAgZHJhZ2dlZC5jdXJyZW50ID0gdHJ1ZTsKICAgIG1hcmtNb3ZpbmcoKTsKICAgIGV2ZW50LmN1cnJlbnRUYXJnZXQucmVsZWFzZVBvaW50ZXJDYXB0dXJlKGV2ZW50LnBvaW50ZXJJZCk7CiAgICAvLyBXaW5kb3dzIGFja25vd2xlZGdlcyB0aGUgcmVxdWVzdCBiZWZvcmUgaXRzIG5hdGl2ZSBtb3ZlIGxvb3AgZmluaXNoZXMuCiAgICAvLyBNb3ZlbWVudCBldmVudHMga2VlcCB0aGUgY2FycmllZCBwb3NlIGFsaXZlIHVudGlsIHRoZSB3aW5kb3cgc2V0dGxlcy4KICAgIHZvaWQgZ2V0Q3VycmVudFdpbmRvdygpLnN0YXJ0RHJhZ2dpbmcoKS5jYXRjaCgoKSA9PiB7IHdpbmRvdy5jbGVhclRpbWVvdXQoY2FycnlUaW1lci5jdXJyZW50KTsgc2V0RHJhZ2dpbmcoZmFsc2UpOyB9KS5maW5hbGx5KGJlaGF2aW9yLmxvb2tBd2F5KTsKICB9CgogIGlmICghZW5hYmxlZCB8fCAhcmVhZHkpIHJldHVybiBudWxsOwogIGNvbnN0IG9wZW4gPSAoKSA9PiB7IHNldE1lbnUoZmFsc2UpOyB2b2lkIGFjdGlvbigib3BlbiIpLmNhdGNoKCgpID0+IHNldFJlYWR5KGZhbHNlKSk7IH07CiAgY29uc3QgaW50ZXJhY3QgPSBhc3luYyAobmV4dDogQ2FyZUFjdGlvbikgPT4gewogICAgc2V0UmVzdGluZyhmYWxzZSk7CiAgICBpZiAocHJlZnMuc2xlZXBpbmcpIHVwZGF0ZVBldCh7IHNsZWVwaW5nOiBmYWxzZSB9KTsKICAgIGJlaGF2aW9yLmludGVyYWN0KG5leHQpOwogICAgc2V0UGF0cyh2YWx1ZSA9PiB2YWx1ZSArIDEpOwogICAgc2V0RmVlZGJhY2sobmV4dCA9PT0gInBhdCIgPyB0KCLlkbzlmZzlkbzlmZzvvIznu6fnu63mkbjmkbjvvZ4iKSA6IHQoIumZquedgOS9oOecn+W8gOW/gyIpKTsKICAgIGNvbnN0IHJld2FyZGVkID0gYXdhaXQgY2FyZUZvckNvbXBhbmlvbihuZXh0KTsKICAgIHNldEZlZWRiYWNrKHJld2FyZGVkID8gbmV4dCA9PT0gInBhdCIgPyAiKzIgWFAgwrcgKzEg4pmlIiA6IHQoIumZquedgOS9oOecn+W8gOW/gyIpIDogbmV4dCA9PT0gInBhdCIgPyB0KCLlkbzlmZzlkbzlmZzvvIznu6fnu63mkbjmkbjvvZ4iKSA6IHQoIuWImuWImueFp+mhvui/h++8jOath+S4gOS8muWEv+WQpyIpKTsKICAgIHNldE1lbnUoZmFsc2UpOwogIH07CiAgY29uc3QgbGFzdCA9IHdhdGNoLnNuYXBzaG90LnJlY2VudFswXTsKICBjb25zdCB1c2FnZSA9IHRvZGF5VXNhZ2Uod2F0Y2guc25hcHNob3Quc291cmNlcyk7CiAgY29uc3QgdmlzaWJsZU5vdGljZSA9IGJlaGF2aW9yLm5vdGljZTsKICByZXR1cm4gPGRpdiBkYXRhLXJlZHVjZWQtbW90aW9uPXtwcmVmcy5yZWR1Y2VkTW90aW9uIHx8IHVuZGVmaW5lZH0gY2xhc3NOYW1lPXsicmVsYXRpdmUgc2l6ZS1mdWxsIHNlbGVjdC1ub25lICIgKyAocHJlZnMucGFuZWwgPyAiY29tZXQtZGFzaGJvYXJkIiA6ICIiKX0gc3R5bGU9e3ByZWZzLnBhbmVsID8geyBvcGFjaXR5OiBwcmVmcy5vcGFjaXR5IC8gMTAwIH0gOiB1bmRlZmluZWR9IG9uQ29udGV4dE1lbnU9e2V2ZW50ID0+IHsgZXZlbnQucHJldmVudERlZmF1bHQoKTsgc2V0TWVudSh0cnVlKTsgfX0KICAgIG9uS2V5RG93bj17ZXZlbnQgPT4gewogICAgICBpZiAoZXZlbnQua2V5ID09PSAiRXNjYXBlIikgeyBzZXRNZW51KGZhbHNlKTsgY2F0LmN1cnJlbnQ/LmZvY3VzKCk7IH0KICAgICAgaWYgKGV2ZW50LmtleSA9PT0gIkNvbnRleHRNZW51IiB8fCAoZXZlbnQuc2hpZnRLZXkgJiYgZXZlbnQua2V5ID09PSAiRjEwIikpIHsgZXZlbnQucHJldmVudERlZmF1bHQoKTsgc2V0TWVudSh0cnVlKTsgfQogICAgfX0+CiAgICA8ZGl2IGNsYXNzTmFtZT0icmVsYXRpdmUiIHN0eWxlPXt7IGhlaWdodDogcHJlZnMucGFuZWwgPyAiY2FsYygxMDB2aCAtIDIyNHB4KSIgOiAiMTAwdmgiIH19PgogICAge3ByZWZzLnBhbmVsICYmIDxkaXYgY2xhc3NOYW1lPSJjb21ldC1wZXQtaGVhZGluZyI+PHNwYW4+e3QoIuW9l+aYn+WWtSIpfSA8c21hbGw+THYue2xldmVsfTwvc21hbGw+PC9zcGFuPjxidXR0b24gdHlwZT0iYnV0dG9uIiBhcmlhLWxhYmVsPXt0KCLmlLbotbfnlKjph4/pnaLmnb8iKX0gdGl0bGU9e3QoIuaUtui1t+eUqOmHj+mdouadvyIpfSBvbkNsaWNrPXsoKSA9PiB1cGRhdGVQZXQoeyBwYW5lbDogZmFsc2UgfSl9PjxDaGV2cm9uRG93biBjbGFzc05hbWU9InNpemUtNCIgLz48L2J1dHRvbj48L2Rpdj59CiAgICA8YnV0dG9uIHJlZj17Y2F0fSB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT0icmVsYXRpdmUgZmxleCBzaXplLWZ1bGwgdG91Y2gtbm9uZSBjdXJzb3ItZ3JhYiBpdGVtcy1lbmQganVzdGlmeS1jZW50ZXIgcm91bmRlZC0yeGwgb3V0bGluZS1vZmZzZXQtWy0zcHhdIGZvY3VzLXZpc2libGU6b3V0bGluZS0yIGZvY3VzLXZpc2libGU6b3V0bGluZS1wcmltYXJ5IGFjdGl2ZTpjdXJzb3ItZ3JhYmJpbmciCiAgICAgIGFyaWEtbGFiZWw9e3QoIuaRuOaRuOW9l+aYn+eMqyIpfSBhcmlhLWV4cGFuZGVkPXttZW51fSB0aXRsZT17dChiZWhhdmlvci5sYWJlbCkgKyAiIMK3ICIgKyB0KCLlj4zlh7vmiZPlvIDkuLvnqpflj6PvvIzlj7PplK7mn6XnnIvmm7TlpJrmk43kvZwiKX0KICAgICAgc3R5bGU9e3sgb3BhY2l0eTogcHJlZnMucGFuZWwgPyAxIDogcHJlZnMub3BhY2l0eSAvIDEwMCB9fQogICAgICBvblBvaW50ZXJEb3duPXtldmVudCA9PiB7CiAgICAgICAgaWYgKGV2ZW50LmJ1dHRvbiAhPT0gMCkgcmV0dXJuOwogICAgICAgIG9yaWdpbi5jdXJyZW50ID0gW2V2ZW50LnNjcmVlblgsIGV2ZW50LnNjcmVlblldOwogICAgICAgIGRyYWdnZWQuY3VycmVudCA9IGZhbHNlOwogICAgICAgIGV2ZW50LmN1cnJlbnRUYXJnZXQuc2V0UG9pbnRlckNhcHR1cmUoZXZlbnQucG9pbnRlcklkKTsKICAgICAgfX0gb25Qb2ludGVyTW92ZT17ZXZlbnQgPT4geyBiZWhhdmlvci5sb29rQXQoZXZlbnQpOyBkcmFnKGV2ZW50KTsgfX0gb25Qb2ludGVyTGVhdmU9e2JlaGF2aW9yLmxvb2tBd2F5fSBvblBvaW50ZXJDYW5jZWw9eygpID0+IHsgb3JpZ2luLmN1cnJlbnQgPSBudWxsOyBiZWhhdmlvci5sb29rQXdheSgpOyB9fSBvbkxvc3RQb2ludGVyQ2FwdHVyZT17KCkgPT4geyBvcmlnaW4uY3VycmVudCA9IG51bGw7IH19CiAgICAgIG9uQ2xpY2s9e2V2ZW50ID0+IHsKICAgICAgICBpZiAobWVudSkgeyBzZXRNZW51KGZhbHNlKTsgcmV0dXJuOyB9CiAgICAgICAgaWYgKGRyYWdnZWQuY3VycmVudCAmJiBldmVudC5kZXRhaWwpIHJldHVybjsKICAgICAgICB2b2lkIGludGVyYWN0KCJwYXQiKTsKICAgICAgfX0gb25Eb3VibGVDbGljaz17KCkgPT4geyBpZiAoIWRyYWdnZWQuY3VycmVudCkgb3BlbigpOyB9fT4KICAgICAgPENvbWV0Q2F0IHJlZj17YmVoYXZpb3IuY2F0UmVmfSBzY2FyZj17b3V0Zml0LnNjYXJmfSBhY2Nlc3Nvcnk9e291dGZpdC5hY2Nlc3Nvcnl9IG1vb2Q9e2JlaGF2aW9yLm1vb2R9IGFuaW1hdGVkCiAgICAgICAgcmVkdWNlZE1vdGlvbj17YmVoYXZpb3IucmVkdWNlZE1vdGlvbiB8fCAoIXByZWZzLmlkbGVNb3Rpb24gJiYgKGJlaGF2aW9yLm1vb2QgPT09ICJhd2FrZSIgfHwgYmVoYXZpb3IubW9vZCA9PT0gInNsZWVwIikpfQogICAgICAgIGNsYXNzTmFtZT0icG9pbnRlci1ldmVudHMtbm9uZSBoLVs4NSVdIHctZnVsbCIgLz4KICAgICAge3BhdHMgPiAwICYmIDxzcGFuIGtleT17cGF0c30gcm9sZT0ic3RhdHVzIiBjbGFzc05hbWU9ImNvbWV0LWxvdmUgcG9pbnRlci1ldmVudHMtbm9uZSBhYnNvbHV0ZSBib3R0b20tMSBmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMSByb3VuZGVkLWZ1bGwgYm9yZGVyIGJnLWNhcmQgcHgtMiBweS0xIHRleHQtWzExcHhdIHRleHQtcm9zZS01MDAgc2hhZG93LXNtIj4KICAgICAgICA8SGVhcnQgY2xhc3NOYW1lPSJzaXplLTMgZmlsbC1jdXJyZW50IiBhcmlhLWhpZGRlbiAvPntmZWVkYmFja30KICAgICAgPC9zcGFuPn0KICAgICAge3Jlc3RpbmcgJiYgPHNwYW4gcm9sZT0ic3RhdHVzIiBjbGFzc05hbWU9ImNvbWV0LWxvdmUgYWJzb2x1dGUgdG9wLTEgcm91bmRlZC1mdWxsIGJvcmRlciBiZy1jYXJkIHB4LTIgcHktMSB0ZXh0LXhzIGZvbnQtbWVkaXVtIHNoYWRvdy1zbSI+e3QoIui1t+adpeS8uOS4quaHkuiFsOWQpyIpfTwvc3Bhbj59CiAgICA8L2J1dHRvbj4KICAgIHt2aXNpYmxlTm90aWNlICYmIDxkaXYgcm9sZT0ic3RhdHVzIiBjbGFzc05hbWU9eyJjb21ldC1hZ2VudC1ub3RpY2UgIiArICh2aXNpYmxlTm90aWNlLmtpbmQgPT09ICJlcnJvciIgPyAiY29tZXQtYWdlbnQtZXJyb3IiIDogIiIpfT4KICAgICAgPGRpdj48c3Ryb25nPnt0KGFnZW50TmFtZXNbdmlzaWJsZU5vdGljZS5zb3VyY2VdIHx8IHZpc2libGVOb3RpY2Uuc291cmNlKX0gwrcge3QoZXZlbnRMYWJlbHNbdmlzaWJsZU5vdGljZS5raW5kXSl9PC9zdHJvbmc+PHA+e3QodmlzaWJsZU5vdGljZS5zY29wZSA9PT0gInJlcXVlc3QiID8gIuacrOasoeivt+axgiIgOiAi5pys6L2u55So6YePIil9IHtmb3JtYXRUb2tlbnModmlzaWJsZU5vdGljZS50b2tlbnMpfSB0b2tlbnM8L3A+PC9kaXY+CiAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBhcmlhLWxhYmVsPXt0KCLlhbPpl63mj5DphpIiKX0gb25DbGljaz17YmVoYXZpb3IuZGlzbWlzc05vdGljZX0+PFggY2xhc3NOYW1lPSJzaXplLTMuNSIgLz48L2J1dHRvbj4KICAgIDwvZGl2Pn0KICAgIDwvZGl2PgogICAge3ByZWZzLnBhbmVsICYmIDxzZWN0aW9uIGNsYXNzTmFtZT0iY29tZXQtdXNhZ2UiIGFyaWEtbGFiZWw9e3QoIueUqOmHj+e7n+iuoSIpfT4KICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBnYXAtMiI+PHNwYW4gY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMSB0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+PEFjdGl2aXR5IGNsYXNzTmFtZT0ic2l6ZS0zLjUiIGFyaWEtaGlkZGVuIC8+e3QoIuS7iuaXpeiusOW9leWQiOiuoSIpfTwvc3Bhbj48c3Ryb25nIGNsYXNzTmFtZT0idGV4dC1iYXNlIHRhYnVsYXItbnVtcyIgdGl0bGU9e3RvZGF5VG9rZW5zKHdhdGNoLnNuYXBzaG90LnNvdXJjZXMpPy50b0xvY2FsZVN0cmluZygpfT57Zm9ybWF0VG9rZW5zKHRvZGF5VG9rZW5zKHdhdGNoLnNuYXBzaG90LnNvdXJjZXMpKX0gPHNtYWxsIGNsYXNzTmFtZT0idGV4dC1bMTBweF0gZm9udC1ub3JtYWwgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj50b2tlbnM8L3NtYWxsPjwvc3Ryb25nPjwvZGl2PgogICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtMiBncmlkIGdyaWQtY29scy0yIGdhcC14LTQgZ2FwLXktMSI+e3dhdGNoLnNuYXBzaG90LnNvdXJjZXMubWFwKHNvdXJjZSA9PiA8ZGl2IGtleT17c291cmNlLnNvdXJjZX0gdGl0bGU9e3QodXNhZ2VMYWJlbChzb3VyY2UpKX0gY2xhc3NOYW1lPSJmbGV4IG1pbi13LTAgaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBnYXAtMSB0ZXh0LVsxMHB4XSI+PHNwYW4gY2xhc3NOYW1lPSJ0cnVuY2F0ZSB0ZXh0LW11dGVkLWZvcmVncm91bmQiPntzb3VyY2Uuc291cmNlID09PSAid29ya2J1ZGR5IiA/IHQoIldCIOWbveWGhSIpIDogc291cmNlLnNvdXJjZSA9PT0gIndvcmtidWRkeS1haSIgPyB0KCJXQiDlm73pmYUiKSA6IHNvdXJjZS5zb3VyY2UgPT09ICJjb2RlYnVkZHktY2xpIiA/ICJDQiBDTEkiIDogIkNCIElERSJ9e3NvdXJjZS5hY3RpdmUgPiAwID8gIiDil48iIDogIiJ9PC9zcGFuPjxzcGFuIGNsYXNzTmFtZT0idGFidWxhci1udW1zIiB0aXRsZT17c291cmNlLnRvZGF5VG9rZW5zPy50b0xvY2FsZVN0cmluZygpfT57c291cmNlLnRvZGF5VG9rZW5zID09IG51bGwgPyB0KCLmnKror7vlj5YiKSA6IGZvcm1hdFRva2Vucyhzb3VyY2UudG9kYXlUb2tlbnMpfTwvc3Bhbj48L2Rpdj4pfTwvZGl2PgogICAgICA8ZGwgY2xhc3NOYW1lPSJtdC0yIGdyaWQgZ3JpZC1jb2xzLTIgZ2FwLXgtNCBnYXAteS0xIGJvcmRlci10IHB0LTIgdGV4dC1bMTBweF0iPnsoWyBbImlucHV0IiwgIui+k+WFpSBUb2tlbiJdLCBbIm91dHB1dCIsICLovpPlh7ogVG9rZW4iXSwgWyJjYWNoZVJlYWQiLCAi57yT5a2Y6K+75Y+WIl0sIFsiY2FjaGVXcml0ZSIsICLnvJPlrZjlhpnlhaUiXSBdIGFzIGNvbnN0KS5tYXAoKFtrZXksIGxhYmVsXSkgPT4gPGRpdiBrZXk9e2tleX0gY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWJldHdlZW4gZ2FwLTEiIHRpdGxlPXtrZXkgPT09ICJjYWNoZVJlYWQiID8gdCgi57yT5a2Y6K+75Y+W5bey5YyF5ZCr5Zyo6L6T5YWl5LitIikgOiB1bmRlZmluZWR9PjxkdCBjbGFzc05hbWU9InRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+e3QobGFiZWwpfTwvZHQ+PGRkIGNsYXNzTmFtZT0idGFidWxhci1udW1zIiB0aXRsZT17dXNhZ2U/LltrZXldLnRvTG9jYWxlU3RyaW5nKCl9Pntmb3JtYXRUb2tlbnModXNhZ2U/LltrZXldKX08L2RkPjwvZGl2Pil9PC9kbD4KICAgICAgPHAgY2xhc3NOYW1lPSJtdC0xIHRleHQtWzlweF0gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57d2F0Y2guc25hcHNob3QudXNhZ2VVcGRhdGVkQXQgPyA8Pnt0KCLnlKjph4/mm7TmlrDkuo4iKX0ge3VzYWdlVGltZSh3YXRjaC5zbmFwc2hvdC51c2FnZVVwZGF0ZWRBdCl9PC8+IDogdCgi5q2j5Zyo6K+75Y+W55So6YePIil9PC9wPgogICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgb25DbGljaz17b3Blbn0gY2xhc3NOYW1lPSJjb21ldC1sYXRlc3QgbXQtMiB3LWZ1bGwgcm91bmRlZC1sZyBiZy1tdXRlZC82MCBweC0yIHB5LTEuNSB0ZXh0LWxlZnQgdGV4dC1bMTBweF0iPgogICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iYmxvY2sgdHJ1bmNhdGUgZm9udC1tZWRpdW0iPntsYXN0ID8gdChhZ2VudE5hbWVzW2xhc3Quc291cmNlXSB8fCBsYXN0LnNvdXJjZSkgKyAiIMK3ICIgKyB0KGV2ZW50TGFiZWxzW2xhc3Qua2luZF0pIDogdCgi5Lu75Yqh5pyJ5paw54q25oCB5pe277yM5b2X5pif5Za15Lya5ZGK6K+J5L2g44CCIil9PC9zcGFuPgogICAgICAgIDxzcGFuIGNsYXNzTmFtZT0ibXQtMC41IGJsb2NrIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+e3dhdGNoLmVycm9yID8gdCh3YXRjaC5lcnJvcikgOiB3YXRjaC5sb2FkaW5nID8gdCgi5q2j5Zyo6L+e5o6lIikgOiBsYXN0ID8gdChsYXN0LnNjb3BlID09PSAicmVxdWVzdCIgPyAi5pys5qyh6K+35rGCIiA6ICLmnKzova7nlKjph48iKSArICIgIiArIGZvcm1hdFRva2VucyhsYXN0LnRva2VucykgKyAiIHRva2VucyDCtyAiICsgbmV3IERhdGUobGFzdC5hdCkudG9Mb2NhbGVUaW1lU3RyaW5nKCkgOiB0KCLngrnlh7vmn6XnnIvmj5DphpLorr7nva4iKX08L3NwYW4+CiAgICAgIDwvYnV0dG9uPgogICAgPC9zZWN0aW9uPn0KICAgIHttZW51ICYmIDxkaXYgcm9sZT0iZ3JvdXAiIGFyaWEtbGFiZWw9e3QoIuahjOmdouWuoOeJqSIpfSBjbGFzc05hbWU9eyJwZXQtYWN0aW9ucyBhYnNvbHV0ZSBpbnNldC0xIHotMTAgbS1hdXRvIGgtZml0IG1heC1oLVtjYWxjKDEwMCUtMC41cmVtKV0gbWF4LXctNDAgb3ZlcmZsb3cteS1hdXRvIHJvdW5kZWQteGwgYm9yZGVyIGJnLXBvcG92ZXIgcC0xIHRleHQteHMgdGV4dC1wb3BvdmVyLWZvcmVncm91bmQgc2hhZG93LXNtIiArIChwcmVmcy5wYW5lbCA/ICIiIDogIiBjb21ldC1tZW51LWNvbXBhY3QiKX0+CiAgICAgIDxwIGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1iZXR3ZWVuIGdhcC0xIHB4LTIgcHktMSB0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+PHNwYW4+e3QoIuW9l+aYn+WWtSIpfSDCtyBMdi57bGV2ZWx9PC9zcGFuPjxidXR0b24gY2xhc3NOYW1lPSJjb21ldC1tZW51LXNsZWVwIiBvbkNsaWNrPXsoKSA9PiB7IGJlaGF2aW9yLnRvZ2dsZVNsZWVwKCk7IHNldFJlc3RpbmcoZmFsc2UpOyBzZXRNZW51KGZhbHNlKTsgfX0gdGl0bGU9e3QocHJlZnMuc2xlZXBpbmcgPyAi5Y+r6YaS5b2X5pif5Za1IiA6ICLorqnlvZfmmJ/llrXnnaHkuIDkvJrlhL8iKX0gYXJpYS1sYWJlbD17dChwcmVmcy5zbGVlcGluZyA/ICLlj6vphpLlvZfmmJ/llrUiIDogIuiuqeW9l+aYn+WWteedoeS4gOS8muWEvyIpfT57cHJlZnMuc2xlZXBpbmcgPyA8U3VuIC8+IDogPE1vb24gLz59PC9idXR0b24+PC9wPgogICAgICA8YnV0dG9uIHJlZj17Zmlyc3R9IG9uQ2xpY2s9e29wZW59IHRpdGxlPXt0KCLmiZPlvIDkuLvnqpflj6MiKX0+PEhvdXNlIC8+PHNwYW4gY2xhc3NOYW1lPXtwcmVmcy5wYW5lbCA/IHVuZGVmaW5lZCA6ICJzci1vbmx5In0+e3QoIuaJk+W8gOS4u+eql+WPoyIpfTwvc3Bhbj48L2J1dHRvbj4KICAgICAgPGJ1dHRvbiBvbkNsaWNrPXsoKSA9PiB2b2lkIGludGVyYWN0KCJmZWVkIil9IHRpdGxlPXt0KCLlloLpo58iKX0+PEZpc2ggLz48c3BhbiBjbGFzc05hbWU9e3ByZWZzLnBhbmVsID8gdW5kZWZpbmVkIDogInNyLW9ubHkifT57dCgi5ZaC6aOfIil9PC9zcGFuPjwvYnV0dG9uPgogICAgICA8YnV0dG9uIG9uQ2xpY2s9eygpID0+IHZvaWQgaW50ZXJhY3QoInBsYXkiKX0gdGl0bGU9e3QoIumZqueOqSIpfT48R2FtZXBhZDIgLz48c3BhbiBjbGFzc05hbWU9e3ByZWZzLnBhbmVsID8gdW5kZWZpbmVkIDogInNyLW9ubHkifT57dCgi6Zmq546pIil9PC9zcGFuPjwvYnV0dG9uPgogICAgICA8YnV0dG9uIG9uQ2xpY2s9eygpID0+IHsgdXBkYXRlUGV0KHsgcGFuZWw6ICFwcmVmcy5wYW5lbCB9KTsgc2V0TWVudShmYWxzZSk7IH19IHRpdGxlPXt0KHByZWZzLnBhbmVsID8gIuaUtui1t+eUqOmHj+mdouadvyIgOiAi5bGV5byA55So6YeP6Z2i5p2/Iil9PjxBY3Rpdml0eSAvPjxzcGFuIGNsYXNzTmFtZT17cHJlZnMucGFuZWwgPyB1bmRlZmluZWQgOiAic3Itb25seSJ9Pnt0KHByZWZzLnBhbmVsID8gIuaUtui1t+eUqOmHj+mdouadvyIgOiAi5bGV5byA55So6YeP6Z2i5p2/Iil9PC9zcGFuPjwvYnV0dG9uPgogICAgICA8YnV0dG9uIG9uQ2xpY2s9eygpID0+IHsgdXBkYXRlUGV0KHsgcGlubmVkOiAhcHJlZnMucGlubmVkIH0pOyBzZXRNZW51KGZhbHNlKTsgY2F0LmN1cnJlbnQ/LmZvY3VzKCk7IH19IHRpdGxlPXt0KHByZWZzLnBpbm5lZCA/ICLlj5bmtojnva7pobYiIDogIueql+WPo+e9rumhtiIpfT4KICAgICAgICB7cHJlZnMucGlubmVkID8gPFBpbk9mZiAvPiA6IDxQaW4gLz59PHNwYW4gY2xhc3NOYW1lPXtwcmVmcy5wYW5lbCA/IHVuZGVmaW5lZCA6ICJzci1vbmx5In0+e3ByZWZzLnBpbm5lZCA/IHQoIuWPlua2iOe9rumhtiIpIDogdCgi56qX5Y+j572u6aG2Iil9PC9zcGFuPgogICAgICA8L2J1dHRvbj4KICAgICAgPGJ1dHRvbiBvbkNsaWNrPXsoKSA9PiB7IHZvaWQgY2xvc2VEZXNrdG9wUGV0KCk7IH19IHRpdGxlPXt0KCLlhbPpl63moYzlrqAiKX0+PFggLz48c3BhbiBjbGFzc05hbWU9e3ByZWZzLnBhbmVsID8gdW5kZWZpbmVkIDogInNyLW9ubHkifT57dCgi5YWz6Zet5qGM5a6gIil9PC9zcGFuPjwvYnV0dG9uPgogICAgPC9kaXY+fQogIDwvZGl2PjsKfQo=
+import { useCallback, useEffect, useRef, useState, type PointerEvent } from "react";
+import { invoke } from "@tauri-apps/api/core";
+import { getCurrentWindow } from "@tauri-apps/api/window";
+import { Fish, Gamepad2, Heart, House, Moon, Sun, Pin, PinOff, X, ChevronDown, Activity } from "lucide-react";
+import { COMPANION_KEY, parseCompanion } from "@/lib/companion";
+import { LANGS, setLang, t, useLang } from "@/lib/i18n";
+import { closeDesktopPet, savePetPosition, syncPetPreferences, updatePet, useDesktopPet } from "@/stores/desktop-pet";
+import { careForCompanion, useCompanionCare, watchCompanionCare } from "@/stores/companion-care";
+import { careStats, type CareAction } from "@/lib/companion-care";
+import { agentNames, eventLabels, formatTokens, todayTokens, todayUsage, usageLabel, usageTime, useAgentWatch, watchAgents } from "@/stores/agent-watch";
+import { CometCat } from "./comet-cat";
+import { useCometBehavior } from "@/hooks/use-comet-behavior";
+import "./desktop-pet.css";
+
+function readOutfit() {
+  try { return parseCompanion(localStorage.getItem(COMPANION_KEY), new Date()); }
+  catch { return null; }
+}
+
+function action(action: "ready" | "open") {
+  return invoke<void>("desktop_pet_action", { action });
+}
+
+/** The native side creates the window hidden, and checks the lease again before showing it. */
+export default function DesktopPet() {
+  useLang();
+  const prefs = useDesktopPet(s => s.prefs);
+  const [outfit, setOutfit] = useState(readOutfit);
+  const [ready, setReady] = useState(false);
+  const [menu, setMenu] = useState(false);
+  const [resting, setResting] = useState(false);
+  const [dragging, setDragging] = useState(false);
+  const [pats, setPats] = useState(0);
+  const [feedback, setFeedback] = useState("");
+  const watch = useAgentWatch();
+  const behavior = useCometBehavior(dragging, resting);
+  useEffect(watchAgents, []);
+  const care = useCompanionCare(state => state.care);
+  const level = careStats(care).level;
+  useEffect(watchCompanionCare, []);
+  const origin = useRef<[number, number] | null>(null);
+  const dragged = useRef(false);
+  const carryTimer = useRef<number | undefined>(undefined);
+  const markMoving = useCallback(() => {
+    setDragging(true);
+    window.clearTimeout(carryTimer.current);
+    carryTimer.current = window.setTimeout(() => setDragging(false), 400);
+  }, []);
+  const cat = useRef<HTMLButtonElement>(null);
+  const first = useRef<HTMLButtonElement>(null);
+  const enabled = prefs.enabled && !!outfit?.enabled;
+
+  useEffect(() => {
+    if (!enabled) return;
+    let live = true;
+    // A hidden WebView can suspend animation frames. The native window is hidden until ready.
+    queueMicrotask(() => {
+      if (live) void action("ready").then(() => { if (live) setReady(true); }).catch(() => setReady(false));
+    });
+    const unlisten = getCurrentWindow().onMoved(({ payload }) => {
+      savePetPosition(payload.x, payload.y);
+      if (dragged.current) markMoving();
+    })
+      .catch(() => undefined);
+    const sync = (event: StorageEvent) => {
+      syncPetPreferences(event);
+      if (event.key === null || event.key === COMPANION_KEY) setOutfit(readOutfit());
+      if (event.key === "wb-switch:language") {
+        const lang = LANGS.find(item => item.id === event.newValue);
+        if (lang) setLang(lang.id);
+      }
+    };
+    const dismiss = () => setMenu(false);
+    window.addEventListener("storage", sync);
+    window.addEventListener("blur", dismiss);
+    return () => {
+      live = false;
+      window.clearTimeout(carryTimer.current);
+      window.removeEventListener("storage", sync);
+      window.removeEventListener("blur", dismiss);
+      void unlisten.then(stop => stop?.());
+    };
+  }, [enabled, markMoving]);
+
+  useEffect(() => {
+    if (menu) first.current?.focus();
+  }, [menu]);
+  useEffect(() => {
+    setResting(false);
+    if (!prefs.rest || !ready) return;
+    const timer = window.setInterval(() => setResting(true), prefs.rest * 60_000);
+    return () => window.clearInterval(timer);
+  }, [ready, prefs.rest]);
+  useEffect(() => {
+    if (!resting) return;
+    const timer = window.setTimeout(() => setResting(false), 30_000);
+    return () => window.clearTimeout(timer);
+  }, [resting]);
+  useEffect(() => {
+    if (!pats) return;
+    const timer = window.setTimeout(() => setPats(0), 1400);
+    return () => window.clearTimeout(timer);
+  }, [pats]);
+
+  function drag(event: PointerEvent<HTMLButtonElement>) {
+    if (!origin.current || !(event.buttons & 1)) return;
+    if (Math.hypot(event.screenX - origin.current[0], event.screenY - origin.current[1]) < 5) return;
+    origin.current = null;
+    dragged.current = true;
+    markMoving();
+    event.currentTarget.releasePointerCapture(event.pointerId);
+    // Windows acknowledges the request before its native move loop finishes.
+    // Movement events keep the carried pose alive until the window settles.
+    void getCurrentWindow().startDragging().catch(() => { window.clearTimeout(carryTimer.current); setDragging(false); }).finally(behavior.lookAway);
+  }
+
+  if (!enabled || !ready) return null;
+  const open = () => { setMenu(false); void action("open").catch(() => setReady(false)); };
+  const interact = async (next: CareAction) => {
+    setResting(false);
+    if (prefs.sleeping) updatePet({ sleeping: false });
+    behavior.interact(next);
+    setPats(value => value + 1);
+    setFeedback(next === "pat" ? t("呼噜呼噜，继续摸摸～") : t("陪着你真开心"));
+    const rewarded = await careForCompanion(next);
+    setFeedback(rewarded ? next === "pat" ? "+2 XP · +1 ♥" : t("陪着你真开心") : next === "pat" ? t("呼噜呼噜，继续摸摸～") : t("刚刚照顾过，歇一会儿吧"));
+    setMenu(false);
+  };
+  const last = watch.snapshot.recent[0];
+  const usage = todayUsage(watch.snapshot.sources);
+  const visibleNotice = behavior.notice;
+  return <div data-reduced-motion={prefs.reducedMotion || undefined} className={"relative size-full select-none " + (prefs.panel ? "comet-dashboard" : "")} style={prefs.panel ? { opacity: prefs.opacity / 100 } : undefined} onContextMenu={event => { event.preventDefault(); setMenu(true); }}
+    onKeyDown={event => {
+      if (event.key === "Escape") { setMenu(false); cat.current?.focus(); }
+      if (event.key === "ContextMenu" || (event.shiftKey && event.key === "F10")) { event.preventDefault(); setMenu(true); }
+    }}>
+    <div className="relative" style={{ height: prefs.panel ? "calc(100vh - 224px)" : "100vh" }}>
+    {prefs.panel && <div className="comet-pet-heading"><span>{t("彗星喵")} <small>Lv.{level}</small></span><button type="button" aria-label={t("收起用量面板")} title={t("收起用量面板")} onClick={() => updatePet({ panel: false })}><ChevronDown className="size-4" /></button></div>}
+    <button ref={cat} type="button" className="relative flex size-full touch-none cursor-grab items-end justify-center rounded-2xl outline-offset-[-3px] focus-visible:outline-2 focus-visible:outline-primary active:cursor-grabbing"
+      aria-label={t("摸摸彗星猫")} aria-expanded={menu} title={t(behavior.label) + " · " + t("双击打开主窗口，右键查看更多操作")}
+      style={{ opacity: prefs.panel ? 1 : prefs.opacity / 100 }}
+      onPointerDown={event => {
+        if (event.button !== 0) return;
+        origin.current = [event.screenX, event.screenY];
+        dragged.current = false;
+        event.currentTarget.setPointerCapture(event.pointerId);
+      }} onPointerMove={event => { behavior.lookAt(event); drag(event); }} onPointerLeave={behavior.lookAway} onPointerCancel={() => { origin.current = null; behavior.lookAway(); }} onLostPointerCapture={() => { origin.current = null; }}
+      onClick={event => {
+        if (menu) { setMenu(false); return; }
+        if (dragged.current && event.detail) return;
+        void interact("pat");
+      }} onDoubleClick={() => { if (!dragged.current) open(); }}>
+      <CometCat ref={behavior.catRef} scarf={outfit.scarf} accessory={outfit.accessory} mood={behavior.mood} animated
+        reducedMotion={behavior.reducedMotion || (!prefs.idleMotion && (behavior.mood === "awake" || behavior.mood === "sleep"))}
+        className="pointer-events-none h-[85%] w-full" />
+      {pats > 0 && <span key={pats} role="status" className="comet-love pointer-events-none absolute bottom-1 flex items-center gap-1 rounded-full border bg-card px-2 py-1 text-[11px] text-rose-500 shadow-sm">
+        <Heart className="size-3 fill-current" aria-hidden />{feedback}
+      </span>}
+      {resting && <span role="status" className="comet-love absolute top-1 rounded-full border bg-card px-2 py-1 text-xs font-medium shadow-sm">{t("起来伸个懒腰吧")}</span>}
+    </button>
+    {visibleNotice && <div role="status" className={"comet-agent-notice " + (visibleNotice.kind === "error" ? "comet-agent-error" : "")}>
+      <div><strong>{t(agentNames[visibleNotice.source] || visibleNotice.source)} · {t(eventLabels[visibleNotice.kind])}</strong><p>{t(visibleNotice.scope === "request" ? "本次请求" : "本轮用量")} {formatTokens(visibleNotice.tokens)} tokens</p></div>
+      <button type="button" aria-label={t("关闭提醒")} onClick={behavior.dismissNotice}><X className="size-3.5" /></button>
+    </div>}
+    </div>
+    {prefs.panel && <section className="comet-usage" aria-label={t("用量统计")}>
+      <div className="flex items-center justify-between gap-2"><span className="flex items-center gap-1 text-xs text-muted-foreground"><Activity className="size-3.5" aria-hidden />{t("今日记录合计")}</span><strong className="text-base tabular-nums" title={todayTokens(watch.snapshot.sources)?.toLocaleString()}>{formatTokens(todayTokens(watch.snapshot.sources))} <small className="text-[10px] font-normal text-muted-foreground">tokens</small></strong></div>
+      <div className="mt-2 grid grid-cols-2 gap-x-4 gap-y-1">{watch.snapshot.sources.map(source => <div key={source.source} title={t(usageLabel(source))} className="flex min-w-0 items-center justify-between gap-1 text-[10px]"><span className="truncate text-muted-foreground">{source.source === "workbuddy" ? t("WB 国内") : source.source === "workbuddy-ai" ? t("WB 国际") : source.source === "codebuddy-cli" ? "CB CLI" : "CB IDE"}{source.active > 0 ? " ●" : ""}</span><span className="tabular-nums" title={source.todayTokens?.toLocaleString()}>{source.todayTokens == null ? t("未读取") : formatTokens(source.todayTokens)}</span></div>)}</div>
+      <dl className="mt-2 grid grid-cols-2 gap-x-4 gap-y-1 border-t pt-2 text-[10px]">{([ ["input", "输入 Token"], ["output", "输出 Token"], ["cacheRead", "缓存读取"], ["cacheWrite", "缓存写入"] ] as const).map(([key, label]) => <div key={key} className="flex items-center justify-between gap-1" title={key === "cacheRead" ? t("缓存读取已包含在输入中") : undefined}><dt className="text-muted-foreground">{t(label)}</dt><dd className="tabular-nums" title={usage?.[key].toLocaleString()}>{formatTokens(usage?.[key])}</dd></div>)}</dl>
+      <p className="mt-1 text-[9px] text-muted-foreground">{watch.snapshot.usageUpdatedAt ? <>{t("用量更新于")} {usageTime(watch.snapshot.usageUpdatedAt)}</> : t("正在读取用量")}</p>
+      <button type="button" onClick={open} className="comet-latest mt-2 w-full rounded-lg bg-muted/60 px-2 py-1.5 text-left text-[10px]">
+        <span className="block truncate font-medium">{last ? t(agentNames[last.source] || last.source) + " · " + t(eventLabels[last.kind]) : t("任务有新状态时，彗星喵会告诉你。")}</span>
+        <span className="mt-0.5 block text-muted-foreground">{watch.error ? t(watch.error) : watch.loading ? t("正在连接") : last ? t(last.scope === "request" ? "本次请求" : "本轮用量") + " " + formatTokens(last.tokens) + " tokens · " + new Date(last.at).toLocaleTimeString() : t("点击查看提醒设置")}</span>
+      </button>
+    </section>}
+    {menu && <div role="group" aria-label={t("桌面宠物")} className={"pet-actions absolute inset-1 z-10 m-auto h-fit max-h-[calc(100%-0.5rem)] max-w-40 overflow-y-auto rounded-xl border bg-popover p-1 text-xs text-popover-foreground shadow-sm" + (prefs.panel ? "" : " comet-menu-compact")}>
+      <p className="flex items-center justify-between gap-1 px-2 py-1 text-xs text-muted-foreground"><span>{t("彗星喵")} · Lv.{level}</span><button className="comet-menu-sleep" onClick={() => { behavior.toggleSleep(); setResting(false); setMenu(false); }} title={t(prefs.sleeping ? "叫醒彗星喵" : "让彗星喵睡一会儿")} aria-label={t(prefs.sleeping ? "叫醒彗星喵" : "让彗星喵睡一会儿")}>{prefs.sleeping ? <Sun /> : <Moon />}</button></p>
+      <button ref={first} onClick={open} title={t("打开主窗口")}><House /><span className={prefs.panel ? undefined : "sr-only"}>{t("打开主窗口")}</span></button>
+      <button onClick={() => void interact("feed")} title={t("喂食")}><Fish /><span className={prefs.panel ? undefined : "sr-only"}>{t("喂食")}</span></button>
+      <button onClick={() => void interact("play")} title={t("陪玩")}><Gamepad2 /><span className={prefs.panel ? undefined : "sr-only"}>{t("陪玩")}</span></button>
+      <button onClick={() => { updatePet({ panel: !prefs.panel }); setMenu(false); }} title={t(prefs.panel ? "收起用量面板" : "展开用量面板")}><Activity /><span className={prefs.panel ? undefined : "sr-only"}>{t(prefs.panel ? "收起用量面板" : "展开用量面板")}</span></button>
+      <button onClick={() => { updatePet({ pinned: !prefs.pinned }); setMenu(false); cat.current?.focus(); }} title={t(prefs.pinned ? "取消置顶" : "窗口置顶")}>
+        {prefs.pinned ? <PinOff /> : <Pin />}<span className={prefs.panel ? undefined : "sr-only"}>{prefs.pinned ? t("取消置顶") : t("窗口置顶")}</span>
+      </button>
+      <button onClick={() => { void closeDesktopPet(); }} title={t("关闭桌宠")}><X /><span className={prefs.panel ? undefined : "sr-only"}>{t("关闭桌宠")}</span></button>
+    </div>}
+  </div>;
+}

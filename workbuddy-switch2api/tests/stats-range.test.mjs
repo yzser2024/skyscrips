@@ -1,1 +1,37 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHsgbW9kdWxlOiBzdGF0cyB9ID0gYXdhaXQgcnVubmVySW1wb3J0KCIuL3NyYy9saWIvc3RhdHMtcmFuZ2UudHMiLCB7IGNvbmZpZ0ZpbGU6IGZhbHNlIH0pOwoKdGVzdCgic3RhdGlzdGljcyByZXNwZWN0IHRoZSBzZXJ2ZXIgZGF5IGFuZCB2YWxpZGF0ZSBvbGQgYW5kIG1hbGZvcm1lZCByZXNwb25zZXMiLCAoKSA9PiB7CiAgY29uc3QgZ2VuZXJhdGVkQXQgPSBEYXRlLnBhcnNlKCIyMDI2LTAxLTAxVDE3OjMwOjAwWiIpOwogIGFzc2VydC5lcXVhbChzdGF0cy5zY2FuRGF0ZUtleSh7IGdlbmVyYXRlZEF0LCBnZW5lcmF0ZWREYXRlOiAiMjAyNi0wMS0wMiIsIHV0Y09mZnNldE1pbnV0ZXM6IDAgfSksICIyMDI2LTAxLTAyIik7CiAgYXNzZXJ0LmVxdWFsKHN0YXRzLnNjYW5EYXRlS2V5KHsgZ2VuZXJhdGVkQXQsIGdlbmVyYXRlZERhdGU6ICIyMDI2LTAyLTMwIiwgdXRjT2Zmc2V0TWludXRlczogNDgwIH0pLCAiMjAyNi0wMS0wMiIpOwogIGFzc2VydC5lcXVhbChzdGF0cy5zY2FuRGF0ZUtleSh7IGdlbmVyYXRlZEF0IH0pLCBzdGF0cy5kYXRlS2V5KG5ldyBEYXRlKGdlbmVyYXRlZEF0KSkpOwogIGFzc2VydC5lcXVhbChzdGF0cy5zdGF0c0RhdGVLZXkoRGF0ZS5wYXJzZSgiMjAyNi0wMS0wMVQwMjozMDowMFoiKSwgLTMwMCksICIyMDI1LTEyLTMxIik7Cn0pOwoKZm9yIChjb25zdCBbcmFuZ2UsIGxvY2FsVGltZSwgc3RhcnQsIGVuZF0gb2YgWwogIFsidG9kYXkiLCAiMjAyNi0wMS0wMVQwMDowMzowMCIsICIyMDI2LTAxLTAxIiwgIjIwMjYtMDEtMDEiXSwKICBbIjdkIiwgIjIwMjYtMDEtMDNUMjM6NTk6MDAiLCAiMjAyNS0xMi0yOCIsICIyMDI2LTAxLTAzIl0sCiAgWyIzMGQiLCAiMjAyNC0wMy0wMVQwMDowMTowMCIsICIyMDI0LTAyLTAxIiwgIjIwMjQtMDMtMDEiXSwKICBbIjdkIiwgIjIwMjYtMDMtMDlUMDA6MDE6MDAiLCAiMjAyNi0wMy0wMyIsICIyMDI2LTAzLTA5Il0sCiAgWyJtb250aCIsICIyMDI0LTAyLTI5VDE4OjMwOjAwIiwgIjIwMjQtMDItMDEiLCAiMjAyNC0wMi0yOSJdLApdKSB7CiAgdGVzdChgJHtyYW5nZX0gaW5jbHVkZXMgYm90aCBsb2NhbCBjYWxlbmRhciBib3VuZGFyaWVzIGF0ICR7bG9jYWxUaW1lfWAsICgpID0+IHsKICAgIGNvbnN0IG5vdyA9IG5ldyBEYXRlKGxvY2FsVGltZSk7CiAgICBjb25zdCBiZWZvcmUgPSBub3cuZ2V0VGltZSgpOwogICAgY29uc3QgYm91bmRzID0gc3RhdHMucmFuZ2VCb3VuZHMocmFuZ2UsIG5vdyk7CiAgICBhc3NlcnQuZGVlcEVxdWFsKGJvdW5kcywgeyBzdGFydCwgZW5kIH0pOwogICAgYXNzZXJ0LmVxdWFsKHN0YXRzLmluUmFuZ2Uoc3RhcnQsIGJvdW5kcyksIHRydWUpOwogICAgYXNzZXJ0LmVxdWFsKHN0YXRzLmluUmFuZ2UoZW5kLCBib3VuZHMpLCB0cnVlKTsKICAgIGFzc2VydC5lcXVhbChub3cuZ2V0VGltZSgpLCBiZWZvcmUpOwogIH0pOwp9Cgp0ZXN0KCJtb250aC10by1kYXRlIGV4Y2x1ZGVzIGZ1dHVyZSB1c2FnZSBpbiB0aGUgc2FtZSBtb250aCIsICgpID0+IHsKICBjb25zdCBib3VuZHMgPSBzdGF0cy5yYW5nZUJvdW5kcygibW9udGgiLCBuZXcgRGF0ZSgyMDI2LCAyLCAxMCkpOwogIGNvbnN0IGRhdGVzID0gWyIyMDI2LTAyLTI4IiwgIjIwMjYtMDMtMDEiLCAiMjAyNi0wMy0xMCIsICIyMDI2LTAzLTExIl07CiAgYXNzZXJ0LmRlZXBFcXVhbChkYXRlcy5maWx0ZXIoKGRhdGUpID0+IHN0YXRzLmluUmFuZ2UoZGF0ZSwgYm91bmRzKSksIFsiMjAyNi0wMy0wMSIsICIyMDI2LTAzLTEwIl0pOwp9KTsK
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const { module: stats } = await runnerImport("./src/lib/stats-range.ts", { configFile: false });
+
+test("statistics respect the server day and validate old and malformed responses", () => {
+  const generatedAt = Date.parse("2026-01-01T17:30:00Z");
+  assert.equal(stats.scanDateKey({ generatedAt, generatedDate: "2026-01-02", utcOffsetMinutes: 0 }), "2026-01-02");
+  assert.equal(stats.scanDateKey({ generatedAt, generatedDate: "2026-02-30", utcOffsetMinutes: 480 }), "2026-01-02");
+  assert.equal(stats.scanDateKey({ generatedAt }), stats.dateKey(new Date(generatedAt)));
+  assert.equal(stats.statsDateKey(Date.parse("2026-01-01T02:30:00Z"), -300), "2025-12-31");
+});
+
+for (const [range, localTime, start, end] of [
+  ["today", "2026-01-01T00:03:00", "2026-01-01", "2026-01-01"],
+  ["7d", "2026-01-03T23:59:00", "2025-12-28", "2026-01-03"],
+  ["30d", "2024-03-01T00:01:00", "2024-02-01", "2024-03-01"],
+  ["7d", "2026-03-09T00:01:00", "2026-03-03", "2026-03-09"],
+  ["month", "2024-02-29T18:30:00", "2024-02-01", "2024-02-29"],
+]) {
+  test(`${range} includes both local calendar boundaries at ${localTime}`, () => {
+    const now = new Date(localTime);
+    const before = now.getTime();
+    const bounds = stats.rangeBounds(range, now);
+    assert.deepEqual(bounds, { start, end });
+    assert.equal(stats.inRange(start, bounds), true);
+    assert.equal(stats.inRange(end, bounds), true);
+    assert.equal(now.getTime(), before);
+  });
+}
+
+test("month-to-date excludes future usage in the same month", () => {
+  const bounds = stats.rangeBounds("month", new Date(2026, 2, 10));
+  const dates = ["2026-02-28", "2026-03-01", "2026-03-10", "2026-03-11"];
+  assert.deepEqual(dates.filter((date) => stats.inRange(date, bounds)), ["2026-03-01", "2026-03-10"]);
+});

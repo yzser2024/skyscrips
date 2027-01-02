@@ -1,1 +1,331 @@
-Ly8hIE5hdGl2ZSB2ZXJpZmljYXRpb24gaXMgbmV2ZXIgcmVzdG9yZWQgZnJvbSBXZWJWaWV3IHN0b3JhZ2UuDQp1c2UgY3JhdGU6OnRyYXk6OntzaG93X21haW5fd2luZG93LCBNQUlOX1dJTkRPV19MQUJFTH07DQp1c2Ugc2VyZGU6OkRlc2VyaWFsaXplOw0KdXNlIHN0ZDo6dGltZTo6e0R1cmF0aW9uLCBTeXN0ZW1UaW1lfTsNCnVzZSB0YXVyaTo6ew0KICAgIEFwcEhhbmRsZSwgRW1pdHRlciwgTG9naWNhbFNpemUsIE1hbmFnZXIsIFBoeXNpY2FsUG9zaXRpb24sIFJ1bnRpbWUsIFdlYnZpZXdVcmwsIFdlYnZpZXdXaW5kb3csDQogICAgV2Vidmlld1dpbmRvd0J1aWxkZXIsIFdpbmRvdywgV2luZG93RXZlbnQsDQp9Ow0KdXNlIHRva2lvOjpzeW5jOjpNdXRleDsNCg0KY29uc3QgUEVUOiAmc3RyID0gImRlc2t0b3AtcGV0IjsNCmNvbnN0IFRUTDogRHVyYXRpb24gPSBjcmF0ZTo6Y29tcGFuaW9uX3N0YXI6OlNUQVJfVFRMOw0KDQojW2Rlcml2ZShEZWZhdWx0KV0NCnN0cnVjdCBMZWFzZSB7DQogICAgZ2VuZXJhdGlvbjogdTY0LA0KICAgIHJldmlzaW9uOiB1NjQsDQogICAgdmVyaWZpZWQ6IE9wdGlvbjxTeXN0ZW1UaW1lPiwNCiAgICBlbmFibGVkOiBib29sLA0KfQ0KDQppbXBsIExlYXNlIHsNCiAgICBmbiB2YWxpZCgmc2VsZikgLT4gYm9vbCB7DQogICAgICAgIHNlbGYudmVyaWZpZWQNCiAgICAgICAgICAgIC5pc19zb21lX2FuZCh8YXR8IGF0LmVsYXBzZWQoKS5pc19va19hbmQofGFnZXwgYWdlIDwgVFRMKSkNCiAgICB9DQogICAgZm4gZmluaXNoKCZtdXQgc2VsZiwgZ2VuZXJhdGlvbjogdTY0LCBzdGFycmVkOiBib29sKSAtPiBib29sIHsNCiAgICAgICAgaWYgc2VsZi5nZW5lcmF0aW9uICE9IGdlbmVyYXRpb24gew0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlOw0KICAgICAgICB9DQogICAgICAgIHNlbGYucmV2aXNpb24gKz0gMTsNCiAgICAgICAgc2VsZi52ZXJpZmllZCA9IHN0YXJyZWQudGhlbihTeXN0ZW1UaW1lOjpub3cpOw0KICAgICAgICBzZWxmLmVuYWJsZWQgJj0gc3RhcnJlZDsNCiAgICAgICAgdHJ1ZQ0KICAgIH0NCiAgICBmbiByZXZva2UoJm11dCBzZWxmLCByZXZpc2lvbjogdTY0KSAtPiBib29sIHsNCiAgICAgICAgaWYgc2VsZi5yZXZpc2lvbiAhPSByZXZpc2lvbiB7DQogICAgICAgICAgICByZXR1cm4gZmFsc2U7DQogICAgICAgIH0NCiAgICAgICAgc2VsZi5yZXZpc2lvbiArPSAxOw0KICAgICAgICBzZWxmLmVuYWJsZWQgPSBmYWxzZTsNCiAgICAgICAgc2VsZi52ZXJpZmllZCA9IE5vbmU7DQogICAgICAgIHRydWUNCiAgICB9DQp9DQoNCnN0YXRpYyBTVEFURTogTXV0ZXg8TGVhc2U+ID0gTXV0ZXg6OmNvbnN0X25ldyhMZWFzZSB7DQogICAgZ2VuZXJhdGlvbjogMCwNCiAgICByZXZpc2lvbjogMCwNCiAgICB2ZXJpZmllZDogTm9uZSwNCiAgICBlbmFibGVkOiBmYWxzZSwNCn0pOw0KDQpwdWIgYXN5bmMgZm4gYmVnaW5fY2hlY2soKSAtPiB1NjQgew0KICAgIGxldCBtdXQgc3RhdGUgPSBTVEFURS5sb2NrKCkuYXdhaXQ7DQogICAgc3RhdGUuZ2VuZXJhdGlvbiArPSAxOw0KICAgIHN0YXRlLnJldmlzaW9uICs9IDE7DQogICAgc3RhdGUuZ2VuZXJhdGlvbg0KfQ0KDQpmbiBkZXN0cm95PFI6IFJ1bnRpbWU+KGFwcDogJkFwcEhhbmRsZTxSPikgew0KICAgIGlmIGxldCBTb21lKHBldCkgPSBhcHAuZ2V0X3dlYnZpZXdfd2luZG93KFBFVCkgew0KICAgICAgICBsZXQgXyA9IHBldC5oaWRlKCk7DQogICAgICAgIGxldCBfID0gcGV0LmRlc3Ryb3koKTsNCiAgICB9DQp9DQoNCnB1YihjcmF0ZSkgYXN5bmMgZm4gcmVxdWlyZV9hY2Nlc3MoX2FwcDogJkFwcEhhbmRsZSkgLT4gUmVzdWx0PCgpLCAoKT4gew0KICAgIC8vIOWFjSBTdGFyIOmqjOivge+8muahjOWuoOS4jiBBZ2VudCDmj5DphpLlp4vnu4jlj6/nlKjjgIINCiAgICBPaygoKSkNCn0NCg0KcHViIGFzeW5jIGZuIGZpbmlzaF9jaGVjayh3aW5kb3c6IFdlYnZpZXdXaW5kb3csIGdlbmVyYXRpb246IHU2NCwgc3RhcnJlZDogYm9vbCkgLT4gYm9vbCB7DQogICAgbGV0IG11dCBzdGF0ZSA9IFNUQVRFLmxvY2soKS5hd2FpdDsNCiAgICBpZiAhc3RhdGUuZmluaXNoKGdlbmVyYXRpb24sIHN0YXJyZWQpIHsNCiAgICAgICAgcmV0dXJuIGZhbHNlOw0KICAgIH0NCiAgICBpZiBzdGFycmVkIHsNCiAgICAgICAgc3RhdGUudmVyaWZpZWQgPSBjcmF0ZTo6Y29tcGFuaW9uX3N0YXI6OnZlcmlmaWVkX2F0KCk7DQogICAgfQ0KICAgIGlmICFzdGFycmVkIHsNCiAgICAgICAgZGVzdHJveSh3aW5kb3cuYXBwX2hhbmRsZSgpKTsNCiAgICB9IGVsc2Ugew0KICAgICAgICBsZXQgYXBwID0gd2luZG93LmFwcF9oYW5kbGUoKS5jbG9uZSgpOw0KICAgICAgICBsZXQgdmVyaWZpZWQgPSBzdGF0ZS52ZXJpZmllZDsNCiAgICAgICAgdGF1cmk6OmFzeW5jX3J1bnRpbWU6OnNwYXduKGFzeW5jIG1vdmUgew0KICAgICAgICAgICAgbGV0IHJlbWFpbmluZyA9IHZlcmlmaWVkDQogICAgICAgICAgICAgICAgLmFuZF90aGVuKHxhdHwgYXQuZWxhcHNlZCgpLm9rKCkpDQogICAgICAgICAgICAgICAgLmFuZF90aGVuKHxhZ2V8IFRUTC5jaGVja2VkX3N1YihhZ2UpKQ0KICAgICAgICAgICAgICAgIC51bndyYXBfb3JfZGVmYXVsdCgpOw0KICAgICAgICAgICAgdG9raW86OnRpbWU6OnNsZWVwKHJlbWFpbmluZykuYXdhaXQ7DQogICAgICAgICAgICBsZXQgbXV0IHN0YXRlID0gU1RBVEUubG9jaygpLmF3YWl0Ow0KICAgICAgICAgICAgaWYgc3RhdGUudmVyaWZpZWQgPT0gdmVyaWZpZWQgew0KICAgICAgICAgICAgICAgIHN0YXRlLnZlcmlmaWVkID0gTm9uZTsNCiAgICAgICAgICAgICAgICBzdGF0ZS5lbmFibGVkID0gZmFsc2U7DQogICAgICAgICAgICAgICAgZGVzdHJveSgmYXBwKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfSk7DQogICAgfQ0KICAgIHRydWUNCn0NCg0KcHViIGZuIG9uX3dpbmRvd19ldmVudDxSOiBSdW50aW1lPih3aW5kb3c6ICZXaW5kb3c8Uj4sIGV2ZW50OiAmV2luZG93RXZlbnQpIHsNCiAgICBtYXRjaCAod2luZG93LmxhYmVsKCksIGV2ZW50KSB7DQogICAgICAgIC8vIExpZ2h0d2VpZ2h0IG1vZGUgZGVzdHJveXMgdGhlIG1haW4gV2ViVmlldywgd2hpY2ggb3ducyB0aGUgcmVjaGVjayB0aW1lci4NCiAgICAgICAgKE1BSU5fV0lORE9XX0xBQkVMLCBXaW5kb3dFdmVudDo6RGVzdHJveWVkKSA9PiBkZXN0cm95KHdpbmRvdy5hcHBfaGFuZGxlKCkpLA0KICAgICAgICAoUEVULCBXaW5kb3dFdmVudDo6Q2xvc2VSZXF1ZXN0ZWQgeyAuLiB9KSA9PiB7DQogICAgICAgICAgICBsZXQgXyA9IHdpbmRvdy5lbWl0X3RvKE1BSU5fV0lORE9XX0xBQkVMLCAiZGVza3RvcC1wZXQtY2xvc2VkIiwgKCkpOw0KICAgICAgICB9DQogICAgICAgIF8gPT4ge30NCiAgICB9DQp9DQoNCiNbZGVyaXZlKERlc2VyaWFsaXplKV0NCnB1YiBzdHJ1Y3QgUGV0T3B0aW9ucyB7DQogICAgc2l6ZTogdTE2LA0KICAgIHBpbm5lZDogYm9vbCwNCiAgICBwb3NpdGlvbjogT3B0aW9uPFtpMzI7IDJdPiwNCiAgICByZXNldDogYm9vbCwNCiAgICAjW3NlcmRlKGRlZmF1bHQpXQ0KICAgIHBhbmVsOiBib29sLA0KfQ0KDQovLyBQaHlzaWNhbCB3b3JrIGFyZWFzIGNhbiBzdGFydCBhdCBuZWdhdGl2ZSBjb29yZGluYXRlcyBhbmQgZXhjbHVkZSB0aGUgdGFza2Jhci4NCiNbY2ZnKHRlc3QpXQ0KZm4gcGxhY2UoYXJlYTogW2kzMjsgNF0sIHNpemU6IGkzMiwgc2F2ZWQ6IE9wdGlvbjxbaTMyOyAyXT4pIC0+IFBoeXNpY2FsUG9zaXRpb248aTMyPiB7DQogICAgcGxhY2VfcmVjdChhcmVhLCBbc2l6ZSwgc2l6ZV0sIHNhdmVkKQ0KfQ0KDQpmbiBwbGFjZV9yZWN0KGFyZWE6IFtpMzI7IDRdLCBkaW1lbnNpb25zOiBbaTMyOyAyXSwgc2F2ZWQ6IE9wdGlvbjxbaTMyOyAyXT4pIC0+IFBoeXNpY2FsUG9zaXRpb248aTMyPiB7DQogICAgbGV0IFt4LCB5LCB3aWR0aCwgaGVpZ2h0XSA9IGFyZWE7DQogICAgbGV0IHJpZ2h0ID0geCArICh3aWR0aCAtIGRpbWVuc2lvbnNbMF0pLm1heCgwKTsNCiAgICBsZXQgYm90dG9tID0geSArIChoZWlnaHQgLSBkaW1lbnNpb25zWzFdKS5tYXgoMCk7DQogICAgbGV0IFtsZWZ0LCB0b3BdID0gc2F2ZWQudW53cmFwX29yKFtyaWdodCAtIDI0LCBib3R0b20gLSAyNF0pOw0KICAgIFBoeXNpY2FsUG9zaXRpb246Om5ldyhsZWZ0LmNsYW1wKHgsIHJpZ2h0KSwgdG9wLmNsYW1wKHksIGJvdHRvbSkpDQp9DQoNCmZuIGNvbmZpZ3VyZSgNCiAgICBtYWluOiAmV2Vidmlld1dpbmRvdywNCiAgICBwZXQ6ICZXZWJ2aWV3V2luZG93LA0KICAgIG9wdGlvbnM6IFBldE9wdGlvbnMsDQogICAgbmV3OiBib29sLA0KKSAtPiB0YXVyaTo6UmVzdWx0PCgpPiB7DQogICAgbGV0IHNpemUgPSBmNjQ6OmZyb20ob3B0aW9ucy5zaXplLmNsYW1wKDEyOCwgMjI0KSk7DQogICAgbGV0ICh3aWR0aCwgaGVpZ2h0KSA9IGlmIG9wdGlvbnMucGFuZWwgeyAoMzIwLjAsIHNpemUgKyAyMjQuMCkgfSBlbHNlIHsgKHNpemUsIHNpemUpIH07DQogICAgcGV0LnNldF9hbHdheXNfb25fdG9wKG9wdGlvbnMucGlubmVkKT87DQogICAgcGV0LnNldF9zaXplKExvZ2ljYWxTaXplOjpuZXcod2lkdGgsIGhlaWdodCkpPzsNCiAgICBsZXQgc2F2ZWQgPSBpZiBvcHRpb25zLnJlc2V0IHsNCiAgICAgICAgTm9uZQ0KICAgIH0gZWxzZSBpZiBuZXcgew0KICAgICAgICBvcHRpb25zLnBvc2l0aW9uDQogICAgfSBlbHNlIHsNCiAgICAgICAgcGV0Lm91dGVyX3Bvc2l0aW9uKCkub2soKS5tYXAofHB8IFtwLngsIHAueV0pDQogICAgfTsNCiAgICBsZXQgbW9uaXRvciA9DQogICAgICAgIHNhdmVkLmFuZF90aGVuKHxbeCwgeV18IG1haW4ubW9uaXRvcl9mcm9tX3BvaW50KHggYXMgZjY0LCB5IGFzIGY2NCkub2soKS5mbGF0dGVuKCkpOw0KICAgIGxldCBzYXZlZCA9IHNhdmVkLmZpbHRlcih8X3wgbW9uaXRvci5pc19zb21lKCkpOw0KICAgIGlmIGxldCBTb21lKG1vbml0b3IpID0gbW9uaXRvcg0KICAgICAgICAub3IobWFpbi5jdXJyZW50X21vbml0b3IoKT8pDQogICAgICAgIC5vcihtYWluLnByaW1hcnlfbW9uaXRvcigpPykNCiAgICB7DQogICAgICAgIGxldCB3b3JrID0gbW9uaXRvci53b3JrX2FyZWEoKTsNCiAgICAgICAgbGV0IGFyZWEgPSBbDQogICAgICAgICAgICB3b3JrLnBvc2l0aW9uLngsDQogICAgICAgICAgICB3b3JrLnBvc2l0aW9uLnksDQogICAgICAgICAgICB3b3JrLnNpemUud2lkdGggYXMgaTMyLA0KICAgICAgICAgICAgd29yay5zaXplLmhlaWdodCBhcyBpMzIsDQogICAgICAgIF07DQogICAgICAgIHBldC5zZXRfcG9zaXRpb24ocGxhY2VfcmVjdCgNCiAgICAgICAgICAgIGFyZWEsDQogICAgICAgICAgICBbKHdpZHRoICogbW9uaXRvci5zY2FsZV9mYWN0b3IoKSkuY2VpbCgpIGFzIGkzMiwgKGhlaWdodCAqIG1vbml0b3Iuc2NhbGVfZmFjdG9yKCkpLmNlaWwoKSBhcyBpMzJdLA0KICAgICAgICAgICAgc2F2ZWQsDQogICAgICAgICkpPzsNCiAgICB9DQogICAgT2soKCkpDQp9DQoNCiNbdGF1cmk6OmNvbW1hbmRdDQpwdWIgYXN5bmMgZm4gc3luY19kZXNrdG9wX3BldCgNCiAgICB3aW5kb3c6IFdlYnZpZXdXaW5kb3csDQogICAgb3B0aW9uczogT3B0aW9uPFBldE9wdGlvbnM+LA0KKSAtPiBSZXN1bHQ8KCksICgpPiB7DQogICAgaWYgd2luZG93LmxhYmVsKCkgIT0gTUFJTl9XSU5ET1dfTEFCRUwgfHwgY3JhdGU6OmlzX3NjcmVlbnNob3RfZGVtbygpIHsNCiAgICAgICAgcmV0dXJuIEVycigoKSk7DQogICAgfQ0KICAgIGlmIG9wdGlvbnMuaXNfc29tZSgpIHsNCiAgICAgICAgcmVxdWlyZV9hY2Nlc3Mod2luZG93LmFwcF9oYW5kbGUoKSkuYXdhaXQ/Ow0KICAgIH0NCiAgICBsZXQgbXV0IHN0YXRlID0gU1RBVEUubG9jaygpLmF3YWl0Ow0KICAgIGxldCBhcHAgPSB3aW5kb3cuYXBwX2hhbmRsZSgpOw0KICAgIGxldCBTb21lKG9wdGlvbnMpID0gb3B0aW9ucyBlbHNlIHsNCiAgICAgICAgc3RhdGUuZW5hYmxlZCA9IGZhbHNlOw0KICAgICAgICBkZXN0cm95KGFwcCk7DQogICAgICAgIHJldHVybiBPaygoKSk7DQogICAgfTsNCiAgICBpZiAhc3RhdGUudmFsaWQoKSB8fCBhcHAuZ2V0X3dlYnZpZXdfd2luZG93KE1BSU5fV0lORE9XX0xBQkVMKS5pc19ub25lKCkgew0KICAgICAgICBzdGF0ZS5lbmFibGVkID0gZmFsc2U7DQogICAgICAgIGRlc3Ryb3koYXBwKTsNCiAgICAgICAgcmV0dXJuIEVycigoKSk7DQogICAgfQ0KICAgIGxldCBleGlzdGluZyA9IGFwcC5nZXRfd2Vidmlld193aW5kb3coUEVUKTsNCiAgICBsZXQgbmV3ID0gZXhpc3RpbmcuaXNfbm9uZSgpOw0KICAgIGxldCBwZXQgPSBtYXRjaCBleGlzdGluZyB7DQogICAgICAgIFNvbWUocGV0KSA9PiBwZXQsDQogICAgICAgIE5vbmUgPT4gV2Vidmlld1dpbmRvd0J1aWxkZXI6Om5ldyhhcHAsIFBFVCwgV2Vidmlld1VybDo6QXBwKCJpbmRleC5odG1sIi5pbnRvKCkpKQ0KICAgICAgICAgICAgLnRpdGxlKCJDb21ldCIpDQogICAgICAgICAgICAuZGVjb3JhdGlvbnMoZmFsc2UpDQogICAgICAgICAgICAuc2hhZG93KGZhbHNlKQ0KICAgICAgICAgICAgLnJlc2l6YWJsZShmYWxzZSkNCiAgICAgICAgICAgIC5tYXhpbWl6YWJsZShmYWxzZSkNCiAgICAgICAgICAgIC5taW5pbWl6YWJsZShmYWxzZSkNCiAgICAgICAgICAgIC5za2lwX3Rhc2tiYXIodHJ1ZSkNCiAgICAgICAgICAgIC5mb2N1c2VkKGZhbHNlKQ0KICAgICAgICAgICAgLnZpc2libGUoZmFsc2UpDQogICAgICAgICAgICAudHJhbnNwYXJlbnQodHJ1ZSkNCiAgICAgICAgICAgIC5idWlsZCgpDQogICAgICAgICAgICAubWFwX2Vycih8X3wgKCkpPywNCiAgICB9Ow0KICAgIGlmIGNvbmZpZ3VyZSgmd2luZG93LCAmcGV0LCBvcHRpb25zLCBuZXcpLmlzX2VycigpIHsNCiAgICAgICAgc3RhdGUuZW5hYmxlZCA9IGZhbHNlOw0KICAgICAgICBkZXN0cm95KGFwcCk7DQogICAgICAgIHJldHVybiBFcnIoKCkpOw0KICAgIH0NCiAgICBzdGF0ZS5lbmFibGVkID0gdHJ1ZTsNCiAgICBPaygoKSkNCn0NCg0KI1tkZXJpdmUoRGVzZXJpYWxpemUpXQ0KI1tzZXJkZShyZW5hbWVfYWxsID0gImNhbWVsQ2FzZSIpXQ0KcHViIGVudW0gUGV0QWN0aW9uIHsNCiAgICBSZWFkeSwNCiAgICBPcGVuLA0KICAgIENsb3NlLA0KfQ0KDQojW3RhdXJpOjpjb21tYW5kXQ0KcHViIGFzeW5jIGZuIGRlc2t0b3BfcGV0X2FjdGlvbih3aW5kb3c6IFdlYnZpZXdXaW5kb3csIGFjdGlvbjogUGV0QWN0aW9uKSAtPiBSZXN1bHQ8KCksICgpPiB7DQogICAgaWYgd2luZG93LmxhYmVsKCkgIT0gUEVUIHx8IGNyYXRlOjppc19zY3JlZW5zaG90X2RlbW8oKSB7DQogICAgICAgIHJldHVybiBFcnIoKCkpOw0KICAgIH0NCiAgICBsZXQgYXBwID0gd2luZG93LmFwcF9oYW5kbGUoKTsNCiAgICBpZiBtYXRjaGVzIShhY3Rpb24sIFBldEFjdGlvbjo6Q2xvc2UpIHsNCiAgICAgICAgcmV0dXJuIHdpbmRvdy5jbG9zZSgpLm1hcF9lcnIofF98ICgpKTsNCiAgICB9DQogICAgcmVxdWlyZV9hY2Nlc3MoYXBwKS5hd2FpdD87DQogICAgbGV0IHN0YXRlID0gU1RBVEUubG9jaygpLmF3YWl0Ow0KICAgIGlmICFzdGF0ZS5lbmFibGVkIHx8ICFzdGF0ZS52YWxpZCgpIHx8IGFwcC5nZXRfd2Vidmlld193aW5kb3coTUFJTl9XSU5ET1dfTEFCRUwpLmlzX25vbmUoKSB7DQogICAgICAgIGRlc3Ryb3koYXBwKTsNCiAgICAgICAgcmV0dXJuIEVycigoKSk7DQogICAgfQ0KICAgIG1hdGNoIGFjdGlvbiB7DQogICAgICAgIFBldEFjdGlvbjo6UmVhZHkgPT4gd2luZG93LnNob3coKS5tYXBfZXJyKHxffCAoKSksDQogICAgICAgIFBldEFjdGlvbjo6T3BlbiA9PiB7DQogICAgICAgICAgICBzaG93X21haW5fd2luZG93KGFwcCk7DQogICAgICAgICAgICBPaygoKSkNCiAgICAgICAgfQ0KICAgICAgICBQZXRBY3Rpb246OkNsb3NlID0+IHVucmVhY2hhYmxlISgpLA0KICAgIH0NCn0NCg0KI1tjZmcodGVzdCldDQptb2QgdGVzdHMgew0KICAgIHVzZSBzdXBlcjo6KjsNCiAgICAjW3Rlc3RdDQogICAgZm4gb25seV9hX2N1cnJlbnRfcG9zaXRpdmVfY2hlY2tfcGVybWl0c19hX3dpbmRvdygpIHsNCiAgICAgICAgbGV0IG11dCBzdGF0ZSA9IExlYXNlOjpkZWZhdWx0KCk7DQogICAgICAgIGFzc2VydCEoIXN0YXRlLnZhbGlkKCkpOw0KICAgICAgICBzdGF0ZS5nZW5lcmF0aW9uID0gMjsNCiAgICAgICAgYXNzZXJ0ISghc3RhdGUuZmluaXNoKDEsIHRydWUpKTsNCiAgICAgICAgYXNzZXJ0ISghc3RhdGUudmFsaWQoKSk7DQogICAgICAgIGFzc2VydCEoc3RhdGUuZmluaXNoKDIsIHRydWUpKTsNCiAgICAgICAgYXNzZXJ0IShzdGF0ZS52YWxpZCgpKTsNCiAgICAgICAgc3RhdGUuZW5hYmxlZCA9IHRydWU7DQogICAgICAgIHN0YXRlLmdlbmVyYXRpb24gKz0gMTsNCiAgICAgICAgYXNzZXJ0IShzdGF0ZS5maW5pc2goMywgZmFsc2UpKTsNCiAgICAgICAgYXNzZXJ0ISghc3RhdGUudmFsaWQoKSk7DQogICAgICAgIGFzc2VydCEoIXN0YXRlLmVuYWJsZWQpOw0KICAgICAgICBzdGF0ZS52ZXJpZmllZCA9IFNvbWUoU3lzdGVtVGltZTo6bm93KCkgLSBUVEwpOw0KICAgICAgICBhc3NlcnQhKCFzdGF0ZS52YWxpZCgpKTsNCiAgICAgICAgc3RhdGUudmVyaWZpZWQgPSBTb21lKFN5c3RlbVRpbWU6Om5vdygpICsgVFRMKTsNCiAgICAgICAgYXNzZXJ0ISghc3RhdGUudmFsaWQoKSk7DQogICAgfQ0KICAgICNbdGVzdF0NCiAgICBmbiBhbl9vbGRfZmFpbGVkX2FjY2Vzc19jaGVja19jYW5ub3RfcmV2b2tlX2FfbmV3X3ZlcmlmaWNhdGlvbigpIHsNCiAgICAgICAgbGV0IG11dCBzdGF0ZSA9IExlYXNlOjpkZWZhdWx0KCk7DQogICAgICAgIGxldCByZXZpc2lvbiA9IHN0YXRlLnJldmlzaW9uOw0KICAgICAgICBhc3NlcnQhKHN0YXRlLmZpbmlzaChzdGF0ZS5nZW5lcmF0aW9uLCB0cnVlKSk7DQogICAgICAgIHN0YXRlLmVuYWJsZWQgPSB0cnVlOw0KICAgICAgICBhc3NlcnQhKCFzdGF0ZS5yZXZva2UocmV2aXNpb24pKTsNCiAgICAgICAgYXNzZXJ0IShzdGF0ZS52YWxpZCgpKTsNCiAgICAgICAgYXNzZXJ0IShzdGF0ZS5lbmFibGVkKTsNCiAgICB9DQogICAgI1t0ZXN0XQ0KICAgIGZuIHJldm9jYXRpb25fY2xvc2VzX3RoZV9wZXRfd2l0aG91dF9jYW5jZWxsaW5nX2FfcGVuZGluZ19yZXZlcmlmaWNhdGlvbigpIHsNCiAgICAgICAgbGV0IG11dCBzdGF0ZSA9IExlYXNlIHsNCiAgICAgICAgICAgIGdlbmVyYXRpb246IDIsDQogICAgICAgICAgICB2ZXJpZmllZDogU29tZShTeXN0ZW1UaW1lOjpub3coKSAtIFRUTCksDQogICAgICAgICAgICBlbmFibGVkOiB0cnVlLA0KICAgICAgICAgICAgLi5EZWZhdWx0OjpkZWZhdWx0KCkNCiAgICAgICAgfTsNCiAgICAgICAgYXNzZXJ0IShzdGF0ZS5yZXZva2Uoc3RhdGUucmV2aXNpb24pKTsNCiAgICAgICAgYXNzZXJ0ISghc3RhdGUudmFsaWQoKSk7DQogICAgICAgIGFzc2VydCEoIXN0YXRlLmVuYWJsZWQpOw0KICAgICAgICBhc3NlcnQhKHN0YXRlLmZpbmlzaCgyLCB0cnVlKSk7DQogICAgICAgIGFzc2VydCEoc3RhdGUudmFsaWQoKSk7DQogICAgICAgIGFzc2VydCEoIXN0YXRlLmVuYWJsZWQpOw0KICAgIH0NCiAgICAjW3Rlc3RdDQogICAgZm4gc2F2ZWRfcG9zaXRpb25zX3N0YXlfaW5zaWRlX3RoZV9jaG9zZW5fd29ya19hcmVhKCkgew0KICAgICAgICBsZXQgYXJlYSA9IFstMTkyMCwgLTIwLCAxOTIwLCAxMDAwXTsNCiAgICAgICAgYXNzZXJ0X2VxIShwbGFjZShhcmVhLCAxODAsIE5vbmUpLCBQaHlzaWNhbFBvc2l0aW9uOjpuZXcoLTIwNCwgNzc2KSk7DQogICAgICAgIGFzc2VydF9lcSEoDQogICAgICAgICAgICBwbGFjZShhcmVhLCAxODAsIFNvbWUoWy0xLCA5ODBdKSksDQogICAgICAgICAgICBQaHlzaWNhbFBvc2l0aW9uOjpuZXcoLTE4MCwgODAwKQ0KICAgICAgICApOw0KICAgICAgICBhc3NlcnRfZXEhKA0KICAgICAgICAgICAgcGxhY2UoYXJlYSwgMTgwLCBTb21lKFstMTAwMCwgLTIwXSkpLA0KICAgICAgICAgICAgUGh5c2ljYWxQb3NpdGlvbjo6bmV3KC0xMDAwLCAtMjApDQogICAgICAgICk7DQogICAgICAgIGFzc2VydF9lcSEoDQogICAgICAgICAgICBwbGFjZShbMCwgMCwgMTAwLCAxMDBdLCAxODAsIE5vbmUpLA0KICAgICAgICAgICAgUGh5c2ljYWxQb3NpdGlvbjo6bmV3KDAsIDApDQogICAgICAgICk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGV4cGFuZGVkX3BhbmVsX2ZpdHNfbmVnYXRpdmVfbW9uaXRvcl9jb29yZGluYXRlc19hbmRfc21hbGxfd29ya19hcmVhcygpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShwbGFjZV9yZWN0KFstMTkyMCwgMCwgMTkyMCwgMTA4MF0sIFszMjAsIDM0NF0sIFNvbWUoWy0xMCwgMTAwMF0pKSwgUGh5c2ljYWxQb3NpdGlvbjo6bmV3KC0zMjAsIDczNikpOw0KICAgICAgICBhc3NlcnRfZXEhKHBsYWNlX3JlY3QoWzEwMCwgMTAwLCAyMDAsIDIwMF0sIFszMjAsIDM0NF0sIE5vbmUpLCBQaHlzaWNhbFBvc2l0aW9uOjpuZXcoMTAwLCAxMDApKTsNCiAgICB9DQp9DQo=
+//! Native verification is never restored from WebView storage.
+use crate::tray::{show_main_window, MAIN_WINDOW_LABEL};
+use serde::Deserialize;
+use std::time::{Duration, SystemTime};
+use tauri::{
+    AppHandle, Emitter, LogicalSize, Manager, PhysicalPosition, Runtime, WebviewUrl, WebviewWindow,
+    WebviewWindowBuilder, Window, WindowEvent,
+};
+use tokio::sync::Mutex;
+
+const PET: &str = "desktop-pet";
+const TTL: Duration = crate::companion_star::STAR_TTL;
+
+#[derive(Default)]
+struct Lease {
+    generation: u64,
+    revision: u64,
+    verified: Option<SystemTime>,
+    enabled: bool,
+}
+
+impl Lease {
+    fn valid(&self) -> bool {
+        self.verified
+            .is_some_and(|at| at.elapsed().is_ok_and(|age| age < TTL))
+    }
+    fn finish(&mut self, generation: u64, starred: bool) -> bool {
+        if self.generation != generation {
+            return false;
+        }
+        self.revision += 1;
+        self.verified = starred.then(SystemTime::now);
+        self.enabled &= starred;
+        true
+    }
+    fn revoke(&mut self, revision: u64) -> bool {
+        if self.revision != revision {
+            return false;
+        }
+        self.revision += 1;
+        self.enabled = false;
+        self.verified = None;
+        true
+    }
+}
+
+static STATE: Mutex<Lease> = Mutex::const_new(Lease {
+    generation: 0,
+    revision: 0,
+    verified: None,
+    enabled: false,
+});
+
+pub async fn begin_check() -> u64 {
+    let mut state = STATE.lock().await;
+    state.generation += 1;
+    state.revision += 1;
+    state.generation
+}
+
+fn destroy<R: Runtime>(app: &AppHandle<R>) {
+    if let Some(pet) = app.get_webview_window(PET) {
+        let _ = pet.hide();
+        let _ = pet.destroy();
+    }
+}
+
+pub(crate) async fn require_access(_app: &AppHandle) -> Result<(), ()> {
+    // 免 Star 验证：桌宠与 Agent 提醒始终可用。
+    Ok(())
+}
+
+pub async fn finish_check(window: WebviewWindow, generation: u64, starred: bool) -> bool {
+    let mut state = STATE.lock().await;
+    if !state.finish(generation, starred) {
+        return false;
+    }
+    if starred {
+        state.verified = crate::companion_star::verified_at();
+    }
+    if !starred {
+        destroy(window.app_handle());
+    } else {
+        let app = window.app_handle().clone();
+        let verified = state.verified;
+        tauri::async_runtime::spawn(async move {
+            let remaining = verified
+                .and_then(|at| at.elapsed().ok())
+                .and_then(|age| TTL.checked_sub(age))
+                .unwrap_or_default();
+            tokio::time::sleep(remaining).await;
+            let mut state = STATE.lock().await;
+            if state.verified == verified {
+                state.verified = None;
+                state.enabled = false;
+                destroy(&app);
+            }
+        });
+    }
+    true
+}
+
+pub fn on_window_event<R: Runtime>(window: &Window<R>, event: &WindowEvent) {
+    match (window.label(), event) {
+        // Lightweight mode destroys the main WebView, which owns the recheck timer.
+        (MAIN_WINDOW_LABEL, WindowEvent::Destroyed) => destroy(window.app_handle()),
+        (PET, WindowEvent::CloseRequested { .. }) => {
+            let _ = window.emit_to(MAIN_WINDOW_LABEL, "desktop-pet-closed", ());
+        }
+        _ => {}
+    }
+}
+
+#[derive(Deserialize)]
+pub struct PetOptions {
+    size: u16,
+    pinned: bool,
+    position: Option<[i32; 2]>,
+    reset: bool,
+    #[serde(default)]
+    panel: bool,
+}
+
+// Physical work areas can start at negative coordinates and exclude the taskbar.
+#[cfg(test)]
+fn place(area: [i32; 4], size: i32, saved: Option<[i32; 2]>) -> PhysicalPosition<i32> {
+    place_rect(area, [size, size], saved)
+}
+
+fn place_rect(area: [i32; 4], dimensions: [i32; 2], saved: Option<[i32; 2]>) -> PhysicalPosition<i32> {
+    let [x, y, width, height] = area;
+    let right = x + (width - dimensions[0]).max(0);
+    let bottom = y + (height - dimensions[1]).max(0);
+    let [left, top] = saved.unwrap_or([right - 24, bottom - 24]);
+    PhysicalPosition::new(left.clamp(x, right), top.clamp(y, bottom))
+}
+
+fn configure(
+    main: &WebviewWindow,
+    pet: &WebviewWindow,
+    options: PetOptions,
+    new: bool,
+) -> tauri::Result<()> {
+    let size = f64::from(options.size.clamp(128, 224));
+    let (width, height) = if options.panel { (320.0, size + 224.0) } else { (size, size) };
+    pet.set_always_on_top(options.pinned)?;
+    pet.set_size(LogicalSize::new(width, height))?;
+    let saved = if options.reset {
+        None
+    } else if new {
+        options.position
+    } else {
+        pet.outer_position().ok().map(|p| [p.x, p.y])
+    };
+    let monitor =
+        saved.and_then(|[x, y]| main.monitor_from_point(x as f64, y as f64).ok().flatten());
+    let saved = saved.filter(|_| monitor.is_some());
+    if let Some(monitor) = monitor
+        .or(main.current_monitor()?)
+        .or(main.primary_monitor()?)
+    {
+        let work = monitor.work_area();
+        let area = [
+            work.position.x,
+            work.position.y,
+            work.size.width as i32,
+            work.size.height as i32,
+        ];
+        pet.set_position(place_rect(
+            area,
+            [(width * monitor.scale_factor()).ceil() as i32, (height * monitor.scale_factor()).ceil() as i32],
+            saved,
+        ))?;
+    }
+    Ok(())
+}
+
+#[tauri::command]
+pub async fn sync_desktop_pet(
+    window: WebviewWindow,
+    options: Option<PetOptions>,
+) -> Result<(), ()> {
+    if window.label() != MAIN_WINDOW_LABEL || crate::is_screenshot_demo() {
+        return Err(());
+    }
+    if options.is_some() {
+        require_access(window.app_handle()).await?;
+    }
+    let mut state = STATE.lock().await;
+    let app = window.app_handle();
+    let Some(options) = options else {
+        state.enabled = false;
+        destroy(app);
+        return Ok(());
+    };
+    if !state.valid() || app.get_webview_window(MAIN_WINDOW_LABEL).is_none() {
+        state.enabled = false;
+        destroy(app);
+        return Err(());
+    }
+    let existing = app.get_webview_window(PET);
+    let new = existing.is_none();
+    let pet = match existing {
+        Some(pet) => pet,
+        None => WebviewWindowBuilder::new(app, PET, WebviewUrl::App("index.html".into()))
+            .title("Comet")
+            .decorations(false)
+            .shadow(false)
+            .resizable(false)
+            .maximizable(false)
+            .minimizable(false)
+            .skip_taskbar(true)
+            .focused(false)
+            .visible(false)
+            .transparent(true)
+            .build()
+            .map_err(|_| ())?,
+    };
+    if configure(&window, &pet, options, new).is_err() {
+        state.enabled = false;
+        destroy(app);
+        return Err(());
+    }
+    state.enabled = true;
+    Ok(())
+}
+
+#[derive(Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub enum PetAction {
+    Ready,
+    Open,
+    Close,
+}
+
+#[tauri::command]
+pub async fn desktop_pet_action(window: WebviewWindow, action: PetAction) -> Result<(), ()> {
+    if window.label() != PET || crate::is_screenshot_demo() {
+        return Err(());
+    }
+    let app = window.app_handle();
+    if matches!(action, PetAction::Close) {
+        return window.close().map_err(|_| ());
+    }
+    require_access(app).await?;
+    let state = STATE.lock().await;
+    if !state.enabled || !state.valid() || app.get_webview_window(MAIN_WINDOW_LABEL).is_none() {
+        destroy(app);
+        return Err(());
+    }
+    match action {
+        PetAction::Ready => window.show().map_err(|_| ()),
+        PetAction::Open => {
+            show_main_window(app);
+            Ok(())
+        }
+        PetAction::Close => unreachable!(),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn only_a_current_positive_check_permits_a_window() {
+        let mut state = Lease::default();
+        assert!(!state.valid());
+        state.generation = 2;
+        assert!(!state.finish(1, true));
+        assert!(!state.valid());
+        assert!(state.finish(2, true));
+        assert!(state.valid());
+        state.enabled = true;
+        state.generation += 1;
+        assert!(state.finish(3, false));
+        assert!(!state.valid());
+        assert!(!state.enabled);
+        state.verified = Some(SystemTime::now() - TTL);
+        assert!(!state.valid());
+        state.verified = Some(SystemTime::now() + TTL);
+        assert!(!state.valid());
+    }
+    #[test]
+    fn an_old_failed_access_check_cannot_revoke_a_new_verification() {
+        let mut state = Lease::default();
+        let revision = state.revision;
+        assert!(state.finish(state.generation, true));
+        state.enabled = true;
+        assert!(!state.revoke(revision));
+        assert!(state.valid());
+        assert!(state.enabled);
+    }
+    #[test]
+    fn revocation_closes_the_pet_without_cancelling_a_pending_reverification() {
+        let mut state = Lease {
+            generation: 2,
+            verified: Some(SystemTime::now() - TTL),
+            enabled: true,
+            ..Default::default()
+        };
+        assert!(state.revoke(state.revision));
+        assert!(!state.valid());
+        assert!(!state.enabled);
+        assert!(state.finish(2, true));
+        assert!(state.valid());
+        assert!(!state.enabled);
+    }
+    #[test]
+    fn saved_positions_stay_inside_the_chosen_work_area() {
+        let area = [-1920, -20, 1920, 1000];
+        assert_eq!(place(area, 180, None), PhysicalPosition::new(-204, 776));
+        assert_eq!(
+            place(area, 180, Some([-1, 980])),
+            PhysicalPosition::new(-180, 800)
+        );
+        assert_eq!(
+            place(area, 180, Some([-1000, -20])),
+            PhysicalPosition::new(-1000, -20)
+        );
+        assert_eq!(
+            place([0, 0, 100, 100], 180, None),
+            PhysicalPosition::new(0, 0)
+        );
+    }
+
+    #[test]
+    fn expanded_panel_fits_negative_monitor_coordinates_and_small_work_areas() {
+        assert_eq!(place_rect([-1920, 0, 1920, 1080], [320, 344], Some([-10, 1000])), PhysicalPosition::new(-320, 736));
+        assert_eq!(place_rect([100, 100, 200, 200], [320, 344], None), PhysicalPosition::new(100, 100));
+    }
+}

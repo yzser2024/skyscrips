@@ -1,1 +1,40 @@
-aW1wb3J0IHsgY3JlYXRlIH0gZnJvbSAienVzdGFuZCI7CmltcG9ydCB7IENBUkVfS0VZLCBjYXJlRm9yLCBpbml0aWFsQ2FyZSwgcGFyc2VDYXJlLCB0eXBlIENhcmVBY3Rpb24sIHR5cGUgQ29tcGFuaW9uQ2FyZSB9IGZyb20gIkAvbGliL2NvbXBhbmlvbi1jYXJlIjsKCmZ1bmN0aW9uIHJlYWRDYXJlKCkgewogIHRyeSB7IHJldHVybiBwYXJzZUNhcmUobG9jYWxTdG9yYWdlLmdldEl0ZW0oQ0FSRV9LRVkpKTsgfSBjYXRjaCB7IHJldHVybiBpbml0aWFsQ2FyZSgpOyB9Cn0KZXhwb3J0IGNvbnN0IHVzZUNvbXBhbmlvbkNhcmUgPSBjcmVhdGU8eyBjYXJlOiBDb21wYW5pb25DYXJlOyB0ZW1wb3Jhcnk6IGJvb2xlYW4gfT4oKCkgPT4gKHsgY2FyZTogcmVhZENhcmUoKSwgdGVtcG9yYXJ5OiBmYWxzZSB9KSk7CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gY2FyZUZvckNvbXBhbmlvbihhY3Rpb246IENhcmVBY3Rpb24pIHsKICBjb25zdCBhcHBseSA9ICgpID0+IHsKICAgIGNvbnN0IGN1cnJlbnQgPSB1c2VDb21wYW5pb25DYXJlLmdldFN0YXRlKCk7CiAgICBsZXQgc2F2ZWQ6IHN0cmluZyB8IG51bGwgPSBudWxsOwogICAgdHJ5IHsgc2F2ZWQgPSBsb2NhbFN0b3JhZ2UuZ2V0SXRlbShDQVJFX0tFWSk7IH0gY2F0Y2ggeyAvKiBLZWVwIGNhcmluZyBpbiBtZW1vcnkuICovIH0KICAgIGNvbnN0IGJlZm9yZSA9IGN1cnJlbnQudGVtcG9yYXJ5IHx8ICFzYXZlZCA/IGN1cnJlbnQuY2FyZSA6IHBhcnNlQ2FyZShzYXZlZCk7CiAgICBjb25zdCBjYXJlID0gY2FyZUZvcihiZWZvcmUsIGFjdGlvbik7CiAgICBpZiAoY2FyZSA9PT0gYmVmb3JlKSByZXR1cm4gZmFsc2U7CiAgICBsZXQgdGVtcG9yYXJ5ID0gZmFsc2U7CiAgICB0cnkgeyBsb2NhbFN0b3JhZ2Uuc2V0SXRlbShDQVJFX0tFWSwgSlNPTi5zdHJpbmdpZnkoY2FyZSkpOyB9IGNhdGNoIHsgdGVtcG9yYXJ5ID0gdHJ1ZTsgfQogICAgdXNlQ29tcGFuaW9uQ2FyZS5zZXRTdGF0ZSh7IGNhcmUsIHRlbXBvcmFyeSB9KTsKICAgIHJldHVybiB0cnVlOwogIH07CiAgbGV0IHN0YXJ0ZWQgPSBmYWxzZTsKICB0cnkgewogICAgaWYgKHR5cGVvZiBuYXZpZ2F0b3IgIT09ICJ1bmRlZmluZWQiICYmIG5hdmlnYXRvci5sb2NrcykgewogICAgICByZXR1cm4gYXdhaXQgbmF2aWdhdG9yLmxvY2tzLnJlcXVlc3QoQ0FSRV9LRVksICgpID0+IHsgc3RhcnRlZCA9IHRydWU7IHJldHVybiBhcHBseSgpOyB9KTsKICAgIH0KICB9IGNhdGNoIHsKICAgIGlmIChzdGFydGVkKSByZXR1cm4gZmFsc2U7CiAgfQogIHJldHVybiBhcHBseSgpOwp9CgpleHBvcnQgZnVuY3Rpb24gd2F0Y2hDb21wYW5pb25DYXJlKCkgewogIGlmICghdXNlQ29tcGFuaW9uQ2FyZS5nZXRTdGF0ZSgpLnRlbXBvcmFyeSkgdXNlQ29tcGFuaW9uQ2FyZS5zZXRTdGF0ZSh7IGNhcmU6IHJlYWRDYXJlKCkgfSk7CiAgY29uc3Qgc3luYyA9IChldmVudDogU3RvcmFnZUV2ZW50KSA9PiB7CiAgICBpZiAoZXZlbnQua2V5ID09PSBDQVJFX0tFWSB8fCBldmVudC5rZXkgPT09IG51bGwpIHVzZUNvbXBhbmlvbkNhcmUuc2V0U3RhdGUoeyBjYXJlOiByZWFkQ2FyZSgpLCB0ZW1wb3Jhcnk6IGZhbHNlIH0pOwogIH07CiAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoInN0b3JhZ2UiLCBzeW5jKTsKICByZXR1cm4gKCkgPT4gd2luZG93LnJlbW92ZUV2ZW50TGlzdGVuZXIoInN0b3JhZ2UiLCBzeW5jKTsKfQo=
+import { create } from "zustand";
+import { CARE_KEY, careFor, initialCare, parseCare, type CareAction, type CompanionCare } from "@/lib/companion-care";
+
+function readCare() {
+  try { return parseCare(localStorage.getItem(CARE_KEY)); } catch { return initialCare(); }
+}
+export const useCompanionCare = create<{ care: CompanionCare; temporary: boolean }>(() => ({ care: readCare(), temporary: false }));
+
+export async function careForCompanion(action: CareAction) {
+  const apply = () => {
+    const current = useCompanionCare.getState();
+    let saved: string | null = null;
+    try { saved = localStorage.getItem(CARE_KEY); } catch { /* Keep caring in memory. */ }
+    const before = current.temporary || !saved ? current.care : parseCare(saved);
+    const care = careFor(before, action);
+    if (care === before) return false;
+    let temporary = false;
+    try { localStorage.setItem(CARE_KEY, JSON.stringify(care)); } catch { temporary = true; }
+    useCompanionCare.setState({ care, temporary });
+    return true;
+  };
+  let started = false;
+  try {
+    if (typeof navigator !== "undefined" && navigator.locks) {
+      return await navigator.locks.request(CARE_KEY, () => { started = true; return apply(); });
+    }
+  } catch {
+    if (started) return false;
+  }
+  return apply();
+}
+
+export function watchCompanionCare() {
+  if (!useCompanionCare.getState().temporary) useCompanionCare.setState({ care: readCare() });
+  const sync = (event: StorageEvent) => {
+    if (event.key === CARE_KEY || event.key === null) useCompanionCare.setState({ care: readCare(), temporary: false });
+  };
+  window.addEventListener("storage", sync);
+  return () => window.removeEventListener("storage", sync);
+}

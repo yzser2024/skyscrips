@@ -1,1 +1,25 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHJvb3QgPSBmaWxlVVJMVG9QYXRoKG5ldyBVUkwoIi4uLyIsIGltcG9ydC5tZXRhLnVybCkpLnJlcGxhY2VBbGwoIlxcIiwgIi8iKS5yZXBsYWNlKC9cLyQvLCAiIik7Cgp0ZXN0KCJjcmVkaXQgZXJyb3IgZmFsbGJhY2sgaGlkZXMgcmF3IHRyYW5zcG9ydCBVUkxzIGFuZCBmb3JtYXRzIGdhdGV3YXkgcGFnZXMiLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgeyBtb2R1bGU6IGVycm9ycyB9ID0gYXdhaXQgcnVubmVySW1wb3J0KCIuL3NyYy9saWIvY3JlZGl0LWVycm9yLnRzIiwgewogICAgcm9vdCwKICAgIGNvbmZpZ0ZpbGU6IGZhbHNlLAogICAgcmVzb2x2ZTogeyBhbGlhczogeyAiQCI6IGAke3Jvb3R9L3NyY2AgfSB9LAogIH0pOwoKICBjb25zdCB0cmFuc3BvcnQgPSBlcnJvcnMuY2xlYW5DcmVkaXRFcnJvck1lc3NhZ2UoCiAgICAiZXJyb3Igc2VuZGluZyByZXF1ZXN0IGZvciB1cmwgKGh0dHBzOi8vd3d3LndvcmtidWRkeS5jbi9iaWxsaW5nL21ldGVyL2dldC11c2VyLXJlc291cmNlLXN1bW1hcnkpIiwKICApOwogIGFzc2VydC5tYXRjaCh0cmFuc3BvcnQsIC/nvZHnu5zmiJbku6PnkIYvKTsKICBhc3NlcnQuZG9lc05vdE1hdGNoKHRyYW5zcG9ydCwgL2h0dHBzOlwvXC8vKTsKCiAgYXNzZXJ0LmVxdWFsKAogICAgZXJyb3JzLmNsZWFuQ3JlZGl0RXJyb3JNZXNzYWdlKCI8aHRtbD48aGVhZD48dGl0bGU+NDAxIEF1dGhvcml6YXRpb24gUmVxdWlyZWQ8L3RpdGxlPjwvaGVhZD48L2h0bWw+IiksCiAgICAi5pyN5Yqh56uv5ouS57ud5LqG6K+35rGC77yaNDAxIEF1dGhvcml6YXRpb24gUmVxdWlyZWQiLAogICk7Cn0pOwo=
+import assert from "node:assert/strict";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+import { runnerImport } from "vite";
+
+const root = fileURLToPath(new URL("../", import.meta.url)).replaceAll("\\", "/").replace(/\/$/, "");
+
+test("credit error fallback hides raw transport URLs and formats gateway pages", async () => {
+  const { module: errors } = await runnerImport("./src/lib/credit-error.ts", {
+    root,
+    configFile: false,
+    resolve: { alias: { "@": `${root}/src` } },
+  });
+
+  const transport = errors.cleanCreditErrorMessage(
+    "error sending request for url (https://www.workbuddy.cn/billing/meter/get-user-resource-summary)",
+  );
+  assert.match(transport, /网络或代理/);
+  assert.doesNotMatch(transport, /https:\/\//);
+
+  assert.equal(
+    errors.cleanCreditErrorMessage("<html><head><title>401 Authorization Required</title></head></html>"),
+    "服务端拒绝了请求：401 Authorization Required",
+  );
+});

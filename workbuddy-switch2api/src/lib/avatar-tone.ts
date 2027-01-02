@@ -1,1 +1,18 @@
-LyoqCiAqIOi0puWPt+WktOWDj+iJsuiwg++8muaMieWQjeWtl+WTiOW4jOWPluWbuuWumuiJsuiwg++8jOWQjOS4gOi0puWPt+WcqOWNoeeJh+OAgeW8ueeql+etieS9jee9rueahOminOiJsuS4gOiHtOOAggogKiDoibLlgLzot5/pmo/kuIrmuLggQWNjb3VudENhcmQg55qE5rWF5bqVL+a3seiJsuWPjOS4u+mimOagt+W8j+OAggogKi8KY29uc3QgQVZBVEFSX1RPTkVTID0gWwogICJiZy1lbWVyYWxkLTUwMC8xNSB0ZXh0LWVtZXJhbGQtODAwIGRhcms6dGV4dC1lbWVyYWxkLTMwMCIsCiAgImJnLXZpb2xldC01MDAvMTUgdGV4dC12aW9sZXQtODAwIGRhcms6dGV4dC12aW9sZXQtMzAwIiwKICAiYmctc2t5LTUwMC8xNSB0ZXh0LXNreS04MDAgZGFyazp0ZXh0LXNreS0zMDAiLAogICJiZy1hbWJlci01MDAvMTUgdGV4dC1hbWJlci04MDAgZGFyazp0ZXh0LWFtYmVyLTMwMCIsCiAgImJnLXJvc2UtNTAwLzE1IHRleHQtcm9zZS04MDAgZGFyazp0ZXh0LXJvc2UtMzAwIiwKICAiYmctdGVhbC01MDAvMTUgdGV4dC10ZWFsLTgwMCBkYXJrOnRleHQtdGVhbC0zMDAiLApdIGFzIGNvbnN0OwoKZXhwb3J0IGZ1bmN0aW9uIGF2YXRhclRvbmUobmFtZTogc3RyaW5nKTogc3RyaW5nIHsKICBsZXQgaGFzaCA9IDA7CiAgZm9yIChsZXQgaSA9IDA7IGkgPCBuYW1lLmxlbmd0aDsgaSArPSAxKSBoYXNoID0gKGhhc2ggKiAzMSArIG5hbWUuY2hhckNvZGVBdChpKSkgPj4+IDA7CiAgcmV0dXJuIEFWQVRBUl9UT05FU1toYXNoICUgQVZBVEFSX1RPTkVTLmxlbmd0aF07Cn0K
+/**
+ * 账号头像色调：按名字哈希取固定色调，同一账号在卡片、弹窗等位置的颜色一致。
+ * 色值跟随上游 AccountCard 的浅底/深色双主题样式。
+ */
+const AVATAR_TONES = [
+  "bg-emerald-500/15 text-emerald-800 dark:text-emerald-300",
+  "bg-violet-500/15 text-violet-800 dark:text-violet-300",
+  "bg-sky-500/15 text-sky-800 dark:text-sky-300",
+  "bg-amber-500/15 text-amber-800 dark:text-amber-300",
+  "bg-rose-500/15 text-rose-800 dark:text-rose-300",
+  "bg-teal-500/15 text-teal-800 dark:text-teal-300",
+] as const;
+
+export function avatarTone(name: string): string {
+  let hash = 0;
+  for (let i = 0; i < name.length; i += 1) hash = (hash * 31 + name.charCodeAt(i)) >>> 0;
+  return AVATAR_TONES[hash % AVATAR_TONES.length];
+}

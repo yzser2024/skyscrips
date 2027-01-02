@@ -1,1 +1,88 @@
-Ly8gcG9zdGluc3RhbGzvvJrku47jgIzlubPlj7DljIXjgI3lpI3liLbmnKzlubPlj7Dkuozov5vliLbjgIIKLy8KLy8g5bmz5Y+w5YiG5YyF77yIZXNidWlsZCDmqKHlvI/vvInvvJrkuozov5vliLblj5HluIPlnKjni6znq4sgbnBtIOWMhe+8iDzkuLvljIXlkI0+LTxwbGF0Zm9ybT4tPGFyY2g+77yJ77yMCi8vIOS4u+WMheWjsOaYjuS4uiBvcHRpb25hbERlcGVuZGVuY2llc++8jOWuieijheaXtiBucG0g6Ieq5Yqo6KOF5aW95bmz5Y+w5YyF77yMcG9zdGluc3RhbGwg5Y+q6ZyA5aSN5Yi24oCU4oCUCi8vIOS4jeS+nei1liBHaXRIdWLvvIzlm73lhoXplZzlg4/vvIhucG1taXJyb3LvvInkuZ/og73nqLPlrprlronoo4XjgIIKLy8KLy8g4pqg77iPIOW5s+WPsOWMheWQjeS4gOW+i+S7juacrOWMhSBwYWNrYWdlLmpzb24g55qEIG5hbWUg5o6o5a+877yM5LiN5YaZ5q2744CCCi8vICAgIOWGmeatu+i/h+S4gOasoeeahOS7o+S7t++8muS4u+WMheaUueWQjeWQjiBwb3N0aW5zdGFsbCDmib7kuI3liLDlubPlj7DljIXvvIxgbnBtIGkgLWdgIOebtOaOpeWksei0peOAggovLwovLyDnjq/looPlj5jph4/opobnm5bvvJoKLy8gICBXQl9TV0lUQ0hfQklOQVJZPTzmnKzlnLDkuozov5vliLbot6/lvoQ+ICDmnKzlnLDlvIDlj5Ev56a757q/5a6J6KOF77yI55u05o6l5aSN5Yi277yM5LiN6IGU572R77yJCmNvbnN0IGZzID0gcmVxdWlyZSgiZnMiKTsKY29uc3QgcGF0aCA9IHJlcXVpcmUoInBhdGgiKTsKCi8qKiDkuLvljIXlkI3vvIg9IOW5s+WPsOWMheWJjee8gO+8ieOAgiAqLwpjb25zdCBQS0dfTkFNRSA9IHJlcXVpcmUoIi4uL3BhY2thZ2UuanNvbiIpLm5hbWU7Cgpjb25zdCBGSUxFID0gewogICJkYXJ3aW4tYXJtNjQiOiAid2Itc3dpdGNoLWRhcndpbi1hcm02NCIsCiAgImRhcndpbi14NjQiOiAid2Itc3dpdGNoLWRhcndpbi14NjQiLAogICJ3aW4zMi14NjQiOiAid2Itc3dpdGNoLXdpbjMyLXg2NC5leGUiLAogICJsaW51eC14NjQiOiAid2Itc3dpdGNoLWxpbnV4LXg2NCIsCiAgLy8g5Yi75oSP5LiN5YiXIGxpbnV4LWFybTY077yaQ0kgbWF0cml4IOayoeacieivpeW5s+WPsO+8jOW5s+WPsOWMheS7juacquWPkeW4g+i/h++8jAogIC8vIOWIl+WcqOi/memHjOWPquS8muiuqeeUqOaIt+i1sOWIsCLlubPlj7DljIXmnKrlronoo4Ui55qE5oql6ZSZ5YiG5pSv44CCCn1bYCR7cHJvY2Vzcy5wbGF0Zm9ybX0tJHtwcm9jZXNzLmFyY2h9YF07Cgpjb25zdCBQTEFURk9STV9QS0cgPSBgJHtQS0dfTkFNRX0tJHtwcm9jZXNzLnBsYXRmb3JtfS0ke3Byb2Nlc3MuYXJjaH1gOwoKaWYgKCFGSUxFKSB7CiAgY29uc29sZS53YXJuKAogICAgYCR7UEtHX05BTUV9OiDot7Pov4flubPlj7AgJHtwcm9jZXNzLnBsYXRmb3JtfS0ke3Byb2Nlc3MuYXJjaH3vvIjlvZPliY3kuI3mlK/mjIHvvInvvIxgICsKICAgICAgYOWPr+aJi+WKqOS4i+i9veS6jOi/m+WItuWQjuaUvue9ruWIsCBiaW4vIOebruW9lWAsCiAgKTsKICBwcm9jZXNzLmV4aXQoMCk7Cn0KCmNvbnN0IGJpbkRpciA9IHBhdGguam9pbihfX2Rpcm5hbWUsICIuLiIsICJiaW4iKTsKY29uc3QgdGFyZ2V0ID0gcGF0aC5qb2luKGJpbkRpciwgRklMRSk7CgpmdW5jdGlvbiBmYWlsKG1zZykgewogIGNvbnNvbGUuZXJyb3IoYCR7UEtHX05BTUV9IGluc3RhbGw6ICR7bXNnfWApOwogIGNvbnNvbGUuZXJyb3IoCiAgICAi5a6J6KOF5aSx6LSl44CC6K+356Gu6K6k5a6J6KOF5LqG5a+55bqU5bmz5Y+w5YyF77yIbnBtIOS8muiHquWKqOijhe+8ie+8jOaIluiuvue9riBXQl9TV0lUQ0hfQklOQVJZIOaMh+WQkeacrOWcsOS6jOi/m+WItuOAgiIsCiAgKTsKICBwcm9jZXNzLmV4aXQoMSk7Cn0KCmZ1bmN0aW9uIGNvcHlGcm9tKHNyYykgewogIGZzLm1rZGlyU3luYyhiaW5EaXIsIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwogIGZzLmNvcHlGaWxlU3luYyhzcmMsIHRhcmdldCk7CiAgaWYgKHByb2Nlc3MucGxhdGZvcm0gIT09ICJ3aW4zMiIpIGZzLmNobW9kU3luYyh0YXJnZXQsIDBvNzU1KTsKICBjb25zdCBzaXplID0gZnMuc3RhdFN5bmModGFyZ2V0KS5zaXplOwogIGlmIChzaXplIDwgMSAqIDEwMjQgKiAxMDI0KSB7CiAgICBmcy51bmxpbmtTeW5jKHRhcmdldCk7CiAgICByZXR1cm4gZmFpbChg5bmz5Y+w5YyF5LqM6L+b5Yi25byC5bi477yI5LuFICR7c2l6ZX0g5a2X6IqC77yJYCk7CiAgfQogIGNvbnNvbGUubG9nKAogICAgYCR7UEtHX05BTUV9OiDkuozov5vliLblsLHnu6og4oaSICR7dGFyZ2V0fSAoJHsoc2l6ZSAvIDEwNDg1NzYpLnRvRml4ZWQoMSl9TUIpYCwKICApOwp9Cgphc3luYyBmdW5jdGlvbiBtYWluKCkgewogIC8vIDEpIOacrOWcsOS6jOi/m+WItuimhueblu+8iOW8gOWPkS/nprvnur/vvIkKICBpZiAocHJvY2Vzcy5lbnYuV0JfU1dJVENIX0JJTkFSWSkgewogICAgY29uc3QgbG9jYWwgPSBwYXRoLnJlc29sdmUocHJvY2Vzcy5lbnYuV0JfU1dJVENIX0JJTkFSWSk7CiAgICBpZiAoZnMuZXhpc3RzU3luYyhsb2NhbCkpIHJldHVybiBjb3B5RnJvbShsb2NhbCk7CiAgICByZXR1cm4gZmFpbChgV0JfU1dJVENIX0JJTkFSWSDmjIflkJHnmoTmlofku7bkuI3lrZjlnKg6ICR7bG9jYWx9YCk7CiAgfQoKICAvLyAyKSDku47lubPlj7DljIXlpI3liLbvvIhub2RlX21vZHVsZXMvPOS4u+WMheWQjT4tPHBsYXRmb3JtPi08YXJjaD4vYmluLzxmaWxlPu+8iQogIHRyeSB7CiAgICBjb25zdCBwa2dSb290ID0gcGF0aC5kaXJuYW1lKHJlcXVpcmUucmVzb2x2ZShgJHtQTEFURk9STV9QS0d9L3BhY2thZ2UuanNvbmApKTsKICAgIGNvbnN0IHNyYyA9IHBhdGguam9pbihwa2dSb290LCAiYmluIiwgRklMRSk7CiAgICBpZiAoZnMuZXhpc3RzU3luYyhzcmMpKSByZXR1cm4gY29weUZyb20oc3JjKTsKICAgIHJldHVybiBmYWlsKGDlubPlj7DljIUgJHtQTEFURk9STV9QS0d9IOS4reacquaJvuWIsCAke0ZJTEV9YCk7CiAgfSBjYXRjaCAoZSkgewogICAgLy8g5bmz5Y+w5YyF57y65aSx77ya5Y+v6IO95pivIG9wdGlvbmFsRGVwZW5kZW5jaWVzIOayoeijheS4iu+8iOWmguaJi+WKqOWuieijhS/ml6fniYggbnBt77yJCiAgICBpZiAoZnMuZXhpc3RzU3luYyh0YXJnZXQpKSB7CiAgICAgIGNvbnNvbGUubG9nKGAke1BLR19OQU1FfTog5LqM6L+b5Yi25bey5a2Y5Zyo77yM6Lez6L+HYCk7CiAgICAgIHJldHVybjsKICAgIH0KICAgIHJldHVybiBmYWlsKAogICAgICBg5bmz5Y+w5YyFICR7UExBVEZPUk1fUEtHfSDmnKrlronoo4XvvIgke2UubWVzc2FnZX3vvInjgILor7fph43mlrDmiafooYwgbnBtIGluc3RhbGzjgIJgLAogICAgKTsKICB9Cn0KCm1haW4oKTsK
+// postinstall：从「平台包」复制本平台二进制。
+//
+// 平台分包（esbuild 模式）：二进制发布在独立 npm 包（<主包名>-<platform>-<arch>），
+// 主包声明为 optionalDependencies，安装时 npm 自动装好平台包，postinstall 只需复制——
+// 不依赖 GitHub，国内镜像（npmmirror）也能稳定安装。
+//
+// ⚠️ 平台包名一律从本包 package.json 的 name 推导，不写死。
+//    写死过一次的代价：主包改名后 postinstall 找不到平台包，`npm i -g` 直接失败。
+//
+// 环境变量覆盖：
+//   WB_SWITCH_BINARY=<本地二进制路径>  本地开发/离线安装（直接复制，不联网）
+const fs = require("fs");
+const path = require("path");
+
+/** 主包名（= 平台包前缀）。 */
+const PKG_NAME = require("../package.json").name;
+
+const FILE = {
+  "darwin-arm64": "wb-switch-darwin-arm64",
+  "darwin-x64": "wb-switch-darwin-x64",
+  "win32-x64": "wb-switch-win32-x64.exe",
+  "linux-x64": "wb-switch-linux-x64",
+  // 刻意不列 linux-arm64：CI matrix 没有该平台，平台包从未发布过，
+  // 列在这里只会让用户走到"平台包未安装"的报错分支。
+}[`${process.platform}-${process.arch}`];
+
+const PLATFORM_PKG = `${PKG_NAME}-${process.platform}-${process.arch}`;
+
+if (!FILE) {
+  console.warn(
+    `${PKG_NAME}: 跳过平台 ${process.platform}-${process.arch}（当前不支持），` +
+      `可手动下载二进制后放置到 bin/ 目录`,
+  );
+  process.exit(0);
+}
+
+const binDir = path.join(__dirname, "..", "bin");
+const target = path.join(binDir, FILE);
+
+function fail(msg) {
+  console.error(`${PKG_NAME} install: ${msg}`);
+  console.error(
+    "安装失败。请确认安装了对应平台包（npm 会自动装），或设置 WB_SWITCH_BINARY 指向本地二进制。",
+  );
+  process.exit(1);
+}
+
+function copyFrom(src) {
+  fs.mkdirSync(binDir, { recursive: true });
+  fs.copyFileSync(src, target);
+  if (process.platform !== "win32") fs.chmodSync(target, 0o755);
+  const size = fs.statSync(target).size;
+  if (size < 1 * 1024 * 1024) {
+    fs.unlinkSync(target);
+    return fail(`平台包二进制异常（仅 ${size} 字节）`);
+  }
+  console.log(
+    `${PKG_NAME}: 二进制就绪 → ${target} (${(size / 1048576).toFixed(1)}MB)`,
+  );
+}
+
+async function main() {
+  // 1) 本地二进制覆盖（开发/离线）
+  if (process.env.WB_SWITCH_BINARY) {
+    const local = path.resolve(process.env.WB_SWITCH_BINARY);
+    if (fs.existsSync(local)) return copyFrom(local);
+    return fail(`WB_SWITCH_BINARY 指向的文件不存在: ${local}`);
+  }
+
+  // 2) 从平台包复制（node_modules/<主包名>-<platform>-<arch>/bin/<file>）
+  try {
+    const pkgRoot = path.dirname(require.resolve(`${PLATFORM_PKG}/package.json`));
+    const src = path.join(pkgRoot, "bin", FILE);
+    if (fs.existsSync(src)) return copyFrom(src);
+    return fail(`平台包 ${PLATFORM_PKG} 中未找到 ${FILE}`);
+  } catch (e) {
+    // 平台包缺失：可能是 optionalDependencies 没装上（如手动安装/旧版 npm）
+    if (fs.existsSync(target)) {
+      console.log(`${PKG_NAME}: 二进制已存在，跳过`);
+      return;
+    }
+    return fail(
+      `平台包 ${PLATFORM_PKG} 未安装（${e.message}）。请重新执行 npm install。`,
+    );
+  }
+}
+
+main();

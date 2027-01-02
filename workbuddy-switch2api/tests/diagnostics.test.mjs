@@ -1,1 +1,124 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgeyByZWFkRmlsZVN5bmMgfSBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHRlc3QgZnJvbSAibm9kZTp0ZXN0IjsKaW1wb3J0IHsgcnVubmVySW1wb3J0IH0gZnJvbSAidml0ZSI7Cgpjb25zdCB7IG1vZHVsZTogeyBldmFsdWF0ZUNoZWNrcywgZGlhZ25vc3RpY1JlcG9ydCwgcnVuRGlhZ25vc3RpY3MsIGNoZWNrSWRzIH0gfSA9CiAgYXdhaXQgcnVubmVySW1wb3J0KCIuL3NyYy9saWIvZGlhZ25vc3RpY3MudHMiLCB7IGNvbmZpZ0ZpbGU6IGZhbHNlIH0pOwpjb25zdCB7IG1vZHVsZTogeyBkaWFnbm9zdGljc0VuZ2xpc2ggfSB9ID0KICBhd2FpdCBydW5uZXJJbXBvcnQoIi4vc3JjL2xpYi9sb2NhbGVzLWRpYWdub3N0aWNzLnRzIiwgeyBjb25maWdGaWxlOiBmYWxzZSB9KTsKCmNvbnN0IHNuYXBzaG90ID0gewogIHN0YXR1czogeyB2ZXJzaW9uOiAiMS44LjEiLCBydW5uaW5nOiBmYWxzZSB9LAogIGFjY291bnRzOiBbeyBuZWVkc1JlbG9naW46IGZhbHNlIH1dLCBsb2FkaW5nOiBmYWxzZSwgZXJyb3I6IG51bGwsCn07CmNvbnN0IG5hdGl2ZSA9IHsKICBvczogIndpbmRvd3MiLCBvc1ZlcnNpb246ICIyNjEwMCIsIHZlcnNpb246ICIxLjguMiIsIHN0b3JlOiAiZm91bmQiLAogIGRvbWVzdGljRGI6ICJmb3VuZCIsIGludGVybmF0aW9uYWxEYjogIm1pc3NpbmciLCBnaXRodWJDbGk6ICJmb3VuZCIsCn07Cgp0ZXN0KCJkZXNrdG9wIHByb2JlcyBkaXN0aW5ndWlzaCBlbXB0eSwgbWlzc2luZyBhbmQgaW5hY2Nlc3NpYmxlIGRhdGEgd2l0aG91dCB0cmVhdGluZyBtaXNzaW5nIGVkaXRpb25zIGFzIGZhaWx1cmVzIiwgKCkgPT4gewogIGNvbnN0IHJlc3VsdCA9IGV2YWx1YXRlQ2hlY2tzKCJkZXNrdG9wIiwgc25hcHNob3QsIG5hdGl2ZSwgInJlYWNoYWJsZSIpOwogIGFzc2VydC5lcXVhbChyZXN1bHQuc3lzdGVtLnZhbHVlLCAiQnVpbGQgMjYxMDAiKTsKICBhc3NlcnQuZXF1YWwocmVzdWx0LmFwcC52YWx1ZSwgInYxLjguMiIpOwogIGFzc2VydC5lcXVhbChyZXN1bHQuYWNjb3VudHMuc3RhdHVzLCAib2siKTsKICBhc3NlcnQuZXF1YWwocmVzdWx0LmNsaWVudC5zdGF0dXMsICJpbmZvIik7CiAgYXNzZXJ0LmVxdWFsKHJlc3VsdC5kb21lc3RpY0RiLnN0YXR1cywgIm9rIik7CiAgYXNzZXJ0LmVxdWFsKHJlc3VsdC5pbnRlcm5hdGlvbmFsRGIuc3RhdHVzLCAiaW5mbyIpOwogIGFzc2VydC5lcXVhbChyZXN1bHQuZ2l0aHViQ2xpLnN0YXR1cywgIm9rIik7CiAgYXNzZXJ0LmVxdWFsKHJlc3VsdC5naXRodWJBcGkuc3RhdHVzLCAib2siKTsKICBjb25zdCBwcm9ibGVtID0gZXZhbHVhdGVDaGVja3MoImRlc2t0b3AiLCBzbmFwc2hvdCwgewogICAgLi4ubmF0aXZlLCBzdG9yZTogImluYWNjZXNzaWJsZSIsIGRvbWVzdGljRGI6ICJlbXB0eSIsIGludGVybmF0aW9uYWxEYjogImluYWNjZXNzaWJsZSIsIGdpdGh1YkNsaTogIm1pc3NpbmciLAogIH0sICJ1bmNvbmZpcm1lZCIpOwogIGZvciAoY29uc3Qga2V5IG9mIFsic3RvcmUiLCAiZG9tZXN0aWNEYiIsICJpbnRlcm5hdGlvbmFsRGIiLCAiZ2l0aHViQXBpIl0pIHsKICAgIGFzc2VydC5lcXVhbChwcm9ibGVtW2tleV0uc3RhdHVzLCAiYXR0ZW50aW9uIik7CiAgfQogIGFzc2VydC5lcXVhbChwcm9ibGVtLmdpdGh1YkNsaS5zdGF0dXMsICJpbmZvIik7Cn0pOwoKdGVzdCgibmVpdGhlciBwcmV2aWV3IG5vciBVSSByZWNlaXZlcyBhcmJpdHJhcnkgbmF0aXZlIHN0cmluZ3MsIHBhdGhzLCBlcnJvciBkZXRhaWxzIG9yIGFjY291bnQgaW5mb3JtYXRpb24iLCAoKSA9PiB7CiAgY29uc3Qgc2VjcmV0ID0gInByaXZhdGUtZGF0YUBpbnZhbGlkLnRlc3QiOwogIGNvbnN0IHJlc3VsdCA9IGV2YWx1YXRlQ2hlY2tzKCJkZXNrdG9wIiwgewogICAgLi4uc25hcHNob3QsIHN0YXR1czogeyBhcHBQYXRoOiBzZWNyZXQsIGF1dGhGaWxlOiBzZWNyZXQsIHZlcnNpb246ICIxLjguMVxuIiArIHNlY3JldCB9LAogICAgYWNjb3VudHM6IFt7IGlkOiBzZWNyZXQsIHBob25lTm90ZTogc2VjcmV0LCBlbWFpbDogc2VjcmV0LCBub3RlOiBzZWNyZXQgfV0sIGVycm9yOiBzZWNyZXQsCiAgfSwgewogICAgdmVyc2lvbjogIjEuOC4yLSIgKyBzZWNyZXQsIG9zOiAid2luZG93cyIsIG9zVmVyc2lvbjogIjI2MTAwICIgKyBzZWNyZXQsCiAgICBzdG9yZTogc2VjcmV0LCBkb21lc3RpY0RiOiBzZWNyZXQsIGdpdGh1YkNsaTogc2VjcmV0LCByYXc6IHNlY3JldCwKICB9LCAic2tpcHBlZCIpOwogIGFzc2VydC5lcXVhbChyZXN1bHQuYXBwLnN0YXR1cywgInVua25vd24iKTsKICBhc3NlcnQuZXF1YWwocmVzdWx0LnN5c3RlbS5zdGF0dXMsICJ1bmtub3duIik7CiAgYXNzZXJ0LmVxdWFsKHJlc3VsdC5hY2NvdW50cy5zdGF0dXMsICJhdHRlbnRpb24iKTsKICBhc3NlcnQuZXF1YWwocmVzdWx0LmdpdGh1YkNsaS5zdGF0dXMsICJ1bmtub3duIik7CiAgYXNzZXJ0Lm9rKCFKU09OLnN0cmluZ2lmeShyZXN1bHQpLmluY2x1ZGVzKHNlY3JldCkpOwogIGFzc2VydC5vayghZGlhZ25vc3RpY1JlcG9ydCh7IC4uLnJlc3VsdCwgcmF3OiBzZWNyZXQgfSkuaW5jbHVkZXMoc2VjcmV0KSk7CiAgYXNzZXJ0LmVxdWFsKGRpYWdub3N0aWNSZXBvcnQocmVzdWx0KS5zcGxpdCgiXG4iKS5sZW5ndGgsIDEgKyBjaGVja0lkcy5sZW5ndGgpOwp9KTsKCnRlc3QoImNhY2hlZCBhY2NvdW50IHN0YXRlIG5ldmVyIGNvbmZsYXRlcyByZXZvY2F0aW9uLCBBUEkgcmVqZWN0aW9uIGFuZCBhYnNlbnQgc25hcHNob3RzIiwgKCkgPT4gewogIGNvbnN0IGV2YWx1YXRlID0gYWNjb3VudHMgPT4gZXZhbHVhdGVDaGVja3MoImRlc2t0b3AiLCB7IC4uLnNuYXBzaG90LCBhY2NvdW50cyB9LCBuYXRpdmUsICJza2lwcGVkIikuYWNjb3VudHM7CiAgYXNzZXJ0LmVxdWFsKGV2YWx1YXRlKFtdKS5zdGF0dXMsICJ1bmtub3duIik7CiAgYXNzZXJ0LmVxdWFsKGV2YWx1YXRlKFt7fV0pLnN0YXR1cywgInVua25vd24iKTsKICBhc3NlcnQuZXF1YWwoZXZhbHVhdGUoW3sgbmVlZHNSZWxvZ2luOiBmYWxzZSwgY3JlZGVudGlhbHNFbmNyeXB0ZWQ6IHRydWUgfV0pLnN0YXR1cywgIm9rIik7CiAgY29uc3QgcmV2b2tlZCA9IGV2YWx1YXRlKFt7IHNlc3Npb25SZXZva2VkOiB0cnVlIH1dKTsKICBjb25zdCByZWplY3RlZCA9IGV2YWx1YXRlKFt7IGFwaVJlZnJlc2hSZWplY3RlZDogdHJ1ZSB9XSk7CiAgYXNzZXJ0LmVxdWFsKHJldm9rZWQuc3RhdHVzLCAiYXR0ZW50aW9uIik7CiAgYXNzZXJ0LmVxdWFsKHJlamVjdGVkLnN0YXR1cywgImF0dGVudGlvbiIpOwogIGFzc2VydC5ub3RFcXVhbChyZWplY3RlZC5kZXRhaWwsIHJldm9rZWQuZGV0YWlsKTsKfSk7Cgp0ZXN0KCJkZW1vIHNraXBzIGFsbCBsb2NhbCBwcm9iZXMgYW5kIG5ldHdvcmssIHdlYiBhbmQgbW9iaWxlIG5ldmVyIGludm9rZSBuYXRpdmUgY2hlY2tzIiwgYXN5bmMgdCA9PiB7CiAgY29uc3QgbmV0d29yayA9IHQubW9jay5tZXRob2QoZ2xvYmFsVGhpcywgImZldGNoIiwgYXN5bmMgKCkgPT4gKHsgb2s6IHRydWUgfSkpOwogIGNvbnN0IG5hdGl2ZUNoZWNrID0gdC5tb2NrLmZuKGFzeW5jICgpID0+IG5hdGl2ZSk7CiAgZm9yIChjb25zdCBob3N0IG9mIFsid2ViIiwgIm1vYmlsZSIsICJkZW1vIl0pIHsKICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IHJ1bkRpYWdub3N0aWNzKGhvc3QsIGhvc3QgPT09ICJkZW1vIiwgbmV3IEFib3J0Q29udHJvbGxlcigpLCBuYXRpdmVDaGVjaywgKCkgPT4gc25hcHNob3QpOwogICAgYXNzZXJ0LmVxdWFsKHJlc3VsdC5naXRodWJBcGkuc3RhdHVzLCAiaW5mbyIpOwogICAgYXNzZXJ0LmVxdWFsKHJlc3VsdC5kb21lc3RpY0RiLnN0YXR1cywgInVua25vd24iKTsKICAgIGlmIChob3N0ID09PSAiZGVtbyIpIGFzc2VydC5lcXVhbChyZXN1bHQuYXBwLnN0YXR1cywgInVua25vd24iKTsKICB9CiAgYXNzZXJ0LmVxdWFsKG5ldHdvcmsubW9jay5jYWxsQ291bnQoKSwgMCk7CiAgYXNzZXJ0LmVxdWFsKG5hdGl2ZUNoZWNrLm1vY2suY2FsbENvdW50KCksIDApOwp9KTsKCnRlc3QoIm9ubHkgYW4gZXhwbGljaXQgb3B0LWluIHNlbmRzIGFuIGFub255bW91cyBIRUFELCBuYXRpdmUgZmFpbHVyZSBzdGlsbCB5aWVsZHMgcGFydGlhbCByZXN1bHRzIiwgYXN5bmMgdCA9PiB7CiAgY29uc3QgbmV0d29yayA9IHQubW9jay5tZXRob2QoZ2xvYmFsVGhpcywgImZldGNoIiwgYXN5bmMgKCkgPT4gKHsgb2s6IHRydWUgfSkpOwogIGNvbnN0IGZhaWxlZCA9ICgpID0+IHsgdGhyb3cgbmV3IEVycm9yKCJwcml2YXRlLWZhaWx1cmUiKTsgfTsKICBjb25zdCBydW4gPSBlbmFibGVkID0+IHJ1bkRpYWdub3N0aWNzKCJkZXNrdG9wIiwgZW5hYmxlZCwgbmV3IEFib3J0Q29udHJvbGxlcigpLCBmYWlsZWQsICgpID0+IHNuYXBzaG90KTsKICBjb25zdCBsb2NhbCA9IGF3YWl0IHJ1bihmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKGxvY2FsLmdpdGh1YkFwaS5zdGF0dXMsICJpbmZvIik7CiAgYXNzZXJ0LmVxdWFsKG5ldHdvcmsubW9jay5jYWxsQ291bnQoKSwgMCk7CiAgY29uc3QgcmVzdWx0ID0gYXdhaXQgcnVuKHRydWUpOwogIGFzc2VydC5lcXVhbChyZXN1bHQuZ2l0aHViQXBpLnN0YXR1cywgIm9rIik7CiAgYXNzZXJ0LmVxdWFsKHJlc3VsdC5zdG9yZS5zdGF0dXMsICJ1bmtub3duIik7CiAgYXNzZXJ0LmVxdWFsKHJlc3VsdC5hcHAudmFsdWUsICJ2MS44LjEiKTsKICBhc3NlcnQub2soIWRpYWdub3N0aWNSZXBvcnQocmVzdWx0KS5pbmNsdWRlcygicHJpdmF0ZS1mYWlsdXJlIikpOwogIGFzc2VydC5lcXVhbChuZXR3b3JrLm1vY2suY2FsbENvdW50KCksIDEpOwogIGNvbnN0IFt1cmwsIG9wdGlvbnNdID0gbmV0d29yay5tb2NrLmNhbGxzWzBdLmFyZ3VtZW50czsKICBhc3NlcnQuZXF1YWwodXJsLCAiaHR0cHM6Ly9hcGkuZ2l0aHViLmNvbS8iKTsKICBhc3NlcnQuZXF1YWwob3B0aW9ucy5tZXRob2QsICJIRUFEIik7CiAgYXNzZXJ0LmVxdWFsKG9wdGlvbnMuY3JlZGVudGlhbHMsICJvbWl0Iik7CiAgYXNzZXJ0LmVxdWFsKG9wdGlvbnMucmVmZXJyZXJQb2xpY3ksICJuby1yZWZlcnJlciIpOwogIGFzc2VydC5lcXVhbChvcHRpb25zLnJlZGlyZWN0LCAiZXJyb3IiKTsKICBhc3NlcnQuZXF1YWwob3B0aW9ucy5ib2R5LCB1bmRlZmluZWQpOwogIGFzc2VydC5lcXVhbChvcHRpb25zLmhlYWRlcnMsIHVuZGVmaW5lZCk7Cn0pOwoKdGVzdCgiYWJvcnQgdW5ibG9ja3Mgc2xvdyBwcm9iZXMgd2l0aG91dCByZXBvcnRpbmcgYSBmYWxzZSBwYXNzIiwgYXN5bmMgdCA9PiB7CiAgY29uc3QgaGFuZyA9ICgpID0+IG5ldyBQcm9taXNlKCgpID0+IHt9KTsKICB0Lm1vY2subWV0aG9kKGdsb2JhbFRoaXMsICJmZXRjaCIsIGhhbmcpOwogIGNvbnN0IGNvbnRyb2xsZXIgPSBuZXcgQWJvcnRDb250cm9sbGVyKCk7CiAgY29uc3QgcGVuZGluZyA9IHJ1bkRpYWdub3N0aWNzKCJkZXNrdG9wIiwgdHJ1ZSwgY29udHJvbGxlciwgaGFuZywgKCkgPT4gc25hcHNob3QpOwogIGNvbnRyb2xsZXIuYWJvcnQoKTsKICBjb25zdCByZXN1bHQgPSBhd2FpdCBwZW5kaW5nOwogIGFzc2VydC5lcXVhbChyZXN1bHQuZ2l0aHViQXBpLnN0YXR1cywgImF0dGVudGlvbiIpOwogIGFzc2VydC5lcXVhbChyZXN1bHQuc3RvcmUuc3RhdHVzLCAidW5rbm93biIpOwogIGFzc2VydC5lcXVhbChyZXN1bHQuYWNjb3VudHMuc3RhdHVzLCAib2siKTsKfSk7Cgp0ZXN0KCJhbGwgZGlhZ25vc3RpYyBtZXNzYWdlcyBoYXZlIGFuIEVuZ2xpc2ggdHJhbnNsYXRpb24iLCAoKSA9PiB7CiAgZm9yIChjb25zdCBmaWxlIG9mIFsic3JjL2xpYi9kaWFnbm9zdGljcy50cyIsICJzcmMvcGFnZXMvRGlhZ25vc3RpY3NQYWdlLnRzeCJdKSB7CiAgICBjb25zdCBzb3VyY2UgPSByZWFkRmlsZVN5bmMoZmlsZSwgInV0ZjgiKTsKICAgIGZvciAoY29uc3QgWywgbWVzc2FnZV0gb2Ygc291cmNlLm1hdGNoQWxsKC8iKFteIlxuXSpbXHU0ZTAwLVx1OWZmZl1bXiJcbl0qKSIvZykpIHsKICAgICAgYXNzZXJ0Lm9rKGRpYWdub3N0aWNzRW5nbGlzaFttZXNzYWdlXSwgbWVzc2FnZSk7CiAgICB9CiAgfQp9KTsK
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const { module: { evaluateChecks, diagnosticReport, runDiagnostics, checkIds } } =
+  await runnerImport("./src/lib/diagnostics.ts", { configFile: false });
+const { module: { diagnosticsEnglish } } =
+  await runnerImport("./src/lib/locales-diagnostics.ts", { configFile: false });
+
+const snapshot = {
+  status: { version: "1.8.1", running: false },
+  accounts: [{ needsRelogin: false }], loading: false, error: null,
+};
+const native = {
+  os: "windows", osVersion: "26100", version: "1.8.2", store: "found",
+  domesticDb: "found", internationalDb: "missing", githubCli: "found",
+};
+
+test("desktop probes distinguish empty, missing and inaccessible data without treating missing editions as failures", () => {
+  const result = evaluateChecks("desktop", snapshot, native, "reachable");
+  assert.equal(result.system.value, "Build 26100");
+  assert.equal(result.app.value, "v1.8.2");
+  assert.equal(result.accounts.status, "ok");
+  assert.equal(result.client.status, "info");
+  assert.equal(result.domesticDb.status, "ok");
+  assert.equal(result.internationalDb.status, "info");
+  assert.equal(result.githubCli.status, "ok");
+  assert.equal(result.githubApi.status, "ok");
+  const problem = evaluateChecks("desktop", snapshot, {
+    ...native, store: "inaccessible", domesticDb: "empty", internationalDb: "inaccessible", githubCli: "missing",
+  }, "unconfirmed");
+  for (const key of ["store", "domesticDb", "internationalDb", "githubApi"]) {
+    assert.equal(problem[key].status, "attention");
+  }
+  assert.equal(problem.githubCli.status, "info");
+});
+
+test("neither preview nor UI receives arbitrary native strings, paths, error details or account information", () => {
+  const secret = "private-data@invalid.test";
+  const result = evaluateChecks("desktop", {
+    ...snapshot, status: { appPath: secret, authFile: secret, version: "1.8.1\n" + secret },
+    accounts: [{ id: secret, phoneNote: secret, email: secret, note: secret }], error: secret,
+  }, {
+    version: "1.8.2-" + secret, os: "windows", osVersion: "26100 " + secret,
+    store: secret, domesticDb: secret, githubCli: secret, raw: secret,
+  }, "skipped");
+  assert.equal(result.app.status, "unknown");
+  assert.equal(result.system.status, "unknown");
+  assert.equal(result.accounts.status, "attention");
+  assert.equal(result.githubCli.status, "unknown");
+  assert.ok(!JSON.stringify(result).includes(secret));
+  assert.ok(!diagnosticReport({ ...result, raw: secret }).includes(secret));
+  assert.equal(diagnosticReport(result).split("\n").length, 1 + checkIds.length);
+});
+
+test("cached account state never conflates revocation, API rejection and absent snapshots", () => {
+  const evaluate = accounts => evaluateChecks("desktop", { ...snapshot, accounts }, native, "skipped").accounts;
+  assert.equal(evaluate([]).status, "unknown");
+  assert.equal(evaluate([{}]).status, "unknown");
+  assert.equal(evaluate([{ needsRelogin: false, credentialsEncrypted: true }]).status, "ok");
+  const revoked = evaluate([{ sessionRevoked: true }]);
+  const rejected = evaluate([{ apiRefreshRejected: true }]);
+  assert.equal(revoked.status, "attention");
+  assert.equal(rejected.status, "attention");
+  assert.notEqual(rejected.detail, revoked.detail);
+});
+
+test("demo skips all local probes and network, web and mobile never invoke native checks", async t => {
+  const network = t.mock.method(globalThis, "fetch", async () => ({ ok: true }));
+  const nativeCheck = t.mock.fn(async () => native);
+  for (const host of ["web", "mobile", "demo"]) {
+    const result = await runDiagnostics(host, host === "demo", new AbortController(), nativeCheck, () => snapshot);
+    assert.equal(result.githubApi.status, "info");
+    assert.equal(result.domesticDb.status, "unknown");
+    if (host === "demo") assert.equal(result.app.status, "unknown");
+  }
+  assert.equal(network.mock.callCount(), 0);
+  assert.equal(nativeCheck.mock.callCount(), 0);
+});
+
+test("only an explicit opt-in sends an anonymous HEAD, native failure still yields partial results", async t => {
+  const network = t.mock.method(globalThis, "fetch", async () => ({ ok: true }));
+  const failed = () => { throw new Error("private-failure"); };
+  const run = enabled => runDiagnostics("desktop", enabled, new AbortController(), failed, () => snapshot);
+  const local = await run(false);
+  assert.equal(local.githubApi.status, "info");
+  assert.equal(network.mock.callCount(), 0);
+  const result = await run(true);
+  assert.equal(result.githubApi.status, "ok");
+  assert.equal(result.store.status, "unknown");
+  assert.equal(result.app.value, "v1.8.1");
+  assert.ok(!diagnosticReport(result).includes("private-failure"));
+  assert.equal(network.mock.callCount(), 1);
+  const [url, options] = network.mock.calls[0].arguments;
+  assert.equal(url, "https://api.github.com/");
+  assert.equal(options.method, "HEAD");
+  assert.equal(options.credentials, "omit");
+  assert.equal(options.referrerPolicy, "no-referrer");
+  assert.equal(options.redirect, "error");
+  assert.equal(options.body, undefined);
+  assert.equal(options.headers, undefined);
+});
+
+test("abort unblocks slow probes without reporting a false pass", async t => {
+  const hang = () => new Promise(() => {});
+  t.mock.method(globalThis, "fetch", hang);
+  const controller = new AbortController();
+  const pending = runDiagnostics("desktop", true, controller, hang, () => snapshot);
+  controller.abort();
+  const result = await pending;
+  assert.equal(result.githubApi.status, "attention");
+  assert.equal(result.store.status, "unknown");
+  assert.equal(result.accounts.status, "ok");
+});
+
+test("all diagnostic messages have an English translation", () => {
+  for (const file of ["src/lib/diagnostics.ts", "src/pages/DiagnosticsPage.tsx"]) {
+    const source = readFileSync(file, "utf8");
+    for (const [, message] of source.matchAll(/"([^"\n]*[\u4e00-\u9fff][^"\n]*)"/g)) {
+      assert.ok(diagnosticsEnglish[message], message);
+    }
+  }
+});

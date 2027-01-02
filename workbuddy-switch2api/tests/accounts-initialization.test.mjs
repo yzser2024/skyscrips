@@ -1,1 +1,82 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBkZWZlcnJlZCwgbG9hZEZyb250ZW5kLCBzZXR0bGUgfSBmcm9tICIuL2hlbHBlcnMvZnJvbnRlbmQtZml4dHVyZS5tanMiOwoKYXN5bmMgZnVuY3Rpb24gc2V0dXAodCkgewogIGNvbnN0IGZpeHR1cmUgPSBhd2FpdCBsb2FkRnJvbnRlbmQodCk7CiAgY29uc3QgbGlzdCA9IGRlZmVycmVkKCk7CiAgZml4dHVyZS5tb2NrQXBpKCJnZXRTdGF0dXMiLCBhc3luYyAoKSA9PiAoeyBydW5uaW5nOiBmYWxzZSB9KSk7CiAgZml4dHVyZS5tb2NrQXBpKCJnZXRBY2NvdW50cyIsICgpID0+IGxpc3QucHJvbWlzZSk7CiAgY29uc3QgZHJpdmVyID0gZml4dHVyZS5jcmVhdGVIb29rRHJpdmVyKGZpeHR1cmUuQWNjb3VudHNQYWdlKTsKICBjb25zdCByZW5kZXIgPSAoKSA9PiB7IGRyaXZlci5yZW5kZXIoKTsgZHJpdmVyLmNvbW1pdCgpOyB9OwogIGNvbnN0IGltcG9ydHMgPSAoKSA9PiBmaXh0dXJlLmNhbGxzLmZpbHRlcigoeyBuYW1lIH0pID0+IG5hbWUgPT09ICJpbXBvcnRMb2NhbEFsbEVkaXRpb25zIik7CiAgcmV0dXJuIHsgLi4uZml4dHVyZSwgbGlzdCwgZHJpdmVyLCByZW5kZXIsIGltcG9ydHMgfTsKfQoKdGVzdCgiZW1wdHkgYWNjb3VudCBsb29rdXAgbmV2ZXIgcmVhZHMgZGVza3RvcCBhdXRoIG9yIHBlcnNpc3RzIGltcG9ydHMsIGluY2x1ZGluZyBTdHJpY3RNb2RlIGVmZmVjdCByZXBsYXkiLCBhc3luYyAodCkgPT4gewogIGNvbnN0IHsgcmVuZGVyLCBsaXN0LCBkcml2ZXIsIGltcG9ydHMsIGNhbGxzIH0gPSBhd2FpdCBzZXR1cCh0KTsKICByZW5kZXIoKTsKICBkcml2ZXIucmVwbGF5RWZmZWN0cygpOwogIGFzc2VydC5lcXVhbChpbXBvcnRzKCkubGVuZ3RoLCAwKTsKICBsaXN0LnJlc29sdmUoeyBhY2NvdW50czogW10gfSk7CiAgYXdhaXQgc2V0dGxlKCk7CiAgcmVuZGVyKCk7CiAgZHJpdmVyLnJlcGxheUVmZmVjdHMoKTsKICBhd2FpdCBzZXR0bGUoKTsKICByZW5kZXIoKTsKICBhc3NlcnQuZXF1YWwoaW1wb3J0cygpLmxlbmd0aCwgMCwgImRlc2t0b3AgY3JlZGVudGlhbHMgcmVxdWlyZSBhbiBleHBsaWNpdCB1c2VyIGFjdGlvbiIpOwogIGFzc2VydC5lcXVhbChjYWxscy5zb21lKCh7IG5hbWUgfSkgPT4gbmFtZSA9PT0gImltcG9ydExvY2FsIiksIGZhbHNlKTsKfSk7Cgp0ZXN0KCJleHBsaWNpdCBsb2NhbCBpbXBvcnQgY29udGludWVzIHRvIHBhc3MgdGhlIHNlbGVjdGVkIGVkaXRpb24iLCBhc3luYyAodCkgPT4gewogIGNvbnN0IHsgbGlzdCwgY2FsbHMsIG1vY2tBcGksIHN0b3JlIH0gPSBhd2FpdCBzZXR1cCh0KTsKICBsaXN0LnJlc29sdmUoeyBhY2NvdW50czogW10gfSk7CiAgYXdhaXQgc2V0dGxlKCk7CiAgbW9ja0FwaSgiaW1wb3J0TG9jYWwiLCBhc3luYyAoZWRpdGlvbikgPT4gKHsgYWNjb3VudDogeyBpZDogImV4cGxpY2l0LWltcG9ydCIsIGVkaXRpb24gfSB9KSk7CiAgYXNzZXJ0LmVxdWFsKGNhbGxzLmZpbHRlcigoeyBuYW1lIH0pID0+IG5hbWUgPT09ICJpbXBvcnRMb2NhbCIpLmxlbmd0aCwgMCk7CiAgY29uc3QgaW1wb3J0ZWQgPSBhd2FpdCBzdG9yZS5nZXRTdGF0ZSgpLmltcG9ydExvY2FsKCJpbnRlcm5hdGlvbmFsIik7CiAgYXNzZXJ0LmVxdWFsKGltcG9ydGVkLmVkaXRpb24sICJpbnRlcm5hdGlvbmFsIik7CiAgYXNzZXJ0LmVxdWFsKGNhbGxzLmZpbHRlcigoeyBuYW1lIH0pID0+IG5hbWUgPT09ICJpbXBvcnRMb2NhbCIpLmxlbmd0aCwgMSk7CiAgYXNzZXJ0LmVxdWFsKGNhbGxzLmZpbmQoKHsgbmFtZSB9KSA9PiBuYW1lID09PSAiaW1wb3J0TG9jYWwiKS5hcmdzWzBdLCAiaW50ZXJuYXRpb25hbCIpOwp9KTsKCnRlc3QoImEgZmFpbGVkIGluaXRpYWwgYWNjb3VudCBsb29rdXAgbXVzdCBub3QgYmUgdHJlYXRlZCBhcyBhbiBlbXB0eSBhY2NvdW50IGxpYnJhcnkiLCBhc3luYyAodCkgPT4gewogIGNvbnN0IHsgcmVuZGVyLCBsaXN0LCBpbXBvcnRzLCBzdG9yZSB9ID0gYXdhaXQgc2V0dXAodCk7CiAgcmVuZGVyKCk7CiAgbGlzdC5yZWplY3QobmV3IEVycm9yKCJvZmZsaW5lIikpOwogIGF3YWl0IHNldHRsZSgpOwogIHJlbmRlcigpOwogIGF3YWl0IHNldHRsZSgpOwogIGFzc2VydC5lcXVhbChzdG9yZS5nZXRTdGF0ZSgpLmVycm9yLCAib2ZmbGluZSIpOwogIGFzc2VydC5lcXVhbChpbXBvcnRzKCkubGVuZ3RoLCAwKTsKfSk7Cgp0ZXN0KCJsZWF2aW5nIHRoZSBhY2NvdW50IHJvdXRlIHdoaWxlIGluaXRpYWxpemF0aW9uIGlzIHBlbmRpbmcgcHJldmVudHMgYSBsYXRlIGF1dG8taW1wb3J0IiwgYXN5bmMgKHQpID0+IHsKICBjb25zdCB7IHJlbmRlciwgbGlzdCwgZHJpdmVyLCBpbXBvcnRzIH0gPSBhd2FpdCBzZXR1cCh0KTsKICByZW5kZXIoKTsKICBkcml2ZXIudW5tb3VudCgpOwogIGxpc3QucmVzb2x2ZSh7IGFjY291bnRzOiBbXSB9KTsKICBhd2FpdCBzZXR0bGUoKTsKICBhc3NlcnQuZXF1YWwoaW1wb3J0cygpLmxlbmd0aCwgMCk7Cn0pOwoKdGVzdCgiYSByZW1vdW50ZWQgcGFnZSB3YWl0cyBmb3IgYSBmcmVzaCBsb29rdXAgZXZlbiB3aGVuIHRoZSBwcmV2aW91cyB2aXNpdCBsZWZ0IGFuIGVtcHR5IHN0b3JlIiwgYXN5bmMgKHQpID0+IHsKICBjb25zdCB7IHJlbmRlciwgbGlzdCwgaW1wb3J0cywgZHJpdmVyLCBtb2NrQXBpLCBjcmVhdGVIb29rRHJpdmVyLCBBY2NvdW50c1BhZ2UgfSA9IGF3YWl0IHNldHVwKHQpOwogIHJlbmRlcigpOwogIGxpc3QucmVqZWN0KG5ldyBFcnJvcigiZmlyc3QgdmlzaXQgb2ZmbGluZSIpKTsKICBhd2FpdCBzZXR0bGUoKTsKICByZW5kZXIoKTsKICBkcml2ZXIudW5tb3VudCgpOwoKICBjb25zdCBmcmVzaExpc3QgPSBkZWZlcnJlZCgpOwogIG1vY2tBcGkoImdldEFjY291bnRzIiwgKCkgPT4gZnJlc2hMaXN0LnByb21pc2UpOwogIGNvbnN0IHJlbW91bnRlZCA9IGNyZWF0ZUhvb2tEcml2ZXIoQWNjb3VudHNQYWdlKTsKICByZW1vdW50ZWQucmVuZGVyKCk7CiAgcmVtb3VudGVkLmNvbW1pdCgpOwogIGFzc2VydC5lcXVhbChpbXBvcnRzKCkubGVuZ3RoLCAwKTsKICBmcmVzaExpc3QucmVzb2x2ZSh7IGFjY291bnRzOiBbeyBpZDogImV4dGVybmFsLWFjY291bnQiIH1dIH0pOwogIGF3YWl0IHNldHRsZSgpOwogIHJlbW91bnRlZC5yZW5kZXIoKTsKICByZW1vdW50ZWQuY29tbWl0KCk7CiAgYXNzZXJ0LmVxdWFsKGltcG9ydHMoKS5sZW5ndGgsIDApOwp9KTsK
+import assert from "node:assert/strict";
+import test from "node:test";
+import { deferred, loadFrontend, settle } from "./helpers/frontend-fixture.mjs";
+
+async function setup(t) {
+  const fixture = await loadFrontend(t);
+  const list = deferred();
+  fixture.mockApi("getStatus", async () => ({ running: false }));
+  fixture.mockApi("getAccounts", () => list.promise);
+  const driver = fixture.createHookDriver(fixture.AccountsPage);
+  const render = () => { driver.render(); driver.commit(); };
+  const imports = () => fixture.calls.filter(({ name }) => name === "importLocalAllEditions");
+  return { ...fixture, list, driver, render, imports };
+}
+
+test("empty account lookup never reads desktop auth or persists imports, including StrictMode effect replay", async (t) => {
+  const { render, list, driver, imports, calls } = await setup(t);
+  render();
+  driver.replayEffects();
+  assert.equal(imports().length, 0);
+  list.resolve({ accounts: [] });
+  await settle();
+  render();
+  driver.replayEffects();
+  await settle();
+  render();
+  assert.equal(imports().length, 0, "desktop credentials require an explicit user action");
+  assert.equal(calls.some(({ name }) => name === "importLocal"), false);
+});
+
+test("explicit local import continues to pass the selected edition", async (t) => {
+  const { list, calls, mockApi, store } = await setup(t);
+  list.resolve({ accounts: [] });
+  await settle();
+  mockApi("importLocal", async (edition) => ({ account: { id: "explicit-import", edition } }));
+  assert.equal(calls.filter(({ name }) => name === "importLocal").length, 0);
+  const imported = await store.getState().importLocal("international");
+  assert.equal(imported.edition, "international");
+  assert.equal(calls.filter(({ name }) => name === "importLocal").length, 1);
+  assert.equal(calls.find(({ name }) => name === "importLocal").args[0], "international");
+});
+
+test("a failed initial account lookup must not be treated as an empty account library", async (t) => {
+  const { render, list, imports, store } = await setup(t);
+  render();
+  list.reject(new Error("offline"));
+  await settle();
+  render();
+  await settle();
+  assert.equal(store.getState().error, "offline");
+  assert.equal(imports().length, 0);
+});
+
+test("leaving the account route while initialization is pending prevents a late auto-import", async (t) => {
+  const { render, list, driver, imports } = await setup(t);
+  render();
+  driver.unmount();
+  list.resolve({ accounts: [] });
+  await settle();
+  assert.equal(imports().length, 0);
+});
+
+test("a remounted page waits for a fresh lookup even when the previous visit left an empty store", async (t) => {
+  const { render, list, imports, driver, mockApi, createHookDriver, AccountsPage } = await setup(t);
+  render();
+  list.reject(new Error("first visit offline"));
+  await settle();
+  render();
+  driver.unmount();
+
+  const freshList = deferred();
+  mockApi("getAccounts", () => freshList.promise);
+  const remounted = createHookDriver(AccountsPage);
+  remounted.render();
+  remounted.commit();
+  assert.equal(imports().length, 0);
+  freshList.resolve({ accounts: [{ id: "external-account" }] });
+  await settle();
+  remounted.render();
+  remounted.commit();
+  assert.equal(imports().length, 0);
+});

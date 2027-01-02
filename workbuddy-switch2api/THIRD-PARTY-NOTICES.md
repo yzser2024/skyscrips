@@ -1,1 +1,30 @@
-IyBUaGlyZC1wYXJ0eSBub3RpY2VzCgrmnKzku5PlupPku6UgW01JVCDorrjlj69dKC4vTElDRU5TRSnlj5HluIPjgILkuIvliJfpobnnm67nmoTniYjmnYPlo7DmmI7kuI7orrjlj6/mnaHmrL7kuIDlubbpgILnlKjjgIIKCiMjIGNoYW5nZXhiYy93b3JrYnVkZHktc3dpdGNoCgotIOS7k+W6k++8mmh0dHBzOi8vZ2l0aHViLmNvbS9jaGFuZ2V4YmMvd29ya2J1ZGR5LXN3aXRjaAotIOiuuOWPr++8mk1JVAotIOivtOaYju+8mui0puWPt+WIh+aNouOAgeenr+WIhuS4jiBUb2tlbiDnu5/orqHjgIHoh6rliqjnrb7liLDjgIHoh6rliqjova7mjaLnrYnnu53lpKfpg6jliIblip/og73nmoTkuIrmuLjkvZzogIXjgIIKICDmnKzku5PlupPlnKjmraTkuYvkuIrlgZrkuobmlLnpgKDkuI7mianlsZXvvIhBUEkg5Y+N5Luj44CB6LSm5Y+35YiG57uE44CB5Y+N5Luj55So6YeP57uf6K6h44CB5Zu95YaF54mIIC8g5Zu96ZmF54mI5Y+M5qGj5L2N77yJ44CCCgojIyBIYXJ2ZXktV2lsbC93b3JrYnVkZHktdG9vbHMKCi0g5LuT5bqT77yaaHR0cHM6Ly9naXRodWIuY29tL0hhcnZleS1XaWxsL3dvcmtidWRkeS10b29scwotIOiuuOWPr++8mk1JVAotIOivtOaYju+8muWbvemZheeJiO+8iFdvcmtCdWRkeSBBSe+8ieeahOaVsOaNruebruW9leWIkuWIhuS4juWuouaIt+erryBgYWNjb3VudC1zbmFwc2hvdC5qc29uYAogIOWIh+aNouacuuWItuWPguiAg+WFtiBgY29yZS9lZGl0aW9ucy5weWAg5LiOIGBjb3JlL2FjY291bnRzLnB5YOOAguebuOWFs+S7o+eggeS4uioq54us56uL6YeN5YaZKirvvIwKICDmnKrlpI3liLblhbbmupDnoIHjgIIKCiMjIOWFtuWug+S+nei1lgoK6L+Q6KGM5pe25LiO5p6E5bu65L6d6LWW77yIVGF1cmnjgIFSZWFjdOOAgWF4dW3jgIFyZXF3ZXN044CBcnVzcWxpdGUg562J77yJ5ZCE6Ieq6YG15b6q5YW26Ieq6Lqr6K645Y+v77yMCuWujOaVtOa4heWNleingSBgQ2FyZ28ubG9ja2Ag5LiOIGBwYWNrYWdlLWxvY2suanNvbmDjgIIKCi0tLQoKPiAqKuWFs+S6juacrOaWh+S7tueahOW/heimgeaApyoq77ya56ys5LiJ5pa55aOw5piOKirkuI3lhpnlnKggYExJQ0VOU0VgIOmHjCoq44CCCj4gR2l0SHViIOeahOiuuOWPr+ivgeivhuWIq+WZqOimgeaxgiBgTElDRU5TRWAg5piv5qCH5YeG6K645Y+v5q2j5paH77yM5Zyo5q2j5paH5Lit6Ze05o+S5YWl6Ieq5a6a5LmJ5q616JC9Cj4g5Lya6K6p5pW05Liq5LuT5bqT6KKr5Yik5a6a5Li6IGBPdGhlcmAgLyBgTk9BU1NFUlRJT05g77yI6ICM5LiN5pivIE1JVO+8ieOAggo+IOaJgOS7peesrOS4ieaWueWjsOaYjuaUvuWcqOacrOaWh+S7tu+8jOeUsSBSRUFETUUg55qE44CM6K645Y+v44CN5LiA6IqC5byV55So44CCCg==
+# Third-party notices
+
+本仓库以 [MIT 许可](./LICENSE)发布。下列项目的版权声明与许可条款一并适用。
+
+## changexbc/workbuddy-switch
+
+- 仓库：https://github.com/changexbc/workbuddy-switch
+- 许可：MIT
+- 说明：账号切换、积分与 Token 统计、自动签到、自动轮换等绝大部分功能的上游作者。
+  本仓库在此之上做了改造与扩展（API 反代、账号分组、反代用量统计、国内版 / 国际版双档位）。
+
+## Harvey-Will/workbuddy-tools
+
+- 仓库：https://github.com/Harvey-Will/workbuddy-tools
+- 许可：MIT
+- 说明：国际版（WorkBuddy AI）的数据目录划分与客户端 `account-snapshot.json`
+  切换机制参考其 `core/editions.py` 与 `core/accounts.py`。相关代码为**独立重写**，
+  未复制其源码。
+
+## 其它依赖
+
+运行时与构建依赖（Tauri、React、axum、reqwest、rusqlite 等）各自遵循其自身许可，
+完整清单见 `Cargo.lock` 与 `package-lock.json`。
+
+---
+
+> **关于本文件的必要性**：第三方声明**不写在 `LICENSE` 里**。
+> GitHub 的许可证识别器要求 `LICENSE` 是标准许可正文，在正文中间插入自定义段落
+> 会让整个仓库被判定为 `Other` / `NOASSERTION`（而不是 MIT）。
+> 所以第三方声明放在本文件，由 README 的「许可」一节引用。

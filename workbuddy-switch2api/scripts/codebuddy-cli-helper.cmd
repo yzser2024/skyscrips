@@ -1,1 +1,7 @@
-OjsgZXhlYyBub2RlICIkKGRpcm5hbWUgIiQwIikvaGVscGVyLmNqcyIgIiRAIgpAZWNobyBvZmYKcmVtIFdpbmRvd3MgQ29kZUJ1ZGR5IENMSSBhcGlLZXlIZWxwZXIgZm9yIHdiLXN3aXRjaC4KcmVtIOaguOW/g+mAu+i+keWcqCBoZWxwZXIuY2pz77yb5pys5paH5Lu25Y+q5piv5ZCv5Yqo6Lez5p2/44CCCnJlbSDpppbooYzmmK8gYmFzaC9jbWQg5Y+M5YW85a6555qEIHBvbHlnbG9077yaR2l0IEJhc2gg5LiL55SxIGJhc2gg5omn6KGM5bm2IGV4ZWMgbm9kZe+8jApyZW0gUG93ZXJTaGVsbC9jbWQg5LiL6KKr5b2T5L2c5qCH562+6Lez6L+H77yM6LWw5LiL6Z2i6L+Z6KGM44CCCm5vZGUgIiV+ZHAwaGVscGVyLmNqcyIgJSoK
+:; exec node "$(dirname "$0")/helper.cjs" "$@"
+@echo off
+rem Windows CodeBuddy CLI apiKeyHelper for wb-switch.
+rem 核心逻辑在 helper.cjs；本文件只是启动跳板。
+rem 首行是 bash/cmd 双兼容的 polyglot：Git Bash 下由 bash 执行并 exec node，
+rem PowerShell/cmd 下被当作标签跳过，走下面这行。
+node "%~dp0helper.cjs" %*

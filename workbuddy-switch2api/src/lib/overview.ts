@@ -1,1 +1,48 @@
-aW1wb3J0IHsgY29kaW5nUmVwb3J0LCB0eXBlIFJlcG9ydFNuYXBzaG90LCB0eXBlIFJlcG9ydFNvdXJjZSB9IGZyb20gIi4vY29kaW5nLXJlcG9ydCI7CmltcG9ydCB7IGRhdGVLZXksIHJhbmdlQm91bmRzLCBzY2FuRGF0ZUtleSwgc3RhdHNEYXRlS2V5IH0gZnJvbSAiLi9zdGF0cy1yYW5nZSI7CmltcG9ydCB0eXBlIHsgQWNjb3VudE1ldGEsIENyZWRpdFN0YXRpc3RpY3MgfSBmcm9tICIuL3R5cGVzIjsKCmV4cG9ydCBmdW5jdGlvbiBhY3Rpdml0eVRyZW5kKHNuYXBzaG90OiBSZXBvcnRTbmFwc2hvdCwgc291cmNlOiBSZXBvcnRTb3VyY2UsIGRheXM6IDcgfCAzMCkgewogIGNvbnN0IG5vdyA9IG5ldyBEYXRlKHNjYW5EYXRlS2V5KHNuYXBzaG90KSArICJUMTI6MDA6MDAiKTsKICBjb25zdCByYW5nZSA9IHJhbmdlQm91bmRzKGRheXMgPT09IDcgPyAiN2QiIDogIjMwZCIsIG5vdyk7CiAgY29uc3QgcmVwb3J0ID0gY29kaW5nUmVwb3J0KHNuYXBzaG90LCBzb3VyY2UsIHJhbmdlKTsKICBpZiAoIXJlcG9ydCkgcmV0dXJuIG51bGw7CiAgY29uc3QgY3Vyc29yID0gbmV3IERhdGUocmFuZ2Uuc3RhcnQgKyAiVDEyOjAwOjAwIik7CiAgY29uc3QgcG9pbnRzID0gcmVwb3J0LmJhcnMubWFwKHZhbHVlID0+IHsKICAgIGNvbnN0IGRhdGUgPSBkYXRlS2V5KGN1cnNvcik7CiAgICBjdXJzb3Iuc2V0RGF0ZShjdXJzb3IuZ2V0RGF0ZSgpICsgMSk7CiAgICByZXR1cm4geyBkYXRlLCB2YWx1ZSB9OwogIH0pOwogIHJldHVybiB7IC4uLnJlcG9ydCwgcG9pbnRzIH07Cn0KCmV4cG9ydCBmdW5jdGlvbiBhY2NvdW50U3VtbWFyeShhY2NvdW50czogQWNjb3VudE1ldGFbXSkgewogIGxldCBpbnRlcm5hdGlvbmFsID0gMDsKICBsZXQgYXR0ZW50aW9uID0gMDsKICBsZXQgZW5jcnlwdGVkID0gMDsKICBmb3IgKGNvbnN0IGFjY291bnQgb2YgYWNjb3VudHMpIHsKICAgIGlmIChhY2NvdW50LmVkaXRpb24gPT09ICJpbnRlcm5hdGlvbmFsIikgaW50ZXJuYXRpb25hbCsrOwogICAgaWYgKGFjY291bnQubmVlZHNSZWxvZ2luIHx8IGFjY291bnQuc2Vzc2lvblJldm9rZWQgfHwgYWNjb3VudC5hcGlSZWZyZXNoUmVqZWN0ZWQpIGF0dGVudGlvbisrOwogICAgZWxzZSBpZiAoYWNjb3VudC5jcmVkZW50aWFsc0VuY3J5cHRlZCkgZW5jcnlwdGVkKys7CiAgfQogIHJldHVybiB7IGNvdW50OiBhY2NvdW50cy5sZW5ndGgsIGRvbWVzdGljOiBhY2NvdW50cy5sZW5ndGggLSBpbnRlcm5hdGlvbmFsLCBpbnRlcm5hdGlvbmFsLCBhdHRlbnRpb24sIGVuY3J5cHRlZCB9Owp9CgovLyBPbmx5IHJldGFpbiBhZ2dyZWdhdGUgZmlndXJlcy4gQSBtaXNzaW5nIG9ic2VydmF0aW9uIGlzIGRpZmZlcmVudCBmcm9tIGEgcmVjb3JkZWQgemVyby4KZXhwb3J0IGZ1bmN0aW9uIGNyZWRpdFNuYXBzaG90KHN0YXRzOiBDcmVkaXRTdGF0aXN0aWNzLCBub3c6IERhdGUpIHsKICBjb25zdCB0b2RheSA9IHN0YXRzRGF0ZUtleShub3cuZ2V0VGltZSgpLCBzdGF0cy51dGNPZmZzZXRNaW51dGVzKTsKICBjb25zdCBvZmZpY2lhbCA9IHN0YXRzLm9mZmljaWFsVXNhZ2U7CiAgY29uc3QgdXNlT2ZmaWNpYWwgPSBvZmZpY2lhbD8uc3RhdHVzID09PSAiY29tcGxldGUiICYmIG9mZmljaWFsLnJhbmdlU3RhcnQgPD0gdG9kYXkgJiYgb2ZmaWNpYWwucmFuZ2VFbmQgPj0gdG9kYXk7CiAgY29uc3QgdXNhZ2UgPSAodXNlT2ZmaWNpYWwgPyBvZmZpY2lhbC5kYWlseSA6IHN0YXRzLmRhaWx5KS5maW5kKGRheSA9PiBkYXkuZGF0ZSA9PT0gdG9kYXkpPy51c2FnZTsKICBjb25zdCBjdXJyZW50QWNjb3VudHMgPSBzdGF0cy5hY2NvdW50cy5maWx0ZXIocm93ID0+IHJvdy5pc0N1cnJlbnQpOwogIGNvbnN0IGJhbGFuY2VzID0gY3VycmVudEFjY291bnRzLmZpbHRlcihyb3cgPT4gcm93Lmxhc3RTbmFwc2hvdEF0ICE9IG51bGwgJiYgcm93Lmxhc3RTbmFwc2hvdEF0ID4gMCAmJiByb3cubGFzdFNuYXBzaG90QXQgPD0gbm93LmdldFRpbWUoKSAmJgogICAgcm93LmN1cnJlbnRSZW1haW5pbmcgIT0gbnVsbCAmJiBOdW1iZXIuaXNGaW5pdGUocm93LmN1cnJlbnRSZW1haW5pbmcpICYmIHJvdy5jdXJyZW50UmVtYWluaW5nID49IDApOwogIHJldHVybiB7CiAgICByZW1haW5pbmc6IGJhbGFuY2VzLmxlbmd0aCA/IGJhbGFuY2VzLnJlZHVjZSgoc3VtLCByb3cpID0+IHN1bSArIHJvdy5jdXJyZW50UmVtYWluaW5nISwgMCkgOiBudWxsLAogICAga25vd246IGJhbGFuY2VzLmxlbmd0aCwKICAgIGFjY291bnRzOiBjdXJyZW50QWNjb3VudHMubGVuZ3RoLAogICAgdXNhZ2U6IHVzYWdlICE9IG51bGwgJiYgTnVtYmVyLmlzRmluaXRlKHVzYWdlKSAmJiB1c2FnZSA+PSAwID8gdXNhZ2UgOiBudWxsLAogICAgb2ZmaWNpYWw6IHVzZU9mZmljaWFsLAogICAgb2xkZXN0OiBiYWxhbmNlcy5sZW5ndGggPyBNYXRoLm1pbiguLi5iYWxhbmNlcy5tYXAocm93ID0+IHJvdy5sYXN0U25hcHNob3RBdCEpKSA6IG51bGwsCiAgfTsKfQo=
+import { codingReport, type ReportSnapshot, type ReportSource } from "./coding-report";
+import { dateKey, rangeBounds, scanDateKey, statsDateKey } from "./stats-range";
+import type { AccountMeta, CreditStatistics } from "./types";
+
+export function activityTrend(snapshot: ReportSnapshot, source: ReportSource, days: 7 | 30) {
+  const now = new Date(scanDateKey(snapshot) + "T12:00:00");
+  const range = rangeBounds(days === 7 ? "7d" : "30d", now);
+  const report = codingReport(snapshot, source, range);
+  if (!report) return null;
+  const cursor = new Date(range.start + "T12:00:00");
+  const points = report.bars.map(value => {
+    const date = dateKey(cursor);
+    cursor.setDate(cursor.getDate() + 1);
+    return { date, value };
+  });
+  return { ...report, points };
+}
+
+export function accountSummary(accounts: AccountMeta[]) {
+  let international = 0;
+  let attention = 0;
+  let encrypted = 0;
+  for (const account of accounts) {
+    if (account.edition === "international") international++;
+    if (account.needsRelogin || account.sessionRevoked || account.apiRefreshRejected) attention++;
+    else if (account.credentialsEncrypted) encrypted++;
+  }
+  return { count: accounts.length, domestic: accounts.length - international, international, attention, encrypted };
+}
+
+// Only retain aggregate figures. A missing observation is different from a recorded zero.
+export function creditSnapshot(stats: CreditStatistics, now: Date) {
+  const today = statsDateKey(now.getTime(), stats.utcOffsetMinutes);
+  const official = stats.officialUsage;
+  const useOfficial = official?.status === "complete" && official.rangeStart <= today && official.rangeEnd >= today;
+  const usage = (useOfficial ? official.daily : stats.daily).find(day => day.date === today)?.usage;
+  const currentAccounts = stats.accounts.filter(row => row.isCurrent);
+  const balances = currentAccounts.filter(row => row.lastSnapshotAt != null && row.lastSnapshotAt > 0 && row.lastSnapshotAt <= now.getTime() &&
+    row.currentRemaining != null && Number.isFinite(row.currentRemaining) && row.currentRemaining >= 0);
+  return {
+    remaining: balances.length ? balances.reduce((sum, row) => sum + row.currentRemaining!, 0) : null,
+    known: balances.length,
+    accounts: currentAccounts.length,
+    usage: usage != null && Number.isFinite(usage) && usage >= 0 ? usage : null,
+    official: useOfficial,
+    oldest: balances.length ? Math.min(...balances.map(row => row.lastSnapshotAt!)) : null,
+  };
+}

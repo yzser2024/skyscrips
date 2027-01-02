@@ -1,1 +1,73 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHNyYyA9IGZpbGVVUkxUb1BhdGgobmV3IFVSTCgiLi4vc3JjIiwgaW1wb3J0Lm1ldGEudXJsKSkucmVwbGFjZUFsbCgiXFwiLCAiLyIpOwpjb25zdCB7IG1vZHVsZTogeyB0b2tlblJhbmdlU3RhdHMgfSB9ID0gYXdhaXQgcnVubmVySW1wb3J0KCIuL3NyYy9wYWdlcy9Ub2tlblN0YXRzUGFnZS50c3giLCB7CiAgY29uZmlnRmlsZTogZmFsc2UsCiAgZW52RmlsZTogZmFsc2UsCiAgLy8gT25seSBleGVyY2lzZSB0aGUgcGFnZSdzIHB1cmUgY2FsY3VsYXRpb25zLCB3aXRob3V0IGxvYWRpbmcgdGhlIGRlc2t0b3AgQVBJLgogIHJlc29sdmU6IHsgYWxpYXM6IHsgIkAvbGliL2FwaSI6IGAke3NyY30vbGliL3R5cGVzLnRzYCwgIkAiOiBzcmMgfSB9LAp9KTsKCmNvbnN0IGJvdW5kcyA9IHsgc3RhcnQ6ICIyMDI2LTAzLTA3IiwgZW5kOiAiMjAyNi0wMy0wOSIgfTsKZnVuY3Rpb24gZGF5KGtleSwgaW5wdXQsIGNhY2hlUmVhZCA9IDApIHsKICByZXR1cm4gewogICAga2V5LCBpbnB1dCwgY2FjaGVSZWFkLCB1bmNhY2hlZElucHV0OiBpbnB1dCAtIGNhY2hlUmVhZCwgb3V0cHV0OiAyLCBjYWNoZVdyaXRlOiAxLAogICAgcmVjb3JkczogMSwgdG90YWw6IGlucHV0ICsgMywgY2FjaGVIaXRSYXRlOiBpbnB1dCA/IGNhY2hlUmVhZCAvIGlucHV0IDogbnVsbCwKICB9Owp9Cgpjb25zdCBzb3VyY2UgPSB7CiAgZGFpbHk6IFtkYXkoIjIwMjYtMDMtMTAiLCA5OSksIGRheSgiMjAyNi0wMy0wOSIsIDMwLCA1KSwgZGF5KCIyMDI2LTAzLTA3IiwgMTAsIDUpLCBkYXkoIjIwMjYtMDItMjgiLCA5OSldLAogIG1vZGVsczogW2RheSgiYWxsIiwgMTIpLCBkYXkoIm90aGVyIiwgOTkpXSwKICBkYWlseUJ5TW9kZWw6IHsgYWxsOiBbZGF5KCIyMDI2LTAzLTA3IiwgMTIpLCBkYXkoIjIwMjYtMDMtMTAiLCA1MCldLCBvdGhlcjogW2RheSgiMjAyNi0wMi0yOCIsIDk5KV0gfSwKfTsKCnRlc3QoImNoYXJ0IGFuZCB0b3RhbHMgaW5jbHVkZSBib3RoIGxvY2FsIGJvdW5kYXJpZXMgd2l0aG91dCBjb3VudGluZyBjYWNoZSByZWFkcyB0d2ljZSIsICgpID0+IHsKICBjb25zdCB7IGNoYXJ0RGF0YSwgdG90YWxzIH0gPSB0b2tlblJhbmdlU3RhdHMoc291cmNlLCBib3VuZHMsIG51bGwpOwogIGFzc2VydC5kZWVwRXF1YWwoY2hhcnREYXRhLm1hcCgocG9pbnQpID0+IHBvaW50LmtleSksIFsiMjAyNi0wMy0wNyIsICIyMDI2LTAzLTA4IiwgIjIwMjYtMDMtMDkiXSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChjaGFydERhdGEubWFwKChwb2ludCkgPT4gcG9pbnQucmVjb3JkcyksIFsxLCB1bmRlZmluZWQsIDFdKTsKICBhc3NlcnQuZXF1YWwodG90YWxzLnRvdGFsLCA0Nik7CiAgYXNzZXJ0LmVxdWFsKHRvdGFscy5yZWNvcmRzLCAyKTsKICBhc3NlcnQuZXF1YWwodG90YWxzLmNhY2hlSGl0UmF0ZSwgMC4yNSk7Cn0pOwoKdGVzdCgiYSBtb2RlbCBuYW1lZCBhbGwgaXMgZGlzdGluY3QgZnJvbSBhbGwgbW9kZWxzIGFuZCBjYW5ub3QgaW5jbHVkZSBmdXR1cmUgdXNhZ2UiLCAoKSA9PiB7CiAgY29uc3QgeyBjaGFydERhdGEsIHRvdGFscyB9ID0gdG9rZW5SYW5nZVN0YXRzKHNvdXJjZSwgYm91bmRzLCAiYWxsIik7CiAgYXNzZXJ0LmRlZXBFcXVhbChjaGFydERhdGEubWFwKChwb2ludCkgPT4gcG9pbnQudG90YWwpLCBbMTUsIHVuZGVmaW5lZCwgdW5kZWZpbmVkXSk7CiAgYXNzZXJ0LmVxdWFsKHRvdGFscy50b3RhbCwgMTUpOwogIGFzc2VydC5lcXVhbCh0b3RhbHMucmVjb3JkcywgMSk7Cn0pOwoKdGVzdCgibm8gbW9kZWwgdXNhZ2UgaW4gcmFuZ2UgcHJvZHVjZXMgbmVpdGhlciBhIHplcm8gY2hhcnQgbm9yIGFuIGFsbC1tb2RlbCB0b3RhbCIsICgpID0+IHsKICBjb25zdCB7IGNoYXJ0RGF0YSwgdG90YWxzIH0gPSB0b2tlblJhbmdlU3RhdHMoc291cmNlLCBib3VuZHMsICJvdGhlciIpOwogIGFzc2VydC5kZWVwRXF1YWwoY2hhcnREYXRhLCBbXSk7CiAgYXNzZXJ0LmVxdWFsKHRvdGFscywgbnVsbCk7Cn0pOwoKdGVzdCgibW9kZWwgY2hvaWNlcyBtYXRjaCB0aGUgZGlzcGxheWVkIGRhdGVzIGFuZCBrZWVwIGFuIGVtcHR5IHNlbGVjdGlvbiBjbGVhcmFibGUiLCAoKSA9PiB7CiAgYXNzZXJ0LmRlZXBFcXVhbCh0b2tlblJhbmdlU3RhdHMoc291cmNlLCBib3VuZHMsIG51bGwpLm1vZGVsT3B0aW9ucywgWyJhbGwiXSk7CiAgY29uc3QgeyBtb2RlbE9wdGlvbnMsIHRvdGFscyB9ID0gdG9rZW5SYW5nZVN0YXRzKHNvdXJjZSwgYm91bmRzLCAib3RoZXIiKTsKICBhc3NlcnQuZGVlcEVxdWFsKG1vZGVsT3B0aW9ucywgWyJhbGwiLCAib3RoZXIiXSk7CiAgYXNzZXJ0LmVxdWFsKHRvdGFscywgbnVsbCk7Cn0pOwoKdGVzdCgiYSBkYXkgd2l0aCBvbmx5IHBsYWNlaG9sZGVycyBzdGF5cyBlbXB0eSBidXQgcmVhbCBjYWxscyB3aXRoIHplcm8gdG9rZW5zIGFyZSBjb3VudGVkIiwgKCkgPT4gewogIGNvbnN0IHplcm8gPSB7IC4uLmRheShib3VuZHMuc3RhcnQsIDApLCB0b3RhbDogMCwgb3V0cHV0OiAwLCBjYWNoZVdyaXRlOiAwLCByZWNvcmRzOiAwIH07CiAgY29uc3QgcGxhY2Vob2xkZXIgPSB0b2tlblJhbmdlU3RhdHMoeyAuLi5zb3VyY2UsIGRhaWx5OiBbemVyb10gfSwgYm91bmRzLCBudWxsKTsKICBhc3NlcnQuZXF1YWwocGxhY2Vob2xkZXIudG90YWxzLCBudWxsKTsKICBhc3NlcnQuZGVlcEVxdWFsKHBsYWNlaG9sZGVyLmNoYXJ0RGF0YSwgW10pOwogIGNvbnN0IGNhbGxzID0gdG9rZW5SYW5nZVN0YXRzKHsgLi4uc291cmNlLCBkYWlseTogW3sgLi4uemVybywgcmVjb3JkczogMyB9XSB9LCBib3VuZHMsIG51bGwpOwogIGFzc2VydC5lcXVhbChjYWxscy50b3RhbHMucmVjb3JkcywgMyk7CiAgYXNzZXJ0LmVxdWFsKGNhbGxzLnRvdGFscy50b3RhbCwgMCk7CiAgYXNzZXJ0LmVxdWFsKGNhbGxzLnRvdGFscy5jYWNoZUhpdFJhdGUsIG51bGwpOwp9KTsKCnRlc3QoImEgc291cmNlIHdpdGhvdXQgZGFpbHkgbW9kZWwgZGV0YWlsIHN0aWxsIHN1cHBvcnRzIGEgc2luZ2xlLWRheSBhZ2dyZWdhdGUiLCAoKSA9PiB7CiAgY29uc3QgdG9kYXkgPSB7IHN0YXJ0OiAiMjAyNi0wMy0wOSIsIGVuZDogIjIwMjYtMDMtMDkiIH07CiAgY29uc3QgeyBjaGFydERhdGEsIHRvdGFscyB9ID0gdG9rZW5SYW5nZVN0YXRzKHsgLi4uc291cmNlLCBkYWlseUJ5TW9kZWw6IHVuZGVmaW5lZCB9LCB0b2RheSwgbnVsbCk7CiAgYXNzZXJ0LmVxdWFsKGNoYXJ0RGF0YS5sZW5ndGgsIDEpOwogIGFzc2VydC5lcXVhbCh0b3RhbHMudG90YWwsIDMzKTsKfSk7Cg==
+import assert from "node:assert/strict";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+import { runnerImport } from "vite";
+
+const src = fileURLToPath(new URL("../src", import.meta.url)).replaceAll("\\", "/");
+const { module: { tokenRangeStats } } = await runnerImport("./src/pages/TokenStatsPage.tsx", {
+  configFile: false,
+  envFile: false,
+  // Only exercise the page's pure calculations, without loading the desktop API.
+  resolve: { alias: { "@/lib/api": `${src}/lib/types.ts`, "@": src } },
+});
+
+const bounds = { start: "2026-03-07", end: "2026-03-09" };
+function day(key, input, cacheRead = 0) {
+  return {
+    key, input, cacheRead, uncachedInput: input - cacheRead, output: 2, cacheWrite: 1,
+    records: 1, total: input + 3, cacheHitRate: input ? cacheRead / input : null,
+  };
+}
+
+const source = {
+  daily: [day("2026-03-10", 99), day("2026-03-09", 30, 5), day("2026-03-07", 10, 5), day("2026-02-28", 99)],
+  models: [day("all", 12), day("other", 99)],
+  dailyByModel: { all: [day("2026-03-07", 12), day("2026-03-10", 50)], other: [day("2026-02-28", 99)] },
+};
+
+test("chart and totals include both local boundaries without counting cache reads twice", () => {
+  const { chartData, totals } = tokenRangeStats(source, bounds, null);
+  assert.deepEqual(chartData.map((point) => point.key), ["2026-03-07", "2026-03-08", "2026-03-09"]);
+  assert.deepEqual(chartData.map((point) => point.records), [1, undefined, 1]);
+  assert.equal(totals.total, 46);
+  assert.equal(totals.records, 2);
+  assert.equal(totals.cacheHitRate, 0.25);
+});
+
+test("a model named all is distinct from all models and cannot include future usage", () => {
+  const { chartData, totals } = tokenRangeStats(source, bounds, "all");
+  assert.deepEqual(chartData.map((point) => point.total), [15, undefined, undefined]);
+  assert.equal(totals.total, 15);
+  assert.equal(totals.records, 1);
+});
+
+test("no model usage in range produces neither a zero chart nor an all-model total", () => {
+  const { chartData, totals } = tokenRangeStats(source, bounds, "other");
+  assert.deepEqual(chartData, []);
+  assert.equal(totals, null);
+});
+
+test("model choices match the displayed dates and keep an empty selection clearable", () => {
+  assert.deepEqual(tokenRangeStats(source, bounds, null).modelOptions, ["all"]);
+  const { modelOptions, totals } = tokenRangeStats(source, bounds, "other");
+  assert.deepEqual(modelOptions, ["all", "other"]);
+  assert.equal(totals, null);
+});
+
+test("a day with only placeholders stays empty but real calls with zero tokens are counted", () => {
+  const zero = { ...day(bounds.start, 0), total: 0, output: 0, cacheWrite: 0, records: 0 };
+  const placeholder = tokenRangeStats({ ...source, daily: [zero] }, bounds, null);
+  assert.equal(placeholder.totals, null);
+  assert.deepEqual(placeholder.chartData, []);
+  const calls = tokenRangeStats({ ...source, daily: [{ ...zero, records: 3 }] }, bounds, null);
+  assert.equal(calls.totals.records, 3);
+  assert.equal(calls.totals.total, 0);
+  assert.equal(calls.totals.cacheHitRate, null);
+});
+
+test("a source without daily model detail still supports a single-day aggregate", () => {
+  const today = { start: "2026-03-09", end: "2026-03-09" };
+  const { chartData, totals } = tokenRangeStats({ ...source, dailyByModel: undefined }, today, null);
+  assert.equal(chartData.length, 1);
+  assert.equal(totals.total, 33);
+});

@@ -1,1 +1,99 @@
-aW1wb3J0IHsgdXNlU3RhdGUsIHR5cGUgUmVmT2JqZWN0IH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBJbWFnZURvd24gfSBmcm9tICJsdWNpZGUtcmVhY3QiOwppbXBvcnQgeyB0b2FzdCB9IGZyb20gInNvbm5lciI7CmltcG9ydCB7IEJ1dHRvbiB9IGZyb20gIi4vdWkvYnV0dG9uIjsKaW1wb3J0IHsgaXNEZXNrdG9wIH0gZnJvbSAiQC9saWIvYXBpIjsKaW1wb3J0IHsgR0lUSFVCX1JFUE8gfSBmcm9tICJAL2xpYi91cGRhdGUiOwppbXBvcnQgdHlwZSB7IGFjdGl2aXR5U3VtbWFyeSB9IGZyb20gIkAvbGliL2NvbXBhbmlvbiI7CmltcG9ydCB7IGRlbW9Nb2RlRW5hYmxlZCB9IGZyb20gIkAvbGliL2RlbW8tbW9kZSI7CmltcG9ydCB7IHQgfSBmcm9tICJAL2xpYi9pMThuIjsKCnR5cGUgUmVwb3J0ID0gUmV0dXJuVHlwZTx0eXBlb2YgYWN0aXZpdHlTdW1tYXJ5PjsKCi8vIE9ubHkgZHJhdyB0aGUgaWxsdXN0cmF0aW9uIGFuZCBhZ2dyZWdhdGUgY291bnRzLiBOZXZlciBjYXB0dXJlIHRoZSBzdXJyb3VuZGluZyBhY2NvdW50IHBhZ2UuCmFzeW5jIGZ1bmN0aW9uIG1ha2VQbmcoYXJ0OiBTVkdTVkdFbGVtZW50LCByZXBvcnQ6IFJlcG9ydCkgewogIGNvbnN0IGRyYXdpbmcgPSBhcnQuY2xvbmVOb2RlKHRydWUpIGFzIFNWR1NWR0VsZW1lbnQ7CiAgZHJhd2luZy5zZXRBdHRyaWJ1dGUoIndpZHRoIiwgIjU3NiIpOwogIGRyYXdpbmcuc2V0QXR0cmlidXRlKCJoZWlnaHQiLCAiNDIwIik7CiAgZHJhd2luZy5zdHlsZS5jc3NUZXh0ID0gIi0tc3VuOiNmZmZjZGI7LS1wZWFrOiNiMGUwY2M7LS1sb3c6Izk1Y2ZiOTstLXNwYXJrOiNlZWE5MmUiOwogIGNvbnN0IGltYWdlID0gbmV3IEltYWdlKCk7CiAgaW1hZ2Uuc3JjID0gImRhdGE6aW1hZ2Uvc3ZnK3htbDtjaGFyc2V0PXV0Zi04LCIgKyBlbmNvZGVVUklDb21wb25lbnQobmV3IFhNTFNlcmlhbGl6ZXIoKS5zZXJpYWxpemVUb1N0cmluZyhkcmF3aW5nKSk7CiAgYXdhaXQgaW1hZ2UuZGVjb2RlKCk7CgogIGNvbnN0IGNhbnZhcyA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoImNhbnZhcyIpOwogIGNhbnZhcy53aWR0aCA9IDEyMDA7CiAgY2FudmFzLmhlaWdodCA9IDYzMDsKICBjb25zdCBnID0gY2FudmFzLmdldENvbnRleHQoIjJkIik7CiAgaWYgKCFnKSB0aHJvdyBuZXcgRXJyb3IoIkNhbnZhcyB1bmF2YWlsYWJsZSIpOwogIGNvbnN0IGdyYWRpZW50ID0gZy5jcmVhdGVMaW5lYXJHcmFkaWVudCgwLCAwLCAxMTAwLCA1NzApOwogIGdyYWRpZW50LmFkZENvbG9yU3RvcCgwLCAiI2YzZmFmNSIpOwogIGdyYWRpZW50LmFkZENvbG9yU3RvcCgxLCAiI2M4ZWZkYyIpOwogIGcuZmlsbFN0eWxlID0gZ3JhZGllbnQ7CiAgZy5maWxsUmVjdCgwLCAwLCAxMjAwLCA2MzApOwogIGcuZHJhd0ltYWdlKGltYWdlLCA2MjQsIDIxMCk7CiAgZy5maWxsU3R5bGUgPSAiIzA4NzY1ZiI7CiAgZy5mb250ID0gImJvbGQgMzRweCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYiOwogIGcuZmlsbFRleHQoR0lUSFVCX1JFUE8sIDcyLCA5Nik7CiAgZy5mb250ID0gImJvbGQgNjRweCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYiOwogIGcuZmlsbFN0eWxlID0gIiMxNjM4MzIiOwogIGcuZmlsbFRleHQodCgie3llYXJ9IOW5tOW6puaKpeWRiiIsIHsgeWVhcjogcmVwb3J0LnRvLmdldEZ1bGxZZWFyKCkgfSksIDcyLCAyMDUsIDgyMCk7CiAgZy5mb250ID0gIjUwMCAzN3B4IHN5c3RlbS11aSwgc2Fucy1zZXJpZiI7CiAgZy5maWxsVGV4dCh0KCLmiJDlip/liIfmjaIge259IOasoei0puWPtyIsIHsgbjogcmVwb3J0LnN3aXRjaGVzIH0pLCA3MiwgMzIyLCA1OTApOwogIGcuZmlsbFRleHQodCgi5aSN5Yi25LqGIHtjb3BpZWR9IOauteWvueivne+8jOWFseS6q+S6hiB7c2hhcmVkfSDmrrXjgIIiLCB7IGNvcGllZDogcmVwb3J0LmNvcGllZCwgc2hhcmVkOiByZXBvcnQuc2hhcmVkIH0pLCA3MiwgMzkwLCA1OTApOwogIGcuZm9udCA9ICIzMHB4IHN5c3RlbS11aSwgc2Fucy1zZXJpZiI7CiAgZy5maWxsU3R5bGUgPSAiIzMyNjk1ZCI7CiAgZy5maWxsVGV4dCh0KCLkuKTkuKrniYjmnKzlkIjorqHvvIzmnIkge259IOWkqeWIh+i/h+i0puWPtyIsIHsgbjogcmVwb3J0LmRheXMgfSksIDcyLCA0NzAsIDU1NSk7CiAgaWYgKGRlbW9Nb2RlRW5hYmxlZCkgZy5maWxsVGV4dCh0KCLnpLrkvovmlbDmja4iKSwgNzIsIDU1NSk7CiAgcmV0dXJuIGNhbnZhcy50b0RhdGFVUkwoImltYWdlL3BuZyIpOwp9CgpleHBvcnQgZnVuY3Rpb24gUmVwb3J0SW1hZ2UoeyBhcnQsIHJlcG9ydCB9OiB7IGFydDogUmVmT2JqZWN0PFNWR1NWR0VsZW1lbnQgfCBudWxsPjsgcmVwb3J0OiBSZXBvcnQgfSkgewogIGNvbnN0IFtwcmV2aWV3LCBzZXRQcmV2aWV3XSA9IHVzZVN0YXRlKCIiKTsKICBjb25zdCBbc2F2aW5nLCBzZXRTYXZpbmddID0gdXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IHllYXIgPSByZXBvcnQudG8uZ2V0RnVsbFllYXIoKTsKCiAgYXN5bmMgZnVuY3Rpb24gc2F2ZURlc2t0b3AoKSB7CiAgICBzZXRTYXZpbmcodHJ1ZSk7CiAgICB0cnkgewogICAgICBjb25zdCB7IGludm9rZSB9ID0gYXdhaXQgaW1wb3J0KCJAdGF1cmktYXBwcy9hcGkvY29yZSIpOwogICAgICBjb25zdCBwbmcgPSBBcnJheS5mcm9tKGF0b2IocHJldmlldy5zcGxpdCgiLCIpWzFdKSwgYnl0ZSA9PiBieXRlLmNoYXJDb2RlQXQoMCkpOwogICAgICBpZiAoYXdhaXQgaW52b2tlPGJvb2xlYW4+KCJzYXZlX2NvbXBhbmlvbl9yZXBvcnQiLCB7IHllYXIsIHBuZyB9KSkgewogICAgICAgIHRvYXN0LnN1Y2Nlc3ModCgi5Zu+54mH5bey5L+d5a2YIikpOwogICAgICB9CiAgICB9IGNhdGNoIHsKICAgICAgdG9hc3QuZXJyb3IodCgi5L+d5a2Y5aSx6LSl77yM6K+36YCJ5oupIFBORyDmlofku7blubbph43or5UiKSk7CiAgICB9IGZpbmFsbHkgewogICAgICBzZXRTYXZpbmcoZmFsc2UpOwogICAgfQogIH0KCiAgYXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoKSB7CiAgICBpZiAoIWFydC5jdXJyZW50KSByZXR1cm47CiAgICB0cnkgewogICAgICBzZXRQcmV2aWV3KGF3YWl0IG1ha2VQbmcoYXJ0LmN1cnJlbnQsIHJlcG9ydCkpOwogICAgfSBjYXRjaCB7CiAgICAgIHRvYXN0LmVycm9yKHQoIuWbvueJh+eUn+aIkOWksei0pe+8jOivt+mHjeivlSIpKTsKICAgIH0KICB9CiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPSJzcGFjZS15LTMgYm9yZGVyLXQgcHQtMyI+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGZsZXgtd3JhcCBpdGVtcy1jZW50ZXIganVzdGlmeS1iZXR3ZWVuIGdhcC0yIj4KICAgICAgICA8cCBjbGFzc05hbWU9InRleHQteHMgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57dCgi5YiG5Lqr5Zu+5Y+q5YyF5ZCr6KOF5omu5ZKM5rGH5oC75pWw5a2X44CCIil9PC9wPgogICAgICAgIHtwcmV2aWV3ICYmIGlzRGVza3RvcCgpICYmICFkZW1vTW9kZUVuYWJsZWQgJiYgKAogICAgICAgICAgPEJ1dHRvbiB0eXBlPSJidXR0b24iIHNpemU9InNtIiBkaXNhYmxlZD17c2F2aW5nfSBvbkNsaWNrPXsoKSA9PiB2b2lkIHNhdmVEZXNrdG9wKCl9PgogICAgICAgICAgICA8SW1hZ2VEb3duIGFyaWEtaGlkZGVuIC8+e3QoIuS/neWtmOWbvueJhyIpfQogICAgICAgICAgPC9CdXR0b24+CiAgICAgICAgKX0KICAgICAgICB7cHJldmlldyAmJiAhaXNEZXNrdG9wKCkgJiYgKAogICAgICAgICAgPEJ1dHRvbiBhc0NoaWxkIHNpemU9InNtIj48YSBocmVmPXtwcmV2aWV3fSBkb3dubG9hZD17IldvcmtCdWRkeS0iICsgeWVhciArICIucG5nIn0+CiAgICAgICAgICAgIDxJbWFnZURvd24gYXJpYS1oaWRkZW4gLz57dCgi5L+d5a2Y5Zu+54mHIil9CiAgICAgICAgICA8L2E+PC9CdXR0b24+CiAgICAgICAgKX0KICAgICAgICB7IXByZXZpZXcgJiYgKAogICAgICAgICAgPEJ1dHRvbiB0eXBlPSJidXR0b24iIHNpemU9InNtIiBvbkNsaWNrPXsoKSA9PiB2b2lkIGdlbmVyYXRlKCl9PjxJbWFnZURvd24gYXJpYS1oaWRkZW4gLz57dCgi55Sf5oiQ5YiG5Lqr5Zu+Iil9PC9CdXR0b24+CiAgICAgICAgKX0KICAgICAgPC9kaXY+CiAgICAgIHtwcmV2aWV3ICYmIDxpbWcgY2xhc3NOYW1lPSJ3LWZ1bGwgcm91bmRlZC14bCIgc3JjPXtwcmV2aWV3fSBhbHQ9e3QoIuW5tOW6puaKpeWRiiIpfSAvPn0KICAgIDwvZGl2PgogICk7Cn0K
+import { useState, type RefObject } from "react";
+import { ImageDown } from "lucide-react";
+import { toast } from "sonner";
+import { Button } from "./ui/button";
+import { isDesktop } from "@/lib/api";
+import { GITHUB_REPO } from "@/lib/update";
+import type { activitySummary } from "@/lib/companion";
+import { demoModeEnabled } from "@/lib/demo-mode";
+import { t } from "@/lib/i18n";
+
+type Report = ReturnType<typeof activitySummary>;
+
+// Only draw the illustration and aggregate counts. Never capture the surrounding account page.
+async function makePng(art: SVGSVGElement, report: Report) {
+  const drawing = art.cloneNode(true) as SVGSVGElement;
+  drawing.setAttribute("width", "576");
+  drawing.setAttribute("height", "420");
+  drawing.style.cssText = "--sun:#fffcdb;--peak:#b0e0cc;--low:#95cfb9;--spark:#eea92e";
+  const image = new Image();
+  image.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(new XMLSerializer().serializeToString(drawing));
+  await image.decode();
+
+  const canvas = document.createElement("canvas");
+  canvas.width = 1200;
+  canvas.height = 630;
+  const g = canvas.getContext("2d");
+  if (!g) throw new Error("Canvas unavailable");
+  const gradient = g.createLinearGradient(0, 0, 1100, 570);
+  gradient.addColorStop(0, "#f3faf5");
+  gradient.addColorStop(1, "#c8efdc");
+  g.fillStyle = gradient;
+  g.fillRect(0, 0, 1200, 630);
+  g.drawImage(image, 624, 210);
+  g.fillStyle = "#08765f";
+  g.font = "bold 34px system-ui, sans-serif";
+  g.fillText(GITHUB_REPO, 72, 96);
+  g.font = "bold 64px system-ui, sans-serif";
+  g.fillStyle = "#163832";
+  g.fillText(t("{year} 年度报告", { year: report.to.getFullYear() }), 72, 205, 820);
+  g.font = "500 37px system-ui, sans-serif";
+  g.fillText(t("成功切换 {n} 次账号", { n: report.switches }), 72, 322, 590);
+  g.fillText(t("复制了 {copied} 段对话，共享了 {shared} 段。", { copied: report.copied, shared: report.shared }), 72, 390, 590);
+  g.font = "30px system-ui, sans-serif";
+  g.fillStyle = "#32695d";
+  g.fillText(t("两个版本合计，有 {n} 天切过账号", { n: report.days }), 72, 470, 555);
+  if (demoModeEnabled) g.fillText(t("示例数据"), 72, 555);
+  return canvas.toDataURL("image/png");
+}
+
+export function ReportImage({ art, report }: { art: RefObject<SVGSVGElement | null>; report: Report }) {
+  const [preview, setPreview] = useState("");
+  const [saving, setSaving] = useState(false);
+  const year = report.to.getFullYear();
+
+  async function saveDesktop() {
+    setSaving(true);
+    try {
+      const { invoke } = await import("@tauri-apps/api/core");
+      const png = Array.from(atob(preview.split(",")[1]), byte => byte.charCodeAt(0));
+      if (await invoke<boolean>("save_companion_report", { year, png })) {
+        toast.success(t("图片已保存"));
+      }
+    } catch {
+      toast.error(t("保存失败，请选择 PNG 文件并重试"));
+    } finally {
+      setSaving(false);
+    }
+  }
+
+  async function generate() {
+    if (!art.current) return;
+    try {
+      setPreview(await makePng(art.current, report));
+    } catch {
+      toast.error(t("图片生成失败，请重试"));
+    }
+  }
+  return (
+    <div className="space-y-3 border-t pt-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <p className="text-xs text-muted-foreground">{t("分享图只包含装扮和汇总数字。")}</p>
+        {preview && isDesktop() && !demoModeEnabled && (
+          <Button type="button" size="sm" disabled={saving} onClick={() => void saveDesktop()}>
+            <ImageDown aria-hidden />{t("保存图片")}
+          </Button>
+        )}
+        {preview && !isDesktop() && (
+          <Button asChild size="sm"><a href={preview} download={"WorkBuddy-" + year + ".png"}>
+            <ImageDown aria-hidden />{t("保存图片")}
+          </a></Button>
+        )}
+        {!preview && (
+          <Button type="button" size="sm" onClick={() => void generate()}><ImageDown aria-hidden />{t("生成分享图")}</Button>
+        )}
+      </div>
+      {preview && <img className="w-full rounded-xl" src={preview} alt={t("年度报告")} />}
+    </div>
+  );
+}

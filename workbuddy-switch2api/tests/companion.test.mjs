@@ -1,1 +1,211 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOw0KaW1wb3J0IHRlc3QgZnJvbSAibm9kZTp0ZXN0IjsNCmltcG9ydCB7IHJ1bm5lckltcG9ydCB9IGZyb20gInZpdGUiOw0KDQpjb25zdCB7IG1vZHVsZTogbGliIH0gPSBhd2FpdCBydW5uZXJJbXBvcnQoIi4vc3JjL2xpYi9jb21wYW5pb24udHMiLCB7IGNvbmZpZ0ZpbGU6IGZhbHNlIH0pOw0KY29uc3QgeyBDT01QQU5JT05fS0VZLCBpbml0aWFsQ29tcGFuaW9uLCB3aXRoU3VjY2Vzc2Z1bFN3aXRjaCwgYWN0aXZpdHlTdW1tYXJ5LCByZW1pbmRlcnMgfSA9IGxpYjsNCmNvbnN0IEFVVE9fQ0hFQ0tfS0VZID0gIndiLXN3aXRjaDpjb21ldDpjaGVjay1vbi1zdGFydCI7DQpjb25zdCBzZXR0bGUgPSAoKSA9PiBuZXcgUHJvbWlzZShyZXNvbHZlID0+IHNldEltbWVkaWF0ZShyZXNvbHZlKSk7DQpjb25zdCBzd2l0Y2hlZCA9IHsgb2s6IHRydWUsIGFjY291bnQ6ICJwcml2YXRlLWFjY291bnQiLCBzZXNzaW9uQ29weTogeyBjb3BpZWQ6IFt7IGlkOiAicHJpdmF0ZS1zZXNzaW9uIiB9XSB9LCBzZXNzaW9uU2hhcmU6IHsgc2hhcmVkOiAyIH0gfTsNCg0KdGVzdCgibG9jYWwgd2Vla3MgY3Jvc3MgdGhlIG5ldyB5ZWFyIGFuZCBhbm51YWwgdG90YWxzIHJlc3RhcnQgb24gSmFudWFyeSAxIiwgKCkgPT4gew0KICBjb25zdCBub3cgPSBuZXcgRGF0ZSgyMDI2LCAwLCAxLCAwLCAxKTsNCiAgbGV0IHN0YXRlID0gaW5pdGlhbENvbXBhbmlvbigpOw0KICBmb3IgKGNvbnN0IGRheSBvZiBbMjgsIDI5LCAzMV0pIHsNCiAgICBzdGF0ZSA9IHdpdGhTdWNjZXNzZnVsU3dpdGNoKHN0YXRlLCBzd2l0Y2hlZCwgbmV3IERhdGUoMjAyNSwgMTEsIGRheSwgMjMsIDU5KSk7DQogIH0NCiAgc3RhdGUgPSB3aXRoU3VjY2Vzc2Z1bFN3aXRjaChzdGF0ZSwgc3dpdGNoZWQsIG5vdyk7DQogIGNvbnN0IHdlZWsgPSBhY3Rpdml0eVN1bW1hcnkoc3RhdGUsIG5vdywgIndlZWsiKTsNCiAgYXNzZXJ0LmRlZXBFcXVhbChbd2Vlay5kYXlzLCB3ZWVrLnN3aXRjaGVzLCB3ZWVrLmNvcGllZCwgd2Vlay5zaGFyZWRdLCBbMywgMywgMywgNl0pOw0KICBhc3NlcnQuZXF1YWwoYWN0aXZpdHlTdW1tYXJ5KHN0YXRlLCBub3csICJsYXN0V2VlayIpLnN3aXRjaGVzLCAxKTsNCiAgYXNzZXJ0LmVxdWFsKGFjdGl2aXR5U3VtbWFyeShzdGF0ZSwgbm93LCAieWVhciIpLnN3aXRjaGVzLCAxKTsNCiAgYXNzZXJ0LmVxdWFsKEpTT04uc3RyaW5naWZ5KHN0YXRlKS5pbmNsdWRlcygicHJpdmF0ZS0iKSwgZmFsc2UpOw0KfSk7DQoNCnRlc3QoImludmFsaWQsIGZ1dHVyZSBhbmQgb2xkIHJlY29yZHMgY2Fubm90IGNvbnRyaWJ1dGUgdG8gcmVwb3J0cyIsICgpID0+IHsNCiAgY29uc3Qgbm93ID0gbmV3IERhdGUoMjAyNiwgMiwgMiwgOSk7DQogIGFzc2VydC5kZWVwRXF1YWwobGliLnBhcnNlQ29tcGFuaW9uKCJ7Iiwgbm93KSwgaW5pdGlhbENvbXBhbmlvbigpKTsNCiAgY29uc3QgY2xlYW4gPSBsaWIucGFyc2VDb21wYW5pb24oSlNPTi5zdHJpbmdpZnkoew0KICAgIGVuYWJsZWQ6IGZhbHNlLCBzY2FyZjogLTEsIGFjY2Vzc29yeTogImludmFsaWQiLCBkYXlzOiB7DQogICAgICAiMjAyNS0xMS0wMSI6IHsgc3dpdGNoZXM6IDEsIHNoYXJlZDogLTEsIGNvcGllZDogMS41LCBub3RlOiAicHJpdmF0ZSIgfSwNCiAgICAgICIyMDI2LTAzLTAzIjogeyBzd2l0Y2hlczogNCB9LCAiMjAyNC0xMi0zMSI6IHsgc3dpdGNoZXM6IDMgfSwNCiAgICAgICIyMDI2LTAyLTI5IjogeyBzd2l0Y2hlczogMSB9LCAiMjAyNi0wMy0wMiI6IHsgc3dpdGNoZXM6IC0yIH0sDQogICAgfSwNCiAgfSksIG5vdyk7DQogIGFzc2VydC5kZWVwRXF1YWwoY2xlYW4sIHsgLi4uaW5pdGlhbENvbXBhbmlvbigpLCBlbmFibGVkOiBmYWxzZSwNCiAgICBkYXlzOiB7ICIyMDI1LTExLTAxIjogeyBzd2l0Y2hlczogMSwgc2hhcmVkOiAwLCBjb3BpZWQ6IDAgfSB9IH0pOw0KICBhc3NlcnQuZXF1YWwod2l0aFN1Y2Nlc3NmdWxTd2l0Y2goY2xlYW4sIHN3aXRjaGVkLCBub3cpLCBjbGVhbik7DQp9KTsNCg0KdGVzdCgicmVtaW5kZXJzIHByaW9yaXRpemUgc3BlbmRhYmxlIGNyZWRpdHMgZHVlIHRvZGF5LCBjb3VudGluZyBlYWNoIGFjY291bnQgb25jZSIsICgpID0+IHsNCiAgY29uc3Qgbm93ID0gbmV3IERhdGUoMjAyNiwgMTEsIDMxLCAyMywgMzApOw0KICBjb25zdCBkdWUgPSAobWludXRlLCByZW1haW5pbmcgPSAxKSA9PiAoeyBleHBpcmVBdDogbmV3IERhdGUoMjAyNiwgMTEsIDMxLCAyMywgbWludXRlKS5nZXRUaW1lKCksIHJlbWFpbmluZyB9KTsNCiAgY29uc3QgY3JlZGl0cyA9IHsgYTogeyBvazogdHJ1ZSwgcmVzb3VyY2VzOiBbDQogICAgZHVlKDU5LCAyLjUpLCBkdWUoNDEpLCBkdWUoNjApLCBkdWUoMzApLCBkdWUoNDAsIDApLCB7IC4uLmR1ZSg1NCksIGV4cGlyZWQ6IHRydWUgfSwNCiAgICB7IGV4cGlyZUF0OiBudWxsLCByZW1haW5pbmc6IDUwIH0sIHsgZXhwaXJlQXQ6IG5ldyBEYXRlKDIwMjcsIDAsIDcpLmdldFRpbWUoKSwgcmVtYWluaW5nOiAxMDAgfSwNCiAgXSB9IH07DQogIGNvbnN0IHRvZGF5ID0gcmVtaW5kZXJzKFt7IGlkOiAiYSIgfV0sIGNyZWRpdHMsIHt9LCBub3cpOw0KICBhc3NlcnQuZGVlcEVxdWFsKFt0b2RheS50b2RheSwgdG9kYXkuYW1vdW50LCB0b2RheS5hY2NvdW50Q291bnRdLCBbdHJ1ZSwgMy41LCAxXSk7DQogIGFzc2VydC5kZWVwRXF1YWwodG9kYXkuaXRlbXMubWFwKHJvdyA9PiByb3cuYW1vdW50KSwgWzEsIDIuNV0pOw0KICBjb25zdCBsYXRlciA9IHJlbWluZGVycyhbeyBpZDogImEiIH1dLCBjcmVkaXRzLCB7fSwgbmV3IERhdGUoMjAyNiwgMTEsIDMxLCAyMywgNTkpKTsNCiAgYXNzZXJ0LmRlZXBFcXVhbChbbGF0ZXIudG9kYXksIGxhdGVyLmFtb3VudF0sIFtmYWxzZSwgMV0pOw0KfSk7DQoNCnRlc3QoInVuYXZhaWxhYmxlLCBlbmNyeXB0ZWQgb3IgbWlzbWF0Y2hlZCBiYWxhbmNlcyBhcmUgbmV2ZXIgcmVwb3J0ZWQgYXMgZXhwaXJpbmciLCAoKSA9PiB7DQogIGNvbnN0IG5vdyA9IG5ldyBEYXRlKDIwMjYsIDUsIDUsIDEyKTsNCiAgY29uc3QgY2FjaGVkID0geyBvazogdHJ1ZSwgcmVzb3VyY2VzOiBbeyBleHBpcmVBdDogbm93LmdldFRpbWUoKSArIDYwXzAwMCwgcmVtYWluaW5nOiAyMCB9XSB9Ow0KICBjb25zdCBhY2NvdW50cyA9IFsNCiAgICB7IGlkOiAicGVuZGluZyIsIHNlc3Npb25SZXZva2VkOiB0cnVlIH0sIHsgaWQ6ICJlbmNyeXB0ZWQiLCBjcmVkZW50aWFsc0VuY3J5cHRlZDogdHJ1ZSB9LA0KICAgIHsgaWQ6ICJmYWlsZWQiLCBuZWVkc1JlbG9naW46IHRydWUgfSwgeyBpZDogIm1pc3NpbmciLCBhcGlSZWZyZXNoUmVqZWN0ZWQ6IHRydWUgfSwNCiAgICB7IGlkOiAibWl4ZWQiIH0sIHsgaWQ6ICJtYWxmb3JtZWQiIH0sIHsgaWQ6ICJ1bmxpbWl0ZWQiIH0sDQogIF07DQogIGNvbnN0IGRhdGEgPSByZW1pbmRlcnMoYWNjb3VudHMsIHsNCiAgICBwZW5kaW5nOiBjYWNoZWQsIGVuY3J5cHRlZDogY2FjaGVkLCBmYWlsZWQ6IHsgLi4uY2FjaGVkLCBvazogZmFsc2UgfSwgbWl4ZWQ6IHsgLi4uY2FjaGVkLCBhY2NvdW50SWQ6ICJvdGhlciIgfSwNCiAgICBtYWxmb3JtZWQ6IHsgb2s6IHRydWUsIHJlc291cmNlczogW251bGxdIH0sIHVubGltaXRlZDogeyAuLi5jYWNoZWQsIHVubGltaXRlZDogdHJ1ZSB9LA0KICB9LCB7IHBlbmRpbmc6IHRydWUgfSwgbm93KTsNCiAgYXNzZXJ0LmRlZXBFcXVhbChbZGF0YS5hbW91bnQsIGRhdGEucGVuZGluZywgZGF0YS51bmtub3duXSwgWzAsIDEsIDVdKTsNCiAgYXNzZXJ0LmRlZXBFcXVhbChkYXRhLndhcm5pbmdzLm1hcChhID0+IGEuaWQpLCBbInBlbmRpbmciLCAiZmFpbGVkIiwgIm1pc3NpbmciXSk7DQp9KTsNCg0KZnVuY3Rpb24gbW9ja0Jyb3dzZXIodCwgaW5pdGlhbCA9IGluaXRpYWxDb21wYW5pb24oKSkgew0KICBjb25zdCB2YWx1ZXMgPSBuZXcgTWFwKFtbQ09NUEFOSU9OX0tFWSwgSlNPTi5zdHJpbmdpZnkoaW5pdGlhbCldXSk7DQogIGNvbnN0IHN0b3JhZ2UgPSB7DQogICAgZ2V0SXRlbToga2V5ID0+IHZhbHVlcy5nZXQoa2V5KSA/PyBudWxsLA0KICAgIHNldEl0ZW06IChrZXksIHZhbHVlKSA9PiB2YWx1ZXMuc2V0KGtleSwgdmFsdWUpLA0KICAgIHJlbW92ZUl0ZW06IGtleSA9PiB2YWx1ZXMuZGVsZXRlKGtleSksDQogIH07DQogIGNvbnN0IGJyb3dzZXIgPSB7IGxvY2FsU3RvcmFnZTogc3RvcmFnZSwgbmF2aWdhdG9yOiB7fSwgd2luZG93OiBuZXcgRXZlbnRUYXJnZXQoKSwgZG9jdW1lbnQ6IG5ldyBFdmVudFRhcmdldCgpIH07DQogIGxldCBpbnRlcm5hbHM7DQogIE9iamVjdC5kZWZpbmVQcm9wZXJ0eShicm93c2VyLndpbmRvdywgIl9fVEFVUklfSU5URVJOQUxTX18iLCB7IGNvbmZpZ3VyYWJsZTogdHJ1ZSwNCiAgICBnZXQ6ICgpID0+IGludGVybmFscywNCiAgICBzZXQ6IHZhbHVlID0+IHsNCiAgICAgIGludGVybmFscyA9IHsgLi4udmFsdWUsIGludm9rZTogKGNvbW1hbmQsIGFyZ3MpID0+IGNvbW1hbmQgPT09ICJjb21wYW5pb25fc3Rhcl9leHBpcmVzX2F0Ig0KICAgICAgICA/IFByb21pc2UucmVzb2x2ZSh2YWx1ZS5leHBpcmVzQXQgPz8gbnVsbCkgOiB2YWx1ZS5pbnZva2UoY29tbWFuZCwgYXJncykgfTsNCiAgICB9LA0KICB9KTsNCiAgYnJvd3Nlci53aW5kb3cuc2V0SW50ZXJ2YWwgPSAoKSA9PiAxOw0KICBicm93c2VyLndpbmRvdy5jbGVhckludGVydmFsID0gKCkgPT4ge307DQogIGZvciAoY29uc3QgW25hbWUsIHZhbHVlXSBvZiBPYmplY3QuZW50cmllcyhicm93c2VyKSkgew0KICAgIGNvbnN0IG9yaWdpbmFsID0gT2JqZWN0LmdldE93blByb3BlcnR5RGVzY3JpcHRvcihnbG9iYWxUaGlzLCBuYW1lKTsNCiAgICBPYmplY3QuZGVmaW5lUHJvcGVydHkoZ2xvYmFsVGhpcywgbmFtZSwgeyBjb25maWd1cmFibGU6IHRydWUsIHZhbHVlIH0pOw0KICAgIHQuYWZ0ZXIoKCkgPT4gew0KICAgICAgaWYgKG9yaWdpbmFsKSBPYmplY3QuZGVmaW5lUHJvcGVydHkoZ2xvYmFsVGhpcywgbmFtZSwgb3JpZ2luYWwpOw0KICAgICAgZWxzZSBkZWxldGUgZ2xvYmFsVGhpc1tuYW1lXTsNCiAgICB9KTsNCiAgfQ0KICByZXR1cm4geyB2YWx1ZXMsIHN0b3JhZ2UsIHNhdmVkOiAoKSA9PiBKU09OLnBhcnNlKHZhbHVlcy5nZXQoQ09NUEFOSU9OX0tFWSkpIH07DQp9DQoNCmFzeW5jIGZ1bmN0aW9uIGxvYWRTdG9yZShkZW1vID0gZmFsc2UpIHsNCiAgY29uc3QgcmVzdWx0ID0gYXdhaXQgcnVubmVySW1wb3J0KCIuL3NyYy9zdG9yZXMvY29tcGFuaW9uLnRzIiwgew0KICAgIGNvbmZpZ0ZpbGU6IGZhbHNlLCBlbnZGaWxlOiBmYWxzZSwNCiAgICBkZWZpbmU6IHsgImltcG9ydC5tZXRhLmVudi5WSVRFX0RFTU9fTU9ERSI6IGRlbW8gPyAnIjEiJyA6ICciMCInIH0sDQogIH0pOw0KICByZXR1cm4gcmVzdWx0Lm1vZHVsZTsNCn0NCg0KYXN5bmMgZnVuY3Rpb24gdmVyaWZpZWRTdG9yZSgpIHsNCiAgY29uc3Qgc3RvcmUgPSBhd2FpdCBsb2FkU3RvcmUoKTsNCiAgd2luZG93Ll9fVEFVUklfSU5URVJOQUxTX18gPSB7IGludm9rZTogYXN5bmMgKCkgPT4gInN0YXJyZWQiIH07DQogIGF3YWl0IHN0b3JlLmNoZWNrQ29tcGFuaW9uU3RhcigpOw0KICByZXR1cm4gc3RvcmU7DQp9DQoNCnRlc3QoInR3byB0YWJzIHNlcmlhbGl6ZSByZWNvcmRpbmcsIGRpc2FibGUsIGFuZCBjbGVhciBldmVuIHdpdGhvdXQgc3RvcmFnZSBldmVudHMiLCBhc3luYyB0ID0+IHsNCiAgY29uc3Qgbm93ID0gbmV3IERhdGUoKTsNCiAgY29uc3QgeyBzYXZlZCB9ID0gbW9ja0Jyb3dzZXIodCwgbGliLmRlbW9Db21wYW5pb24obm93KSk7DQogIGxldCBxdWV1ZSA9IFByb21pc2UucmVzb2x2ZSgpOw0KICBuYXZpZ2F0b3IubG9ja3MgPSB7IHJlcXVlc3QobmFtZSwgcnVuKSB7DQogICAgYXNzZXJ0LmVxdWFsKG5hbWUsIENPTVBBTklPTl9LRVkpOw0KICAgIHJldHVybiBxdWV1ZSA9IHF1ZXVlLnRoZW4ocnVuKTsNCiAgfSB9Ow0KICBjb25zdCBhID0gYXdhaXQgdmVyaWZpZWRTdG9yZSgpOw0KICBjb25zdCBiID0gYXdhaXQgdmVyaWZpZWRTdG9yZSgpOw0KICBjb25zdCBiZWZvcmUgPSBhY3Rpdml0eVN1bW1hcnkoc2F2ZWQoKSwgbm93LCAid2VlayIpLnN3aXRjaGVzOw0KICBjb25zdCB3cml0ZXMgPSBbYS5yZWNvcmRTd2l0Y2goc3dpdGNoZWQpLCBiLnJlY29yZFN3aXRjaChzd2l0Y2hlZCksIGIucmVjb3JkU3dpdGNoKHsgb2s6IGZhbHNlIH0pXTsNCiAgYXNzZXJ0LmVxdWFsKGFjdGl2aXR5U3VtbWFyeShzYXZlZCgpLCBub3csICJ3ZWVrIikuc3dpdGNoZXMsIGJlZm9yZSk7DQogIGF3YWl0IFByb21pc2UuYWxsKHdyaXRlcyk7DQogIGFzc2VydC5lcXVhbChhY3Rpdml0eVN1bW1hcnkoc2F2ZWQoKSwgbm93LCAid2VlayIpLnN3aXRjaGVzLCBiZWZvcmUgKyAyKTsNCiAgYXdhaXQgUHJvbWlzZS5hbGwoW2EuY2hhbmdlQ29tcGFuaW9uKHsgZW5hYmxlZDogZmFsc2UgfSksIGIuY2xlYXJBY3Rpdml0eSgpLCBhLnJlY29yZFN3aXRjaChzd2l0Y2hlZCldKTsNCiAgYXNzZXJ0LmRlZXBFcXVhbChzYXZlZCgpLCB7IC4uLmluaXRpYWxDb21wYW5pb24oKSwgZW5hYmxlZDogZmFsc2UgfSk7DQogIGFzc2VydC5lcXVhbChhLnVzZUNvbXBhbmlvbi5nZXRTdGF0ZSgpLmNlbGVicmF0aW9uLCAxKTsNCn0pOw0KDQp0ZXN0KCJhIGZhaWxlZCB3cml0ZSBuZXZlciByZXN0b3JlcyBhbm90aGVyIHRhYidzIGNsZWFyZWQgY291bnRzIiwgYXN5bmMgdCA9PiB7DQogIGNvbnN0IG5vdyA9IG5ldyBEYXRlKCk7DQogIGNvbnN0IHsgc3RvcmFnZSwgc2F2ZWQgfSA9IG1vY2tCcm93c2VyKHQsIGxpYi5kZW1vQ29tcGFuaW9uKG5vdykpOw0KICBjb25zdCBhID0gYXdhaXQgdmVyaWZpZWRTdG9yZSgpOw0KICBjb25zdCBiID0gYXdhaXQgdmVyaWZpZWRTdG9yZSgpOw0KICBjb25zdCB3cml0ZSA9IHN0b3JhZ2Uuc2V0SXRlbTsNCiAgc3RvcmFnZS5zZXRJdGVtID0gKCkgPT4geyB0aHJvdyBuZXcgRXJyb3IoInN0b3JhZ2UgZnVsbCIpOyB9Ow0KICBhd2FpdCBhLnJlY29yZFN3aXRjaChzd2l0Y2hlZCk7DQogIGFzc2VydC5lcXVhbChhLnVzZUNvbXBhbmlvbi5nZXRTdGF0ZSgpLnRlbXBvcmFyeSwgdHJ1ZSk7DQogIHN0b3JhZ2Uuc2V0SXRlbSA9IHdyaXRlOw0KICBhd2FpdCBiLmNsZWFyQWN0aXZpdHkoKTsNCiAgYXdhaXQgYS5jaGFuZ2VDb21wYW5pb24oeyBzY2FyZjogMSB9KTsNCiAgYXNzZXJ0LmRlZXBFcXVhbChzYXZlZCgpLCB7IC4uLmluaXRpYWxDb21wYW5pb24oKSwgc2NhcmY6IDEgfSk7DQp9KTsNCg0KdGVzdCgibG9jayBkZW5pYWwgZmFsbHMgYmFjayBvbmNlIGFuZCBhIHJlamVjdGlvbiBhZnRlciBleGVjdXRpb24gbmV2ZXIgcmVwbGF5cyB0aGUgd3JpdGUiLCBhc3luYyB0ID0+IHsNCiAgY29uc3QgeyBzYXZlZCB9ID0gbW9ja0Jyb3dzZXIodCk7DQogIGNvbnN0IHN0b3JlID0gYXdhaXQgdmVyaWZpZWRTdG9yZSgpOw0KICBuYXZpZ2F0b3IubG9ja3MgPSB7IHJlcXVlc3Q6IGFzeW5jICgpID0+IHsgdGhyb3cgbmV3IEVycm9yKCJkZW5pZWQiKTsgfSB9Ow0KICBhd2FpdCBzdG9yZS5yZWNvcmRTd2l0Y2goc3dpdGNoZWQpOw0KICBuYXZpZ2F0b3IubG9ja3MucmVxdWVzdCA9IGFzeW5jIChfLCB3cml0ZSkgPT4geyB3cml0ZSgpOyB0aHJvdyBuZXcgRXJyb3IoInJlbGVhc2VkIik7IH07DQogIGF3YWl0IHN0b3JlLnJlY29yZFN3aXRjaChzd2l0Y2hlZCk7DQogIGFzc2VydC5lcXVhbChhY3Rpdml0eVN1bW1hcnkoc2F2ZWQoKSwgbmV3IERhdGUoKSwgIndlZWsiKS5zd2l0Y2hlcywgMik7DQp9KTsNCg0KdGVzdCgiYSBkZWxheWVkIGV2ZW50IGNhbm5vdCB1bmRvIGEgbG9jYWwgY2xlYXIgd2hlbiBzdG9yYWdlIHRlbXBvcmFyaWx5IHJlamVjdHMgd3JpdGVzIiwgYXN5bmMgdCA9PiB7DQogIGNvbnN0IHsgc3RvcmFnZSwgc2F2ZWQgfSA9IG1vY2tCcm93c2VyKHQsIGxpYi5kZW1vQ29tcGFuaW9uKG5ldyBEYXRlKCkpKTsNCiAgY29uc3QgYSA9IGF3YWl0IGxvYWRTdG9yZSgpOw0KICBjb25zdCBzdG9wID0gYS53YXRjaENvbXBhbmlvbigpOw0KICBjb25zdCB3cml0ZSA9IHN0b3JhZ2Uuc2V0SXRlbTsNCiAgc3RvcmFnZS5zZXRJdGVtID0gKCkgPT4geyB0aHJvdyBuZXcgRXJyb3IoInN0b3JhZ2UgZnVsbCIpOyB9Ow0KICBhc3NlcnQuZXF1YWwoYXdhaXQgYS5jbGVhckFjdGl2aXR5KCksIGZhbHNlKTsNCiAgd2luZG93LmRpc3BhdGNoRXZlbnQoT2JqZWN0LmFzc2lnbihuZXcgRXZlbnQoInN0b3JhZ2UiKSwgeyBrZXk6IENPTVBBTklPTl9LRVkgfSkpOw0KICBhc3NlcnQuZGVlcEVxdWFsKGEudXNlQ29tcGFuaW9uLmdldFN0YXRlKCkuY29tcGFuaW9uLmRheXMsIHt9KTsNCiAgYXNzZXJ0LmVxdWFsKGEudXNlQ29tcGFuaW9uLmdldFN0YXRlKCkudGVtcG9yYXJ5LCB0cnVlKTsNCiAgc3RvcmFnZS5zZXRJdGVtID0gd3JpdGU7DQogIGF3YWl0IGEuY2hhbmdlQ29tcGFuaW9uKHsgZW5hYmxlZDogZmFsc2UgfSk7DQogIGFzc2VydC5kZWVwRXF1YWwoc2F2ZWQoKSwgeyAuLi5pbml0aWFsQ29tcGFuaW9uKCksIGVuYWJsZWQ6IGZhbHNlIH0pOw0KICBzdG9yYWdlLnNldEl0ZW0oQ09NUEFOSU9OX0tFWSwgSlNPTi5zdHJpbmdpZnkoeyAuLi5zYXZlZCgpLCBzY2FyZjogMiB9KSk7DQogIHdpbmRvdy5kaXNwYXRjaEV2ZW50KE9iamVjdC5hc3NpZ24obmV3IEV2ZW50KCJzdG9yYWdlIiksIHsga2V5OiBDT01QQU5JT05fS0VZIH0pKTsNCiAgYXNzZXJ0LmVxdWFsKGEudXNlQ29tcGFuaW9uLmdldFN0YXRlKCkuY29tcGFuaW9uLnNjYXJmLCAyKTsNCiAgc3RvcCgpOw0KfSk7DQoNCmNvbnN0IHBldEtleSA9ICJ3Yi1zd2l0Y2g6ZGVza3RvcC1wZXQ6djEiOw0KYXN5bmMgZnVuY3Rpb24gZGVza3RvcEZpeHR1cmUodCkgew0KICBsZXQgc3RvcDsNCiAgdC5hZnRlcihhc3luYyAoKSA9PiB7IHN0b3A/LigpOyBhd2FpdCBzZXR0bGUoKTsgfSk7DQogIGNvbnN0IHsgdmFsdWVzIH0gPSBtb2NrQnJvd3Nlcih0KTsNCiAgdmFsdWVzLnNldChwZXRLZXksIEpTT04uc3RyaW5naWZ5KHsgZW5hYmxlZDogdHJ1ZSwgc2l6ZTogMjI0LCBwaW5uZWQ6IGZhbHNlIH0pKTsNCiAgdmFsdWVzLnNldChBVVRPX0NIRUNLX0tFWSwgIjEiKTsNCiAgY29uc3QgY29tbWFuZHMgPSBbXTsNCiAgY29uc3QgbGlzdGVuZXJzID0gbmV3IE1hcCgpOw0KICBsZXQgdGltZXIsIHN0YXR1cyA9ICJzdGFycmVkIiwgY2hlY2tzID0gMCwgbm93ID0gRGF0ZS5ub3coKTsNCiAgdC5tb2NrLm1ldGhvZChEYXRlLCAibm93IiwgKCkgPT4gbm93KTsNCiAgd2luZG93LnNldEludGVydmFsID0gY2FsbGJhY2sgPT4geyB0aW1lciA9IGNhbGxiYWNrOyByZXR1cm4gMTsgfTsNCiAgd2luZG93Ll9fVEFVUklfSU5URVJOQUxTX18gPSB7DQogICAgdHJhbnNmb3JtQ2FsbGJhY2s6IGZuID0+IGZuLA0KICAgIGludm9rZTogYXN5bmMgKGNtZCwgYXJncykgPT4gew0KICAgICAgaWYgKGNtZCA9PT0gInBsdWdpbjpldmVudHxsaXN0ZW4iKSB7IGxpc3RlbmVycy5zZXQoYXJncy5ldmVudCwgYXJncy5oYW5kbGVyKTsgcmV0dXJuIDE7IH0NCiAgICAgIGlmIChjbWQgPT09ICJjaGVja19jb21wYW5pb25fc3RhciIpIHsgY2hlY2tzKys7IHJldHVybiBzdGF0dXM7IH0NCiAgICAgIGlmIChjbWQgPT09ICJzeW5jX2Rlc2t0b3BfcGV0IikgY29tbWFuZHMucHVzaChhcmdzLm9wdGlvbnMpOw0KICAgIH0sDQogIH07DQogIHdpbmRvdy5fX1RBVVJJX0VWRU5UX1BMVUdJTl9JTlRFUk5BTFNfXyA9IHsgdW5yZWdpc3Rlckxpc3RlbmVyKCkge30gfTsNCiAgZG9jdW1lbnQuaGlkZGVuID0gdHJ1ZTsNCiAgY29uc3Qgc3RvcmUgPSBhd2FpdCBsb2FkU3RvcmUoKTsNCiAgcmV0dXJuIHsNCiAgICBzdG9yZSwgdmFsdWVzLCBjb21tYW5kcywgbGlzdGVuZXJzLCBjaGVja3M6ICgpID0+IGNoZWNrcywNCiAgICBuZXh0OiBhc3luYyByZXN1bHQgPT4geyBub3cgKz0gMTUgKiAyNCAqIDYwICogNjBfMDAwOyBzdGF0dXMgPSByZXN1bHQ7IHRpbWVyKCk7IGF3YWl0IHNldHRsZSgpOyB9LA0KICAgIHN0YXJ0OiBhc3luYyAocmVzdWx0ID0gInN0YXJyZWQiKSA9PiB7DQogICAgICBzdGF0dXMgPSByZXN1bHQ7DQogICAgICBzdG9wID0gc3RvcmUud2F0Y2hDb21wYW5pb24oKTsNCiAgICAgIGF3YWl0IHNldHRsZSgpOw0KICAgIH0sDQogIH07DQp9DQoNCg==
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const { module: lib } = await runnerImport("./src/lib/companion.ts", { configFile: false });
+const { COMPANION_KEY, initialCompanion, withSuccessfulSwitch, activitySummary, reminders } = lib;
+const AUTO_CHECK_KEY = "wb-switch:comet:check-on-start";
+const settle = () => new Promise(resolve => setImmediate(resolve));
+const switched = { ok: true, account: "private-account", sessionCopy: { copied: [{ id: "private-session" }] }, sessionShare: { shared: 2 } };
+
+test("local weeks cross the new year and annual totals restart on January 1", () => {
+  const now = new Date(2026, 0, 1, 0, 1);
+  let state = initialCompanion();
+  for (const day of [28, 29, 31]) {
+    state = withSuccessfulSwitch(state, switched, new Date(2025, 11, day, 23, 59));
+  }
+  state = withSuccessfulSwitch(state, switched, now);
+  const week = activitySummary(state, now, "week");
+  assert.deepEqual([week.days, week.switches, week.copied, week.shared], [3, 3, 3, 6]);
+  assert.equal(activitySummary(state, now, "lastWeek").switches, 1);
+  assert.equal(activitySummary(state, now, "year").switches, 1);
+  assert.equal(JSON.stringify(state).includes("private-"), false);
+});
+
+test("invalid, future and old records cannot contribute to reports", () => {
+  const now = new Date(2026, 2, 2, 9);
+  assert.deepEqual(lib.parseCompanion("{", now), initialCompanion());
+  const clean = lib.parseCompanion(JSON.stringify({
+    enabled: false, scarf: -1, accessory: "invalid", days: {
+      "2025-11-01": { switches: 1, shared: -1, copied: 1.5, note: "private" },
+      "2026-03-03": { switches: 4 }, "2024-12-31": { switches: 3 },
+      "2026-02-29": { switches: 1 }, "2026-03-02": { switches: -2 },
+    },
+  }), now);
+  assert.deepEqual(clean, { ...initialCompanion(), enabled: false,
+    days: { "2025-11-01": { switches: 1, shared: 0, copied: 0 } } });
+  assert.equal(withSuccessfulSwitch(clean, switched, now), clean);
+});
+
+test("reminders prioritize spendable credits due today, counting each account once", () => {
+  const now = new Date(2026, 11, 31, 23, 30);
+  const due = (minute, remaining = 1) => ({ expireAt: new Date(2026, 11, 31, 23, minute).getTime(), remaining });
+  const credits = { a: { ok: true, resources: [
+    due(59, 2.5), due(41), due(60), due(30), due(40, 0), { ...due(54), expired: true },
+    { expireAt: null, remaining: 50 }, { expireAt: new Date(2027, 0, 7).getTime(), remaining: 100 },
+  ] } };
+  const today = reminders([{ id: "a" }], credits, {}, now);
+  assert.deepEqual([today.today, today.amount, today.accountCount], [true, 3.5, 1]);
+  assert.deepEqual(today.items.map(row => row.amount), [1, 2.5]);
+  const later = reminders([{ id: "a" }], credits, {}, new Date(2026, 11, 31, 23, 59));
+  assert.deepEqual([later.today, later.amount], [false, 1]);
+});
+
+test("unavailable, encrypted or mismatched balances are never reported as expiring", () => {
+  const now = new Date(2026, 5, 5, 12);
+  const cached = { ok: true, resources: [{ expireAt: now.getTime() + 60_000, remaining: 20 }] };
+  const accounts = [
+    { id: "pending", sessionRevoked: true }, { id: "encrypted", credentialsEncrypted: true },
+    { id: "failed", needsRelogin: true }, { id: "missing", apiRefreshRejected: true },
+    { id: "mixed" }, { id: "malformed" }, { id: "unlimited" },
+  ];
+  const data = reminders(accounts, {
+    pending: cached, encrypted: cached, failed: { ...cached, ok: false }, mixed: { ...cached, accountId: "other" },
+    malformed: { ok: true, resources: [null] }, unlimited: { ...cached, unlimited: true },
+  }, { pending: true }, now);
+  assert.deepEqual([data.amount, data.pending, data.unknown], [0, 1, 5]);
+  assert.deepEqual(data.warnings.map(a => a.id), ["pending", "failed", "missing"]);
+});
+
+function mockBrowser(t, initial = initialCompanion()) {
+  const values = new Map([[COMPANION_KEY, JSON.stringify(initial)]]);
+  const storage = {
+    getItem: key => values.get(key) ?? null,
+    setItem: (key, value) => values.set(key, value),
+    removeItem: key => values.delete(key),
+  };
+  const browser = { localStorage: storage, navigator: {}, window: new EventTarget(), document: new EventTarget() };
+  let internals;
+  Object.defineProperty(browser.window, "__TAURI_INTERNALS__", { configurable: true,
+    get: () => internals,
+    set: value => {
+      internals = { ...value, invoke: (command, args) => command === "companion_star_expires_at"
+        ? Promise.resolve(value.expiresAt ?? null) : value.invoke(command, args) };
+    },
+  });
+  browser.window.setInterval = () => 1;
+  browser.window.clearInterval = () => {};
+  for (const [name, value] of Object.entries(browser)) {
+    const original = Object.getOwnPropertyDescriptor(globalThis, name);
+    Object.defineProperty(globalThis, name, { configurable: true, value });
+    t.after(() => {
+      if (original) Object.defineProperty(globalThis, name, original);
+      else delete globalThis[name];
+    });
+  }
+  return { values, storage, saved: () => JSON.parse(values.get(COMPANION_KEY)) };
+}
+
+async function loadStore(demo = false) {
+  const result = await runnerImport("./src/stores/companion.ts", {
+    configFile: false, envFile: false,
+    define: { "import.meta.env.VITE_DEMO_MODE": demo ? '"1"' : '"0"' },
+  });
+  return result.module;
+}
+
+async function verifiedStore() {
+  const store = await loadStore();
+  window.__TAURI_INTERNALS__ = { invoke: async () => "starred" };
+  await store.checkCompanionStar();
+  return store;
+}
+
+test("two tabs serialize recording, disable, and clear even without storage events", async t => {
+  const now = new Date();
+  const { saved } = mockBrowser(t, lib.demoCompanion(now));
+  let queue = Promise.resolve();
+  navigator.locks = { request(name, run) {
+    assert.equal(name, COMPANION_KEY);
+    return queue = queue.then(run);
+  } };
+  const a = await verifiedStore();
+  const b = await verifiedStore();
+  const before = activitySummary(saved(), now, "week").switches;
+  const writes = [a.recordSwitch(switched), b.recordSwitch(switched), b.recordSwitch({ ok: false })];
+  assert.equal(activitySummary(saved(), now, "week").switches, before);
+  await Promise.all(writes);
+  assert.equal(activitySummary(saved(), now, "week").switches, before + 2);
+  await Promise.all([a.changeCompanion({ enabled: false }), b.clearActivity(), a.recordSwitch(switched)]);
+  assert.deepEqual(saved(), { ...initialCompanion(), enabled: false });
+  assert.equal(a.useCompanion.getState().celebration, 1);
+});
+
+test("a failed write never restores another tab's cleared counts", async t => {
+  const now = new Date();
+  const { storage, saved } = mockBrowser(t, lib.demoCompanion(now));
+  const a = await verifiedStore();
+  const b = await verifiedStore();
+  const write = storage.setItem;
+  storage.setItem = () => { throw new Error("storage full"); };
+  await a.recordSwitch(switched);
+  assert.equal(a.useCompanion.getState().temporary, true);
+  storage.setItem = write;
+  await b.clearActivity();
+  await a.changeCompanion({ scarf: 1 });
+  assert.deepEqual(saved(), { ...initialCompanion(), scarf: 1 });
+});
+
+test("lock denial falls back once and a rejection after execution never replays the write", async t => {
+  const { saved } = mockBrowser(t);
+  const store = await verifiedStore();
+  navigator.locks = { request: async () => { throw new Error("denied"); } };
+  await store.recordSwitch(switched);
+  navigator.locks.request = async (_, write) => { write(); throw new Error("released"); };
+  await store.recordSwitch(switched);
+  assert.equal(activitySummary(saved(), new Date(), "week").switches, 2);
+});
+
+test("a delayed event cannot undo a local clear when storage temporarily rejects writes", async t => {
+  const { storage, saved } = mockBrowser(t, lib.demoCompanion(new Date()));
+  const a = await loadStore();
+  const stop = a.watchCompanion();
+  const write = storage.setItem;
+  storage.setItem = () => { throw new Error("storage full"); };
+  assert.equal(await a.clearActivity(), false);
+  window.dispatchEvent(Object.assign(new Event("storage"), { key: COMPANION_KEY }));
+  assert.deepEqual(a.useCompanion.getState().companion.days, {});
+  assert.equal(a.useCompanion.getState().temporary, true);
+  storage.setItem = write;
+  await a.changeCompanion({ enabled: false });
+  assert.deepEqual(saved(), { ...initialCompanion(), enabled: false });
+  storage.setItem(COMPANION_KEY, JSON.stringify({ ...saved(), scarf: 2 }));
+  window.dispatchEvent(Object.assign(new Event("storage"), { key: COMPANION_KEY }));
+  assert.equal(a.useCompanion.getState().companion.scarf, 2);
+  stop();
+});
+
+const petKey = "wb-switch:desktop-pet:v1";
+async function desktopFixture(t) {
+  let stop;
+  t.after(async () => { stop?.(); await settle(); });
+  const { values } = mockBrowser(t);
+  values.set(petKey, JSON.stringify({ enabled: true, size: 224, pinned: false }));
+  values.set(AUTO_CHECK_KEY, "1");
+  const commands = [];
+  const listeners = new Map();
+  let timer, status = "starred", checks = 0, now = Date.now();
+  t.mock.method(Date, "now", () => now);
+  window.setInterval = callback => { timer = callback; return 1; };
+  window.__TAURI_INTERNALS__ = {
+    transformCallback: fn => fn,
+    invoke: async (cmd, args) => {
+      if (cmd === "plugin:event|listen") { listeners.set(args.event, args.handler); return 1; }
+      if (cmd === "check_companion_star") { checks++; return status; }
+      if (cmd === "sync_desktop_pet") commands.push(args.options);
+    },
+  };
+  window.__TAURI_EVENT_PLUGIN_INTERNALS__ = { unregisterListener() {} };
+  document.hidden = true;
+  const store = await loadStore();
+  return {
+    store, values, commands, listeners, checks: () => checks,
+    next: async result => { now += 15 * 24 * 60 * 60_000; status = result; timer(); await settle(); },
+    start: async (result = "starred") => {
+      status = result;
+      stop = store.watchCompanion();
+      await settle();
+    },
+  };
+}
+

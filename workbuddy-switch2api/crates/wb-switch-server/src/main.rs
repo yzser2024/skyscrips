@@ -1,1 +1,259 @@
-Ly8hIHdvcmtidWRkeS1zd2l0Y2ggQ0xJ77yabnBtIOWuieijheW9ouaAgeeahOWFpeWPo+OAggovLyEKLy8hIGBgYGJhc2gKLy8hIHdvcmtidWRkeS1zd2l0Y2ggICAgICAgICAgICAgICMg5ZCv5Yqo5pys5Zyw5pyN5YqhICsg5omT5byA5rWP6KeI5ZmoIHdlYnVpCi8vISB3b3JrYnVkZHktc3dpdGNoIHNlcnZlICAgICAgICAjIOWPqui1t+acjeWKoeS4jeW8gOa1j+iniOWZqO+8iC0tcG9ydCAvIC0tbm8tb3Blbu+8iQovLyEgd29ya2J1ZGR5LXN3aXRjaCBzdGF0dXMgICAgICAgIyDnu4jnq6/ovpPlh7rlvZPliY3otKblj7cKLy8hIHdvcmtidWRkeS1zd2l0Y2ggdmVyc2lvbiAgICAgICMg54mI5pys5Y+3Ci8vISBgYGAKLy8hCi8vISBEb2NrZXIgLyDlj43ku6PlvaLmgIHvvIjnm5HlkKzlnLDlnYDmlLnpnZ7lm57njq/ml7blv4Xpobvnu5nlj6Pku6TvvInvvJoKLy8hCi8vISBgYGBiYXNoCi8vISBXQl9TV0lUQ0hfSE9TVD0wLjAuMC4wIFdCX1NXSVRDSF9QT1JUPTU3ODkwIFdCX1NXSVRDSF9UT0tFTj14eHggXAovLyEgICBXQl9TV0lUQ0hfSE9NRV9PVkVSUklERT0vZGF0YSB3b3JrYnVkZHktc3dpdGNoIHNlcnZlIC0tbm8tb3BlbgovLyEgYGBgCgptb2QgYXBpOwoKdXNlIHNlcmRlX2pzb246Ompzb247Cgp1c2Ugd2Jfc3dpdGNoX2NvcmU6Om1vZHVsZXM6OnsKICAgIGFjY291bnQsIGF1dGhfZmlsZSwgY2hlY2tpbiwgY29uZmlnLCBleHBpcnlfcHJpb3JpdHksIHByb2Nlc3MsIHByb3h5LCByb3RhdGUsIHRyYXZlbCwgdXBkYXRlLAp9OwoKZm4gZGVmYXVsdF9wb3J0KCkgLT4gdTE2IHsKICAgIDU3ODkwCn0KCi8vLyDliKTmlq3nm5HlkKzlnLDlnYDmmK/kuI3mmK/lm57njq/vvIjlm57njq8gPSDlj6rmnKzmnLrog73orr/pl67vvIzlj6/ku6XkuI3moKHpqozlj6Pku6TvvInjgIIKZm4gaXNfbG9vcGJhY2soaG9zdDogJnN0cikgLT4gYm9vbCB7CiAgICBtYXRjaGVzIShob3N0LnRyaW0oKSwgIjEyNy4wLjAuMSIgfCAiOjoxIiB8ICJsb2NhbGhvc3QiKQp9CgovLy8g5LuOIGAtLWhvc3RgIC8gYFdCX1NXSVRDSF9IT1NUYCDlj5bnm5HlkKzlnLDlnYDvvIzpu5jorqQgYDEyNy4wLjAuMWDvvIgqKum7mOiupOS4jeWPmCoq77yJ44CCCmZuIHJlc29sdmVfaG9zdChhcmdzOiAmW1N0cmluZ10pIC0+IFN0cmluZyB7CiAgICBpZiBsZXQgU29tZShpKSA9IGFyZ3MuaXRlcigpLnBvc2l0aW9uKHxhfCBhID09ICItLWhvc3QiKSB7CiAgICAgICAgaWYgbGV0IFNvbWUoaCkgPSBhcmdzLmdldChpICsgMSkuZmlsdGVyKHxofCAhaC50cmltKCkuaXNfZW1wdHkoKSkgewogICAgICAgICAgICByZXR1cm4gaC50cmltKCkudG9fc3RyaW5nKCk7CiAgICAgICAgfQogICAgfQogICAgc3RkOjplbnY6OnZhcigiV0JfU1dJVENIX0hPU1QiKQogICAgICAgIC5vaygpCiAgICAgICAgLm1hcCh8aHwgaC50cmltKCkudG9fc3RyaW5nKCkpCiAgICAgICAgLmZpbHRlcih8aHwgIWguaXNfZW1wdHkoKSkKICAgICAgICAudW53cmFwX29yX2Vsc2UofHwgIjEyNy4wLjAuMSIudG9fc3RyaW5nKCkpCn0KCi8vLyDku44gYC0tcG9ydGAgLyBgV0JfU1dJVENIX1BPUlRgIOWPluerr+WPo++8jOm7mOiupCA1Nzg5MOOAggpmbiByZXNvbHZlX3BvcnQoYXJnczogJltTdHJpbmddKSAtPiB1MTYgewogICAgaWYgbGV0IFNvbWUoaSkgPSBhcmdzLml0ZXIoKS5wb3NpdGlvbih8YXwgYSA9PSAiLS1wb3J0IikgewogICAgICAgIGlmIGxldCBTb21lKHApID0gYXJncy5nZXQoaSArIDEpLmFuZF90aGVuKHxwfCBwLnBhcnNlOjo8dTE2PigpLm9rKCkpIHsKICAgICAgICAgICAgcmV0dXJuIHA7CiAgICAgICAgfQogICAgfQogICAgc3RkOjplbnY6OnZhcigiV0JfU1dJVENIX1BPUlQiKQogICAgICAgIC5vaygpCiAgICAgICAgLmFuZF90aGVuKHxwfCBwLnRyaW0oKS5wYXJzZTo6PHUxNj4oKS5vaygpKQogICAgICAgIC51bndyYXBfb3JfZWxzZShkZWZhdWx0X3BvcnQpCn0KCi8vLyDku44gYC0tdG9rZW5gIC8gYFdCX1NXSVRDSF9UT0tFTmAg5Y+W6K6/6Zeu5Y+j5Luk44CC56m65a2X56ym5LiyID0g5rKh6K6+44CCCmZuIHJlc29sdmVfdG9rZW4oYXJnczogJltTdHJpbmddKSAtPiBPcHRpb248U3RyaW5nPiB7CiAgICBsZXQgZnJvbV9hcmcgPSBhcmdzCiAgICAgICAgLml0ZXIoKQogICAgICAgIC5wb3NpdGlvbih8YXwgYSA9PSAiLS10b2tlbiIpCiAgICAgICAgLmFuZF90aGVuKHxpfCBhcmdzLmdldChpICsgMSkpCiAgICAgICAgLm1hcCh8dHwgdC50cmltKCkudG9fc3RyaW5nKCkpOwogICAgZnJvbV9hcmcKICAgICAgICAub3JfZWxzZSh8fCB7CiAgICAgICAgICAgIHN0ZDo6ZW52Ojp2YXIoIldCX1NXSVRDSF9UT0tFTiIpCiAgICAgICAgICAgICAgICAub2soKQogICAgICAgICAgICAgICAgLm1hcCh8dHwgdC50cmltKCkudG9fc3RyaW5nKCkpCiAgICAgICAgfSkKICAgICAgICAuZmlsdGVyKHx0fCAhdC5pc19lbXB0eSgpKQp9CgovLy8g8J+UtCDlronlhajpl7jvvJoqKuebkeWQrOmdnuWbnueOr+WcsOWdgOWwseW/hemhu+iuvuWPo+S7pCoq44CCCi8vLwovLy8g6L+Z5Liq5pyN5Yqh6IO96K+75YaZ6LSm5Y+35bqT44CB6IO95YiH5Y+344CB6IO9562+5YiwIOKAlOKAlCDoo7jlpZTlnKjnvZHkuIrnrYnkuo7miorotKblj7fkuqTlh7rljrvjgIIKLy8vIOS4juWFtuetieeUqOaIt+WHuuS6i++8jOS4jeWmguWQr+WKqOaXtuWwseaLkue7ne+8jOW5tuaKiuaAjuS5iOino+WGs+WGmeWcqOaKpemUmemHjOOAggovLy8g56Gu5a6e5oOz6KO45aWU77yI5L6L5aaC5YmN6Z2i5bey57uP5pyJ6Ieq5bex55qE6Ym05p2D5Y+N5Luj77yJ5pe277yM5pi+5byP6K6+IGBXQl9TV0lUQ0hfSU5TRUNVUkU9MWDjgIIKZm4gZ3VhcmRfZXhwb3N1cmUoaG9zdDogJnN0ciwgdG9rZW46ICZPcHRpb248U3RyaW5nPikgewogICAgaWYgaXNfbG9vcGJhY2soaG9zdCkgfHwgdG9rZW4uaXNfc29tZSgpIHsKICAgICAgICByZXR1cm47CiAgICB9CiAgICBpZiBzdGQ6OmVudjo6dmFyKCJXQl9TV0lUQ0hfSU5TRUNVUkUiKS5vaygpLmFzX2RlcmVmKCkgPT0gU29tZSgiMSIpIHsKICAgICAgICBlcHJpbnRsbiEoIuKaoO+4jyAgV0JfU1dJVENIX0lOU0VDVVJFPTHvvJrnm5HlkKwge2hvc3R9IOS4lOS4jeagoemqjOWPo+S7pO+8jOS7u+S9leiDvei/nuS4iueahOS6uumDveiDveaTjeS9nOS9oOeahOi0puWPt+OAgiIpOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIGVwcmludGxuISgi5ouS57ud5ZCv5Yqo77ya55uR5ZCs5Zyw5Z2AIHtob3N0fSDkuI3mmK/lm57njq/vvIzkvYbmsqHmnInorr7nva7orr/pl67lj6Pku6TjgIIiKTsKICAgIGVwcmludGxuISgi6L+Z5Liq5pyN5Yqh6IO96K+75YaZ6LSm5Y+35bqT44CB5YiH5Y+344CB562+5Yiw77yM5pq06Zyy5Zyo572R5LiK562J5LqO5oqK6LSm5Y+35Lqk5Ye65Y6744CCIik7CiAgICBlcHJpbnRsbiEoKTsKICAgIGVwcmludGxuISgi6K+35LqM6YCJ5LiA77yaIik7CiAgICBlcHJpbnRsbiEoIiAgMSkg6K6+5Y+j5Luk77yaICBXQl9TV0lUQ0hfVE9LRU49POiHquW3seWumuS4gOS4qumVv+maj+acuuS4sj4gIO+8iOaIlueUqCAtLXRva2Vu77yJIik7CiAgICBlcHJpbnRsbiEoIiAgMikg5Y+q5pys5py655So77yaV0JfU1dJVENIX0hPU1Q9MTI3LjAuMC4xIik7CiAgICBlcHJpbnRsbiEoKTsKICAgIGVwcmludGxuISgi77yI56Gu5a6e5LiN6ZyA6KaB5Y+j5Luk5pe277yM5pi+5byP6K6+IFdCX1NXSVRDSF9JTlNFQ1VSRT0xIOi3s+i/h+i/memBk+ajgOafpeOAgu+8iSIpOwogICAgc3RkOjpwcm9jZXNzOjpleGl0KDIpOwp9CgovLy8g5ZCO5Y+w5Lu75Yqh77ya6Ieq5Yqo562+5Yiw5ZCv5Yqo5Y2z5qC46aqM44CB5q+PIDMwIOWIhumSn+ihpeetvu+8m+iHquWKqOi9ruaNouaMiemFjee9rumXtOmalOaJp+ihjOOAggovLy8g5Y+m5q+PIDQg5YiG6ZKf5qOA5p+l5LiA5qyh5Li05pyf5LyY5YWI5b2T5YmN5Zyo55So6LSm5Y+355qE5L2Z6YeP77yM5L2O5L2Z6YeP5pe26Ieq5Yqo6YeN5omr44CCCmZuIHNwYXduX2JhY2tncm91bmRfbG9vcHMoKSB7CiAgICB0b2tpbzo6c3Bhd24oYXN5bmMgbW92ZSB7CiAgICAgICAgZXhwaXJ5X3ByaW9yaXR5OjpydW5fYXV0b19yZXNjYW5fbG9vcCgpLmF3YWl0OwogICAgfSk7CgogICAgdG9raW86OnNwYXduKGFzeW5jIG1vdmUgewogICAgICAgIGlmIGxldCBFcnIoZXJyb3IpID0gY29uZmlnOjpjb21wYWN0X2NoZWNraW5fbG9ncygpIHsKICAgICAgICAgICAgZXByaW50bG4hKCJb562+5YiwXSDljoblj7Lml6Xlv5fmlbTnkIblpLHotKU6IHtlcnJvcn0iKTsKICAgICAgICB9CiAgICAgICAgbGV0IF8gPSBjaGVja2luOjpydW5fY2hlY2tpbl9jeWNsZShjaGVja2luOjpDaGVja2luQ3ljbGVNb2RlOjpTdGFydHVwVmVyaWZ5KS5hd2FpdDsKICAgICAgICBsb29wIHsKICAgICAgICAgICAgdG9raW86OnRpbWU6OnNsZWVwKGNoZWNraW46OkNIRUNLSU5fUkVDT1ZFUllfSU5URVJWQUwpLmF3YWl0OwogICAgICAgICAgICBsZXQgXyA9IGNoZWNraW46OnJ1bl9jaGVja2luX2N5Y2xlKGNoZWNraW46OkNoZWNraW5DeWNsZU1vZGU6OlBlcmlvZGljUmVjb3ZlcnkpLmF3YWl0OwogICAgICAgIH0KICAgIH0pOwoKICAgIHRva2lvOjpzcGF3bihhc3luYyBtb3ZlIHsKICAgICAgICBsZXQgbXV0IGxhc3RfY3ljbGVfYXQ6IGk2NCA9IDA7CiAgICAgICAgbG9vcCB7CiAgICAgICAgICAgIGxldCBjZmcgPSBjb25maWc6OmxvYWRfYXV0b19yb3RhdGVfY29uZmlnKCk7CiAgICAgICAgICAgIGlmIGNmZy5nZXQoImVuYWJsZWQiKS5hbmRfdGhlbih8dnwgdi5hc19ib29sKCkpID09IFNvbWUodHJ1ZSkgewogICAgICAgICAgICAgICAgbGV0IGludGVydmFsX21pbnV0ZXMgPSBjZmcKICAgICAgICAgICAgICAgICAgICAuZ2V0KCJjaGVja19pbnRlcnZhbF9taW51dGVzIikKICAgICAgICAgICAgICAgICAgICAuYW5kX3RoZW4ofHZ8IHYuYXNfaTY0KCkpCiAgICAgICAgICAgICAgICAgICAgLnVud3JhcF9vcig1KQogICAgICAgICAgICAgICAgICAgIC5tYXgoMSk7CiAgICAgICAgICAgICAgICBsZXQgbm93ID0gY29uZmlnOjpub3dfbXMoKTsKICAgICAgICAgICAgICAgIGlmIG5vdyAtIGxhc3RfY3ljbGVfYXQgPj0gaW50ZXJ2YWxfbWludXRlcyAqIDYwXzAwMCB7CiAgICAgICAgICAgICAgICAgICAgbGFzdF9jeWNsZV9hdCA9IG5vdzsKICAgICAgICAgICAgICAgICAgICBsZXQgXyA9IHJvdGF0ZTo6cnVuX3JvdGF0ZV9jeWNsZSgpLmF3YWl0OwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHRva2lvOjp0aW1lOjpzbGVlcChzdGQ6OnRpbWU6OkR1cmF0aW9uOjpmcm9tX3NlY3MoMzApKS5hd2FpdDsKICAgICAgICB9CiAgICB9KTsKCiAgICAvLyDmtL7njKvnjKvml4XooYzvvJrlkK/liqjljbPmtL7lj5HvvIzkuYvlkI7lkajmnJ/mgKfooaXmtL7vvIjlubbph43or5Ugbm8tYnVkZHkgLyDnnqzml7bplJnor6/vvInjgIIKICAgIHRva2lvOjpzcGF3bihhc3luYyBtb3ZlIHsKICAgICAgICBsZXQgXyA9IHRyYXZlbDo6cnVuX3RyYXZlbF9jeWNsZSgpLmF3YWl0OwogICAgICAgIGxvb3AgewogICAgICAgICAgICB0b2tpbzo6dGltZTo6c2xlZXAodHJhdmVsOjpUUkFWRUxfUkVUUllfSU5URVJWQUwpLmF3YWl0OwogICAgICAgICAgICBsZXQgXyA9IHRyYXZlbDo6cnVuX3RyYXZlbF9jeWNsZSgpLmF3YWl0OwogICAgICAgIH0KICAgIH0pOwoKICAgIC8vIOaXheihjOmihuWPlu+8muWQr+WKqOeri+WIu+afpeS4gOi9ru+8iOmBv+WFjemHjeWQr+WQjuepuuetiSAxNSDliIbpkp/mvI/poobvvInvvIzkuYvlkI7mjInlkajmnJ/mo4Dmn6XjgIIKICAgIHRva2lvOjpzcGF3bihhc3luYyBtb3ZlIHsKICAgICAgICBsZXQgXyA9IHRyYXZlbDo6cnVuX3RyYXZlbF9jbGFpbV9jeWNsZSgpLmF3YWl0OwogICAgICAgIGxvb3AgewogICAgICAgICAgICB0b2tpbzo6dGltZTo6c2xlZXAodHJhdmVsOjpUUkFWRUxfQ0xBSU1fSU5URVJWQUwpLmF3YWl0OwogICAgICAgICAgICBsZXQgXyA9IHRyYXZlbDo6cnVuX3RyYXZlbF9jbGFpbV9jeWNsZSgpLmF3YWl0OwogICAgICAgIH0KICAgIH0pOwp9CgpmbiBwcmludF9zdGF0dXMoKSB7CiAgICBsZXQgYXV0aCA9IGF1dGhfZmlsZTo6cmVhZF9hdXRoX2ZpbGUoKTsKICAgIGxldCBjdXJyZW50ID0gYXV0aC5hc19yZWYoKS5hbmRfdGhlbih8YXwgewogICAgICAgIGxldCBhY2N0ID0gYS5nZXQoImFjY291bnQiKS5jbG9uZWQoKS51bndyYXBfb3JfZWxzZSh8fCBqc29uISh7fSkpOwogICAgICAgIFNvbWUoanNvbiEoewogICAgICAgICAgICAidWlkIjogYWNjdC5nZXQoInVpZCIpLAogICAgICAgICAgICAibmlja25hbWUiOiBhY2N0LmdldCgibmlja25hbWUiKSwKICAgICAgICAgICAgImVtYWlsIjogYWNjdC5nZXQoImVtYWlsIiksCiAgICAgICAgfSkpCiAgICB9KTsKICAgIGxldCBydW5uaW5nID0gcHJvY2Vzczo6aXNfd29ya2J1ZGR5X3J1bm5pbmcoKTsKICAgIHByaW50bG4hKCJ3b3JrYnVkZHktc3dpdGNoIHZ7fSIsIHVwZGF0ZTo6QVBQX1ZFUlNJT04pOwogICAgcHJpbnRsbiEoIldvcmtCdWRkeSDov5DooYzkuK06IHt9IiwgaWYgcnVubmluZyB7ICLmmK8iIH0gZWxzZSB7ICLlkKYiIH0pOwogICAgbWF0Y2ggY3VycmVudCB7CiAgICAgICAgU29tZShjKSA9PiB7CiAgICAgICAgICAgIGxldCBuYW1lID0gYwogICAgICAgICAgICAgICAgLmdldCgibmlja25hbWUiKQogICAgICAgICAgICAgICAgLmFuZF90aGVuKHx2fCB2LmFzX3N0cigpKQogICAgICAgICAgICAgICAgLm9yX2Vsc2UofHwgYy5nZXQoImVtYWlsIikuYW5kX3RoZW4ofHZ8IHYuYXNfc3RyKCkpKQogICAgICAgICAgICAgICAgLnVud3JhcF9vcigi5pyq55+lIik7CiAgICAgICAgICAgIHByaW50bG4hKCLlvZPliY3otKblj7c6IHtuYW1lfSIpOwogICAgICAgIH0KICAgICAgICBOb25lID0+IHByaW50bG4hKCLlvZPliY3otKblj7c6IOacqueZu+W9lSIpLAogICAgfQogICAgcHJpbnRsbiEoIui0puWPt+aVsDoge30iLCBhY2NvdW50Ojpsb2FkX2FjY291bnRzKCkubGVuKCkpOwp9CgojW3Rva2lvOjptYWluXQphc3luYyBmbiBtYWluKCkgewogICAgbGV0IGFyZ3M6IFZlYzxTdHJpbmc+ID0gc3RkOjplbnY6OmFyZ3MoKS5jb2xsZWN0KCk7CiAgICBsZXQgY21kID0gYXJncy5nZXQoMSkubWFwKHxzfCBzLmFzX3N0cigpKS51bndyYXBfb3IoInNlcnZlIik7CiAgICBtYXRjaCBjbWQgewogICAgICAgICJzdGF0dXMiID0+IHByaW50X3N0YXR1cygpLAogICAgICAgICJ2ZXJzaW9uIiB8ICItLXZlcnNpb24iIHwgIi1WIiA9PiB7CiAgICAgICAgICAgIHByaW50bG4hKCJ3b3JrYnVkZHktc3dpdGNoIHt9IiwgZW52ISgiQ0FSR09fUEtHX1ZFUlNJT04iKSk7CiAgICAgICAgfQogICAgICAgICJzZXJ2ZSIgfCBfID0+IHNlcnZlKCZhcmdzKS5hd2FpdCwKICAgIH0KfQoKYXN5bmMgZm4gc2VydmUoYXJnczogJltTdHJpbmddKSB7CiAgICBsZXQgaG9zdCA9IHJlc29sdmVfaG9zdChhcmdzKTsKICAgIGxldCBwb3J0ID0gcmVzb2x2ZV9wb3J0KGFyZ3MpOwogICAgbGV0IHRva2VuID0gcmVzb2x2ZV90b2tlbihhcmdzKTsKICAgIGd1YXJkX2V4cG9zdXJlKCZob3N0LCAmdG9rZW4pOwogICAgYXBpOjpzZXRfYWNjZXNzX3Rva2VuKHRva2VuLmNsb25lKCkpOwoKICAgIGxldCBhcHAgPSBhcGk6OnJvdXRlcigpOwogICAgbGV0IGFkZHIgPSBmb3JtYXQhKCJ7aG9zdH06e3BvcnR9Iik7CiAgICBsZXQgbGlzdGVuZXIgPSBtYXRjaCB0b2tpbzo6bmV0OjpUY3BMaXN0ZW5lcjo6YmluZCgmYWRkcikuYXdhaXQgewogICAgICAgIE9rKGwpID0+IGwsCiAgICAgICAgRXJyKGUpID0+IHsKICAgICAgICAgICAgZXByaW50bG4hKCLlkK/liqjlpLHotKU6IOaXoOazleebkeWQrCB7YWRkcn3vvIh7ZX3vvInjgILlj6/nlKggLS1ob3N0IC8gLS1wb3J0IOaMh+WumuWFtuS7luWcsOWdgOOAgiIpOwogICAgICAgICAgICBzdGQ6OnByb2Nlc3M6OmV4aXQoMSk7CiAgICAgICAgfQogICAgfTsKCiAgICBwcmludGxuISgid29ya2J1ZGR5LXN3aXRjaCB2e30iLCB1cGRhdGU6OkFQUF9WRVJTSU9OKTsKICAgIC8vIOW4puWPo+S7pOaXtuaKiuWPo+S7pOaLvOi/m+aPkOekuumHjCDigJTigJQg6aaW5qyh5omT5byA6KaB55qE5bCx5piv6L+Z5Liq5bimIGA/dG9rZW49YCDnmoTlnLDlnYDjgIIKICAgIGxldCBzaG93bl9ob3N0ID0gaWYgaG9zdCA9PSAiMC4wLjAuMCIgeyAiMTI3LjAuMC4xIiB9IGVsc2UgeyAmaG9zdCB9OwogICAgbWF0Y2ggJnRva2VuIHsKICAgICAgICBTb21lKHQpID0+IHByaW50bG4hKCJ3ZWJ1aTogaHR0cDovL3tzaG93bl9ob3N0fTp7cG9ydH0vP3Rva2VuPXt0fSIpLAogICAgICAgIE5vbmUgPT4gcHJpbnRsbiEoIndlYnVpOiBodHRwOi8ve3Nob3duX2hvc3R9Ontwb3J0fSIpLAogICAgfQogICAgcHJpbnRsbiEoIuaMiSBDdHJsK0Mg5YGc5q2i5pyN5Yqh44CCIik7CgogICAgbGV0IG5vX29wZW4gPSBhcmdzLml0ZXIoKS5hbnkofGF8IGEgPT0gIi0tbm8tb3BlbiIpOwogICAgaWYgIW5vX29wZW4gewogICAgICAgIG9wZW5fYnJvd3NlcigmZm9ybWF0ISgie3Nob3duX2hvc3R9Ontwb3J0fSIpKTsKICAgIH0KCiAgICBzcGF3bl9iYWNrZ3JvdW5kX2xvb3BzKCk7CgogICAgLy8g8J+UtCDlj43ku6PlhaXlj6PvvIg3ODYzIC8gNzg2NO+8ieS5n+imgeWcqOi/memHjOi1tyDigJTigJQg5qGM6Z2i56uv5piv5ZyoIHNyYy10YXVyaS9saWIucnMg6YeM6LW355qE77yMCiAgICAvLyBDTEkv5a655Zmo5b2i5oCB5LiN6KGl6L+Z5LiA5Y+l77yMRG9ja2VyIOeJiOWwseWPquWJqSB3ZWJ1aeOAgeayoeacieOAjOW4uOmpu+WPjeS7o+OAjei/meS4quaguOW/g+eUqOmAlOOAggogICAgLy8gYHNwYXduX2Zyb21fY29uZmlnYCDoh6rlt7HkvJror7sgcHJveHkuanNvbu+8jOWPqui1tyBlbmFibGVkIOeahOWFpeWPo++8jOi1t+S4jeadpeWPquaJk+aXpeW/l+S4jSBwYW5pY+OAggogICAgcHJveHk6OnNwYXduX2Zyb21fY29uZmlnKCk7CgogICAgYXh1bTo6c2VydmUobGlzdGVuZXIsIGFwcCkuYXdhaXQudW53cmFwKCk7Cn0KCmZuIG9wZW5fYnJvd3NlcihhZGRyOiAmc3RyKSB7CiAgICBsZXQgdXJsID0gZm9ybWF0ISgiaHR0cDovL3thZGRyfSIpOwogICAgI1tjZmcodGFyZ2V0X29zID0gIm1hY29zIildCiAgICB7CiAgICAgICAgbGV0IF8gPSBzdGQ6OnByb2Nlc3M6OkNvbW1hbmQ6Om5ldygib3BlbiIpLmFyZygmdXJsKS5zcGF3bigpOwogICAgfQogICAgI1tjZmcodGFyZ2V0X29zID0gIndpbmRvd3MiKV0KICAgIHsKICAgICAgICBsZXQgbXV0IGMgPSBzdGQ6OnByb2Nlc3M6OkNvbW1hbmQ6Om5ldygiY21kIik7CiAgICAgICAgI1tjZmcodGFyZ2V0X29zID0gIndpbmRvd3MiKV0KICAgICAgICB7CiAgICAgICAgICAgIHVzZSBzdGQ6Om9zOjp3aW5kb3dzOjpwcm9jZXNzOjpDb21tYW5kRXh0OwogICAgICAgICAgICBjLmNyZWF0aW9uX2ZsYWdzKDB4MDgwMF8wMDAwKTsgLy8gQ1JFQVRFX05PX1dJTkRPV++8muW8gOa1j+iniOWZqOS4jemXqiBjbWQg56qXCiAgICAgICAgfQogICAgICAgIGxldCBfID0gYy5hcmdzKFsiL0MiLCAic3RhcnQiLCAmdXJsXSkuc3Bhd24oKTsKICAgIH0KICAgICNbY2ZnKHRhcmdldF9vcyA9ICJsaW51eCIpXQogICAgewogICAgICAgIGxldCBfID0gc3RkOjpwcm9jZXNzOjpDb21tYW5kOjpuZXcoInhkZy1vcGVuIikuYXJnKCZ1cmwpLnNwYXduKCk7CiAgICB9Cn0K
+//! workbuddy-switch CLI：npm 安装形态的入口。
+//!
+//! ```bash
+//! workbuddy-switch              # 启动本地服务 + 打开浏览器 webui
+//! workbuddy-switch serve        # 只起服务不开浏览器（--port / --no-open）
+//! workbuddy-switch status       # 终端输出当前账号
+//! workbuddy-switch version      # 版本号
+//! ```
+//!
+//! Docker / 反代形态（监听地址改非回环时必须给口令）：
+//!
+//! ```bash
+//! WB_SWITCH_HOST=0.0.0.0 WB_SWITCH_PORT=57890 WB_SWITCH_TOKEN=xxx \
+//!   WB_SWITCH_HOME_OVERRIDE=/data workbuddy-switch serve --no-open
+//! ```
+
+mod api;
+
+use serde_json::json;
+
+use wb_switch_core::modules::{
+    account, auth_file, checkin, config, expiry_priority, process, proxy, rotate, travel, update,
+};
+
+fn default_port() -> u16 {
+    57890
+}
+
+/// 判断监听地址是不是回环（回环 = 只本机能访问，可以不校验口令）。
+fn is_loopback(host: &str) -> bool {
+    matches!(host.trim(), "127.0.0.1" | "::1" | "localhost")
+}
+
+/// 从 `--host` / `WB_SWITCH_HOST` 取监听地址，默认 `127.0.0.1`（**默认不变**）。
+fn resolve_host(args: &[String]) -> String {
+    if let Some(i) = args.iter().position(|a| a == "--host") {
+        if let Some(h) = args.get(i + 1).filter(|h| !h.trim().is_empty()) {
+            return h.trim().to_string();
+        }
+    }
+    std::env::var("WB_SWITCH_HOST")
+        .ok()
+        .map(|h| h.trim().to_string())
+        .filter(|h| !h.is_empty())
+        .unwrap_or_else(|| "127.0.0.1".to_string())
+}
+
+/// 从 `--port` / `WB_SWITCH_PORT` 取端口，默认 57890。
+fn resolve_port(args: &[String]) -> u16 {
+    if let Some(i) = args.iter().position(|a| a == "--port") {
+        if let Some(p) = args.get(i + 1).and_then(|p| p.parse::<u16>().ok()) {
+            return p;
+        }
+    }
+    std::env::var("WB_SWITCH_PORT")
+        .ok()
+        .and_then(|p| p.trim().parse::<u16>().ok())
+        .unwrap_or_else(default_port)
+}
+
+/// 从 `--token` / `WB_SWITCH_TOKEN` 取访问口令。空字符串 = 没设。
+fn resolve_token(args: &[String]) -> Option<String> {
+    let from_arg = args
+        .iter()
+        .position(|a| a == "--token")
+        .and_then(|i| args.get(i + 1))
+        .map(|t| t.trim().to_string());
+    from_arg
+        .or_else(|| {
+            std::env::var("WB_SWITCH_TOKEN")
+                .ok()
+                .map(|t| t.trim().to_string())
+        })
+        .filter(|t| !t.is_empty())
+}
+
+/// 🔴 安全闸：**监听非回环地址就必须设口令**。
+///
+/// 这个服务能读写账号库、能切号、能签到 —— 裸奔在网上等于把账号交出去。
+/// 与其等用户出事，不如启动时就拒绝，并把怎么解决写在报错里。
+/// 确实想裸奔（例如前面已经有自己的鉴权反代）时，显式设 `WB_SWITCH_INSECURE=1`。
+fn guard_exposure(host: &str, token: &Option<String>) {
+    if is_loopback(host) || token.is_some() {
+        return;
+    }
+    if std::env::var("WB_SWITCH_INSECURE").ok().as_deref() == Some("1") {
+        eprintln!("⚠️  WB_SWITCH_INSECURE=1：监听 {host} 且不校验口令，任何能连上的人都能操作你的账号。");
+        return;
+    }
+    eprintln!("拒绝启动：监听地址 {host} 不是回环，但没有设置访问口令。");
+    eprintln!("这个服务能读写账号库、切号、签到，暴露在网上等于把账号交出去。");
+    eprintln!();
+    eprintln!("请二选一：");
+    eprintln!("  1) 设口令：  WB_SWITCH_TOKEN=<自己定一个长随机串>  （或用 --token）");
+    eprintln!("  2) 只本机用：WB_SWITCH_HOST=127.0.0.1");
+    eprintln!();
+    eprintln!("（确实不需要口令时，显式设 WB_SWITCH_INSECURE=1 跳过这道检查。）");
+    std::process::exit(2);
+}
+
+/// 后台任务：自动签到启动即核验、每 30 分钟补签；自动轮换按配置间隔执行。
+/// 另每 4 分钟检查一次临期优先当前在用账号的余量，低余量时自动重扫。
+fn spawn_background_loops() {
+    tokio::spawn(async move {
+        expiry_priority::run_auto_rescan_loop().await;
+    });
+
+    tokio::spawn(async move {
+        if let Err(error) = config::compact_checkin_logs() {
+            eprintln!("[签到] 历史日志整理失败: {error}");
+        }
+        let _ = checkin::run_checkin_cycle(checkin::CheckinCycleMode::StartupVerify).await;
+        loop {
+            tokio::time::sleep(checkin::CHECKIN_RECOVERY_INTERVAL).await;
+            let _ = checkin::run_checkin_cycle(checkin::CheckinCycleMode::PeriodicRecovery).await;
+        }
+    });
+
+    tokio::spawn(async move {
+        let mut last_cycle_at: i64 = 0;
+        loop {
+            let cfg = config::load_auto_rotate_config();
+            if cfg.get("enabled").and_then(|v| v.as_bool()) == Some(true) {
+                let interval_minutes = cfg
+                    .get("check_interval_minutes")
+                    .and_then(|v| v.as_i64())
+                    .unwrap_or(5)
+                    .max(1);
+                let now = config::now_ms();
+                if now - last_cycle_at >= interval_minutes * 60_000 {
+                    last_cycle_at = now;
+                    let _ = rotate::run_rotate_cycle().await;
+                }
+            }
+            tokio::time::sleep(std::time::Duration::from_secs(30)).await;
+        }
+    });
+
+    // 派猫猫旅行：启动即派发，之后周期性补派（并重试 no-buddy / 瞬时错误）。
+    tokio::spawn(async move {
+        let _ = travel::run_travel_cycle().await;
+        loop {
+            tokio::time::sleep(travel::TRAVEL_RETRY_INTERVAL).await;
+            let _ = travel::run_travel_cycle().await;
+        }
+    });
+
+    // 旅行领取：启动立刻查一轮（避免重启后空等 15 分钟漏领），之后按周期检查。
+    tokio::spawn(async move {
+        let _ = travel::run_travel_claim_cycle().await;
+        loop {
+            tokio::time::sleep(travel::TRAVEL_CLAIM_INTERVAL).await;
+            let _ = travel::run_travel_claim_cycle().await;
+        }
+    });
+}
+
+fn print_status() {
+    let auth = auth_file::read_auth_file();
+    let current = auth.as_ref().and_then(|a| {
+        let acct = a.get("account").cloned().unwrap_or_else(|| json!({}));
+        Some(json!({
+            "uid": acct.get("uid"),
+            "nickname": acct.get("nickname"),
+            "email": acct.get("email"),
+        }))
+    });
+    let running = process::is_workbuddy_running();
+    println!("workbuddy-switch v{}", update::APP_VERSION);
+    println!("WorkBuddy 运行中: {}", if running { "是" } else { "否" });
+    match current {
+        Some(c) => {
+            let name = c
+                .get("nickname")
+                .and_then(|v| v.as_str())
+                .or_else(|| c.get("email").and_then(|v| v.as_str()))
+                .unwrap_or("未知");
+            println!("当前账号: {name}");
+        }
+        None => println!("当前账号: 未登录"),
+    }
+    println!("账号数: {}", account::load_accounts().len());
+}
+
+#[tokio::main]
+async fn main() {
+    let args: Vec<String> = std::env::args().collect();
+    let cmd = args.get(1).map(|s| s.as_str()).unwrap_or("serve");
+    match cmd {
+        "status" => print_status(),
+        "version" | "--version" | "-V" => {
+            println!("workbuddy-switch {}", env!("CARGO_PKG_VERSION"));
+        }
+        "serve" | _ => serve(&args).await,
+    }
+}
+
+async fn serve(args: &[String]) {
+    let host = resolve_host(args);
+    let port = resolve_port(args);
+    let token = resolve_token(args);
+    guard_exposure(&host, &token);
+    api::set_access_token(token.clone());
+
+    let app = api::router();
+    let addr = format!("{host}:{port}");
+    let listener = match tokio::net::TcpListener::bind(&addr).await {
+        Ok(l) => l,
+        Err(e) => {
+            eprintln!("启动失败: 无法监听 {addr}（{e}）。可用 --host / --port 指定其他地址。");
+            std::process::exit(1);
+        }
+    };
+
+    println!("workbuddy-switch v{}", update::APP_VERSION);
+    // 带口令时把口令拼进提示里 —— 首次打开要的就是这个带 `?token=` 的地址。
+    let shown_host = if host == "0.0.0.0" { "127.0.0.1" } else { &host };
+    match &token {
+        Some(t) => println!("webui: http://{shown_host}:{port}/?token={t}"),
+        None => println!("webui: http://{shown_host}:{port}"),
+    }
+    println!("按 Ctrl+C 停止服务。");
+
+    let no_open = args.iter().any(|a| a == "--no-open");
+    if !no_open {
+        open_browser(&format!("{shown_host}:{port}"));
+    }
+
+    spawn_background_loops();
+
+    // 🔴 反代入口（7863 / 7864）也要在这里起 —— 桌面端是在 src-tauri/lib.rs 里起的，
+    // CLI/容器形态不补这一句，Docker 版就只剩 webui、没有「常驻反代」这个核心用途。
+    // `spawn_from_config` 自己会读 proxy.json，只起 enabled 的入口，起不来只打日志不 panic。
+    proxy::spawn_from_config();
+
+    axum::serve(listener, app).await.unwrap();
+}
+
+fn open_browser(addr: &str) {
+    let url = format!("http://{addr}");
+    #[cfg(target_os = "macos")]
+    {
+        let _ = std::process::Command::new("open").arg(&url).spawn();
+    }
+    #[cfg(target_os = "windows")]
+    {
+        let mut c = std::process::Command::new("cmd");
+        #[cfg(target_os = "windows")]
+        {
+            use std::os::windows::process::CommandExt;
+            c.creation_flags(0x0800_0000); // CREATE_NO_WINDOW：开浏览器不闪 cmd 窗
+        }
+        let _ = c.args(["/C", "start", &url]).spawn();
+    }
+    #[cfg(target_os = "linux")]
+    {
+        let _ = std::process::Command::new("xdg-open").arg(&url).spawn();
+    }
+}

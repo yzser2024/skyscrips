@@ -1,1 +1,198 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBDaGlsZHJlbiwgaXNWYWxpZEVsZW1lbnQgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IGxvYWRGcm9udGVuZCB9IGZyb20gIi4vaGVscGVycy9mcm9udGVuZC1maXh0dXJlLm1qcyI7CgpmdW5jdGlvbiBlbGVtZW50cyhub2RlLCBwcmVkaWNhdGUpIHsKICBpZiAoIWlzVmFsaWRFbGVtZW50KG5vZGUpKSByZXR1cm4gW107CiAgcmV0dXJuIFsKICAgIC4uLihwcmVkaWNhdGUobm9kZSkgPyBbbm9kZV0gOiBbXSksCiAgICAuLi5DaGlsZHJlbi50b0FycmF5KG5vZGUucHJvcHMuY2hpbGRyZW4pLmZsYXRNYXAoKGNoaWxkKSA9PiBlbGVtZW50cyhjaGlsZCwgcHJlZGljYXRlKSksCiAgXTsKfQoKZnVuY3Rpb24gdGV4dChub2RlKSB7CiAgaWYgKHR5cGVvZiBub2RlID09PSAic3RyaW5nIiB8fCB0eXBlb2Ygbm9kZSA9PT0gIm51bWJlciIpIHJldHVybiBTdHJpbmcobm9kZSk7CiAgaWYgKGlzVmFsaWRFbGVtZW50KG5vZGUpKSByZXR1cm4gQ2hpbGRyZW4udG9BcnJheShub2RlLnByb3BzLmNoaWxkcmVuKS5tYXAodGV4dCkuam9pbigiIik7CiAgcmV0dXJuICIiOwp9Cgpjb25zdCBjdXJyZW50ID0gKHVpZCwgZmllbGRzID0ge30pID0+ICh7IHVpZCwgbmlja25hbWU6IG51bGwsIGVtYWlsOiBudWxsLCAuLi5maWVsZHMgfSk7CmNvbnN0IGFjY291bnQgPSAoaWQsIHVpZCwgZmllbGRzID0ge30pID0+ICh7IGlkLCB1aWQsIG5pY2tuYW1lOiBudWxsLCBlbWFpbDogbnVsbCwgLi4uZmllbGRzIH0pOwpjb25zdCBzdGF0dXMgPSAoZG9tZXN0aWMgPSBudWxsLCBpbnRlcm5hdGlvbmFsID0gbnVsbCkgPT4gKHsKICBydW5uaW5nOiBmYWxzZSwKICB2ZXJzaW9uOiAidGVzdC12ZXJzaW9uIiwKICBjdXJyZW50OiBkb21lc3RpYywKICBjdXJyZW50SW50ZXJuYXRpb25hbDogaW50ZXJuYXRpb25hbCwKfSk7Cgphc3luYyBmdW5jdGlvbiBzZXR1cCh0LCBhY2NvdW50cywgYXBwU3RhdHVzKSB7CiAgY29uc3QgZml4dHVyZSA9IGF3YWl0IGxvYWRGcm9udGVuZCh0KTsKICBmaXh0dXJlLnN0b3JlLnNldFN0YXRlKHsgYWNjb3VudHMsIHN0YXR1czogYXBwU3RhdHVzLCBsb2FkaW5nOiBmYWxzZSB9KTsKICBjb25zdCBwYWdlID0gZml4dHVyZS5jcmVhdGVIb29rRHJpdmVyKGZpeHR1cmUuQWNjb3VudHNQYWdlKTsKICBjb25zdCBzaWRlYmFyID0gZml4dHVyZS5jcmVhdGVIb29rRHJpdmVyKCgpID0+IGZpeHR1cmUuVXBkYXRlQ2VudGVyKHsgcnVubmluZzogYXBwU3RhdHVzPy5ydW5uaW5nIH0pKTsKICByZXR1cm4gewogICAgcGFnZShlZGl0aW9uID0gImRvbWVzdGljIikgewogICAgICBmaXh0dXJlLnNldExvY2F0aW9uKHsgcGF0aG5hbWU6ICIvIiwgc2VhcmNoOiBgP3RhYj0ke2VkaXRpb259YCB9KTsKICAgICAgY29uc3QgdHJlZSA9IHBhZ2UucmVuZGVyKCk7CiAgICAgIGNvbnN0IHN1bW1hcnkgPSBlbGVtZW50cyh0cmVlLCAobm9kZSkgPT4gbm9kZS50eXBlID09PSAiZGwiKVswXTsKICAgICAgYXNzZXJ0Lm9rKHN1bW1hcnksICJyZW5kZXIgdGhlIHJlYWwgcHJvZHVjdCBzdW1tYXJ5Iik7CiAgICAgIGNvbnN0IHdvcmtidWRkeSA9IENoaWxkcmVuLnRvQXJyYXkoc3VtbWFyeS5wcm9wcy5jaGlsZHJlbilbMF07CiAgICAgIGNvbnN0IGxhYmVsID0gZWxlbWVudHMod29ya2J1ZGR5LCAobm9kZSkgPT4gdHlwZW9mIG5vZGUucHJvcHMudGl0bGUgPT09ICJzdHJpbmciKVswXTsKICAgICAgYXNzZXJ0Lm9rKGxhYmVsLCAicmVuZGVyIHRoZSBXb3JrQnVkZHkgY3VycmVudC1hY2NvdW50IGxhYmVsIik7CiAgICAgIGNvbnN0IHByb2R1Y3RMYWJlbCA9IGVsZW1lbnRzKHN1bW1hcnksIChub2RlKSA9PiBub2RlLnR5cGUgPT09ICJkdCIpWzBdOwogICAgICBhc3NlcnQub2socHJvZHVjdExhYmVsLCAicmVuZGVyIHRoZSBzZWxlY3RlZCBXb3JrQnVkZHkgZWRpdGlvbiIpOwogICAgICBjb25zdCBwcm9kdWN0TmFtZSA9IENoaWxkcmVuLnRvQXJyYXkocHJvZHVjdExhYmVsLnByb3BzLmNoaWxkcmVuKQogICAgICAgIC5mbGF0TWFwKChjaGlsZCkgPT4gaXNWYWxpZEVsZW1lbnQoY2hpbGQpID8gQ2hpbGRyZW4udG9BcnJheShjaGlsZC5wcm9wcy5jaGlsZHJlbikgOiBbY2hpbGRdKQogICAgICAgIC5maW5kKChjaGlsZCkgPT4gdHlwZW9mIGNoaWxkID09PSAic3RyaW5nIik7CiAgICAgIHJldHVybiB7CiAgICAgICAgbmFtZTogdGV4dChsYWJlbC5wcm9wcy5jaGlsZHJlbiksCiAgICAgICAgcHJvZHVjdE5hbWUsCiAgICAgICAgY2FyZHM6IGVsZW1lbnRzKHRyZWUsIChub2RlKSA9PiBub2RlLnByb3BzLmFjY291bnQgJiYgdHlwZW9mIG5vZGUucHJvcHMud29ya2J1ZGR5QWN0aXZlID09PSAiYm9vbGVhbiIpCiAgICAgICAgICAubWFwKCh7IHByb3BzIH0pID0+ICh7IGlkOiBwcm9wcy5hY2NvdW50LmlkLCBhY3RpdmU6IHByb3BzLndvcmtidWRkeUFjdGl2ZSB9KSksCiAgICAgIH07CiAgICB9LAogICAgc2lkZWJhcigpIHsKICAgICAgY29uc3Qgc2VjdGlvbiA9IGVsZW1lbnRzKHNpZGViYXIucmVuZGVyKCksIChub2RlKSA9PiBub2RlLnR5cGUgPT09ICJzZWN0aW9uIilbMF07CiAgICAgIGFzc2VydC5vayhzZWN0aW9uLCAicmVuZGVyIHRoZSByZWFsIHNpZGViYXIgYWNjb3VudCBsYWJlbCIpOwogICAgICByZXR1cm4gc2VjdGlvbi5wcm9wcy50aXRsZTsKICAgIH0sCiAgfTsKfQoKYXN5bmMgZnVuY3Rpb24gYXNzZXJ0Qm90aExhYmVscyh0LCBhY2NvdW50cywgYXBwU3RhdHVzLCBleHBlY3RlZCwgZWRpdGlvbiA9ICJkb21lc3RpYyIpIHsKICBjb25zdCB2aWV3ID0gYXdhaXQgc2V0dXAodCwgYWNjb3VudHMsIGFwcFN0YXR1cyk7CiAgYXNzZXJ0LmVxdWFsKHZpZXcucGFnZShlZGl0aW9uKS5uYW1lLCBleHBlY3RlZCwgImFjY291bnQtcGFnZSBjdXJyZW50IG5hbWUiKTsKICBhc3NlcnQuZXF1YWwodmlldy5zaWRlYmFyKCksIGAke2V4cGVjdGVkfSDCtyB2dGVzdC12ZXJzaW9uYCwgInNpZGViYXIgY3VycmVudCBuYW1lIik7Cn0KCnRlc3QoImJvdGggY3VycmVudC1hY2NvdW50IGxhYmVscyBwcmVmZXIgdGhlIHNhdmVkIG5pY2tuYW1lIG92ZXIgdGhlIGNsaWVudCdzIG5pY2tuYW1lIiwgYXN5bmMgKHQpID0+IHsKICBhd2FpdCBhc3NlcnRCb3RoTGFiZWxzKHQsCiAgICBbYWNjb3VudCgic2F2ZWQiLCAidTEiLCB7IG5pY2tuYW1lOiAiU2F2ZWQgbmlja25hbWUiLCBlbWFpbDogInNhdmVkQGV4YW1wbGUudGVzdCIgfSldLAogICAgc3RhdHVzKGN1cnJlbnQoInUxIiwgeyBuaWNrbmFtZTogIkNsaWVudCBuaWNrbmFtZSIsIGVtYWlsOiAiY2xpZW50QGV4YW1wbGUudGVzdCIgfSkpLAogICAgIlNhdmVkIG5pY2tuYW1lIik7Cn0pOwoKdGVzdCgiYm90aCBsYWJlbHMgcHJlZmVyIHRoZSBzYXZlZCBwbGFpbnRleHQgZW1haWwgd2hlbiB0aGUgc2F2ZWQgbmlja25hbWUgaXMgdW5hdmFpbGFibGUiLCBhc3luYyAodCkgPT4gewogIGF3YWl0IGFzc2VydEJvdGhMYWJlbHModCwKICAgIFthY2NvdW50KCJzYXZlZCIsICJ1MSIsIHsgZW1haWw6ICJzYXZlZEBleGFtcGxlLnRlc3QiIH0pXSwKICAgIHN0YXR1cyhjdXJyZW50KCJ1MSIsIHsgbmlja25hbWU6ICJDbGllbnQgbmlja25hbWUiLCBlbWFpbDogImNsaWVudEBleGFtcGxlLnRlc3QiIH0pKSwKICAgICJzYXZlZEBleGFtcGxlLnRlc3QiKTsKfSk7Cgp0ZXN0KCJib3RoIGxhYmVscyByZWNvdmVyIHNhdmVkIGRpc3BsYXkgZmllbGRzIHdoZW4gZW5jcnlwdGVkIGNsaWVudCBmaWVsZHMgd2VyZSByZWR1Y2VkIHRvIG51bGwiLCBhc3luYyAodCkgPT4gewogIGF3YWl0IGFzc2VydEJvdGhMYWJlbHModCwKICAgIFthY2NvdW50KCJzYXZlZCIsICJ1MSIsIHsgbmlja25hbWU6ICJTYXZlZCBwbGFpbnRleHQiIH0pXSwKICAgIHN0YXR1cyhjdXJyZW50KCJ1MSIpKSwKICAgICJTYXZlZCBwbGFpbnRleHQiKTsKfSk7Cgp0ZXN0KCJ0aGUgcHJvZHVjdCBzdW1tYXJ5IGRpc3Rpbmd1aXNoZXMgdGhlIHNlbGVjdGVkIGRvbWVzdGljIGFuZCBpbnRlcm5hdGlvbmFsIGNsaWVudCIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgdmlldyA9IGF3YWl0IHNldHVwKHQsIFtdLCBzdGF0dXMoY3VycmVudCgiY24tdWlkIiksIGN1cnJlbnQoImFpLXVpZCIpKSk7CiAgYXNzZXJ0LmVxdWFsKHZpZXcucGFnZSgiZG9tZXN0aWMiKS5wcm9kdWN0TmFtZSwgIldvcmtCdWRkeSDCtyDlm73lhoXniYgiKTsKICBhc3NlcnQuZXF1YWwodmlldy5wYWdlKCJpbnRlcm5hdGlvbmFsIikucHJvZHVjdE5hbWUsICJXb3JrQnVkZHkgQUkgwrcg5Zu96ZmF54mIIik7Cn0pOwoKdGVzdCgidGhlIHBhZ2UgaXNvbGF0ZXMgc2FtZS1VSUQgZGlzcGxheSBuYW1lcyBhbmQgY3VycmVudCBiYWRnZXMgYnkgZWRpdGlvbiIsIGFzeW5jICh0KSA9PiB7CiAgLy8gUHV0IHRoZSBpbnRlcm5hdGlvbmFsIHJlY29yZCBmaXJzdCB0byBleHBvc2UgVUlELW9ubHkgbG9va3VwcyBvbiB0aGUgZG9tZXN0aWMgdGFiLgogIGNvbnN0IHZpZXcgPSBhd2FpdCBzZXR1cCh0LCBbCiAgICBhY2NvdW50KCJpbnRlcm5hdGlvbmFsIiwgInNoYXJlZCIsIHsgZWRpdGlvbjogImludGVybmF0aW9uYWwiLCBuaWNrbmFtZTogIkludGVybmF0aW9uYWwgbmFtZSIgfSksCiAgICBhY2NvdW50KCJkb21lc3RpYyIsICJzaGFyZWQiLCB7IG5pY2tuYW1lOiAiRG9tZXN0aWMgbmFtZSIgfSksCiAgXSwgc3RhdHVzKGN1cnJlbnQoInNoYXJlZCIpLCBjdXJyZW50KCJzaGFyZWQiKSkpOwogIGFzc2VydC5lcXVhbCh2aWV3LnBhZ2UoKS5uYW1lLCAiRG9tZXN0aWMgbmFtZSIpOwogIGFzc2VydC5lcXVhbCh2aWV3LnNpZGViYXIoKSwgIkRvbWVzdGljIG5hbWUgwrcgdnRlc3QtdmVyc2lvbiIpOwogIGFzc2VydC5kZWVwRXF1YWwodmlldy5wYWdlKCkuY2FyZHMsIFt7IGlkOiAiZG9tZXN0aWMiLCBhY3RpdmU6IHRydWUgfV0pOwogIGFzc2VydC5lcXVhbCh2aWV3LnBhZ2UoImludGVybmF0aW9uYWwiKS5uYW1lLCAiSW50ZXJuYXRpb25hbCBuYW1lIik7CiAgYXNzZXJ0LmRlZXBFcXVhbCh2aWV3LnBhZ2UoImludGVybmF0aW9uYWwiKS5jYXJkcywgW3sgaWQ6ICJpbnRlcm5hdGlvbmFsIiwgYWN0aXZlOiB0cnVlIH1dKTsKICBhc3NlcnQuZXF1YWwodmlldy5zaWRlYmFyKCksICJJbnRlcm5hdGlvbmFsIG5hbWUgwrcgdnRlc3QtdmVyc2lvbiIsICJmb2xsb3cgdGhlIHNlbGVjdGVkIGVkaXRpb24iKTsKICB2aWV3LnBhZ2UoImRvbWVzdGljIik7CiAgYXNzZXJ0LmVxdWFsKHZpZXcuc2lkZWJhcigpLCAiRG9tZXN0aWMgbmFtZSDCtyB2dGVzdC12ZXJzaW9uIik7Cn0pOwoKdGVzdCgiYW4gaW50ZXJuYXRpb25hbC1vbmx5IGN1cnJlbnQgYWNjb3VudCB1c2VzIGl0cyBzYXZlZCBkaXNwbGF5IGZpZWxkcyBpbiB0aGUgcGFnZSBhbmQgc2lkZWJhciIsIGFzeW5jICh0KSA9PiB7CiAgYXdhaXQgYXNzZXJ0Qm90aExhYmVscyh0LCBbCiAgICBhY2NvdW50KCJkb21lc3RpYyIsICJzaGFyZWQiLCB7IG5pY2tuYW1lOiAiV3JvbmcgZG9tZXN0aWMgbmFtZSIgfSksCiAgICBhY2NvdW50KCJpbnRlcm5hdGlvbmFsIiwgInNoYXJlZCIsIHsgZWRpdGlvbjogImludGVybmF0aW9uYWwiLCBlbWFpbDogImludGVybmF0aW9uYWxAZXhhbXBsZS50ZXN0IiB9KSwKICBdLCBzdGF0dXMobnVsbCwgY3VycmVudCgic2hhcmVkIikpLCAiaW50ZXJuYXRpb25hbEBleGFtcGxlLnRlc3QiLCAiaW50ZXJuYXRpb25hbCIpOwp9KTsKCnRlc3QoInJlY29yZHMgZnJvbSB0aGUgb3RoZXIgZWRpdGlvbiBjYW5ub3Qgc3VwcGx5IHRoZSBjdXJyZW50IG5hbWUgb3IgYmFkZ2UiLCBhc3luYyAodCkgPT4gewogIGNvbnN0IHZpZXcgPSBhd2FpdCBzZXR1cCh0LCBbCiAgICBhY2NvdW50KCJpbnRlcm5hdGlvbmFsIiwgInNoYXJlZCIsIHsgZWRpdGlvbjogImludGVybmF0aW9uYWwiLCBuaWNrbmFtZTogIk90aGVyIGVkaXRpb24iIH0pLAogIF0sIHN0YXR1cyhjdXJyZW50KCJzaGFyZWQiLCB7IG5pY2tuYW1lOiAiRG9tZXN0aWMgY2xpZW50IiB9KSkpOwogIGFzc2VydC5lcXVhbCh2aWV3LnBhZ2UoKS5uYW1lLCAiRG9tZXN0aWMgY2xpZW50Iik7CiAgYXNzZXJ0LmRlZXBFcXVhbCh2aWV3LnBhZ2UoImludGVybmF0aW9uYWwiKS5jYXJkcywgW3sgaWQ6ICJpbnRlcm5hdGlvbmFsIiwgYWN0aXZlOiBmYWxzZSB9XSk7CiAgYXNzZXJ0LmVxdWFsKHZpZXcuc2lkZWJhcigpLCAiRG9tZXN0aWMgY2xpZW50IMK3IHZ0ZXN0LXZlcnNpb24iKTsKfSk7Cgp0ZXN0KCJkaWZmZXJlbnQgbm9uZW1wdHkgVUlEcyBjYW5ub3QgYmUgbWFya2VkIGN1cnJlbnQgdGhyb3VnaCBhIHNoYXJlZCBlbWFpbCBvciBhIG1hdGNoaW5nIGxvY2FsIElEIiwgYXN5bmMgKHQpID0+IHsKICBjb25zdCB2aWV3ID0gYXdhaXQgc2V0dXAodCwgWwogICAgYWNjb3VudCgicmlnaHQiLCAidTEiLCB7IGVtYWlsOiAic2hhcmVkQGV4YW1wbGUudGVzdCIgfSksCiAgICBhY2NvdW50KCJ3cm9uZyIsICJ1MiIsIHsgZW1haWw6ICJzaGFyZWRAZXhhbXBsZS50ZXN0IiB9KSwKICAgIGFjY291bnQoInUxIiwgInUzIiksCiAgXSwgc3RhdHVzKGN1cnJlbnQoInUxIiwgeyBlbWFpbDogInNoYXJlZEBleGFtcGxlLnRlc3QiIH0pKSk7CiAgYXNzZXJ0LmRlZXBFcXVhbCh2aWV3LnBhZ2UoKS5jYXJkcywgWwogICAgeyBpZDogInJpZ2h0IiwgYWN0aXZlOiB0cnVlIH0sCiAgICB7IGlkOiAid3JvbmciLCBhY3RpdmU6IGZhbHNlIH0sCiAgICB7IGlkOiAidTEiLCBhY3RpdmU6IGZhbHNlIH0sCiAgXSk7Cn0pOwoKdGVzdCgiYSBtaXNzaW5nIGN1cnJlbnQgVUlEIGRvZXMgbm90IGd1ZXNzIGFuIGFjY291bnQgZnJvbSBlbWFpbCIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgdmlldyA9IGF3YWl0IHNldHVwKHQsIFthY2NvdW50KCJzYXZlZCIsICJ1MSIsIHsgbmlja25hbWU6ICJXcm9uZyBzYXZlZCBuYW1lIiwgZW1haWw6ICJzaGFyZWRAZXhhbXBsZS50ZXN0IiB9KV0sCiAgICBzdGF0dXMoY3VycmVudChudWxsLCB7IGVtYWlsOiAic2hhcmVkQGV4YW1wbGUudGVzdCIgfSkpKTsKICBhc3NlcnQuZXF1YWwodmlldy5wYWdlKCkubmFtZSwgInNoYXJlZEBleGFtcGxlLnRlc3QiKTsKICBhc3NlcnQuZGVlcEVxdWFsKHZpZXcucGFnZSgpLmNhcmRzLCBbeyBpZDogInNhdmVkIiwgYWN0aXZlOiBmYWxzZSB9XSk7CiAgYXNzZXJ0LmVxdWFsKHZpZXcuc2lkZWJhcigpLCAic2hhcmVkQGV4YW1wbGUudGVzdCDCtyB2dGVzdC12ZXJzaW9uIik7Cn0pOwoKdGVzdCgiYSBkaWZmZXJlbnQgVUlEIGNhbm5vdCBzdXBwbHkgc2F2ZWQgZGlzcGxheSBmaWVsZHMgdGhyb3VnaCBlbWFpbCBvciBsb2NhbCBJRCIsIGFzeW5jICh0KSA9PiB7CiAgYXdhaXQgYXNzZXJ0Qm90aExhYmVscyh0LCBbCiAgICBhY2NvdW50KCJ1MSIsICJ1MiIsIHsgbmlja25hbWU6ICJXcm9uZyBzYXZlZCBuYW1lIiwgZW1haWw6ICJzaGFyZWRAZXhhbXBsZS50ZXN0IiB9KSwKICBdLCBzdGF0dXMoY3VycmVudCgidTEiLCB7IG5pY2tuYW1lOiAiQ2xpZW50IG5hbWUiLCBlbWFpbDogInNoYXJlZEBleGFtcGxlLnRlc3QiIH0pKSwgIkNsaWVudCBuYW1lIik7Cn0pOwoKdGVzdCgibGVnYWN5IFVJRC1sZXNzIHJlY29yZHMgbWF5IG1hdGNoIHRoZWlyIFVJRC12YWx1ZWQgbG9jYWwgSUQgd2l0aGluIHRoZSBzYW1lIGVkaXRpb24iLCBhc3luYyAodCkgPT4gewogIGNvbnN0IHZpZXcgPSBhd2FpdCBzZXR1cCh0LCBbYWNjb3VudCgibGVnYWN5LXVpZCIsIG51bGwsIHsgbmlja25hbWU6ICJMZWdhY3kgc2F2ZWQgbmFtZSIgfSldLAogICAgc3RhdHVzKGN1cnJlbnQoImxlZ2FjeS11aWQiKSkpOwogIGFzc2VydC5lcXVhbCh2aWV3LnBhZ2UoKS5uYW1lLCAiTGVnYWN5IHNhdmVkIG5hbWUiKTsKICBhc3NlcnQuZGVlcEVxdWFsKHZpZXcucGFnZSgpLmNhcmRzLCBbeyBpZDogImxlZ2FjeS11aWQiLCBhY3RpdmU6IHRydWUgfV0pOwogIGFzc2VydC5lcXVhbCh2aWV3LnNpZGViYXIoKSwgIkxlZ2FjeSBzYXZlZCBuYW1lIMK3IHZ0ZXN0LXZlcnNpb24iKTsKfSk7Cgp0ZXN0KCJhIHJlYWwgVUlEIG1hdGNoIHdpbnMgb3ZlciBhIGxlZ2FjeSBsb2NhbC1JRCBtYXRjaCByZWdhcmRsZXNzIG9mIHJlY29yZCBvcmRlciIsIGFzeW5jICh0KSA9PiB7CiAgYXdhaXQgYXNzZXJ0Qm90aExhYmVscyh0LCBbCiAgICBhY2NvdW50KCJ1MSIsIG51bGwsIHsgbmlja25hbWU6ICJMZWdhY3kgZmFsbGJhY2siIH0pLAogICAgYWNjb3VudCgic2F2ZWQiLCAidTEiLCB7IG5pY2tuYW1lOiAiUmVhbCBVSUQgbWF0Y2giIH0pLAogIF0sIHN0YXR1cyhjdXJyZW50KCJ1MSIpKSwgIlJlYWwgVUlEIG1hdGNoIik7Cn0pOwoKdGVzdCgib2JqZWN0IG9yIGJsYW5rIHNhdmVkIGRpc3BsYXkgZmllbGRzIGFyZSBuZXZlciB1c2VkIGFzIHBsYWludGV4dCBsYWJlbHMiLCBhc3luYyAodCkgPT4gewogIGF3YWl0IGFzc2VydEJvdGhMYWJlbHModCwgW2FjY291bnQoInNhdmVkIiwgInUxIiwgewogICAgbmlja25hbWU6IHsgJHdiRW5jcnlwdGVkOiAxLCBlbnZlbG9wZTogInN5bnRoZXRpYyIgfSwKICAgIGVtYWlsOiAiICAgIiwKICB9KV0sIHN0YXR1cyhjdXJyZW50KCJ1MSIsIHsgbmlja25hbWU6ICJDbGllbnQgZmFsbGJhY2siIH0pKSwgIkNsaWVudCBmYWxsYmFjayIpOwp9KTsKCnRlc3QoImxhYmVscyByZXRhaW4gY2xpZW50IG5pY2tuYW1lLCBlbWFpbCwgVUlEIGFuZCBlbXB0eS1zdGF0ZSBmYWxsYmFja3Mgd2l0aG91dCBhIHNhdmVkIG1hdGNoIiwgYXN5bmMgKHQpID0+IHsKICBmb3IgKGNvbnN0IFtmaWVsZHMsIGV4cGVjdGVkXSBvZiBbCiAgICBbeyBuaWNrbmFtZTogIkNsaWVudCBuaWNrbmFtZSIsIGVtYWlsOiAiY2xpZW50QGV4YW1wbGUudGVzdCIgfSwgIkNsaWVudCBuaWNrbmFtZSJdLAogICAgW3sgZW1haWw6ICJjbGllbnRAZXhhbXBsZS50ZXN0IiB9LCAiY2xpZW50QGV4YW1wbGUudGVzdCJdLAogICAgW3t9LCAidTEiXSwKICBdKSB7CiAgICBhd2FpdCB0LnRlc3QoZXhwZWN0ZWQsIGFzeW5jICh0KSA9PiB7CiAgICAgIGF3YWl0IGFzc2VydEJvdGhMYWJlbHModCwgW10sIHN0YXR1cyhjdXJyZW50KCJ1MSIsIGZpZWxkcykpLCBleHBlY3RlZCk7CiAgICB9KTsKICB9CiAgYXdhaXQgdC50ZXN0KCJubyBjdXJyZW50IGFjY291bnQiLCBhc3luYyAodCkgPT4gewogICAgY29uc3QgdmlldyA9IGF3YWl0IHNldHVwKHQsIFthY2NvdW50KCJzYXZlZCIsICJ1MSIsIHsgbmlja25hbWU6ICJOb3QgbG9nZ2VkIGluIiB9KV0sIHN0YXR1cygpKTsKICAgIGFzc2VydC5lcXVhbCh2aWV3LnBhZ2UoKS5uYW1lLCAi5pyq55m75b2VIik7CiAgICBhc3NlcnQuZXF1YWwodmlldy5zaWRlYmFyKCksICJXb3JrQnVkZHkgwrcgdnRlc3QtdmVyc2lvbiIpOwogICAgYXNzZXJ0LmRlZXBFcXVhbCh2aWV3LnBhZ2UoKS5jYXJkcywgW3sgaWQ6ICJzYXZlZCIsIGFjdGl2ZTogZmFsc2UgfV0pOwogIH0pOwogIGF3YWl0IHQudGVzdCgiZW1wdHkgY3VycmVudCBzdW1tYXJ5IiwgYXN5bmMgKHQpID0+IHsKICAgIGNvbnN0IHZpZXcgPSBhd2FpdCBzZXR1cCh0LCBbXSwgc3RhdHVzKGN1cnJlbnQobnVsbCkpKTsKICAgIGFzc2VydC5lcXVhbCh2aWV3LnBhZ2UoKS5uYW1lLCAi5pyq55+l6LSm5Y+3Iik7CiAgICBhc3NlcnQuZXF1YWwodmlldy5zaWRlYmFyKCksICJXb3JrQnVkZHkgwrcgdnRlc3QtdmVyc2lvbiIpOwogIH0pOwp9KTsK
+import assert from "node:assert/strict";
+import test from "node:test";
+import { Children, isValidElement } from "react";
+import { loadFrontend } from "./helpers/frontend-fixture.mjs";
+
+function elements(node, predicate) {
+  if (!isValidElement(node)) return [];
+  return [
+    ...(predicate(node) ? [node] : []),
+    ...Children.toArray(node.props.children).flatMap((child) => elements(child, predicate)),
+  ];
+}
+
+function text(node) {
+  if (typeof node === "string" || typeof node === "number") return String(node);
+  if (isValidElement(node)) return Children.toArray(node.props.children).map(text).join("");
+  return "";
+}
+
+const current = (uid, fields = {}) => ({ uid, nickname: null, email: null, ...fields });
+const account = (id, uid, fields = {}) => ({ id, uid, nickname: null, email: null, ...fields });
+const status = (domestic = null, international = null) => ({
+  running: false,
+  version: "test-version",
+  current: domestic,
+  currentInternational: international,
+});
+
+async function setup(t, accounts, appStatus) {
+  const fixture = await loadFrontend(t);
+  fixture.store.setState({ accounts, status: appStatus, loading: false });
+  const page = fixture.createHookDriver(fixture.AccountsPage);
+  const sidebar = fixture.createHookDriver(() => fixture.UpdateCenter({ running: appStatus?.running }));
+  return {
+    page(edition = "domestic") {
+      fixture.setLocation({ pathname: "/", search: `?tab=${edition}` });
+      const tree = page.render();
+      const summary = elements(tree, (node) => node.type === "dl")[0];
+      assert.ok(summary, "render the real product summary");
+      const workbuddy = Children.toArray(summary.props.children)[0];
+      const label = elements(workbuddy, (node) => typeof node.props.title === "string")[0];
+      assert.ok(label, "render the WorkBuddy current-account label");
+      const productLabel = elements(summary, (node) => node.type === "dt")[0];
+      assert.ok(productLabel, "render the selected WorkBuddy edition");
+      const productName = Children.toArray(productLabel.props.children)
+        .flatMap((child) => isValidElement(child) ? Children.toArray(child.props.children) : [child])
+        .find((child) => typeof child === "string");
+      return {
+        name: text(label.props.children),
+        productName,
+        cards: elements(tree, (node) => node.props.account && typeof node.props.workbuddyActive === "boolean")
+          .map(({ props }) => ({ id: props.account.id, active: props.workbuddyActive })),
+      };
+    },
+    sidebar() {
+      const section = elements(sidebar.render(), (node) => node.type === "section")[0];
+      assert.ok(section, "render the real sidebar account label");
+      return section.props.title;
+    },
+  };
+}
+
+async function assertBothLabels(t, accounts, appStatus, expected, edition = "domestic") {
+  const view = await setup(t, accounts, appStatus);
+  assert.equal(view.page(edition).name, expected, "account-page current name");
+  assert.equal(view.sidebar(), `${expected} · vtest-version`, "sidebar current name");
+}
+
+test("both current-account labels prefer the saved nickname over the client's nickname", async (t) => {
+  await assertBothLabels(t,
+    [account("saved", "u1", { nickname: "Saved nickname", email: "saved@example.test" })],
+    status(current("u1", { nickname: "Client nickname", email: "client@example.test" })),
+    "Saved nickname");
+});
+
+test("both labels prefer the saved plaintext email when the saved nickname is unavailable", async (t) => {
+  await assertBothLabels(t,
+    [account("saved", "u1", { email: "saved@example.test" })],
+    status(current("u1", { nickname: "Client nickname", email: "client@example.test" })),
+    "saved@example.test");
+});
+
+test("both labels recover saved display fields when encrypted client fields were reduced to null", async (t) => {
+  await assertBothLabels(t,
+    [account("saved", "u1", { nickname: "Saved plaintext" })],
+    status(current("u1")),
+    "Saved plaintext");
+});
+
+test("the product summary distinguishes the selected domestic and international client", async (t) => {
+  const view = await setup(t, [], status(current("cn-uid"), current("ai-uid")));
+  assert.equal(view.page("domestic").productName, "WorkBuddy · 国内版");
+  assert.equal(view.page("international").productName, "WorkBuddy AI · 国际版");
+});
+
+test("the page isolates same-UID display names and current badges by edition", async (t) => {
+  // Put the international record first to expose UID-only lookups on the domestic tab.
+  const view = await setup(t, [
+    account("international", "shared", { edition: "international", nickname: "International name" }),
+    account("domestic", "shared", { nickname: "Domestic name" }),
+  ], status(current("shared"), current("shared")));
+  assert.equal(view.page().name, "Domestic name");
+  assert.equal(view.sidebar(), "Domestic name · vtest-version");
+  assert.deepEqual(view.page().cards, [{ id: "domestic", active: true }]);
+  assert.equal(view.page("international").name, "International name");
+  assert.deepEqual(view.page("international").cards, [{ id: "international", active: true }]);
+  assert.equal(view.sidebar(), "International name · vtest-version", "follow the selected edition");
+  view.page("domestic");
+  assert.equal(view.sidebar(), "Domestic name · vtest-version");
+});
+
+test("an international-only current account uses its saved display fields in the page and sidebar", async (t) => {
+  await assertBothLabels(t, [
+    account("domestic", "shared", { nickname: "Wrong domestic name" }),
+    account("international", "shared", { edition: "international", email: "international@example.test" }),
+  ], status(null, current("shared")), "international@example.test", "international");
+});
+
+test("records from the other edition cannot supply the current name or badge", async (t) => {
+  const view = await setup(t, [
+    account("international", "shared", { edition: "international", nickname: "Other edition" }),
+  ], status(current("shared", { nickname: "Domestic client" })));
+  assert.equal(view.page().name, "Domestic client");
+  assert.deepEqual(view.page("international").cards, [{ id: "international", active: false }]);
+  assert.equal(view.sidebar(), "Domestic client · vtest-version");
+});
+
+test("different nonempty UIDs cannot be marked current through a shared email or a matching local ID", async (t) => {
+  const view = await setup(t, [
+    account("right", "u1", { email: "shared@example.test" }),
+    account("wrong", "u2", { email: "shared@example.test" }),
+    account("u1", "u3"),
+  ], status(current("u1", { email: "shared@example.test" })));
+  assert.deepEqual(view.page().cards, [
+    { id: "right", active: true },
+    { id: "wrong", active: false },
+    { id: "u1", active: false },
+  ]);
+});
+
+test("a missing current UID does not guess an account from email", async (t) => {
+  const view = await setup(t, [account("saved", "u1", { nickname: "Wrong saved name", email: "shared@example.test" })],
+    status(current(null, { email: "shared@example.test" })));
+  assert.equal(view.page().name, "shared@example.test");
+  assert.deepEqual(view.page().cards, [{ id: "saved", active: false }]);
+  assert.equal(view.sidebar(), "shared@example.test · vtest-version");
+});
+
+test("a different UID cannot supply saved display fields through email or local ID", async (t) => {
+  await assertBothLabels(t, [
+    account("u1", "u2", { nickname: "Wrong saved name", email: "shared@example.test" }),
+  ], status(current("u1", { nickname: "Client name", email: "shared@example.test" })), "Client name");
+});
+
+test("legacy UID-less records may match their UID-valued local ID within the same edition", async (t) => {
+  const view = await setup(t, [account("legacy-uid", null, { nickname: "Legacy saved name" })],
+    status(current("legacy-uid")));
+  assert.equal(view.page().name, "Legacy saved name");
+  assert.deepEqual(view.page().cards, [{ id: "legacy-uid", active: true }]);
+  assert.equal(view.sidebar(), "Legacy saved name · vtest-version");
+});
+
+test("a real UID match wins over a legacy local-ID match regardless of record order", async (t) => {
+  await assertBothLabels(t, [
+    account("u1", null, { nickname: "Legacy fallback" }),
+    account("saved", "u1", { nickname: "Real UID match" }),
+  ], status(current("u1")), "Real UID match");
+});
+
+test("object or blank saved display fields are never used as plaintext labels", async (t) => {
+  await assertBothLabels(t, [account("saved", "u1", {
+    nickname: { $wbEncrypted: 1, envelope: "synthetic" },
+    email: "   ",
+  })], status(current("u1", { nickname: "Client fallback" })), "Client fallback");
+});
+
+test("labels retain client nickname, email, UID and empty-state fallbacks without a saved match", async (t) => {
+  for (const [fields, expected] of [
+    [{ nickname: "Client nickname", email: "client@example.test" }, "Client nickname"],
+    [{ email: "client@example.test" }, "client@example.test"],
+    [{}, "u1"],
+  ]) {
+    await t.test(expected, async (t) => {
+      await assertBothLabels(t, [], status(current("u1", fields)), expected);
+    });
+  }
+  await t.test("no current account", async (t) => {
+    const view = await setup(t, [account("saved", "u1", { nickname: "Not logged in" })], status());
+    assert.equal(view.page().name, "未登录");
+    assert.equal(view.sidebar(), "WorkBuddy · vtest-version");
+    assert.deepEqual(view.page().cards, [{ id: "saved", active: false }]);
+  });
+  await t.test("empty current summary", async (t) => {
+    const view = await setup(t, [], status(current(null)));
+    assert.equal(view.page().name, "未知账号");
+    assert.equal(view.sidebar(), "WorkBuddy · vtest-version");
+  });
+});

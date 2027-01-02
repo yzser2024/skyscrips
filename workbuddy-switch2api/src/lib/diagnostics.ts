@@ -1,1 +1,167 @@
-aW1wb3J0IHR5cGUgeyBBY2NvdW50TWV0YSwgQXBwU3RhdHVzIH0gZnJvbSAiLi90eXBlcyI7CmltcG9ydCB7IHQgfSBmcm9tICIuL2kxOG4iOwoKZXhwb3J0IHR5cGUgRGlhZ25vc3RpY0hvc3QgPSAiZGVza3RvcCIgfCAid2ViIiB8ICJtb2JpbGUiIHwgImRlbW8iOwpleHBvcnQgdHlwZSBOZXR3b3JrU3RhdHVzID0gInJlYWNoYWJsZSIgfCAidW5jb25maXJtZWQiIHwgInNraXBwZWQiOwpleHBvcnQgdHlwZSBDaGVja1N0YXR1cyA9ICJvayIgfCAiYXR0ZW50aW9uIiB8ICJpbmZvIiB8ICJ1bmtub3duIjsKZXhwb3J0IGNvbnN0IGNoZWNrTmFtZXMgPSB7CiAgc3lzdGVtOiAi6L+Q6KGM546v5aKDIiwKICBhcHA6ICLlupTnlKjniYjmnKwiLAogIGNsaWVudDogIldvcmtCdWRkeSDlrqLmiLfnq68iLAogIGFjY291bnRzOiAi6LSm5Y+35o6I5p2D54q25oCBIiwKICBzdG9yZTogIuacrOWcsOaVsOaNruebruW9lSIsCiAgZG9tZXN0aWNEYjogIuWbveWGheeJiOS8muivneaVsOaNruW6kyIsCiAgaW50ZXJuYXRpb25hbERiOiAi5Zu96ZmF54mI5Lya6K+d5pWw5o2u5bqTIiwKICBnaXRodWJDbGk6ICJHaXRIdWIgQ0xJIiwKICBnaXRodWJBcGk6ICJHaXRIdWIgQVBJIOi/nuaOpSIsCn0gYXMgY29uc3Q7CmV4cG9ydCB0eXBlIENoZWNrSWQgPSBrZXlvZiB0eXBlb2YgY2hlY2tOYW1lczsKZXhwb3J0IGNvbnN0IGNoZWNrSWRzID0gT2JqZWN0LmtleXMoY2hlY2tOYW1lcykgYXMgQ2hlY2tJZFtdOwpleHBvcnQgY29uc3Qgc3RhdHVzTmFtZXMgPSB7IG9rOiAi6YCa6L+HIiwgYXR0ZW50aW9uOiAi6ZyA5YWz5rOoIiwgaW5mbzogIuaPkOekuiIsIHVua25vd246ICLmnKrnoa7orqQiIH0gYXMgY29uc3Q7CgpleHBvcnQgaW50ZXJmYWNlIENoZWNrIHsKICBzdGF0dXM6IENoZWNrU3RhdHVzOwogIGRldGFpbDogc3RyaW5nOwogIHZhbHVlPzogc3RyaW5nOwp9CmV4cG9ydCB0eXBlIENoZWNrcyA9IFJlY29yZDxDaGVja0lkLCBDaGVjaz47CgppbnRlcmZhY2UgU25hcHNob3QgewogIHN0YXR1czogUGljazxBcHBTdGF0dXMsICJ2ZXJzaW9uIiB8ICJydW5uaW5nIj4gfCBudWxsOwogIGFjY291bnRzOiBQaWNrPEFjY291bnRNZXRhLCAibmVlZHNSZWxvZ2luIiB8ICJhcGlSZWZyZXNoUmVqZWN0ZWQiIHwgInNlc3Npb25SZXZva2VkIj5bXTsKICBsb2FkaW5nOiBib29sZWFuOwogIGVycm9yOiBzdHJpbmcgfCBudWxsOwp9CgovLyBEaWFnbm9zdGljcyBvbmx5IGV2ZXIgcmVxdWVzdCBhIHB1YmxpYyBlbmRwb2ludC4gTm8gbG9naW4sIHF1ZXJ5IHBhcmFtZXRlcnMsCi8vIHJlcG9ydCBib2R5LCByZWRpcmVjdCwgV2ViVUkgcmVmZXJyZXIgb3IgR2l0SHViIENMSSBjcmVkZW50aWFscy4KYXN5bmMgZnVuY3Rpb24gY2hlY2tHaXRIdWIoc2lnbmFsOiBBYm9ydFNpZ25hbCk6IFByb21pc2U8TmV0d29ya1N0YXR1cz4gewogIHRyeSB7CiAgICBjb25zdCByZXN1bHQgPSBhd2FpdCBmZXRjaCgiaHR0cHM6Ly9hcGkuZ2l0aHViLmNvbS8iLCB7CiAgICAgIG1ldGhvZDogIkhFQUQiLCBjcmVkZW50aWFsczogIm9taXQiLCByZWZlcnJlclBvbGljeTogIm5vLXJlZmVycmVyIiwKICAgICAgcmVkaXJlY3Q6ICJlcnJvciIsIGNhY2hlOiAibm8tc3RvcmUiLCBzaWduYWwsCiAgICB9KTsKICAgIHJldHVybiByZXN1bHQub2sgPyAicmVhY2hhYmxlIiA6ICJ1bmNvbmZpcm1lZCI7CiAgfSBjYXRjaCB7CiAgICByZXR1cm4gInVuY29uZmlybWVkIjsKICB9Cn0KCi8qKiBCb3RoIGNoYW5uZWxzIGhhdmUgYSBkZWFkbGluZS4gQW4gb2xkZXIgb3IgaHVuZyBkZXNrdG9wIGhvc3QgbXVzdCBuZXZlcgogKiBwcmV2ZW50IHRoZSBjaGVja3MgdGhhdCBkaWQgZmluaXNoIGZyb20gYmVpbmcgc2hvd24uICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBydW5EaWFnbm9zdGljcygKICBob3N0OiBEaWFnbm9zdGljSG9zdCwgaW5jbHVkZU5ldHdvcms6IGJvb2xlYW4sIGNvbnRyb2xsZXI6IEFib3J0Q29udHJvbGxlciwKICByZWFkTmF0aXZlOiAoKSA9PiBQcm9taXNlPHVua25vd24+LCBzbmFwc2hvdDogKCkgPT4gU25hcHNob3QsCik6IFByb21pc2U8Q2hlY2tzPiB7CiAgY29uc3QgeyBzaWduYWwgfSA9IGNvbnRyb2xsZXI7CiAgY29uc3QgZGVhZGxpbmUgPSBzZXRUaW1lb3V0KCgpID0+IGNvbnRyb2xsZXIuYWJvcnQoKSwgNjAwMCk7CiAgY29uc3QgZXhwaXJlZCA9IG5ldyBQcm9taXNlPG51bGw+KHJlc29sdmUgPT4gewogICAgaWYgKHNpZ25hbC5hYm9ydGVkKSByZXNvbHZlKG51bGwpOwogICAgZWxzZSBzaWduYWwuYWRkRXZlbnRMaXN0ZW5lcigiYWJvcnQiLCAoKSA9PiByZXNvbHZlKG51bGwpLCB7IG9uY2U6IHRydWUgfSk7CiAgfSk7CiAgdHJ5IHsKICAgIGNvbnN0IFtuYXRpdmUsIG5ldHdvcmtdID0gYXdhaXQgUHJvbWlzZS5hbGwoWwogICAgICBob3N0ID09PSAiZGVza3RvcCIgJiYgIXNpZ25hbC5hYm9ydGVkCiAgICAgICAgPyBQcm9taXNlLnJhY2UoW1Byb21pc2UucmVzb2x2ZSgpLnRoZW4ocmVhZE5hdGl2ZSkuY2F0Y2goKCkgPT4gbnVsbCksIGV4cGlyZWRdKSA6IG51bGwsCiAgICAgIGhvc3QgIT09ICJkZW1vIiAmJiBpbmNsdWRlTmV0d29yayAmJiAhc2lnbmFsLmFib3J0ZWQKICAgICAgICA/IFByb21pc2UucmFjZShbY2hlY2tHaXRIdWIoc2lnbmFsKSwgZXhwaXJlZF0pIDogInNraXBwZWQiIGFzIGNvbnN0LAogICAgXSk7CiAgICByZXR1cm4gZXZhbHVhdGVDaGVja3MoaG9zdCwgc25hcHNob3QoKSwgbmF0aXZlLCBuZXR3b3JrID8/ICJ1bmNvbmZpcm1lZCIpOwogIH0gZmluYWxseSB7CiAgICBjbGVhclRpbWVvdXQoZGVhZGxpbmUpOwogIH0KfQoKY29uc3Qgb2sgPSAoZGV0YWlsOiBzdHJpbmcsIHZhbHVlPzogc3RyaW5nKTogQ2hlY2sgPT4gKHsgc3RhdHVzOiAib2siLCBkZXRhaWwsIHZhbHVlIH0pOwpjb25zdCBhdHRlbnRpb24gPSAoZGV0YWlsOiBzdHJpbmcpOiBDaGVjayA9PiAoeyBzdGF0dXM6ICJhdHRlbnRpb24iLCBkZXRhaWwgfSk7CmNvbnN0IGluZm8gPSAoZGV0YWlsOiBzdHJpbmcpOiBDaGVjayA9PiAoeyBzdGF0dXM6ICJpbmZvIiwgZGV0YWlsIH0pOwpjb25zdCB1bmtub3duID0gKGRldGFpbDogc3RyaW5nKTogQ2hlY2sgPT4gKHsgc3RhdHVzOiAidW5rbm93biIsIGRldGFpbCB9KTsKCmZ1bmN0aW9uIHZlcnNpb24odmFsdWU6IHVua25vd24pOiBzdHJpbmcgfCB1bmRlZmluZWQgewogIHJldHVybiB0eXBlb2YgdmFsdWUgPT09ICJzdHJpbmciICYmIC9eXGR7MSw1fSg/OlwuXGR7MSw1fSl7Mn0kLy50ZXN0KHZhbHVlKSA/IHZhbHVlIDogdW5kZWZpbmVkOwp9CgpmdW5jdGlvbiBzeXN0ZW1JbmZvKG9zOiB1bmtub3duLCByZWxlYXNlOiB1bmtub3duKTogQ2hlY2sgewogIGNvbnN0IG51bWVyaWMgPSB0eXBlb2YgcmVsZWFzZSA9PT0gInN0cmluZyIgJiYgL15cZHsxLDZ9KD86XC5cZHsxLDV9KXswLDN9JC8udGVzdChyZWxlYXNlKTsKICBpZiAoIW51bWVyaWMpIHJldHVybiB1bmtub3duKCLml6Dms5Xnoa7lrprmk43kvZzns7vnu5/niYjmnKwiKTsKICBzd2l0Y2ggKG9zKSB7CiAgICBjYXNlICJ3aW5kb3dzIjogcmV0dXJuIG9rKCJXaW5kb3dzIOezu+e7n+eJiOacrCIsICJCdWlsZCAiICsgcmVsZWFzZSk7CiAgICBjYXNlICJtYWNvcyI6IHJldHVybiBvaygibWFjT1Mg57O757uf54mI5pysIiwgcmVsZWFzZSk7CiAgICBjYXNlICJsaW51eCI6IHJldHVybiBvaygiTGludXgg5YaF5qC454mI5pysIiwgcmVsZWFzZSk7CiAgICBkZWZhdWx0OiByZXR1cm4gdW5rbm93bigi5peg5rOV56Gu5a6a5pON5L2c57O757uf54mI5pysIik7CiAgfQp9CgpmdW5jdGlvbiBkYXRhYmFzZShzdGF0ZTogdW5rbm93bik6IENoZWNrIHsKICBzd2l0Y2ggKHN0YXRlKSB7CiAgICBjYXNlICJmb3VuZCI6IHJldHVybiBvaygi5paH5Lu25a2Y5Zyo5LiU6Z2e56m677yM5pyq6K+75Y+W5Lya6K+d5YaF5a65Iik7CiAgICBjYXNlICJlbXB0eSI6IHJldHVybiBhdHRlbnRpb24oIuaWh+S7tuS4uuepuuOAguiLpeW3suS9v+eUqOivpeeJiOacrO+8jOivt+WFiOajgOafpeWuouaIt+err+iDveWQpuaJk+W8gOWOhuWPsuS8muivneOAgiIpOwogICAgY2FzZSAibWlzc2luZyI6IHJldHVybiBpbmZvKCLmnKrmib7liLDmlofku7bjgILlsJrmnKrkvb/nlKjor6XniYjmnKzml7bml6DpnIDlpITnkIbjgIIiKTsKICAgIGNhc2UgImluYWNjZXNzaWJsZSI6IHJldHVybiBhdHRlbnRpb24oIuaXoOazleajgOafpeaWh+S7tu+8jOivt+ehruiupOWuouaIt+err+aVsOaNruebruW9leeahOiuv+mXruadg+mZkOOAgiIpOwogICAgZGVmYXVsdDogcmV0dXJuIHVua25vd24oIuahjOmdouajgOafpeacqui/lOWbnue7k+aenO+8jOivt+eojeWQjumHjeivleOAgiIpOwogIH0KfQoKZnVuY3Rpb24gYWNjb3VudFN0YXRlKHNuYXBzaG90OiBTbmFwc2hvdCk6IENoZWNrIHsKICBpZiAoc25hcHNob3QuZXJyb3IpIHJldHVybiBhdHRlbnRpb24oIuivu+WPlui0puWPt+WIl+ihqOWksei0pe+8jOivt+WcqOi0puWPt+euoeeQhuS4remHjeivleOAgiIpOwogIGlmIChzbmFwc2hvdC5sb2FkaW5nIHx8ICFzbmFwc2hvdC5hY2NvdW50cy5sZW5ndGgpIHJldHVybiB1bmtub3duKCLmmoLml6DotKblj7flv6vnhafvvIzor7flhYjmiZPlvIDotKblj7fnrqHnkIbjgIIiKTsKICBpZiAoc25hcHNob3QuYWNjb3VudHMuc29tZShhID0+IGE/Lm5lZWRzUmVsb2dpbiA9PT0gdHJ1ZSB8fCBhPy5zZXNzaW9uUmV2b2tlZCA9PT0gdHJ1ZSkpIHsKICAgIHJldHVybiBhdHRlbnRpb24oIuaciei0puWPt+mcgOimgemHjeaWsOeZu+W9le+8jOivt+WJjeW+gOi0puWPt+euoeeQhuafpeeci+OAgiIpOwogIH0KICBpZiAoc25hcHNob3QuYWNjb3VudHMuc29tZShhID0+IGE/LmFwaVJlZnJlc2hSZWplY3RlZCA9PT0gdHJ1ZSkpIHsKICAgIHJldHVybiBhdHRlbnRpb24oIuaciei0puWPt+eahCBBUEkg5Yi35paw6KKr5ouS57ud77yM6K+35Zyo6LSm5Y+3566h55CG5Lit5qOA5p+l5o6I5p2D44CC5qGM6Z2i5YiH5o2i5LuN5Y+v54us56uL5L2/55So44CCIik7CiAgfQogIGlmIChzbmFwc2hvdC5hY2NvdW50cy5zb21lKGEgPT4gYT8ubmVlZHNSZWxvZ2luICE9PSBmYWxzZSkpIHJldHVybiB1bmtub3duKCLotKblj7fnirbmgIHkuI3lrozmlbTvvIzor7fliLfmlrDotKblj7fliJfooajjgIIiKTsKICByZXR1cm4gb2soIuacrOWcsOW/q+eFp+ayoeaciemHjeaWsOeZu+W9leaPkOekuu+8jOacquivt+axguS4iua4uOmqjOivgeOAgiIpOwp9CgovLyBQcm9qZWN0IG9ubHkgZXhwbGljaXRseSBhbGxvd2VkIGZpZWxkcyBpbnRvIFVJIHN0YXRlLiBOZXZlciByZXRhaW4gdGhlIG5hdGl2ZQovLyByZXNwb25zZSwgdGhlIHN0b3JlLCBhcmJpdHJhcnkgc3RyaW5ncyBvciBlcnJvciBtZXNzYWdlcyBpbiBhIHJlcG9ydC4KZXhwb3J0IGZ1bmN0aW9uIGV2YWx1YXRlQ2hlY2tzKAogIGhvc3Q6IERpYWdub3N0aWNIb3N0LCBzbmFwc2hvdDogU25hcHNob3QsIG5hdGl2ZTogdW5rbm93biwgbmV0d29yazogTmV0d29ya1N0YXR1cywKKTogQ2hlY2tzIHsKICBjb25zdCBsb2NhbCA9IGhvc3QgPT09ICJkZXNrdG9wIiAmJiBuYXRpdmUgJiYgdHlwZW9mIG5hdGl2ZSA9PT0gIm9iamVjdCIKICAgID8gbmF0aXZlIGFzIFJlY29yZDxzdHJpbmcsIHVua25vd24+IDoge307CiAgY29uc3QgdW5zdXBwb3J0ZWQgPSB1bmtub3duKCLmraTpobnku4XmoYzpnaLniYjlj6/mo4Dmn6UiKTsKICBjb25zdCBhYnNlbnQgPSB1bmtub3duKCLmoYzpnaLmo4Dmn6XmnKrov5Tlm57nu5PmnpzvvIzor7fnqI3lkI7ph43or5XjgIIiKTsKICBjb25zdCBhcHBWZXJzaW9uID0gdmVyc2lvbihsb2NhbC52ZXJzaW9uKSA/PyB2ZXJzaW9uKHNuYXBzaG90LnN0YXR1cz8udmVyc2lvbik7CiAgY29uc3QgY2hlY2tzOiBDaGVja3MgPSB7CiAgICBzeXN0ZW06IGhvc3QgPT09ICJkZXNrdG9wIiA/IHN5c3RlbUluZm8obG9jYWwub3MsIGxvY2FsLm9zVmVyc2lvbikKICAgICAgOiBob3N0ID09PSAid2ViIiA/IGluZm8oIldlYlVJIOaXoOazleivu+WPluacjeWKoeerr+ezu+e7n+eJiOacrCIpCiAgICAgIDogaG9zdCA9PT0gImRlbW8iID8gaW5mbygi5ryU56S65qih5byP77yM5pyq5qOA5p+l5pys5py6546v5aKDIikgOiBpbmZvKCLnp7vliqjnq6/mnKrmo4Dmn6Xns7vnu5/niYjmnKwiKSwKICAgIGFwcDogYXBwVmVyc2lvbiA/IG9rKCLlvZPliY3niYjmnKwiLCAidiIgKyBhcHBWZXJzaW9uKSA6IHVua25vd24oIuacquWPluW+l+W6lOeUqOeJiOacrCIpLAogICAgY2xpZW50OiBzbmFwc2hvdC5zdGF0dXM/LnJ1bm5pbmcgPT09IHRydWUgPyBvaygi5pyA6L+R5LiA5qyh54q25oCB5pi+56S65a6i5oi356uv5q2j5Zyo6L+Q6KGMIikKICAgICAgOiBzbmFwc2hvdC5zdGF0dXM/LnJ1bm5pbmcgPT09IGZhbHNlID8gaW5mbygi5pyA6L+R5LiA5qyh5pyq5qOA5rWL5Yiw6L+Q6KGM5Lit55qE5a6i5oi356uvIikKICAgICAgOiB1bmtub3duKCLmnKrlj5blvpflrqLmiLfnq6/nirbmgIEiKSwKICAgIGFjY291bnRzOiBhY2NvdW50U3RhdGUoc25hcHNob3QpLAogICAgc3RvcmU6IGxvY2FsLnN0b3JlID09PSAiZm91bmQiID8gb2soIuWPr+iuv+mXruaVsOaNruebruW9le+8jOacqua1i+ivleWGmeWFpSIpCiAgICAgIDogbG9jYWwuc3RvcmUgPT09ICJtaXNzaW5nIiA/IGluZm8oIuWwmuacquaJvuWIsOaVsOaNruebruW9le+8jOmmluasoeS9v+eUqOaXtuWPr+iDveWwmuacquWIm+W7uuOAgiIpCiAgICAgIDogbG9jYWwuc3RvcmUgPT09ICJpbmFjY2Vzc2libGUiID8gYXR0ZW50aW9uKCLml6Dms5Xorr/pl67mlbDmja7nm67lvZXvvIzor7fmo4Dmn6XlupTnlKjnmoTmlofku7borr/pl67mnYPpmZDjgIIiKSA6IGFic2VudCwKICAgIGRvbWVzdGljRGI6IGRhdGFiYXNlKGxvY2FsLmRvbWVzdGljRGIpLAogICAgaW50ZXJuYXRpb25hbERiOiBkYXRhYmFzZShsb2NhbC5pbnRlcm5hdGlvbmFsRGIpLAogICAgZ2l0aHViQ2xpOiBsb2NhbC5naXRodWJDbGkgPT09ICJmb3VuZCIgPyBvaygi5Y+v5omn6KGMIGdo77yM5pyq5qOA5p+l55m75b2V5ZKMIFN0YXIg54q25oCBIikKICAgICAgOiBsb2NhbC5naXRodWJDbGkgPT09ICJtaXNzaW5nIiA/IGluZm8oIuacquaJvuWIsCBnaOOAguS9v+eUqOW9l+aYn+eMq+WJje+8jOivt+WuieijhSBHaXRIdWIgQ0xJIOW5tumHjeWQr+W6lOeUqOOAgiIpIDogYWJzZW50LAogICAgZ2l0aHViQXBpOiBuZXR3b3JrID09PSAicmVhY2hhYmxlIiA/IG9rKCLlvZPliY3nlYzpnaLlj6/orr/pl64gR2l0SHViIOWFrOWFsSBBUEkiKQogICAgICA6IG5ldHdvcmsgPT09ICJ1bmNvbmZpcm1lZCIgPyBhdHRlbnRpb24oIuaXoOazleehruiupOi/nuaOpe+8jOivt+ajgOafpee9kee7nOOAgeS7o+eQhuaIlua1j+iniOWZqOmZkOWItuOAgiIpCiAgICAgIDogaW5mbygi5pys5qyh5pyq6K+35rGCIEdpdEh1YiIpLAogIH07CiAgaWYgKGhvc3QgIT09ICJkZXNrdG9wIikgewogICAgZm9yIChjb25zdCBrZXkgb2YgWyJzdG9yZSIsICJkb21lc3RpY0RiIiwgImludGVybmF0aW9uYWxEYiIsICJnaXRodWJDbGkiXSBhcyBjb25zdCkgY2hlY2tzW2tleV0gPSB1bnN1cHBvcnRlZDsKICB9CiAgaWYgKGhvc3QgPT09ICJkZW1vIikgewogICAgZm9yIChjb25zdCBrZXkgb2YgY2hlY2tJZHMpIHsKICAgICAgaWYgKGtleSAhPT0gInN5c3RlbSIgJiYga2V5ICE9PSAiZ2l0aHViQXBpIikgY2hlY2tzW2tleV0gPSB1bmtub3duKCLmvJTnpLrmqKHlvI/mnKrmo4Dmn6XmraTpobkiKTsKICAgIH0KICAgIGNoZWNrcy5naXRodWJBcGkgPSBpbmZvKCLmnKzmrKHmnKror7fmsYIgR2l0SHViIik7CiAgfQogIHJldHVybiBjaGVja3M7Cn0KCi8vIFRoZSBzYW1lIHN0YXRpYyBtZXNzYWdlcyBhbmQgdmFsaWRhdGVkIHZlcnNpb24gbnVtYmVycyBhcHBlYXIgaW4gdGhlIFVJLAovLyByZXBvcnQgcHJldmlldyBhbmQgY2xpcGJvYXJkLiBObyBKU09OIHNlcmlhbGl6YXRpb24gb2YgYmFja2VuZCByZXNwb25zZXMuCmV4cG9ydCBmdW5jdGlvbiBkaWFnbm9zdGljUmVwb3J0KGNoZWNrczogQ2hlY2tzKTogc3RyaW5nIHsKICByZXR1cm4gWyJXb3JrQnVkZHkgU3dpdGNoMmFwaSDCtyAiICsgdCgi546v5aKD6K+K5patIiksIC4uLmNoZWNrSWRzLm1hcChpZCA9PiB7CiAgICBjb25zdCBjaGVjayA9IGNoZWNrc1tpZF07CiAgICByZXR1cm4gW3QoY2hlY2tOYW1lc1tpZF0pLCB0KHN0YXR1c05hbWVzW2NoZWNrLnN0YXR1c10pLCB0KGNoZWNrLmRldGFpbCksIGNoZWNrLnZhbHVlXS5maWx0ZXIoQm9vbGVhbikuam9pbigiIMK3ICIpOwogIH0pXS5qb2luKCJcbiIpOwp9Cg==
+import type { AccountMeta, AppStatus } from "./types";
+import { t } from "./i18n";
+
+export type DiagnosticHost = "desktop" | "web" | "mobile" | "demo";
+export type NetworkStatus = "reachable" | "unconfirmed" | "skipped";
+export type CheckStatus = "ok" | "attention" | "info" | "unknown";
+export const checkNames = {
+  system: "运行环境",
+  app: "应用版本",
+  client: "WorkBuddy 客户端",
+  accounts: "账号授权状态",
+  store: "本地数据目录",
+  domesticDb: "国内版会话数据库",
+  internationalDb: "国际版会话数据库",
+  githubCli: "GitHub CLI",
+  githubApi: "GitHub API 连接",
+} as const;
+export type CheckId = keyof typeof checkNames;
+export const checkIds = Object.keys(checkNames) as CheckId[];
+export const statusNames = { ok: "通过", attention: "需关注", info: "提示", unknown: "未确认" } as const;
+
+export interface Check {
+  status: CheckStatus;
+  detail: string;
+  value?: string;
+}
+export type Checks = Record<CheckId, Check>;
+
+interface Snapshot {
+  status: Pick<AppStatus, "version" | "running"> | null;
+  accounts: Pick<AccountMeta, "needsRelogin" | "apiRefreshRejected" | "sessionRevoked">[];
+  loading: boolean;
+  error: string | null;
+}
+
+// Diagnostics only ever request a public endpoint. No login, query parameters,
+// report body, redirect, WebUI referrer or GitHub CLI credentials.
+async function checkGitHub(signal: AbortSignal): Promise<NetworkStatus> {
+  try {
+    const result = await fetch("https://api.github.com/", {
+      method: "HEAD", credentials: "omit", referrerPolicy: "no-referrer",
+      redirect: "error", cache: "no-store", signal,
+    });
+    return result.ok ? "reachable" : "unconfirmed";
+  } catch {
+    return "unconfirmed";
+  }
+}
+
+/** Both channels have a deadline. An older or hung desktop host must never
+ * prevent the checks that did finish from being shown. */
+export async function runDiagnostics(
+  host: DiagnosticHost, includeNetwork: boolean, controller: AbortController,
+  readNative: () => Promise<unknown>, snapshot: () => Snapshot,
+): Promise<Checks> {
+  const { signal } = controller;
+  const deadline = setTimeout(() => controller.abort(), 6000);
+  const expired = new Promise<null>(resolve => {
+    if (signal.aborted) resolve(null);
+    else signal.addEventListener("abort", () => resolve(null), { once: true });
+  });
+  try {
+    const [native, network] = await Promise.all([
+      host === "desktop" && !signal.aborted
+        ? Promise.race([Promise.resolve().then(readNative).catch(() => null), expired]) : null,
+      host !== "demo" && includeNetwork && !signal.aborted
+        ? Promise.race([checkGitHub(signal), expired]) : "skipped" as const,
+    ]);
+    return evaluateChecks(host, snapshot(), native, network ?? "unconfirmed");
+  } finally {
+    clearTimeout(deadline);
+  }
+}
+
+const ok = (detail: string, value?: string): Check => ({ status: "ok", detail, value });
+const attention = (detail: string): Check => ({ status: "attention", detail });
+const info = (detail: string): Check => ({ status: "info", detail });
+const unknown = (detail: string): Check => ({ status: "unknown", detail });
+
+function version(value: unknown): string | undefined {
+  return typeof value === "string" && /^\d{1,5}(?:\.\d{1,5}){2}$/.test(value) ? value : undefined;
+}
+
+function systemInfo(os: unknown, release: unknown): Check {
+  const numeric = typeof release === "string" && /^\d{1,6}(?:\.\d{1,5}){0,3}$/.test(release);
+  if (!numeric) return unknown("无法确定操作系统版本");
+  switch (os) {
+    case "windows": return ok("Windows 系统版本", "Build " + release);
+    case "macos": return ok("macOS 系统版本", release);
+    case "linux": return ok("Linux 内核版本", release);
+    default: return unknown("无法确定操作系统版本");
+  }
+}
+
+function database(state: unknown): Check {
+  switch (state) {
+    case "found": return ok("文件存在且非空，未读取会话内容");
+    case "empty": return attention("文件为空。若已使用该版本，请先检查客户端能否打开历史会话。");
+    case "missing": return info("未找到文件。尚未使用该版本时无需处理。");
+    case "inaccessible": return attention("无法检查文件，请确认客户端数据目录的访问权限。");
+    default: return unknown("桌面检查未返回结果，请稍后重试。");
+  }
+}
+
+function accountState(snapshot: Snapshot): Check {
+  if (snapshot.error) return attention("读取账号列表失败，请在账号管理中重试。");
+  if (snapshot.loading || !snapshot.accounts.length) return unknown("暂无账号快照，请先打开账号管理。");
+  if (snapshot.accounts.some(a => a?.needsRelogin === true || a?.sessionRevoked === true)) {
+    return attention("有账号需要重新登录，请前往账号管理查看。");
+  }
+  if (snapshot.accounts.some(a => a?.apiRefreshRejected === true)) {
+    return attention("有账号的 API 刷新被拒绝，请在账号管理中检查授权。桌面切换仍可独立使用。");
+  }
+  if (snapshot.accounts.some(a => a?.needsRelogin !== false)) return unknown("账号状态不完整，请刷新账号列表。");
+  return ok("本地快照没有重新登录提示，未请求上游验证。");
+}
+
+// Project only explicitly allowed fields into UI state. Never retain the native
+// response, the store, arbitrary strings or error messages in a report.
+export function evaluateChecks(
+  host: DiagnosticHost, snapshot: Snapshot, native: unknown, network: NetworkStatus,
+): Checks {
+  const local = host === "desktop" && native && typeof native === "object"
+    ? native as Record<string, unknown> : {};
+  const unsupported = unknown("此项仅桌面版可检查");
+  const absent = unknown("桌面检查未返回结果，请稍后重试。");
+  const appVersion = version(local.version) ?? version(snapshot.status?.version);
+  const checks: Checks = {
+    system: host === "desktop" ? systemInfo(local.os, local.osVersion)
+      : host === "web" ? info("WebUI 无法读取服务端系统版本")
+      : host === "demo" ? info("演示模式，未检查本机环境") : info("移动端未检查系统版本"),
+    app: appVersion ? ok("当前版本", "v" + appVersion) : unknown("未取得应用版本"),
+    client: snapshot.status?.running === true ? ok("最近一次状态显示客户端正在运行")
+      : snapshot.status?.running === false ? info("最近一次未检测到运行中的客户端")
+      : unknown("未取得客户端状态"),
+    accounts: accountState(snapshot),
+    store: local.store === "found" ? ok("可访问数据目录，未测试写入")
+      : local.store === "missing" ? info("尚未找到数据目录，首次使用时可能尚未创建。")
+      : local.store === "inaccessible" ? attention("无法访问数据目录，请检查应用的文件访问权限。") : absent,
+    domesticDb: database(local.domesticDb),
+    internationalDb: database(local.internationalDb),
+    githubCli: local.githubCli === "found" ? ok("可执行 gh，未检查登录和 Star 状态")
+      : local.githubCli === "missing" ? info("未找到 gh。使用彗星猫前，请安装 GitHub CLI 并重启应用。") : absent,
+    githubApi: network === "reachable" ? ok("当前界面可访问 GitHub 公共 API")
+      : network === "unconfirmed" ? attention("无法确认连接，请检查网络、代理或浏览器限制。")
+      : info("本次未请求 GitHub"),
+  };
+  if (host !== "desktop") {
+    for (const key of ["store", "domesticDb", "internationalDb", "githubCli"] as const) checks[key] = unsupported;
+  }
+  if (host === "demo") {
+    for (const key of checkIds) {
+      if (key !== "system" && key !== "githubApi") checks[key] = unknown("演示模式未检查此项");
+    }
+    checks.githubApi = info("本次未请求 GitHub");
+  }
+  return checks;
+}
+
+// The same static messages and validated version numbers appear in the UI,
+// report preview and clipboard. No JSON serialization of backend responses.
+export function diagnosticReport(checks: Checks): string {
+  return ["WorkBuddy Switch2api · " + t("环境诊断"), ...checkIds.map(id => {
+    const check = checks[id];
+    return [t(checkNames[id]), t(statusNames[check.status]), t(check.detail), check.value].filter(Boolean).join(" · ");
+  })].join("\n");
+}

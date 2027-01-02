@@ -1,1 +1,34 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHsgbW9kdWxlOiB1c2FnZSB9ID0gYXdhaXQgcnVubmVySW1wb3J0KGZpbGVVUkxUb1BhdGgobmV3IFVSTCgiLi4vc3JjL2xpYi9hZ2VudC11c2FnZS50cyIsIGltcG9ydC5tZXRhLnVybCkpLCB7IGNvbmZpZ0ZpbGU6IGZhbHNlIH0pOwpjb25zdCByb3cgPSAob3ZlcnJpZGVzID0ge30pID0+ICh7IHNvdXJjZTogIndvcmtidWRkeSIsIGF2YWlsYWJsZTogdHJ1ZSwgdG9kYXlUb2tlbnM6IG51bGwsIHRvZGF5VXNhZ2U6IG51bGwsIHVzYWdlU3RhdHVzOiAibWlzc2luZyIsIHVzYWdlRXJyb3JzOiAwLCBsYXN0VXNhZ2VBdDogbnVsbCwgYWN0aXZlOiAwLCAuLi5vdmVycmlkZXMgfSk7CmNvbnN0IHRvdGFscyA9IHsgdG90YWw6IDExNSwgaW5wdXQ6IDkwLCBvdXRwdXQ6IDIwLCBjYWNoZVJlYWQ6IDYwLCBjYWNoZVdyaXRlOiA1LCByZWNvcmRzOiAyIH07Cgp0ZXN0KCJjb21wYWN0IHVzYWdlIHVzZXMgdGhlIGFwcGxpY2F0aW9uIGxhbmd1YWdlIGFuZCBwcmVzZXJ2ZXMgdW5rbm93biBhbmQgemVybyIsICgpID0+IHsKICBhc3NlcnQuZXF1YWwodXNhZ2UuZm9ybWF0VG9rZW5zKDFfMzEwXzkyMSwgJ2VuJyksICcxLjNNJyk7CiAgYXNzZXJ0LmVxdWFsKHVzYWdlLmZvcm1hdFRva2VucygxXzMxMF85MjEsICd6aC1DTicpLCAnMTMxLjHkuIcnKTsKICBhc3NlcnQuZXF1YWwodXNhZ2UuZm9ybWF0VG9rZW5zKG51bGwsICdlbicpLCAn4oCUJyk7CiAgYXNzZXJ0LmVxdWFsKHVzYWdlLmZvcm1hdFRva2VucygwLCAnZW4nKSwgJzAnKTsKfSk7Cgp0ZXN0KCJ1c2FnZSBkaXN0aW5ndWlzaGVzIG5vIGRhdGEgZnJvbSBhbiBvYnNlcnZlZCB6ZXJvIGFuZCBzdW1zIGNhY2hlZCBpbnB1dCBvbmNlIiwgKCkgPT4gewogIGFzc2VydC5lcXVhbCh1c2FnZS50b2RheVVzYWdlKFtyb3coKV0pLCBudWxsKTsKICBhc3NlcnQuZXF1YWwodXNhZ2UudG9kYXlUb2tlbnMoW3JvdygpXSksIG51bGwpOwogIGNvbnN0IHplcm8gPSBPYmplY3QuZnJvbUVudHJpZXMoT2JqZWN0LmtleXModG90YWxzKS5tYXAoa2V5ID0+IFtrZXksIDBdKSk7CiAgY29uc3Qgc291cmNlcyA9IFtyb3coKSwgcm93KHsgdG9kYXlUb2tlbnM6IDAsIHRvZGF5VXNhZ2U6IHplcm8sIHVzYWdlU3RhdHVzOiAiaWRsZSIgfSksIHJvdyh7IHRvZGF5VG9rZW5zOiAxMTUsIHRvZGF5VXNhZ2U6IHRvdGFscywgdXNhZ2VTdGF0dXM6ICJyZWFkeSIgfSldOwogIGFzc2VydC5kZWVwRXF1YWwodXNhZ2UudG9kYXlVc2FnZShzb3VyY2VzKSwgdG90YWxzKTsKICBhc3NlcnQuZXF1YWwodXNhZ2UudG9kYXlUb2tlbnMoc291cmNlcyksIDExNSk7CiAgYXNzZXJ0LmVxdWFsKHVzYWdlLnRvZGF5VXNhZ2UoW3NvdXJjZXNbMV1dKS50b3RhbCwgMCk7Cn0pOwoKdGVzdCgidXNhZ2UgZXhwbGFpbnMgYWJzZW50IGRpcmVjdG9yaWVzLCBlbXB0eSBsb2dzLCB1bmRhdGVkIHJlY29yZHMgYW5kIHBhcnRpYWwgcmVhZHMiLCAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKHVzYWdlLnVzYWdlTGFiZWwocm93KHsgYXZhaWxhYmxlOiBmYWxzZSB9KSksICLmnKrlj5HnjrDml6Xlv5fnm67lvZUiKTsKICBhc3NlcnQuZXF1YWwodXNhZ2UudXNhZ2VMYWJlbChyb3coKSksICLlsJrml6Dlj6/or7vnlKjph4/orrDlvZUiKTsKICBhc3NlcnQuZXF1YWwodXNhZ2UudXNhZ2VMYWJlbChyb3coeyB1c2FnZVN0YXR1czogImlkbGUiIH0pKSwgIuS7iuaXpeaaguaXoOiwg+eUqCIpOwogIGFzc2VydC5lcXVhbCh1c2FnZS51c2FnZUxhYmVsKHJvdyh7IHVzYWdlU3RhdHVzOiAidW5kYXRlZCIgfSkpLCAi6K6w5b2V57y65bCR5pe26Ze05L+h5oGvIik7CiAgYXNzZXJ0LmVxdWFsKHVzYWdlLnVzYWdlTGFiZWwocm93KHsgdXNhZ2VTdGF0dXM6ICJlcnJvciIsIHVzYWdlRXJyb3JzOiAxIH0pKSwgIueUqOmHj+iusOW9leino+aekOWksei0pSIpOwogIGFzc2VydC5lcXVhbCh1c2FnZS51c2FnZUxhYmVsKHJvdyh7IHVzYWdlU3RhdHVzOiAicmVhZHkiLCB0b2RheVVzYWdlOiB0b3RhbHMsIHVzYWdlRXJyb3JzOiAxIH0pKSwgIumDqOWIhuiusOW9leacquiDveivu+WPliIpOwp9KTsK
+import assert from "node:assert/strict";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+import { runnerImport } from "vite";
+
+const { module: usage } = await runnerImport(fileURLToPath(new URL("../src/lib/agent-usage.ts", import.meta.url)), { configFile: false });
+const row = (overrides = {}) => ({ source: "workbuddy", available: true, todayTokens: null, todayUsage: null, usageStatus: "missing", usageErrors: 0, lastUsageAt: null, active: 0, ...overrides });
+const totals = { total: 115, input: 90, output: 20, cacheRead: 60, cacheWrite: 5, records: 2 };
+
+test("compact usage uses the application language and preserves unknown and zero", () => {
+  assert.equal(usage.formatTokens(1_310_921, 'en'), '1.3M');
+  assert.equal(usage.formatTokens(1_310_921, 'zh-CN'), '131.1万');
+  assert.equal(usage.formatTokens(null, 'en'), '—');
+  assert.equal(usage.formatTokens(0, 'en'), '0');
+});
+
+test("usage distinguishes no data from an observed zero and sums cached input once", () => {
+  assert.equal(usage.todayUsage([row()]), null);
+  assert.equal(usage.todayTokens([row()]), null);
+  const zero = Object.fromEntries(Object.keys(totals).map(key => [key, 0]));
+  const sources = [row(), row({ todayTokens: 0, todayUsage: zero, usageStatus: "idle" }), row({ todayTokens: 115, todayUsage: totals, usageStatus: "ready" })];
+  assert.deepEqual(usage.todayUsage(sources), totals);
+  assert.equal(usage.todayTokens(sources), 115);
+  assert.equal(usage.todayUsage([sources[1]]).total, 0);
+});
+
+test("usage explains absent directories, empty logs, undated records and partial reads", () => {
+  assert.equal(usage.usageLabel(row({ available: false })), "未发现日志目录");
+  assert.equal(usage.usageLabel(row()), "尚无可读用量记录");
+  assert.equal(usage.usageLabel(row({ usageStatus: "idle" })), "今日暂无调用");
+  assert.equal(usage.usageLabel(row({ usageStatus: "undated" })), "记录缺少时间信息");
+  assert.equal(usage.usageLabel(row({ usageStatus: "error", usageErrors: 1 })), "用量记录解析失败");
+  assert.equal(usage.usageLabel(row({ usageStatus: "ready", todayUsage: totals, usageErrors: 1 })), "部分记录未能读取");
+});

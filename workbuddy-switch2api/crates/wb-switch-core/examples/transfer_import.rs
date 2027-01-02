@@ -1,1 +1,74 @@
-Ly8hIOWvvOWFpeerr+WIsOerr+aOoumSiOOAggovLyEKLy8hIOeUqOazle+8mgovLyEgICBjYXJnbyBydW4gLS1yZWxlYXNlIC1wIHdiLXN3aXRjaC1jb3JlIC0tZXhhbXBsZSB0cmFuc2Zlcl9pbXBvcnQgLS0gPHppcD4gPGNufGFpPiBwcmV2aWV3Ci8vISAgIGNhcmdvIHJ1biAtLXJlbGVhc2UgLXAgd2Itc3dpdGNoLWNvcmUgLS1leGFtcGxlIHRyYW5zZmVyX2ltcG9ydCAtLSA8emlwPiA8Y258YWk+IHJ1biBbLS1vdmVyd3JpdGVdIFstLWNyZWRdIFstLW5vLWNvbmZpZ10KLy8hCi8vISDimqDvuI8g5Lya55yf55qE5YaZ5pWw5o2u55uu5b2V44CC6aqM6K+B5pe25oqKIGBVU0VSUFJPRklMRWAg5oyH5ZCR5LiA5Liq5Li05pe255uu5b2V5p2l6ZqU56a744CCCgp1c2Ugc3RkOjpwYXRoOjp7UGF0aCwgUGF0aEJ1Zn07Cgp1c2Ugd2Jfc3dpdGNoX2NvcmU6Om1vZHVsZXM6OmVkaXRpb246OkVkaXRpb247CnVzZSB3Yl9zd2l0Y2hfY29yZTo6bW9kdWxlczo6dHJhbnNmZXI6OntpbXBvcnRfYnVuZGxlLCBwcmV2aWV3X2J1bmRsZSwgSW1wb3J0T3B0aW9uc307CgpmbiBwaWNrX2VkaXRpb24oa2V5OiAmc3RyKSAtPiBFZGl0aW9uIHsKICAgIC8vIOaOpeWPlyBrZXnvvIhkb21lc3RpYyAvIGludGVybmF0aW9uYWzvvInkuI7nn63liKvlkI3vvIhjbiAvIGFp77yJ44CCCiAgICBsZXQga2V5ID0gbWF0Y2gga2V5IHsKICAgICAgICAiY24iID0+ICJkb21lc3RpYyIsCiAgICAgICAgImFpIiA9PiAiaW50ZXJuYXRpb25hbCIsCiAgICAgICAgb3RoZXIgPT4gb3RoZXIsCiAgICB9OwogICAgZm9yIGUgaW4gRWRpdGlvbjo6QUxMIHsKICAgICAgICBpZiBlLmtleSgpID09IGtleSB7CiAgICAgICAgICAgIHJldHVybiBlOwogICAgICAgIH0KICAgIH0KICAgIGVwcmludGxuISgi5pyq55+l5qGj5L2NIHtrZXl977yI5Y+v55SoIGRvbWVzdGljfGNuIC8gaW50ZXJuYXRpb25hbHxhae+8iSIpOwogICAgc3RkOjpwcm9jZXNzOjpleGl0KDIpOwp9CgpmbiBtYWluKCkgewogICAgbGV0IGFyZ3M6IFZlYzxTdHJpbmc+ID0gc3RkOjplbnY6OmFyZ3MoKS5za2lwKDEpLmNvbGxlY3QoKTsKICAgIGlmIGFyZ3MubGVuKCkgPCAzIHsKICAgICAgICBlcHJpbnRsbiEoIueUqOazlTogdHJhbnNmZXJfaW1wb3J0IDx6aXA+IDxkb21lc3RpY3xpbnRlcm5hdGlvbmFsPiA8cHJldmlld3xydW4+IFstLW92ZXJ3cml0ZV0gWy0tY3JlZF0gWy0tbm8tY29uZmlnXSIpOwogICAgICAgIHN0ZDo6cHJvY2Vzczo6ZXhpdCgyKTsKICAgIH0KICAgIGxldCB6aXAgPSBQYXRoQnVmOjpmcm9tKCZhcmdzWzBdKTsKICAgIGxldCBlZGl0aW9uID0gcGlja19lZGl0aW9uKCZhcmdzWzFdKTsKICAgIGxldCBtb2RlID0gYXJnc1syXS5hc19zdHIoKTsKICAgIGxldCBmbGFncyA9ICZhcmdzWzMuLl07CiAgICBsZXQgaGFzID0gfGY6ICZzdHJ8IGZsYWdzLml0ZXIoKS5hbnkofGF8IGEgPT0gZik7CgogICAgcHJpbnRsbiEoImhvbWUgICAgPSB7fSIsIHdiX3N3aXRjaF9jb3JlOjptb2R1bGVzOjpjb25maWc6OmhvbWVfZGlyKCkuZGlzcGxheSgpKTsKICAgIHByaW50bG4hKCJkYXRhRGlyID0ge30iLCBlZGl0aW9uLmRhdGFfZGlyKCkuZGlzcGxheSgpKTsKICAgIHByaW50bG4hKCLljIUgICAgICA9IHt9XG4iLCB6aXAuZGlzcGxheSgpKTsKCiAgICBpZiBtb2RlID09ICJwcmV2aWV3IiB7CiAgICAgICAgbWF0Y2ggcHJldmlld19idW5kbGUoZWRpdGlvbiwgJnppcCkgewogICAgICAgICAgICBPayh2KSA9PiBwcmludGxuISgie30iLCBzZXJkZV9qc29uOjp0b19zdHJpbmdfcHJldHR5KCZ2KS51bndyYXAoKSksCiAgICAgICAgICAgIEVycihlKSA9PiB7CiAgICAgICAgICAgICAgICBlcHJpbnRsbiEoIumihOiniOWksei0pToge2V9Iik7CiAgICAgICAgICAgICAgICBzdGQ6OnByb2Nlc3M6OmV4aXQoMSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuOwogICAgfQoKICAgIGxldCBvcHRzID0gSW1wb3J0T3B0aW9ucyB7CiAgICAgICAgb3ZlcndyaXRlOiBoYXMoIi0tb3ZlcndyaXRlIiksCiAgICAgICAgYXBwbHlfY3JlZGVudGlhbHM6IGhhcygiLS1jcmVkIiksCiAgICAgICAgYXBwbHlfY29uZmlnOiAhaGFzKCItLW5vLWNvbmZpZyIpLAogICAgICAgIC4uRGVmYXVsdDo6ZGVmYXVsdCgpCiAgICB9OwogICAgbWF0Y2ggaW1wb3J0X2J1bmRsZShlZGl0aW9uLCAmemlwLCAmb3B0cykgewogICAgICAgIE9rKHYpID0+IHsKICAgICAgICAgICAgcHJpbnRsbiEoInt9Iiwgc2VyZGVfanNvbjo6dG9fc3RyaW5nX3ByZXR0eSgmdikudW53cmFwKCkpOwogICAgICAgICAgICBwcmludGxuISgiXG7lpIfku73nm67lvZU6IHt9IiwgdlsiYmFja3VwIl1bImRpciJdLmFzX3N0cigpLnVud3JhcF9vcigiIikpOwogICAgICAgIH0KICAgICAgICBFcnIoZSkgPT4gewogICAgICAgICAgICBlcHJpbnRsbiEoIuWvvOWFpeWksei0pToge2V9Iik7CiAgICAgICAgICAgIHN0ZDo6cHJvY2Vzczo6ZXhpdCgxKTsKICAgICAgICB9CiAgICB9CiAgICBsZXQgXyA9IFBhdGg6Om5ldygiLiIpOwp9Cg==
+//! 导入端到端探针。
+//!
+//! 用法：
+//!   cargo run --release -p wb-switch-core --example transfer_import -- <zip> <cn|ai> preview
+//!   cargo run --release -p wb-switch-core --example transfer_import -- <zip> <cn|ai> run [--overwrite] [--cred] [--no-config]
+//!
+//! ⚠️ 会真的写数据目录。验证时把 `USERPROFILE` 指向一个临时目录来隔离。
+
+use std::path::{Path, PathBuf};
+
+use wb_switch_core::modules::edition::Edition;
+use wb_switch_core::modules::transfer::{import_bundle, preview_bundle, ImportOptions};
+
+fn pick_edition(key: &str) -> Edition {
+    // 接受 key（domestic / international）与短别名（cn / ai）。
+    let key = match key {
+        "cn" => "domestic",
+        "ai" => "international",
+        other => other,
+    };
+    for e in Edition::ALL {
+        if e.key() == key {
+            return e;
+        }
+    }
+    eprintln!("未知档位 {key}（可用 domestic|cn / international|ai）");
+    std::process::exit(2);
+}
+
+fn main() {
+    let args: Vec<String> = std::env::args().skip(1).collect();
+    if args.len() < 3 {
+        eprintln!("用法: transfer_import <zip> <domestic|international> <preview|run> [--overwrite] [--cred] [--no-config]");
+        std::process::exit(2);
+    }
+    let zip = PathBuf::from(&args[0]);
+    let edition = pick_edition(&args[1]);
+    let mode = args[2].as_str();
+    let flags = &args[3..];
+    let has = |f: &str| flags.iter().any(|a| a == f);
+
+    println!("home    = {}", wb_switch_core::modules::config::home_dir().display());
+    println!("dataDir = {}", edition.data_dir().display());
+    println!("包      = {}\n", zip.display());
+
+    if mode == "preview" {
+        match preview_bundle(edition, &zip) {
+            Ok(v) => println!("{}", serde_json::to_string_pretty(&v).unwrap()),
+            Err(e) => {
+                eprintln!("预览失败: {e}");
+                std::process::exit(1);
+            }
+        }
+        return;
+    }
+
+    let opts = ImportOptions {
+        overwrite: has("--overwrite"),
+        apply_credentials: has("--cred"),
+        apply_config: !has("--no-config"),
+        ..Default::default()
+    };
+    match import_bundle(edition, &zip, &opts) {
+        Ok(v) => {
+            println!("{}", serde_json::to_string_pretty(&v).unwrap());
+            println!("\n备份目录: {}", v["backup"]["dir"].as_str().unwrap_or(""));
+        }
+        Err(e) => {
+            eprintln!("导入失败: {e}");
+            std::process::exit(1);
+        }
+    }
+    let _ = Path::new(".");
+}

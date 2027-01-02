@@ -1,1 +1,366 @@
-Ly8hIOWPquivu+WPluaaguWtmOagueebruW9leS4reW9k+WJjeeUqOaIt+eahOaYvuW8jyBERU5Z44CC6YCa6L+HIFNJRCDljLnphY3vvIzkuI3op6PmnpDmnKzlnLDljJbnmoQgaWNhY2xzIOaWh+acrOOAggp1c2Ugc3RkOjpmczo6e3NlbGYsIE9wZW5PcHRpb25zfTsKdXNlIHN0ZDo6bWVtOjpzaXplX29mOwp1c2Ugc3RkOjpvczo6d2luZG93czo6e2ZzOjpPcGVuT3B0aW9uc0V4dCwgaW86OkFzUmF3SGFuZGxlfTsKdXNlIHN0ZDo6cGF0aDo6e1BhdGgsIFBhdGhCdWZ9Owp1c2Ugc3RkOjpwdHI6Om51bGxfbXV0Owp1c2Ugd2luZG93czo6Y29yZTo6T3duZWQ7CnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0hBTkRMRSwgSExPQ0FMfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTZWN1cml0eTo6QXV0aG9yaXphdGlvbjo6e0dldFNlY3VyaXR5SW5mbywgU2V0U2VjdXJpdHlJbmZvLCBTRV9GSUxFX09CSkVDVH07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U2VjdXJpdHk6OnsKICAgIEFkZEFjY2Vzc0RlbmllZEFjZUV4LCBBZGRBY2UsIEVxdWFsU2lkLCBHZXRBY2UsIEdldExlbmd0aFNpZCwgR2V0VG9rZW5JbmZvcm1hdGlvbiwKICAgIEluaXRpYWxpemVBY2wsIElzVmFsaWRBY2wsIFRva2VuVXNlciwgQUNDRVNTX0RFTklFRF9BQ0UsIEFDRV9GTEFHUywgQUNFX0hFQURFUiwgQUNFX1JFVklTSU9OLAogICAgQUNMLCBDT05UQUlORVJfSU5IRVJJVF9BQ0UsIERBQ0xfU0VDVVJJVFlfSU5GT1JNQVRJT04sIE9CSkVDVF9JTkhFUklUX0FDRSwKICAgIFBTRUNVUklUWV9ERVNDUklQVE9SLCBQU0lELCBTRUNVUklUWV9NQVhfU0lEX1NJWkUsIFRPS0VOX1VTRVIsCn07Cgpjb25zdCBXUklURTogdTMyID0gMHgwMDA2OyAvLyBGSUxFX0FERF9GSUxFIHwgRklMRV9BRERfU1VCRElSRUNUT1JZCmNvbnN0IERFTEVURTogdTMyID0gMHgxMDAwMDsKY29uc3QgSU5IRVJJVDogdTMyID0gT0JKRUNUX0lOSEVSSVRfQUNFLjAgfCBDT05UQUlORVJfSU5IRVJJVF9BQ0UuMDsKY29uc3QgRlJPWkVOOiB1MzIgPSBXUklURSB8IERFTEVURTsKCnB1YihzdXBlcikgZm4gc3RhdGUoZGlyczogJltQYXRoQnVmXSkgLT4gUmVzdWx0PChib29sLCBib29sKSwgU3RyaW5nPiB7CiAgICBsZXQgKG11dCBhbGwsIG11dCBhbnkpID0gKCFkaXJzLmlzX2VtcHR5KCksIGZhbHNlKTsKICAgIGZvciBkaXIgaW4gZGlycyB7CiAgICAgICAgbGV0IG1hc2sgPSBhY2Nlc3MoZGlyLCBOb25lKT87CiAgICAgICAgYWxsICY9IG1hc2sgPT0gRlJPWkVOOwogICAgICAgIGFueSB8PSBtYXNrICE9IDA7CiAgICB9CiAgICBPaygoYWxsLCBhbnkpKQp9CgpwdWIoc3VwZXIpIGZuIHNldF9kaXJzKGRpcnM6ICZbUGF0aEJ1Zl0sIGZyZWV6ZTogYm9vbCkgLT4gUmVzdWx0PFZlYzxTdHJpbmc+LCBTdHJpbmc+IHsKICAgIGxldCBtdXQgZG9uZSA9IFZlYzo6bmV3KCk7CiAgICBsZXQgbXV0IGVycm9ycyA9IFZlYzo6bmV3KCk7CiAgICBmb3IgZGlyIGluIGRpcnMgewogICAgICAgIG1hdGNoIHNldChkaXIsIGlmIGZyZWV6ZSB7IEZST1pFTiB9IGVsc2UgeyAwIH0pIHsKICAgICAgICAgICAgT2soKCkpID0+IGRvbmUucHVzaChkaXIuZGlzcGxheSgpLnRvX3N0cmluZygpKSwKICAgICAgICAgICAgRXJyKGUpID0+IGVycm9ycy5wdXNoKGUpLAogICAgICAgIH0KICAgIH0KICAgIGlmIGVycm9ycy5pc19lbXB0eSgpIHsKICAgICAgICBPayhkb25lKQogICAgfSBlbHNlIHsKICAgICAgICBFcnIoZXJyb3JzLmpvaW4oIu+8myIpKQogICAgfQp9CgpwdWIoc3VwZXIpIGZuIHdoaWxlX3RoYXdlZCgKICAgIGRpcjogJlBhdGgsCiAgICBhY3Rpb246IGltcGwgRm5PbmNlKCkgLT4gUmVzdWx0PCgpLCBTdHJpbmc+LAopIC0+IFJlc3VsdDwoKSwgU3RyaW5nPiB7CiAgICBsZXQgcHJldmlvdXMgPSBhY2Nlc3MoZGlyLCBOb25lKT87CiAgICBpZiBwcmV2aW91cyA9PSAwIHsKICAgICAgICByZXR1cm4gYWN0aW9uKCk7CiAgICB9CiAgICBsZXQgcmVzdWx0ID0gc2V0KGRpciwgMCkuYW5kX3RoZW4ofCgpfCBhY3Rpb24oKSk7CiAgICBsZXQgcmVzdG9yZWQgPSBzZXQoZGlyLCBwcmV2aW91cyk7CiAgICBtYXRjaCAocmVzdWx0LCByZXN0b3JlZCkgewogICAgICAgIChFcnIoZSksIEVycihyKSkgPT4gRXJyKGZvcm1hdCEoIntlfe+8m+aBouWkjeWGu+e7k+Wksei0pe+8mntyfSIpKSwKICAgICAgICAociwgT2soKCkpKSA9PiByLAogICAgICAgIChPaygoKSksIEVycihyKSkgPT4gRXJyKGZvcm1hdCEoIuaBouWkjeWGu+e7k+Wksei0pe+8mntyfSIpKSwKICAgIH0KfQoKZm4gc2V0KGRpcjogJlBhdGgsIG1hc2s6IHUzMikgLT4gUmVzdWx0PCgpLCBTdHJpbmc+IHsKICAgIGlmIG1hc2sgIT0gMCB7CiAgICAgICAgZnM6OmNyZWF0ZV9kaXJfYWxsKGRpcikubWFwX2Vycih8ZXwgZm9ybWF0ISgi5Yib5bu65pqC5a2Y55uu5b2VIHt9IOWksei0pe+8mntlfSIsIGRpci5kaXNwbGF5KCkpKT87CiAgICB9CiAgICBpZiBhY2Nlc3MoZGlyLCBOb25lKT8gIT0gbWFzayB7CiAgICAgICAgaWYgbWFzayA9PSAwIHsKICAgICAgICAgICAgY2xlYXJfbGVnYWN5X2NoaWxkcmVuKGRpcik/OwogICAgICAgIH0KICAgICAgICBhY2Nlc3MoZGlyLCBTb21lKG1hc2spKT87CiAgICAgICAgaWYgYWNjZXNzKGRpciwgTm9uZSk/ICE9IG1hc2sgewogICAgICAgICAgICByZXR1cm4gRXJyKGZvcm1hdCEoIuaaguWtmOebruW9lSB7fSDmnYPpmZDlhpnlhaXlkI7moKHpqozlpLHotKUiLCBkaXIuZGlzcGxheSgpKSk7CiAgICAgICAgfQogICAgfQogICAgT2soKCkpCn0KCi8vIOaXp+eJiCBpY2FjbHMgL1Qg5Lya57uZ5bey5pyJ5a2Q55uu5b2V5Y+m5Yqg5LiA5Lu95pi+5byP5YaZ5YWl6ZmQ5Yi277yM5Y2V57qv6Kej6Zmk5qC555uu5b2V57un5om/5LiN6IO95oGi5aSN5YaZ5YWl44CCCi8vIOS7heWcqOino+WGu+W3suivhuWIq+eahOagueebruW9leaXtua4heeQhuWvueW6lOaXp+inhOWIme+8jOW/veeVpemTvuaOpeOAgeaWh+S7tuWSjOWFtuWug+adg+mZkOOAggpmbiBjbGVhcl9sZWdhY3lfY2hpbGRyZW4oZGlyOiAmUGF0aCkgLT4gUmVzdWx0PCgpLCBTdHJpbmc+IHsKICAgIGxldCBlcnIgPSB8ZXwgZm9ybWF0ISgi5qOA5p+l5pen54mI5pqC5a2Y55uu5b2VIHt9IOWksei0pe+8mntlfSIsIGRpci5kaXNwbGF5KCkpOwogICAgZm9yIGVudHJ5IGluIGZzOjpyZWFkX2RpcihkaXIpLm1hcF9lcnIoZXJyKT8gewogICAgICAgIGxldCBlbnRyeSA9IGVudHJ5Lm1hcF9lcnIoZXJyKT87CiAgICAgICAgbGV0IG1ldGEgPSBlbnRyeS5tZXRhZGF0YSgpLm1hcF9lcnIoZXJyKT87CiAgICAgICAgaWYgIW1ldGEuaXNfZGlyKCkgfHwgc3VwZXI6OmlzX2xpbmsoJm1ldGEpIHsKICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgfQogICAgICAgIGxldCBjaGlsZCA9IGVudHJ5LnBhdGgoKTsKICAgICAgICBpZiBhY2Nlc3MoJmNoaWxkLCBOb25lKT8gPT0gV1JJVEUgewogICAgICAgICAgICBhY2Nlc3MoJmNoaWxkLCBTb21lKDApKT87CiAgICAgICAgfQogICAgICAgIGNsZWFyX2xlZ2FjeV9jaGlsZHJlbigmY2hpbGQpPzsKICAgIH0KICAgIE9rKCgpKQp9CgpmbiBhY2Nlc3MoZGlyOiAmUGF0aCwgdGFyZ2V0OiBPcHRpb248dTMyPikgLT4gUmVzdWx0PHUzMiwgU3RyaW5nPiB7CiAgICBjb25zdCBSRUFEX0NPTlRST0w6IHUzMiA9IDB4MjAwMDA7CiAgICBjb25zdCBXUklURV9EQUM6IHUzMiA9IDB4NDAwMDA7CiAgICBjb25zdCBCQUNLVVBfU0VNQU5USUNTOiB1MzIgPSAweDAyMDAwMDAwOwogICAgY29uc3QgT1BFTl9SRVBBUlNFX1BPSU5UOiB1MzIgPSAweDAwMjAwMDAwOwogICAgbGV0IGVyciA9IHxlfCBmb3JtYXQhKCLmo4Dmn6XmmoLlrZjnm67lvZUge30g5aSx6LSl77yae2V9IiwgZGlyLmRpc3BsYXkoKSk7CiAgICBsZXQgZmlsZSA9IG1hdGNoIE9wZW5PcHRpb25zOjpuZXcoKQogICAgICAgIC5hY2Nlc3NfbW9kZShSRUFEX0NPTlRST0wgfCBpZiB0YXJnZXQuaXNfc29tZSgpIHsgV1JJVEVfREFDIH0gZWxzZSB7IDAgfSkKICAgICAgICAuY3VzdG9tX2ZsYWdzKEJBQ0tVUF9TRU1BTlRJQ1MgfCBPUEVOX1JFUEFSU0VfUE9JTlQpCiAgICAgICAgLm9wZW4oZGlyKQogICAgewogICAgICAgIE9rKGZpbGUpID0+IGZpbGUsCiAgICAgICAgRXJyKGUpIGlmIGUua2luZCgpID09IHN0ZDo6aW86OkVycm9yS2luZDo6Tm90Rm91bmQgJiYgdGFyZ2V0LmlzX25vbmUoKSA9PiByZXR1cm4gT2soMCksCiAgICAgICAgRXJyKGUpID0+IHJldHVybiBFcnIoZXJyKGUpKSwKICAgIH07CiAgICBsZXQgbWV0YSA9IGZpbGUubWV0YWRhdGEoKS5tYXBfZXJyKGVycik/OwogICAgaWYgIW1ldGEuaXNfZGlyKCkgfHwgc3VwZXI6OmlzX2xpbmsoJm1ldGEpIHsKICAgICAgICByZXR1cm4gRXJyKGZvcm1hdCEoIuaXoOazleaTjeS9nOmdnuaZrumAmuaaguWtmOebruW9lSB7fSIsIGRpci5kaXNwbGF5KCkpKTsKICAgIH0KICAgIC8vIOWni+e7iOS9v+eUqOWImuagoemqjOi/h+eahOWQjOS4gOS4quWPpeafhO+8jOmBv+WFjeWvueebruW9leiBlOaOpeeahOWunumZheebruagh+S/ruaUueadg+mZkOOAggogICAgYWNjZXNzX2ZpbGUoSEFORExFKGZpbGUuYXNfcmF3X2hhbmRsZSgpKSwgdGFyZ2V0KQogICAgICAgIC5tYXBfZXJyKHxlfCBmb3JtYXQhKCLlpITnkIbmmoLlrZjnm67lvZUge30g55qE5p2D6ZmQ5aSx6LSl77yae2V9IiwgZGlyLmRpc3BsYXkoKSkpCn0KCmZuIGFjY2Vzc19maWxlKGhhbmRsZTogSEFORExFLCB0YXJnZXQ6IE9wdGlvbjx1MzI+KSAtPiB3aW5kb3dzOjpjb3JlOjpSZXN1bHQ8dTMyPiB7CiAgICAvLyBHZXRUb2tlbkluZm9ybWF0aW9uIOS4reeahCBVc2VyLlNpZCDmjIflkJHlkIzkuIDnvJPlhrLljLrvvIzkvb/nlKggdXNpemUg5L+d6K+B57uT5p6E5L2T5a+56b2Q44CCCiAgICBjb25zdCBUT0tFTl9TSVpFOiB1c2l6ZSA9IHNpemVfb2Y6OjxUT0tFTl9VU0VSPigpICsgU0VDVVJJVFlfTUFYX1NJRF9TSVpFIGFzIHVzaXplOwogICAgbGV0IG11dCB0b2tlbiA9IFswdXNpemU7IFRPS0VOX1NJWkUuZGl2X2NlaWwoc2l6ZV9vZjo6PHVzaXplPigpKV07CiAgICBsZXQgbXV0IGRlc2NyaXB0b3IgPSBQU0VDVVJJVFlfREVTQ1JJUFRPUjo6ZGVmYXVsdCgpOwogICAgbGV0IG11dCBkYWNsOiAqbXV0IEFDTCA9IG51bGxfbXV0KCk7CiAgICAvLyBTQUZFVFk6IGhhbmRsZSDmnaXoh6rku43miZPlvIDnmoTnm67lvZXjgIJ0b2tlbiDlkowgT3duZWQg5L+d5oyBIFNJROOAgUFDTCDlj4ogQUNFIOWcqOaVtOS4quaTjeS9nOS4reacieaViOOAggogICAgdW5zYWZlIHsKICAgICAgICBHZXRUb2tlbkluZm9ybWF0aW9uKAogICAgICAgICAgICBIQU5ETEUoLTRpc2l6ZSBhcyBfKSwgLy8gR2V0Q3VycmVudFByb2Nlc3NUb2tlbigp77yMV2luZG93cyA4KyDkvKrlj6Xmn4TvvIzml6DpnIAgQ2xvc2VIYW5kbGUKICAgICAgICAgICAgVG9rZW5Vc2VyLAogICAgICAgICAgICBTb21lKHRva2VuLmFzX211dF9wdHIoKS5jYXN0KCkpLAogICAgICAgICAgICBUT0tFTl9TSVpFIGFzIHUzMiwKICAgICAgICAgICAgJm11dCAwLAogICAgICAgICk/OwogICAgICAgIGxldCBzaWQgPSAoKnRva2VuLmFzX3B0cigpLmNhc3Q6OjxUT0tFTl9VU0VSPigpKS5Vc2VyLlNpZDsKICAgICAgICBsZXQgZGVueV9zaXplID0gc2l6ZV9vZjo6PEFDRV9IRUFERVI+KCkgKyBzaXplX29mOjo8dTMyPigpICsgR2V0TGVuZ3RoU2lkKHNpZCkgYXMgdXNpemU7CiAgICAgICAgR2V0U2VjdXJpdHlJbmZvKAogICAgICAgICAgICBoYW5kbGUsCiAgICAgICAgICAgIFNFX0ZJTEVfT0JKRUNULAogICAgICAgICAgICBEQUNMX1NFQ1VSSVRZX0lORk9STUFUSU9OLAogICAgICAgICAgICBOb25lLAogICAgICAgICAgICBOb25lLAogICAgICAgICAgICBTb21lKCZtdXQgZGFjbCksCiAgICAgICAgICAgIE5vbmUsCiAgICAgICAgICAgIFNvbWUoJm11dCBkZXNjcmlwdG9yKSwKICAgICAgICApCiAgICAgICAgLm9rKCk/OwogICAgICAgIGxldCBfb3duZXIgPSBPd25lZDo6bmV3KEhMT0NBTChkZXNjcmlwdG9yLjApKTsKICAgICAgICBpZiBkYWNsLmlzX251bGwoKSB8fCAhSXNWYWxpZEFjbChkYWNsKS5hc19ib29sKCkgewogICAgICAgICAgICAvLyBOVUxMIERBQ0wg5Y6f5pys5YWB6K645omA5pyJ6K6/6Zeu77yM5LiN6IO955So5Y+q5pyJ5ouS57ud6aG555qE5YiX6KGo6KaG55uW5a6D44CCCiAgICAgICAgICAgIHJldHVybiBFcnIod2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OkVSUk9SX0lOVkFMSURfQUNMCiAgICAgICAgICAgICAgICAudG9faHJlc3VsdCgpCiAgICAgICAgICAgICAgICAuaW50bygpKTsKICAgICAgICB9CiAgICAgICAgbGV0IG11dCBlbnRyaWVzID0gVmVjOjpuZXcoKTsKICAgICAgICBsZXQgKG11dCB3cml0ZSwgbXV0IGRlbGV0ZSkgPSAoZmFsc2UsIGZhbHNlKTsKICAgICAgICBmb3IgaSBpbiAwLi4oKmRhY2wpLkFjZUNvdW50IHsKICAgICAgICAgICAgbGV0IG11dCBlbnRyeSA9IG51bGxfbXV0KCk7CiAgICAgICAgICAgIEdldEFjZShkYWNsLCBpLmludG8oKSwgJm11dCBlbnRyeSk/OwogICAgICAgICAgICBsZXQgaCA9ICplbnRyeS5jYXN0Ojo8QUNFX0hFQURFUj4oKTsKICAgICAgICAgICAgbGV0IG11dCBvd24gPSAwOwogICAgICAgICAgICBpZiBoLkFjZVR5cGUgPT0gMSAmJiB1c2l6ZTo6ZnJvbShoLkFjZVNpemUpID09IGRlbnlfc2l6ZSB7CiAgICAgICAgICAgICAgICAvLyBBQ0NFU1NfREVOSUVEX0FDRV9UWVBF77yM5b+955Wl57un5om/6aG544CB5YW25LuW55So5oi35Lul5Y+K5YW25LuW5p2D6ZmQ55qEIERFTlnjgIIKICAgICAgICAgICAgICAgIGxldCBhY2UgPSBlbnRyeS5jYXN0Ojo8QUNDRVNTX0RFTklFRF9BQ0U+KCk7CiAgICAgICAgICAgICAgICBsZXQgdHJ1c3RlZSA9IFBTSUQoc3RkOjpwdHI6OmFkZHJfb2ZfbXV0ISgoKmFjZSkuU2lkU3RhcnQpLmNhc3QoKSk7CiAgICAgICAgICAgICAgICBpZiBFcXVhbFNpZCh0cnVzdGVlLCBzaWQpLmlzX29rKCkgewogICAgICAgICAgICAgICAgICAgIG1hdGNoICh1MzI6OmZyb20oaC5BY2VGbGFncyksICgqYWNlKS5NYXNrKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIChJTkhFUklULCBXUklURSB8IEZST1pFTikgPT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgb3duID0gKCphY2UpLk1hc2s7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB3cml0ZSA9IHRydWU7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkZWxldGUgfD0gb3duID09IEZST1pFTjsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAoMCwgREVMRVRFKSBpZiAhZGVsZXRlID0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG93biA9IERFTEVURTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlbGV0ZSA9IHRydWU7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgXyA9PiAoKSwKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZW50cmllcy5wdXNoKChlbnRyeSwgaC5BY2VTaXplLCBvd24pKTsKICAgICAgICB9CiAgICAgICAgLy8g5Y2V54us55qE5Yig6Zmk6ZmQ5Yi25Y+v6IO955Sx55So5oi36K6+572u77yM5LiN5Luj6KGo6Ziy5oqk77yM5b+F6aG75L+d55WZ44CCCiAgICAgICAgbGV0IG9sZCA9IGlmICF3cml0ZSB7CiAgICAgICAgICAgIDAKICAgICAgICB9IGVsc2UgaWYgZGVsZXRlIHsKICAgICAgICAgICAgRlJPWkVOCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgV1JJVEUKICAgICAgICB9OwogICAgICAgIGxldCBTb21lKG1hc2spID0gdGFyZ2V0LmZpbHRlcih8bXwgKm0gIT0gb2xkKSBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuIE9rKG9sZCk7CiAgICAgICAgfTsKICAgICAgICAvLyDlhYjmlL7mnKzlt6XlhbfnmoTmmL7lvI8gREVOWe+8jOWFtuS9mSBBQ0Ug5Y6f5qC35Y6f5bqP5aSN5Yi244CC5a2Q55uu5b2V6YCa6L+HIFdpbmRvd3Mg55qE57un5om/5py65Yi25ZCM5q2l44CCCiAgICAgICAgbGV0IHJldmlzaW9uID0gQUNFX1JFVklTSU9OKCgqZGFjbCkuQWNsUmV2aXNpb24uaW50bygpKTsKICAgICAgICBsZXQgbGVuID0gc2l6ZV9vZjo6PEFDTD4oKQogICAgICAgICAgICArIGVudHJpZXMKICAgICAgICAgICAgICAgIC5pdGVyKCkKICAgICAgICAgICAgICAgIC5tYXAofChfLCBsZW4sIF8pfCB1c2l6ZTo6ZnJvbSgqbGVuKSkKICAgICAgICAgICAgICAgIC5zdW06Ojx1c2l6ZT4oKQogICAgICAgICAgICArIDIgKiBkZW55X3NpemU7CiAgICAgICAgbGV0IG11dCBidWYgPSB2ZWMhWzB1MzI7IGxlbi5kaXZfY2VpbCg0KV07CiAgICAgICAgbGV0IG5ldyA9IGJ1Zi5hc19tdXRfcHRyKCkuY2FzdDo6PEFDTD4oKTsKICAgICAgICBJbml0aWFsaXplQWNsKG5ldywgbGVuIGFzIHUzMiwgcmV2aXNpb24pPzsKICAgICAgICBpZiBtYXNrICYgV1JJVEUgIT0gMCB7CiAgICAgICAgICAgIEFkZEFjY2Vzc0RlbmllZEFjZUV4KG5ldywgcmV2aXNpb24sIEFDRV9GTEFHUyhJTkhFUklUKSwgV1JJVEUsIHNpZCk/OwogICAgICAgIH0KICAgICAgICBpZiBtYXNrICYgREVMRVRFICE9IDAgewogICAgICAgICAgICBBZGRBY2Nlc3NEZW5pZWRBY2VFeChuZXcsIHJldmlzaW9uLCBBQ0VfRkxBR1MoMCksIERFTEVURSwgc2lkKT87CiAgICAgICAgfQogICAgICAgIGZvciAocHRyLCBsZW4sIG93bikgaW4gZW50cmllcyB7CiAgICAgICAgICAgIGlmIG93biA9PSAwIHx8ICF3cml0ZSB7CiAgICAgICAgICAgICAgICBBZGRBY2UobmV3LCByZXZpc2lvbiwgdTMyOjpNQVgsIHB0ciwgbGVuLmludG8oKSk/OwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIFNldFNlY3VyaXR5SW5mbygKICAgICAgICAgICAgaGFuZGxlLAogICAgICAgICAgICBTRV9GSUxFX09CSkVDVCwKICAgICAgICAgICAgREFDTF9TRUNVUklUWV9JTkZPUk1BVElPTiwKICAgICAgICAgICAgUFNJRDo6ZGVmYXVsdCgpLAogICAgICAgICAgICBQU0lEOjpkZWZhdWx0KCksCiAgICAgICAgICAgIFNvbWUobmV3KSwKICAgICAgICAgICAgTm9uZSwKICAgICAgICApCiAgICAgICAgLm9rKCk/OwogICAgICAgIE9rKG9sZCkKICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6OnN1cGVyOjp7cXVhcmFudGluZV9kaXJzLCBzdGFnaW5nX2RpcnNfaW59OwogICAgdXNlIHN1cGVyOjoqOwoKICAgIHN0cnVjdCBGaXh0dXJlKFBhdGhCdWYsIFZlYzxQYXRoQnVmPik7CiAgICBpbXBsIEZpeHR1cmUgewogICAgICAgIGZuIG5ldygpIC0+IFNlbGYgewogICAgICAgICAgICBsZXQgcm9vdCA9IHN0ZDo6ZW52Ojp2YXJfb3MoIldCX1NXSVRDSF9IT01FX09WRVJSSURFIikKICAgICAgICAgICAgICAgIC5tYXAoUGF0aEJ1Zjo6ZnJvbSkKICAgICAgICAgICAgICAgIC51bndyYXBfb3JfZWxzZShzdGQ6OmVudjo6dGVtcF9kaXIpCiAgICAgICAgICAgICAgICAuam9pbihmb3JtYXQhKCJ3Yi1ndWFyZC17fSIsIHV1aWQ6OlV1aWQ6Om5ld192NCgpKSk7CiAgICAgICAgICAgIGxldCB0ZW1wID0gcm9vdC5qb2luKCJUZW1wIik7CiAgICAgICAgICAgIGZzOjpjcmVhdGVfZGlyX2FsbCgmdGVtcCkudW53cmFwKCk7CiAgICAgICAgICAgIGxldCBkaXJzID0gc3RhZ2luZ19kaXJzX2luKCZyb290LCAmdGVtcCkudW53cmFwKCk7CiAgICAgICAgICAgIFNlbGYocm9vdCwgZGlycykKICAgICAgICB9CiAgICB9CiAgICBpbXBsIERyb3AgZm9yIEZpeHR1cmUgewogICAgICAgIGZuIGRyb3AoJm11dCBzZWxmKSB7CiAgICAgICAgICAgIGxldCBfID0gc2V0X2RpcnMoJnNlbGYuMSwgZmFsc2UpOwogICAgICAgICAgICBsZXQgXyA9IGZzOjpyZW1vdmVfZGlyX2FsbCgmc2VsZi4wKTsKICAgICAgICB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZW1wdHlfYW5kX3JlbG9jYXRlZF90ZW1wX2luY2x1ZGVfa25vd25fbG9jYXRpb25zX29ubHkoKSB7CiAgICAgICAgbGV0IGYgPSBGaXh0dXJlOjpuZXcoKTsKICAgICAgICBhc3NlcnRfZXEhKGYuMS5sZW4oKSwgMik7CiAgICAgICAgbGV0IHRlbXAgPSBmLjAuam9pbigi5YW25LuW55uu5b2VIik7CiAgICAgICAgZnM6OmNyZWF0ZV9kaXJfYWxsKHRlbXAuam9pbigid29ya2J1ZGR5LXVwZGF0ZS1iYWNrdXAiKSkudW53cmFwKCk7CiAgICAgICAgZnM6OmNyZWF0ZV9kaXJfYWxsKGYuMC5qb2luKCJUZW1wL3dvcmtidWRkeS11cGRhdGUteDY0IikpLnVud3JhcCgpOwogICAgICAgIGxldCBkaXJzID0gc3RhZ2luZ19kaXJzX2luKCZmLjAsICZ0ZW1wKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKGRpcnMubGVuKCksIDMpOwogICAgICAgIGFzc2VydCEoZGlyc1sxXS5zdGFydHNfd2l0aCh0ZW1wKSk7CiAgICAgICAgYXNzZXJ0IShkaXJzWzJdLmVuZHNfd2l0aCgiVGVtcC93b3JrYnVkZHktdXBkYXRlLXg2NCIpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBmcmVlemVfcmVjaGVja3Nfcm9vdF9hbmRfYmxvY2tzX3dyaXRlc19pbl9jaGlsZHJlbigpIHsKICAgICAgICBsZXQgZiA9IEZpeHR1cmU6Om5ldygpOwogICAgICAgIGxldCBkaXJzID0gJmYuMTsKICAgICAgICBsZXQgY2hpbGQgPSBkaXJzWzBdLmpvaW4oInZlcnNpb25lZC14NjQiKTsKICAgICAgICBmczo6Y3JlYXRlX2Rpcl9hbGwoJmNoaWxkKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKHN0YXRlKGRpcnMpLnVud3JhcCgpLCAoZmFsc2UsIGZhbHNlKSk7CiAgICAgICAgc2V0X2RpcnMoJmRpcnNbLi4xXSwgdHJ1ZSkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShzdGF0ZShkaXJzKS51bndyYXAoKSwgKGZhbHNlLCB0cnVlKSk7CiAgICAgICAgZm9yIGRpciBpbiBbJmRpcnNbMF0sICZjaGlsZF0gewogICAgICAgICAgICBsZXQgZSA9IGZzOjp3cml0ZShkaXIuam9pbigidGVzdC56aXAiKSwgYiJwYWNrYWdlIikudW53cmFwX2VycigpOwogICAgICAgICAgICBhc3NlcnRfZXEhKGUua2luZCgpLCBzdGQ6OmlvOjpFcnJvcktpbmQ6OlBlcm1pc3Npb25EZW5pZWQpOwogICAgICAgIH0KICAgICAgICBzZXRfZGlycyhkaXJzLCB0cnVlKS51bndyYXAoKTsKICAgICAgICBzZXRfZGlycyhkaXJzLCB0cnVlKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKHN0YXRlKGRpcnMpLnVud3JhcCgpLCAodHJ1ZSwgdHJ1ZSkpOwogICAgICAgIHNldF9kaXJzKGRpcnMsIGZhbHNlKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKHN0YXRlKGRpcnMpLnVud3JhcCgpLCAoZmFsc2UsIGZhbHNlKSk7CiAgICAgICAgZnM6OndyaXRlKGNoaWxkLmpvaW4oInRlc3QuemlwIiksIGIicGFja2FnZSIpLnVud3JhcCgpOwogICAgICAgIGZzOjp3cml0ZShkaXJzWzFdLmpvaW4oInRlc3QuZXhlIiksIGIicGFja2FnZSIpLnVud3JhcCgpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHBhcnRpYWxfYWNsX2lzX3JlcGFpcmVkX2FuZF90aGF3X2RvZXNfbm90X2NyZWF0ZV9hYnNlbnRfZGlyZWN0b3JpZXMoKSB7CiAgICAgICAgbGV0IGYgPSBGaXh0dXJlOjpuZXcoKTsKICAgICAgICBsZXQgZGlycyA9ICZmLjE7CiAgICAgICAgc2V0X2RpcnMoZGlycywgZmFsc2UpLnVud3JhcCgpOwogICAgICAgIGFzc2VydCEoZGlycy5pdGVyKCkuYWxsKHxkaXJ8ICFkaXIuZXhpc3RzKCkpKTsKICAgICAgICBmczo6Y3JlYXRlX2Rpcl9hbGwoJmRpcnNbMF0pLnVud3JhcCgpOwogICAgICAgIGFjY2VzcygmZGlyc1swXSwgU29tZShXUklURSkpLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9lcSEoc3RhdGUoJmRpcnNbLi4xXSkudW53cmFwKCksIChmYWxzZSwgdHJ1ZSkpOwogICAgICAgIHNldF9kaXJzKCZkaXJzWy4uMV0sIHRydWUpLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9lcSEoc3RhdGUoJmRpcnNbLi4xXSkudW53cmFwKCksICh0cnVlLCB0cnVlKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZXhwbGljaXRfbGVnYWN5X3N1YmZvbGRlcl9ydWxlc19kb19ub3RfcmVwbGFjZV9yb290X3N0YXRlX2FuZF9hcmVfY2xlYXJlZF9vbl90aGF3KCkgewogICAgICAgIGxldCBmID0gRml4dHVyZTo6bmV3KCk7CiAgICAgICAgbGV0IGRpcnMgPSAmZi4xOwogICAgICAgIGxldCBjaGlsZCA9IGRpcnNbMF0uam9pbigidmVyc2lvbmVkLXg2NCIpOwogICAgICAgIGZzOjpjcmVhdGVfZGlyX2FsbCgmY2hpbGQpLnVud3JhcCgpOwogICAgICAgIGFjY2VzcygmY2hpbGQsIFNvbWUoV1JJVEUpKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKHN0YXRlKGRpcnMpLnVud3JhcCgpLCAoZmFsc2UsIGZhbHNlKSk7CiAgICAgICAgc2V0X2RpcnMoJmRpcnNbLi4xXSwgdHJ1ZSkudW53cmFwKCk7CiAgICAgICAgc2V0X2RpcnMoJmRpcnNbLi4xXSwgZmFsc2UpLnVud3JhcCgpOwogICAgICAgIGZzOjp3cml0ZShjaGlsZC5qb2luKCJwYWNrYWdlLnppcCIpLCBiInBhY2thZ2UiKS51bndyYXAoKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBxdWFyYW50aW5lX3Jlc3RvcmVzX29ubHlfb3JpZ2luYWxseV9mcm96ZW5fZGlyZWN0b3JpZXNfZXZlbl9vbl9lcnJvcigpIHsKICAgICAgICBsZXQgZiA9IEZpeHR1cmU6Om5ldygpOwogICAgICAgIGxldCBkaXJzID0gJmYuMTsKICAgICAgICBsZXQgY2hpbGQgPSBkaXJzWzBdLmpvaW4oInZlcnNpb25lZC14NjQiKTsKICAgICAgICBsZXQgcGFja2FnZSA9IGNoaWxkLmpvaW4oIldvcmtCdWRkeS1WZXJzaW9uZWQtNS4xMy4yLnppcCIpOwogICAgICAgIGxldCBvdGhlciA9IGNoaWxkLmpvaW4oIm1ldGFkYXRhLmpzb24iKTsKICAgICAgICBmczo6Y3JlYXRlX2Rpcl9hbGwoJmNoaWxkKS51bndyYXAoKTsKICAgICAgICBmczo6d3JpdGUoJnBhY2thZ2UsIGIicGFja2FnZSIpLnVud3JhcCgpOwogICAgICAgIGZzOjp3cml0ZSgmb3RoZXIsIGIie30iKS51bndyYXAoKTsKICAgICAgICBmczo6Y3JlYXRlX2Rpcl9hbGwoJmRpcnNbMV0pLnVud3JhcCgpOwogICAgICAgIGxldCBzaWJsaW5nID0gZGlyc1sxXS5qb2luKCJXb3JrQnVkZHktU2V0dXAtNS4xMy4yLmV4ZSIpOwogICAgICAgIGZzOjp3cml0ZSgmc2libGluZywgYiJpbnN0YWxsZXIiKS51bndyYXAoKTsKICAgICAgICBzZXRfZGlycygmZGlyc1suLjFdLCB0cnVlKS51bndyYXAoKTsKICAgICAgICAvLyDkuI3lhYHorrjph43lkb3lkI3lt7LmiZPlvIDnmoTmlofku7bvvIzmqKHmi5/lronoo4XnqIvluo/ov5jlnKjljaDnlKjlronoo4XljIXjgIIKICAgICAgICBsZXQgZ3VhcmQgPSBPcGVuT3B0aW9uczo6bmV3KCkKICAgICAgICAgICAgLnJlYWQodHJ1ZSkKICAgICAgICAgICAgLnNoYXJlX21vZGUoMykgLy8gRklMRV9TSEFSRV9SRUFEIHwgRklMRV9TSEFSRV9XUklURQogICAgICAgICAgICAub3BlbigmcGFja2FnZSkKICAgICAgICAgICAgLnVud3JhcCgpOwogICAgICAgIGxldCBlcnIgPSBxdWFyYW50aW5lX2RpcnMoZGlycykudW53cmFwX2VycigpOwogICAgICAgIGFzc2VydCEoZXJyLmNvbnRhaW5zKCJXb3JrQnVkZHktVmVyc2lvbmVkLTUuMTMuMi56aXAiKSwgIntlcnJ9Iik7CiAgICAgICAgYXNzZXJ0IShwYWNrYWdlLmV4aXN0cygpKTsKICAgICAgICBhc3NlcnQhKCFzaWJsaW5nLmV4aXN0cygpLCAi5Y+m5LiA5aSE55qE5a6J6KOF5YyF5LuN5bqU6ZqU56a7Iik7CiAgICAgICAgYXNzZXJ0X2VxIShzdGF0ZShkaXJzKS51bndyYXAoKSwgKGZhbHNlLCB0cnVlKSk7CiAgICAgICAgZHJvcChndWFyZCk7CiAgICAgICAgbGV0IChtb3ZlZCwgYnl0ZXMpID0gcXVhcmFudGluZV9kaXJzKGRpcnMpLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9lcSEoKG1vdmVkLmxlbigpLCBieXRlcyksICgxLCA3KSk7CiAgICAgICAgYXNzZXJ0ISghcGFja2FnZS5leGlzdHMoKSk7CiAgICAgICAgYXNzZXJ0IShvdGhlci5leGlzdHMoKSk7CiAgICAgICAgYXNzZXJ0X2VxIShzdGF0ZSgmZGlyc1suLjFdKS51bndyYXAoKSwgKHRydWUsIHRydWUpKTsKICAgICAgICBhc3NlcnRfZXEhKHN0YXRlKCZkaXJzWzEuLl0pLnVud3JhcCgpLCAoZmFsc2UsIGZhbHNlKSk7CiAgICAgICAgYXNzZXJ0IShxdWFyYW50aW5lX2RpcnMoZGlycykudW53cmFwKCkuMC5pc19lbXB0eSgpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBlcnJvcl9pbmNsdWRlc19iYWRfcGF0aF9hbmRfcmVtYWluaW5nX2RpcmVjdG9yeV9pc19wcm9jZXNzZWQoKSB7CiAgICAgICAgbGV0IGYgPSBGaXh0dXJlOjpuZXcoKTsKICAgICAgICBsZXQgZGlycyA9ICZmLjE7CiAgICAgICAgZnM6OndyaXRlKCZkaXJzWzBdLCBiIm5vdCBhIGRpcmVjdG9yeSIpLnVud3JhcCgpOwogICAgICAgIGxldCBlcnIgPSBzZXRfZGlycyhkaXJzLCB0cnVlKS51bndyYXBfZXJyKCk7CiAgICAgICAgYXNzZXJ0IShlcnIuY29udGFpbnMoJmRpcnNbMF0udG9fc3RyaW5nX2xvc3N5KCkudG9fc3RyaW5nKCkpKTsKICAgICAgICBhc3NlcnQhKHN0YXRlKGRpcnMpLmlzX2VycigpKTsKICAgICAgICBhc3NlcnRfZXEhKHN0YXRlKCZkaXJzWzEuLl0pLnVud3JhcCgpLCAodHJ1ZSwgdHJ1ZSkpOwogICAgICAgIGFzc2VydF9lcSEoZnM6OnJlYWQoJmRpcnNbMF0pLnVud3JhcCgpLCBiIm5vdCBhIGRpcmVjdG9yeSIpOwogICAgfQp9Cg==
+//! 只读取暂存根目录中当前用户的显式 DENY。通过 SID 匹配，不解析本地化的 icacls 文本。
+use std::fs::{self, OpenOptions};
+use std::mem::size_of;
+use std::os::windows::{fs::OpenOptionsExt, io::AsRawHandle};
+use std::path::{Path, PathBuf};
+use std::ptr::null_mut;
+use windows::core::Owned;
+use windows::Win32::Foundation::{HANDLE, HLOCAL};
+use windows::Win32::Security::Authorization::{GetSecurityInfo, SetSecurityInfo, SE_FILE_OBJECT};
+use windows::Win32::Security::{
+    AddAccessDeniedAceEx, AddAce, EqualSid, GetAce, GetLengthSid, GetTokenInformation,
+    InitializeAcl, IsValidAcl, TokenUser, ACCESS_DENIED_ACE, ACE_FLAGS, ACE_HEADER, ACE_REVISION,
+    ACL, CONTAINER_INHERIT_ACE, DACL_SECURITY_INFORMATION, OBJECT_INHERIT_ACE,
+    PSECURITY_DESCRIPTOR, PSID, SECURITY_MAX_SID_SIZE, TOKEN_USER,
+};
+
+const WRITE: u32 = 0x0006; // FILE_ADD_FILE | FILE_ADD_SUBDIRECTORY
+const DELETE: u32 = 0x10000;
+const INHERIT: u32 = OBJECT_INHERIT_ACE.0 | CONTAINER_INHERIT_ACE.0;
+const FROZEN: u32 = WRITE | DELETE;
+
+pub(super) fn state(dirs: &[PathBuf]) -> Result<(bool, bool), String> {
+    let (mut all, mut any) = (!dirs.is_empty(), false);
+    for dir in dirs {
+        let mask = access(dir, None)?;
+        all &= mask == FROZEN;
+        any |= mask != 0;
+    }
+    Ok((all, any))
+}
+
+pub(super) fn set_dirs(dirs: &[PathBuf], freeze: bool) -> Result<Vec<String>, String> {
+    let mut done = Vec::new();
+    let mut errors = Vec::new();
+    for dir in dirs {
+        match set(dir, if freeze { FROZEN } else { 0 }) {
+            Ok(()) => done.push(dir.display().to_string()),
+            Err(e) => errors.push(e),
+        }
+    }
+    if errors.is_empty() {
+        Ok(done)
+    } else {
+        Err(errors.join("；"))
+    }
+}
+
+pub(super) fn while_thawed(
+    dir: &Path,
+    action: impl FnOnce() -> Result<(), String>,
+) -> Result<(), String> {
+    let previous = access(dir, None)?;
+    if previous == 0 {
+        return action();
+    }
+    let result = set(dir, 0).and_then(|()| action());
+    let restored = set(dir, previous);
+    match (result, restored) {
+        (Err(e), Err(r)) => Err(format!("{e}；恢复冻结失败：{r}")),
+        (r, Ok(())) => r,
+        (Ok(()), Err(r)) => Err(format!("恢复冻结失败：{r}")),
+    }
+}
+
+fn set(dir: &Path, mask: u32) -> Result<(), String> {
+    if mask != 0 {
+        fs::create_dir_all(dir).map_err(|e| format!("创建暂存目录 {} 失败：{e}", dir.display()))?;
+    }
+    if access(dir, None)? != mask {
+        if mask == 0 {
+            clear_legacy_children(dir)?;
+        }
+        access(dir, Some(mask))?;
+        if access(dir, None)? != mask {
+            return Err(format!("暂存目录 {} 权限写入后校验失败", dir.display()));
+        }
+    }
+    Ok(())
+}
+
+// 旧版 icacls /T 会给已有子目录另加一份显式写入限制，单纯解除根目录继承不能恢复写入。
+// 仅在解冻已识别的根目录时清理对应旧规则，忽略链接、文件和其它权限。
+fn clear_legacy_children(dir: &Path) -> Result<(), String> {
+    let err = |e| format!("检查旧版暂存目录 {} 失败：{e}", dir.display());
+    for entry in fs::read_dir(dir).map_err(err)? {
+        let entry = entry.map_err(err)?;
+        let meta = entry.metadata().map_err(err)?;
+        if !meta.is_dir() || super::is_link(&meta) {
+            continue;
+        }
+        let child = entry.path();
+        if access(&child, None)? == WRITE {
+            access(&child, Some(0))?;
+        }
+        clear_legacy_children(&child)?;
+    }
+    Ok(())
+}
+
+fn access(dir: &Path, target: Option<u32>) -> Result<u32, String> {
+    const READ_CONTROL: u32 = 0x20000;
+    const WRITE_DAC: u32 = 0x40000;
+    const BACKUP_SEMANTICS: u32 = 0x02000000;
+    const OPEN_REPARSE_POINT: u32 = 0x00200000;
+    let err = |e| format!("检查暂存目录 {} 失败：{e}", dir.display());
+    let file = match OpenOptions::new()
+        .access_mode(READ_CONTROL | if target.is_some() { WRITE_DAC } else { 0 })
+        .custom_flags(BACKUP_SEMANTICS | OPEN_REPARSE_POINT)
+        .open(dir)
+    {
+        Ok(file) => file,
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound && target.is_none() => return Ok(0),
+        Err(e) => return Err(err(e)),
+    };
+    let meta = file.metadata().map_err(err)?;
+    if !meta.is_dir() || super::is_link(&meta) {
+        return Err(format!("无法操作非普通暂存目录 {}", dir.display()));
+    }
+    // 始终使用刚校验过的同一个句柄，避免对目录联接的实际目标修改权限。
+    access_file(HANDLE(file.as_raw_handle()), target)
+        .map_err(|e| format!("处理暂存目录 {} 的权限失败：{e}", dir.display()))
+}
+
+fn access_file(handle: HANDLE, target: Option<u32>) -> windows::core::Result<u32> {
+    // GetTokenInformation 中的 User.Sid 指向同一缓冲区，使用 usize 保证结构体对齐。
+    const TOKEN_SIZE: usize = size_of::<TOKEN_USER>() + SECURITY_MAX_SID_SIZE as usize;
+    let mut token = [0usize; TOKEN_SIZE.div_ceil(size_of::<usize>())];
+    let mut descriptor = PSECURITY_DESCRIPTOR::default();
+    let mut dacl: *mut ACL = null_mut();
+    // SAFETY: handle 来自仍打开的目录。token 和 Owned 保持 SID、ACL 及 ACE 在整个操作中有效。
+    unsafe {
+        GetTokenInformation(
+            HANDLE(-4isize as _), // GetCurrentProcessToken()，Windows 8+ 伪句柄，无需 CloseHandle
+            TokenUser,
+            Some(token.as_mut_ptr().cast()),
+            TOKEN_SIZE as u32,
+            &mut 0,
+        )?;
+        let sid = (*token.as_ptr().cast::<TOKEN_USER>()).User.Sid;
+        let deny_size = size_of::<ACE_HEADER>() + size_of::<u32>() + GetLengthSid(sid) as usize;
+        GetSecurityInfo(
+            handle,
+            SE_FILE_OBJECT,
+            DACL_SECURITY_INFORMATION,
+            None,
+            None,
+            Some(&mut dacl),
+            None,
+            Some(&mut descriptor),
+        )
+        .ok()?;
+        let _owner = Owned::new(HLOCAL(descriptor.0));
+        if dacl.is_null() || !IsValidAcl(dacl).as_bool() {
+            // NULL DACL 原本允许所有访问，不能用只有拒绝项的列表覆盖它。
+            return Err(windows::Win32::Foundation::ERROR_INVALID_ACL
+                .to_hresult()
+                .into());
+        }
+        let mut entries = Vec::new();
+        let (mut write, mut delete) = (false, false);
+        for i in 0..(*dacl).AceCount {
+            let mut entry = null_mut();
+            GetAce(dacl, i.into(), &mut entry)?;
+            let h = *entry.cast::<ACE_HEADER>();
+            let mut own = 0;
+            if h.AceType == 1 && usize::from(h.AceSize) == deny_size {
+                // ACCESS_DENIED_ACE_TYPE，忽略继承项、其他用户以及其他权限的 DENY。
+                let ace = entry.cast::<ACCESS_DENIED_ACE>();
+                let trustee = PSID(std::ptr::addr_of_mut!((*ace).SidStart).cast());
+                if EqualSid(trustee, sid).is_ok() {
+                    match (u32::from(h.AceFlags), (*ace).Mask) {
+                        (INHERIT, WRITE | FROZEN) => {
+                            own = (*ace).Mask;
+                            write = true;
+                            delete |= own == FROZEN;
+                        }
+                        (0, DELETE) if !delete => {
+                            own = DELETE;
+                            delete = true;
+                        }
+                        _ => (),
+                    }
+                }
+            }
+            entries.push((entry, h.AceSize, own));
+        }
+        // 单独的删除限制可能由用户设置，不代表防护，必须保留。
+        let old = if !write {
+            0
+        } else if delete {
+            FROZEN
+        } else {
+            WRITE
+        };
+        let Some(mask) = target.filter(|m| *m != old) else {
+            return Ok(old);
+        };
+        // 先放本工具的显式 DENY，其余 ACE 原样原序复制。子目录通过 Windows 的继承机制同步。
+        let revision = ACE_REVISION((*dacl).AclRevision.into());
+        let len = size_of::<ACL>()
+            + entries
+                .iter()
+                .map(|(_, len, _)| usize::from(*len))
+                .sum::<usize>()
+            + 2 * deny_size;
+        let mut buf = vec![0u32; len.div_ceil(4)];
+        let new = buf.as_mut_ptr().cast::<ACL>();
+        InitializeAcl(new, len as u32, revision)?;
+        if mask & WRITE != 0 {
+            AddAccessDeniedAceEx(new, revision, ACE_FLAGS(INHERIT), WRITE, sid)?;
+        }
+        if mask & DELETE != 0 {
+            AddAccessDeniedAceEx(new, revision, ACE_FLAGS(0), DELETE, sid)?;
+        }
+        for (ptr, len, own) in entries {
+            if own == 0 || !write {
+                AddAce(new, revision, u32::MAX, ptr, len.into())?;
+            }
+        }
+        SetSecurityInfo(
+            handle,
+            SE_FILE_OBJECT,
+            DACL_SECURITY_INFORMATION,
+            PSID::default(),
+            PSID::default(),
+            Some(new),
+            None,
+        )
+        .ok()?;
+        Ok(old)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::super::{quarantine_dirs, staging_dirs_in};
+    use super::*;
+
+    struct Fixture(PathBuf, Vec<PathBuf>);
+    impl Fixture {
+        fn new() -> Self {
+            let root = std::env::var_os("WB_SWITCH_HOME_OVERRIDE")
+                .map(PathBuf::from)
+                .unwrap_or_else(std::env::temp_dir)
+                .join(format!("wb-guard-{}", uuid::Uuid::new_v4()));
+            let temp = root.join("Temp");
+            fs::create_dir_all(&temp).unwrap();
+            let dirs = staging_dirs_in(&root, &temp).unwrap();
+            Self(root, dirs)
+        }
+    }
+    impl Drop for Fixture {
+        fn drop(&mut self) {
+            let _ = set_dirs(&self.1, false);
+            let _ = fs::remove_dir_all(&self.0);
+        }
+    }
+
+    #[test]
+    fn empty_and_relocated_temp_include_known_locations_only() {
+        let f = Fixture::new();
+        assert_eq!(f.1.len(), 2);
+        let temp = f.0.join("其他目录");
+        fs::create_dir_all(temp.join("workbuddy-update-backup")).unwrap();
+        fs::create_dir_all(f.0.join("Temp/workbuddy-update-x64")).unwrap();
+        let dirs = staging_dirs_in(&f.0, &temp).unwrap();
+        assert_eq!(dirs.len(), 3);
+        assert!(dirs[1].starts_with(temp));
+        assert!(dirs[2].ends_with("Temp/workbuddy-update-x64"));
+    }
+
+    #[test]
+    fn freeze_rechecks_root_and_blocks_writes_in_children() {
+        let f = Fixture::new();
+        let dirs = &f.1;
+        let child = dirs[0].join("versioned-x64");
+        fs::create_dir_all(&child).unwrap();
+        assert_eq!(state(dirs).unwrap(), (false, false));
+        set_dirs(&dirs[..1], true).unwrap();
+        assert_eq!(state(dirs).unwrap(), (false, true));
+        for dir in [&dirs[0], &child] {
+            let e = fs::write(dir.join("test.zip"), b"package").unwrap_err();
+            assert_eq!(e.kind(), std::io::ErrorKind::PermissionDenied);
+        }
+        set_dirs(dirs, true).unwrap();
+        set_dirs(dirs, true).unwrap();
+        assert_eq!(state(dirs).unwrap(), (true, true));
+        set_dirs(dirs, false).unwrap();
+        assert_eq!(state(dirs).unwrap(), (false, false));
+        fs::write(child.join("test.zip"), b"package").unwrap();
+        fs::write(dirs[1].join("test.exe"), b"package").unwrap();
+    }
+
+    #[test]
+    fn partial_acl_is_repaired_and_thaw_does_not_create_absent_directories() {
+        let f = Fixture::new();
+        let dirs = &f.1;
+        set_dirs(dirs, false).unwrap();
+        assert!(dirs.iter().all(|dir| !dir.exists()));
+        fs::create_dir_all(&dirs[0]).unwrap();
+        access(&dirs[0], Some(WRITE)).unwrap();
+        assert_eq!(state(&dirs[..1]).unwrap(), (false, true));
+        set_dirs(&dirs[..1], true).unwrap();
+        assert_eq!(state(&dirs[..1]).unwrap(), (true, true));
+    }
+
+    #[test]
+    fn explicit_legacy_subfolder_rules_do_not_replace_root_state_and_are_cleared_on_thaw() {
+        let f = Fixture::new();
+        let dirs = &f.1;
+        let child = dirs[0].join("versioned-x64");
+        fs::create_dir_all(&child).unwrap();
+        access(&child, Some(WRITE)).unwrap();
+        assert_eq!(state(dirs).unwrap(), (false, false));
+        set_dirs(&dirs[..1], true).unwrap();
+        set_dirs(&dirs[..1], false).unwrap();
+        fs::write(child.join("package.zip"), b"package").unwrap();
+    }
+
+    #[test]
+    fn quarantine_restores_only_originally_frozen_directories_even_on_error() {
+        let f = Fixture::new();
+        let dirs = &f.1;
+        let child = dirs[0].join("versioned-x64");
+        let package = child.join("WorkBuddy-Versioned-5.13.2.zip");
+        let other = child.join("metadata.json");
+        fs::create_dir_all(&child).unwrap();
+        fs::write(&package, b"package").unwrap();
+        fs::write(&other, b"{}").unwrap();
+        fs::create_dir_all(&dirs[1]).unwrap();
+        let sibling = dirs[1].join("WorkBuddy-Setup-5.13.2.exe");
+        fs::write(&sibling, b"installer").unwrap();
+        set_dirs(&dirs[..1], true).unwrap();
+        // 不允许重命名已打开的文件，模拟安装程序还在占用安装包。
+        let guard = OpenOptions::new()
+            .read(true)
+            .share_mode(3) // FILE_SHARE_READ | FILE_SHARE_WRITE
+            .open(&package)
+            .unwrap();
+        let err = quarantine_dirs(dirs).unwrap_err();
+        assert!(err.contains("WorkBuddy-Versioned-5.13.2.zip"), "{err}");
+        assert!(package.exists());
+        assert!(!sibling.exists(), "另一处的安装包仍应隔离");
+        assert_eq!(state(dirs).unwrap(), (false, true));
+        drop(guard);
+        let (moved, bytes) = quarantine_dirs(dirs).unwrap();
+        assert_eq!((moved.len(), bytes), (1, 7));
+        assert!(!package.exists());
+        assert!(other.exists());
+        assert_eq!(state(&dirs[..1]).unwrap(), (true, true));
+        assert_eq!(state(&dirs[1..]).unwrap(), (false, false));
+        assert!(quarantine_dirs(dirs).unwrap().0.is_empty());
+    }
+
+    #[test]
+    fn error_includes_bad_path_and_remaining_directory_is_processed() {
+        let f = Fixture::new();
+        let dirs = &f.1;
+        fs::write(&dirs[0], b"not a directory").unwrap();
+        let err = set_dirs(dirs, true).unwrap_err();
+        assert!(err.contains(&dirs[0].to_string_lossy().to_string()));
+        assert!(state(dirs).is_err());
+        assert_eq!(state(&dirs[1..]).unwrap(), (true, true));
+        assert_eq!(fs::read(&dirs[0]).unwrap(), b"not a directory");
+    }
+}

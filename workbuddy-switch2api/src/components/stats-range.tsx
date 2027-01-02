@@ -1,1 +1,37 @@
-aW1wb3J0IHsgQ2FsZW5kYXJEYXlzIH0gZnJvbSAibHVjaWRlLXJlYWN0IjsKCmltcG9ydCB7IHQgfSBmcm9tICJAL2xpYi9pMThuIjsKaW1wb3J0IHsgUkFOR0VfT1BUSU9OUywgdHlwZSBEYXRlQm91bmRzLCB0eXBlIFJhbmdlS2V5IH0gZnJvbSAiQC9saWIvc3RhdHMtcmFuZ2UiOwoKZXhwb3J0IGZ1bmN0aW9uIFN0YXRzRGF0ZVJhbmdlKHsgYm91bmRzIH06IHsgYm91bmRzOiBEYXRlQm91bmRzIH0pIHsKICBjb25zdCB7IHN0YXJ0LCBlbmQgfSA9IGJvdW5kczsKICByZXR1cm4gKAogICAgPHNwYW4gY2xhc3NOYW1lPSJpbmxpbmUtZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTEuNSB3aGl0ZXNwYWNlLW5vd3JhcCB0ZXh0LXhzIGZvbnQtbm9ybWFsIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCB0YWJ1bGFyLW51bXMiIGFyaWEtbGl2ZT0icG9saXRlIiBhcmlhLWF0b21pYz0idHJ1ZSI+CiAgICAgIDxDYWxlbmRhckRheXMgY2xhc3NOYW1lPSJzaXplLTMuNSIgYXJpYS1oaWRkZW4gLz4KICAgICAgPHRpbWUgZGF0ZVRpbWU9e3N0YXJ0fT57c3RhcnR9PC90aW1lPgogICAgICB7c3RhcnQgIT09IGVuZCAmJiA8PiDigJMgPHRpbWUgZGF0ZVRpbWU9e2VuZH0+e2VuZH08L3RpbWU+PC8+fQogICAgPC9zcGFuPgogICk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBTdGF0c1JhbmdlUGlja2VyKHsgdmFsdWUsIG9uQ2hhbmdlLCBsYWJlbCB9OiB7CiAgdmFsdWU6IFJhbmdlS2V5OwogIG9uQ2hhbmdlOiAocmFuZ2U6IFJhbmdlS2V5KSA9PiB2b2lkOwogIGxhYmVsOiBzdHJpbmc7Cn0pIHsKICByZXR1cm4gKAogICAgPGRpdiByb2xlPSJncm91cCIgYXJpYS1sYWJlbD17bGFiZWx9IGNsYXNzTmFtZT0iZmxleCBtYXgtdy1mdWxsIGZsZXgtd3JhcCBnYXAtMSByb3VuZGVkLWxnIGJnLW11dGVkIHAtMSI+CiAgICAgIHtSQU5HRV9PUFRJT05TLm1hcCgob3B0aW9uKSA9PiAoCiAgICAgICAgPGJ1dHRvbgogICAgICAgICAga2V5PXtvcHRpb24ua2V5fQogICAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgYXJpYS1wcmVzc2VkPXt2YWx1ZSA9PT0gb3B0aW9uLmtleX0KICAgICAgICAgIG9uQ2xpY2s9eygpID0+IG9uQ2hhbmdlKG9wdGlvbi5rZXkpfQogICAgICAgICAgY2xhc3NOYW1lPSJyb3VuZGVkLW1kIHB4LTIuNSBweS0xLjUgdGV4dC14cyB0ZXh0LW11dGVkLWZvcmVncm91bmQgdHJhbnNpdGlvbi1jb2xvcnMgb3V0bGluZS1ub25lIGhvdmVyOnRleHQtZm9yZWdyb3VuZCBmb2N1cy12aXNpYmxlOnJpbmctMiBmb2N1cy12aXNpYmxlOnJpbmctcmluZyBhcmlhLXByZXNzZWQ6YmctY2FyZCBhcmlhLXByZXNzZWQ6Zm9udC1tZWRpdW0gYXJpYS1wcmVzc2VkOnRleHQtZm9yZWdyb3VuZCBhcmlhLXByZXNzZWQ6c2hhZG93LXNtIgogICAgICAgID4KICAgICAgICAgIHt0KG9wdGlvbi5sYWJlbCl9CiAgICAgICAgPC9idXR0b24+CiAgICAgICkpfQogICAgPC9kaXY+CiAgKTsKfQo=
+import { CalendarDays } from "lucide-react";
+
+import { t } from "@/lib/i18n";
+import { RANGE_OPTIONS, type DateBounds, type RangeKey } from "@/lib/stats-range";
+
+export function StatsDateRange({ bounds }: { bounds: DateBounds }) {
+  const { start, end } = bounds;
+  return (
+    <span className="inline-flex items-center gap-1.5 whitespace-nowrap text-xs font-normal text-muted-foreground tabular-nums" aria-live="polite" aria-atomic="true">
+      <CalendarDays className="size-3.5" aria-hidden />
+      <time dateTime={start}>{start}</time>
+      {start !== end && <> – <time dateTime={end}>{end}</time></>}
+    </span>
+  );
+}
+
+export function StatsRangePicker({ value, onChange, label }: {
+  value: RangeKey;
+  onChange: (range: RangeKey) => void;
+  label: string;
+}) {
+  return (
+    <div role="group" aria-label={label} className="flex max-w-full flex-wrap gap-1 rounded-lg bg-muted p-1">
+      {RANGE_OPTIONS.map((option) => (
+        <button
+          key={option.key}
+          type="button"
+          aria-pressed={value === option.key}
+          onClick={() => onChange(option.key)}
+          className="rounded-md px-2.5 py-1.5 text-xs text-muted-foreground transition-colors outline-none hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring aria-pressed:bg-card aria-pressed:font-medium aria-pressed:text-foreground aria-pressed:shadow-sm"
+        >
+          {t(option.label)}
+        </button>
+      ))}
+    </div>
+  );
+}

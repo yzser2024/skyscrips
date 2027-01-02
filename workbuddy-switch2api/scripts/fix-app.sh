@@ -1,1 +1,33 @@
-IyEvYmluL2Jhc2gKIyDmnoTlu7rlkI7miorliY3nq68gZGlzdCDooaXov5sgLmFwcAojIOiDjOaZr++8mnRhdXJpIGJ1bmRsZXIg5Zyo5pys5py65YG25Y+R5LiN5oqKIGZyb250ZW5kRGlzdCDlpI3liLbov5sgLmFwcO+8iFJlc291cmNlcyDnvLogZGlzdCDlr7zoh7Tnqbrnmb0v5pen55WM6Z2i77yJ44CCCiMg55So5rOV77yadGF1cmkgYnVpbGQg5ZCO5omn6KGMIGBzaCBzY3JpcHRzL2ZpeC1hcHAuc2hgCnNldCAtZQpjZCAiJChkaXJuYW1lICIkMCIpLy4uIiB8fCBleGl0IDEKCmlmIFsgISAtZCBkaXN0IF07IHRoZW4KICBlY2hvICJmaXgtYXBwOiDmnKrmib7liLAgZGlzdO+8iOWFiOi/kOihjCBucG0gcnVuIGJ1aWxk77yJIgogIGV4aXQgMApmaQoKZm9yIHByb2ZpbGUgaW4gZGVidWcgcmVsZWFzZTsgZG8KICAjIOWQjeWtl+W/hemhu+S4jiB0YXVyaS5jb25mLmpzb24g55qEIHByb2R1Y3ROYW1lIOS4gOiHtO+8iOaUueWQjeWQjuWIq+W/mOS6hui/memHjO+8iQogIEFQUD0idGFyZ2V0LyRwcm9maWxlL2J1bmRsZS9tYWNvcy9Xb3JrQnVkZHktU3dpdGNoMmFwaS5hcHAiCiAgWyAtZCAiJEFQUCIgXSB8fCBBUFA9InNyYy10YXVyaS90YXJnZXQvJHByb2ZpbGUvYnVuZGxlL21hY29zL1dvcmtCdWRkeS1Td2l0Y2gyYXBpLmFwcCIKICBbIC1kICIkQVBQIiBdIHx8IEFQUD0idGFyZ2V0LyRwcm9maWxlL2J1bmRsZS9tYWNvcy93b3JrYnVkZHktc3dpdGNoLmFwcCIgICMg5YW85a655pen5ZCNCiAgaWYgWyAtZCAiJEFQUCIgXTsgdGhlbgogICAgcm0gLXJmICIkQVBQL0NvbnRlbnRzL1Jlc291cmNlcy9kaXN0IiAyPi9kZXYvbnVsbCB8fCB0cnVlCiAgICBjcCAtUiBkaXN0ICIkQVBQL0NvbnRlbnRzL1Jlc291cmNlcy9kaXN0IgogICAgZWNobyAiZml4LWFwcDogZGlzdCDlt7LlpI3liLbliLAgJEFQUC9Db250ZW50cy9SZXNvdXJjZXMvZGlzdCIKICAgICMg562+5ZCN6K6pIFRDQ++8iEFwcCDnrqHnkIYv5a6M5YWo56OB55uY6K6/6Zeu77yJ6IO96K+G5Yir5pysIGFwcO+8mgogICAgIyDkvJjlhYjoh6rnrb7lkI3or4HkuabvvIh+Ly53Yi1zd2l0Y2jvvIzlt7LliqDlhaXpkqXljJnkuLLlubborr7kuLogY29kZVNpZ24g5L+h5Lu777yJ77yM5aSx6LSl5Zue6YCAIGFkaG9j44CCCiAgICBTSUdOX0lERU5USVRZPSJ3Yi1zd2l0Y2ggRGV2ZWxvcG1lbnQgU2lnbmluZyIKICAgIGlmIGNvZGVzaWduIC0tZm9yY2UgLS1kZWVwIC0tc2lnbiAiJFNJR05fSURFTlRJVFkiICIkQVBQIiAyPi9kZXYvbnVsbDsgdGhlbgogICAgICBlY2hvICJmaXgtYXBwOiDlt7LnlKjor4Hkuabnrb7lkI0gJEFQUCIKICAgIGVsaWYgY29kZXNpZ24gLS1mb3JjZSAtLWRlZXAgLS1zaWduIC0gIiRBUFAiIDI+L2Rldi9udWxsOyB0aGVuCiAgICAgIGVjaG8gImZpeC1hcHA6IOW3siBhZGhvYyDnrb7lkI0gJEFQUO+8iOivgeS5puS4jeWPr+eUqO+8iSIKICAgIGVsc2UKICAgICAgZWNobyAiZml4LWFwcDog562+5ZCN5aSx6LSl77yI6Lez6L+H77yM5LiN5b2x5ZON6L+Q6KGM77yJIgogICAgZmkKICBmaQpkb25lCg==
+#!/bin/bash
+# 构建后把前端 dist 补进 .app
+# 背景：tauri bundler 在本机偶发不把 frontendDist 复制进 .app（Resources 缺 dist 导致空白/旧界面）。
+# 用法：tauri build 后执行 `sh scripts/fix-app.sh`
+set -e
+cd "$(dirname "$0")/.." || exit 1
+
+if [ ! -d dist ]; then
+  echo "fix-app: 未找到 dist（先运行 npm run build）"
+  exit 0
+fi
+
+for profile in debug release; do
+  # 名字必须与 tauri.conf.json 的 productName 一致（改名后别忘了这里）
+  APP="target/$profile/bundle/macos/WorkBuddy-Switch2api.app"
+  [ -d "$APP" ] || APP="src-tauri/target/$profile/bundle/macos/WorkBuddy-Switch2api.app"
+  [ -d "$APP" ] || APP="target/$profile/bundle/macos/workbuddy-switch.app"  # 兼容旧名
+  if [ -d "$APP" ]; then
+    rm -rf "$APP/Contents/Resources/dist" 2>/dev/null || true
+    cp -R dist "$APP/Contents/Resources/dist"
+    echo "fix-app: dist 已复制到 $APP/Contents/Resources/dist"
+    # 签名让 TCC（App 管理/完全磁盘访问）能识别本 app：
+    # 优先自签名证书（~/.wb-switch，已加入钥匙串并设为 codeSign 信任），失败回退 adhoc。
+    SIGN_IDENTITY="wb-switch Development Signing"
+    if codesign --force --deep --sign "$SIGN_IDENTITY" "$APP" 2>/dev/null; then
+      echo "fix-app: 已用证书签名 $APP"
+    elif codesign --force --deep --sign - "$APP" 2>/dev/null; then
+      echo "fix-app: 已 adhoc 签名 $APP（证书不可用）"
+    else
+      echo "fix-app: 签名失败（跳过，不影响运行）"
+    fi
+  fi
+done

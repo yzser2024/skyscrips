@@ -1,1 +1,28 @@
-ZXhwb3J0IHR5cGUgSW5maW5pdGVUb2tlblN0YXIgPSAic3RhcnJlZCIgfCAidW5zdGFycmVkIiB8ICJtaXNzaW5nQ2xpIiB8ICJsb2dpblJlcXVpcmVkIiB8ICJ1bmF2YWlsYWJsZSI7DQoNCi8vIEEgZnJlc2ggZGVza3RvcCB2ZXJpZmljYXRpb24gaXMgcmVxdWlyZWQgaW4gZXZlcnkgdmlldy9zZXNzaW9uLiBOZXZlciBwZXJzaXN0IHVubG9ja3MuDQpleHBvcnQgZnVuY3Rpb24gY3JlYXRlSW5maW5pdGVUb2tlbkFjY2VzcyhvcHRpb25zOiB7DQogIGludm9rZTogKGNvbW1hbmQ6IHN0cmluZykgPT4gUHJvbWlzZTx1bmtub3duPjsNCiAgb25DaGFuZ2U6IChzdGF0dXM6IEluZmluaXRlVG9rZW5TdGFyKSA9PiB2b2lkOw0KICBvbkNoZWNraW5nOiAoY2hlY2tpbmc6IGJvb2xlYW4pID0+IHZvaWQ7DQp9KSB7DQogIGxldCBkaXNwb3NlZCA9IGZhbHNlOw0KICBsZXQgcGVuZGluZzogUHJvbWlzZTx2b2lkPiB8IG51bGwgPSBudWxsOw0KICByZXR1cm4gew0KICAgIGNoZWNrKCk6IFByb21pc2U8dm9pZD4gew0KICAgICAgaWYgKGRpc3Bvc2VkKSByZXR1cm4gUHJvbWlzZS5yZXNvbHZlKCk7DQogICAgICBpZiAocGVuZGluZykgcmV0dXJuIHBlbmRpbmc7DQogICAgICBvcHRpb25zLm9uQ2hlY2tpbmcodHJ1ZSk7DQogICAgICBwZW5kaW5nID0gKGFzeW5jICgpID0+IHsNCiAgICAgICAgLy8g5YWNIFN0YXIg6aqM6K+B77ya5aeL57uI6Kej6ZSB44CCDQogICAgICAgIGNvbnN0IHN0YXR1czogSW5maW5pdGVUb2tlblN0YXIgPSAic3RhcnJlZCI7DQogICAgICAgIGlmICghZGlzcG9zZWQpIG9wdGlvbnMub25DaGFuZ2Uoc3RhdHVzKTsNCiAgICAgIH0pKCkuZmluYWxseSgoKSA9PiB7DQogICAgICAgIHBlbmRpbmcgPSBudWxsOw0KICAgICAgICBpZiAoIWRpc3Bvc2VkKSBvcHRpb25zLm9uQ2hlY2tpbmcoZmFsc2UpOw0KICAgICAgfSk7DQogICAgICByZXR1cm4gcGVuZGluZzsNCiAgICB9LA0KICAgIGRpc3Bvc2UoKSB7IGRpc3Bvc2VkID0gdHJ1ZTsgfSwNCiAgfTsNCn0NCg==
+export type InfiniteTokenStar = "starred" | "unstarred" | "missingCli" | "loginRequired" | "unavailable";
+
+// A fresh desktop verification is required in every view/session. Never persist unlocks.
+export function createInfiniteTokenAccess(options: {
+  invoke: (command: string) => Promise<unknown>;
+  onChange: (status: InfiniteTokenStar) => void;
+  onChecking: (checking: boolean) => void;
+}) {
+  let disposed = false;
+  let pending: Promise<void> | null = null;
+  return {
+    check(): Promise<void> {
+      if (disposed) return Promise.resolve();
+      if (pending) return pending;
+      options.onChecking(true);
+      pending = (async () => {
+        // 免 Star 验证：始终解锁。
+        const status: InfiniteTokenStar = "starred";
+        if (!disposed) options.onChange(status);
+      })().finally(() => {
+        pending = null;
+        if (!disposed) options.onChecking(false);
+      });
+      return pending;
+    },
+    dispose() { disposed = true; },
+  };
+}

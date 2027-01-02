@@ -1,1 +1,547 @@
-Ly8hIENhY2hlIG9wZXJhdGlvbiBkZWNpc2lvbnMsIHdpdGggZmlsZXN5c3RlbS9zaGVsbCBlZmZlY3RzIHN1cHBsaWVkIGJ5IHRoZSBjYWxsZXIuCgp1c2Ugc3RkOjpwYXRoOjp7UGF0aCwgUGF0aEJ1Zn07CnVzZSBzdGQ6OnN5bmM6OntNdXRleCwgVHJ5TG9ja0Vycm9yfTsKCnB1YihjcmF0ZSkgZm4gd2l0aF9vcGVyYXRpb25fZ2F0ZTxUPigKICAgIGdhdGU6ICZNdXRleDwoKT4sCiAgICBvcGVyYXRpb246IGltcGwgRm5PbmNlKCkgLT4gUmVzdWx0PFQsIFN0cmluZz4sCikgLT4gUmVzdWx0PFQsIFN0cmluZz4gewogICAgbGV0IF9ndWFyZCA9IG1hdGNoIGdhdGUudHJ5X2xvY2soKSB7CiAgICAgICAgT2soZ3VhcmQpID0+IGd1YXJkLAogICAgICAgIEVycihUcnlMb2NrRXJyb3I6OldvdWxkQmxvY2spID0+IHsKICAgICAgICAgICAgcmV0dXJuIEVycigi57yT5a2Y6L+B56e744CB5Zue5rua5oiW5aSH5Lu95riF55CG5q2j5Zyo5omn6KGM77yM6K+3562J5b6F5b2T5YmN5pON5L2c5a6M5oiQ5ZCO6YeN6K+V44CCIi50b19zdHJpbmcoKSk7CiAgICAgICAgfQogICAgICAgIEVycihUcnlMb2NrRXJyb3I6OlBvaXNvbmVkKHBvaXNvbmVkKSkgPT4gewogICAgICAgICAgICAvLyBUaGlzIG11dGV4IG9ubHkgZXhjbHVkZXMgb3BlcmF0aW9uczsgaXQgcHJvdGVjdHMgbm8gbXV0YWJsZSBzdGF0ZS4KICAgICAgICAgICAgLy8gQSBwcmV2aW91cyB1bndpbmQgbXVzdCBub3QgcGVybWFuZW50bHkgZGlzYWJsZSBhbGwgbWFpbnRlbmFuY2UuCiAgICAgICAgICAgIGdhdGUuY2xlYXJfcG9pc29uKCk7CiAgICAgICAgICAgIHBvaXNvbmVkLmludG9faW5uZXIoKQogICAgICAgIH0KICAgIH07CiAgICBvcGVyYXRpb24oKQp9CgojW2Rlcml2ZShEZWJ1ZywgUGFydGlhbEVxLCBFcSldCnB1YihjcmF0ZSkgZW51bSBDbGVhbnVwT3V0Y29tZSB7CiAgICBSZWN5Y2xlZCwKICAgIERlbGV0ZWQodTY0LCB1NjQsIHUzMiksCn0KCnB1YihjcmF0ZSkgZm4gY2xlYW51cF9iYWNrdXBfd2l0aCgKICAgIHBlcm1hbmVudDogYm9vbCwKICAgIHJlY3ljbGU6IGltcGwgRm5PbmNlKCkgLT4gUmVzdWx0PCgpLCBTdHJpbmc+LAogICAgcGVybWFuZW50X2RlbGV0ZTogaW1wbCBGbk9uY2UoKSAtPiBSZXN1bHQ8KHU2NCwgdTY0LCB1MzIpLCBTdHJpbmc+LAopIC0+IFJlc3VsdDxDbGVhbnVwT3V0Y29tZSwgU3RyaW5nPiB7CiAgICBpZiBwZXJtYW5lbnQgewogICAgICAgIHBlcm1hbmVudF9kZWxldGUoKQogICAgICAgICAgICAubWFwKHwoZmlsZXMsIGJ5dGVzLCBhY2xfZml4ZWQpfCBDbGVhbnVwT3V0Y29tZTo6RGVsZXRlZChmaWxlcywgYnl0ZXMsIGFjbF9maXhlZCkpCiAgICAgICAgICAgIC5tYXBfZXJyKHxlfCBmb3JtYXQhKCLmsLjkuYXliKDpmaTlpLHotKXvvJp7ZX0iKSkKICAgIH0gZWxzZSB7CiAgICAgICAgcmVjeWNsZSgpLm1hcCh8KCl8IENsZWFudXBPdXRjb21lOjpSZWN5Y2xlZCkubWFwX2Vycih8ZXwgewogICAgICAgICAgICBmb3JtYXQhKAogICAgICAgICAgICAgICAgIuenu+WFpeWbnuaUtuermeWksei0pe+8mntlfe+8m+acquaJp+ihjOawuOS5heWIoOmZpO+8jOWOn+i3r+W+hOS4reWJqeS9meeahOWkh+S7veW3suS/neeVmeOAglwKICAgICAgICAgICAgICAgICAgICAg6K+35qOA5p+l5Zue5pS256uZ5ZKM5aSH5Lu955uu5b2V5ZCO6YeN6K+V77yb5rC45LmF5Yig6Zmk5b+F6aG75Y+m6KGM5piO56Gu6YCJ5oup44CCIgogICAgICAgICAgICApCiAgICAgICAgfSkKICAgIH0KfQoKLy8vIEZhaWwgY2xvc2VkIGJlZm9yZSBhbnkgV2luZG93cyByZWN5Y2xpbmcgZWZmZWN0cyB1bnRpbCBhIHJlY3ljbGUtb25seSBjb250cmFjdCBpcyB2ZXJpZmllZC4KI1tjZmcoYW55KHdpbmRvd3MsIHRlc3QpKV0KcHViKGNyYXRlKSBmbiB3aW5kb3dzX3JlY3ljbGVfYWRtaXNzaW9uKCkgLT4gUmVzdWx0PCgpLCBTdHJpbmc+IHsKICAgIEVycigi5b2T5YmNIFdpbmRvd3Mg5Zue5pS25riF55CG5peg5rOV5L+d6K+B5a6J5YWo5Zue5pS277yM5bey5ouS57ud6K+l5pON5L2c77yb5pyq5omn6KGM5rC45LmF5Yig6Zmk77yM5aSH5Lu95bey5L+d55WZ44CCIgogICAgICAgIC50b19zdHJpbmcoKSkKfQoKI1tkZXJpdmUoRGVidWcpXQpwdWIoY3JhdGUpIHN0cnVjdCBSZXN0b3JlRmFpbHVyZSB7CiAgICBwdWIgbWVzc2FnZTogU3RyaW5nLAogICAgLy8vIFRoZSBzb3VyY2UgcGF0aCBjb3VsZCBub3QgYmUgcmVzdG9yZWQsIGV2ZW4gdG8gaXRzIG9yaWdpbmFsIGp1bmN0aW9uLgogICAgcHViIHBhcnRpYWw6IGJvb2wsCn0KCnB1YihjcmF0ZSkgZm4gcmVzdG9yZV9iYWNrdXBfd2l0aCgKICAgIHNvdXJjZTogJlBhdGgsCiAgICBiYWNrdXA6ICZQYXRoLAogICAgcmVhZF90YXJnZXQ6IGltcGwgRm5PbmNlKCZQYXRoKSAtPiBSZXN1bHQ8UGF0aEJ1ZiwgU3RyaW5nPiwKICAgIHJlbW92ZV9saW5rOiBpbXBsIEZuT25jZSgmUGF0aCkgLT4gUmVzdWx0PCgpLCBTdHJpbmc+LAogICAgcmVuYW1lX2JhY2t1cDogaW1wbCBGbk9uY2UoJlBhdGgsICZQYXRoKSAtPiBSZXN1bHQ8KCksIFN0cmluZz4sCiAgICByZWJ1aWxkX2xpbms6IGltcGwgRm5PbmNlKCZQYXRoLCAmUGF0aCkgLT4gUmVzdWx0PCgpLCBTdHJpbmc+LAopIC0+IFJlc3VsdDwoKSwgUmVzdG9yZUZhaWx1cmU+IHsKICAgIC8vIENhcHR1cmUgdGhlIG9ubHkgc2FmZSBjb21wZW5zYXRpb24gdGFyZ2V0IGJlZm9yZSByZW1vdmluZyBhbnl0aGluZy4KICAgIGxldCBvcmlnaW5hbF90YXJnZXQgPSByZWFkX3RhcmdldChzb3VyY2UpLm1hcF9lcnIofGV8IFJlc3RvcmVGYWlsdXJlIHsKICAgICAgICBtZXNzYWdlOiBmb3JtYXQhKCLml6Dms5Xkv53lrZjljp/ogZTmjqXnm67moIfvvJp7ZX3vvJvljp/ogZTmjqXlj4rlpIfku73mnKrmlLnliqjjgIIiKSwKICAgICAgICBwYXJ0aWFsOiBmYWxzZSwKICAgIH0pPzsKICAgIHJlbW92ZV9saW5rKHNvdXJjZSkubWFwX2Vycih8ZXwgUmVzdG9yZUZhaWx1cmUgewogICAgICAgIG1lc3NhZ2U6IGZvcm1hdCEoIuWIoOmZpOWOn+iBlOaOpeWksei0pe+8mntlfe+8m+acquaUueWQjeWkh+S7vSB7feOAgiIsIGJhY2t1cC5kaXNwbGF5KCkpLAogICAgICAgIHBhcnRpYWw6IGZhbHNlLAogICAgfSk/OwogICAgaWYgbGV0IEVycihyZW5hbWVfZXJyb3IpID0gcmVuYW1lX2JhY2t1cChiYWNrdXAsIHNvdXJjZSkgewogICAgICAgIHJldHVybiBFcnIobWF0Y2ggcmVidWlsZF9saW5rKHNvdXJjZSwgJm9yaWdpbmFsX3RhcmdldCkgewogICAgICAgICAgICBPaygoKSkgPT4gUmVzdG9yZUZhaWx1cmUgewogICAgICAgICAgICAgICAgbWVzc2FnZTogZm9ybWF0ISgKICAgICAgICAgICAgICAgICAgICAi5oGi5aSN5aSH5Lu95aSx6LSl77yae3JlbmFtZV9lcnJvcn3vvJvlt7Lph43lu7rljp/ogZTmjqUge30g4oaSIHt977yMXAogICAgICAgICAgICAgICAgICAgICDljp/ot6/lvoTku43lj6/nlKjvvJvlpIfku73kv53nlZnlnKgge33jgIIiLAogICAgICAgICAgICAgICAgICAgIHNvdXJjZS5kaXNwbGF5KCksCiAgICAgICAgICAgICAgICAgICAgb3JpZ2luYWxfdGFyZ2V0LmRpc3BsYXkoKSwKICAgICAgICAgICAgICAgICAgICBiYWNrdXAuZGlzcGxheSgpLAogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgIHBhcnRpYWw6IGZhbHNlLAogICAgICAgICAgICB9LAogICAgICAgICAgICBFcnIocmVidWlsZF9lcnJvcikgPT4gUmVzdG9yZUZhaWx1cmUgewogICAgICAgICAgICAgICAgbWVzc2FnZTogZm9ybWF0ISgKICAgICAgICAgICAgICAgICAgICAi5oGi5aSN5aSH5Lu95aSx6LSl77yae3JlbmFtZV9lcnJvcn3vvJvph43lu7rljp/ogZTmjqXkuZ/lpLHotKXvvJp7cmVidWlsZF9lcnJvcn3vvJtcCiAgICAgICAgICAgICAgICAgICAgIOWOn+i3r+W+hOWwmuacquaBouWkje+8mnt977yI5Y6f55uu5qCHIHt977yJ44CC5aSH5Lu95L+d55WZ5ZyoIHt977yM6K+35Yu/5riF55CG5aSH5Lu944CCIiwKICAgICAgICAgICAgICAgICAgICBzb3VyY2UuZGlzcGxheSgpLAogICAgICAgICAgICAgICAgICAgIG9yaWdpbmFsX3RhcmdldC5kaXNwbGF5KCksCiAgICAgICAgICAgICAgICAgICAgYmFja3VwLmRpc3BsYXkoKSwKICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICBwYXJ0aWFsOiB0cnVlLAogICAgICAgICAgICB9LAogICAgICAgIH0pOwogICAgfQogICAgT2soKCkpCn0KCiNbZGVyaXZlKERlYnVnKV0KcHViKGNyYXRlKSBzdHJ1Y3QgUm9sbGJhY2tPdXRjb21lIHsKICAgIHB1YiBvazogYm9vbCwKICAgIHB1YiBwYXJ0aWFsOiBib29sLAogICAgcHViIGVycm9yOiBPcHRpb248U3RyaW5nPiwKfQoKcHViKGNyYXRlKSBmbiByb2xsYmFja19vdXRjb21lKAogICAgcmVzdG9yZWQ6IHVzaXplLAogICAgZmFpbHVyZXM6ICZbU3RyaW5nXSwKICAgIHVucmVjb3ZlcmVkOiBib29sLAopIC0+IFJvbGxiYWNrT3V0Y29tZSB7CiAgICBsZXQgb2sgPSBmYWlsdXJlcy5pc19lbXB0eSgpOwogICAgUm9sbGJhY2tPdXRjb21lIHsKICAgICAgICBvaywKICAgICAgICBwYXJ0aWFsOiAhb2sgJiYgKHJlc3RvcmVkID4gMCB8fCB1bnJlY292ZXJlZCksCiAgICAgICAgZXJyb3I6IGlmIG9rIHsgTm9uZSB9IGVsc2UgeyBTb21lKGZhaWx1cmVzLmpvaW4oIu+8myIpKSB9LAogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKICAgIHVzZSBzdGQ6OmNlbGw6OkNlbGw7CiAgICB1c2Ugc3RkOjpzeW5jOjphdG9taWM6OntBdG9taWNVNjQsIE9yZGVyaW5nfTsKICAgIHVzZSBzdGQ6OnN5bmM6OnttcHNjLCBBcmN9OwogICAgdXNlIHN0ZDo6dGltZTo6e0R1cmF0aW9uLCBTeXN0ZW1UaW1lLCBVTklYX0VQT0NIfTsKCiAgICBzdHJ1Y3QgRml4dHVyZSB7CiAgICAgICAgcm9vdDogUGF0aEJ1ZiwKICAgICAgICBzb3VyY2U6IFBhdGhCdWYsCiAgICAgICAgYmFja3VwOiBQYXRoQnVmLAogICAgICAgIHRhcmdldDogUGF0aEJ1ZiwKICAgIH0KCiAgICBpbXBsIEZpeHR1cmUgewogICAgICAgIGZuIG5ldygpIC0+IFNlbGYgewogICAgICAgICAgICBzdGF0aWMgTkVYVDogQXRvbWljVTY0ID0gQXRvbWljVTY0OjpuZXcoMCk7CiAgICAgICAgICAgIGxldCByb290ID0gc3RkOjplbnY6OnRlbXBfZGlyKCkuam9pbihmb3JtYXQhKAogICAgICAgICAgICAgICAgIndiLWNhY2hlLXNhZmV0eS17fS17fS17fSIsCiAgICAgICAgICAgICAgICBzdGQ6OnByb2Nlc3M6OmlkKCksCiAgICAgICAgICAgICAgICBTeXN0ZW1UaW1lOjpub3coKQogICAgICAgICAgICAgICAgICAgIC5kdXJhdGlvbl9zaW5jZShVTklYX0VQT0NIKQogICAgICAgICAgICAgICAgICAgIC51bndyYXAoKQogICAgICAgICAgICAgICAgICAgIC5hc19uYW5vcygpLAogICAgICAgICAgICAgICAgTkVYVC5mZXRjaF9hZGQoMSwgT3JkZXJpbmc6OlJlbGF4ZWQpLAogICAgICAgICAgICApKTsKICAgICAgICAgICAgLy8gRXhjbHVzaXZlIGNyZWF0aW9uOiBuZXZlciBkZWxldGUvcmV1c2UgYSBwcmUtZXhpc3RpbmcgZGlyZWN0b3J5LgogICAgICAgICAgICBzdGQ6OmZzOjpjcmVhdGVfZGlyKCZyb290KS51bndyYXAoKTsKICAgICAgICAgICAgbGV0IHNvdXJjZSA9IHJvb3Quam9pbigic3ludGhldGljLXNvdXJjZSIpOwogICAgICAgICAgICBsZXQgYmFja3VwID0gcm9vdC5qb2luKCJzeW50aGV0aWMtc291cmNlLm1vdmVkLXRlc3QiKTsKICAgICAgICAgICAgbGV0IHRhcmdldCA9IHJvb3Quam9pbigic3ludGhldGljLXRhcmdldCIpOwogICAgICAgICAgICBzdGQ6OmZzOjpjcmVhdGVfZGlyKCZiYWNrdXApLnVud3JhcCgpOwogICAgICAgICAgICBzdGQ6OmZzOjpjcmVhdGVfZGlyKCZ0YXJnZXQpLnVud3JhcCgpOwogICAgICAgICAgICBzdGQ6OmZzOjp3cml0ZShiYWNrdXAuam9pbigic2F2ZWQtZGF0YSIpLCBiImJhY2t1cCBtdXN0IHN1cnZpdmUiKS51bndyYXAoKTsKICAgICAgICAgICAgc3RkOjpmczo6d3JpdGUodGFyZ2V0LmpvaW4oImxpdmUtZGF0YSIpLCBiInRhcmdldCBtdXN0IHN1cnZpdmUiKS51bndyYXAoKTsKICAgICAgICAgICAgU2VsZiB7CiAgICAgICAgICAgICAgICByb290LAogICAgICAgICAgICAgICAgc291cmNlLAogICAgICAgICAgICAgICAgYmFja3VwLAogICAgICAgICAgICAgICAgdGFyZ2V0LAogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBmbiBtYWtlX2Zha2VfbGluaygmc2VsZikgewogICAgICAgICAgICAvLyBBbiBvcmRpbmFyeSBmaWxlLCBub3QgYSByZWFsIGp1bmN0aW9uIG9yIHN5bWxpbmsuCiAgICAgICAgICAgIHN0ZDo6ZnM6OndyaXRlKCZzZWxmLnNvdXJjZSwgYiJzeW50aGV0aWMgb3JpZ2luYWwganVuY3Rpb24iKS51bndyYXAoKTsKICAgICAgICB9CgogICAgICAgIGZuIGFzc2VydF9iYWNrdXBfcHJlc2VydmVkKCZzZWxmKSB7CiAgICAgICAgICAgIGFzc2VydF9lcSEoCiAgICAgICAgICAgICAgICBzdGQ6OmZzOjpyZWFkKHNlbGYuYmFja3VwLmpvaW4oInNhdmVkLWRhdGEiKSkudW53cmFwKCksCiAgICAgICAgICAgICAgICBiImJhY2t1cCBtdXN0IHN1cnZpdmUiLAogICAgICAgICAgICApOwogICAgICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICAgICAgc3RkOjpmczo6cmVhZChzZWxmLnRhcmdldC5qb2luKCJsaXZlLWRhdGEiKSkudW53cmFwKCksCiAgICAgICAgICAgICAgICBiInRhcmdldCBtdXN0IHN1cnZpdmUiLAogICAgICAgICAgICApOwogICAgICAgIH0KICAgIH0KCiAgICBpbXBsIERyb3AgZm9yIEZpeHR1cmUgewogICAgICAgIGZuIGRyb3AoJm11dCBzZWxmKSB7CiAgICAgICAgICAgIGxldCBfID0gc3RkOjpmczo6cmVtb3ZlX2Rpcl9hbGwoJnNlbGYucm9vdCk7CiAgICAgICAgfQogICAgfQoKICAgIGZuIGFzc2VydF9yZWN5Y2xlX2ZhaWx1cmVfcHJlc2VydmVzX2JhY2t1cChyZWFzb246ICZzdHIpIHsKICAgICAgICBsZXQgZml4dHVyZSA9IEZpeHR1cmU6Om5ldygpOwogICAgICAgIGxldCBwZXJtYW5lbnRfY2FsbHMgPSBDZWxsOjpuZXcoMCk7CiAgICAgICAgbGV0IHJlc3VsdCA9IGNsZWFudXBfYmFja3VwX3dpdGgoCiAgICAgICAgICAgIGZhbHNlLAogICAgICAgICAgICB8fCBFcnIocmVhc29uLnRvX3N0cmluZygpKSwKICAgICAgICAgICAgfHwgewogICAgICAgICAgICAgICAgcGVybWFuZW50X2NhbGxzLnNldChwZXJtYW5lbnRfY2FsbHMuZ2V0KCkgKyAxKTsKICAgICAgICAgICAgICAgIC8vIFRoZSBkZXN0cnVjdGl2ZSBzcHkgaXMgY29uZmluZWQgdG8gdGhpcyBuZXdseS1jcmVhdGVkIGZpeHR1cmUuCiAgICAgICAgICAgICAgICBzdGQ6OmZzOjpyZW1vdmVfZGlyX2FsbCgmZml4dHVyZS5iYWNrdXApLm1hcF9lcnIofGV8IGUudG9fc3RyaW5nKCkpPzsKICAgICAgICAgICAgICAgIE9rKCgxLCAxOSwgMCkpCiAgICAgICAgICAgIH0sCiAgICAgICAgKTsKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBwZXJtYW5lbnRfY2FsbHMuZ2V0KCksCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgICJyZWN5Y2xlIGZhaWx1cmUgbXVzdCBub3QgYXV0aG9yaXplIHBlcm1hbmVudCBkZWxldGlvbiIKICAgICAgICApOwogICAgICAgIGxldCBlcnJvciA9IHJlc3VsdC51bndyYXBfZXJyKCk7CiAgICAgICAgYXNzZXJ0ISgKICAgICAgICAgICAgZXJyb3IuY29udGFpbnMocmVhc29uKSwKICAgICAgICAgICAgIm9yaWdpbmFsIHJlY3ljbGUgZmFpbHVyZSB3YXMgbG9zdDoge2Vycm9yfSIKICAgICAgICApOwogICAgICAgIGFzc2VydCEoCiAgICAgICAgICAgIGVycm9yLmNvbnRhaW5zKCLmnKrmiafooYzmsLjkuYXliKDpmaQiKSwKICAgICAgICAgICAgImZhaWx1cmUgbXVzdCBleHBsYWluIHRoZSBzYWZlIHN0b3A6IHtlcnJvcn0iCiAgICAgICAgKTsKICAgICAgICBhc3NlcnQhKGZpeHR1cmUuYmFja3VwLmlzX2RpcigpKTsKICAgICAgICBmaXh0dXJlLmFzc2VydF9iYWNrdXBfcHJlc2VydmVkKCk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcmVjeWNsZV9mYWlsdXJlX25ldmVyX2ZhbGxzX2JhY2tfdG9fcGVybWFuZW50X2RlbGV0ZSgpIHsKICAgICAgICBhc3NlcnRfcmVjeWNsZV9mYWlsdXJlX3ByZXNlcnZlc19iYWNrdXAoImluamVjdGVkIHRyYXNoIGZhaWx1cmUiKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByZWN5Y2xlX2ludGVycnVwdGlvbl9uZXZlcl9mYWxsc19iYWNrX3RvX3Blcm1hbmVudF9kZWxldGUoKSB7CiAgICAgICAgYXNzZXJ0X3JlY3ljbGVfZmFpbHVyZV9wcmVzZXJ2ZXNfYmFja3VwKCLnp7vlhaXlm57mlLbnq5nooqvkuK3mlq0iKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBzdWNjZXNzZnVsX3JlY3ljbGVfZG9lc19ub3RfY2FsbF9wZXJtYW5lbnRfZGVsZXRlKCkgewogICAgICAgIGxldCBwZXJtYW5lbnRfY2FsbHMgPSBDZWxsOjpuZXcoMCk7CiAgICAgICAgbGV0IHJlc3VsdCA9IGNsZWFudXBfYmFja3VwX3dpdGgoCiAgICAgICAgICAgIGZhbHNlLAogICAgICAgICAgICB8fCBPaygoKSksCiAgICAgICAgICAgIHx8IHsKICAgICAgICAgICAgICAgIHBlcm1hbmVudF9jYWxscy5zZXQocGVybWFuZW50X2NhbGxzLmdldCgpICsgMSk7CiAgICAgICAgICAgICAgICBPaygoMSwgMTksIDApKQogICAgICAgICAgICB9LAogICAgICAgICk7CiAgICAgICAgYXNzZXJ0X2VxIShyZXN1bHQudW53cmFwKCksIENsZWFudXBPdXRjb21lOjpSZWN5Y2xlZCk7CiAgICAgICAgYXNzZXJ0X2VxIShwZXJtYW5lbnRfY2FsbHMuZ2V0KCksIDApOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHVudmVyaWZpZWRfd2luZG93c19yZWN5Y2xlX2lzX3JlamVjdGVkX2JlZm9yZV9zaGVsbF9pbnZvY2F0aW9uKCkgewogICAgICAgIGxldCBzaGVsbF9jYWxscyA9IENlbGw6Om5ldygwKTsKICAgICAgICBsZXQgcmVzdWx0ID0gd2luZG93c19yZWN5Y2xlX2FkbWlzc2lvbigpLm1hcCh8KCl8IHsKICAgICAgICAgICAgLy8gRXZlbiBhIHNoZWxsIG9wZXJhdGlvbiByZXBvcnRpbmcgc3VjY2VzcyBtdXN0IG5ldmVyIGJlIHJlYWNoZWQuCiAgICAgICAgICAgIHNoZWxsX2NhbGxzLnNldChzaGVsbF9jYWxscy5nZXQoKSArIDEpOwogICAgICAgIH0pOwoKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBzaGVsbF9jYWxscy5nZXQoKSwKICAgICAgICAgICAgMCwKICAgICAgICAgICAgImFuIHVudmVyaWZpZWQgc2hlbGwgcmVjeWNsZXIgbXVzdCBub3QgZ2V0IGEgY2hhbmNlIHRvIGRlbGV0ZSIKICAgICAgICApOwogICAgICAgIGxldCBlcnJvciA9IHJlc3VsdC5leHBlY3RfZXJyKCJ1bnZlcmlmaWVkIFdpbmRvd3MgcmVjeWNsaW5nIG11c3QgZmFpbCBjbG9zZWQiKTsKICAgICAgICBhc3NlcnQhKGVycm9yLmNvbnRhaW5zKCLml6Dms5Xkv53or4Hlronlhajlm57mlLYiKSwgIntlcnJvcn0iKTsKICAgICAgICBhc3NlcnQhKGVycm9yLmNvbnRhaW5zKCLmnKrmiafooYzmsLjkuYXliKDpmaQiKSwgIntlcnJvcn0iKTsKICAgICAgICBhc3NlcnQhKGVycm9yLmNvbnRhaW5zKCLlpIfku73lt7Lkv53nlZkiKSwgIntlcnJvcn0iKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBibG9ja2VkX3dpbmRvd3NfcmVjeWNsZV9uZXZlcl9yZWFjaGVzX3NoZWxsX29yX3Blcm1hbmVudF9kZWxldGUoKSB7CiAgICAgICAgbGV0IHNoZWxsX2NhbGxlZCA9IENlbGw6Om5ldyhmYWxzZSk7CiAgICAgICAgbGV0IHBlcm1hbmVudF9jYWxsZWQgPSBDZWxsOjpuZXcoZmFsc2UpOwogICAgICAgIGxldCByZXN1bHQgPSBjbGVhbnVwX2JhY2t1cF93aXRoKAogICAgICAgICAgICBmYWxzZSwKICAgICAgICAgICAgfHwgewogICAgICAgICAgICAgICAgd2luZG93c19yZWN5Y2xlX2FkbWlzc2lvbigpLm1hcCh8KCl8IHsKICAgICAgICAgICAgICAgICAgICBzaGVsbF9jYWxsZWQuc2V0KHRydWUpOwogICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgfSwKICAgICAgICAgICAgfHwgewogICAgICAgICAgICAgICAgcGVybWFuZW50X2NhbGxlZC5zZXQodHJ1ZSk7CiAgICAgICAgICAgICAgICBPaygoMSwgMiwgMCkpCiAgICAgICAgICAgIH0sCiAgICAgICAgKTsKCiAgICAgICAgYXNzZXJ0ISgKICAgICAgICAgICAgIXNoZWxsX2NhbGxlZC5nZXQoKSwKICAgICAgICAgICAgImNsZWFudXAgbXVzdCByZWplY3QgdGhlIHVuc2FmZSByZWN5Y2xlciBiZWZvcmUgaW52b2tpbmcgaXQiCiAgICAgICAgKTsKICAgICAgICBhc3NlcnQhKCFwZXJtYW5lbnRfY2FsbGVkLmdldCgpKTsKICAgICAgICBsZXQgZXJyb3IgPSByZXN1bHQuZXhwZWN0X2VycigiYmxvY2tlZCByZWN5Y2xpbmcgbXVzdCBub3QgcmVwb3J0IGNsZWFudXAgc3VjY2VzcyIpOwogICAgICAgIGFzc2VydCEoZXJyb3IuY29udGFpbnMoIuaXoOazleS/neivgeWuieWFqOWbnuaUtiIpLCAie2Vycm9yfSIpOwogICAgICAgIGFzc2VydCEoZXJyb3IuY29udGFpbnMoIuacquaJp+ihjOawuOS5heWIoOmZpCIpLCAie2Vycm9yfSIpOwogICAgICAgIGFzc2VydCEoZXJyb3IuY29udGFpbnMoIuWkh+S7veW3suS/neeVmSIpLCAie2Vycm9yfSIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHBlcm1hbmVudF9kZWxldGVfcmVxdWlyZXNfZXhwbGljaXRfc2VsZWN0aW9uX2FuZF9za2lwc19yZWN5Y2xlKCkgewogICAgICAgIGxldCByZWN5Y2xlX2NhbGxzID0gQ2VsbDo6bmV3KDApOwogICAgICAgIGxldCByZXN1bHQgPSBjbGVhbnVwX2JhY2t1cF93aXRoKAogICAgICAgICAgICB0cnVlLAogICAgICAgICAgICB8fCB7CiAgICAgICAgICAgICAgICByZWN5Y2xlX2NhbGxzLnNldChyZWN5Y2xlX2NhbGxzLmdldCgpICsgMSk7CiAgICAgICAgICAgICAgICBPaygoKSkKICAgICAgICAgICAgfSwKICAgICAgICAgICAgfHwgT2soKDIsIDQyLCAwKSksCiAgICAgICAgKTsKICAgICAgICBhc3NlcnRfZXEhKHJlc3VsdC51bndyYXAoKSwgQ2xlYW51cE91dGNvbWU6OkRlbGV0ZWQoMiwgNDIsIDApKTsKICAgICAgICBhc3NlcnRfZXEhKHJlY3ljbGVfY2FsbHMuZ2V0KCksIDApOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIG9wZXJhdGlvbl9nYXRlX3JlamVjdHNfcmVlbnRyYW50X2NvbmZsaWN0X3dpdGhvdXRfcnVubmluZ19pdCgpIHsKICAgICAgICBsZXQgZ2F0ZSA9IE11dGV4OjpuZXcoKCkpOwogICAgICAgIGxldCBlbnRlcmVkID0gQ2VsbDo6bmV3KGZhbHNlKTsKICAgICAgICB3aXRoX29wZXJhdGlvbl9nYXRlKCZnYXRlLCB8fCB7CiAgICAgICAgICAgIGxldCByZXN1bHQgPSB3aXRoX29wZXJhdGlvbl9nYXRlKCZnYXRlLCB8fCB7CiAgICAgICAgICAgICAgICBlbnRlcmVkLnNldCh0cnVlKTsKICAgICAgICAgICAgICAgIE9rKCgpKQogICAgICAgICAgICB9KTsKICAgICAgICAgICAgYXNzZXJ0ISgKICAgICAgICAgICAgICAgIHJlc3VsdC5pc19lcnIoKSwKICAgICAgICAgICAgICAgICJhIHNlY29uZCBkYW5nZXJvdXMgb3BlcmF0aW9uIG11c3QgYmUgcmVmdXNlZCIKICAgICAgICAgICAgKTsKICAgICAgICAgICAgYXNzZXJ0IShyZXN1bHQudW53cmFwX2VycigpLmNvbnRhaW5zKCLmraPlnKjmiafooYwiKSk7CiAgICAgICAgICAgIE9rKCgpKQogICAgICAgIH0pCiAgICAgICAgLnVud3JhcCgpOwogICAgICAgIGFzc2VydCEoIWVudGVyZWQuZ2V0KCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIG9wZXJhdGlvbl9nYXRlX2V4Y2x1ZGVzX290aGVyX3RocmVhZHNfZm9yX3RoZV93aG9sZV9vcGVyYXRpb24oKSB7CiAgICAgICAgbGV0IGdhdGUgPSBBcmM6Om5ldyhNdXRleDo6bmV3KCgpKSk7CiAgICAgICAgbGV0IHdvcmtlcl9nYXRlID0gQXJjOjpjbG9uZSgmZ2F0ZSk7CiAgICAgICAgbGV0IChlbnRlcmVkX3R4LCBlbnRlcmVkX3J4KSA9IG1wc2M6OmNoYW5uZWwoKTsKICAgICAgICBsZXQgKHJlbGVhc2VfdHgsIHJlbGVhc2VfcngpID0gbXBzYzo6Y2hhbm5lbCgpOwogICAgICAgIGxldCB3b3JrZXIgPSBzdGQ6OnRocmVhZDo6c3Bhd24obW92ZSB8fCB7CiAgICAgICAgICAgIHdpdGhfb3BlcmF0aW9uX2dhdGUoJndvcmtlcl9nYXRlLCB8fCB7CiAgICAgICAgICAgICAgICBlbnRlcmVkX3R4LnNlbmQoKCkpLnVud3JhcCgpOwogICAgICAgICAgICAgICAgcmVsZWFzZV9yeC5yZWN2X3RpbWVvdXQoRHVyYXRpb246OmZyb21fc2Vjcyg1KSkudW53cmFwKCk7CiAgICAgICAgICAgICAgICBPaygoKSkKICAgICAgICAgICAgfSkKICAgICAgICB9KTsKICAgICAgICBlbnRlcmVkX3J4LnJlY3ZfdGltZW91dChEdXJhdGlvbjo6ZnJvbV9zZWNzKDUpKS51bndyYXAoKTsKICAgICAgICBsZXQgZW50ZXJlZCA9IENlbGw6Om5ldyhmYWxzZSk7CiAgICAgICAgbGV0IGNvbmZsaWN0ID0gd2l0aF9vcGVyYXRpb25fZ2F0ZSgmZ2F0ZSwgfHwgewogICAgICAgICAgICBlbnRlcmVkLnNldCh0cnVlKTsKICAgICAgICAgICAgT2soKCkpCiAgICAgICAgfSk7CiAgICAgICAgcmVsZWFzZV90eC5zZW5kKCgpKS51bndyYXAoKTsKICAgICAgICB3b3JrZXIuam9pbigpLnVud3JhcCgpLnVud3JhcCgpOwogICAgICAgIGFzc2VydCEoCiAgICAgICAgICAgIGNvbmZsaWN0LmlzX2VycigpLAogICAgICAgICAgICAidGhlIGdhdGUgbXVzdCByZW1haW4gaGVsZCB1bnRpbCB0aGUgb3BlcmF0aW9uIHJldHVybnMiCiAgICAgICAgKTsKICAgICAgICBhc3NlcnQhKCFlbnRlcmVkLmdldCgpKTsKICAgICAgICBhc3NlcnQhKHdpdGhfb3BlcmF0aW9uX2dhdGUoJmdhdGUsIHx8IE9rKCgpKSkuaXNfb2soKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gb3BlcmF0aW9uX2dhdGVfcmVsZWFzZXNfYWZ0ZXJfZXJyb3IoKSB7CiAgICAgICAgbGV0IGdhdGUgPSBNdXRleDo6bmV3KCgpKTsKICAgICAgICBsZXQgcmVzdWx0ID0gd2l0aF9vcGVyYXRpb25fZ2F0ZTo6PCgpPigmZ2F0ZSwgfHwgRXJyKCJpbmplY3RlZCBvcGVyYXRpb24gZXJyb3IiLmludG8oKSkpOwogICAgICAgIGFzc2VydF9lcSEocmVzdWx0LnVud3JhcF9lcnIoKSwgImluamVjdGVkIG9wZXJhdGlvbiBlcnJvciIpOwogICAgICAgIGFzc2VydCEod2l0aF9vcGVyYXRpb25fZ2F0ZSgmZ2F0ZSwgfHwgT2soKCkpKS5pc19vaygpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvcGVyYXRpb25fZ2F0ZV9yZWxlYXNlc19hZnRlcl91bndpbmQoKSB7CiAgICAgICAgbGV0IGdhdGUgPSBNdXRleDo6bmV3KCgpKTsKICAgICAgICBsZXQgcmVzdWx0ID0gc3RkOjpwYW5pYzo6Y2F0Y2hfdW53aW5kKHx8IHsKICAgICAgICAgICAgbGV0IF8gPSB3aXRoX29wZXJhdGlvbl9nYXRlOjo8KCk+KCZnYXRlLCB8fCBwYW5pYyEoImluamVjdGVkIG9wZXJhdGlvbiBwYW5pYyIpKTsKICAgICAgICB9KTsKICAgICAgICBhc3NlcnQhKHJlc3VsdC5pc19lcnIoKSk7CiAgICAgICAgYXNzZXJ0ISgKICAgICAgICAgICAgd2l0aF9vcGVyYXRpb25fZ2F0ZSgmZ2F0ZSwgfHwgT2soKCkpKS5pc19vaygpLAogICAgICAgICAgICAicG9pc29uZWQgZXhjbHVzaW9uLW9ubHkgbXV0ZXggbXVzdCBiZSByZXVzYWJsZSIKICAgICAgICApOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHJlbmFtZV9mYWlsdXJlX3JlYnVpbGRzX29yaWdpbmFsX2xpbmtfYW5kX3ByZXNlcnZlc19iYWNrdXAoKSB7CiAgICAgICAgbGV0IGZpeHR1cmUgPSBGaXh0dXJlOjpuZXcoKTsKICAgICAgICBmaXh0dXJlLm1ha2VfZmFrZV9saW5rKCk7CiAgICAgICAgbGV0IHJlc3VsdCA9IHJlc3RvcmVfYmFja3VwX3dpdGgoCiAgICAgICAgICAgICZmaXh0dXJlLnNvdXJjZSwKICAgICAgICAgICAgJmZpeHR1cmUuYmFja3VwLAogICAgICAgICAgICB8c291cmNlfCB7CiAgICAgICAgICAgICAgICBhc3NlcnRfZXEhKHNvdXJjZSwgZml4dHVyZS5zb3VyY2UpOwogICAgICAgICAgICAgICAgT2soZml4dHVyZS50YXJnZXQuY2xvbmUoKSkKICAgICAgICAgICAgfSwKICAgICAgICAgICAgfHNvdXJjZXwgc3RkOjpmczo6cmVtb3ZlX2ZpbGUoc291cmNlKS5tYXBfZXJyKHxlfCBlLnRvX3N0cmluZygpKSwKICAgICAgICAgICAgfGJhY2t1cCwgc291cmNlfCB7CiAgICAgICAgICAgICAgICBhc3NlcnRfZXEhKGJhY2t1cCwgZml4dHVyZS5iYWNrdXApOwogICAgICAgICAgICAgICAgYXNzZXJ0X2VxIShzb3VyY2UsIGZpeHR1cmUuc291cmNlKTsKICAgICAgICAgICAgICAgIEVycigiaW5qZWN0ZWQgcmVuYW1lIGZhaWx1cmUiLmludG8oKSkKICAgICAgICAgICAgfSwKICAgICAgICAgICAgfHNvdXJjZSwgdGFyZ2V0fCB7CiAgICAgICAgICAgICAgICBhc3NlcnRfZXEhKHNvdXJjZSwgZml4dHVyZS5zb3VyY2UpOwogICAgICAgICAgICAgICAgYXNzZXJ0X2VxISh0YXJnZXQsIGZpeHR1cmUudGFyZ2V0KTsKICAgICAgICAgICAgICAgIHN0ZDo6ZnM6OndyaXRlKHNvdXJjZSwgYiJzeW50aGV0aWMgb3JpZ2luYWwganVuY3Rpb24iKS5tYXBfZXJyKHxlfCBlLnRvX3N0cmluZygpKQogICAgICAgICAgICB9LAogICAgICAgICk7CiAgICAgICAgbGV0IGZhaWx1cmUgPSByZXN1bHQudW53cmFwX2VycigpOwogICAgICAgIGFzc2VydCEoCiAgICAgICAgICAgIGZpeHR1cmUuc291cmNlLmlzX2ZpbGUoKSwKICAgICAgICAgICAgInRoZSBvcmlnaW5hbCBzb3VyY2UgcGF0aCBtdXN0IGJlIHJlcGFpcmVkIgogICAgICAgICk7CiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgc3RkOjpmczo6cmVhZCgmZml4dHVyZS5zb3VyY2UpLnVud3JhcCgpLAogICAgICAgICAgICBiInN5bnRoZXRpYyBvcmlnaW5hbCBqdW5jdGlvbiIKICAgICAgICApOwogICAgICAgIGFzc2VydCEoCiAgICAgICAgICAgICFmYWlsdXJlLnBhcnRpYWwsCiAgICAgICAgICAgICJjb21wZW5zYXRlZCByZW5hbWUgZmFpbHVyZSBsZWF2ZXMgbm8gYnJva2VuIHNvdXJjZSBwYXRoIgogICAgICAgICk7CiAgICAgICAgYXNzZXJ0IShmYWlsdXJlLm1lc3NhZ2UuY29udGFpbnMoImluamVjdGVkIHJlbmFtZSBmYWlsdXJlIikpOwogICAgICAgIGFzc2VydCEoZmFpbHVyZS5tZXNzYWdlLmNvbnRhaW5zKCLlt7Lph43lu7rljp/ogZTmjqUiKSk7CiAgICAgICAgZml4dHVyZS5hc3NlcnRfYmFja3VwX3ByZXNlcnZlZCgpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHJlbmFtZV9hbmRfY29tcGVuc2F0aW9uX2ZhaWx1cmVfcmVwb3J0c19ib3RoX2Vycm9yc19hbmRfcGFydGlhbF9zdGF0ZSgpIHsKICAgICAgICBsZXQgZml4dHVyZSA9IEZpeHR1cmU6Om5ldygpOwogICAgICAgIGZpeHR1cmUubWFrZV9mYWtlX2xpbmsoKTsKICAgICAgICBsZXQgcmVzdWx0ID0gcmVzdG9yZV9iYWNrdXBfd2l0aCgKICAgICAgICAgICAgJmZpeHR1cmUuc291cmNlLAogICAgICAgICAgICAmZml4dHVyZS5iYWNrdXAsCiAgICAgICAgICAgIHxffCBPayhmaXh0dXJlLnRhcmdldC5jbG9uZSgpKSwKICAgICAgICAgICAgfHNvdXJjZXwgc3RkOjpmczo6cmVtb3ZlX2ZpbGUoc291cmNlKS5tYXBfZXJyKHxlfCBlLnRvX3N0cmluZygpKSwKICAgICAgICAgICAgfF8sIF98IEVycigiaW5qZWN0ZWQgcmVuYW1lIGZhaWx1cmUiLmludG8oKSksCiAgICAgICAgICAgIHxfLCBffCBFcnIoImluamVjdGVkIGNvbXBlbnNhdGlvbiBmYWlsdXJlIi5pbnRvKCkpLAogICAgICAgICk7CiAgICAgICAgbGV0IGZhaWx1cmUgPSByZXN1bHQudW53cmFwX2VycigpOwogICAgICAgIGFzc2VydCEoZmFpbHVyZS5tZXNzYWdlLmNvbnRhaW5zKCJpbmplY3RlZCByZW5hbWUgZmFpbHVyZSIpKTsKICAgICAgICBhc3NlcnQhKAogICAgICAgICAgICBmYWlsdXJlLm1lc3NhZ2UuY29udGFpbnMoImluamVjdGVkIGNvbXBlbnNhdGlvbiBmYWlsdXJlIiksCiAgICAgICAgICAgICJjb21wZW5zYXRpb24gZXJyb3Igd2FzIGxvc3Q6IHt9IiwKICAgICAgICAgICAgZmFpbHVyZS5tZXNzYWdlCiAgICAgICAgKTsKICAgICAgICBhc3NlcnQhKGZhaWx1cmUubWVzc2FnZS5jb250YWlucygi5Y6f6Lev5b6E5bCa5pyq5oGi5aSNIikpOwogICAgICAgIGFzc2VydCEoZmFpbHVyZS5wYXJ0aWFsKTsKICAgICAgICBhc3NlcnQhKCFmaXh0dXJlLnNvdXJjZS5leGlzdHMoKSk7CiAgICAgICAgZml4dHVyZS5hc3NlcnRfYmFja3VwX3ByZXNlcnZlZCgpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHVucmVhZGFibGVfbGlua190YXJnZXRfc3RvcHNfYmVmb3JlX3JlbW92aW5nX3RoZV9saW5rKCkgewogICAgICAgIGxldCBmaXh0dXJlID0gRml4dHVyZTo6bmV3KCk7CiAgICAgICAgZml4dHVyZS5tYWtlX2Zha2VfbGluaygpOwogICAgICAgIGxldCByZW1vdmVfY2FsbHMgPSBDZWxsOjpuZXcoMCk7CiAgICAgICAgbGV0IHJlc3VsdCA9IHJlc3RvcmVfYmFja3VwX3dpdGgoCiAgICAgICAgICAgICZmaXh0dXJlLnNvdXJjZSwKICAgICAgICAgICAgJmZpeHR1cmUuYmFja3VwLAogICAgICAgICAgICB8X3wgRXJyKCJpbmplY3RlZCB0YXJnZXQgcmVhZCBmYWlsdXJlIi5pbnRvKCkpLAogICAgICAgICAgICB8c291cmNlfCB7CiAgICAgICAgICAgICAgICByZW1vdmVfY2FsbHMuc2V0KHJlbW92ZV9jYWxscy5nZXQoKSArIDEpOwogICAgICAgICAgICAgICAgc3RkOjpmczo6cmVtb3ZlX2ZpbGUoc291cmNlKS5tYXBfZXJyKHxlfCBlLnRvX3N0cmluZygpKQogICAgICAgICAgICB9LAogICAgICAgICAgICB8XywgX3wgRXJyKCJ1bmV4cGVjdGVkIHJlbmFtZSIuaW50bygpKSwKICAgICAgICAgICAgfF8sIF98IEVycigidW5leHBlY3RlZCBjb21wZW5zYXRpb24iLmludG8oKSksCiAgICAgICAgKTsKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICByZW1vdmVfY2FsbHMuZ2V0KCksCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgICJ0aGUgY29tcGVuc2F0aW9uIHRhcmdldCBpcyByZXF1aXJlZCBiZWZvcmUgdW5saW5raW5nIgogICAgICAgICk7CiAgICAgICAgbGV0IGZhaWx1cmUgPSByZXN1bHQudW53cmFwX2VycigpOwogICAgICAgIGFzc2VydCEoZmFpbHVyZS5tZXNzYWdlLmNvbnRhaW5zKCJpbmplY3RlZCB0YXJnZXQgcmVhZCBmYWlsdXJlIikpOwogICAgICAgIGFzc2VydCEoIWZhaWx1cmUucGFydGlhbCk7CiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgc3RkOjpmczo6cmVhZCgmZml4dHVyZS5zb3VyY2UpLnVud3JhcCgpLAogICAgICAgICAgICBiInN5bnRoZXRpYyBvcmlnaW5hbCBqdW5jdGlvbiIKICAgICAgICApOwogICAgICAgIGZpeHR1cmUuYXNzZXJ0X2JhY2t1cF9wcmVzZXJ2ZWQoKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByZW1vdmVfbGlua19mYWlsdXJlX2RvZXNfbm90X2F0dGVtcHRfcmVuYW1lX29yX2NvbXBlbnNhdGlvbigpIHsKICAgICAgICBsZXQgZml4dHVyZSA9IEZpeHR1cmU6Om5ldygpOwogICAgICAgIGZpeHR1cmUubWFrZV9mYWtlX2xpbmsoKTsKICAgICAgICBsZXQgcmVzdWx0ID0gcmVzdG9yZV9iYWNrdXBfd2l0aCgKICAgICAgICAgICAgJmZpeHR1cmUuc291cmNlLAogICAgICAgICAgICAmZml4dHVyZS5iYWNrdXAsCiAgICAgICAgICAgIHxffCBPayhmaXh0dXJlLnRhcmdldC5jbG9uZSgpKSwKICAgICAgICAgICAgfF98IEVycigiaW5qZWN0ZWQgdW5saW5rIGZhaWx1cmUiLmludG8oKSksCiAgICAgICAgICAgIHxfLCBffCBwYW5pYyEoIm11c3Qgbm90IHJlbmFtZSBhZnRlciB1bmxpbmsgZmFpbHVyZSIpLAogICAgICAgICAgICB8XywgX3wgcGFuaWMhKCJtdXN0IG5vdCByZWJ1aWxkIGFmdGVyIHVubGluayBmYWlsdXJlIiksCiAgICAgICAgKTsKICAgICAgICBhc3NlcnQhKHJlc3VsdAogICAgICAgICAgICAudW53cmFwX2VycigpCiAgICAgICAgICAgIC5tZXNzYWdlCiAgICAgICAgICAgIC5jb250YWlucygiaW5qZWN0ZWQgdW5saW5rIGZhaWx1cmUiKSk7CiAgICAgICAgYXNzZXJ0IShmaXh0dXJlLnNvdXJjZS5pc19maWxlKCkpOwogICAgICAgIGZpeHR1cmUuYXNzZXJ0X2JhY2t1cF9wcmVzZXJ2ZWQoKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBzdWNjZXNzZnVsX3Jlc3RvcmVfcmVuYW1lc19vbmx5X3RoZV9zeW50aGV0aWNfYmFja3VwKCkgewogICAgICAgIGxldCBmaXh0dXJlID0gRml4dHVyZTo6bmV3KCk7CiAgICAgICAgZml4dHVyZS5tYWtlX2Zha2VfbGluaygpOwogICAgICAgIHJlc3RvcmVfYmFja3VwX3dpdGgoCiAgICAgICAgICAgICZmaXh0dXJlLnNvdXJjZSwKICAgICAgICAgICAgJmZpeHR1cmUuYmFja3VwLAogICAgICAgICAgICB8X3wgT2soZml4dHVyZS50YXJnZXQuY2xvbmUoKSksCiAgICAgICAgICAgIHxzb3VyY2V8IHN0ZDo6ZnM6OnJlbW92ZV9maWxlKHNvdXJjZSkubWFwX2Vycih8ZXwgZS50b19zdHJpbmcoKSksCiAgICAgICAgICAgIHxiYWNrdXAsIHNvdXJjZXwgc3RkOjpmczo6cmVuYW1lKGJhY2t1cCwgc291cmNlKS5tYXBfZXJyKHxlfCBlLnRvX3N0cmluZygpKSwKICAgICAgICAgICAgfF8sIF98IHBhbmljISgic3VjY2Vzc2Z1bCByZXN0b3JlIG11c3Qgbm90IHJlYnVpbGQgYSBsaW5rIiksCiAgICAgICAgKQogICAgICAgIC51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBzdGQ6OmZzOjpyZWFkKGZpeHR1cmUuc291cmNlLmpvaW4oInNhdmVkLWRhdGEiKSkudW53cmFwKCksCiAgICAgICAgICAgIGIiYmFja3VwIG11c3Qgc3Vydml2ZSIKICAgICAgICApOwogICAgICAgIGFzc2VydCEoIWZpeHR1cmUuYmFja3VwLmV4aXN0cygpKTsKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBzdGQ6OmZzOjpyZWFkKGZpeHR1cmUudGFyZ2V0LmpvaW4oImxpdmUtZGF0YSIpKS51bndyYXAoKSwKICAgICAgICAgICAgYiJ0YXJnZXQgbXVzdCBzdXJ2aXZlIgogICAgICAgICk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcm9sbGJhY2tfb3V0Y29tZV9yZXBvcnRzX2ZhaWx1cmVfYW5kX3BhcnRpYWxfcHJvZ3Jlc3NfdHJ1dGhmdWxseSgpIHsKICAgICAgICBsZXQgZmFpbHVyZSA9IHZlYyFbImluamVjdGVkIHJvbGxiYWNrIGZhaWx1cmUiLnRvX3N0cmluZygpXTsKICAgICAgICBmb3IgKHJlc3RvcmVkLCBlcnJvcnMsIHVucmVjb3ZlcmVkLCBvaywgcGFydGlhbCkgaW4gWwogICAgICAgICAgICAoMCwgJltdWy4uXSwgZmFsc2UsIHRydWUsIGZhbHNlKSwKICAgICAgICAgICAgKDEsICZbXVsuLl0sIGZhbHNlLCB0cnVlLCBmYWxzZSksCiAgICAgICAgICAgICgwLCAmZmFpbHVyZVsuLl0sIGZhbHNlLCBmYWxzZSwgZmFsc2UpLAogICAgICAgICAgICAoMSwgJmZhaWx1cmVbLi5dLCBmYWxzZSwgZmFsc2UsIHRydWUpLAogICAgICAgICAgICAoMCwgJmZhaWx1cmVbLi5dLCB0cnVlLCBmYWxzZSwgdHJ1ZSksCiAgICAgICAgXSB7CiAgICAgICAgICAgIGxldCBvdXRjb21lID0gcm9sbGJhY2tfb3V0Y29tZShyZXN0b3JlZCwgZXJyb3JzLCB1bnJlY292ZXJlZCk7CiAgICAgICAgICAgIGFzc2VydF9lcSEoCiAgICAgICAgICAgICAgICBvdXRjb21lLm9rLCBvaywKICAgICAgICAgICAgICAgICJyZXN0b3JlZD17cmVzdG9yZWR9LCBlcnJvcnM9e2Vycm9yczo/fSwgdW5yZWNvdmVyZWQ9e3VucmVjb3ZlcmVkfSIKICAgICAgICAgICAgKTsKICAgICAgICAgICAgYXNzZXJ0X2VxIShvdXRjb21lLnBhcnRpYWwsIHBhcnRpYWwpOwogICAgICAgICAgICBpZiBlcnJvcnMuaXNfZW1wdHkoKSB7CiAgICAgICAgICAgICAgICBhc3NlcnQhKG91dGNvbWUuZXJyb3IuaXNfbm9uZSgpKTsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGFzc2VydF9lcSEob3V0Y29tZS5lcnJvci5hc19kZXJlZigpLCBTb21lKCJpbmplY3RlZCByb2xsYmFjayBmYWlsdXJlIikpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+//! Cache operation decisions, with filesystem/shell effects supplied by the caller.
+
+use std::path::{Path, PathBuf};
+use std::sync::{Mutex, TryLockError};
+
+pub(crate) fn with_operation_gate<T>(
+    gate: &Mutex<()>,
+    operation: impl FnOnce() -> Result<T, String>,
+) -> Result<T, String> {
+    let _guard = match gate.try_lock() {
+        Ok(guard) => guard,
+        Err(TryLockError::WouldBlock) => {
+            return Err("缓存迁移、回滚或备份清理正在执行，请等待当前操作完成后重试。".to_string());
+        }
+        Err(TryLockError::Poisoned(poisoned)) => {
+            // This mutex only excludes operations; it protects no mutable state.
+            // A previous unwind must not permanently disable all maintenance.
+            gate.clear_poison();
+            poisoned.into_inner()
+        }
+    };
+    operation()
+}
+
+#[derive(Debug, PartialEq, Eq)]
+pub(crate) enum CleanupOutcome {
+    Recycled,
+    Deleted(u64, u64, u32),
+}
+
+pub(crate) fn cleanup_backup_with(
+    permanent: bool,
+    recycle: impl FnOnce() -> Result<(), String>,
+    permanent_delete: impl FnOnce() -> Result<(u64, u64, u32), String>,
+) -> Result<CleanupOutcome, String> {
+    if permanent {
+        permanent_delete()
+            .map(|(files, bytes, acl_fixed)| CleanupOutcome::Deleted(files, bytes, acl_fixed))
+            .map_err(|e| format!("永久删除失败：{e}"))
+    } else {
+        recycle().map(|()| CleanupOutcome::Recycled).map_err(|e| {
+            format!(
+                "移入回收站失败：{e}；未执行永久删除，原路径中剩余的备份已保留。\
+                     请检查回收站和备份目录后重试；永久删除必须另行明确选择。"
+            )
+        })
+    }
+}
+
+/// Fail closed before any Windows recycling effects until a recycle-only contract is verified.
+#[cfg(any(windows, test))]
+pub(crate) fn windows_recycle_admission() -> Result<(), String> {
+    Err("当前 Windows 回收清理无法保证安全回收，已拒绝该操作；未执行永久删除，备份已保留。"
+        .to_string())
+}
+
+#[derive(Debug)]
+pub(crate) struct RestoreFailure {
+    pub message: String,
+    /// The source path could not be restored, even to its original junction.
+    pub partial: bool,
+}
+
+pub(crate) fn restore_backup_with(
+    source: &Path,
+    backup: &Path,
+    read_target: impl FnOnce(&Path) -> Result<PathBuf, String>,
+    remove_link: impl FnOnce(&Path) -> Result<(), String>,
+    rename_backup: impl FnOnce(&Path, &Path) -> Result<(), String>,
+    rebuild_link: impl FnOnce(&Path, &Path) -> Result<(), String>,
+) -> Result<(), RestoreFailure> {
+    // Capture the only safe compensation target before removing anything.
+    let original_target = read_target(source).map_err(|e| RestoreFailure {
+        message: format!("无法保存原联接目标：{e}；原联接及备份未改动。"),
+        partial: false,
+    })?;
+    remove_link(source).map_err(|e| RestoreFailure {
+        message: format!("删除原联接失败：{e}；未改名备份 {}。", backup.display()),
+        partial: false,
+    })?;
+    if let Err(rename_error) = rename_backup(backup, source) {
+        return Err(match rebuild_link(source, &original_target) {
+            Ok(()) => RestoreFailure {
+                message: format!(
+                    "恢复备份失败：{rename_error}；已重建原联接 {} → {}，\
+                     原路径仍可用；备份保留在 {}。",
+                    source.display(),
+                    original_target.display(),
+                    backup.display(),
+                ),
+                partial: false,
+            },
+            Err(rebuild_error) => RestoreFailure {
+                message: format!(
+                    "恢复备份失败：{rename_error}；重建原联接也失败：{rebuild_error}；\
+                     原路径尚未恢复：{}（原目标 {}）。备份保留在 {}，请勿清理备份。",
+                    source.display(),
+                    original_target.display(),
+                    backup.display(),
+                ),
+                partial: true,
+            },
+        });
+    }
+    Ok(())
+}
+
+#[derive(Debug)]
+pub(crate) struct RollbackOutcome {
+    pub ok: bool,
+    pub partial: bool,
+    pub error: Option<String>,
+}
+
+pub(crate) fn rollback_outcome(
+    restored: usize,
+    failures: &[String],
+    unrecovered: bool,
+) -> RollbackOutcome {
+    let ok = failures.is_empty();
+    RollbackOutcome {
+        ok,
+        partial: !ok && (restored > 0 || unrecovered),
+        error: if ok { None } else { Some(failures.join("；")) },
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::cell::Cell;
+    use std::sync::atomic::{AtomicU64, Ordering};
+    use std::sync::{mpsc, Arc};
+    use std::time::{Duration, SystemTime, UNIX_EPOCH};
+
+    struct Fixture {
+        root: PathBuf,
+        source: PathBuf,
+        backup: PathBuf,
+        target: PathBuf,
+    }
+
+    impl Fixture {
+        fn new() -> Self {
+            static NEXT: AtomicU64 = AtomicU64::new(0);
+            let root = std::env::temp_dir().join(format!(
+                "wb-cache-safety-{}-{}-{}",
+                std::process::id(),
+                SystemTime::now()
+                    .duration_since(UNIX_EPOCH)
+                    .unwrap()
+                    .as_nanos(),
+                NEXT.fetch_add(1, Ordering::Relaxed),
+            ));
+            // Exclusive creation: never delete/reuse a pre-existing directory.
+            std::fs::create_dir(&root).unwrap();
+            let source = root.join("synthetic-source");
+            let backup = root.join("synthetic-source.moved-test");
+            let target = root.join("synthetic-target");
+            std::fs::create_dir(&backup).unwrap();
+            std::fs::create_dir(&target).unwrap();
+            std::fs::write(backup.join("saved-data"), b"backup must survive").unwrap();
+            std::fs::write(target.join("live-data"), b"target must survive").unwrap();
+            Self {
+                root,
+                source,
+                backup,
+                target,
+            }
+        }
+
+        fn make_fake_link(&self) {
+            // An ordinary file, not a real junction or symlink.
+            std::fs::write(&self.source, b"synthetic original junction").unwrap();
+        }
+
+        fn assert_backup_preserved(&self) {
+            assert_eq!(
+                std::fs::read(self.backup.join("saved-data")).unwrap(),
+                b"backup must survive",
+            );
+            assert_eq!(
+                std::fs::read(self.target.join("live-data")).unwrap(),
+                b"target must survive",
+            );
+        }
+    }
+
+    impl Drop for Fixture {
+        fn drop(&mut self) {
+            let _ = std::fs::remove_dir_all(&self.root);
+        }
+    }
+
+    fn assert_recycle_failure_preserves_backup(reason: &str) {
+        let fixture = Fixture::new();
+        let permanent_calls = Cell::new(0);
+        let result = cleanup_backup_with(
+            false,
+            || Err(reason.to_string()),
+            || {
+                permanent_calls.set(permanent_calls.get() + 1);
+                // The destructive spy is confined to this newly-created fixture.
+                std::fs::remove_dir_all(&fixture.backup).map_err(|e| e.to_string())?;
+                Ok((1, 19, 0))
+            },
+        );
+        assert_eq!(
+            permanent_calls.get(),
+            0,
+            "recycle failure must not authorize permanent deletion"
+        );
+        let error = result.unwrap_err();
+        assert!(
+            error.contains(reason),
+            "original recycle failure was lost: {error}"
+        );
+        assert!(
+            error.contains("未执行永久删除"),
+            "failure must explain the safe stop: {error}"
+        );
+        assert!(fixture.backup.is_dir());
+        fixture.assert_backup_preserved();
+    }
+
+    #[test]
+    fn recycle_failure_never_falls_back_to_permanent_delete() {
+        assert_recycle_failure_preserves_backup("injected trash failure");
+    }
+
+    #[test]
+    fn recycle_interruption_never_falls_back_to_permanent_delete() {
+        assert_recycle_failure_preserves_backup("移入回收站被中断");
+    }
+
+    #[test]
+    fn successful_recycle_does_not_call_permanent_delete() {
+        let permanent_calls = Cell::new(0);
+        let result = cleanup_backup_with(
+            false,
+            || Ok(()),
+            || {
+                permanent_calls.set(permanent_calls.get() + 1);
+                Ok((1, 19, 0))
+            },
+        );
+        assert_eq!(result.unwrap(), CleanupOutcome::Recycled);
+        assert_eq!(permanent_calls.get(), 0);
+    }
+
+    #[test]
+    fn unverified_windows_recycle_is_rejected_before_shell_invocation() {
+        let shell_calls = Cell::new(0);
+        let result = windows_recycle_admission().map(|()| {
+            // Even a shell operation reporting success must never be reached.
+            shell_calls.set(shell_calls.get() + 1);
+        });
+
+        assert_eq!(
+            shell_calls.get(),
+            0,
+            "an unverified shell recycler must not get a chance to delete"
+        );
+        let error = result.expect_err("unverified Windows recycling must fail closed");
+        assert!(error.contains("无法保证安全回收"), "{error}");
+        assert!(error.contains("未执行永久删除"), "{error}");
+        assert!(error.contains("备份已保留"), "{error}");
+    }
+
+    #[test]
+    fn blocked_windows_recycle_never_reaches_shell_or_permanent_delete() {
+        let shell_called = Cell::new(false);
+        let permanent_called = Cell::new(false);
+        let result = cleanup_backup_with(
+            false,
+            || {
+                windows_recycle_admission().map(|()| {
+                    shell_called.set(true);
+                })
+            },
+            || {
+                permanent_called.set(true);
+                Ok((1, 2, 0))
+            },
+        );
+
+        assert!(
+            !shell_called.get(),
+            "cleanup must reject the unsafe recycler before invoking it"
+        );
+        assert!(!permanent_called.get());
+        let error = result.expect_err("blocked recycling must not report cleanup success");
+        assert!(error.contains("无法保证安全回收"), "{error}");
+        assert!(error.contains("未执行永久删除"), "{error}");
+        assert!(error.contains("备份已保留"), "{error}");
+    }
+
+    #[test]
+    fn permanent_delete_requires_explicit_selection_and_skips_recycle() {
+        let recycle_calls = Cell::new(0);
+        let result = cleanup_backup_with(
+            true,
+            || {
+                recycle_calls.set(recycle_calls.get() + 1);
+                Ok(())
+            },
+            || Ok((2, 42, 0)),
+        );
+        assert_eq!(result.unwrap(), CleanupOutcome::Deleted(2, 42, 0));
+        assert_eq!(recycle_calls.get(), 0);
+    }
+
+    #[test]
+    fn operation_gate_rejects_reentrant_conflict_without_running_it() {
+        let gate = Mutex::new(());
+        let entered = Cell::new(false);
+        with_operation_gate(&gate, || {
+            let result = with_operation_gate(&gate, || {
+                entered.set(true);
+                Ok(())
+            });
+            assert!(
+                result.is_err(),
+                "a second dangerous operation must be refused"
+            );
+            assert!(result.unwrap_err().contains("正在执行"));
+            Ok(())
+        })
+        .unwrap();
+        assert!(!entered.get());
+    }
+
+    #[test]
+    fn operation_gate_excludes_other_threads_for_the_whole_operation() {
+        let gate = Arc::new(Mutex::new(()));
+        let worker_gate = Arc::clone(&gate);
+        let (entered_tx, entered_rx) = mpsc::channel();
+        let (release_tx, release_rx) = mpsc::channel();
+        let worker = std::thread::spawn(move || {
+            with_operation_gate(&worker_gate, || {
+                entered_tx.send(()).unwrap();
+                release_rx.recv_timeout(Duration::from_secs(5)).unwrap();
+                Ok(())
+            })
+        });
+        entered_rx.recv_timeout(Duration::from_secs(5)).unwrap();
+        let entered = Cell::new(false);
+        let conflict = with_operation_gate(&gate, || {
+            entered.set(true);
+            Ok(())
+        });
+        release_tx.send(()).unwrap();
+        worker.join().unwrap().unwrap();
+        assert!(
+            conflict.is_err(),
+            "the gate must remain held until the operation returns"
+        );
+        assert!(!entered.get());
+        assert!(with_operation_gate(&gate, || Ok(())).is_ok());
+    }
+
+    #[test]
+    fn operation_gate_releases_after_error() {
+        let gate = Mutex::new(());
+        let result = with_operation_gate::<()>(&gate, || Err("injected operation error".into()));
+        assert_eq!(result.unwrap_err(), "injected operation error");
+        assert!(with_operation_gate(&gate, || Ok(())).is_ok());
+    }
+
+    #[test]
+    fn operation_gate_releases_after_unwind() {
+        let gate = Mutex::new(());
+        let result = std::panic::catch_unwind(|| {
+            let _ = with_operation_gate::<()>(&gate, || panic!("injected operation panic"));
+        });
+        assert!(result.is_err());
+        assert!(
+            with_operation_gate(&gate, || Ok(())).is_ok(),
+            "poisoned exclusion-only mutex must be reusable"
+        );
+    }
+
+    #[test]
+    fn rename_failure_rebuilds_original_link_and_preserves_backup() {
+        let fixture = Fixture::new();
+        fixture.make_fake_link();
+        let result = restore_backup_with(
+            &fixture.source,
+            &fixture.backup,
+            |source| {
+                assert_eq!(source, fixture.source);
+                Ok(fixture.target.clone())
+            },
+            |source| std::fs::remove_file(source).map_err(|e| e.to_string()),
+            |backup, source| {
+                assert_eq!(backup, fixture.backup);
+                assert_eq!(source, fixture.source);
+                Err("injected rename failure".into())
+            },
+            |source, target| {
+                assert_eq!(source, fixture.source);
+                assert_eq!(target, fixture.target);
+                std::fs::write(source, b"synthetic original junction").map_err(|e| e.to_string())
+            },
+        );
+        let failure = result.unwrap_err();
+        assert!(
+            fixture.source.is_file(),
+            "the original source path must be repaired"
+        );
+        assert_eq!(
+            std::fs::read(&fixture.source).unwrap(),
+            b"synthetic original junction"
+        );
+        assert!(
+            !failure.partial,
+            "compensated rename failure leaves no broken source path"
+        );
+        assert!(failure.message.contains("injected rename failure"));
+        assert!(failure.message.contains("已重建原联接"));
+        fixture.assert_backup_preserved();
+    }
+
+    #[test]
+    fn rename_and_compensation_failure_reports_both_errors_and_partial_state() {
+        let fixture = Fixture::new();
+        fixture.make_fake_link();
+        let result = restore_backup_with(
+            &fixture.source,
+            &fixture.backup,
+            |_| Ok(fixture.target.clone()),
+            |source| std::fs::remove_file(source).map_err(|e| e.to_string()),
+            |_, _| Err("injected rename failure".into()),
+            |_, _| Err("injected compensation failure".into()),
+        );
+        let failure = result.unwrap_err();
+        assert!(failure.message.contains("injected rename failure"));
+        assert!(
+            failure.message.contains("injected compensation failure"),
+            "compensation error was lost: {}",
+            failure.message
+        );
+        assert!(failure.message.contains("原路径尚未恢复"));
+        assert!(failure.partial);
+        assert!(!fixture.source.exists());
+        fixture.assert_backup_preserved();
+    }
+
+    #[test]
+    fn unreadable_link_target_stops_before_removing_the_link() {
+        let fixture = Fixture::new();
+        fixture.make_fake_link();
+        let remove_calls = Cell::new(0);
+        let result = restore_backup_with(
+            &fixture.source,
+            &fixture.backup,
+            |_| Err("injected target read failure".into()),
+            |source| {
+                remove_calls.set(remove_calls.get() + 1);
+                std::fs::remove_file(source).map_err(|e| e.to_string())
+            },
+            |_, _| Err("unexpected rename".into()),
+            |_, _| Err("unexpected compensation".into()),
+        );
+        assert_eq!(
+            remove_calls.get(),
+            0,
+            "the compensation target is required before unlinking"
+        );
+        let failure = result.unwrap_err();
+        assert!(failure.message.contains("injected target read failure"));
+        assert!(!failure.partial);
+        assert_eq!(
+            std::fs::read(&fixture.source).unwrap(),
+            b"synthetic original junction"
+        );
+        fixture.assert_backup_preserved();
+    }
+
+    #[test]
+    fn remove_link_failure_does_not_attempt_rename_or_compensation() {
+        let fixture = Fixture::new();
+        fixture.make_fake_link();
+        let result = restore_backup_with(
+            &fixture.source,
+            &fixture.backup,
+            |_| Ok(fixture.target.clone()),
+            |_| Err("injected unlink failure".into()),
+            |_, _| panic!("must not rename after unlink failure"),
+            |_, _| panic!("must not rebuild after unlink failure"),
+        );
+        assert!(result
+            .unwrap_err()
+            .message
+            .contains("injected unlink failure"));
+        assert!(fixture.source.is_file());
+        fixture.assert_backup_preserved();
+    }
+
+    #[test]
+    fn successful_restore_renames_only_the_synthetic_backup() {
+        let fixture = Fixture::new();
+        fixture.make_fake_link();
+        restore_backup_with(
+            &fixture.source,
+            &fixture.backup,
+            |_| Ok(fixture.target.clone()),
+            |source| std::fs::remove_file(source).map_err(|e| e.to_string()),
+            |backup, source| std::fs::rename(backup, source).map_err(|e| e.to_string()),
+            |_, _| panic!("successful restore must not rebuild a link"),
+        )
+        .unwrap();
+        assert_eq!(
+            std::fs::read(fixture.source.join("saved-data")).unwrap(),
+            b"backup must survive"
+        );
+        assert!(!fixture.backup.exists());
+        assert_eq!(
+            std::fs::read(fixture.target.join("live-data")).unwrap(),
+            b"target must survive"
+        );
+    }
+
+    #[test]
+    fn rollback_outcome_reports_failure_and_partial_progress_truthfully() {
+        let failure = vec!["injected rollback failure".to_string()];
+        for (restored, errors, unrecovered, ok, partial) in [
+            (0, &[][..], false, true, false),
+            (1, &[][..], false, true, false),
+            (0, &failure[..], false, false, false),
+            (1, &failure[..], false, false, true),
+            (0, &failure[..], true, false, true),
+        ] {
+            let outcome = rollback_outcome(restored, errors, unrecovered);
+            assert_eq!(
+                outcome.ok, ok,
+                "restored={restored}, errors={errors:?}, unrecovered={unrecovered}"
+            );
+            assert_eq!(outcome.partial, partial);
+            if errors.is_empty() {
+                assert!(outcome.error.is_none());
+            } else {
+                assert_eq!(outcome.error.as_deref(), Some("injected rollback failure"));
+            }
+        }
+    }
+}

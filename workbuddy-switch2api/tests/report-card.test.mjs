@@ -1,1 +1,32 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHsgbW9kdWxlOiB7IHBhaW50UmVwb3J0IH0gfSA9IGF3YWl0IHJ1bm5lckltcG9ydCgiLi9zcmMvbGliL3JlcG9ydC1jYXJkLnRzIiwgeyBjb25maWdGaWxlOiBmYWxzZSwgZW52RmlsZTogZmFsc2UgfSk7Cgp0ZXN0KCJhIHBhcnRpYWwtZGF0YSB3YXJuaW5nIHN0YXlzIHZpc2libGUgYmVzaWRlIHRoZSBkYXRlIHdoZW4gdGhlIFBORyBmb290ZXIgaXMgcGVyc29uYWxpemVkIiwgKCkgPT4gewogIGNvbnN0IGRhdGEgPSB7CiAgICBzb3VyY2U6ICJhbGwiLCBzdGFydDogIjIwMjUtMDEtMDEiLCBlbmQ6ICIyMDI1LTEyLTMxIiwgdG90YWw6IDQyLCBhY3RpdmVEYXlzOiAyLAogICAgcmVjb3JkczogMiwgaGl0UmF0ZTogbnVsbCwgYmFyczogWzMwLCAxMl0sIGJ1Y2tldERheXM6IDE0LCBwZWFrOiB7IGRhdGU6ICIyMDI1LTAxLTAxIiwgdG90YWw6IDMwIH0sCiAgfTsKICBmb3IgKGNvbnN0IHBvcnRyYWl0IG9mIFtmYWxzZSwgdHJ1ZV0pIHsKICAgIGZvciAoY29uc3QgW2FsaWFzLCBhdmF0YXIsIGFub255bW91c10gb2YgW1siU2t5IiwgbnVsbCwgZmFsc2VdLCBbIiIsIHt9LCBmYWxzZV0sIFsiU2t5Iiwge30sIGZhbHNlXSwgWyJTa3kiLCB7fSwgdHJ1ZV1dKSB7CiAgICAgIGNvbnN0IGxhYmVscyA9IFtdOwogICAgICBjb25zdCBjYW52YXMgPSB7IGdldENvbnRleHQ6ICgpID0+ICh7CiAgICAgICAgZmlsbFRleHQ6ICh2YWx1ZSwgeCwgeSwgd2lkdGgpID0+IGxhYmVscy5wdXNoKHsgdmFsdWUsIHgsIHksIHdpZHRoIH0pLAogICAgICAgIGZpbGxSZWN0KCkge30sIHNhdmUoKSB7fSwgYmVnaW5QYXRoKCkge30sIGFyYygpIHt9LCBjbGlwKCkge30sIGRyYXdJbWFnZSgpIHt9LCByZXN0b3JlKCkge30sCiAgICAgIH0pIH07CiAgICAgIGNvbnN0IHN0eWxlID0geyB0aGVtZTogIm1pbnQiLCBwZXJpb2Q6ICJ5ZWFyIiwgY3JlZGl0OiB0cnVlLCBwb3J0cmFpdCwgYWxpYXMsIGF2YXRhciB9OwogICAgICBjb25zdCB3YXJuaW5nID0gKCkgPT4gbGFiZWxzLmZpbmQoKHsgdmFsdWUgfSkgPT4gdmFsdWUgPT09ICLpg6jliIbmnKzlnLDorrDlvZUiIHx8IHZhbHVlID09PSAiUGFydGlhbCBsb2NhbCBkYXRhIik7CiAgICAgIHBhaW50UmVwb3J0KGNhbnZhcywgeyAuLi5kYXRhLCBwYXJ0aWFsOiB0cnVlIH0sIHN0eWxlLCBhbm9ueW1vdXMpOwogICAgICBjb25zdCBkYXRlID0gbGFiZWxzLmZpbmQoKHsgdmFsdWUgfSkgPT4gdmFsdWUuc3RhcnRzV2l0aChkYXRhLnN0YXJ0KSk7CiAgICAgIGFzc2VydC5vayh3YXJuaW5nKCkpOwogICAgICBhc3NlcnQuZXF1YWwod2FybmluZygpLnksIGRhdGUueSk7CiAgICAgIGFzc2VydC5vayhkYXRlLnggKyBkYXRlLndpZHRoIDwgd2FybmluZygpLnggLSB3YXJuaW5nKCkud2lkdGgpOwogICAgICBhc3NlcnQuZXF1YWwobGFiZWxzLnNvbWUoKHsgdmFsdWUgfSkgPT4gdmFsdWUgPT09ICJTa3kiKSwgISFhbGlhcyAmJiAhYW5vbnltb3VzKTsKICAgICAgbGFiZWxzLmxlbmd0aCA9IDA7CiAgICAgIHBhaW50UmVwb3J0KGNhbnZhcywgeyAuLi5kYXRhLCBwYXJ0aWFsOiBmYWxzZSB9LCBzdHlsZSwgYW5vbnltb3VzKTsKICAgICAgYXNzZXJ0LmVxdWFsKHdhcm5pbmcoKSwgdW5kZWZpbmVkKTsKICAgIH0KICB9Cn0pOwo=
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const { module: { paintReport } } = await runnerImport("./src/lib/report-card.ts", { configFile: false, envFile: false });
+
+test("a partial-data warning stays visible beside the date when the PNG footer is personalized", () => {
+  const data = {
+    source: "all", start: "2025-01-01", end: "2025-12-31", total: 42, activeDays: 2,
+    records: 2, hitRate: null, bars: [30, 12], bucketDays: 14, peak: { date: "2025-01-01", total: 30 },
+  };
+  for (const portrait of [false, true]) {
+    for (const [alias, avatar, anonymous] of [["Sky", null, false], ["", {}, false], ["Sky", {}, false], ["Sky", {}, true]]) {
+      const labels = [];
+      const canvas = { getContext: () => ({
+        fillText: (value, x, y, width) => labels.push({ value, x, y, width }),
+        fillRect() {}, save() {}, beginPath() {}, arc() {}, clip() {}, drawImage() {}, restore() {},
+      }) };
+      const style = { theme: "mint", period: "year", credit: true, portrait, alias, avatar };
+      const warning = () => labels.find(({ value }) => value === "部分本地记录" || value === "Partial local data");
+      paintReport(canvas, { ...data, partial: true }, style, anonymous);
+      const date = labels.find(({ value }) => value.startsWith(data.start));
+      assert.ok(warning());
+      assert.equal(warning().y, date.y);
+      assert.ok(date.x + date.width < warning().x - warning().width);
+      assert.equal(labels.some(({ value }) => value === "Sky"), !!alias && !anonymous);
+      labels.length = 0;
+      paintReport(canvas, { ...data, partial: false }, style, anonymous);
+      assert.equal(warning(), undefined);
+    }
+  }
+});

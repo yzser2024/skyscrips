@@ -1,1 +1,40 @@
-ZXhwb3J0IHR5cGUgRGFpbHlVc2FnZSA9IHsgdG90YWw6IG51bWJlcjsgaW5wdXQ6IG51bWJlcjsgb3V0cHV0OiBudW1iZXI7IGNhY2hlUmVhZDogbnVtYmVyOyBjYWNoZVdyaXRlOiBudW1iZXI7IHJlY29yZHM6IG51bWJlciB9OwpleHBvcnQgdHlwZSBBZ2VudFNvdXJjZSA9IHsKICBzb3VyY2U6IHN0cmluZzsgYXZhaWxhYmxlOiBib29sZWFuOyBhY3RpdmU6IG51bWJlcjsgdG9kYXlUb2tlbnM6IG51bWJlciB8IG51bGw7CiAgdG9kYXlVc2FnZTogRGFpbHlVc2FnZSB8IG51bGw7IHVzYWdlU3RhdHVzOiAicmVhZHkiIHwgImlkbGUiIHwgIm1pc3NpbmciIHwgInVuZGF0ZWQiIHwgImVycm9yIjsKICB1c2FnZUVycm9yczogbnVtYmVyOyBsYXN0VXNhZ2VBdDogbnVtYmVyIHwgbnVsbDsKfTsKCmV4cG9ydCBmdW5jdGlvbiBmb3JtYXRUb2tlbnMobjogbnVtYmVyIHwgbnVsbCB8IHVuZGVmaW5lZCwgbG9jYWxlPzogc3RyaW5nKSB7CiAgaWYgKG4gPT0gbnVsbCkgcmV0dXJuICLigJQiOwogIHJldHVybiBuZXcgSW50bC5OdW1iZXJGb3JtYXQobG9jYWxlLCB7IG5vdGF0aW9uOiAiY29tcGFjdCIsIG1heGltdW1GcmFjdGlvbkRpZ2l0czogMSB9KS5mb3JtYXQobik7Cn0KCmV4cG9ydCBmdW5jdGlvbiB0b2RheVRva2Vucyhzb3VyY2VzOiBBZ2VudFNvdXJjZVtdKSB7CiAgY29uc3Qga25vd24gPSBzb3VyY2VzLmZpbHRlcihzID0+IHMudG9kYXlUb2tlbnMgIT0gbnVsbCk7CiAgcmV0dXJuIGtub3duLmxlbmd0aCA/IGtub3duLnJlZHVjZSgoc3VtLCBzKSA9PiBzdW0gKyBzLnRvZGF5VG9rZW5zISwgMCkgOiBudWxsOwp9CgpleHBvcnQgZnVuY3Rpb24gdG9kYXlVc2FnZShzb3VyY2VzOiBBZ2VudFNvdXJjZVtdKTogRGFpbHlVc2FnZSB8IG51bGwgewogIGNvbnN0IGtub3duID0gc291cmNlcy5mbGF0TWFwKHMgPT4gcy50b2RheVVzYWdlID8gW3MudG9kYXlVc2FnZV0gOiBbXSk7CiAgaWYgKCFrbm93bi5sZW5ndGgpIHJldHVybiBudWxsOwogIHJldHVybiBrbm93bi5yZWR1Y2UoKHN1bSwgdXNhZ2UpID0+ICh7CiAgICB0b3RhbDogc3VtLnRvdGFsICsgdXNhZ2UudG90YWwsIGlucHV0OiBzdW0uaW5wdXQgKyB1c2FnZS5pbnB1dCwgb3V0cHV0OiBzdW0ub3V0cHV0ICsgdXNhZ2Uub3V0cHV0LAogICAgY2FjaGVSZWFkOiBzdW0uY2FjaGVSZWFkICsgdXNhZ2UuY2FjaGVSZWFkLCBjYWNoZVdyaXRlOiBzdW0uY2FjaGVXcml0ZSArIHVzYWdlLmNhY2hlV3JpdGUsIHJlY29yZHM6IHN1bS5yZWNvcmRzICsgdXNhZ2UucmVjb3JkcywKICB9KSwgeyB0b3RhbDogMCwgaW5wdXQ6IDAsIG91dHB1dDogMCwgY2FjaGVSZWFkOiAwLCBjYWNoZVdyaXRlOiAwLCByZWNvcmRzOiAwIH0pOwp9CgpleHBvcnQgZnVuY3Rpb24gdXNhZ2VMYWJlbChzb3VyY2U6IEFnZW50U291cmNlKSB7CiAgaWYgKHNvdXJjZS51c2FnZUVycm9ycyA+IDAgJiYgc291cmNlLnRvZGF5VXNhZ2UpIHJldHVybiAi6YOo5YiG6K6w5b2V5pyq6IO96K+75Y+WIjsKICBzd2l0Y2ggKHNvdXJjZS51c2FnZVN0YXR1cykgewogICAgY2FzZSAicmVhZHkiOiByZXR1cm4gIuW3suivu+WPluS7iuaXpeeUqOmHjyI7CiAgICBjYXNlICJpZGxlIjogcmV0dXJuICLku4rml6XmmoLml6DosIPnlKgiOwogICAgY2FzZSAiZXJyb3IiOiByZXR1cm4gIueUqOmHj+iusOW9leino+aekOWksei0pSI7CiAgICBjYXNlICJ1bmRhdGVkIjogcmV0dXJuICLorrDlvZXnvLrlsJHml7bpl7Tkv6Hmga8iOwogICAgZGVmYXVsdDogcmV0dXJuIHNvdXJjZS5hdmFpbGFibGUgPyAi5bCa5peg5Y+v6K+755So6YeP6K6w5b2VIiA6ICLmnKrlj5HnjrDml6Xlv5fnm67lvZUiOwogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIHVzYWdlVGltZShhdDogbnVtYmVyIHwgbnVsbCB8IHVuZGVmaW5lZCkgewogIHJldHVybiBhdCA/IG5ldyBEYXRlKGF0KS50b0xvY2FsZVRpbWVTdHJpbmcoW10sIHsgaG91cjogIjItZGlnaXQiLCBtaW51dGU6ICIyLWRpZ2l0Iiwgc2Vjb25kOiAiMi1kaWdpdCIgfSkgOiAi4oCUIjsKfQo=
+export type DailyUsage = { total: number; input: number; output: number; cacheRead: number; cacheWrite: number; records: number };
+export type AgentSource = {
+  source: string; available: boolean; active: number; todayTokens: number | null;
+  todayUsage: DailyUsage | null; usageStatus: "ready" | "idle" | "missing" | "undated" | "error";
+  usageErrors: number; lastUsageAt: number | null;
+};
+
+export function formatTokens(n: number | null | undefined, locale?: string) {
+  if (n == null) return "—";
+  return new Intl.NumberFormat(locale, { notation: "compact", maximumFractionDigits: 1 }).format(n);
+}
+
+export function todayTokens(sources: AgentSource[]) {
+  const known = sources.filter(s => s.todayTokens != null);
+  return known.length ? known.reduce((sum, s) => sum + s.todayTokens!, 0) : null;
+}
+
+export function todayUsage(sources: AgentSource[]): DailyUsage | null {
+  const known = sources.flatMap(s => s.todayUsage ? [s.todayUsage] : []);
+  if (!known.length) return null;
+  return known.reduce((sum, usage) => ({
+    total: sum.total + usage.total, input: sum.input + usage.input, output: sum.output + usage.output,
+    cacheRead: sum.cacheRead + usage.cacheRead, cacheWrite: sum.cacheWrite + usage.cacheWrite, records: sum.records + usage.records,
+  }), { total: 0, input: 0, output: 0, cacheRead: 0, cacheWrite: 0, records: 0 });
+}
+
+export function usageLabel(source: AgentSource) {
+  if (source.usageErrors > 0 && source.todayUsage) return "部分记录未能读取";
+  switch (source.usageStatus) {
+    case "ready": return "已读取今日用量";
+    case "idle": return "今日暂无调用";
+    case "error": return "用量记录解析失败";
+    case "undated": return "记录缺少时间信息";
+    default: return source.available ? "尚无可读用量记录" : "未发现日志目录";
+  }
+}
+
+export function usageTime(at: number | null | undefined) {
+  return at ? new Date(at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" }) : "—";
+}

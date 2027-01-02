@@ -1,1 +1,43 @@
-aW1wb3J0IHR5cGUgeyBGcmVlVG9rZW5Nb2RlbCB9IGZyb20gIi4vZnJlZS10b2tlbnMiOwoKLy8gQ2xhc3NpZnkgdGhlIHVwc3RyZWFtIG1vZGVsLCBpbmRlcGVuZGVudGx5IG9mIHRoZSBjaGFubmVsIHNlcnZpbmcgaXQuCmNvbnN0IGZhbWlsaWVzID0gWwogIHsgaWQ6ICJhdXRvIiwgbGFiZWw6ICLoh6rliqjot6/nlLEiLCBtYXRjaDogLyg/Ol58W1xzL10pKD86a2lsby1hdXRvfG9wZW5yb3V0ZXJcL2F1dG98b3BlbnJvdXRlclwvZnJlZXxhdXRvKD86W1xzL118JCkpL2kgfSwKICB7IGlkOiAiZGVlcHNlZWsiLCBsYWJlbDogIkRlZXBTZWVrIiwgbWF0Y2g6IC9kZWVwc2Vlay9pIH0sCiAgeyBpZDogInF3ZW4iLCBsYWJlbDogIlF3ZW4iLCBtYXRjaDogL3F3ZW58cXdxfHF2cS9pIH0sCiAgeyBpZDogImdsbSIsIGxhYmVsOiAiR0xNIiwgbWF0Y2g6IC8oPzpefFtccy9fLV0pZ2xtfHotYWlcL3x6YWktb3JnXC8vaSB9LAogIHsgaWQ6ICJraW1pIiwgbGFiZWw6ICJLaW1pIiwgbWF0Y2g6IC9raW1pfG1vb25zaG90L2kgfSwKICB7IGlkOiAibWluaW1heCIsIGxhYmVsOiAiTWluaU1heCIsIG1hdGNoOiAvbWluaW1heC9pIH0sCiAgeyBpZDogImxsYW1hIiwgbGFiZWw6ICJMbGFtYSIsIG1hdGNoOiAvbGxhbWEvaSB9LAogIHsgaWQ6ICJnZW1tYSIsIGxhYmVsOiAiR2VtbWEiLCBtYXRjaDogL2dlbW1hL2kgfSwKICB7IGlkOiAiZ2VtaW5pIiwgbGFiZWw6ICJHZW1pbmkiLCBtYXRjaDogL2dlbWluaS9pIH0sCiAgeyBpZDogIm52aWRpYSIsIGxhYmVsOiAiTlZJRElBIiwgbWF0Y2g6IC9uZW1vdHJvbnxudmlkaWFcLy9pIH0sCiAgeyBpZDogIm1pc3RyYWwiLCBsYWJlbDogIk1pc3RyYWwiLCBtYXRjaDogL21pc3RyYWx8bWl4dHJhbHxkZXZzdHJhbHxtYWdpc3RyYWx8bWluaXN0cmFsfGNvZGVzdHJhbHxwaXh0cmFsL2kgfSwKICB7IGlkOiAib3BlbmFpIiwgbGFiZWw6ICJPcGVuQUkiLCBtYXRjaDogL2dwdC18b3BlbmFpXC98KD86XnxbXHMvXSlvWzEzNF0oPzpbXHMvLV18JCkvaSB9LAogIHsgaWQ6ICJsaXF1aWQiLCBsYWJlbDogIkxpcXVpZEFJIiwgbWF0Y2g6IC9saXF1aWR8KD86XnxbXHMvXSlsZm1bXGQtXS9pIH0sCiAgeyBpZDogInN0ZXBmdW4iLCBsYWJlbDogIlN0ZXBGdW4iLCBtYXRjaDogL3N0ZXBmdW58c3RlcC0vaSB9LAogIHsgaWQ6ICJ4aWFvbWkiLCBsYWJlbDogIlhpYW9taSIsIG1hdGNoOiAveGlhb21pfG1pbW8vaSB9LAogIHsgaWQ6ICJpbnRlbGxlY3QiLCBsYWJlbDogIlByaW1lIEludGVsbGVjdCIsIG1hdGNoOiAvaW50ZWxsZWN0L2kgfSwKXSBhcyBjb25zdDsKCmV4cG9ydCB0eXBlIEZyZWVUb2tlbkNhdGVnb3J5SWQgPSB0eXBlb2YgZmFtaWxpZXNbbnVtYmVyXVsiaWQiXSB8ICJvdGhlciI7CmV4cG9ydCBpbnRlcmZhY2UgRnJlZVRva2VuQ2F0ZWdvcnkgeyBpZDogRnJlZVRva2VuQ2F0ZWdvcnlJZDsgbGFiZWw6IHN0cmluZzsgY291bnQ6IG51bWJlciB9CgpleHBvcnQgZnVuY3Rpb24gZnJlZVRva2VuTW9kZWxDYXRlZ29yeShtb2RlbDogRnJlZVRva2VuTW9kZWwpOiBGcmVlVG9rZW5DYXRlZ29yeUlkIHsKICBjb25zdCB1cHN0cmVhbSA9IG1vZGVsLnVwc3RyZWFtSWQgfHwgbW9kZWwuaWQuc2xpY2UobW9kZWwucHJvdmlkZXIubGVuZ3RoICsgMSk7CiAgLy8gUHJlZmVyIHRoZSB1cHN0cmVhbSBpZGVudGlmaWVyOyBuYW1lcyBhcmUgYSBmYWxsYmFjayBmb3Igb3BhcXVlIG1vZGVsIElEcy4KICByZXR1cm4gZmFtaWxpZXMuZmluZChmYW1pbHkgPT4gZmFtaWx5Lm1hdGNoLnRlc3QodXBzdHJlYW0pKT8uaWQKICAgID8/IGZhbWlsaWVzLmZpbmQoZmFtaWx5ID0+IGZhbWlseS5tYXRjaC50ZXN0KG1vZGVsLm5hbWUpKT8uaWQKICAgID8/ICJvdGhlciI7Cn0KCmV4cG9ydCBmdW5jdGlvbiBmcmVlVG9rZW5DYXRlZ29yaWVzKG1vZGVsczogRnJlZVRva2VuTW9kZWxbXSk6IEZyZWVUb2tlbkNhdGVnb3J5W10gewogIGNvbnN0IGNvdW50cyA9IG5ldyBNYXA8RnJlZVRva2VuQ2F0ZWdvcnlJZCwgbnVtYmVyPigpOwogIGZvciAoY29uc3QgbW9kZWwgb2YgbW9kZWxzKSB7CiAgICBjb25zdCBjYXRlZ29yeSA9IGZyZWVUb2tlbk1vZGVsQ2F0ZWdvcnkobW9kZWwpOwogICAgY291bnRzLnNldChjYXRlZ29yeSwgKGNvdW50cy5nZXQoY2F0ZWdvcnkpID8/IDApICsgMSk7CiAgfQogIHJldHVybiBbLi4uZmFtaWxpZXMsIHsgaWQ6ICJvdGhlciIgYXMgY29uc3QsIGxhYmVsOiAi5YW25LuW5qih5Z6LIiB9XQogICAgLmZpbHRlcihmYW1pbHkgPT4gY291bnRzLmhhcyhmYW1pbHkuaWQpKQogICAgLm1hcChmYW1pbHkgPT4gKHsgaWQ6IGZhbWlseS5pZCwgbGFiZWw6IGZhbWlseS5sYWJlbCwgY291bnQ6IGNvdW50cy5nZXQoZmFtaWx5LmlkKSEgfSkpOwp9Cg==
+import type { FreeTokenModel } from "./free-tokens";
+
+// Classify the upstream model, independently of the channel serving it.
+const families = [
+  { id: "auto", label: "自动路由", match: /(?:^|[\s/])(?:kilo-auto|openrouter\/auto|openrouter\/free|auto(?:[\s/]|$))/i },
+  { id: "deepseek", label: "DeepSeek", match: /deepseek/i },
+  { id: "qwen", label: "Qwen", match: /qwen|qwq|qvq/i },
+  { id: "glm", label: "GLM", match: /(?:^|[\s/_-])glm|z-ai\/|zai-org\//i },
+  { id: "kimi", label: "Kimi", match: /kimi|moonshot/i },
+  { id: "minimax", label: "MiniMax", match: /minimax/i },
+  { id: "llama", label: "Llama", match: /llama/i },
+  { id: "gemma", label: "Gemma", match: /gemma/i },
+  { id: "gemini", label: "Gemini", match: /gemini/i },
+  { id: "nvidia", label: "NVIDIA", match: /nemotron|nvidia\//i },
+  { id: "mistral", label: "Mistral", match: /mistral|mixtral|devstral|magistral|ministral|codestral|pixtral/i },
+  { id: "openai", label: "OpenAI", match: /gpt-|openai\/|(?:^|[\s/])o[134](?:[\s/-]|$)/i },
+  { id: "liquid", label: "LiquidAI", match: /liquid|(?:^|[\s/])lfm[\d-]/i },
+  { id: "stepfun", label: "StepFun", match: /stepfun|step-/i },
+  { id: "xiaomi", label: "Xiaomi", match: /xiaomi|mimo/i },
+  { id: "intellect", label: "Prime Intellect", match: /intellect/i },
+] as const;
+
+export type FreeTokenCategoryId = typeof families[number]["id"] | "other";
+export interface FreeTokenCategory { id: FreeTokenCategoryId; label: string; count: number }
+
+export function freeTokenModelCategory(model: FreeTokenModel): FreeTokenCategoryId {
+  const upstream = model.upstreamId || model.id.slice(model.provider.length + 1);
+  // Prefer the upstream identifier; names are a fallback for opaque model IDs.
+  return families.find(family => family.match.test(upstream))?.id
+    ?? families.find(family => family.match.test(model.name))?.id
+    ?? "other";
+}
+
+export function freeTokenCategories(models: FreeTokenModel[]): FreeTokenCategory[] {
+  const counts = new Map<FreeTokenCategoryId, number>();
+  for (const model of models) {
+    const category = freeTokenModelCategory(model);
+    counts.set(category, (counts.get(category) ?? 0) + 1);
+  }
+  return [...families, { id: "other" as const, label: "其他模型" }]
+    .filter(family => counts.has(family.id))
+    .map(family => ({ id: family.id, label: family.label, count: counts.get(family.id)! }));
+}

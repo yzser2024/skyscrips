@@ -1,1 +1,160 @@
-aW1wb3J0IHsgdXNlUmVmLCB1c2VTdGF0ZSwgdHlwZSBGb3JtRXZlbnQgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IENhbWVyYSwgQ2hlY2ssIE1vb25TdGFyLCBNb3VudGFpblNub3csIFNwcm91dCB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IEFwcEljb25NYXJrIH0gZnJvbSAiQC9jb21wb25lbnRzL3Byb2R1Y3QtbWFya3MiOwppbXBvcnQgeyBCdXR0b24gfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvYnV0dG9uIjsKaW1wb3J0IHsgRGlhbG9nRGVzY3JpcHRpb24sIERpYWxvZ0Zvb3RlciwgRGlhbG9nSGVhZGVyLCBEaWFsb2dUaXRsZSB9IGZyb20gIkAvY29tcG9uZW50cy91aS9kaWFsb2ciOwppbXBvcnQgeyBJbnB1dCB9IGZyb20gIkAvY29tcG9uZW50cy91aS9pbnB1dCI7CmltcG9ydCB7IFN3aXRjaCB9IGZyb20gIkAvY29tcG9uZW50cy91aS9zd2l0Y2giOwppbXBvcnQgeyBjbiB9IGZyb20gIkAvbGliL3V0aWxzIjsKaW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwppbXBvcnQgeyBkZW1vTW9kZUVuYWJsZWQgfSBmcm9tICJAL2xpYi9kZW1vLW1vZGUiOwppbXBvcnQgewogIEFWQVRBUl9QUkVTRVRTLCBBVkFUQVJfVFlQRVMsIE1BWF9OQU1FX0xFTkdUSCwgYXZhdGFyVGh1bWJuYWlsLCBwcm9maWxlTmFtZSwgc2F2ZVByb2ZpbGUsCiAgdHlwZSBTaWRlYmFyUHJvZmlsZSwKfSBmcm9tICJAL2xpYi9zaWRlYmFyLXByb2ZpbGUiOwoKY29uc3Qgc3R5bGVzID0gewogIGluaXRpYWw6ICJiZy1zaWRlYmFyLWFjY2VudCB0ZXh0LXNpZGViYXItcHJpbWFyeSIsCiAgcHVwOiAiYmctYW1iZXItMTAwIGRhcms6YmctYW1iZXItOTUwIiwKICBtb3VudGFpbjogImJnLXNreS0xMDAgdGV4dC1za3ktNzAwIGRhcms6Ymctc2t5LTk1MCBkYXJrOnRleHQtc2t5LTIwMCIsCiAgc3Byb3V0OiAiYmctbGltZS0xMDAgdGV4dC1saW1lLTgwMCBkYXJrOmJnLWxpbWUtOTUwIGRhcms6dGV4dC1saW1lLTIwMCIsCiAgbW9vbjogImJnLWluZGlnby0xMDAgdGV4dC1pbmRpZ28tNzAwIGRhcms6YmctaW5kaWdvLTk1MCBkYXJrOnRleHQtaW5kaWdvLTIwMCIsCiAgcGhvdG86ICJiZy1tdXRlZCIsCn07CgpleHBvcnQgZnVuY3Rpb24gUHJvZmlsZUF2YXRhcih7IGF2YXRhciwgcGhvdG8sIG5hbWUsIGxhcmdlID0gZmFsc2UgfTogewogIGF2YXRhcjogU2lkZWJhclByb2ZpbGVbImF2YXRhciJdOyBwaG90bzogc3RyaW5nOyBuYW1lOiBzdHJpbmc7IGxhcmdlPzogYm9vbGVhbjsKfSkgewogIGNvbnN0IFtmYWlsZWRQaG90bywgc2V0RmFpbGVkUGhvdG9dID0gdXNlU3RhdGUoIiIpOwogIGNvbnN0IGtpbmQgPSBhdmF0YXIgPT09ICJwaG90byIgJiYgKCFwaG90byB8fCBmYWlsZWRQaG90byA9PT0gcGhvdG8pID8gImluaXRpYWwiIDogYXZhdGFyOwogIGNvbnN0IHNpemUgPSBsYXJnZSA/IDM2IDogMTg7CiAgcmV0dXJuICgKICAgIDxzcGFuIGFyaWEtaGlkZGVuIGNsYXNzTmFtZT17Y24oImZsZXggc2hyaW5rLTAgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIG92ZXJmbG93LWhpZGRlbiByb3VuZGVkLWZ1bGwgZm9udC1zZW1pYm9sZCIsCiAgICAgIGxhcmdlID8gInNpemUtMTYgdGV4dC0yeGwiIDogInNpemUtOCB0ZXh0LXNtIiwgc3R5bGVzW2tpbmRdKX0+CiAgICAgIHtraW5kID09PSAiaW5pdGlhbCIgJiYgQXJyYXkuZnJvbShuYW1lKVswXT8udG9VcHBlckNhc2UoKX0KICAgICAge2tpbmQgPT09ICJwdXAiICYmIDxBcHBJY29uTWFyayBzaXplPXtsYXJnZSA/IDU2IDogMjh9IC8+fQogICAgICB7a2luZCA9PT0gIm1vdW50YWluIiAmJiA8TW91bnRhaW5Tbm93IHNpemU9e3NpemV9IC8+fQogICAgICB7a2luZCA9PT0gInNwcm91dCIgJiYgPFNwcm91dCBzaXplPXtzaXplfSAvPn0KICAgICAge2tpbmQgPT09ICJtb29uIiAmJiA8TW9vblN0YXIgc2l6ZT17c2l6ZX0gLz59CiAgICAgIHtraW5kID09PSAicGhvdG8iICYmIDxpbWcgY2xhc3NOYW1lPSJzaXplLWZ1bGwgb2JqZWN0LWNvdmVyIiBzcmM9e3Bob3RvfSBhbHQ9IiIgb25FcnJvcj17KCkgPT4gc2V0RmFpbGVkUGhvdG8ocGhvdG8pfSAvPn0KICAgIDwvc3Bhbj4KICApOwp9CgppbnRlcmZhY2UgUHJvZmlsZUVkaXRvclByb3BzIHsKICBwcm9maWxlOiBTaWRlYmFyUHJvZmlsZTsKICBhY2NvdW50OiBzdHJpbmc7CiAgb25TYXZlOiAocHJvZmlsZTogU2lkZWJhclByb2ZpbGUpID0+IHZvaWQ7CiAgb25DYW5jZWw6ICgpID0+IHZvaWQ7Cn0KCmV4cG9ydCBmdW5jdGlvbiBQcm9maWxlRWRpdG9yKHsgcHJvZmlsZSwgYWNjb3VudCwgb25TYXZlLCBvbkNhbmNlbCB9OiBQcm9maWxlRWRpdG9yUHJvcHMpIHsKICBjb25zdCBbZHJhZnQsIHNldERyYWZ0XSA9IHVzZVN0YXRlKHByb2ZpbGUpOwogIGNvbnN0IFtidXN5LCBzZXRCdXN5XSA9IHVzZVN0YXRlKGZhbHNlKTsKICBjb25zdCBbZXJyb3IsIHNldEVycm9yXSA9IHVzZVN0YXRlKCIiKTsKICBjb25zdCBmaWxlSW5wdXQgPSB1c2VSZWY8SFRNTElucHV0RWxlbWVudD4obnVsbCk7CiAgY29uc3QgbmFtZSA9IHByb2ZpbGVOYW1lKGRyYWZ0LCBhY2NvdW50KTsKICBjb25zdCBpbnZhbGlkID0gIWRyYWZ0LmZvbGxvd0FjY291bnQgJiYgIWRyYWZ0LmN1c3RvbU5hbWUudHJpbSgpOwogIGNvbnN0IGxhYmVscyA9IHsKICAgIGluaXRpYWw6IHQoIuWQjeWtl+mmluWtlyIpLCBwdXA6IHQoIuWwj+eLlyIpLCBtb3VudGFpbjogdCgi6Zuq5bGxIiksIHNwcm91dDogdCgi5paw6Iq9IiksIG1vb246IHQoIuaciOWknCIpLCBwaG90bzogdCgi5oiR55qE5Zu+54mHIiksCiAgfTsKCiAgYXN5bmMgZnVuY3Rpb24gc2VsZWN0RmlsZShmaWxlOiBGaWxlKSB7CiAgICBzZXRFcnJvcigiIik7CiAgICBzZXRCdXN5KHRydWUpOwogICAgdHJ5IHsKICAgICAgY29uc3QgcGhvdG8gPSBhd2FpdCBhdmF0YXJUaHVtYm5haWwoZmlsZSk7CiAgICAgIHNldERyYWZ0KGN1cnJlbnQgPT4gKHsgLi4uY3VycmVudCwgYXZhdGFyOiAicGhvdG8iLCBwaG90byB9KSk7CiAgICB9IGNhdGNoIHsKICAgICAgc2V0RXJyb3IodCgi5Zu+54mH6K+75Y+W5aSx6LSl77yM6K+36YCJ5oupIDUgTUIg5Lul5YaF55qEIEpQR+OAgVBORyDmiJYgV2ViUCDlm77niYfjgIIiKSk7CiAgICB9IGZpbmFsbHkgewogICAgICBzZXRCdXN5KGZhbHNlKTsKICAgIH0KICB9CgogIGZ1bmN0aW9uIHNhdmUoZXZlbnQ6IEZvcm1FdmVudCkgewogICAgZXZlbnQucHJldmVudERlZmF1bHQoKTsKICAgIGlmIChpbnZhbGlkIHx8IGJ1c3kpIHJldHVybjsKICAgIGNvbnN0IG5leHQgPSB7IC4uLmRyYWZ0LCBjdXN0b21OYW1lOiBkcmFmdC5jdXN0b21OYW1lLnRyaW0oKSB9OwogICAgbGV0IHNhdmVkOiBTaWRlYmFyUHJvZmlsZTsKICAgIHRyeSB7CiAgICAgIHNhdmVkID0gZGVtb01vZGVFbmFibGVkID8gbmV4dCA6IHNhdmVQcm9maWxlKG5leHQpOwogICAgfSBjYXRjaCB7CiAgICAgIHNldEVycm9yKHQoIuacrOacuuWtmOWCqOS4jeWPr+WGme+8jOivt+ajgOafpeWPr+eUqOepuumXtOWQjumHjeivleOAgiIpKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgb25TYXZlKHNhdmVkKTsKICB9CgogIHJldHVybiAoCiAgICA8PgogICAgICA8RGlhbG9nSGVhZGVyIGNsYXNzTmFtZT0iZ2FwLTEgcHItNiB0ZXh0LWxlZnQiPgogICAgICAgIDxEaWFsb2dUaXRsZT57dCgi57yW6L6R5aS05YOP5ZKM5ZCN5a2XIil9PC9EaWFsb2dUaXRsZT4KICAgICAgICA8RGlhbG9nRGVzY3JpcHRpb24+e2RlbW9Nb2RlRW5hYmxlZCA/IHQoIuS7heWcqOacrOasoeS8muivneS/neeVmSIpIDogdCgi5LuF5L+d5a2Y5Zyo5pys5py677yM5Zu95YaF54mI5ZKM5Zu96ZmF54mI5YWx55So44CCIil9PC9EaWFsb2dEZXNjcmlwdGlvbj4KICAgICAgPC9EaWFsb2dIZWFkZXI+CiAgICAgIDxmb3JtIG9uU3VibWl0PXtzYXZlfSBjbGFzc05hbWU9ImZsZXggbWluLXctMCBmbGV4LWNvbCBnYXAtNSI+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggbWluLXctMCBpdGVtcy1jZW50ZXIgZ2FwLTQgcm91bmRlZC14bCBiZy1tdXRlZC82MCBwLTMuNSI+CiAgICAgICAgICA8UHJvZmlsZUF2YXRhciBhdmF0YXI9e2RyYWZ0LmF2YXRhcn0gcGhvdG89e2RyYWZ0LnBob3RvfSBuYW1lPXtuYW1lfSBsYXJnZSAvPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im1pbi13LTAgZmxleC0xIHNwYWNlLXktMS41Ij4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InRydW5jYXRlIHRleHQtYmFzZSBmb250LXNlbWlib2xkIiB0aXRsZT17bmFtZX0+e25hbWV9PC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGZsZXgtd3JhcCBpdGVtcy1jZW50ZXIgZ2FwLTIiPgogICAgICAgICAgICAgIDxpbnB1dCB0eXBlPSJmaWxlIiBjbGFzc05hbWU9ImhpZGRlbiIgcmVmPXtmaWxlSW5wdXR9IGFjY2VwdD17QVZBVEFSX1RZUEVTLmpvaW4oIiwiKX0gZGlzYWJsZWQ9e2J1c3l9CiAgICAgICAgICAgICAgICBvbkNoYW5nZT17ZXZlbnQgPT4gewogICAgICAgICAgICAgICAgICBjb25zdCBmaWxlID0gZXZlbnQuY3VycmVudFRhcmdldC5maWxlcz8uWzBdOwogICAgICAgICAgICAgICAgICBldmVudC5jdXJyZW50VGFyZ2V0LnZhbHVlID0gIiI7CiAgICAgICAgICAgICAgICAgIGlmIChmaWxlKSB2b2lkIHNlbGVjdEZpbGUoZmlsZSk7CiAgICAgICAgICAgICAgICB9fSAvPgogICAgICAgICAgICAgIDxCdXR0b24gdHlwZT0iYnV0dG9uIiBzaXplPSJzbSIgdmFyaWFudD0ib3V0bGluZSIgZGlzYWJsZWQ9e2J1c3l9IG9uQ2xpY2s9eygpID0+IGZpbGVJbnB1dC5jdXJyZW50Py5jbGljaygpfT4KICAgICAgICAgICAgICAgIDxDYW1lcmEgYXJpYS1oaWRkZW4gLz57YnVzeSA/IHQoIuato+WcqOWkhOeQhuWbvueJh+KApiIpIDogdCgi5LiK5Lyg5aS05YOPIil9CiAgICAgICAgICAgICAgPC9CdXR0b24+CiAgICAgICAgICAgICAge2RyYWZ0LnBob3RvICYmIDxCdXR0b24gdHlwZT0iYnV0dG9uIiBzaXplPSJzbSIgdmFyaWFudD0iZ2hvc3QiIGRpc2FibGVkPXtidXN5fSBvbkNsaWNrPXsoKSA9PiB7CiAgICAgICAgICAgICAgICBzZXREcmFmdCh7IC4uLmRyYWZ0LCBwaG90bzogIiIsIGF2YXRhcjogZHJhZnQuYXZhdGFyID09PSAicGhvdG8iID8gImluaXRpYWwiIDogZHJhZnQuYXZhdGFyIH0pOwogICAgICAgICAgICAgICAgc2V0RXJyb3IoIiIpOwogICAgICAgICAgICAgIH19Pnt0KCLnp7vpmaTlm77niYciKX08L0J1dHRvbj59CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InNwYWNlLXktMi41IiByb2xlPSJncm91cCIgYXJpYS1sYWJlbGxlZGJ5PSJwcm9maWxlLWF2YXRhci1sYWJlbCI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1iZXR3ZWVuIGdhcC0yIj4KICAgICAgICAgICAgPHNwYW4gaWQ9InByb2ZpbGUtYXZhdGFyLWxhYmVsIiBjbGFzc05hbWU9InRleHQtc20gZm9udC1tZWRpdW0iPnt0KCLpgInmi6nlpLTlg48iKX08L3NwYW4+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGV4dC14cyB0ZXh0LW11dGVkLWZvcmVncm91bmQiPntsYWJlbHNbZHJhZnQuYXZhdGFyXX08L3NwYW4+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGZsZXgtd3JhcCBnYXAtMiBzbTpnYXAtMyI+CiAgICAgICAgICB7KFsuLi5BVkFUQVJfUFJFU0VUUywgLi4uKGRyYWZ0LnBob3RvID8gWyJwaG90byIgYXMgY29uc3RdIDogW10pXSkubWFwKGF2YXRhciA9PiAoCiAgICAgICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBrZXk9e2F2YXRhcn0gdGl0bGU9e2xhYmVsc1thdmF0YXJdfSBhcmlhLWxhYmVsPXtsYWJlbHNbYXZhdGFyXX0KICAgICAgICAgICAgICBhcmlhLXByZXNzZWQ9e2RyYWZ0LmF2YXRhciA9PT0gYXZhdGFyfSBkaXNhYmxlZD17YnVzeX0KICAgICAgICAgICAgICBjbGFzc05hbWU9InVpLXByZXNzIHJlbGF0aXZlIGdyaWQgc2l6ZS0xMCBwbGFjZS1pdGVtcy1jZW50ZXIgcm91bmRlZC1mdWxsIGhvdmVyOmJnLWFjY2VudCBmb2N1cy12aXNpYmxlOm91dGxpbmUtMiBmb2N1cy12aXNpYmxlOm91dGxpbmUtb2Zmc2V0LTQgZm9jdXMtdmlzaWJsZTpvdXRsaW5lLXJpbmcgZGlzYWJsZWQ6b3BhY2l0eS01MCBhcmlhLXByZXNzZWQ6cmluZy0yIGFyaWEtcHJlc3NlZDpyaW5nLXByaW1hcnkgc206c2l6ZS0xMSIKICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB7IHNldERyYWZ0KHsgLi4uZHJhZnQsIGF2YXRhciB9KTsgc2V0RXJyb3IoIiIpOyB9fT4KICAgICAgICAgICAgICA8UHJvZmlsZUF2YXRhciBhdmF0YXI9e2F2YXRhcn0gcGhvdG89e2RyYWZ0LnBob3RvfSBuYW1lPXtuYW1lfSAvPgogICAgICAgICAgICAgIHtkcmFmdC5hdmF0YXIgPT09IGF2YXRhciAmJiA8Q2hlY2sgYXJpYS1oaWRkZW4gY2xhc3NOYW1lPSJhYnNvbHV0ZSAtcmlnaHQtMC41IC1ib3R0b20tMC41IHNpemUtNCByb3VuZGVkLWZ1bGwgYmctcHJpbWFyeSBwLTAuNSB0ZXh0LXByaW1hcnktZm9yZWdyb3VuZCIgLz59CiAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgKSl9CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic3BhY2UteS0yLjUgYm9yZGVyLXQgcHQtNCI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1iZXR3ZWVuIGdhcC0zIj4KICAgICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT0idGV4dC1zbSBmb250LW1lZGl1bSIgaHRtbEZvcj0icHJvZmlsZS1mb2xsb3ciPnt0KCLot5/pmo/lvZPliY3otKblj7fnmoTlkI3lrZciKX08L2xhYmVsPgogICAgICAgICAgICA8U3dpdGNoIGlkPSJwcm9maWxlLWZvbGxvdyIgY2hlY2tlZD17ZHJhZnQuZm9sbG93QWNjb3VudH0KICAgICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2U9e2ZvbGxvd0FjY291bnQgPT4gc2V0RHJhZnQoeyAuLi5kcmFmdCwgZm9sbG93QWNjb3VudCB9KX0gLz4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InJlbGF0aXZlIj4KICAgICAgICAgICAgPElucHV0IGlkPSJwcm9maWxlLW5hbWUiIHZhbHVlPXtkcmFmdC5mb2xsb3dBY2NvdW50ID8gbmFtZSA6IGRyYWZ0LmN1c3RvbU5hbWV9CiAgICAgICAgICAgICAgYXJpYS1sYWJlbD17ZHJhZnQuZm9sbG93QWNjb3VudCA/IHQoIui3n+maj+W9k+WJjei0puWPt+eahOWQjeWtlyIpIDogdCgi6Ieq5a6a5LmJ5ZCN5a2XIil9CiAgICAgICAgICAgICAgY2xhc3NOYW1lPSJoLTEwIHJvdW5kZWQtbGcgcHItMTYgZGlzYWJsZWQ6YmctbXV0ZWQvNjAgZGlzYWJsZWQ6dGV4dC1tdXRlZC1mb3JlZ3JvdW5kIGRpc2FibGVkOm9wYWNpdHktMTAwIgogICAgICAgICAgICAgIGF1dG9Db21wbGV0ZT0ib2ZmIiBtYXhMZW5ndGg9e01BWF9OQU1FX0xFTkdUSH0gZGlzYWJsZWQ9e2RyYWZ0LmZvbGxvd0FjY291bnR9CiAgICAgICAgICAgICAgcGxhY2Vob2xkZXI9e3QoIui+k+WFpeWQjeWtl++8jOacgOWkmiAzMiDkuKrlrZfnrKYiKX0gcmVxdWlyZWQ9eyFkcmFmdC5mb2xsb3dBY2NvdW50fSBhcmlhLWludmFsaWQ9e2ludmFsaWR9CiAgICAgICAgICAgICAgb25DaGFuZ2U9e2V2ZW50ID0+IHNldERyYWZ0KHsgLi4uZHJhZnQsIGN1c3RvbU5hbWU6IGV2ZW50LnRhcmdldC52YWx1ZSB9KX0gLz4KICAgICAgICAgICAgeyFkcmFmdC5mb2xsb3dBY2NvdW50ICYmIDxzcGFuIGFyaWEtaGlkZGVuIGNsYXNzTmFtZT0icG9pbnRlci1ldmVudHMtbm9uZSBhYnNvbHV0ZSBpbnNldC15LTAgcmlnaHQtMyBmbGV4IGl0ZW1zLWNlbnRlciB0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAgICAgICAge2RyYWZ0LmN1c3RvbU5hbWUubGVuZ3RofSAvIHtNQVhfTkFNRV9MRU5HVEh9CiAgICAgICAgICAgIDwvc3Bhbj59CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgICB7ZXJyb3IgJiYgPHAgcm9sZT0iYWxlcnQiIGNsYXNzTmFtZT0idGV4dC1zbSB0ZXh0LWRlc3RydWN0aXZlIj57ZXJyb3J9PC9wPn0KICAgICAgICA8RGlhbG9nRm9vdGVyIGNsYXNzTmFtZT0iZmxleC1yb3cganVzdGlmeS1lbmQgWyZfYnV0dG9uXTptaW4tdy0yMCI+CiAgICAgICAgICA8QnV0dG9uIHR5cGU9ImJ1dHRvbiIgdmFyaWFudD0ib3V0bGluZSIgb25DbGljaz17b25DYW5jZWx9Pnt0KCLlj5bmtogiKX08L0J1dHRvbj4KICAgICAgICAgIDxCdXR0b24gdHlwZT0ic3VibWl0IiBkaXNhYmxlZD17YnVzeSB8fCBpbnZhbGlkfT57dCgi5L+d5a2YIil9PC9CdXR0b24+CiAgICAgICAgPC9EaWFsb2dGb290ZXI+CiAgICAgIDwvZm9ybT4KICAgIDwvPgogICk7Cn0K
+import { useRef, useState, type FormEvent } from "react";
+import { Camera, Check, MoonStar, MountainSnow, Sprout } from "lucide-react";
+import { AppIconMark } from "@/components/product-marks";
+import { Button } from "@/components/ui/button";
+import { DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+import { Input } from "@/components/ui/input";
+import { Switch } from "@/components/ui/switch";
+import { cn } from "@/lib/utils";
+import { t } from "@/lib/i18n";
+import { demoModeEnabled } from "@/lib/demo-mode";
+import {
+  AVATAR_PRESETS, AVATAR_TYPES, MAX_NAME_LENGTH, avatarThumbnail, profileName, saveProfile,
+  type SidebarProfile,
+} from "@/lib/sidebar-profile";
+
+const styles = {
+  initial: "bg-sidebar-accent text-sidebar-primary",
+  pup: "bg-amber-100 dark:bg-amber-950",
+  mountain: "bg-sky-100 text-sky-700 dark:bg-sky-950 dark:text-sky-200",
+  sprout: "bg-lime-100 text-lime-800 dark:bg-lime-950 dark:text-lime-200",
+  moon: "bg-indigo-100 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-200",
+  photo: "bg-muted",
+};
+
+export function ProfileAvatar({ avatar, photo, name, large = false }: {
+  avatar: SidebarProfile["avatar"]; photo: string; name: string; large?: boolean;
+}) {
+  const [failedPhoto, setFailedPhoto] = useState("");
+  const kind = avatar === "photo" && (!photo || failedPhoto === photo) ? "initial" : avatar;
+  const size = large ? 36 : 18;
+  return (
+    <span aria-hidden className={cn("flex shrink-0 items-center justify-center overflow-hidden rounded-full font-semibold",
+      large ? "size-16 text-2xl" : "size-8 text-sm", styles[kind])}>
+      {kind === "initial" && Array.from(name)[0]?.toUpperCase()}
+      {kind === "pup" && <AppIconMark size={large ? 56 : 28} />}
+      {kind === "mountain" && <MountainSnow size={size} />}
+      {kind === "sprout" && <Sprout size={size} />}
+      {kind === "moon" && <MoonStar size={size} />}
+      {kind === "photo" && <img className="size-full object-cover" src={photo} alt="" onError={() => setFailedPhoto(photo)} />}
+    </span>
+  );
+}
+
+interface ProfileEditorProps {
+  profile: SidebarProfile;
+  account: string;
+  onSave: (profile: SidebarProfile) => void;
+  onCancel: () => void;
+}
+
+export function ProfileEditor({ profile, account, onSave, onCancel }: ProfileEditorProps) {
+  const [draft, setDraft] = useState(profile);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const fileInput = useRef<HTMLInputElement>(null);
+  const name = profileName(draft, account);
+  const invalid = !draft.followAccount && !draft.customName.trim();
+  const labels = {
+    initial: t("名字首字"), pup: t("小狗"), mountain: t("雪山"), sprout: t("新芽"), moon: t("月夜"), photo: t("我的图片"),
+  };
+
+  async function selectFile(file: File) {
+    setError("");
+    setBusy(true);
+    try {
+      const photo = await avatarThumbnail(file);
+      setDraft(current => ({ ...current, avatar: "photo", photo }));
+    } catch {
+      setError(t("图片读取失败，请选择 5 MB 以内的 JPG、PNG 或 WebP 图片。"));
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  function save(event: FormEvent) {
+    event.preventDefault();
+    if (invalid || busy) return;
+    const next = { ...draft, customName: draft.customName.trim() };
+    let saved: SidebarProfile;
+    try {
+      saved = demoModeEnabled ? next : saveProfile(next);
+    } catch {
+      setError(t("本机存储不可写，请检查可用空间后重试。"));
+      return;
+    }
+    onSave(saved);
+  }
+
+  return (
+    <>
+      <DialogHeader className="gap-1 pr-6 text-left">
+        <DialogTitle>{t("编辑头像和名字")}</DialogTitle>
+        <DialogDescription>{demoModeEnabled ? t("仅在本次会话保留") : t("仅保存在本机，国内版和国际版共用。")}</DialogDescription>
+      </DialogHeader>
+      <form onSubmit={save} className="flex min-w-0 flex-col gap-5">
+        <div className="flex min-w-0 items-center gap-4 rounded-xl bg-muted/60 p-3.5">
+          <ProfileAvatar avatar={draft.avatar} photo={draft.photo} name={name} large />
+          <div className="min-w-0 flex-1 space-y-1.5">
+            <div className="truncate text-base font-semibold" title={name}>{name}</div>
+            <div className="flex flex-wrap items-center gap-2">
+              <input type="file" className="hidden" ref={fileInput} accept={AVATAR_TYPES.join(",")} disabled={busy}
+                onChange={event => {
+                  const file = event.currentTarget.files?.[0];
+                  event.currentTarget.value = "";
+                  if (file) void selectFile(file);
+                }} />
+              <Button type="button" size="sm" variant="outline" disabled={busy} onClick={() => fileInput.current?.click()}>
+                <Camera aria-hidden />{busy ? t("正在处理图片…") : t("上传头像")}
+              </Button>
+              {draft.photo && <Button type="button" size="sm" variant="ghost" disabled={busy} onClick={() => {
+                setDraft({ ...draft, photo: "", avatar: draft.avatar === "photo" ? "initial" : draft.avatar });
+                setError("");
+              }}>{t("移除图片")}</Button>}
+            </div>
+          </div>
+        </div>
+        <div className="space-y-2.5" role="group" aria-labelledby="profile-avatar-label">
+          <div className="flex items-center justify-between gap-2">
+            <span id="profile-avatar-label" className="text-sm font-medium">{t("选择头像")}</span>
+            <span className="text-xs text-muted-foreground">{labels[draft.avatar]}</span>
+          </div>
+          <div className="flex flex-wrap gap-2 sm:gap-3">
+          {([...AVATAR_PRESETS, ...(draft.photo ? ["photo" as const] : [])]).map(avatar => (
+            <button type="button" key={avatar} title={labels[avatar]} aria-label={labels[avatar]}
+              aria-pressed={draft.avatar === avatar} disabled={busy}
+              className="ui-press relative grid size-10 place-items-center rounded-full hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring disabled:opacity-50 aria-pressed:ring-2 aria-pressed:ring-primary sm:size-11"
+              onClick={() => { setDraft({ ...draft, avatar }); setError(""); }}>
+              <ProfileAvatar avatar={avatar} photo={draft.photo} name={name} />
+              {draft.avatar === avatar && <Check aria-hidden className="absolute -right-0.5 -bottom-0.5 size-4 rounded-full bg-primary p-0.5 text-primary-foreground" />}
+            </button>
+          ))}
+          </div>
+        </div>
+        <div className="space-y-2.5 border-t pt-4">
+          <div className="flex items-center justify-between gap-3">
+            <label className="text-sm font-medium" htmlFor="profile-follow">{t("跟随当前账号的名字")}</label>
+            <Switch id="profile-follow" checked={draft.followAccount}
+              onCheckedChange={followAccount => setDraft({ ...draft, followAccount })} />
+          </div>
+          <div className="relative">
+            <Input id="profile-name" value={draft.followAccount ? name : draft.customName}
+              aria-label={draft.followAccount ? t("跟随当前账号的名字") : t("自定义名字")}
+              className="h-10 rounded-lg pr-16 disabled:bg-muted/60 disabled:text-muted-foreground disabled:opacity-100"
+              autoComplete="off" maxLength={MAX_NAME_LENGTH} disabled={draft.followAccount}
+              placeholder={t("输入名字，最多 32 个字符")} required={!draft.followAccount} aria-invalid={invalid}
+              onChange={event => setDraft({ ...draft, customName: event.target.value })} />
+            {!draft.followAccount && <span aria-hidden className="pointer-events-none absolute inset-y-0 right-3 flex items-center text-xs text-muted-foreground">
+              {draft.customName.length} / {MAX_NAME_LENGTH}
+            </span>}
+          </div>
+        </div>
+        {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
+        <DialogFooter className="flex-row justify-end [&_button]:min-w-20">
+          <Button type="button" variant="outline" onClick={onCancel}>{t("取消")}</Button>
+          <Button type="submit" disabled={busy || invalid}>{t("保存")}</Button>
+        </DialogFooter>
+      </form>
+    </>
+  );
+}

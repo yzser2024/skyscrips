@@ -1,1 +1,51 @@
-aW1wb3J0IHR5cGUgeyBSYXRlTGltaXRFbnRyeSB9IGZyb20gIi4vdHlwZXMiOwoKdHlwZSBSYXRlTGltaXRFZGl0aW9uID0gImRvbWVzdGljIiB8ICJpbnRlcm5hdGlvbmFsIjsKCmludGVyZmFjZSBSYXRlTGltaXRBY2NvdW50IHsKICB1aWQ/OiBzdHJpbmcgfCBudWxsOwogIGVkaXRpb24/OiBzdHJpbmcgfCBudWxsOwp9CgpmdW5jdGlvbiB2YWxpZEVkaXRpb24odmFsdWU6IHVua25vd24pOiB2YWx1ZSBpcyBSYXRlTGltaXRFZGl0aW9uIHsKICByZXR1cm4gdmFsdWUgPT09ICJkb21lc3RpYyIgfHwgdmFsdWUgPT09ICJpbnRlcm5hdGlvbmFsIjsKfQoKLyoqCiAqIE9ubHkgYSByZWNvcmQgZW1pdHRlZCB3aXRoIGJvdGggYW4gYWNjb3VudCBVSUQgYW5kIGFuIGVkaXRpb24gY2FuIGJlbG9uZyB0byBhIGNhcmQuCiAqIExlZ2FjeSByZWNvcmRzIHN0YXkgdmlzaWJsZSBpbiB0aGUgdW5jb25maXJtZWQgc2VjdGlvbiBhbmQgbmV2ZXIgZmFsbCBiYWNrIHRvIHRoZQogKiBjdXJyZW50bHkgc2lnbmVkLWluIGFjY291bnQuCiAqLwpleHBvcnQgZnVuY3Rpb24gaXNDb25maXJtZWRSYXRlTGltaXQoZW50cnk6IFJhdGVMaW1pdEVudHJ5KTogZW50cnkgaXMgUmF0ZUxpbWl0RW50cnkgJiB7CiAgdWlkOiBzdHJpbmc7CiAgZWRpdGlvbjogUmF0ZUxpbWl0RWRpdGlvbjsKICBjb25maXJtZWQ6IHRydWU7Cn0gewogIHJldHVybiBlbnRyeS5jb25maXJtZWQgPT09IHRydWUKICAgICYmIHR5cGVvZiBlbnRyeS51aWQgPT09ICJzdHJpbmciCiAgICAmJiBlbnRyeS51aWQudHJpbSgpLmxlbmd0aCA+IDAKICAgICYmIHZhbGlkRWRpdGlvbihlbnRyeS5lZGl0aW9uKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHJhdGVMaW1pdHNGb3JBY2NvdW50KAogIGVudHJpZXM6IFJhdGVMaW1pdEVudHJ5W10gfCB1bmRlZmluZWQsCiAgYWNjb3VudDogUmF0ZUxpbWl0QWNjb3VudCwKICBub3cgPSBEYXRlLm5vdygpLAopOiBSYXRlTGltaXRFbnRyeVtdIHsKICBjb25zdCB1aWQgPSBhY2NvdW50LnVpZD8udHJpbSgpOwogIGNvbnN0IGVkaXRpb24gPSBhY2NvdW50LmVkaXRpb247CiAgaWYgKCF1aWQgfHwgIXZhbGlkRWRpdGlvbihlZGl0aW9uKSkgcmV0dXJuIFtdOwogIHJldHVybiAoZW50cmllcyA/PyBbXSkuZmlsdGVyKChlbnRyeSkgPT4KICAgIGlzQ29uZmlybWVkUmF0ZUxpbWl0KGVudHJ5KQogICAgJiYgZW50cnkudWlkLnRyaW0oKSA9PT0gdWlkCiAgICAmJiBlbnRyeS5lZGl0aW9uID09PSBlZGl0aW9uCiAgICAmJiBlbnRyeS5yZXNldEF0ID4gbm93LAogICk7Cn0KCmV4cG9ydCBmdW5jdGlvbiB1bmNvbmZpcm1lZFJhdGVMaW1pdHMoCiAgZW50cmllczogUmF0ZUxpbWl0RW50cnlbXSB8IHVuZGVmaW5lZCwKICBub3cgPSBEYXRlLm5vdygpLAopOiBSYXRlTGltaXRFbnRyeVtdIHsKICByZXR1cm4gKGVudHJpZXMgPz8gW10pLmZpbHRlcigoZW50cnkpID0+ICFpc0NvbmZpcm1lZFJhdGVMaW1pdChlbnRyeSkgJiYgZW50cnkucmVzZXRBdCA+IG5vdyk7Cn0K
+import type { RateLimitEntry } from "./types";
+
+type RateLimitEdition = "domestic" | "international";
+
+interface RateLimitAccount {
+  uid?: string | null;
+  edition?: string | null;
+}
+
+function validEdition(value: unknown): value is RateLimitEdition {
+  return value === "domestic" || value === "international";
+}
+
+/**
+ * Only a record emitted with both an account UID and an edition can belong to a card.
+ * Legacy records stay visible in the unconfirmed section and never fall back to the
+ * currently signed-in account.
+ */
+export function isConfirmedRateLimit(entry: RateLimitEntry): entry is RateLimitEntry & {
+  uid: string;
+  edition: RateLimitEdition;
+  confirmed: true;
+} {
+  return entry.confirmed === true
+    && typeof entry.uid === "string"
+    && entry.uid.trim().length > 0
+    && validEdition(entry.edition);
+}
+
+export function rateLimitsForAccount(
+  entries: RateLimitEntry[] | undefined,
+  account: RateLimitAccount,
+  now = Date.now(),
+): RateLimitEntry[] {
+  const uid = account.uid?.trim();
+  const edition = account.edition;
+  if (!uid || !validEdition(edition)) return [];
+  return (entries ?? []).filter((entry) =>
+    isConfirmedRateLimit(entry)
+    && entry.uid.trim() === uid
+    && entry.edition === edition
+    && entry.resetAt > now,
+  );
+}
+
+export function unconfirmedRateLimits(
+  entries: RateLimitEntry[] | undefined,
+  now = Date.now(),
+): RateLimitEntry[] {
+  return (entries ?? []).filter((entry) => !isConfirmedRateLimit(entry) && entry.resetAt > now);
+}

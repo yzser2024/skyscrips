@@ -1,1 +1,397 @@
-Ly8hIOacrOacuiBOb2RlIEhUVFBTIOe9kee7nOahpe+8iEVsZWN0cm9uLWFzLU5vZGXvvInjgIIKLy8hCi8vISBXaW5kb3dzIOS4iuWkjeeUqOW3suWuieijhSBXb3JrQnVkZHkg55qEIE5vZGUg6L+Q6KGM5pe277yM5o+Q5L6b5Y+v6YCJ55qE5rWB5byPIEhUVFBTIOS8oOi+k+OAggovLyEg6L+Q6KGM5pe25LiN5ZCM5LiN5Luj6KGo6K+35rGC6Lqr5Lu944CBVExTIOaMh+e6ueaIlumjjuaOp+e7k+aenOS4juWumOaWueWuouaIt+err+S4gOiHtO+8jOS5n+S4jeiDveaBouWkjQovLyEg5bey6KKr5LiK5ri45ZCK6ZSA55qE5Yet5o2u77ybaXNzdWUgIzExIOS7jemcgOecn+WunuWuouaIt+err+Wkjea1i+OAggovLyEKLy8hIOahpeWPquebkeWQrCAxMjcuMC4wLjHvvIzniLbov5vnqIvpgJrov4cgc3RkaW4g5Lyg5YWl5Li05pe25a+G6ZKl5ZCO5omN5byA5aeL5o6l5pS26K+35rGC44CCCi8vISDku4XlhYHorrggYFBPU1QgL3YyL2NoYXQvY29tcGxldGlvbnNgIOi9rOWPkeWIsOWbuuWumueahCBXb3JrQnVkZHkg5Zu95YaF54mIIEhUVFBTCi8vISBjaGF0IOerr+eCue+8m+WGhemDqOebruagh+WktOWSjOiwg+eUqOWvhumSpeS4jeS8muWPkee7meS4iua4uOOAggovLyEKLy8hIOacquWuieijhSBXb3JrQnVkZHnjgIHorr7nva7kuoblh7rnvZHku6PnkIbmiJYgYFdCX1NXSVRDSF9ESVNBQkxFX05PREVfQlJJREdFYCDml7bvvIwKLy8hIOiwg+eUqOaWueS9v+eUqCByZXF3ZXN0IOebtOi/nuOAggoKdXNlIHN0ZDo6cGF0aDo6UGF0aEJ1ZjsKdXNlIHN0ZDo6dGltZTo6RHVyYXRpb247CgojW2NmZyh3aW5kb3dzKV0KdXNlIGNyYXRlOjptb2R1bGVzOjplZGl0aW9uOjpFZGl0aW9uOwoKY29uc3QgUkVBRFlfVElNRU9VVDogRHVyYXRpb24gPSBEdXJhdGlvbjo6ZnJvbV9zZWNzKDEyKTsKCi8vLyBMb2NhbCBjYXBhYmlsaXR5IHJldHVybmVkIG9ubHkgdG8gdGhlIGluLXByb2Nlc3MgcHJveHkgY2FsbGVyLgpwdWIgc3RydWN0IEJyaWRnZUluZm8gewogICAgcHViIHBvcnQ6IHUxNiwKICAgIHB1YiB0b2tlbjogU3RyaW5nLAp9CgpzdHJ1Y3QgQnJpZGdlIHsKICAgIHBvcnQ6IHUxNiwKICAgIHRva2VuOiBTdHJpbmcsCiAgICBjaGlsZDogdG9raW86OnByb2Nlc3M6OkNoaWxkLAogICAgLy8vIOeItui/m+eoi+mAgOWHuuaXtueuoemBk+WFs+mXre+8jOiEmuacrOaNruatpOiHquihjOmAgOWHuu+8jOmBv+WFjeeVmeS4i+WtpOWEv+i/m+eoi+OAggogICAgX3N0ZGluOiB0b2tpbzo6cHJvY2Vzczo6Q2hpbGRTdGRpbiwKfQoKc3RhdGljIEJSSURHRTogdG9raW86OnN5bmM6Ok11dGV4PE9wdGlvbjxCcmlkZ2U+PiA9IHRva2lvOjpzeW5jOjpNdXRleDo6Y29uc3RfbmV3KE5vbmUpOwoKLy8vIOWPluW+l+ahpeeahOacrOWcsOerr+WPo+WSjOS4tOaXtuiwg+eUqOWvhumSpe+8m+S4jeWPr+eUqOaXtui/lOWbniBgTm9uZWDvvIjosIPnlKjmlrnpgIDlm57nm7Tov57vvInjgIIKcHViIGFzeW5jIGZuIGVuc3VyZSgpIC0+IE9wdGlvbjxCcmlkZ2VJbmZvPiB7CiAgICBpZiBzdGQ6OmVudjo6dmFyX29zKCJXQl9TV0lUQ0hfRElTQUJMRV9OT0RFX0JSSURHRSIpLmlzX3NvbWUoKSB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBsZXQgbXV0IGd1YXJkID0gQlJJREdFLmxvY2soKS5hd2FpdDsKICAgIGlmIGxldCBTb21lKGJyaWRnZSkgPSBndWFyZC5hc19tdXQoKSB7CiAgICAgICAgbWF0Y2ggYnJpZGdlLmNoaWxkLnRyeV93YWl0KCkgewogICAgICAgICAgICBPayhOb25lKSA9PiB7CiAgICAgICAgICAgICAgICByZXR1cm4gU29tZShCcmlkZ2VJbmZvIHsKICAgICAgICAgICAgICAgICAgICBwb3J0OiBicmlkZ2UucG9ydCwKICAgICAgICAgICAgICAgICAgICB0b2tlbjogYnJpZGdlLnRva2VuLmNsb25lKCksCiAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgfQogICAgICAgICAgICBfID0+ICpndWFyZCA9IE5vbmUsCiAgICAgICAgfQogICAgfQogICAgbWF0Y2ggc3Bhd24oKS5hd2FpdCB7CiAgICAgICAgT2soYnJpZGdlKSA9PiB7CiAgICAgICAgICAgIGxldCBpbmZvID0gQnJpZGdlSW5mbyB7CiAgICAgICAgICAgICAgICBwb3J0OiBicmlkZ2UucG9ydCwKICAgICAgICAgICAgICAgIHRva2VuOiBicmlkZ2UudG9rZW4uY2xvbmUoKSwKICAgICAgICAgICAgfTsKICAgICAgICAgICAgKmd1YXJkID0gU29tZShicmlkZ2UpOwogICAgICAgICAgICBTb21lKGluZm8pCiAgICAgICAgfQogICAgICAgIEVycihlcnJvcikgPT4gewogICAgICAgICAgICBlcHJpbnRsbiEoIlvnvZHnu5zmoaVdIOWQr+WKqOWumOaWuei/kOihjOaXtuWksei0pe+8jOmAgOWbniByZXF3ZXN0IOebtOi/njoge2Vycm9yfSIpOwogICAgICAgICAgICBOb25lCiAgICAgICAgfQogICAgfQp9Cgphc3luYyBmbiBzcGF3bigpIC0+IFJlc3VsdDxCcmlkZ2UsIFN0cmluZz4gewogICAgdXNlIHRva2lvOjppbzo6QXN5bmNXcml0ZUV4dDsKCiAgICBsZXQgZXhlID0gd29ya2J1ZGR5X25vZGVfZXhlKCkub2tfb3JfZWxzZSh8fCAi5pyq5om+5Yiw5bey5a6J6KOF55qEIFdvcmtCdWRkeSIudG9fc3RyaW5nKCkpPzsKICAgIGxldCBzY3JpcHQgPSBlbnN1cmVfc2NyaXB0KCk/OwogICAgbGV0IHRva2VuID0gdXVpZDo6VXVpZDo6bmV3X3Y0KCkuc2ltcGxlKCkudG9fc3RyaW5nKCk7CiAgICBsZXQgbXV0IGNtZCA9IHRva2lvOjpwcm9jZXNzOjpDb21tYW5kOjpuZXcoJmV4ZSk7CiAgICBjbWQuYXJnKCZzY3JpcHQpCiAgICAgICAgLmVudigiRUxFQ1RST05fUlVOX0FTX05PREUiLCAiMSIpCiAgICAgICAgLmVudigiRUxFQ1RST05fTk9fQVRUQUNIX0NPTlNPTEUiLCAiMSIpCiAgICAgICAgLnN0ZGluKHN0ZDo6cHJvY2Vzczo6U3RkaW86OnBpcGVkKCkpCiAgICAgICAgLnN0ZG91dChzdGQ6OnByb2Nlc3M6OlN0ZGlvOjpwaXBlZCgpKQogICAgICAgIC5zdGRlcnIoc3RkOjpwcm9jZXNzOjpTdGRpbzo6cGlwZWQoKSkKICAgICAgICAua2lsbF9vbl9kcm9wKHRydWUpOwogICAgI1tjZmcod2luZG93cyldCiAgICB7CiAgICAgICAgY21kLmNyZWF0aW9uX2ZsYWdzKDB4MDgwMF8wMDAwKTsKICAgIH0KICAgIGxldCBtdXQgY2hpbGQgPSBjbWQKICAgICAgICAuc3Bhd24oKQogICAgICAgIC5tYXBfZXJyKHxlfCBmb3JtYXQhKCLmi4notbfnvZHnu5zmoaXov5vnqIvlpLHotKU6IHtlfSIpKT87CiAgICBsZXQgbXV0IHN0ZGluID0gY2hpbGQKICAgICAgICAuc3RkaW4KICAgICAgICAudGFrZSgpCiAgICAgICAgLm9rX29yX2Vsc2UofHwgIue9kee7nOahpeayoeaciSBzdGRpbiIudG9fc3RyaW5nKCkpPzsKICAgIHN0ZGluCiAgICAgICAgLndyaXRlX2FsbCh0b2tlbi5hc19ieXRlcygpKQogICAgICAgIC5hd2FpdAogICAgICAgIC5tYXBfZXJyKHxlfCBmb3JtYXQhKCLliJ3lp4vljJbnvZHnu5zmoaXlr4bpkqXlpLHotKU6IHtlfSIpKT87CiAgICBzdGRpbgogICAgICAgIC53cml0ZV9hbGwoYiJcbiIpCiAgICAgICAgLmF3YWl0CiAgICAgICAgLm1hcF9lcnIofGV8IGZvcm1hdCEoIuWIneWni+WMlue9kee7nOahpeWvhumSpeWksei0pToge2V9IikpPzsKICAgIHN0ZGluCiAgICAgICAgLmZsdXNoKCkKICAgICAgICAuYXdhaXQKICAgICAgICAubWFwX2Vycih8ZXwgZm9ybWF0ISgi5Yid5aeL5YyW572R57uc5qGl5a+G6ZKl5aSx6LSlOiB7ZX0iKSk/OwogICAgbGV0IHN0ZG91dCA9IGNoaWxkCiAgICAgICAgLnN0ZG91dAogICAgICAgIC50YWtlKCkKICAgICAgICAub2tfb3JfZWxzZSh8fCAi572R57uc5qGl5rKh5pyJIHN0ZG91dCIudG9fc3RyaW5nKCkpPzsKICAgIGxldCBtdXQgcmVhZGVyID0gdG9raW86OmlvOjpCdWZSZWFkZXI6Om5ldyhzdGRvdXQpOwogICAgbGV0IG11dCBsaW5lID0gU3RyaW5nOjpuZXcoKTsKICAgIGxldCByZWFkID0gdG9raW86OnRpbWU6OnRpbWVvdXQoUkVBRFlfVElNRU9VVCwgcmVhZF9saW5lKCZtdXQgcmVhZGVyLCAmbXV0IGxpbmUpKS5hd2FpdDsKICAgIG1hdGNoIHJlYWQgewogICAgICAgIE9rKE9rKF8pKSA9PiB7fQogICAgICAgIE9rKEVycihlKSkgPT4gcmV0dXJuIEVycihmb3JtYXQhKCLor7vlj5bnvZHnu5zmoaXnq6/lj6PlpLHotKU6IHtlfSIpKSwKICAgICAgICBFcnIoXykgPT4gcmV0dXJuIEVycigi562J5b6F572R57uc5qGl5bCx57uq6LaF5pe2Ii50b19zdHJpbmcoKSksCiAgICB9CiAgICBsZXQgcGFyc2VkOiBzZXJkZV9qc29uOjpWYWx1ZSA9CiAgICAgICAgc2VyZGVfanNvbjo6ZnJvbV9zdHIobGluZS50cmltKCkpLm1hcF9lcnIofGV8IGZvcm1hdCEoIue9kee7nOahpeerr+WPo+S4jeaYryBKU09OOiB7ZX0iKSk/OwogICAgbGV0IHBvcnQgPSBwYXJzZWQKICAgICAgICAuZ2V0KCJwb3J0IikKICAgICAgICAuYW5kX3RoZW4oc2VyZGVfanNvbjo6VmFsdWU6OmFzX3U2NCkKICAgICAgICAuZmlsdGVyKHxwfCAqcCA+IDAgJiYgKnAgPD0gdTE2OjpNQVggYXMgdTY0KQogICAgICAgIC5va19vcl9lbHNlKHx8ICLnvZHnu5zmoaXnq6/lj6PpnZ7ms5UiLnRvX3N0cmluZygpKT8gYXMgdTE2OwogICAgT2soQnJpZGdlIHsKICAgICAgICBwb3J0LAogICAgICAgIHRva2VuLAogICAgICAgIGNoaWxkLAogICAgICAgIF9zdGRpbjogc3RkaW4sCiAgICB9KQp9Cgphc3luYyBmbiByZWFkX2xpbmU8UjogdG9raW86OmlvOjpBc3luY0J1ZlJlYWQgKyBVbnBpbj4oCiAgICByZWFkZXI6ICZtdXQgUiwKICAgIGxpbmU6ICZtdXQgU3RyaW5nLAopIC0+IHN0ZDo6aW86OlJlc3VsdDx1c2l6ZT4gewogICAgdXNlIHRva2lvOjppbzo6QXN5bmNCdWZSZWFkRXh0OwogICAgcmVhZGVyLnJlYWRfbGluZShsaW5lKS5hd2FpdAp9CgojW2NmZyh3aW5kb3dzKV0KZm4gd29ya2J1ZGR5X25vZGVfZXhlKCkgLT4gT3B0aW9uPFBhdGhCdWY+IHsKICAgIGxldCBleGUgPSBjcmF0ZTo6bW9kdWxlczo6cHJvY2Vzczo6d2luZG93c193b3JrYnVkZHlfZXhlX3BhdGhfZm9yKEVkaXRpb246OkRvbWVzdGljKT87CiAgICBpZiBleGUKICAgICAgICAuZmlsZV9uYW1lKCkKICAgICAgICAuYW5kX3RoZW4ofHN8IHMudG9fc3RyKCkpCiAgICAgICAgLm1hcCh8bmFtZXwgbmFtZS5lcV9pZ25vcmVfYXNjaWlfY2FzZSgiV29ya0J1ZGR5LWFwcC5leGUiKSkKICAgICAgICAudW53cmFwX29yKGZhbHNlKQogICAgICAgICYmIGV4ZS5pc19maWxlKCkKICAgIHsKICAgICAgICByZXR1cm4gU29tZShleGUpOwogICAgfQogICAgaWYgbGV0IFNvbWUoZGlyKSA9IGV4ZS5wYXJlbnQoKSB7CiAgICAgICAgbGV0IGFwcCA9IGRpci5qb2luKCJXb3JrQnVkZHktYXBwLmV4ZSIpOwogICAgICAgIGlmIGFwcC5pc19maWxlKCkgewogICAgICAgICAgICByZXR1cm4gU29tZShhcHApOwogICAgICAgIH0KICAgIH0KICAgIFNvbWUoZXhlKQp9CgojW2NmZyhub3Qod2luZG93cykpXQpmbiB3b3JrYnVkZHlfbm9kZV9leGUoKSAtPiBPcHRpb248UGF0aEJ1Zj4gewogICAgTm9uZQp9CgpmbiBzY3JpcHRfcGF0aCgpIC0+IFBhdGhCdWYgewogICAgY3JhdGU6Om1vZHVsZXM6OmNvbmZpZzo6c3RvcmVfZGlyKCkuam9pbigibm9kZV9icmlkZ2UuY2pzIikKfQoKZm4gZW5zdXJlX3NjcmlwdCgpIC0+IFJlc3VsdDxQYXRoQnVmLCBTdHJpbmc+IHsKICAgIGxldCBwYXRoID0gc2NyaXB0X3BhdGgoKTsKICAgIGlmIGxldCBPayhleGlzdGluZykgPSBzdGQ6OmZzOjpyZWFkX3RvX3N0cmluZygmcGF0aCkgewogICAgICAgIGlmIGV4aXN0aW5nID09IEJSSURHRV9TQ1JJUFQgewogICAgICAgICAgICByZXR1cm4gT2socGF0aCk7CiAgICAgICAgfQogICAgfQogICAgaWYgbGV0IFNvbWUocGFyZW50KSA9IHBhdGgucGFyZW50KCkgewogICAgICAgIHN0ZDo6ZnM6OmNyZWF0ZV9kaXJfYWxsKHBhcmVudCkubWFwX2Vycih8ZXwgZm9ybWF0ISgi5Yib5bu6572R57uc5qGl6ISa5pys55uu5b2V5aSx6LSlOiB7ZX0iKSk/OwogICAgfQogICAgc3RkOjpmczo6d3JpdGUoJnBhdGgsIEJSSURHRV9TQ1JJUFQpLm1hcF9lcnIofGV8IGZvcm1hdCEoIuWGmeWFpee9kee7nOahpeiEmuacrOWksei0pToge2V9IikpPzsKICAgIE9rKHBhdGgpCn0KCi8vLyDovazlj5HlmajohJrmnKzvvJrmoKHpqozmnKzlnLDosIPnlKjlr4bpkqXlkozlm7rlrpogY2hhdCDnm67moIflkI7vvIzkvb/nlKggTm9kZSDljp/nlJ8gYGh0dHBzYAovLy8g5qCI5rWB5byP6L2s5Y+R44CC5LiN6K+756OB55uY44CB5LiN5omn6KGM5aSW6YOo5ZG95Luk44CCCmNvbnN0IEJSSURHRV9TQ1JJUFQ6ICZzdHIgPSByIyIndXNlIHN0cmljdCc7CmNvbnN0IGNyeXB0byA9IHJlcXVpcmUoJ25vZGU6Y3J5cHRvJyk7CmNvbnN0IGh0dHAgPSByZXF1aXJlKCdub2RlOmh0dHAnKTsKY29uc3QgaHR0cHMgPSByZXF1aXJlKCdub2RlOmh0dHBzJyk7Cgpjb25zdCBhZ2VudCA9IG5ldyBodHRwcy5BZ2VudCh7CiAga2VlcEFsaXZlOiB0cnVlLAogIG1heFNvY2tldHM6IDY0LAogIG1pblZlcnNpb246ICdUTFN2MS4yJywKfSk7CgpmdW5jdGlvbiBzdHJpcEhvcEJ5SG9wKGhlYWRlcnMpIHsKICBmb3IgKGNvbnN0IGtleSBvZiBbCiAgICAneC13Yi10YXJnZXQnLAogICAgJ3gtd2ItYnJpZGdlLXRva2VuJywKICAgICdob3N0JywKICAgICdjb25uZWN0aW9uJywKICAgICdwcm94eS1jb25uZWN0aW9uJywKICAgICdrZWVwLWFsaXZlJywKICAgICd1cGdyYWRlJywKICAgICd0cmFuc2Zlci1lbmNvZGluZycsCiAgICAndGUnLAogICAgJ3RyYWlsZXInLAogIF0pIHsKICAgIGRlbGV0ZSBoZWFkZXJzW2tleV07CiAgfQogIHJldHVybiBoZWFkZXJzOwp9CgpsZXQgYnJpZGdlVG9rZW47CmNvbnN0IHNlcnZlciA9IGh0dHAuY3JlYXRlU2VydmVyKChyZXEsIHJlcykgPT4gewogIGNvbnN0IHN1cHBsaWVkID0gcmVxLmhlYWRlcnNbJ3gtd2ItYnJpZGdlLXRva2VuJ107CiAgaWYgKHR5cGVvZiBzdXBwbGllZCAhPT0gJ3N0cmluZycpIHsKICAgIHJlcy53cml0ZUhlYWQoNDAzLCB7ICdjb250ZW50LXR5cGUnOiAndGV4dC9wbGFpbicgfSk7CiAgICByZXMuZW5kKCdmb3JiaWRkZW4nKTsKICAgIHJldHVybjsKICB9CiAgY29uc3Qgc3VwcGxpZWRCeXRlcyA9IEJ1ZmZlci5mcm9tKHN1cHBsaWVkKTsKICBjb25zdCBleHBlY3RlZEJ5dGVzID0gQnVmZmVyLmZyb20oYnJpZGdlVG9rZW4pOwogIGlmIChzdXBwbGllZEJ5dGVzLmxlbmd0aCAhPT0gZXhwZWN0ZWRCeXRlcy5sZW5ndGggfHwKICAgICAgIWNyeXB0by50aW1pbmdTYWZlRXF1YWwoc3VwcGxpZWRCeXRlcywgZXhwZWN0ZWRCeXRlcykpIHsKICAgIHJlcy53cml0ZUhlYWQoNDAzLCB7ICdjb250ZW50LXR5cGUnOiAndGV4dC9wbGFpbicgfSk7CiAgICByZXMuZW5kKCdmb3JiaWRkZW4nKTsKICAgIHJldHVybjsKICB9CiAgaWYgKHJlcS5tZXRob2QgIT09ICdQT1NUJyB8fCByZXEudXJsICE9PSAnL3YyL2NoYXQvY29tcGxldGlvbnMnKSB7CiAgICByZXMud3JpdGVIZWFkKDQwNCwgeyAnY29udGVudC10eXBlJzogJ3RleHQvcGxhaW4nIH0pOwogICAgcmVzLmVuZCgnbm90IGZvdW5kJyk7CiAgICByZXR1cm47CiAgfQoKICBjb25zdCB0YXJnZXQgPSByZXEuaGVhZGVyc1sneC13Yi10YXJnZXQnXTsKICBpZiAodHlwZW9mIHRhcmdldCAhPT0gJ3N0cmluZycpIHsKICAgIHJlcy53cml0ZUhlYWQoNDAwLCB7ICdjb250ZW50LXR5cGUnOiAndGV4dC9wbGFpbicgfSk7CiAgICByZXMuZW5kKCdtaXNzaW5nIFgtV0ItVGFyZ2V0Jyk7CiAgICByZXR1cm47CiAgfQogIGlmICh0YXJnZXQgIT09ICdodHRwczovL3d3dy53b3JrYnVkZHkuY24vdjIvY2hhdC9jb21wbGV0aW9ucycpIHsKICAgIHJlcy53cml0ZUhlYWQoNDAzLCB7ICdjb250ZW50LXR5cGUnOiAndGV4dC9wbGFpbicgfSk7CiAgICByZXMuZW5kKCd0YXJnZXQgaXMgbm90IGFuIGFsbG93ZWQgV29ya0J1ZGR5IGNoYXQgZW5kcG9pbnQnKTsKICAgIHJldHVybjsKICB9CgogIGNvbnN0IGhlYWRlcnMgPSBzdHJpcEhvcEJ5SG9wKHsgLi4ucmVxLmhlYWRlcnMgfSk7CiAgbGV0IGRvd25zdHJlYW1DbG9zZWQgPSBmYWxzZTsKICBsZXQgdXBzdHJlYW1SZXNwb25zZTsKICBjb25zdCBkb3duc3RyZWFtVW5hdmFpbGFibGUgPSAoKSA9PgogICAgZG93bnN0cmVhbUNsb3NlZCB8fCByZXEuYWJvcnRlZCB8fCByZXMuZGVzdHJveWVkIHx8IHJlcy53cml0YWJsZUVuZGVkOwogIGNvbnN0IG9uVXBzdHJlYW1FcnJvciA9IChlcnJvcikgPT4gewogICAgaWYgKGRvd25zdHJlYW1VbmF2YWlsYWJsZSgpKSByZXR1cm47CiAgICBpZiAocmVzLmhlYWRlcnNTZW50KSB7CiAgICAgIHJlcy5kZXN0cm95KCk7CiAgICAgIHJldHVybjsKICAgIH0KICAgIHJlcy53cml0ZUhlYWQoNTAyLCB7ICdjb250ZW50LXR5cGUnOiAnYXBwbGljYXRpb24vanNvbicgfSk7CiAgICB0cnkgewogICAgICByZXMuZW5kKEpTT04uc3RyaW5naWZ5KHsgZXJyb3I6IFN0cmluZygoZXJyb3IgJiYgKGVycm9yLm1lc3NhZ2UgfHwgZXJyb3IpKSB8fCBlcnJvcikgfSkpOwogICAgfSBjYXRjaCB7fQogIH07CiAgY29uc3QgdXBzdHJlYW0gPSBodHRwcy5yZXF1ZXN0KAogICAgewogICAgICBwcm90b2NvbDogJ2h0dHBzOicsCiAgICAgIGhvc3RuYW1lOiAnd3d3LndvcmtidWRkeS5jbicsCiAgICAgIHBvcnQ6IDQ0MywKICAgICAgcGF0aDogJy92Mi9jaGF0L2NvbXBsZXRpb25zJywKICAgICAgbWV0aG9kOiAnUE9TVCcsCiAgICAgIGhlYWRlcnMsCiAgICAgIGFnZW50LAogICAgfSwKICAgICh1cHN0cmVhbVJlcykgPT4gewogICAgICB1cHN0cmVhbVJlc3BvbnNlID0gdXBzdHJlYW1SZXM7CiAgICAgIHVwc3RyZWFtUmVzLm9uKCdlcnJvcicsIG9uVXBzdHJlYW1FcnJvcik7CiAgICAgIGlmIChkb3duc3RyZWFtVW5hdmFpbGFibGUoKSkgewogICAgICAgIHVwc3RyZWFtUmVzLmRlc3Ryb3koKTsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgY29uc3Qgb3V0ID0geyAuLi51cHN0cmVhbVJlcy5oZWFkZXJzIH07CiAgICAgIGRlbGV0ZSBvdXRbJ3RyYW5zZmVyLWVuY29kaW5nJ107CiAgICAgIGRlbGV0ZSBvdXRbJ2Nvbm5lY3Rpb24nXTsKICAgICAgZGVsZXRlIG91dFsna2VlcC1hbGl2ZSddOwogICAgICByZXMud3JpdGVIZWFkKHVwc3RyZWFtUmVzLnN0YXR1c0NvZGUgfHwgNTAyLCBvdXQpOwogICAgICB1cHN0cmVhbVJlcy5waXBlKHJlcyk7CiAgICB9LAogICk7CiAgY29uc3QgY2FuY2VsVXBzdHJlYW0gPSAoKSA9PiB7CiAgICBpZiAoZG93bnN0cmVhbUNsb3NlZCkgcmV0dXJuOwogICAgZG93bnN0cmVhbUNsb3NlZCA9IHRydWU7CiAgICByZXEudW5waXBlKHVwc3RyZWFtKTsKICAgIGlmICh1cHN0cmVhbVJlc3BvbnNlKSB7CiAgICAgIHVwc3RyZWFtUmVzcG9uc2UudW5waXBlKHJlcyk7CiAgICAgIHVwc3RyZWFtUmVzcG9uc2UuZGVzdHJveSgpOwogICAgfQogICAgdXBzdHJlYW0uZGVzdHJveSgpOwogIH07CiAgcmVzLm9uKCdjbG9zZScsICgpID0+IHsKICAgIGlmICghcmVzLndyaXRhYmxlRmluaXNoZWQpIGNhbmNlbFVwc3RyZWFtKCk7CiAgfSk7CiAgcmVxLm9uKCdhYm9ydGVkJywgY2FuY2VsVXBzdHJlYW0pOwogIHJlcS5vbignZXJyb3InLCBjYW5jZWxVcHN0cmVhbSk7CiAgdXBzdHJlYW0uc2V0VGltZW91dCg2MDAwMDAsICgpID0+IHVwc3RyZWFtLmRlc3Ryb3kobmV3IEVycm9yKCd1cHN0cmVhbSB0aW1lb3V0JykpKTsKICB1cHN0cmVhbS5vbignZXJyb3InLCBvblVwc3RyZWFtRXJyb3IpOwogIHJlcS5waXBlKHVwc3RyZWFtKTsKfSk7CgpzZXJ2ZXIub24oJ2Vycm9yJywgKGVycm9yKSA9PiB7CiAgdHJ5IHsgcHJvY2Vzcy5zdGRlcnIud3JpdGUoU3RyaW5nKGVycm9yKSArICdcbicpOyB9IGNhdGNoIHt9CiAgcHJvY2Vzcy5leGl0KDEpOwp9KTsKCmxldCBib290c3RyYXAgPSAnJzsKbGV0IHN0YXJ0ZWQgPSBmYWxzZTsKcHJvY2Vzcy5zdGRpbi5zZXRFbmNvZGluZygndXRmOCcpOwpwcm9jZXNzLnN0ZGluLm9uKCdkYXRhJywgKGNodW5rKSA9PiB7CiAgaWYgKHN0YXJ0ZWQpIHJldHVybjsKICBib290c3RyYXAgKz0gY2h1bms7CiAgY29uc3QgbmV3bGluZSA9IGJvb3RzdHJhcC5pbmRleE9mKCdcbicpOwogIGlmIChuZXdsaW5lID09PSAtMSkgewogICAgaWYgKGJvb3RzdHJhcC5sZW5ndGggPiAxMjgpIHByb2Nlc3MuZXhpdCgxKTsKICAgIHJldHVybjsKICB9CiAgY29uc3QgdG9rZW4gPSBib290c3RyYXAuc2xpY2UoMCwgbmV3bGluZSkudHJpbSgpOwogIGlmICghL15bYS1mMC05XXszMn0kLy50ZXN0KHRva2VuKSkgcHJvY2Vzcy5leGl0KDEpOwogIGJvb3RzdHJhcCA9ICcnOwogIHN0YXJ0ZWQgPSB0cnVlOwogIGJyaWRnZVRva2VuID0gdG9rZW47CiAgc2VydmVyLmxpc3RlbigwLCAnMTI3LjAuMC4xJywgKCkgPT4gewogICAgcHJvY2Vzcy5zdGRvdXQud3JpdGUoSlNPTi5zdHJpbmdpZnkoeyBwb3J0OiBzZXJ2ZXIuYWRkcmVzcygpLnBvcnQgfSkgKyAnXG4nKTsKICB9KTsKfSk7CgovLyDniLbov5vnqIvvvIh3Yi1zd2l0Y2jvvInpgIDlh7rlkI4gc3RkaW4g5Lya5YWz6Zet77yM5qGl6ZqP5LmL6YCA5Ye677yM6YG/5YWN5a2k5YS/6L+b56iL44CCCnByb2Nlc3Muc3RkaW4ub24oJ2VuZCcsICgpID0+IHByb2Nlc3MuZXhpdCgwKSk7CnByb2Nlc3Muc3RkaW4ub24oJ2Vycm9yJywgKCkgPT4gcHJvY2Vzcy5leGl0KDApKTsKIiM7CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBicmlkZ2Vfc2NyaXB0X2F1dGhlbnRpY2F0ZXNfYW5kX3Jlc3RyaWN0c190YXJnZXRzKCkgewogICAgICAgIGFzc2VydCEoQlJJREdFX1NDUklQVC5jb250YWlucygiWC1XQi1UYXJnZXQiKSk7CiAgICAgICAgYXNzZXJ0IShCUklER0VfU0NSSVBULmNvbnRhaW5zKCJ4LXdiLWJyaWRnZS10b2tlbiIpKTsKICAgICAgICBhc3NlcnQhKEJSSURHRV9TQ1JJUFQuY29udGFpbnMoImNyeXB0by50aW1pbmdTYWZlRXF1YWwiKSk7CiAgICAgICAgYXNzZXJ0IShCUklER0VfU0NSSVBULmNvbnRhaW5zKCJ3d3cud29ya2J1ZGR5LmNuIikpOwogICAgICAgIGFzc2VydCEoQlJJREdFX1NDUklQVC5jb250YWlucygiL3YyL2NoYXQvY29tcGxldGlvbnMiKSk7CiAgICAgICAgYXNzZXJ0IShCUklER0VfU0NSSVBULmNvbnRhaW5zKCJodHRwcy5yZXF1ZXN0IikpOwogICAgICAgIGFzc2VydCEoIUJSSURHRV9TQ1JJUFQuY29udGFpbnMoIi9fX2hlYWx0aCIpKTsKICAgICAgICBhc3NlcnQhKCFCUklER0VfU0NSSVBULmNvbnRhaW5zKCJjaGlsZF9wcm9jZXNzIikpOwogICAgfQoKICAgIC8vLyDnnJ/mnLrlhpLng5/vvJrpnIDopoHmnKzmnLrlronoo4UgV29ya0J1ZGR544CC6buY6K6k5b+955Wl77yaCiAgICAvLy8gYGNhcmdvIHRlc3QgLXAgd2Itc3dpdGNoLWNvcmUgLS1saWIgbm9kZV9icmlkZ2UgLS0gLS1pZ25vcmVkIC0tbm9jYXB0dXJlYAogICAgI1t0b2tpbzo6dGVzdF0KICAgICNbaWdub3JlXQogICAgYXN5bmMgZm4gYnJpZGdlX2ZvcndhcmRzX2h0dHBzX3JlcXVlc3QoKSB7CiAgICAgICAgbGV0IGJyaWRnZSA9IGVuc3VyZSgpLmF3YWl0LmV4cGVjdCgi572R57uc5qGl5bqU6IO95ZCv5YqoIik7CiAgICAgICAgbGV0IGNsaWVudCA9IHJlcXdlc3Q6OkNsaWVudDo6YnVpbGRlcigpCiAgICAgICAgICAgIC5ub19wcm94eSgpCiAgICAgICAgICAgIC50aW1lb3V0KER1cmF0aW9uOjpmcm9tX3NlY3MoMzApKQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgICAgICAuZXhwZWN0KCJjbGllbnQiKTsKICAgICAgICBsZXQgcmVzcCA9IGNsaWVudAogICAgICAgICAgICAucG9zdChmb3JtYXQhKAogICAgICAgICAgICAgICAgImh0dHA6Ly8xMjcuMC4wLjE6e30vdjIvY2hhdC9jb21wbGV0aW9ucyIsCiAgICAgICAgICAgICAgICBicmlkZ2UucG9ydAogICAgICAgICAgICApKQogICAgICAgICAgICAuaGVhZGVyKAogICAgICAgICAgICAgICAgIlgtV0ItVGFyZ2V0IiwKICAgICAgICAgICAgICAgICJodHRwczovL3d3dy53b3JrYnVkZHkuY24vdjIvY2hhdC9jb21wbGV0aW9ucyIsCiAgICAgICAgICAgICkKICAgICAgICAgICAgLmhlYWRlcigiWC1XQi1CcmlkZ2UtVG9rZW4iLCAmYnJpZGdlLnRva2VuKQogICAgICAgICAgICAuanNvbigmc2VyZGVfanNvbjo6anNvbiEoeyJtb2RlbCI6IiIsIm1lc3NhZ2VzIjpbXSwic3RyZWFtIjpmYWxzZX0pKQogICAgICAgICAgICAuc2VuZCgpCiAgICAgICAgICAgIC5hd2FpdAogICAgICAgICAgICAuZXhwZWN0KCJicmlkZ2UgcmVxdWVzdCIpOwogICAgICAgIGxldCBzdGF0dXMgPSByZXNwLnN0YXR1cygpOwogICAgICAgIGxldCBib2R5ID0gcmVzcC50ZXh0KCkuYXdhaXQudW53cmFwX29yX2RlZmF1bHQoKTsKICAgICAgICBlcHJpbnRsbiEoIlvnvZHnu5zmoaVdIHNtb2tlIHN0YXR1cz17c3RhdHVzfSIpOwogICAgICAgIGFzc2VydF9uZSEoYm9keSwgImZvcmJpZGRlbiIsICLor7fmsYLmnKrpgJrov4fmnKzlnLDlr4bpkqXmoKHpqowiKTsKICAgICAgICBhc3NlcnRfbmUhKGJvZHksICJub3QgZm91bmQiLCAi6K+35rGC5pyq6YCa6L+H5pys5Zyw6Lev5b6E5qCh6aqMIik7CiAgICAgICAgYXNzZXJ0X25lIShib2R5LCAibWlzc2luZyBYLVdCLVRhcmdldCIsICLor7fmsYLnvLrlsJHnm67moIflnLDlnYAiKTsKICAgICAgICBhc3NlcnRfbmUhKGJvZHksICJiYWQgWC1XQi1UYXJnZXQiLCAi6K+35rGC55uu5qCH5Zyw5Z2A5qC85byP6Z2e5rOVIik7CiAgICAgICAgYXNzZXJ0ISgKICAgICAgICAgICAgIWJvZHkuY29udGFpbnMoInRhcmdldCBpcyBub3QgYW4gYWxsb3dlZCBXb3JrQnVkZHkgY2hhdCBlbmRwb2ludCIpLAogICAgICAgICAgICAi6K+35rGC5pyq6YCa6L+H5pys5Zyw55uu5qCH5qCh6aqMOiB7Ym9keX0iCiAgICAgICAgKTsKICAgIH0KfQo=
+//! 本机 Node HTTPS 网络桥（Electron-as-Node）。
+//!
+//! Windows 上复用已安装 WorkBuddy 的 Node 运行时，提供可选的流式 HTTPS 传输。
+//! 运行时不同不代表请求身份、TLS 指纹或风控结果与官方客户端一致，也不能恢复
+//! 已被上游吊销的凭据；issue #11 仍需真实客户端复测。
+//!
+//! 桥只监听 127.0.0.1，父进程通过 stdin 传入临时密钥后才开始接收请求。
+//! 仅允许 `POST /v2/chat/completions` 转发到固定的 WorkBuddy 国内版 HTTPS
+//! chat 端点；内部目标头和调用密钥不会发给上游。
+//!
+//! 未安装 WorkBuddy、设置了出网代理或 `WB_SWITCH_DISABLE_NODE_BRIDGE` 时，
+//! 调用方使用 reqwest 直连。
+
+use std::path::PathBuf;
+use std::time::Duration;
+
+#[cfg(windows)]
+use crate::modules::edition::Edition;
+
+const READY_TIMEOUT: Duration = Duration::from_secs(12);
+
+/// Local capability returned only to the in-process proxy caller.
+pub struct BridgeInfo {
+    pub port: u16,
+    pub token: String,
+}
+
+struct Bridge {
+    port: u16,
+    token: String,
+    child: tokio::process::Child,
+    /// 父进程退出时管道关闭，脚本据此自行退出，避免留下孤儿进程。
+    _stdin: tokio::process::ChildStdin,
+}
+
+static BRIDGE: tokio::sync::Mutex<Option<Bridge>> = tokio::sync::Mutex::const_new(None);
+
+/// 取得桥的本地端口和临时调用密钥；不可用时返回 `None`（调用方退回直连）。
+pub async fn ensure() -> Option<BridgeInfo> {
+    if std::env::var_os("WB_SWITCH_DISABLE_NODE_BRIDGE").is_some() {
+        return None;
+    }
+    let mut guard = BRIDGE.lock().await;
+    if let Some(bridge) = guard.as_mut() {
+        match bridge.child.try_wait() {
+            Ok(None) => {
+                return Some(BridgeInfo {
+                    port: bridge.port,
+                    token: bridge.token.clone(),
+                });
+            }
+            _ => *guard = None,
+        }
+    }
+    match spawn().await {
+        Ok(bridge) => {
+            let info = BridgeInfo {
+                port: bridge.port,
+                token: bridge.token.clone(),
+            };
+            *guard = Some(bridge);
+            Some(info)
+        }
+        Err(error) => {
+            eprintln!("[网络桥] 启动官方运行时失败，退回 reqwest 直连: {error}");
+            None
+        }
+    }
+}
+
+async fn spawn() -> Result<Bridge, String> {
+    use tokio::io::AsyncWriteExt;
+
+    let exe = workbuddy_node_exe().ok_or_else(|| "未找到已安装的 WorkBuddy".to_string())?;
+    let script = ensure_script()?;
+    let token = uuid::Uuid::new_v4().simple().to_string();
+    let mut cmd = tokio::process::Command::new(&exe);
+    cmd.arg(&script)
+        .env("ELECTRON_RUN_AS_NODE", "1")
+        .env("ELECTRON_NO_ATTACH_CONSOLE", "1")
+        .stdin(std::process::Stdio::piped())
+        .stdout(std::process::Stdio::piped())
+        .stderr(std::process::Stdio::piped())
+        .kill_on_drop(true);
+    #[cfg(windows)]
+    {
+        cmd.creation_flags(0x0800_0000);
+    }
+    let mut child = cmd
+        .spawn()
+        .map_err(|e| format!("拉起网络桥进程失败: {e}"))?;
+    let mut stdin = child
+        .stdin
+        .take()
+        .ok_or_else(|| "网络桥没有 stdin".to_string())?;
+    stdin
+        .write_all(token.as_bytes())
+        .await
+        .map_err(|e| format!("初始化网络桥密钥失败: {e}"))?;
+    stdin
+        .write_all(b"\n")
+        .await
+        .map_err(|e| format!("初始化网络桥密钥失败: {e}"))?;
+    stdin
+        .flush()
+        .await
+        .map_err(|e| format!("初始化网络桥密钥失败: {e}"))?;
+    let stdout = child
+        .stdout
+        .take()
+        .ok_or_else(|| "网络桥没有 stdout".to_string())?;
+    let mut reader = tokio::io::BufReader::new(stdout);
+    let mut line = String::new();
+    let read = tokio::time::timeout(READY_TIMEOUT, read_line(&mut reader, &mut line)).await;
+    match read {
+        Ok(Ok(_)) => {}
+        Ok(Err(e)) => return Err(format!("读取网络桥端口失败: {e}")),
+        Err(_) => return Err("等待网络桥就绪超时".to_string()),
+    }
+    let parsed: serde_json::Value =
+        serde_json::from_str(line.trim()).map_err(|e| format!("网络桥端口不是 JSON: {e}"))?;
+    let port = parsed
+        .get("port")
+        .and_then(serde_json::Value::as_u64)
+        .filter(|p| *p > 0 && *p <= u16::MAX as u64)
+        .ok_or_else(|| "网络桥端口非法".to_string())? as u16;
+    Ok(Bridge {
+        port,
+        token,
+        child,
+        _stdin: stdin,
+    })
+}
+
+async fn read_line<R: tokio::io::AsyncBufRead + Unpin>(
+    reader: &mut R,
+    line: &mut String,
+) -> std::io::Result<usize> {
+    use tokio::io::AsyncBufReadExt;
+    reader.read_line(line).await
+}
+
+#[cfg(windows)]
+fn workbuddy_node_exe() -> Option<PathBuf> {
+    let exe = crate::modules::process::windows_workbuddy_exe_path_for(Edition::Domestic)?;
+    if exe
+        .file_name()
+        .and_then(|s| s.to_str())
+        .map(|name| name.eq_ignore_ascii_case("WorkBuddy-app.exe"))
+        .unwrap_or(false)
+        && exe.is_file()
+    {
+        return Some(exe);
+    }
+    if let Some(dir) = exe.parent() {
+        let app = dir.join("WorkBuddy-app.exe");
+        if app.is_file() {
+            return Some(app);
+        }
+    }
+    Some(exe)
+}
+
+#[cfg(not(windows))]
+fn workbuddy_node_exe() -> Option<PathBuf> {
+    None
+}
+
+fn script_path() -> PathBuf {
+    crate::modules::config::store_dir().join("node_bridge.cjs")
+}
+
+fn ensure_script() -> Result<PathBuf, String> {
+    let path = script_path();
+    if let Ok(existing) = std::fs::read_to_string(&path) {
+        if existing == BRIDGE_SCRIPT {
+            return Ok(path);
+        }
+    }
+    if let Some(parent) = path.parent() {
+        std::fs::create_dir_all(parent).map_err(|e| format!("创建网络桥脚本目录失败: {e}"))?;
+    }
+    std::fs::write(&path, BRIDGE_SCRIPT).map_err(|e| format!("写入网络桥脚本失败: {e}"))?;
+    Ok(path)
+}
+
+/// 转发器脚本：校验本地调用密钥和固定 chat 目标后，使用 Node 原生 `https`
+/// 栈流式转发。不读磁盘、不执行外部命令。
+const BRIDGE_SCRIPT: &str = r#"'use strict';
+const crypto = require('node:crypto');
+const http = require('node:http');
+const https = require('node:https');
+
+const agent = new https.Agent({
+  keepAlive: true,
+  maxSockets: 64,
+  minVersion: 'TLSv1.2',
+});
+
+function stripHopByHop(headers) {
+  for (const key of [
+    'x-wb-target',
+    'x-wb-bridge-token',
+    'host',
+    'connection',
+    'proxy-connection',
+    'keep-alive',
+    'upgrade',
+    'transfer-encoding',
+    'te',
+    'trailer',
+  ]) {
+    delete headers[key];
+  }
+  return headers;
+}
+
+let bridgeToken;
+const server = http.createServer((req, res) => {
+  const supplied = req.headers['x-wb-bridge-token'];
+  if (typeof supplied !== 'string') {
+    res.writeHead(403, { 'content-type': 'text/plain' });
+    res.end('forbidden');
+    return;
+  }
+  const suppliedBytes = Buffer.from(supplied);
+  const expectedBytes = Buffer.from(bridgeToken);
+  if (suppliedBytes.length !== expectedBytes.length ||
+      !crypto.timingSafeEqual(suppliedBytes, expectedBytes)) {
+    res.writeHead(403, { 'content-type': 'text/plain' });
+    res.end('forbidden');
+    return;
+  }
+  if (req.method !== 'POST' || req.url !== '/v2/chat/completions') {
+    res.writeHead(404, { 'content-type': 'text/plain' });
+    res.end('not found');
+    return;
+  }
+
+  const target = req.headers['x-wb-target'];
+  if (typeof target !== 'string') {
+    res.writeHead(400, { 'content-type': 'text/plain' });
+    res.end('missing X-WB-Target');
+    return;
+  }
+  if (target !== 'https://www.workbuddy.cn/v2/chat/completions') {
+    res.writeHead(403, { 'content-type': 'text/plain' });
+    res.end('target is not an allowed WorkBuddy chat endpoint');
+    return;
+  }
+
+  const headers = stripHopByHop({ ...req.headers });
+  let downstreamClosed = false;
+  let upstreamResponse;
+  const downstreamUnavailable = () =>
+    downstreamClosed || req.aborted || res.destroyed || res.writableEnded;
+  const onUpstreamError = (error) => {
+    if (downstreamUnavailable()) return;
+    if (res.headersSent) {
+      res.destroy();
+      return;
+    }
+    res.writeHead(502, { 'content-type': 'application/json' });
+    try {
+      res.end(JSON.stringify({ error: String((error && (error.message || error)) || error) }));
+    } catch {}
+  };
+  const upstream = https.request(
+    {
+      protocol: 'https:',
+      hostname: 'www.workbuddy.cn',
+      port: 443,
+      path: '/v2/chat/completions',
+      method: 'POST',
+      headers,
+      agent,
+    },
+    (upstreamRes) => {
+      upstreamResponse = upstreamRes;
+      upstreamRes.on('error', onUpstreamError);
+      if (downstreamUnavailable()) {
+        upstreamRes.destroy();
+        return;
+      }
+      const out = { ...upstreamRes.headers };
+      delete out['transfer-encoding'];
+      delete out['connection'];
+      delete out['keep-alive'];
+      res.writeHead(upstreamRes.statusCode || 502, out);
+      upstreamRes.pipe(res);
+    },
+  );
+  const cancelUpstream = () => {
+    if (downstreamClosed) return;
+    downstreamClosed = true;
+    req.unpipe(upstream);
+    if (upstreamResponse) {
+      upstreamResponse.unpipe(res);
+      upstreamResponse.destroy();
+    }
+    upstream.destroy();
+  };
+  res.on('close', () => {
+    if (!res.writableFinished) cancelUpstream();
+  });
+  req.on('aborted', cancelUpstream);
+  req.on('error', cancelUpstream);
+  upstream.setTimeout(600000, () => upstream.destroy(new Error('upstream timeout')));
+  upstream.on('error', onUpstreamError);
+  req.pipe(upstream);
+});
+
+server.on('error', (error) => {
+  try { process.stderr.write(String(error) + '\n'); } catch {}
+  process.exit(1);
+});
+
+let bootstrap = '';
+let started = false;
+process.stdin.setEncoding('utf8');
+process.stdin.on('data', (chunk) => {
+  if (started) return;
+  bootstrap += chunk;
+  const newline = bootstrap.indexOf('\n');
+  if (newline === -1) {
+    if (bootstrap.length > 128) process.exit(1);
+    return;
+  }
+  const token = bootstrap.slice(0, newline).trim();
+  if (!/^[a-f0-9]{32}$/.test(token)) process.exit(1);
+  bootstrap = '';
+  started = true;
+  bridgeToken = token;
+  server.listen(0, '127.0.0.1', () => {
+    process.stdout.write(JSON.stringify({ port: server.address().port }) + '\n');
+  });
+});
+
+// 父进程（wb-switch）退出后 stdin 会关闭，桥随之退出，避免孤儿进程。
+process.stdin.on('end', () => process.exit(0));
+process.stdin.on('error', () => process.exit(0));
+"#;
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn bridge_script_authenticates_and_restricts_targets() {
+        assert!(BRIDGE_SCRIPT.contains("X-WB-Target"));
+        assert!(BRIDGE_SCRIPT.contains("x-wb-bridge-token"));
+        assert!(BRIDGE_SCRIPT.contains("crypto.timingSafeEqual"));
+        assert!(BRIDGE_SCRIPT.contains("www.workbuddy.cn"));
+        assert!(BRIDGE_SCRIPT.contains("/v2/chat/completions"));
+        assert!(BRIDGE_SCRIPT.contains("https.request"));
+        assert!(!BRIDGE_SCRIPT.contains("/__health"));
+        assert!(!BRIDGE_SCRIPT.contains("child_process"));
+    }
+
+    /// 真机冒烟：需要本机安装 WorkBuddy。默认忽略：
+    /// `cargo test -p wb-switch-core --lib node_bridge -- --ignored --nocapture`
+    #[tokio::test]
+    #[ignore]
+    async fn bridge_forwards_https_request() {
+        let bridge = ensure().await.expect("网络桥应能启动");
+        let client = reqwest::Client::builder()
+            .no_proxy()
+            .timeout(Duration::from_secs(30))
+            .build()
+            .expect("client");
+        let resp = client
+            .post(format!(
+                "http://127.0.0.1:{}/v2/chat/completions",
+                bridge.port
+            ))
+            .header(
+                "X-WB-Target",
+                "https://www.workbuddy.cn/v2/chat/completions",
+            )
+            .header("X-WB-Bridge-Token", &bridge.token)
+            .json(&serde_json::json!({"model":"","messages":[],"stream":false}))
+            .send()
+            .await
+            .expect("bridge request");
+        let status = resp.status();
+        let body = resp.text().await.unwrap_or_default();
+        eprintln!("[网络桥] smoke status={status}");
+        assert_ne!(body, "forbidden", "请求未通过本地密钥校验");
+        assert_ne!(body, "not found", "请求未通过本地路径校验");
+        assert_ne!(body, "missing X-WB-Target", "请求缺少目标地址");
+        assert_ne!(body, "bad X-WB-Target", "请求目标地址格式非法");
+        assert!(
+            !body.contains("target is not an allowed WorkBuddy chat endpoint"),
+            "请求未通过本地目标校验: {body}"
+        );
+    }
+}

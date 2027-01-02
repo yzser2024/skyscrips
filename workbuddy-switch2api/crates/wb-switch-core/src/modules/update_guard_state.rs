@@ -1,1 +1,85 @@
-Ly8hIFB1cmUgdXBkYXRlLWd1YXJkIGhlYWx0aCBjYWxjdWxhdGlvbi4gTm8gcmVnaXN0cnksIEFDTCBvciBjbGllbnQgYWNjZXNzLgoKcHViKGNyYXRlKSBmbiBmdWxseV9kaXNhYmxlZCgKICAgIGVudl9kaXNhYmxlZDogYm9vbCwKICAgIGluc3RhbGxzX25lZWRpbmdfcGF0Y2g6IHUzMiwKICAgIGNhY2hlX2Zyb3plbjogYm9vbCwKICAgIGNhY2hlX2FjdGl2ZTogYm9vbCwKICAgIGhhc19pbnN0YWxsczogYm9vbCwKKSAtPiBib29sIHsKICAgIGVudl9kaXNhYmxlZCAmJiBpbnN0YWxsc19uZWVkaW5nX3BhdGNoID09IDAgJiYgY2FjaGVfZnJvemVuICYmICFjYWNoZV9hY3RpdmUgJiYgaGFzX2luc3RhbGxzCn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIGRpc2FibGVkX3JlcXVpcmVzX2V2ZXJ5X3Byb3RlY3Rpb25fbGF5ZXJfYW5kX25vX2FjdGl2ZV9wYWNrYWdlKCkgewogICAgICAgIC8vIExpdGVyYWwgZXhwZWN0YXRpb25zOiBlYWNoIG5lY2Vzc2FyeSBjb25kaXRpb24gaXMgaW5kZXBlbmRlbnRseSBhYnNlbnQuCiAgICAgICAgZm9yIChuYW1lLCBlbnZfZGlzYWJsZWQsIHVucGF0Y2hlZCwgZnJvemVuLCBhY3RpdmUsIGluc3RhbGxlZCwgZXhwZWN0ZWQpIGluIFsKICAgICAgICAgICAgKCJjb21wbGV0ZSBwcm90ZWN0aW9uIiwgdHJ1ZSwgMCwgdHJ1ZSwgZmFsc2UsIHRydWUsIHRydWUpLAogICAgICAgICAgICAoCiAgICAgICAgICAgICAgICAidXBkYXRlIHNvdXJjZSBpcyBub3QgYmxhY2tob2xlZCIsCiAgICAgICAgICAgICAgICBmYWxzZSwKICAgICAgICAgICAgICAgIDAsCiAgICAgICAgICAgICAgICB0cnVlLAogICAgICAgICAgICAgICAgZmFsc2UsCiAgICAgICAgICAgICAgICB0cnVlLAogICAgICAgICAgICAgICAgZmFsc2UsCiAgICAgICAgICAgICksCiAgICAgICAgICAgICgKICAgICAgICAgICAgICAgICJvbmUgaW5zdGFsbCBzdGlsbCBwZXJtaXRzIHN0YXJ0dXAgdXBkYXRlIiwKICAgICAgICAgICAgICAgIHRydWUsCiAgICAgICAgICAgICAgICAxLAogICAgICAgICAgICAgICAgdHJ1ZSwKICAgICAgICAgICAgICAgIGZhbHNlLAogICAgICAgICAgICAgICAgdHJ1ZSwKICAgICAgICAgICAgICAgIGZhbHNlLAogICAgICAgICAgICApLAogICAgICAgICAgICAoCiAgICAgICAgICAgICAgICAic2V2ZXJhbCBpbnN0YWxscyBzdGlsbCBuZWVkIHBhdGNoaW5nIiwKICAgICAgICAgICAgICAgIHRydWUsCiAgICAgICAgICAgICAgICAzLAogICAgICAgICAgICAgICAgdHJ1ZSwKICAgICAgICAgICAgICAgIGZhbHNlLAogICAgICAgICAgICAgICAgdHJ1ZSwKICAgICAgICAgICAgICAgIGZhbHNlLAogICAgICAgICAgICApLAogICAgICAgICAgICAoCiAgICAgICAgICAgICAgICAic3RhZ2luZyBkaXJlY3RvcnkgaXMgd3JpdGFibGUiLAogICAgICAgICAgICAgICAgdHJ1ZSwKICAgICAgICAgICAgICAgIDAsCiAgICAgICAgICAgICAgICBmYWxzZSwKICAgICAgICAgICAgICAgIGZhbHNlLAogICAgICAgICAgICAgICAgdHJ1ZSwKICAgICAgICAgICAgICAgIGZhbHNlLAogICAgICAgICAgICApLAogICAgICAgICAgICAoCiAgICAgICAgICAgICAgICAiYWN0aXZlIGluc3RhbGxlciByZW1haW5zIGRlc3BpdGUgZnJlZXplIiwKICAgICAgICAgICAgICAgIHRydWUsCiAgICAgICAgICAgICAgICAwLAogICAgICAgICAgICAgICAgdHJ1ZSwKICAgICAgICAgICAgICAgIHRydWUsCiAgICAgICAgICAgICAgICB0cnVlLAogICAgICAgICAgICAgICAgZmFsc2UsCiAgICAgICAgICAgICksCiAgICAgICAgICAgICgKICAgICAgICAgICAgICAgICJubyBpbnN0YWxsYXRpb24gd2FzIGRpc2NvdmVyZWQiLAogICAgICAgICAgICAgICAgdHJ1ZSwKICAgICAgICAgICAgICAgIDAsCiAgICAgICAgICAgICAgICB0cnVlLAogICAgICAgICAgICAgICAgZmFsc2UsCiAgICAgICAgICAgICAgICBmYWxzZSwKICAgICAgICAgICAgICAgIGZhbHNlLAogICAgICAgICAgICApLAogICAgICAgICAgICAoImFsbCBsYXllcnMgYWJzZW50IiwgZmFsc2UsIDIsIGZhbHNlLCB0cnVlLCBmYWxzZSwgZmFsc2UpLAogICAgICAgIF0gewogICAgICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICAgICAgZnVsbHlfZGlzYWJsZWQoZW52X2Rpc2FibGVkLCB1bnBhdGNoZWQsIGZyb3plbiwgYWN0aXZlLCBpbnN0YWxsZWQpLAogICAgICAgICAgICAgICAgZXhwZWN0ZWQsCiAgICAgICAgICAgICAgICAie25hbWV9IiwKICAgICAgICAgICAgKTsKICAgICAgICB9CiAgICB9Cn0K
+//! Pure update-guard health calculation. No registry, ACL or client access.
+
+pub(crate) fn fully_disabled(
+    env_disabled: bool,
+    installs_needing_patch: u32,
+    cache_frozen: bool,
+    cache_active: bool,
+    has_installs: bool,
+) -> bool {
+    env_disabled && installs_needing_patch == 0 && cache_frozen && !cache_active && has_installs
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn disabled_requires_every_protection_layer_and_no_active_package() {
+        // Literal expectations: each necessary condition is independently absent.
+        for (name, env_disabled, unpatched, frozen, active, installed, expected) in [
+            ("complete protection", true, 0, true, false, true, true),
+            (
+                "update source is not blackholed",
+                false,
+                0,
+                true,
+                false,
+                true,
+                false,
+            ),
+            (
+                "one install still permits startup update",
+                true,
+                1,
+                true,
+                false,
+                true,
+                false,
+            ),
+            (
+                "several installs still need patching",
+                true,
+                3,
+                true,
+                false,
+                true,
+                false,
+            ),
+            (
+                "staging directory is writable",
+                true,
+                0,
+                false,
+                false,
+                true,
+                false,
+            ),
+            (
+                "active installer remains despite freeze",
+                true,
+                0,
+                true,
+                true,
+                true,
+                false,
+            ),
+            (
+                "no installation was discovered",
+                true,
+                0,
+                true,
+                false,
+                false,
+                false,
+            ),
+            ("all layers absent", false, 2, false, true, false, false),
+        ] {
+            assert_eq!(
+                fully_disabled(env_disabled, unpatched, frozen, active, installed),
+                expected,
+                "{name}",
+            );
+        }
+    }
+}

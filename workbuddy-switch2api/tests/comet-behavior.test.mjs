@@ -1,1 +1,50 @@
-aW1wb3J0IGFzc2VydCBmcm9tICdub2RlOmFzc2VydC9zdHJpY3QnOwppbXBvcnQgdGVzdCBmcm9tICdub2RlOnRlc3QnOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICd2aXRlJzsKCmNvbnN0IHsgbW9kdWxlOiBiZWhhdmlvciB9ID0gYXdhaXQgcnVubmVySW1wb3J0KCcuL3NyYy9saWIvY29tZXQtYmVoYXZpb3IudHMnLCB7IGNvbmZpZ0ZpbGU6IGZhbHNlIH0pOwpjb25zdCB7IHJlYWN0aW9uUmVtYWluaW5nLCBoYXNSZWNlbnRBZ2VudEFjdGl2aXR5LCBjb21ldE1vb2QsIGFnZW50TW9vZCwgQUdFTlRfUkVBQ1RJT05fTVMgfSA9IGJlaGF2aW9yOwpjb25zdCBpZGxlID0geyBkcmFnZ2luZzogZmFsc2UsIGludGVyYWN0aW9uOiBudWxsLCByZWFjdGlvbjogbnVsbCwgc2xlZXBpbmc6IGZhbHNlLCBhY3RpdmU6IGZhbHNlLCBzdHJldGNoaW5nOiBmYWxzZSB9OwoKdGVzdCgndGFzayByZWFjdGlvbnMgdXNlIGV2ZW50IHRpbWUgYW5kIG5ldmVyIHJlcGxheSBvbGQsIGZ1dHVyZSwgb3IgaW52YWxpZCBldmVudHMnLCAoKSA9PiB7CiAgY29uc3Qgbm93ID0gMTAwXzAwMDsKICBhc3NlcnQuZXF1YWwocmVhY3Rpb25SZW1haW5pbmcobm93IC0gMjAwMCwgQUdFTlRfUkVBQ1RJT05fTVMsIG5vdyksIDY1MDApOwogIGZvciAoY29uc3QgYXQgb2YgWzAsIE5hTiwgSW5maW5pdHksIG5vdyArIDEsIG5vdyAtIEFHRU5UX1JFQUNUSU9OX01TLCBub3cgLSA5MF8wMDBdKSB7CiAgICBhc3NlcnQuZXF1YWwocmVhY3Rpb25SZW1haW5pbmcoYXQsIEFHRU5UX1JFQUNUSU9OX01TLCBub3cpLCAwKTsKICB9CiAgZm9yIChjb25zdCBkdXJhdGlvbiBvZiBbTmFOLCBJbmZpbml0eSwgLTEsIDBdKSBhc3NlcnQuZXF1YWwocmVhY3Rpb25SZW1haW5pbmcobm93LCBkdXJhdGlvbiwgbm93KSwgMCk7Cn0pOwoKdGVzdCgncmVjZW50IGxvZyBhY3Rpdml0eSBleHBpcmVzIGFuZCBtaXNzaW5nIGNvdW50cyBjYW5ub3Qga2VlcCBhIHBldCB3b3JraW5nJywgKCkgPT4gewogIGFzc2VydC5lcXVhbChoYXNSZWNlbnRBZ2VudEFjdGl2aXR5KDEwXzAwMCwgW3sgYWN0aXZlOiAxIH1dLCA5OV85OTkpLCB0cnVlKTsKICBhc3NlcnQuZXF1YWwoaGFzUmVjZW50QWdlbnRBY3Rpdml0eSgxMF8wMDAsIFt7IGFjdGl2ZTogMSB9XSwgMTAwXzAwMCksIGZhbHNlKTsKICBhc3NlcnQuZXF1YWwoaGFzUmVjZW50QWdlbnRBY3Rpdml0eSgxMF8wMDAsIFt7IGFjdGl2ZTogMCB9LCB7IGFjdGl2ZTogTmFOIH0sIHsgYWN0aXZlOiBJbmZpbml0eSB9XSwgMjBfMDAwKSwgZmFsc2UpOwogIGFzc2VydC5lcXVhbChoYXNSZWNlbnRBZ2VudEFjdGl2aXR5KDIwXzAwMSwgW3sgYWN0aXZlOiAxIH1dLCAyMF8wMDApLCBmYWxzZSk7Cn0pOwoKdGVzdCgnY2FycnlpbmcgdGFrZXMgcHJpb3JpdHkgb3ZlciBpbnRlcmFjdGlvbnMsIHRhc2sgcmVhY3Rpb25zLCBhbmQgc2xlZXAnLCAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKGNvbWV0TW9vZCh7IC4uLmlkbGUsIGRyYWdnaW5nOiB0cnVlLCBpbnRlcmFjdGlvbjogJ2VhdCcsIHJlYWN0aW9uOiAnYWxlcnQnLCBzbGVlcGluZzogdHJ1ZSwgYWN0aXZlOiB0cnVlIH0pLCAnY2FycmllZCcpOwp9KTsKCnRlc3QoJ2NhcmUgaW50ZXJydXB0cyB0YXNrIHJlYWN0aW9ucyB3aXRob3V0IHJlcGxhY2luZyB0aGUgdW5kZXJseWluZyB0YXNrIHN0YXRlJywgKCkgPT4gewogIGNvbnN0IHdhdGNoaW5nID0geyAuLi5pZGxlLCBhY3RpdmU6IHRydWUgfTsKICBhc3NlcnQuZXF1YWwoY29tZXRNb29kKHsgLi4ud2F0Y2hpbmcsIHJlYWN0aW9uOiBhZ2VudE1vb2QoJ2Vycm9yJyksIGludGVyYWN0aW9uOiAncGxheScgfSksICdwbGF5Jyk7CiAgYXNzZXJ0LmVxdWFsKGNvbWV0TW9vZCh7IC4uLndhdGNoaW5nLCByZWFjdGlvbjogYWdlbnRNb29kKCdlcnJvcicpIH0pLCAnYWxlcnQnKTsKICBhc3NlcnQuZXF1YWwoY29tZXRNb29kKHdhdGNoaW5nKSwgJ3dvcmtpbmcnKTsKfSk7Cgp0ZXN0KCdjb21wbGV0aW9uIGFuZCBlcnJvcnMgdGVtcG9yYXJpbHkgaW50ZXJydXB0IGEgbmFwLCB0aGVuIHJlc3RvcmUgaXQnLCAoKSA9PiB7CiAgY29uc3QgbmFwID0geyAuLi5pZGxlLCBzbGVlcGluZzogdHJ1ZSwgYWN0aXZlOiB0cnVlIH07CiAgYXNzZXJ0LmVxdWFsKGNvbWV0TW9vZCh7IC4uLm5hcCwgcmVhY3Rpb246IGFnZW50TW9vZCgnY29tcGxldGUnKSB9KSwgJ2hhcHB5Jyk7CiAgYXNzZXJ0LmVxdWFsKGNvbWV0TW9vZCh7IC4uLm5hcCwgcmVhY3Rpb246IGFnZW50TW9vZCgncmVwbHknKSB9KSwgJ2hhcHB5Jyk7CiAgYXNzZXJ0LmVxdWFsKGNvbWV0TW9vZCh7IC4uLm5hcCwgcmVhY3Rpb246IGFnZW50TW9vZCgnZXJyb3InKSB9KSwgJ2FsZXJ0Jyk7CiAgYXNzZXJ0LmVxdWFsKGNvbWV0TW9vZCh7IC4uLm5hcCwgcmVhY3Rpb246IGFnZW50TW9vZCgnY2FuY2VsbGVkJykgfSksICdhbGVydCcpOwogIGFzc2VydC5lcXVhbChjb21ldE1vb2QobmFwKSwgJ3NsZWVwJyk7Cn0pOwoKdGVzdCgnaWRsZSBzdHJldGNoZXMgbmV2ZXIgZGlzcGxhY2Ugc2xlZXAgb3IgcmVjZW50IGFnZW50IGFjdGl2aXR5JywgKCkgPT4gewogIGFzc2VydC5lcXVhbChjb21ldE1vb2QoeyAuLi5pZGxlLCBzdHJldGNoaW5nOiB0cnVlIH0pLCAnc3RyZXRjaCcpOwogIGFzc2VydC5lcXVhbChjb21ldE1vb2QoeyAuLi5pZGxlLCBzdHJldGNoaW5nOiB0cnVlLCBhY3RpdmU6IHRydWUgfSksICd3b3JraW5nJyk7CiAgYXNzZXJ0LmVxdWFsKGNvbWV0TW9vZCh7IC4uLmlkbGUsIHN0cmV0Y2hpbmc6IHRydWUsIHNsZWVwaW5nOiB0cnVlIH0pLCAnc2xlZXAnKTsKICBhc3NlcnQuZXF1YWwoY29tZXRNb29kKGlkbGUpLCAnYXdha2UnKTsKfSk7Cg==
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { runnerImport } from 'vite';
+
+const { module: behavior } = await runnerImport('./src/lib/comet-behavior.ts', { configFile: false });
+const { reactionRemaining, hasRecentAgentActivity, cometMood, agentMood, AGENT_REACTION_MS } = behavior;
+const idle = { dragging: false, interaction: null, reaction: null, sleeping: false, active: false, stretching: false };
+
+test('task reactions use event time and never replay old, future, or invalid events', () => {
+  const now = 100_000;
+  assert.equal(reactionRemaining(now - 2000, AGENT_REACTION_MS, now), 6500);
+  for (const at of [0, NaN, Infinity, now + 1, now - AGENT_REACTION_MS, now - 90_000]) {
+    assert.equal(reactionRemaining(at, AGENT_REACTION_MS, now), 0);
+  }
+  for (const duration of [NaN, Infinity, -1, 0]) assert.equal(reactionRemaining(now, duration, now), 0);
+});
+
+test('recent log activity expires and missing counts cannot keep a pet working', () => {
+  assert.equal(hasRecentAgentActivity(10_000, [{ active: 1 }], 99_999), true);
+  assert.equal(hasRecentAgentActivity(10_000, [{ active: 1 }], 100_000), false);
+  assert.equal(hasRecentAgentActivity(10_000, [{ active: 0 }, { active: NaN }, { active: Infinity }], 20_000), false);
+  assert.equal(hasRecentAgentActivity(20_001, [{ active: 1 }], 20_000), false);
+});
+
+test('carrying takes priority over interactions, task reactions, and sleep', () => {
+  assert.equal(cometMood({ ...idle, dragging: true, interaction: 'eat', reaction: 'alert', sleeping: true, active: true }), 'carried');
+});
+
+test('care interrupts task reactions without replacing the underlying task state', () => {
+  const watching = { ...idle, active: true };
+  assert.equal(cometMood({ ...watching, reaction: agentMood('error'), interaction: 'play' }), 'play');
+  assert.equal(cometMood({ ...watching, reaction: agentMood('error') }), 'alert');
+  assert.equal(cometMood(watching), 'working');
+});
+
+test('completion and errors temporarily interrupt a nap, then restore it', () => {
+  const nap = { ...idle, sleeping: true, active: true };
+  assert.equal(cometMood({ ...nap, reaction: agentMood('complete') }), 'happy');
+  assert.equal(cometMood({ ...nap, reaction: agentMood('reply') }), 'happy');
+  assert.equal(cometMood({ ...nap, reaction: agentMood('error') }), 'alert');
+  assert.equal(cometMood({ ...nap, reaction: agentMood('cancelled') }), 'alert');
+  assert.equal(cometMood(nap), 'sleep');
+});
+
+test('idle stretches never displace sleep or recent agent activity', () => {
+  assert.equal(cometMood({ ...idle, stretching: true }), 'stretch');
+  assert.equal(cometMood({ ...idle, stretching: true, active: true }), 'working');
+  assert.equal(cometMood({ ...idle, stretching: true, sleeping: true }), 'sleep');
+  assert.equal(cometMood(idle), 'awake');
+});

@@ -1,1 +1,92 @@
-IyBzeW50YXg9ZG9ja2VyL2RvY2tlcmZpbGU6MQojCiMgd2Itc3dpdGNoIOWuueWZqOmVnOWDj++8muWPqui3kSB3ZWJ1aSArIEFQSSDlj43ku6Pov5nmnaHjgIzluLjpqbvjgI3pgJrpgZPjgIIKIwojIOS4uuS7gOS5iOWIhuS4ieS4qumYtuaute+8mgojICAgMSkg5YmN56uv5b+F6aG75YWI5p6E5bu65aW9IOKAlOKAlCBgd2Itc3dpdGNoLXNlcnZlcmAg55SoIHJ1c3QtZW1iZWQg5oqKIGBkaXN0L2Ag57yW6L+b5LqM6L+b5Yi277yMCiMgICAgICDnvJbor5HpgqPkuIDliLsgZGlzdCDlv4Xpobvlt7Lnu4/lrZjlnKjvvIhgI1tmb2xkZXIgPSAiLi4vLi4vZGlzdC8iXWDvvInjgIIKIyAgIDIpIFJ1c3Qg56uv5Y+q6ZyA6KaBIGB3Yi1zd2l0Y2gtc2VydmVyYCDov5nkuKogY3JhdGXvvIjmoYzpnaLnq68gc3JjLXRhdXJpIOimgSBHVUkg5L6d6LWW77yMCiMgICAgICDlnKggTGludXgg5LiK57yW6K+R5a6D5b6X6KOF5LiA5pW05aWXIHdlYmtpdDJndGvvvIzlrrnlmajph4zlrozlhajkuI3pnIDopoHvvInjgIIKIyAgIDMpIOi/kOihjOmYtuauteWPquW4puS6jOi/m+WItiArIENBIOivgeS5pu+8jOmVnOWDj+Wwj+OAgeaUu+WHu+mdouWwj+OAggojCiMg5Lik5Liq5Z+656GA6ZWc5YOP5YGa5oiQIEFSR++8jOaWueS+v+aNouWbveWGhemVnOWDj+a6kO+8jOS5n+aWueS+v+acrOWcsOWcqOaLieS4jeWIsOafkOS4qiB0YWcg5pe25o2i5LiA57uE6YWN5a+555qECiMg77yI4pqg77iPIOaehOW7uumVnOWDj+S4jui/kOihjOmVnOWDj+eahOWPkeihjOeJiCoq5b+F6aG76YWN5a+5KirvvJp0cml4aWUg55qEIGdsaWJjIDIuNDEg57yW5Ye65p2l55qE5LqM6L+b5Yi2CiMgICDkuKLov5sgYm9va3dvcm3vvIgyLjM277yJ5Lya6LeR5LiN6LW35p2l77yJ44CCCkFSRyBSVVNUX0lNQUdFPXJ1c3Q6MS1ib29rd29ybQpBUkcgUlVOVElNRV9JTUFHRT1kZWJpYW46Ym9va3dvcm0tc2xpbQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyDpmLbmrrUgMe+8muaehOW7uuWJjeerrwojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpGUk9NIG5vZGU6MjItYm9va3dvcm0tc2xpbSBBUyBmcm9udGVuZApXT1JLRElSIC9hcHAKCiMg5YWI5Y+q5ou35riF5Y2V77yM6K6pIG5wbSBjaSDov5nkuIDlsYLog73ooqvnvJPlrZjkvY/vvIjmupDnoIHmlLnliqjkuI3kvJrorqnlroPlpLHmlYjvvIkKQ09QWSBwYWNrYWdlLmpzb24gcGFja2FnZS1sb2NrLmpzb24gLi8KUlVOIG5wbSBjaSAtLW5vLWF1ZGl0IC0tbm8tZnVuZAoKQ09QWSAuIC4KUlVOIG5wbSBydW4gYnVpbGQKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMg6Zi25q61IDLvvJrmnoTlu7rlkI7nq6/kuozov5vliLYKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KRlJPTSAke1JVU1RfSU1BR0V9IEFTIGJhY2tlbmQKV09SS0RJUiAvYXBwCgojIOWPqumcgOimgea6kOeggSArIOS+nei1lua4heWNle+8jOWFt+S9k+aLt+S7gOS5iOS6pOe7mSAuZG9ja2VyaWdub3JlIOWGs+WumgpDT1BZIC4gLgoKIyDwn5S0IGRpc3Qg55So6Zi25q61IDEg55qE5Lqn54mp6KaG55uW5o6J77yILmRvY2tlcmlnbm9yZSDlt7LmjpLpmaTlrr/kuLvmnLrnmoQgZGlzdO+8iQpDT1BZIC0tZnJvbT1mcm9udGVuZCAvYXBwL2Rpc3QgLi9kaXN0CgojIGNhcmdvIOeahCByZWdpc3RyeSDkuI4gdGFyZ2V0IOmDveaMguaIkOe8k+WtmO+8jOS6jOasoeaehOW7uuW/q+W+iOWkmuOAggojIGBjcGAg5b+F6aG75YaZ5Zyo5ZCM5LiA5LiqIFJVTiDph4wg4oCU4oCUIGNhY2hlIG1vdW50IOWPquWcqOi/measoSBSVU4g5pyf6Ze05a2Y5Zyo44CCClJVTiAtLW1vdW50PXR5cGU9Y2FjaGUsdGFyZ2V0PS91c3IvbG9jYWwvY2FyZ28vcmVnaXN0cnkgXAogICAgLS1tb3VudD10eXBlPWNhY2hlLHRhcmdldD0vYXBwL3RhcmdldCBcCiAgICBjYXJnbyBidWlsZCAtLXJlbGVhc2UgLXAgd2Itc3dpdGNoLXNlcnZlciBcCiAgICAmJiBjcCB0YXJnZXQvcmVsZWFzZS93Yi1zd2l0Y2ggL3Vzci9sb2NhbC9iaW4vd2Itc3dpdGNoCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIOmYtuautSAz77ya6L+Q6KGMCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCkZST00gJHtSVU5USU1FX0lNQUdFfQoKIyBjYS1jZXJ0aWZpY2F0ZXPvvJpydXN0bHMg6KaB5qCh6aqM5LiK5ri46K+B5LmmCiMgdHpkYXRh77ya562+5YiwIC8g6Ieq5Yqo6L2u5o2i5oyJ5pys5Zyw5pe26Ze0566X77yM5a655Zmo6buY6K6kIFVUQyDkvJrlt64gOCDlsI/ml7YKUlVOIGFwdC1nZXQgdXBkYXRlIFwKICAgICYmIGFwdC1nZXQgaW5zdGFsbCAteSAtLW5vLWluc3RhbGwtcmVjb21tZW5kcyBjYS1jZXJ0aWZpY2F0ZXMgdHpkYXRhIFwKICAgICYmIHJtIC1yZiAvdmFyL2xpYi9hcHQvbGlzdHMvKgoKIyDpnZ4gcm9vdCDov5DooYzjgIJVSUQg5Zu65a6aIDEwMDAw77yM5pa55L6/55SoIGJpbmQgbW91bnQg5pe25a+56b2Q5bGe5Li744CCClJVTiB1c2VyYWRkIC0tdWlkIDEwMDAwIC0tY3JlYXRlLWhvbWUgLS1zaGVsbCAvdXNyL3NiaW4vbm9sb2dpbiB3YnN3aXRjaAoKQ09QWSAtLWZyb209YmFja2VuZCAvdXNyL2xvY2FsL2Jpbi93Yi1zd2l0Y2ggL3Vzci9sb2NhbC9iaW4vd2Itc3dpdGNoCgojIOaVsOaNruWFqOiQvei/memHjO+8iGFjY291bnRzLmpzb24gLyBwcm94eS5qc29uIC8gcHJveHktdXNhZ2UuanNvbiDigKbvvInvvIzmjILljbflh7rmnaXljbPlj6/mjIHkuYXljJYKUlVOIG1rZGlyIC1wIC9kYXRhICYmIGNob3duIC1SIHdic3dpdGNoOndic3dpdGNoIC9kYXRhClZPTFVNRSBbIi9kYXRhIl0KClVTRVIgd2Jzd2l0Y2gKV09SS0RJUiAvaG9tZS93YnN3aXRjaAoKIyDorqkgY29yZSDmiormiYDmnInmlbDmja7nm67lvZXmjIfliLAgL2RhdGEvLndiLXN3aXRjaOOAggojIOi/meWwseaYr+mAiSBXQl9TV0lUQ0hfSE9NRV9PVkVSUklERSDogIzkuI3mmK8gSE9NRSDnmoTljp/lm6DvvJrlroPnu5XlvIAgZGlyczo6aG9tZV9kaXIoKQojIOeahOW5s+WPsOW3ruW8gu+8jOS4gOS4quWPmOmHj+euoeS9j+WFqOmDqOi3r+W+hOOAggpFTlYgV0JfU1dJVENIX0hPTUVfT1ZFUlJJREU9L2RhdGEgXAogICAgV0JfU1dJVENIX0hPU1Q9MC4wLjAuMCBcCiAgICBXQl9TV0lUQ0hfUE9SVD01Nzg5MCBcCiAgICBUWj1Bc2lhL1NoYW5naGFpCgojIDU3ODkwID0gd2VidWnvvJs3ODYzIC8gNzg2NCA9IOWbveWGheeJiCAvIOWbvemZheeJiCBBUEkg5Y+N5LujCiMg4pqg77iPIOWPjeS7o+mCo+S4pOS4queahOebkeWQrOWcsOWdgOWcqCB3ZWJ1aSDph4zphY3vvIzpu5jorqTmmK8gMTI3LjAuMC4xOjc4Nlgg4oCU4oCUIOaDs+WcqOWuueWZqOWkluiuv+mXru+8jAojICAgIOimgeaUueaIkCAwLjAuMC4wOjc4NljvvIjop4EgZG9jcy9ET0NLRVIubWTvvInjgIIKRVhQT1NFIDU3ODkwIDc4NjMgNzg2NAoKIyDnlKggYmFzaCDnmoQgL2Rldi90Y3Ag5o6i5rS777yM55yB5b6X5Li65LqGIGhlYWx0aGNoZWNrIOWGjeijhSBjdXJs44CCCiMg5o6i55qE5piv6Z2Z5oCB6aaW6aG177yI5LiN6ZyA6KaB5Y+j5Luk77yJ77yM5pyJ5ZON5bqU5bCx566X5rS7552A44CCCkhFQUxUSENIRUNLIC0taW50ZXJ2YWw9MzBzIC0tdGltZW91dD01cyAtLXN0YXJ0LXBlcmlvZD0xMHMgLS1yZXRyaWVzPTMgXAogICAgQ01EIGJhc2ggLWMgJ2V4ZWMgMzw+L2Rldi90Y3AvMTI3LjAuMC4xLyR7V0JfU1dJVENIX1BPUlR9JyB8fCBleGl0IDEKCkVOVFJZUE9JTlQgWyJ3Yi1zd2l0Y2giXQpDTUQgWyJzZXJ2ZSIsICItLW5vLW9wZW4iXQo=
+# syntax=docker/dockerfile:1
+#
+# wb-switch 容器镜像：只跑 webui + API 反代这条「常驻」通道。
+#
+# 为什么分三个阶段：
+#   1) 前端必须先构建好 —— `wb-switch-server` 用 rust-embed 把 `dist/` 编进二进制，
+#      编译那一刻 dist 必须已经存在（`#[folder = "../../dist/"]`）。
+#   2) Rust 端只需要 `wb-switch-server` 这个 crate（桌面端 src-tauri 要 GUI 依赖，
+#      在 Linux 上编译它得装一整套 webkit2gtk，容器里完全不需要）。
+#   3) 运行阶段只带二进制 + CA 证书，镜像小、攻击面小。
+#
+# 两个基础镜像做成 ARG，方便换国内镜像源，也方便本地在拉不到某个 tag 时换一组配对的
+# （⚠️ 构建镜像与运行镜像的发行版**必须配对**：trixie 的 glibc 2.41 编出来的二进制
+#   丢进 bookworm（2.36）会跑不起来）。
+ARG RUST_IMAGE=rust:1-bookworm
+ARG RUNTIME_IMAGE=debian:bookworm-slim
+
+# ---------------------------------------------------------------------------
+# 阶段 1：构建前端
+# ---------------------------------------------------------------------------
+FROM node:22-bookworm-slim AS frontend
+WORKDIR /app
+
+# 先只拷清单，让 npm ci 这一层能被缓存住（源码改动不会让它失效）
+COPY package.json package-lock.json ./
+RUN npm ci --no-audit --no-fund
+
+COPY . .
+RUN npm run build
+
+# ---------------------------------------------------------------------------
+# 阶段 2：构建后端二进制
+# ---------------------------------------------------------------------------
+FROM ${RUST_IMAGE} AS backend
+WORKDIR /app
+
+# 只需要源码 + 依赖清单，具体拷什么交给 .dockerignore 决定
+COPY . .
+
+# 🔴 dist 用阶段 1 的产物覆盖掉（.dockerignore 已排除宿主机的 dist）
+COPY --from=frontend /app/dist ./dist
+
+# cargo 的 registry 与 target 都挂成缓存，二次构建快很多。
+# `cp` 必须写在同一个 RUN 里 —— cache mount 只在这次 RUN 期间存在。
+RUN --mount=type=cache,target=/usr/local/cargo/registry \
+    --mount=type=cache,target=/app/target \
+    cargo build --release -p wb-switch-server \
+    && cp target/release/wb-switch /usr/local/bin/wb-switch
+
+# ---------------------------------------------------------------------------
+# 阶段 3：运行
+# ---------------------------------------------------------------------------
+FROM ${RUNTIME_IMAGE}
+
+# ca-certificates：rustls 要校验上游证书
+# tzdata：签到 / 自动轮换按本地时间算，容器默认 UTC 会差 8 小时
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ca-certificates tzdata \
+    && rm -rf /var/lib/apt/lists/*
+
+# 非 root 运行。UID 固定 10000，方便用 bind mount 时对齐属主。
+RUN useradd --uid 10000 --create-home --shell /usr/sbin/nologin wbswitch
+
+COPY --from=backend /usr/local/bin/wb-switch /usr/local/bin/wb-switch
+
+# 数据全落这里（accounts.json / proxy.json / proxy-usage.json …），挂卷出来即可持久化
+RUN mkdir -p /data && chown -R wbswitch:wbswitch /data
+VOLUME ["/data"]
+
+USER wbswitch
+WORKDIR /home/wbswitch
+
+# 让 core 把所有数据目录指到 /data/.wb-switch。
+# 这就是选 WB_SWITCH_HOME_OVERRIDE 而不是 HOME 的原因：它绕开 dirs::home_dir()
+# 的平台差异，一个变量管住全部路径。
+ENV WB_SWITCH_HOME_OVERRIDE=/data \
+    WB_SWITCH_HOST=0.0.0.0 \
+    WB_SWITCH_PORT=57890 \
+    TZ=Asia/Shanghai
+
+# 57890 = webui；7863 / 7864 = 国内版 / 国际版 API 反代
+# ⚠️ 反代那两个的监听地址在 webui 里配，默认是 127.0.0.1:786X —— 想在容器外访问，
+#    要改成 0.0.0.0:786X（见 docs/DOCKER.md）。
+EXPOSE 57890 7863 7864
+
+# 用 bash 的 /dev/tcp 探活，省得为了 healthcheck 再装 curl。
+# 探的是静态首页（不需要口令），有响应就算活着。
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
+    CMD bash -c 'exec 3<>/dev/tcp/127.0.0.1/${WB_SWITCH_PORT}' || exit 1
+
+ENTRYPOINT ["wb-switch"]
+CMD ["serve", "--no-open"]

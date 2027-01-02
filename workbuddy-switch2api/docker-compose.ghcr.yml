@@ -1,1 +1,36 @@
-IyB3Yi1zd2l0Y2gg5bi46am76YOo572y77yI5a655Zmo77yJwrcg55SoIEdIQ1Ig546w5oiQ6ZWc5YOPCiMKIyDkuI4gZG9ja2VyLWNvbXBvc2UueW1sIOeahOWMuuWIq++8mui/meS4quaWh+S7tioq5LiN5p6E5bu6KirvvIznm7TmjqXmi4kgQ0kg5o6o5LiK5p2l55qE6ZWc5YOP44CCCiMg6YCC5ZCI5LiN5oOz5Zyo5pys5py657yW6K+RIDE1IOWIhumSn+eahOacuuWZqO+8iE5BUyAvIOWwj+S4u+acuu+8ieOAggojCiMg55So5rOV77yaCiMgICBleHBvcnQgV0JfU1dJVENIX1RPS0VOPSQob3BlbnNzbCByYW5kIC1oZXggMTYpCiMgICBkb2NrZXIgY29tcG9zZSAtZiBkb2NrZXItY29tcG9zZS5naGNyLnltbCB1cCAtZAojICAgIyDmtY/op4jlmajmiZPlvIAgaHR0cDovLzzov5nlj7DmnLrlmajnmoRJUD46NTc4OTAvP3Rva2VuPSRXQl9TV0lUQ0hfVE9LRU4KIwojIOaDs+WbuuWumueJiOacrOiAjOS4jeaYr+i3nyBsYXRlc3TvvJrmioogaW1hZ2Ug5o2i5oiQCiMgICBnaGNyLmlvL2N2LXN1cGVyZGluZy93b3JrYnVkZHktc3dpdGNoMmFwaToxLjcuMAoKc2VydmljZXM6CiAgd2Itc3dpdGNoOgogICAgaW1hZ2U6IGdoY3IuaW8vY3Ytc3VwZXJkaW5nL3dvcmtidWRkeS1zd2l0Y2gyYXBpOmxhdGVzdAogICAgY29udGFpbmVyX25hbWU6IHdiLXN3aXRjaAogICAgcmVzdGFydDogdW5sZXNzLXN0b3BwZWQKICAgIHBvcnRzOgogICAgICAtICI1Nzg5MDo1Nzg5MCIgICAjIHdlYnVpCiAgICAgIC0gIjc4NjM6Nzg2MyIgICAgICMg5Zu95YaF54mIIEFQSSDlj43ku6PvvIjnm5HlkKzlnLDlnYDopoHlnKggd2VidWkg6YeM5pS55oiQIDAuMC4wLjA6Nzg2M++8iQogICAgICAtICI3ODY0Ojc4NjQiICAgICAjIOWbvemZheeJiCBBUEkg5Y+N5Luj77yI5ZCM5LiK77yM5pS55oiQIDAuMC4wLjA6Nzg2NO+8iQogICAgZW52aXJvbm1lbnQ6CiAgICAgIFdCX1NXSVRDSF9UT0tFTjogIiR7V0JfU1dJVENIX1RPS0VOOj/or7flhYjorr7nva4gV0JfU1dJVENIX1RPS0VO77yI5L6L5aaCIGV4cG9ydCBXQl9TV0lUQ0hfVE9LRU49JChvcGVuc3NsIHJhbmQgLWhleCAxNinvvIl9IgogICAgICBUWjogIiR7VFo6LUFzaWEvU2hhbmdoYWl9IgogICAgdm9sdW1lczoKICAgICAgLSB3Yi1zd2l0Y2gtZGF0YTovZGF0YQogICAgaGVhbHRoY2hlY2s6CiAgICAgIHRlc3Q6IFsiQ01EIiwgImJhc2giLCAiLWMiLCAiZXhlYyAzPD4vZGV2L3RjcC8xMjcuMC4wLjEvNTc4OTAiXQogICAgICBpbnRlcnZhbDogMzBzCiAgICAgIHRpbWVvdXQ6IDVzCiAgICAgIHJldHJpZXM6IDMKICAgICAgc3RhcnRfcGVyaW9kOiAxMHMKCnZvbHVtZXM6CiAgd2Itc3dpdGNoLWRhdGE6Cg==
+# wb-switch 常驻部署（容器）· 用 GHCR 现成镜像
+#
+# 与 docker-compose.yml 的区别：这个文件**不构建**，直接拉 CI 推上来的镜像。
+# 适合不想在本机编译 15 分钟的机器（NAS / 小主机）。
+#
+# 用法：
+#   export WB_SWITCH_TOKEN=$(openssl rand -hex 16)
+#   docker compose -f docker-compose.ghcr.yml up -d
+#   # 浏览器打开 http://<这台机器的IP>:57890/?token=$WB_SWITCH_TOKEN
+#
+# 想固定版本而不是跟 latest：把 image 换成
+#   ghcr.io/cv-superding/workbuddy-switch2api:1.7.0
+
+services:
+  wb-switch:
+    image: ghcr.io/cv-superding/workbuddy-switch2api:latest
+    container_name: wb-switch
+    restart: unless-stopped
+    ports:
+      - "57890:57890"   # webui
+      - "7863:7863"     # 国内版 API 反代（监听地址要在 webui 里改成 0.0.0.0:7863）
+      - "7864:7864"     # 国际版 API 反代（同上，改成 0.0.0.0:7864）
+    environment:
+      WB_SWITCH_TOKEN: "${WB_SWITCH_TOKEN:?请先设置 WB_SWITCH_TOKEN（例如 export WB_SWITCH_TOKEN=$(openssl rand -hex 16)）}"
+      TZ: "${TZ:-Asia/Shanghai}"
+    volumes:
+      - wb-switch-data:/data
+    healthcheck:
+      test: ["CMD", "bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/57890"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  wb-switch-data:

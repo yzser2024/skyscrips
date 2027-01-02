@@ -1,1 +1,68 @@
-Ly8hIOS6kuaTjeS9nOaOoumSiO+8muivu+S4gOS4qioq5aSW6YOo5bel5YW3KirvvIhQeXRob24gemlwZmlsZSAvIOi1hOa6kOeuoeeQhuWZqCAvIDctWmlw77yJ5Lqn5Ye655qEIHppcO+8jAovLyEg5omT5Y2w5p2h55uu5riF5Y2V5LiO5YaF5a655pGY6KaB44CCCi8vIQovLyEg55So5rOV77yaY2FyZ28gcnVuIC0tcmVsZWFzZSAtcCB3Yi1zd2l0Y2gtY29yZSAtLWV4YW1wbGUgemlwX3JlYWRfcHJvYmUgLS0gPHppcCDot6/lvoQ+Cgp1c2Ugc3RkOjpwYXRoOjpQYXRoQnVmOwp1c2Ugd2Jfc3dpdGNoX2NvcmU6Om1vZHVsZXM6OnppcHJlYWRlcjo6WmlwUmVhZGVyOwoKZm4gbWFpbigpIHsKICAgIGxldCBhcmdzOiBWZWM8U3RyaW5nPiA9IHN0ZDo6ZW52OjphcmdzKCkuc2tpcCgxKS5jb2xsZWN0KCk7CiAgICBsZXQgU29tZShwYXRoKSA9IGFyZ3MuZmlyc3QoKSBlbHNlIHsKICAgICAgICBlcHJpbnRsbiEoIueUqOazlTogemlwX3JlYWRfcHJvYmUgPHppcCDot6/lvoQ+Iik7CiAgICAgICAgc3RkOjpwcm9jZXNzOjpleGl0KDIpOwogICAgfTsKICAgIGxldCBwID0gUGF0aEJ1Zjo6ZnJvbShwYXRoKTsKCiAgICBsZXQgciA9IG1hdGNoIFppcFJlYWRlcjo6b3BlbigmcCkgewogICAgICAgIE9rKHIpID0+IHIsCiAgICAgICAgRXJyKGUpID0+IHsKICAgICAgICAgICAgZXByaW50bG4hKCLmiZPlvIDlpLHotKU6IHtlfSIpOwogICAgICAgICAgICBzdGQ6OnByb2Nlc3M6OmV4aXQoMSk7CiAgICAgICAgfQogICAgfTsKICAgIHByaW50bG4hKCLljIU6IHt9ICAoe30g5a2X6IqCKSIsIHAuZGlzcGxheSgpLCBzdGQ6OmZzOjptZXRhZGF0YSgmcCkudW53cmFwKCkubGVuKCkpOwogICAgcHJpbnRsbiEoIuadoeebriB7fSDkuKpcbiIsIHIubGVuKCkpOwogICAgcHJpbnRsbiEoIns6PDQwfSB7Oj4xMH0gezo+MTB9IHs6PjZ9ICDnirbmgIEiLCAi5ZCN56ewIiwgIuWOn+WniyIsICLljovnvKnlkI4iLCAi5pa55rOVIik7CgogICAgbGV0IG11dCB0b3RhbF91bmNvbXAgPSAwdTY0OwogICAgbGV0IG11dCBiYWQgPSAwOwogICAgZm9yIGUgaW4gci5lbnRyaWVzKCkgewogICAgICAgIGxldCBtID0gbWF0Y2ggZS5tZXRob2QgewogICAgICAgICAgICAwID0+ICJzdG9yZWQiLAogICAgICAgICAgICA4ID0+ICJkZWZsYXRlIiwKICAgICAgICAgICAgXyA9PiAi5YW25LuWIiwKICAgICAgICB9OwogICAgICAgIGxldCBzdGF0dXMgPSBpZiBlLmlzX2RpcigpIHsKICAgICAgICAgICAgIuebruW9lSIudG9fc3RyaW5nKCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBtYXRjaCByLnJlYWQoJmUubmFtZSkgewogICAgICAgICAgICAgICAgT2soZCkgPT4gewogICAgICAgICAgICAgICAgICAgIHRvdGFsX3VuY29tcCArPSBkLmxlbigpIGFzIHU2NDsKICAgICAgICAgICAgICAgICAgICBmb3JtYXQhKCJPSyB7fSIsIGQubGVuKCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBFcnIoZXJyKSA9PiB7CiAgICAgICAgICAgICAgICAgICAgYmFkICs9IDE7CiAgICAgICAgICAgICAgICAgICAgZm9ybWF0ISgi4p2MIHtlcnJ9IikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH07CiAgICAgICAgbGV0IHNob3duID0gaWYgZS5uYW1lLmxlbigpID4gMzggeyBmb3JtYXQhKCLigKZ7fSIsICZlLm5hbWVbZS5uYW1lLmxlbigpIC0gMzcuLl0pIH0gZWxzZSB7IGUubmFtZS5jbG9uZSgpIH07CiAgICAgICAgcHJpbnRsbiEoCiAgICAgICAgICAgICJ7Ojw0MH0gezo+MTB9IHs6PjEwfSB7Oj42fSAge30iLAogICAgICAgICAgICBzaG93biwgZS51bmNvbXBfc2l6ZSwgZS5jb21wX3NpemUsIG0sIHN0YXR1cwogICAgICAgICk7CiAgICB9CgogICAgcHJpbnRsbiEoIlxu6Kej5Ye65oC75a2X6IqCOiB7dG90YWxfdW5jb21wfSIpOwogICAgcHJpbnRsbiEoIuWksei0peeahOadoeebrjoge2JhZH0iKTsKICAgIHByaW50bG4hKAogICAgICAgICJcbue7k+iuujoge30iLAogICAgICAgIGlmIGJhZCA9PSAwIHsKICAgICAgICAgICAgIuKchSDlhajpg6jmnaHnm67or7vlj5bmiJDlip/vvIxDUkMg6YCa6L+HIgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICLinYwg5pyJ5p2h55uu6K+75Y+W5aSx6LSlIgogICAgICAgIH0KICAgICk7CiAgICBzdGQ6OnByb2Nlc3M6OmV4aXQoaWYgYmFkID09IDAgeyAwIH0gZWxzZSB7IDEgfSk7Cn0K
+//! 互操作探针：读一个**外部工具**（Python zipfile / 资源管理器 / 7-Zip）产出的 zip，
+//! 打印条目清单与内容摘要。
+//!
+//! 用法：cargo run --release -p wb-switch-core --example zip_read_probe -- <zip 路径>
+
+use std::path::PathBuf;
+use wb_switch_core::modules::zipreader::ZipReader;
+
+fn main() {
+    let args: Vec<String> = std::env::args().skip(1).collect();
+    let Some(path) = args.first() else {
+        eprintln!("用法: zip_read_probe <zip 路径>");
+        std::process::exit(2);
+    };
+    let p = PathBuf::from(path);
+
+    let r = match ZipReader::open(&p) {
+        Ok(r) => r,
+        Err(e) => {
+            eprintln!("打开失败: {e}");
+            std::process::exit(1);
+        }
+    };
+    println!("包: {}  ({} 字节)", p.display(), std::fs::metadata(&p).unwrap().len());
+    println!("条目 {} 个\n", r.len());
+    println!("{:<40} {:>10} {:>10} {:>6}  状态", "名称", "原始", "压缩后", "方法");
+
+    let mut total_uncomp = 0u64;
+    let mut bad = 0;
+    for e in r.entries() {
+        let m = match e.method {
+            0 => "stored",
+            8 => "deflate",
+            _ => "其他",
+        };
+        let status = if e.is_dir() {
+            "目录".to_string()
+        } else {
+            match r.read(&e.name) {
+                Ok(d) => {
+                    total_uncomp += d.len() as u64;
+                    format!("OK {}", d.len())
+                }
+                Err(err) => {
+                    bad += 1;
+                    format!("❌ {err}")
+                }
+            }
+        };
+        let shown = if e.name.len() > 38 { format!("…{}", &e.name[e.name.len() - 37..]) } else { e.name.clone() };
+        println!(
+            "{:<40} {:>10} {:>10} {:>6}  {}",
+            shown, e.uncomp_size, e.comp_size, m, status
+        );
+    }
+
+    println!("\n解出总字节: {total_uncomp}");
+    println!("失败的条目: {bad}");
+    println!(
+        "\n结论: {}",
+        if bad == 0 {
+            "✅ 全部条目读取成功，CRC 通过"
+        } else {
+            "❌ 有条目读取失败"
+        }
+    );
+    std::process::exit(if bad == 0 { 0 } else { 1 });
+}

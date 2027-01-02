@@ -1,1 +1,247 @@
-aW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwppbXBvcnQgeyB1c2VFZmZlY3QsIHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBDaGVjaywgQ29weSwgTG9hZGVyMiB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IHRvYXN0IH0gZnJvbSAic29ubmVyIjsKCmltcG9ydCB7IEJhZGdlIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2JhZGdlIjsKaW1wb3J0IHsgQnV0dG9uIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2J1dHRvbiI7CmltcG9ydCB7CiAgRGlhbG9nLAogIERpYWxvZ0NvbnRlbnQsCiAgRGlhbG9nRGVzY3JpcHRpb24sCiAgRGlhbG9nRm9vdGVyLAogIERpYWxvZ0hlYWRlciwKICBEaWFsb2dUaXRsZSwKfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvZGlhbG9nIjsKaW1wb3J0IHsgSW5wdXQgfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvaW5wdXQiOwppbXBvcnQgeyBMYWJlbCB9IGZyb20gIkAvY29tcG9uZW50cy91aS9sYWJlbCI7CmltcG9ydCAqIGFzIGFwaSBmcm9tICJAL2xpYi9hcGkiOwppbXBvcnQgeyBhY2NvdW50SWRlbnRpdHksIGRpc3BsYXlOYW1lIH0gZnJvbSAiQC9saWIvYWNjb3VudC1kaXNwbGF5IjsKaW1wb3J0IHsgYXZhdGFyVG9uZSB9IGZyb20gIkAvbGliL2F2YXRhci10b25lIjsKaW1wb3J0IHsgY29weVRvQ2xpcGJvYXJkIH0gZnJvbSAiQC9saWIvY2xpcGJvYXJkIjsKaW1wb3J0IHsgY24gfSBmcm9tICJAL2xpYi91dGlscyI7CmltcG9ydCB7IGVkaXRpb25MYWJlbCwgaXNJbnRlcm5hdGlvbmFsLCB0eXBlIEFjY291bnRNZXRhIH0gZnJvbSAiQC9saWIvdHlwZXMiOwoKLyoqIOWkh+azqOmVv+W6puS4iumZkO+8muS4juWQjuerryBOT1RFX01BWF9DSEFSUyDkv53mjIHkuIDoh7TjgIIgKi8KY29uc3QgTk9URV9NQVhfTEVOR1RIID0gMzI7Ci8qKiDmiYvmnLrlj7flpIfms6jplb/luqbkuIrpmZDvvJrkuI7lkI7nq68gUEhPTkVfTk9URV9NQVhfQ0hBUlMg5L+d5oyB5LiA6Ie044CCICovCmNvbnN0IFBIT05FX05PVEVfTUFYX0xFTkdUSCA9IDMyOwoKaW50ZXJmYWNlIFByb3BzIHsKICBvcGVuOiBib29sZWFuOwogIG9uT3BlbkNoYW5nZTogKG9wZW46IGJvb2xlYW4pID0+IHZvaWQ7CiAgLyoqIOebruagh+i0puWPt++8m+S4uuepuuaXtuS4jea4suafk+WGheWuueOAgiAqLwogIGFjY291bnQ6IEFjY291bnRNZXRhIHwgbnVsbDsKICAvKiog5L+d5a2Y5oiQ5Yqf5ZCO5Zue6LCD77yI5pC65bim5pu05paw5ZCO55qE6LSm5Y+35YWD5pWw5o2u77yJ44CCICovCiAgb25TYXZlZD86IChhY2NvdW50OiBBY2NvdW50TWV0YSkgPT4gdm9pZDsKfQoKLyoqCiAqIOi0puWPt+S/oeaBr+W8ueahhu+8muafpeeci+i0puWPt+S/oeaBr+OAgee8lui+keacrOWcsOWkh+azqOS4juWujOaVtOaJi+acuuWPt+OAguWNoeeJh+WbuuWumuWxleekuuOAjOWkh+azqCArIOaJi+acuuWPt+OAjeOAggogKiDlpIfms6jkuI7mmL7npLrlrZfmrrXlj6rkv53lrZjlnKjmnKzmnLrotKblj7flupPvvIzkuI3lvbHlk43lrpjmlrnnmbvlvZXmlbDmja7jgIIKICovCmV4cG9ydCBmdW5jdGlvbiBBY2NvdW50SW5mb0RpYWxvZyh7IG9wZW4sIG9uT3BlbkNoYW5nZSwgYWNjb3VudCwgb25TYXZlZCB9OiBQcm9wcykgewogIGNvbnN0IFtub3RlLCBzZXROb3RlXSA9IHVzZVN0YXRlKCIiKTsKICBjb25zdCBbcGhvbmVOb3RlLCBzZXRQaG9uZU5vdGVdID0gdXNlU3RhdGUoIiIpOwogIGNvbnN0IFtidXN5LCBzZXRCdXN5XSA9IHVzZVN0YXRlKGZhbHNlKTsKICBjb25zdCBbY29waWVkRmllbGQsIHNldENvcGllZEZpZWxkXSA9IHVzZVN0YXRlPCJ1aWQiIHwgInBob25lIiB8IG51bGw+KG51bGwpOwogIC8vIOWFs+mXreaXtueItue7hOS7tuS8mua4heepuiBhY2NvdW5077ya5L+d55WZ5pyA5ZCO5LiA5qyh55qE6LSm5Y+357un57ut5riy5p+T77yM6K6p6YCA5Ye65Yqo55S75pKt5a6M5YaN5Y246L2944CCCiAgY29uc3QgW3NuYXBzaG90LCBzZXRTbmFwc2hvdF0gPSB1c2VTdGF0ZTxBY2NvdW50TWV0YSB8IG51bGw+KG51bGwpOwoKICAvLyDmr4/mrKHmiZPlvIDmjInnm67moIfotKblj7fph43nva7ojYnnqL/nirbmgIHjgIIKICB1c2VFZmZlY3QoKCkgPT4gewogICAgaWYgKG9wZW4gJiYgYWNjb3VudCkgewogICAgICBzZXROb3RlKGFjY291bnQubm90ZSA/PyAiIik7CiAgICAgIHNldFBob25lTm90ZShhY2NvdW50LnBob25lTm90ZSA/PyAiIik7CiAgICAgIHNldEJ1c3koZmFsc2UpOwogICAgICBzZXRDb3BpZWRGaWVsZChudWxsKTsKICAgIH0KICB9LCBbb3BlbiwgYWNjb3VudF0pOwoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgaWYgKGFjY291bnQpIHNldFNuYXBzaG90KGFjY291bnQpOwogIH0sIFthY2NvdW50XSk7CgogIGNvbnN0IGN1cnJlbnQgPSBhY2NvdW50ID8/IHNuYXBzaG90OwogIGlmICghY3VycmVudCkgcmV0dXJuIG51bGw7CgogIC8vIOmXreWMheWGheaUtueqhO+8muWHveaVsOWPguaVsOWcqOmXreWMhemHjOS4jeiiqyBUUyDmlLbnqoTvvIzlhYjlj5bliLDlsYDpg6jluLjph4/jgIIKICBjb25zdCBhY2NvdW50SWQgPSBjdXJyZW50LmlkOwogIC8vIOWktOmDqOi6q+S7veWMuuWxleekuuOAjOWkh+azqCArIOWujOaVtOaJi+acuuWPt+OAje+8iOacrOW8ueeql+aYr+engeWvhue8lui+keWcuuaZr++8jOS4jeiEseaVj++8ieOAggogIGNvbnN0IG5hbWUgPSBkaXNwbGF5TmFtZShjdXJyZW50LCB7IG1hc2tQaG9uZTogZmFsc2UgfSk7CiAgY29uc3Qgc3VidGl0bGUgPSBjdXJyZW50LnBob25lTnVtYmVyID8/IGFjY291bnRJZGVudGl0eShjdXJyZW50KTsKICBjb25zdCB1aWQgPSBjdXJyZW50LnVpZDsKCiAgYXN5bmMgZnVuY3Rpb24gY29weVRleHQodmFsdWU6IHN0cmluZywgZmllbGQ6ICJ1aWQiIHwgInBob25lIikgewogICAgdHJ5IHsKICAgICAgYXdhaXQgY29weVRvQ2xpcGJvYXJkKHZhbHVlKTsKICAgICAgc2V0Q29waWVkRmllbGQoZmllbGQpOwogICAgICB0b2FzdC5zdWNjZXNzKHQoIuW3suWkjeWItiIpKTsKICAgICAgd2luZG93LnNldFRpbWVvdXQoKCkgPT4gc2V0Q29waWVkRmllbGQoKHByZXYpID0+IChwcmV2ID09PSBmaWVsZCA/IG51bGwgOiBwcmV2KSksIDE1MDApOwogICAgfSBjYXRjaCAoZSkgewogICAgICB0b2FzdC5lcnJvcihmaWVsZCA9PT0gInBob25lIiA/IHQoIuWkjeWItuaJi+acuuWPt+Wksei0pSIpIDogdCgi5aSN5Yi2IFVJRCDlpLHotKUiKSwgewogICAgICAgIGRlc2NyaXB0aW9uOiBhcGkuYXNFcnJvcihlKSwKICAgICAgfSk7CiAgICB9CiAgfQoKICAvKiog5omL5py65Y+35Y+q5aSN5Yi26Ieq5aGr55qE5a6M5pW05Y+356CB77ya5a6Y5pa55Y+35piv6ISx5pWP55qE77yIMTUxKioqKjg5NTHvvInvvIzlpI3liLblh7rljrvmsqHmnInmhI/kuYnjgIIgKi8KICBmdW5jdGlvbiBjb3B5UGhvbmUoKSB7CiAgICBjb25zdCBmdWxsID0gcGhvbmVOb3RlLnRyaW0oKTsKICAgIGlmICghZnVsbCkgewogICAgICB0b2FzdC53YXJuaW5nKHQoIuWumOaWueWPquaPkOS+m+iEseaVj+aJi+acuuWPt++8jOivt+WFiOWhq+WGmeWujOaVtOWPt+eggeWGjeWkjeWItiIpKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgdm9pZCBjb3B5VGV4dChmdWxsLCAicGhvbmUiKTsKICB9CgogIGFzeW5jIGZ1bmN0aW9uIHNhdmUoKSB7CiAgICBzZXRCdXN5KHRydWUpOwogICAgdHJ5IHsKICAgICAgY29uc3QgcmVzID0gYXdhaXQgYXBpLnVwZGF0ZUFjY291bnREaXNwbGF5KGFjY291bnRJZCwgewogICAgICAgIG5vdGU6IG5vdGUudHJpbSgpIHx8IG51bGwsCiAgICAgICAgcGhvbmVOb3RlOiBwaG9uZU5vdGUudHJpbSgpIHx8IG51bGwsCiAgICAgIH0pOwogICAgICBvblNhdmVkPy4ocmVzLmFjY291bnQpOwogICAgICB0b2FzdC5zdWNjZXNzKHQoIui0puWPt+S/oeaBr+W3suS/neWtmCIpKTsKICAgICAgb25PcGVuQ2hhbmdlKGZhbHNlKTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgdG9hc3QuZXJyb3IodCgi5L+d5a2Y5aSx6LSlIiksIHsgZGVzY3JpcHRpb246IGFwaS5hc0Vycm9yKGUpIH0pOwogICAgfSBmaW5hbGx5IHsKICAgICAgc2V0QnVzeShmYWxzZSk7CiAgICB9CiAgfQoKICByZXR1cm4gKAogICAgPERpYWxvZyBvcGVuPXtvcGVufSBvbk9wZW5DaGFuZ2U9e29uT3BlbkNoYW5nZX0+CiAgICAgIDxEaWFsb2dDb250ZW50IGNsYXNzTmFtZT0ic206bWF4LXctbWQiPgogICAgICAgIDxEaWFsb2dIZWFkZXI+CiAgICAgICAgICA8RGlhbG9nVGl0bGU+e3QoIui0puWPt+S/oeaBryIpfTwvRGlhbG9nVGl0bGU+CiAgICAgICAgICA8RGlhbG9nRGVzY3JpcHRpb24+e3QoIuWkh+azqOS4juaJi+acuuWPt+S7heS/neWtmOWcqOacrOacuuOAgiIpfTwvRGlhbG9nRGVzY3JpcHRpb24+CiAgICAgICAgPC9EaWFsb2dIZWFkZXI+CgogICAgICAgIHsvKiDouqvku73ljLrvvJrkuI7otKblj7fljaHniYflkIzkuIDop4bop4nor63oqIDvvIjoibLosIPlpLTlg48gKyDlkI3np7AgKyDmoaPkvY3lvr3moIfvvInjgIIgKi99CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0zIj4KICAgICAgICAgIDxkaXYKICAgICAgICAgICAgY2xhc3NOYW1lPXtjbigKICAgICAgICAgICAgICAiZmxleCBzaXplLTExIHNocmluay0wIGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciByb3VuZGVkLWZ1bGwgdGV4dC1iYXNlIGZvbnQtc2VtaWJvbGQiLAogICAgICAgICAgICAgIGF2YXRhclRvbmUobmFtZSksCiAgICAgICAgICAgICl9CiAgICAgICAgICAgIGFyaWEtaGlkZGVuPSJ0cnVlIgogICAgICAgICAgPgogICAgICAgICAgICB7bmFtZS5jaGFyQXQoMCkudG9VcHBlckNhc2UoKX0KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im1pbi13LTAgZmxleC0xIj4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggbWluLXctMCBpdGVtcy1jZW50ZXIgZ2FwLTIiPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idHJ1bmNhdGUgdGV4dC1zbSBmb250LXNlbWlib2xkIiB0aXRsZT17bmFtZX0+CiAgICAgICAgICAgICAgICB7bmFtZX0KICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgPEJhZGdlCiAgICAgICAgICAgICAgICB2YXJpYW50PXtpc0ludGVybmF0aW9uYWwoY3VycmVudCkgPyAid2FybmluZyIgOiAic2Vjb25kYXJ5In0KICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0ic2hyaW5rLTAgcHgtMS41IHB5LTAgdGV4dC1bMTBweF0gZm9udC1tZWRpdW0iCiAgICAgICAgICAgICAgPgogICAgICAgICAgICAgICAge2VkaXRpb25MYWJlbChjdXJyZW50LmVkaXRpb24pfQogICAgICAgICAgICAgIDwvQmFkZ2U+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8cCBjbGFzc05hbWU9Im10LTAuNSB0cnVuY2F0ZSB0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCIgdGl0bGU9e3N1YnRpdGxlfT4KICAgICAgICAgICAgICB7c3VidGl0bGV9CiAgICAgICAgICAgIDwvcD4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgoKICAgICAgICB7Lyog5qyh57qn5a2X5q6177ya5LyB5Lia5ZCN44CB5omL5py65Y+35LiOIFVJRO+8iOetieWuvSArIOS4gOmUruWkjeWItu+8ieOAgiAqL30KICAgICAgICA8ZGwgY2xhc3NOYW1lPSJkaXZpZGUteSBkaXZpZGUtYm9yZGVyLzcwIHJvdW5kZWQtbGcgYm9yZGVyIHRleHQteHMiPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0zIHB4LTMgcHktMi41Ij4KICAgICAgICAgICAgPGR0IGNsYXNzTmFtZT0idy0xMiBzaHJpbmstMCB0ZXh0LW11dGVkLWZvcmVncm91bmQiPnt0KCLkvIHkuJrlkI0iKX08L2R0PgogICAgICAgICAgICA8ZGQgY2xhc3NOYW1lPSJtaW4tdy0wIGZsZXgtMSB0cnVuY2F0ZSBmb250LW1lZGl1bSIgdGl0bGU9e2N1cnJlbnQuZW50ZXJwcmlzZU5hbWUgPz8gIiJ9PgogICAgICAgICAgICAgIHtjdXJyZW50LmVudGVycHJpc2VOYW1lIHx8ICLigJQifQogICAgICAgICAgICA8L2RkPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTMgcHgtMyBweS0yIj4KICAgICAgICAgICAgPGR0IGNsYXNzTmFtZT0idy0xMiBzaHJpbmstMCB0ZXh0LW11dGVkLWZvcmVncm91bmQiPnt0KCLmiYvmnLrlj7ciKX08L2R0PgogICAgICAgICAgICA8ZGQgY2xhc3NOYW1lPSJtaW4tdy0wIGZsZXgtMSI+CiAgICAgICAgICAgICAgPElucHV0CiAgICAgICAgICAgICAgICBpZD0iYWNjb3VudC1waG9uZS1ub3RlIgogICAgICAgICAgICAgICAgdmFsdWU9e3Bob25lTm90ZX0KICAgICAgICAgICAgICAgIG1heExlbmd0aD17UEhPTkVfTk9URV9NQVhfTEVOR1RIfQogICAgICAgICAgICAgICAgaW5wdXRNb2RlPSJ0ZWwiCiAgICAgICAgICAgICAgICBwbGFjZWhvbGRlcj17Y3VycmVudC5waG9uZU51bWJlciA/PyB0KCLloavlhpnlrozmlbTmiYvmnLrlj7ciKX0KICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0iaC04IGZvbnQtbW9ubyB0ZXh0LVsxMXB4XSIKICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXsoZSkgPT4gc2V0UGhvbmVOb3RlKGUudGFyZ2V0LnZhbHVlKX0KICAgICAgICAgICAgICAgIGFyaWEtbGFiZWw9e3QoIuiHquWhq+WujOaVtOaJi+acuuWPtyIpfQogICAgICAgICAgICAgIC8+CiAgICAgICAgICAgIDwvZGQ+CiAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgICAgY2xhc3NOYW1lPSJzaHJpbmstMCBjdXJzb3ItcG9pbnRlciByb3VuZGVkLW1kIHAtMSB0ZXh0LW11dGVkLWZvcmVncm91bmQgdHJhbnNpdGlvbi1jb2xvcnMgaG92ZXI6YmctbXV0ZWQgaG92ZXI6dGV4dC1mb3JlZ3JvdW5kIGZvY3VzLXZpc2libGU6b3V0bGluZS1ub25lIGZvY3VzLXZpc2libGU6cmluZy0yIGZvY3VzLXZpc2libGU6cmluZy1yaW5nIGRpc2FibGVkOmN1cnNvci1ub3QtYWxsb3dlZCBkaXNhYmxlZDpvcGFjaXR5LTQwIgogICAgICAgICAgICAgIG9uQ2xpY2s9e2NvcHlQaG9uZX0KICAgICAgICAgICAgICBhcmlhLWxhYmVsPXt0KCLlpI3liLbmiYvmnLrlj7fvvIjoh6rloavlrozmlbTlj7fnoIHvvIkiKX0KICAgICAgICAgICAgICB0aXRsZT17dCgi5aSN5Yi25omL5py65Y+377yI6Ieq5aGr5a6M5pW05Y+356CB77yJIil9CiAgICAgICAgICAgID4KICAgICAgICAgICAgICB7Y29waWVkRmllbGQgPT09ICJwaG9uZSIgPyAoCiAgICAgICAgICAgICAgICA8Q2hlY2sgY2xhc3NOYW1lPSJzaXplLTMuNSB0ZXh0LXByaW1hcnkiIC8+CiAgICAgICAgICAgICAgKSA6ICgKICAgICAgICAgICAgICAgIDxDb3B5IGNsYXNzTmFtZT0ic2l6ZS0zLjUiIC8+CiAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMyBweC0zIHB5LTIuNSI+CiAgICAgICAgICAgIDxkdCBjbGFzc05hbWU9InctMTIgc2hyaW5rLTAgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj5VSUQ8L2R0PgogICAgICAgICAgICA8ZGQKICAgICAgICAgICAgICBjbGFzc05hbWU9Im1pbi13LTAgZmxleC0xIHRydW5jYXRlIGZvbnQtbW9ubyB0ZXh0LVsxMXB4XSB0ZXh0LW11dGVkLWZvcmVncm91bmQiCiAgICAgICAgICAgICAgdGl0bGU9e3VpZCA/PyAiIn0KICAgICAgICAgICAgPgogICAgICAgICAgICAgIHt1aWQgPz8gIuKAlCJ9CiAgICAgICAgICAgIDwvZGQ+CiAgICAgICAgICAgIHt1aWQgJiYgKAogICAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0ic2hyaW5rLTAgY3Vyc29yLXBvaW50ZXIgcm91bmRlZC1tZCBwLTEgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIHRyYW5zaXRpb24tY29sb3JzIGhvdmVyOmJnLW11dGVkIGhvdmVyOnRleHQtZm9yZWdyb3VuZCBmb2N1cy12aXNpYmxlOm91dGxpbmUtbm9uZSBmb2N1cy12aXNpYmxlOnJpbmctMiBmb2N1cy12aXNpYmxlOnJpbmctcmluZyIKICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHZvaWQgY29weVRleHQodWlkLCAidWlkIil9CiAgICAgICAgICAgICAgICBhcmlhLWxhYmVsPXt0KCLlpI3liLYgVUlEIil9CiAgICAgICAgICAgICAgICB0aXRsZT17dCgi5aSN5Yi2IFVJRCIpfQogICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgIHtjb3BpZWRGaWVsZCA9PT0gInVpZCIgPyAoCiAgICAgICAgICAgICAgICAgIDxDaGVjayBjbGFzc05hbWU9InNpemUtMy41IHRleHQtcHJpbWFyeSIgLz4KICAgICAgICAgICAgICAgICkgOiAoCiAgICAgICAgICAgICAgICAgIDxDb3B5IGNsYXNzTmFtZT0ic2l6ZS0zLjUiIC8+CiAgICAgICAgICAgICAgICApfQogICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICApfQogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kbD4KICAgICAgICA8cCBjbGFzc05hbWU9Ii1tdC0xIHRleHQtWzExcHhdIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAgICB7dCgi5a6Y5pa55Y+q5o+Q5L6b6ISx5pWP5omL5py65Y+377yI5aaCIDE1MSoqKio4OTUx77yJ77yM5peg5rOV6L+Y5Y6f5piO5paH77yb5aGr5YWl5a6M5pW05Y+356CB5ZCO5Y2z5Y+v5aSN5Yi277yM5Y2h54mH5LiK55qE5aSN5Yi25Zu+5qCH5Lmf5Lya5aSN5Yi26L+Z5Liq5Y+356CB44CC5LuF5L+d5a2Y5Zyo5pys5py644CCIil9CiAgICAgICAgPC9wPgoKICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic3BhY2UteS0xLjUiPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtYmFzZWxpbmUganVzdGlmeS1iZXR3ZWVuIj4KICAgICAgICAgICAgPExhYmVsIGh0bWxGb3I9ImFjY291bnQtbm90ZSIgY2xhc3NOYW1lPSJ0ZXh0LXhzIGZvbnQtbWVkaXVtIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+CiAgICAgICAgICAgICAge3QoIuWkh+azqCIpfQogICAgICAgICAgICA8L0xhYmVsPgogICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InRleHQtWzExcHhdIHRhYnVsYXItbnVtcyB0ZXh0LW11dGVkLWZvcmVncm91bmQiPgogICAgICAgICAgICAgIHtub3RlLmxlbmd0aH0ve05PVEVfTUFYX0xFTkdUSH0KICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8SW5wdXQKICAgICAgICAgICAgaWQ9ImFjY291bnQtbm90ZSIKICAgICAgICAgICAgdmFsdWU9e25vdGV9CiAgICAgICAgICAgIG1heExlbmd0aD17Tk9URV9NQVhfTEVOR1RIfQogICAgICAgICAgICBwbGFjZWhvbGRlcj17dCgi5pyA5aSaIHtwMH0g5Liq5a2X56ymIiwgeyBwMDogTk9URV9NQVhfTEVOR1RIIH0pfQogICAgICAgICAgICBvbkNoYW5nZT17KGUpID0+IHNldE5vdGUoZS50YXJnZXQudmFsdWUpfQogICAgICAgICAgLz4KICAgICAgICA8L2Rpdj4KCiAgICAgICAgPERpYWxvZ0Zvb3Rlcj4KICAgICAgICAgIDxCdXR0b24gdmFyaWFudD0ib3V0bGluZSIgZGlzYWJsZWQ9e2J1c3l9IG9uQ2xpY2s9eygpID0+IG9uT3BlbkNoYW5nZShmYWxzZSl9PgogICAgICAgICAgICB7dCgi5Y+W5raIIil9CiAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICAgIDxCdXR0b24gZGlzYWJsZWQ9e2J1c3l9IG9uQ2xpY2s9eygpID0+IHZvaWQgc2F2ZSgpfT4KICAgICAgICAgICAge2J1c3kgJiYgPExvYWRlcjIgY2xhc3NOYW1lPSJhbmltYXRlLXNwaW4iIC8+fQogICAgICAgICAgICB7dCgi5L+d5a2YIil9CiAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICA8L0RpYWxvZ0Zvb3Rlcj4KICAgICAgPC9EaWFsb2dDb250ZW50PgogICAgPC9EaWFsb2c+CiAgKTsKfQo=
+import { t } from "@/lib/i18n";
+import { useEffect, useState } from "react";
+import { Check, Copy, Loader2 } from "lucide-react";
+import { toast } from "sonner";
+
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import * as api from "@/lib/api";
+import { accountIdentity, displayName } from "@/lib/account-display";
+import { avatarTone } from "@/lib/avatar-tone";
+import { copyToClipboard } from "@/lib/clipboard";
+import { cn } from "@/lib/utils";
+import { editionLabel, isInternational, type AccountMeta } from "@/lib/types";
+
+/** 备注长度上限：与后端 NOTE_MAX_CHARS 保持一致。 */
+const NOTE_MAX_LENGTH = 32;
+/** 手机号备注长度上限：与后端 PHONE_NOTE_MAX_CHARS 保持一致。 */
+const PHONE_NOTE_MAX_LENGTH = 32;
+
+interface Props {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  /** 目标账号；为空时不渲染内容。 */
+  account: AccountMeta | null;
+  /** 保存成功后回调（携带更新后的账号元数据）。 */
+  onSaved?: (account: AccountMeta) => void;
+}
+
+/**
+ * 账号信息弹框：查看账号信息、编辑本地备注与完整手机号。卡片固定展示「备注 + 手机号」。
+ * 备注与显示字段只保存在本机账号库，不影响官方登录数据。
+ */
+export function AccountInfoDialog({ open, onOpenChange, account, onSaved }: Props) {
+  const [note, setNote] = useState("");
+  const [phoneNote, setPhoneNote] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [copiedField, setCopiedField] = useState<"uid" | "phone" | null>(null);
+  // 关闭时父组件会清空 account：保留最后一次的账号继续渲染，让退出动画播完再卸载。
+  const [snapshot, setSnapshot] = useState<AccountMeta | null>(null);
+
+  // 每次打开按目标账号重置草稿状态。
+  useEffect(() => {
+    if (open && account) {
+      setNote(account.note ?? "");
+      setPhoneNote(account.phoneNote ?? "");
+      setBusy(false);
+      setCopiedField(null);
+    }
+  }, [open, account]);
+
+  useEffect(() => {
+    if (account) setSnapshot(account);
+  }, [account]);
+
+  const current = account ?? snapshot;
+  if (!current) return null;
+
+  // 闭包内收窄：函数参数在闭包里不被 TS 收窄，先取到局部常量。
+  const accountId = current.id;
+  // 头部身份区展示「备注 + 完整手机号」（本弹窗是私密编辑场景，不脱敏）。
+  const name = displayName(current, { maskPhone: false });
+  const subtitle = current.phoneNumber ?? accountIdentity(current);
+  const uid = current.uid;
+
+  async function copyText(value: string, field: "uid" | "phone") {
+    try {
+      await copyToClipboard(value);
+      setCopiedField(field);
+      toast.success(t("已复制"));
+      window.setTimeout(() => setCopiedField((prev) => (prev === field ? null : prev)), 1500);
+    } catch (e) {
+      toast.error(field === "phone" ? t("复制手机号失败") : t("复制 UID 失败"), {
+        description: api.asError(e),
+      });
+    }
+  }
+
+  /** 手机号只复制自填的完整号码：官方号是脱敏的（151****8951），复制出去没有意义。 */
+  function copyPhone() {
+    const full = phoneNote.trim();
+    if (!full) {
+      toast.warning(t("官方只提供脱敏手机号，请先填写完整号码再复制"));
+      return;
+    }
+    void copyText(full, "phone");
+  }
+
+  async function save() {
+    setBusy(true);
+    try {
+      const res = await api.updateAccountDisplay(accountId, {
+        note: note.trim() || null,
+        phoneNote: phoneNote.trim() || null,
+      });
+      onSaved?.(res.account);
+      toast.success(t("账号信息已保存"));
+      onOpenChange(false);
+    } catch (e) {
+      toast.error(t("保存失败"), { description: api.asError(e) });
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <Dialog open={open} onOpenChange={onOpenChange}>
+      <DialogContent className="sm:max-w-md">
+        <DialogHeader>
+          <DialogTitle>{t("账号信息")}</DialogTitle>
+          <DialogDescription>{t("备注与手机号仅保存在本机。")}</DialogDescription>
+        </DialogHeader>
+
+        {/* 身份区：与账号卡片同一视觉语言（色调头像 + 名称 + 档位徽标）。 */}
+        <div className="flex items-center gap-3">
+          <div
+            className={cn(
+              "flex size-11 shrink-0 items-center justify-center rounded-full text-base font-semibold",
+              avatarTone(name),
+            )}
+            aria-hidden="true"
+          >
+            {name.charAt(0).toUpperCase()}
+          </div>
+          <div className="min-w-0 flex-1">
+            <div className="flex min-w-0 items-center gap-2">
+              <span className="truncate text-sm font-semibold" title={name}>
+                {name}
+              </span>
+              <Badge
+                variant={isInternational(current) ? "warning" : "secondary"}
+                className="shrink-0 px-1.5 py-0 text-[10px] font-medium"
+              >
+                {editionLabel(current.edition)}
+              </Badge>
+            </div>
+            <p className="mt-0.5 truncate text-xs text-muted-foreground" title={subtitle}>
+              {subtitle}
+            </p>
+          </div>
+        </div>
+
+        {/* 次级字段：企业名、手机号与 UID（等宽 + 一键复制）。 */}
+        <dl className="divide-y divide-border/70 rounded-lg border text-xs">
+          <div className="flex items-center gap-3 px-3 py-2.5">
+            <dt className="w-12 shrink-0 text-muted-foreground">{t("企业名")}</dt>
+            <dd className="min-w-0 flex-1 truncate font-medium" title={current.enterpriseName ?? ""}>
+              {current.enterpriseName || "—"}
+            </dd>
+          </div>
+          <div className="flex items-center gap-3 px-3 py-2">
+            <dt className="w-12 shrink-0 text-muted-foreground">{t("手机号")}</dt>
+            <dd className="min-w-0 flex-1">
+              <Input
+                id="account-phone-note"
+                value={phoneNote}
+                maxLength={PHONE_NOTE_MAX_LENGTH}
+                inputMode="tel"
+                placeholder={current.phoneNumber ?? t("填写完整手机号")}
+                className="h-8 font-mono text-[11px]"
+                onChange={(e) => setPhoneNote(e.target.value)}
+                aria-label={t("自填完整手机号")}
+              />
+            </dd>
+            <button
+              type="button"
+              className="shrink-0 cursor-pointer rounded-md p-1 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-40"
+              onClick={copyPhone}
+              aria-label={t("复制手机号（自填完整号码）")}
+              title={t("复制手机号（自填完整号码）")}
+            >
+              {copiedField === "phone" ? (
+                <Check className="size-3.5 text-primary" />
+              ) : (
+                <Copy className="size-3.5" />
+              )}
+            </button>
+          </div>
+          <div className="flex items-center gap-3 px-3 py-2.5">
+            <dt className="w-12 shrink-0 text-muted-foreground">UID</dt>
+            <dd
+              className="min-w-0 flex-1 truncate font-mono text-[11px] text-muted-foreground"
+              title={uid ?? ""}
+            >
+              {uid ?? "—"}
+            </dd>
+            {uid && (
+              <button
+                type="button"
+                className="shrink-0 cursor-pointer rounded-md p-1 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                onClick={() => void copyText(uid, "uid")}
+                aria-label={t("复制 UID")}
+                title={t("复制 UID")}
+              >
+                {copiedField === "uid" ? (
+                  <Check className="size-3.5 text-primary" />
+                ) : (
+                  <Copy className="size-3.5" />
+                )}
+              </button>
+            )}
+          </div>
+        </dl>
+        <p className="-mt-1 text-[11px] text-muted-foreground">
+          {t("官方只提供脱敏手机号（如 151****8951），无法还原明文；填入完整号码后即可复制，卡片上的复制图标也会复制这个号码。仅保存在本机。")}
+        </p>
+
+        <div className="space-y-1.5">
+          <div className="flex items-baseline justify-between">
+            <Label htmlFor="account-note" className="text-xs font-medium text-muted-foreground">
+              {t("备注")}
+            </Label>
+            <span className="text-[11px] tabular-nums text-muted-foreground">
+              {note.length}/{NOTE_MAX_LENGTH}
+            </span>
+          </div>
+          <Input
+            id="account-note"
+            value={note}
+            maxLength={NOTE_MAX_LENGTH}
+            placeholder={t("最多 {p0} 个字符", { p0: NOTE_MAX_LENGTH })}
+            onChange={(e) => setNote(e.target.value)}
+          />
+        </div>
+
+        <DialogFooter>
+          <Button variant="outline" disabled={busy} onClick={() => onOpenChange(false)}>
+            {t("取消")}
+          </Button>
+          <Button disabled={busy} onClick={() => void save()}>
+            {busy && <Loader2 className="animate-spin" />}
+            {t("保存")}
+          </Button>
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>
+  );
+}

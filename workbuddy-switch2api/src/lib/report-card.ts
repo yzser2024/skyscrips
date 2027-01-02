@@ -1,1 +1,122 @@
-aW1wb3J0IHsgUkVQT1JUX1NPVVJDRVMsIHJlcG9ydEFsaWFzLCB0eXBlIENvZGluZ1JlcG9ydCwgdHlwZSBSZXBvcnRQZXJpb2QgfSBmcm9tICIuL2NvZGluZy1yZXBvcnQiOwppbXBvcnQgeyB0IH0gZnJvbSAiLi9pMThuIjsKaW1wb3J0IHsgZGVtb01vZGVFbmFibGVkIH0gZnJvbSAiLi9kZW1vLW1vZGUiOwppbXBvcnQgeyBHSVRIVUJfUkVQTyB9IGZyb20gIi4vdXBkYXRlIjsKCmV4cG9ydCBjb25zdCBSRVBPUlRfVEhFTUVTID0gewogIG1pbnQ6IHsgbGFiZWw6ICLoloTojbciLCBwYXBlcjogIiNlZGZhZjMiLCBpbms6ICIjMTAzZjM3IiwgbXV0ZWQ6ICIjNDM2ZDYwIiwgYWNjZW50OiAiIzAzNzU1ZiIsIHNvZnQ6ICIjOTlkYmM0IiwgZ3JpZDogIiNkNGVkZGYiIH0sCiAgbmlnaHQ6IHsgbGFiZWw6ICLmmJ/lpJwiLCBwYXBlcjogIiMxODFhMzUiLCBpbms6ICIjZmFmOGZmIiwgbXV0ZWQ6ICIjYzRjM2UwIiwgYWNjZW50OiAiI2M0YjFmZiIsIHNvZnQ6ICIjN2Q3NmM1IiwgZ3JpZDogIiMzMzM2NTkiIH0sCiAgcGVhY2g6IHsgbGFiZWw6ICLmnY/moYMiLCBwYXBlcjogIiNmZmYzZTYiLCBpbms6ICIjNTgyZjI4IiwgbXV0ZWQ6ICIjODk1NDQ2IiwgYWNjZW50OiAiI2IwNDAyYyIsIHNvZnQ6ICIjZjRiMjk4IiwgZ3JpZDogIiNmNWRkY2MiIH0sCn07CgpleHBvcnQgdHlwZSBSZXBvcnRTdHlsZSA9IHsKICB0aGVtZToga2V5b2YgdHlwZW9mIFJFUE9SVF9USEVNRVM7CiAgcG9ydHJhaXQ6IGJvb2xlYW47CiAgY3JlZGl0OiBib29sZWFuOwogIHBlcmlvZDogUmVwb3J0UGVyaW9kOwogIGFsaWFzOiBzdHJpbmc7CiAgYXZhdGFyOiBIVE1MSW1hZ2VFbGVtZW50IHwgbnVsbDsKfTsKCmV4cG9ydCBmdW5jdGlvbiByZXBvcnRUaXRsZShwZXJpb2Q6IFJlcG9ydFBlcmlvZCkgewogIGlmIChwZXJpb2QgPT09ICJ3ZWVrIiB8fCBwZXJpb2QgPT09ICJsYXN0V2VlayIpIHJldHVybiB0KCJBSSDnvJbnqIvlkajmiqUiKTsKICBpZiAocGVyaW9kID09PSAibW9udGgiKSByZXR1cm4gdCgiQUkg57yW56iL5pyI5oqlIik7CiAgaWYgKHBlcmlvZCA9PT0gInllYXIiKSByZXR1cm4gdCgiQUkg57yW56iL5bm05oqlIik7CiAgaWYgKHBlcmlvZCA9PT0gInRvZGF5IikgcmV0dXJuIHQoIkFJIOe8lueoi+aXpeaKpSIpOwogIHJldHVybiB0KCJBSSDnvJbnqIvmiqXlkYoiKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHJlcG9ydEZhY3RzKGRhdGE6IENvZGluZ1JlcG9ydCkgewogIHJldHVybiBbCiAgICBbdCgi5rS76LeD5aSp5pWwIiksIFN0cmluZyhkYXRhLmFjdGl2ZURheXMpXSwKICAgIFt0KCLnlKjph4/orrDlvZUiKSwgZGF0YS5yZWNvcmRzLnRvTG9jYWxlU3RyaW5nKCJlbi1VUyIpXSwKICAgIFt0KCLnvJPlrZjlkb3kuK3njociKSwgZGF0YS5oaXRSYXRlID09PSBudWxsID8gIuKAlCIgOiAoZGF0YS5oaXRSYXRlICogMTAwKS50b0ZpeGVkKDEpICsgIiUiXSwKICBdOwp9CgovKiogUHJldmlldyBhbmQgUE5HIHNoYXJlIHRoZSBzYW1lIGJpdG1hcC4gTm90aGluZyBvdXRzaWRlIHRoaXMgYWxsb3dsaXN0IGlzIGNhcHR1cmVkLiAqLwpleHBvcnQgZnVuY3Rpb24gcGFpbnRSZXBvcnQoY2FudmFzOiBIVE1MQ2FudmFzRWxlbWVudCwgZGF0YTogQ29kaW5nUmVwb3J0LCBzdHlsZTogUmVwb3J0U3R5bGUsIGFub255bW91czogYm9vbGVhbikgewogIGNvbnN0IHdpZGUgPSAhc3R5bGUucG9ydHJhaXQ7CiAgY29uc3Qgd2lkdGggPSBjYW52YXMud2lkdGggPSB3aWRlID8gMTQ0MCA6IDEwODA7CiAgY29uc3QgaGVpZ2h0ID0gY2FudmFzLmhlaWdodCA9IHdpZGUgPyA5MDAgOiAxMzUwOwogIGNvbnN0IGN0eCA9IGNhbnZhcy5nZXRDb250ZXh0KCIyZCIpOwogIGlmICghY3R4KSB0aHJvdyBuZXcgRXJyb3IoIkNhbnZhcyB1bmF2YWlsYWJsZSIpOwogIGNvbnN0IHsgaW5rLCBwYXBlciwgbXV0ZWQsIGFjY2VudCwgc29mdCwgZ3JpZCB9ID0gUkVQT1JUX1RIRU1FU1tzdHlsZS50aGVtZV07CiAgY29uc3QgbGVmdCA9IDc2OwogIGNvbnN0IHJpZ2h0ID0gd2lkdGggLSBsZWZ0OwogIGNvbnN0IGlubmVyID0gcmlnaHQgLSBsZWZ0OwogIGNvbnN0IHRleHQgPSAodmFsdWU6IHN0cmluZywgeDogbnVtYmVyLCB5OiBudW1iZXIsIHNpemU6IG51bWJlciwgY29sb3I6IHN0cmluZywgd2VpZ2h0ID0gNTAwLCBtYXggPSBpbm5lciwgYWxpZ246IENhbnZhc1RleHRBbGlnbiA9ICJsZWZ0IikgPT4gewogICAgY3R4LnRleHRBbGlnbiA9IGFsaWduOwogICAgY3R4LmZpbGxTdHlsZSA9IGNvbG9yOwogICAgY3R4LmZvbnQgPSB3ZWlnaHQgKyAiICIgKyBzaXplICsgInB4IHN5c3RlbS11aSwgc2Fucy1zZXJpZiI7CiAgICBjdHguZmlsbFRleHQodmFsdWUsIHgsIHksIG1heCk7CiAgfTsKICBjb25zdCBsaW5lID0gKHk6IG51bWJlcikgPT4gewogICAgY3R4LmZpbGxTdHlsZSA9IGdyaWQ7CiAgICBjdHguZmlsbFJlY3QobGVmdCwgeSwgaW5uZXIsIDMpOwogIH07CiAgY3R4LmZpbGxTdHlsZSA9IHBhcGVyOwogIGN0eC5maWxsUmVjdCgwLCAwLCB3aWR0aCwgaGVpZ2h0KTsKCiAgLy8gU21hbGwgc2lnbmFsIG1hcmsgYmVzaWRlIHRoZSB0aXRsZSwgZWNob2VkIGJ5IHRoZSBhY3Rpdml0eSBjaGFydC4KICBjdHguZmlsbFN0eWxlID0gYWNjZW50OwogIFsyNCwgNDYsIDMzXS5mb3JFYWNoKChoLCBpKSA9PiBjdHguZmlsbFJlY3QobGVmdCArIGkgKiAyMCwgMTEwIC0gaCwgMTIsIGgpKTsKICB0ZXh0KHJlcG9ydFRpdGxlKHN0eWxlLnBlcmlvZCksIGxlZnQgKyA4MCwgMTA2LCA0MywgaW5rLCA3MDAsIGlubmVyIC0gNDgwKTsKICBjb25zdCBzb3VyY2UgPSAoZGVtb01vZGVFbmFibGVkID8gdCgi56S65L6L5pWw5o2uIikgKyAiIMK3ICIgOiAiIikgKyB0KFJFUE9SVF9TT1VSQ0VTW2RhdGEuc291cmNlXSk7CiAgdGV4dChzb3VyY2UsIHJpZ2h0LCAxMDQsIDMzLCBtdXRlZCwgNTUwLCAzODAsICJyaWdodCIpOwogIGxpbmUoMTUwKTsKCiAgY29uc3Qgc3BhbiA9IGRhdGEuc3RhcnQgPT09IGRhdGEuZW5kID8gZGF0YS5zdGFydCA6IGRhdGEuc3RhcnQgKyAiICDigJQgICIgKyBkYXRhLmVuZDsKICBjb25zdCBkYXRlWSA9IHdpZGUgPyAyMzAgOiAyNjU7CiAgdGV4dChzcGFuLCBsZWZ0LCBkYXRlWSwgd2lkZSA/IDM0IDogMzksIG11dGVkLCA1MDAsIGRhdGEucGFydGlhbCA/IGlubmVyICogLjY0IDogaW5uZXIpOwogIC8vIEtlZXAgdGhlIGRhdGEgd2FybmluZyBvdXRzaWRlIHRoZSBjdXN0b21pemFibGUgZm9vdGVyLCBpbmNsdWRpbmcgaW4gdGhlIGV4cG9ydGVkIFBORy4KICBpZiAoZGF0YS5wYXJ0aWFsKSB0ZXh0KHQoIumDqOWIhuacrOWcsOiusOW9lSIpLCByaWdodCwgZGF0ZVksIDMxLCBhY2NlbnQsIDYwMCwgaW5uZXIgKiAuMzMsICJyaWdodCIpOwogIHRleHQoZGF0YS50b3RhbC50b0xvY2FsZVN0cmluZygiZW4tVVMiKSwgbGVmdCAtIDUsIHdpZGUgPyAzODUgOiA0NDYsIHdpZGUgPyAxMjQgOiAxMzgsIGluaywgNzUwLCB3aWRlID8gOTY1IDogaW5uZXIpOwogIGlmICh3aWRlKSB0ZXh0KCJUb2tlbnMiLCByaWdodCwgMzgyLCA1NCwgYWNjZW50LCA2NTAsIDI1MCwgInJpZ2h0Iik7CiAgZWxzZSB0ZXh0KCJUb2tlbnMiLCBsZWZ0LCA1MTYsIDQ4LCBhY2NlbnQsIDY1MCk7CgogIGNvbnN0IGZhY3RzWSA9IHdpZGUgPyA0ODUgOiA2NjA7CiAgcmVwb3J0RmFjdHMoZGF0YSkuZm9yRWFjaCgoW2xhYmVsLCB2YWx1ZV0sIGkpID0+IHsKICAgIGNvbnN0IHggPSBsZWZ0ICsgaSAqIGlubmVyIC8gMzsKICAgIHRleHQobGFiZWwsIHgsIGZhY3RzWSwgMzIsIG11dGVkLCA1MDAsIGlubmVyIC8gMyAtIDI0KTsKICAgIHRleHQodmFsdWUsIHgsIGZhY3RzWSArIDY4LCA1NCwgaW5rLCA2NTAsIGlubmVyIC8gMyAtIDI0KTsKICB9KTsKCiAgY29uc3QgYm90dG9tID0gaGVpZ2h0IC0gMjEwOwogIGlmIChkYXRhLmJhcnMubGVuZ3RoID4gMSkgewogICAgY29uc3Qgc3RlcCA9IGlubmVyIC8gZGF0YS5iYXJzLmxlbmd0aDsKICAgIGNvbnN0IHRvcCA9IE1hdGgubWF4KDEsIC4uLmRhdGEuYmFycyk7CiAgICBjb25zdCBzaXplID0gTWF0aC5taW4oODQsIHN0ZXAgKiAuNzQpOwogICAgZGF0YS5iYXJzLmZvckVhY2goKHZhbHVlLCBpKSA9PiB7CiAgICAgIGNvbnN0IGggPSBNYXRoLm1heCg1LCB2YWx1ZSAvIHRvcCAqICh3aWRlID8gOTQgOiAyMzIpKTsKICAgICAgY3R4LmZpbGxTdHlsZSA9ICF2YWx1ZSA/IGdyaWQgOiB2YWx1ZSA9PT0gdG9wID8gYWNjZW50IDogc29mdDsKICAgICAgY3R4LmZpbGxSZWN0KGxlZnQgKyBzdGVwICogKGkgKyAuNSkgLSBzaXplIC8gMiwgYm90dG9tIC0gaCwgc2l6ZSwgaCk7CiAgICB9KTsKICAgIHRleHQoZGF0YS5idWNrZXREYXlzID09PSAxID8gdCgi5q+P5pelIFRva2VuIOeUqOmHjyIpIDogdCgi5q+PIHtufSDlpKnmsYfmgLsiLCB7IG46IGRhdGEuYnVja2V0RGF5cyB9KSwgbGVmdCwgYm90dG9tICsgNTMsIDMxLCBtdXRlZCk7CiAgICBpZiAoZGF0YS5wZWFrLmRhdGUpIHRleHQodCgi5Y2V5pel5bOw5YC8IHtkYXRlfSIsIHsgZGF0ZTogZGF0YS5wZWFrLmRhdGUgfSksIHJpZ2h0LCBib3R0b20gKyA1MywgMzEsIG11dGVkLCA1MDAsIGlubmVyICogLjU1LCAicmlnaHQiKTsKICB9IGVsc2UgewogICAgLy8gVGhlcmUgaXMgbm8gaW50cmFkYXkgc2VyaWVzIGluIHRoZSBBUEkuIFVzZSB0aGUgYWN0dWFsIGRhaWx5IGJyZWFrZG93biBmb3Igc2luZ2xlLWRheSBjYXJkcy4KICAgIGNvbnN0IGlucHV0ID0gZGF0YS5pbnB1dCArIGRhdGEuY2FjaGVXcml0ZTsKICAgIGN0eC5maWxsU3R5bGUgPSBzb2Z0OwogICAgY3R4LmZpbGxSZWN0KGxlZnQsIGJvdHRvbSAtIDM0LCBpbm5lciwgMzQpOwogICAgY3R4LmZpbGxTdHlsZSA9IGFjY2VudDsKICAgIGN0eC5maWxsUmVjdChsZWZ0LCBib3R0b20gLSAzNCwgaW5uZXIgKiBpbnB1dCAvIE1hdGgubWF4KGRhdGEudG90YWwsIDEpLCAzNCk7CiAgICB0ZXh0KHQoIui+k+WFpeS4jue8k+WtmOWGmeWFpSB7bn0iLCB7IG46IGlucHV0LnRvTG9jYWxlU3RyaW5nKCJlbi1VUyIpIH0pLCBsZWZ0LCBib3R0b20gKyA1MywgMzEsIG11dGVkLCA1MDAsIGlubmVyICogLjU5KTsKICAgIHRleHQodCgi6L6T5Ye6IHtufSIsIHsgbjogZGF0YS5vdXRwdXQudG9Mb2NhbGVTdHJpbmcoImVuLVVTIikgfSksIHJpZ2h0LCBib3R0b20gKyA1MywgMzEsIG11dGVkLCA1MDAsIGlubmVyICogLjM5LCAicmlnaHQiKTsKICB9CgogIGxpbmUoaGVpZ2h0IC0gMTIwKTsKICBjb25zdCBhdmF0YXIgPSBhbm9ueW1vdXMgPyBudWxsIDogc3R5bGUuYXZhdGFyOwogIGNvbnN0IG5hbWUgPSBhbm9ueW1vdXMgPyAiIiA6IHJlcG9ydEFsaWFzKHN0eWxlLmFsaWFzKTsKICBpZiAoYXZhdGFyKSB7CiAgICBjdHguc2F2ZSgpOwogICAgY3R4LmJlZ2luUGF0aCgpOwogICAgY3R4LmFyYyhsZWZ0ICsgMzIsIGhlaWdodCAtIDYyLCAzMiwgMCwgMiAqIE1hdGguUEkpOwogICAgY3R4LmNsaXAoKTsKICAgIGN0eC5kcmF3SW1hZ2UoYXZhdGFyLCBsZWZ0LCBoZWlnaHQgLSA5NCwgNjQsIDY0KTsKICAgIGN0eC5yZXN0b3JlKCk7CiAgfQogIGNvbnN0IGZvb3RlciA9IG5hbWUgfHwgKGF2YXRhciA/ICIiIDogdCgi5pys5Zyw55So6YeP57uf6K6hIikpOwogIHRleHQoZm9vdGVyLCBsZWZ0ICsgKGF2YXRhciA/IDgyIDogMCksIGhlaWdodCAtIDUwLCAzMSwgaW5rLCA2MDAsIGlubmVyIC0gKHN0eWxlLmNyZWRpdCA/IDQzMCA6IDApIC0gODIpOwogIGlmIChzdHlsZS5jcmVkaXQpIHRleHQoR0lUSFVCX1JFUE8sIHJpZ2h0LCBoZWlnaHQgLSA1MCwgMzEsIGFjY2VudCwgNjUwLCA0MTAsICJyaWdodCIpOwp9Cg==
+import { REPORT_SOURCES, reportAlias, type CodingReport, type ReportPeriod } from "./coding-report";
+import { t } from "./i18n";
+import { demoModeEnabled } from "./demo-mode";
+import { GITHUB_REPO } from "./update";
+
+export const REPORT_THEMES = {
+  mint: { label: "薄荷", paper: "#edfaf3", ink: "#103f37", muted: "#436d60", accent: "#03755f", soft: "#99dbc4", grid: "#d4eddf" },
+  night: { label: "星夜", paper: "#181a35", ink: "#faf8ff", muted: "#c4c3e0", accent: "#c4b1ff", soft: "#7d76c5", grid: "#333659" },
+  peach: { label: "杏桃", paper: "#fff3e6", ink: "#582f28", muted: "#895446", accent: "#b0402c", soft: "#f4b298", grid: "#f5ddcc" },
+};
+
+export type ReportStyle = {
+  theme: keyof typeof REPORT_THEMES;
+  portrait: boolean;
+  credit: boolean;
+  period: ReportPeriod;
+  alias: string;
+  avatar: HTMLImageElement | null;
+};
+
+export function reportTitle(period: ReportPeriod) {
+  if (period === "week" || period === "lastWeek") return t("AI 编程周报");
+  if (period === "month") return t("AI 编程月报");
+  if (period === "year") return t("AI 编程年报");
+  if (period === "today") return t("AI 编程日报");
+  return t("AI 编程报告");
+}
+
+export function reportFacts(data: CodingReport) {
+  return [
+    [t("活跃天数"), String(data.activeDays)],
+    [t("用量记录"), data.records.toLocaleString("en-US")],
+    [t("缓存命中率"), data.hitRate === null ? "—" : (data.hitRate * 100).toFixed(1) + "%"],
+  ];
+}
+
+/** Preview and PNG share the same bitmap. Nothing outside this allowlist is captured. */
+export function paintReport(canvas: HTMLCanvasElement, data: CodingReport, style: ReportStyle, anonymous: boolean) {
+  const wide = !style.portrait;
+  const width = canvas.width = wide ? 1440 : 1080;
+  const height = canvas.height = wide ? 900 : 1350;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) throw new Error("Canvas unavailable");
+  const { ink, paper, muted, accent, soft, grid } = REPORT_THEMES[style.theme];
+  const left = 76;
+  const right = width - left;
+  const inner = right - left;
+  const text = (value: string, x: number, y: number, size: number, color: string, weight = 500, max = inner, align: CanvasTextAlign = "left") => {
+    ctx.textAlign = align;
+    ctx.fillStyle = color;
+    ctx.font = weight + " " + size + "px system-ui, sans-serif";
+    ctx.fillText(value, x, y, max);
+  };
+  const line = (y: number) => {
+    ctx.fillStyle = grid;
+    ctx.fillRect(left, y, inner, 3);
+  };
+  ctx.fillStyle = paper;
+  ctx.fillRect(0, 0, width, height);
+
+  // Small signal mark beside the title, echoed by the activity chart.
+  ctx.fillStyle = accent;
+  [24, 46, 33].forEach((h, i) => ctx.fillRect(left + i * 20, 110 - h, 12, h));
+  text(reportTitle(style.period), left + 80, 106, 43, ink, 700, inner - 480);
+  const source = (demoModeEnabled ? t("示例数据") + " · " : "") + t(REPORT_SOURCES[data.source]);
+  text(source, right, 104, 33, muted, 550, 380, "right");
+  line(150);
+
+  const span = data.start === data.end ? data.start : data.start + "  —  " + data.end;
+  const dateY = wide ? 230 : 265;
+  text(span, left, dateY, wide ? 34 : 39, muted, 500, data.partial ? inner * .64 : inner);
+  // Keep the data warning outside the customizable footer, including in the exported PNG.
+  if (data.partial) text(t("部分本地记录"), right, dateY, 31, accent, 600, inner * .33, "right");
+  text(data.total.toLocaleString("en-US"), left - 5, wide ? 385 : 446, wide ? 124 : 138, ink, 750, wide ? 965 : inner);
+  if (wide) text("Tokens", right, 382, 54, accent, 650, 250, "right");
+  else text("Tokens", left, 516, 48, accent, 650);
+
+  const factsY = wide ? 485 : 660;
+  reportFacts(data).forEach(([label, value], i) => {
+    const x = left + i * inner / 3;
+    text(label, x, factsY, 32, muted, 500, inner / 3 - 24);
+    text(value, x, factsY + 68, 54, ink, 650, inner / 3 - 24);
+  });
+
+  const bottom = height - 210;
+  if (data.bars.length > 1) {
+    const step = inner / data.bars.length;
+    const top = Math.max(1, ...data.bars);
+    const size = Math.min(84, step * .74);
+    data.bars.forEach((value, i) => {
+      const h = Math.max(5, value / top * (wide ? 94 : 232));
+      ctx.fillStyle = !value ? grid : value === top ? accent : soft;
+      ctx.fillRect(left + step * (i + .5) - size / 2, bottom - h, size, h);
+    });
+    text(data.bucketDays === 1 ? t("每日 Token 用量") : t("每 {n} 天汇总", { n: data.bucketDays }), left, bottom + 53, 31, muted);
+    if (data.peak.date) text(t("单日峰值 {date}", { date: data.peak.date }), right, bottom + 53, 31, muted, 500, inner * .55, "right");
+  } else {
+    // There is no intraday series in the API. Use the actual daily breakdown for single-day cards.
+    const input = data.input + data.cacheWrite;
+    ctx.fillStyle = soft;
+    ctx.fillRect(left, bottom - 34, inner, 34);
+    ctx.fillStyle = accent;
+    ctx.fillRect(left, bottom - 34, inner * input / Math.max(data.total, 1), 34);
+    text(t("输入与缓存写入 {n}", { n: input.toLocaleString("en-US") }), left, bottom + 53, 31, muted, 500, inner * .59);
+    text(t("输出 {n}", { n: data.output.toLocaleString("en-US") }), right, bottom + 53, 31, muted, 500, inner * .39, "right");
+  }
+
+  line(height - 120);
+  const avatar = anonymous ? null : style.avatar;
+  const name = anonymous ? "" : reportAlias(style.alias);
+  if (avatar) {
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(left + 32, height - 62, 32, 0, 2 * Math.PI);
+    ctx.clip();
+    ctx.drawImage(avatar, left, height - 94, 64, 64);
+    ctx.restore();
+  }
+  const footer = name || (avatar ? "" : t("本地用量统计"));
+  text(footer, left + (avatar ? 82 : 0), height - 50, 31, ink, 600, inner - (style.credit ? 430 : 0) - 82);
+  if (style.credit) text(GITHUB_REPO, right, height - 50, 31, accent, 650, 410, "right");
+}

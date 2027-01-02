@@ -1,1 +1,564 @@
-Ly8hIENvZGVCdWRkeSBDTEkg6LSm5Y+36Ieq5Yqo6L2u5o2i77yI6Ziy56ev5YiG6L+H5pyf5rWq6LS577yJ44CCCi8vIQovLyEg5ZCO5Y+w5ZGo5pyf5qOA5p+l5omA5pyJ6LSm5Y+355qE56ev5YiG5Yiw5pyf5oOF5Ya177yM5oqKIENvZGVCdWRkeSBDTEkg5YiH5YiwIuacgOe0p+i/qyLnmoTotKblj7cKLy8hIO+8iOacgOaXqeWIsOacn+S4lOS7jeacieWJqeS9meenr+WIhu+8ie+8jOmYsuatouenr+WIhui/h+acn+a1qui0ueOAguWPquWGmSBgfi8uY29kZWJ1ZGR5LXJvdGF0ZS9zdGF0ZS5qc29uYAovLyEg77yI5aSN55SoIGNvZGVidWRkeV9jbGk6OnNldF9hY3RpdmVfYWNjb3VudO+8ie+8jOS4jeW9seWTjSBXb3JrQnVkZHkgQXBw44CCCi8vIQovLyEg6Ziy5oqW5Yqo57qm5p2f77yI5qC45b+D77yJ77yaCi8vISAtIOWGt+WNtOacn++8muWIh+aNouWQjiBjb29sZG93bl9taW51dGVzIOWGheS4jemHjeWkjeWIh++8mwovLyEgLSDliLDmnJ/lt67lvILpmIjlgLzvvJrnm67moIfmr5TlvZPliY3otKblj7fml6nliLDmnJ/otoXov4cgbWluX2dhcF9ob3VycyDmiY3liIfvvIwKLy8hICAg6YG/5YWNIuS4ieS4qui0puWPt+mDveaYr+aYjuWkqeWIsOacnyLml7bmnaXlm57liIfmjaLjgIIKCnVzZSBzZXJkZV9qc29uOjp7anNvbiwgVmFsdWV9Owp1c2Ugc3RkOjpzeW5jOjphdG9taWM6OntBdG9taWNCb29sLCBBdG9taWNJNjQsIE9yZGVyaW5nfTsKCnVzZSBjcmF0ZTo6bW9kdWxlczo6YWNjb3VudDsKdXNlIGNyYXRlOjptb2R1bGVzOjpjb2RlYnVkZHlfY2xpOwp1c2UgY3JhdGU6Om1vZHVsZXM6OmNvbmZpZzo6ewogICAgYWRkX3JvdGF0ZV9sb2csIGxvYWRfYXV0b19yb3RhdGVfY29uZmlnLCBsb2FkX3JvdGF0ZV9sb2dzLCBub3dfbXMsIFJ1bkZsYWdHdWFyZCwKfTsKdXNlIGNyYXRlOjptb2R1bGVzOjpjcmVkaXRzOwoKc3RhdGljIFJPVEFURV9SVU5OSU5HOiBBdG9taWNCb29sID0gQXRvbWljQm9vbDo6bmV3KGZhbHNlKTsKc3RhdGljIExBU1RfQ0hFQ0tfQVQ6IEF0b21pY0k2NCA9IEF0b21pY0k2NDo6bmV3KDApOwpzdGF0aWMgTEFTVF9TV0lUQ0hfQVQ6IEF0b21pY0k2NCA9IEF0b21pY0k2NDo6bmV3KDApOwoKLy8vIOWNleS4qui0puWPt+eahOenr+WIhuWAmemAie+8iOS7jiBnZXRfY3JlZGl0X2V4cGlyeSDmj5Dlj5bvvIzkuI3mkLrluKYgdG9rZW7vvInjgIIKI1tkZXJpdmUoRGVidWcsIENsb25lKV0KcHViIHN0cnVjdCBDYW5kaWRhdGUgewogICAgcHViIGFjY291bnRfaWQ6IFN0cmluZywKICAgIHB1YiBkaXNwbGF5X25hbWU6IFN0cmluZywKICAgIC8vLyDliankvZnnp6/liIbkuK3mnIDml6nliLDmnJ/ml7bpl7TvvIjmr6vnp5LvvInvvJvml6DliankvZnnp6/liIbotYTmupDml7bkuLogTm9uZeOAggogICAgcHViIHNvb25lc3RfZXhwaXJlX2F0OiBPcHRpb248aTY0PiwKICAgIHB1YiB0b3RhbF9yZW1haW5pbmc6IGY2NCwKICAgIC8vLyDmn6Xor6LmiJDlip/jgIHmnKrov4fmnJ/jgIHmnInliankvZnnp6/liIYg4oaSIOWPr+iiq+mAieS4uuebruagh+OAggogICAgcHViIHZhbGlkOiBib29sLAogICAgcHViIGVycm9yOiBPcHRpb248U3RyaW5nPiwKfQoKaW1wbCBDYW5kaWRhdGUgewogICAgLy8vIOe0p+i/q+W6puaOkuW6j+mUru+8muWIsOacn+i2iuaXqei2iue0p+i/q++8m+aXoOWIsOacn+aXtumXtOaOkuacgOWQjuOAggogICAgZm4gdXJnZW5jeV9rZXkoJnNlbGYpIC0+IChpNjQsIGk2NCkgewogICAgICAgIG1hdGNoIHNlbGYuc29vbmVzdF9leHBpcmVfYXQgewogICAgICAgICAgICBTb21lKHRzKSA9PiAoMCwgdHMpLAogICAgICAgICAgICBOb25lID0+ICgxLCAwKSwKICAgICAgICB9CiAgICB9Cn0KCi8vLyDku47np6/liIbmn6Xor6Lnu5Pmnpzmj5Dlj5blgJnpgInvvIjlpLHotKXml7bnlJ/miJAgaW52YWxpZCDlgJnpgInvvIzkvpvml6Xlv5cv6Ziy5oqW5Yqo5Y+C54Wn77yJ44CCCmZuIHRvX2NhbmRpZGF0ZShhY2NvdW50OiAmVmFsdWUsIGNyZWRpdDogJlZhbHVlKSAtPiBDYW5kaWRhdGUgewogICAgbGV0IGFjY291bnRfaWQgPSBhY2NvdW50CiAgICAgICAgLmdldCgiaWQiKQogICAgICAgIC5hbmRfdGhlbih8dnwgdi5hc19zdHIoKSkKICAgICAgICAudW53cmFwX29yKCIiKQogICAgICAgIC50b19zdHJpbmcoKTsKICAgIGxldCBkaXNwbGF5X25hbWUgPSBhY2NvdW50X2Rpc3BsYXlfbmFtZV9vcihhY2NvdW50KTsKICAgIGxldCBvayA9IGNyZWRpdC5nZXQoIm9rIikuYW5kX3RoZW4ofHZ8IHYuYXNfYm9vbCgpKSA9PSBTb21lKHRydWUpOwogICAgbGV0IGV4cGlyZWQgPSBjcmVkaXQuZ2V0KCJleHBpcmVkIikuYW5kX3RoZW4ofHZ8IHYuYXNfYm9vbCgpKSA9PSBTb21lKHRydWUpOwogICAgbGV0IHRvdGFsX3JlbWFpbmluZyA9IGNyZWRpdAogICAgICAgIC5nZXQoInRvdGFsUmVtYWluaW5nIikKICAgICAgICAuYW5kX3RoZW4ofHZ8IHYuYXNfZjY0KCkpCiAgICAgICAgLnVud3JhcF9vcigwLjApOwogICAgbGV0IHNvb25lc3RfZXhwaXJlX2F0ID0gY3JlZGl0LmdldCgic29vbmVzdEV4cGlyZUF0IikuYW5kX3RoZW4ofHZ8IHYuYXNfaTY0KCkpOwogICAgbGV0IGVycm9yID0gY3JlZGl0CiAgICAgICAgLmdldCgiZXJyb3IiKQogICAgICAgIC5hbmRfdGhlbih8dnwgdi5hc19zdHIoKSkKICAgICAgICAubWFwKHxzfCBzLnRvX3N0cmluZygpKTsKCiAgICBDYW5kaWRhdGUgewogICAgICAgIHZhbGlkOiBvayAmJiAhZXhwaXJlZCAmJiB0b3RhbF9yZW1haW5pbmcgPiAwLjAsCiAgICAgICAgYWNjb3VudF9pZCwKICAgICAgICBkaXNwbGF5X25hbWUsCiAgICAgICAgc29vbmVzdF9leHBpcmVfYXQsCiAgICAgICAgdG90YWxfcmVtYWluaW5nLAogICAgICAgIGVycm9yLAogICAgfQp9CgpmbiBhY2NvdW50X2Rpc3BsYXlfbmFtZV9vcihhY2NvdW50OiAmVmFsdWUpIC0+IFN0cmluZyB7CiAgICBhY2NvdW50OjphY2NvdW50X2Rpc3BsYXlfbmFtZShhY2NvdW50KQp9CgovLy8g5Yaz562W57uT5p6c44CCCiNbZGVyaXZlKERlYnVnLCBQYXJ0aWFsRXEpXQpwdWIgZW51bSBEZWNpc2lvbiB7CiAgICAvLy8g5LiN5YiH77yM6ZmE5Y6f5Zug44CCCiAgICBTa2lwKFN0cmluZyksCiAgICAvLy8g5YiH5Yiw55uu5qCH6LSm5Y+3IGlk44CCCiAgICBTd2l0Y2goU3RyaW5nKSwKfQoKLy8vIOe6r+etlueVpeWHveaVsO+8muWcqOWAmemAiemHjOmAieebruagh+W5tuWIpOaWreaYr+WQpuWIh+aNou+8iOWPr+WNlea1i++8ieOAggovLy8KLy8vIC0gYGN1cnJlbnRfYWNjb3VudF9pZGDvvJrlvZPliY0gQ0xJIOi0puWPt++8iOWPr+iDveS4jeWcqOWAmemAieS4re+8ieOAggovLy8gLSBgbGFzdF9zd2l0Y2hfYXRfbXNg77ya5LiK5qyh5YiH5o2i5pe26Ze077yMTm9uZSDop4bkuLrku47mnKrliIfmjaLjgIIKLy8vIC0gYG1pbl91cmdlbmN5X21zYO+8mue0p+i/q+W6pumYiOWAvOKAlOKAlOebruagh+WIsOacn+WJqeS9mei2hei/h+ivpeWAvOWImeS4jeWIh++8iOmDvei/mOaXqe+8jOaXoOmcgOWIh++8ieOAggovLy8gLSBgY2xpX3JlY2VudF9hY3Rpdml0eV9tc2DvvJpDTEkg5Lya6K+d5pyA6L+R5YaZ5YWl5pe26Ze077yMTm9uZSDop4bkuLrml6DkvJror53jgIIKLy8vIC0gYGFjdGl2ZV9ndWFyZF9tc2DvvJrmtLvot4Pkv53miqTnqpflj6PigJTigJTmnIDov5HmtLvliqjot53ku4ogPCDor6XlgLzliJnkuI3liIfvvIjmraPlnKjnlKjvvInjgIIKLy8vIC0gYG1pbl9yZW1haW5pbmdg77ya55uu5qCH5pyA5bCP5Ymp5L2Z56ev5YiG77yM5L2O5LqO5YiZ5LiN5YiH77yI6buY6K6kIDAg5YWz6Zet77yJ44CCCnB1YiBmbiBkZWNpZGVfdGFyZ2V0KAogICAgY2FuZGlkYXRlczogJltDYW5kaWRhdGVdLAogICAgY3VycmVudF9hY2NvdW50X2lkOiBPcHRpb248JnN0cj4sCiAgICBsYXN0X3N3aXRjaF9hdF9tczogT3B0aW9uPGk2ND4sCiAgICBjb29sZG93bl9tczogaTY0LAogICAgbWluX2dhcF9tczogaTY0LAogICAgbWluX3VyZ2VuY3lfbXM6IGk2NCwKICAgIGNsaV9yZWNlbnRfYWN0aXZpdHlfbXM6IE9wdGlvbjxpNjQ+LAogICAgYWN0aXZlX2d1YXJkX21zOiBpNjQsCiAgICBtaW5fcmVtYWluaW5nOiBmNjQsCikgLT4gRGVjaXNpb24gewogICAgLy8gMSkg5pyJ5pWI5YCZ6YCJ77yI5Y+v6KKr6YCJ5Li655uu5qCH77yJCiAgICBsZXQgbXV0IHZhbGlkOiBWZWM8JkNhbmRpZGF0ZT4gPSBjYW5kaWRhdGVzLml0ZXIoKS5maWx0ZXIofGN8IGMudmFsaWQpLmNvbGxlY3QoKTsKICAgIGlmIHZhbGlkLmlzX2VtcHR5KCkgewogICAgICAgIHJldHVybiBEZWNpc2lvbjo6U2tpcCgi5rKh5pyJ5Y+v55So6LSm5Y+377yI5p+l6K+i5aSx6LSlL+W3sui/h+acny/ml6DliankvZnnp6/liIbvvIkiLnRvX3N0cmluZygpKTsKICAgIH0KICAgIC8vIDIpIOebruaghyA9IOe0p+i/q+W6puacgOmrmO+8iOWIsOacn+acgOaXqe+8iQogICAgdmFsaWQuc29ydF9ieV9rZXkofGN8IGMudXJnZW5jeV9rZXkoKSk7CiAgICBsZXQgdGFyZ2V0ID0gdmFsaWRbMF07CiAgICAvLyAzKSDntKfov6vluqbmo4Dmn6XvvJrnm67moIfliLDmnJ/ov5jml6nvvIg+IOmYiOWAvO+8ieKGkiDml6DpnIDliIfmjaIKICAgIGlmIGxldCBTb21lKHRhcmdldF90cykgPSB0YXJnZXQuc29vbmVzdF9leHBpcmVfYXQgewogICAgICAgIGxldCByZW1haW5pbmdfbXMgPSB0YXJnZXRfdHMgLSBub3dfbXMoKTsKICAgICAgICBpZiByZW1haW5pbmdfbXMgPiBtaW5fdXJnZW5jeV9tcyB7CiAgICAgICAgICAgIHJldHVybiBEZWNpc2lvbjo6U2tpcChmb3JtYXQhKAogICAgICAgICAgICAgICAgIuaJgOaciei0puWPt+WIsOacn+mDvei/mOaXqe+8iOacgOe0p+i/q+eahOi/mOWJqSB7fSDlpKnvvInvvIzml6DpnIDliIfmjaIiLAogICAgICAgICAgICAgICAgcmVtYWluaW5nX21zIC8gKDI0ICogMzYwMF8wMDApCiAgICAgICAgICAgICkpOwogICAgICAgIH0KICAgIH0KICAgIC8vIDQpIOW3suaYr+ebruaghyDihpIg5LiN5YiHCiAgICBpZiBjdXJyZW50X2FjY291bnRfaWQgPT0gU29tZSh0YXJnZXQuYWNjb3VudF9pZC5hc19zdHIoKSkgewogICAgICAgIHJldHVybiBEZWNpc2lvbjo6U2tpcCgi5b2T5YmN6LSm5Y+35bey5piv5pyA57Sn6L+r6LSm5Y+3Ii50b19zdHJpbmcoKSk7CiAgICB9CiAgICAvLyA1KSDlhrfljbTmnJ8KICAgIGlmIGxldCBTb21lKHRzKSA9IGxhc3Rfc3dpdGNoX2F0X21zIHsKICAgICAgICBpZiB0cyArIGNvb2xkb3duX21zID4gbm93X21zKCkgewogICAgICAgICAgICByZXR1cm4gRGVjaXNpb246OlNraXAoIuWkhOS6juWIh+aNouWGt+WNtOacnyIudG9fc3RyaW5nKCkpOwogICAgICAgIH0KICAgIH0KICAgIC8vIDYpIOa0u+i3g+S/neaKpO+8mkNMSSDkvJror53mnIDov5HmnInlhpnlhaUg4oaSIOS4jeWIh++8iOato+WcqOeUqO+8iQogICAgaWYgbGV0IFNvbWUoYWN0aXZpdHkpID0gY2xpX3JlY2VudF9hY3Rpdml0eV9tcyB7CiAgICAgICAgaWYgYWN0aXZpdHkgKyBhY3RpdmVfZ3VhcmRfbXMgPiBub3dfbXMoKSB7CiAgICAgICAgICAgIHJldHVybiBEZWNpc2lvbjo6U2tpcCgiQ0xJIOato+WcqOS9v+eUqOS4re+8jOaaguS4jeWIh+aNoiIudG9fc3RyaW5nKCkpOwogICAgICAgIH0KICAgIH0KICAgIC8vIDcpIOS7t+WAvOi/h+a7pO+8muebruagh+WJqeS9meenr+WIhuWkquWwke+8jOWIh+i/h+WOu+S4jeWAvOW+lwogICAgaWYgbWluX3JlbWFpbmluZyA+IDAuMCAmJiB0YXJnZXQudG90YWxfcmVtYWluaW5nIDwgbWluX3JlbWFpbmluZyB7CiAgICAgICAgcmV0dXJuIERlY2lzaW9uOjpTa2lwKGZvcm1hdCEoCiAgICAgICAgICAgICLnm67moIfotKblj7fliankvZnnp6/liIbkuI3otrPvvIh7fe+8jOmYiOWAvCB7fe+8ie+8jOS4jeWAvOW+l+WIh+aNoiIsCiAgICAgICAgICAgIHRhcmdldC50b3RhbF9yZW1haW5pbmcsIG1pbl9yZW1haW5pbmcKICAgICAgICApKTsKICAgIH0KICAgIC8vIDgpIOmYsuaKluWKqO+8muebruagh+avlOW9k+WJjeaXqeWIsOacn++8jOS9huW3ruW8giA8IOmYiOWAvCDihpIg5LiN5YiHCiAgICBpZiBsZXQgU29tZShjdXJyZW50KSA9IGNhbmRpZGF0ZXMKICAgICAgICAuaXRlcigpCiAgICAgICAgLmZpbmQofGN8IGMuYWNjb3VudF9pZCA9PSBjdXJyZW50X2FjY291bnRfaWQudW53cmFwX29yKCIiKSkKICAgIHsKICAgICAgICBpZiBsZXQgKFNvbWUoY3VyX3RzKSwgU29tZSh0YXJnZXRfdHMpKSA9CiAgICAgICAgICAgIChjdXJyZW50LnNvb25lc3RfZXhwaXJlX2F0LCB0YXJnZXQuc29vbmVzdF9leHBpcmVfYXQpCiAgICAgICAgewogICAgICAgICAgICBpZiBjdXJfdHMgPiAwICYmIHRhcmdldF90cyA8IGN1cl90cyAmJiBjdXJfdHMgLSB0YXJnZXRfdHMgPCBtaW5fZ2FwX21zIHsKICAgICAgICAgICAgICAgIHJldHVybiBEZWNpc2lvbjo6U2tpcChmb3JtYXQhKAogICAgICAgICAgICAgICAgICAgICLnm67moIfliLDmnJ/ku4Xml6kge30g5bCP5pe277yM5pyq6L6+5YiH5o2i6ZiI5YC877yIe30g5bCP5pe277yJIiwKICAgICAgICAgICAgICAgICAgICAoY3VyX3RzIC0gdGFyZ2V0X3RzKSAvIDM2MDBfMDAwLAogICAgICAgICAgICAgICAgICAgIG1pbl9nYXBfbXMgLyAzNjAwXzAwMAogICAgICAgICAgICAgICAgKSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICBEZWNpc2lvbjo6U3dpdGNoKHRhcmdldC5hY2NvdW50X2lkLmNsb25lKCkpCn0KCi8vLyDmnIDov5EgQ0xJIOS8muivnea0u+WKqOaXtumXtO+8mumAkuW9kuaJqyBgfi8uY29kZWJ1ZGR5L3Byb2plY3RzLyoqLyouanNvbmxgCi8vLyDvvIjlkKsgc3ViYWdlbnRzLyDlrZDnm67lvZXvvInvvIzlj5bmnIDmlrAgbXRpbWXvvIjmr6vnp5LvvInvvJvml6DkvJror53mlofku7bov5Tlm54gTm9uZeOAggpwdWIgZm4gY2xpX3JlY2VudF9hY3Rpdml0eSgpIC0+IE9wdGlvbjxpNjQ+IHsKICAgIGxldCBwcm9qZWN0cyA9IGNyYXRlOjptb2R1bGVzOjpjb25maWc6OmhvbWVfZGlyKCkKICAgICAgICAuam9pbigiLmNvZGVidWRkeSIpCiAgICAgICAgLmpvaW4oInByb2plY3RzIik7CiAgICBpZiAhcHJvamVjdHMuaXNfZGlyKCkgewogICAgICAgIHJldHVybiBOb25lOwogICAgfQogICAgbGV0IG11dCBuZXdlc3Q6IE9wdGlvbjxpNjQ+ID0gTm9uZTsKICAgIGxldCBtdXQgc3RhY2sgPSB2ZWMhW3Byb2plY3RzXTsKICAgIHdoaWxlIGxldCBTb21lKGRpcikgPSBzdGFjay5wb3AoKSB7CiAgICAgICAgbGV0IE9rKGVudHJpZXMpID0gc3RkOjpmczo6cmVhZF9kaXIoJmRpcikgZWxzZSB7CiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgIH07CiAgICAgICAgZm9yIGVudHJ5IGluIGVudHJpZXMuZmxhdHRlbigpIHsKICAgICAgICAgICAgbGV0IHBhdGggPSBlbnRyeS5wYXRoKCk7CiAgICAgICAgICAgIGlmIHBhdGguaXNfZGlyKCkgewogICAgICAgICAgICAgICAgc3RhY2sucHVzaChwYXRoKTsKICAgICAgICAgICAgfSBlbHNlIGlmIHBhdGguZXh0ZW5zaW9uKCkuYW5kX3RoZW4ofGV8IGUudG9fc3RyKCkpID09IFNvbWUoImpzb25sIikgewogICAgICAgICAgICAgICAgaWYgbGV0IE9rKG1ldGEpID0gc3RkOjpmczo6bWV0YWRhdGEoJnBhdGgpIHsKICAgICAgICAgICAgICAgICAgICBpZiBsZXQgT2sobW9kaWZpZWQpID0gbWV0YS5tb2RpZmllZCgpIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgbGV0IE9rKGR1cikgPSBtb2RpZmllZC5kdXJhdGlvbl9zaW5jZShzdGQ6OnRpbWU6OlVOSVhfRVBPQ0gpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxldCBtcyA9IGR1ci5hc19taWxsaXMoKSBhcyBpNjQ7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBuZXdlc3QgPSBTb21lKG5ld2VzdC5tYXBfb3IobXMsIHxufCBuLm1heChtcykpKTsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIG5ld2VzdAp9CgovLy8g5LiA5qyh6L2u5o2i5ZGo5pyf77yI5ZCO5Y+w5a6a5pe25Lu75YqhIC8g5omL5Yqo6Kem5Y+R5YWx55So77yJ44CCCnB1YiBhc3luYyBmbiBydW5fcm90YXRlX2N5Y2xlKCkgLT4gVmFsdWUgewogICAgbGV0IFNvbWUoX2d1YXJkKSA9IFJ1bkZsYWdHdWFyZDo6dHJ5X2FjcXVpcmUoJlJPVEFURV9SVU5OSU5HKSBlbHNlIHsKICAgICAgICByZXR1cm4ganNvbiEoeyJzdGF0dXMiOiAic2tpcHBlZCIsICJyZWFzb24iOiAiYWxyZWFkeV9ydW5uaW5nIn0pOwogICAgfTsKCiAgICBsZXQgY2ZnID0gbG9hZF9hdXRvX3JvdGF0ZV9jb25maWcoKTsKICAgIGlmIGNmZy5nZXQoImVuYWJsZWQiKS5hbmRfdGhlbih8dnwgdi5hc19ib29sKCkpICE9IFNvbWUodHJ1ZSkgewogICAgICAgIHJldHVybiBqc29uISh7InN0YXR1cyI6ICJkaXNhYmxlZCJ9KTsKICAgIH0KCiAgICBsZXQgY29vbGRvd25fbWludXRlcyA9IGNmZwogICAgICAgIC5nZXQoImNvb2xkb3duX21pbnV0ZXMiKQogICAgICAgIC5hbmRfdGhlbih8dnwgdi5hc19pNjQoKSkKICAgICAgICAudW53cmFwX29yKDEyMCkKICAgICAgICAubWF4KDEpOwogICAgbGV0IG1pbl9nYXBfaG91cnMgPSBjZmcKICAgICAgICAuZ2V0KCJtaW5fZ2FwX2hvdXJzIikKICAgICAgICAuYW5kX3RoZW4ofHZ8IHYuYXNfaTY0KCkpCiAgICAgICAgLnVud3JhcF9vcigyNCkKICAgICAgICAubWF4KDApOwogICAgbGV0IG1pbl91cmdlbmN5X2hvdXJzID0gY2ZnCiAgICAgICAgLmdldCgibWluX3VyZ2VuY3lfaG91cnMiKQogICAgICAgIC5hbmRfdGhlbih8dnwgdi5hc19pNjQoKSkKICAgICAgICAudW53cmFwX29yKDcyKQogICAgICAgIC5tYXgoMCk7CiAgICBsZXQgYWN0aXZlX2d1YXJkX21pbnV0ZXMgPSBjZmcKICAgICAgICAuZ2V0KCJhY3RpdmVfZ3VhcmRfbWludXRlcyIpCiAgICAgICAgLmFuZF90aGVuKHx2fCB2LmFzX2k2NCgpKQogICAgICAgIC51bndyYXBfb3IoMzApCiAgICAgICAgLm1heCgwKTsKICAgIGxldCBtaW5fcmVtYWluaW5nX2NyZWRpdHMgPSBjZmcKICAgICAgICAuZ2V0KCJtaW5fcmVtYWluaW5nX2NyZWRpdHMiKQogICAgICAgIC5hbmRfdGhlbih8dnwgdi5hc19mNjQoKSkKICAgICAgICAudW53cmFwX29yKDAuMCkKICAgICAgICAubWF4KDAuMCk7CgogICAgLy8g5ouJ5Y+W5omA5pyJ6LSm5Y+356ev5YiGCiAgICBsZXQgYWNjb3VudHMgPSBhY2NvdW50Ojpsb2FkX2FjY291bnRzKCk7CiAgICBsZXQgbXV0IGNhbmRpZGF0ZXM6IFZlYzxDYW5kaWRhdGU+ID0gVmVjOjp3aXRoX2NhcGFjaXR5KGFjY291bnRzLmxlbigpKTsKICAgIGZvciBhY2MgaW4gJmFjY291bnRzIHsKICAgICAgICBsZXQgY3JlZGl0ID0gY3JlZGl0czo6Z2V0X2NyZWRpdF9leHBpcnkoYWNjKS5hd2FpdDsKICAgICAgICBjYW5kaWRhdGVzLnB1c2godG9fY2FuZGlkYXRlKGFjYywgJmNyZWRpdCkpOwogICAgfQoKICAgIC8vIOW9k+WJjSBDTEkg6LSm5Y+3CiAgICBsZXQgY2xpX3N0YXR1cyA9IGNvZGVidWRkeV9jbGk6OnN0YXR1cygpOwogICAgbGV0IGN1cnJlbnRfaWQgPSBjbGlfc3RhdHVzCiAgICAgICAgLmdldCgiYWN0aXZlQWNjb3VudElkIikKICAgICAgICAuYW5kX3RoZW4ofHZ8IHYuYXNfc3RyKCkpCiAgICAgICAgLm1hcCh8c3wgcy50b19zdHJpbmcoKSk7CgogICAgbGV0IGxhc3Rfc3dpdGNoID0gTEFTVF9TV0lUQ0hfQVQubG9hZChPcmRlcmluZzo6U2VxQ3N0KTsKICAgIGxldCBsYXN0X3N3aXRjaF9vcHQgPSAobGFzdF9zd2l0Y2ggPiAwKS50aGVuX3NvbWUobGFzdF9zd2l0Y2gpOwogICAgbGV0IGRlY2lzaW9uID0gZGVjaWRlX3RhcmdldCgKICAgICAgICAmY2FuZGlkYXRlcywKICAgICAgICBjdXJyZW50X2lkLmFzX2RlcmVmKCksCiAgICAgICAgbGFzdF9zd2l0Y2hfb3B0LAogICAgICAgIGNvb2xkb3duX21pbnV0ZXMgKiA2MF8wMDAsCiAgICAgICAgbWluX2dhcF9ob3VycyAqIDM2MDBfMDAwLAogICAgICAgIG1pbl91cmdlbmN5X2hvdXJzICogMzYwMF8wMDAsCiAgICAgICAgY2xpX3JlY2VudF9hY3Rpdml0eSgpLAogICAgICAgIGFjdGl2ZV9ndWFyZF9taW51dGVzICogNjBfMDAwLAogICAgICAgIG1pbl9yZW1haW5pbmdfY3JlZGl0cywKICAgICk7CgogICAgbGV0IG5vdyA9IG5vd19tcygpOwogICAgTEFTVF9DSEVDS19BVC5zdG9yZShub3csIE9yZGVyaW5nOjpTZXFDc3QpOwoKICAgIGxldCBtdXQgbG9nID0ganNvbiEoewogICAgICAgICJ0cyI6IG5vdywKICAgICAgICAiYWN0aW9uIjogIm5vb3AiLAogICAgICAgICJyZWFzb24iOiBWYWx1ZTo6TnVsbCwKICAgICAgICAiZnJvbSI6IFZhbHVlOjpOdWxsLAogICAgICAgICJ0byI6IFZhbHVlOjpOdWxsLAogICAgfSk7CiAgICAvLyDmr4/mrKHmo4Dmn6XorrDlvZXlkITotKblj7fnp6/liIblv6vnhafvvIjkvpvop4Llr5/lkI7osIPmlbQgbWluX3JlbWFpbmluZ19jcmVkaXRz77yJCiAgICBsb2dbImRldGFpbCJdID0ganNvbiEoY2FuZGlkYXRlcwogICAgICAgIC5pdGVyKCkKICAgICAgICAubWFwKHxjfCBqc29uISh7CiAgICAgICAgICAgICJuYW1lIjogYy5kaXNwbGF5X25hbWUsCiAgICAgICAgICAgICJyZW1haW5pbmciOiBjLnRvdGFsX3JlbWFpbmluZywKICAgICAgICAgICAgInNvb25lc3RFeHBpcmVBdCI6IGMuc29vbmVzdF9leHBpcmVfYXQsCiAgICAgICAgICAgICJ2YWxpZCI6IGMudmFsaWQsCiAgICAgICAgfSkpCiAgICAgICAgLmNvbGxlY3Q6OjxWZWM8Xz4+KCkpOwogICAgaWYgbGV0IFNvbWUoaWQpID0gJmN1cnJlbnRfaWQgewogICAgICAgIGxvZ1siZnJvbSJdID0ganNvbiEoeyJpZCI6IGlkLCAibmFtZSI6IGNsaV9zdGF0dXMuZ2V0KCJhY3RpdmVBY2NvdW50TmFtZSIpLmNsb25lZCgpLnVud3JhcF9vcl9lbHNlKHx8IGpzb24hKG51bGwpKX0pOwogICAgfQoKICAgIGxldCByZXN1bHQgPSBtYXRjaCBkZWNpc2lvbiB7CiAgICAgICAgRGVjaXNpb246OlNraXAocmVhc29uKSA9PiB7CiAgICAgICAgICAgIGxvZ1siYWN0aW9uIl0gPSBqc29uISgic2tpcHBlZCIpOwogICAgICAgICAgICBsb2dbInJlYXNvbiJdID0ganNvbiEocmVhc29uKTsKICAgICAgICAgICAganNvbiEoeyJzdGF0dXMiOiAic2tpcHBlZCIsICJyZWFzb24iOiByZWFzb259KQogICAgICAgIH0KICAgICAgICBEZWNpc2lvbjo6U3dpdGNoKHRhcmdldF9pZCkgPT4gewogICAgICAgICAgICBsb2dbInRvIl0gPSBqc29uISh7ImlkIjogdGFyZ2V0X2lkLCAibmFtZSI6IGNhbmRpZGF0ZXMuaXRlcigpLmZpbmQofGN8IGMuYWNjb3VudF9pZCA9PSB0YXJnZXRfaWQpLm1hcCh8Y3wgYy5kaXNwbGF5X25hbWUuY2xvbmUoKSkudW53cmFwX29yX2RlZmF1bHQoKX0pOwogICAgICAgICAgICBtYXRjaCBjb2RlYnVkZHlfY2xpOjpzZXRfYWN0aXZlX2FjY291bnQoJnRhcmdldF9pZCkgewogICAgICAgICAgICAgICAgT2socmVzKSA9PiB7CiAgICAgICAgICAgICAgICAgICAgTEFTVF9TV0lUQ0hfQVQuc3RvcmUobm93LCBPcmRlcmluZzo6U2VxQ3N0KTsKICAgICAgICAgICAgICAgICAgICBsb2dbImFjdGlvbiJdID0ganNvbiEoInN3aXRjaGVkIik7CiAgICAgICAgICAgICAgICAgICAganNvbiEoeyJzdGF0dXMiOiAic3dpdGNoZWQiLCAidG8iOiB0YXJnZXRfaWQsICJkZXRhaWwiOiByZXN9KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgRXJyKGUpID0+IHsKICAgICAgICAgICAgICAgICAgICBsb2dbImFjdGlvbiJdID0ganNvbiEoImVycm9yIik7CiAgICAgICAgICAgICAgICAgICAgbG9nWyJyZWFzb24iXSA9IGpzb24hKGUpOwogICAgICAgICAgICAgICAgICAgIGpzb24hKHsic3RhdHVzIjogImVycm9yIiwgImVycm9yIjogZX0pCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9OwogICAgYWRkX3JvdGF0ZV9sb2coJmxvZyk7CiAgICByZXN1bHQKfQoKLy8vIOi9ruaNoueKtuaAge+8iOmFjee9riArIOS4iuasoeajgOafpS/liIfmjaIgKyDlvZPliY0gQ0xJIOi0puWPt++8ie+8jOS+m+WJjeerr+WxleekuuOAggpwdWIgZm4gcm90YXRlX3N0YXR1cygpIC0+IFZhbHVlIHsKICAgIGxldCBjZmcgPSBsb2FkX2F1dG9fcm90YXRlX2NvbmZpZygpOwogICAgbGV0IGNsaV9zdGF0dXMgPSBjb2RlYnVkZHlfY2xpOjpzdGF0dXMoKTsKICAgIGxldCBsYXN0X2NoZWNrID0gTEFTVF9DSEVDS19BVC5sb2FkKE9yZGVyaW5nOjpTZXFDc3QpOwogICAgbGV0IGxhc3Rfc3dpdGNoID0gTEFTVF9TV0lUQ0hfQVQubG9hZChPcmRlcmluZzo6U2VxQ3N0KTsKICAgIGpzb24hKHsKICAgICAgICAiY29uZmlnIjogY2ZnLAogICAgICAgICJjbGlDb25maWd1cmVkIjogY2xpX3N0YXR1cy5nZXQoImNvbmZpZ3VyZWQiKS5jbG9uZWQoKS51bndyYXBfb3JfZWxzZSh8fCBqc29uIShmYWxzZSkpLAogICAgICAgICJhY3RpdmVBY2NvdW50SWQiOiBjbGlfc3RhdHVzLmdldCgiYWN0aXZlQWNjb3VudElkIikuY2xvbmVkKCkudW53cmFwX29yX2Vsc2UofHwganNvbiEobnVsbCkpLAogICAgICAgICJhY3RpdmVBY2NvdW50TmFtZSI6IGNsaV9zdGF0dXMuZ2V0KCJhY3RpdmVBY2NvdW50TmFtZSIpLmNsb25lZCgpLnVud3JhcF9vcl9lbHNlKHx8IGpzb24hKG51bGwpKSwKICAgICAgICAibGFzdENoZWNrQXQiOiAobGFzdF9jaGVjayA+IDApLnRoZW5fc29tZShsYXN0X2NoZWNrKSwKICAgICAgICAibGFzdFN3aXRjaEF0IjogKGxhc3Rfc3dpdGNoID4gMCkudGhlbl9zb21lKGxhc3Rfc3dpdGNoKSwKICAgIH0pCn0KCi8vLyDmnIDov5Hova7mjaLml6Xlv5fvvIjmlrDihpLml6fvvInjgIIKcHViIGZuIHJvdGF0ZV9sb2dzKCkgLT4gVmVjPFZhbHVlPiB7CiAgICBsZXQgbXV0IGxvZ3MgPSBsb2FkX3JvdGF0ZV9sb2dzKCk7CiAgICBsb2dzLnJldmVyc2UoKTsKICAgIGxvZ3MKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgY29uc3QgR0FQOiBpNjQgPSAyNCAqIDM2MDBfMDAwOyAvLyDpmLLmipbliqjlt67lvILpmIjlgLwKICAgIGNvbnN0IFVSRzogaTY0ID0gNzIgKiAzNjAwXzAwMDsgLy8g57Sn6L+r5bqm6ZiI5YC8CiAgICBjb25zdCBHVUFSRDogaTY0ID0gMzAgKiA2MF8wMDA7IC8vIOa0u+i3g+S/neaKpOeql+WPowoKICAgIGZuIGNhbmQoaWQ6ICZzdHIsIGV4cGlyZV9hdDogT3B0aW9uPGk2ND4sIHJlbWFpbmluZzogZjY0LCB2YWxpZDogYm9vbCkgLT4gQ2FuZGlkYXRlIHsKICAgICAgICBDYW5kaWRhdGUgewogICAgICAgICAgICBhY2NvdW50X2lkOiBpZC50b19zdHJpbmcoKSwKICAgICAgICAgICAgZGlzcGxheV9uYW1lOiBpZC50b19zdHJpbmcoKSwKICAgICAgICAgICAgc29vbmVzdF9leHBpcmVfYXQ6IGV4cGlyZV9hdCwKICAgICAgICAgICAgdG90YWxfcmVtYWluaW5nOiByZW1haW5pbmcsCiAgICAgICAgICAgIHZhbGlkLAogICAgICAgICAgICBlcnJvcjogTm9uZSwKICAgICAgICB9CiAgICB9CgogICAgLy8vIOm7mOiupOWPguaVsOiwg+eUqO+8muaXoOWGt+WNtOOAgeaXoOa0u+i3g+S8muivneOAgeaXoOS7t+WAvOi/h+a7pOOAggogICAgZm4gZHQoY2FuZGlkYXRlczogJltDYW5kaWRhdGVdLCBjdXJyZW50OiBPcHRpb248JnN0cj4pIC0+IERlY2lzaW9uIHsKICAgICAgICBkZWNpZGVfdGFyZ2V0KGNhbmRpZGF0ZXMsIGN1cnJlbnQsIE5vbmUsIDAsIEdBUCwgVVJHLCBOb25lLCBHVUFSRCwgMC4wKQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHN3aXRjaGVzX3RvX21vc3RfdXJnZW50X2FjY291bnQoKSB7CiAgICAgICAgbGV0IG5vdyA9IG5vd19tcygpOwogICAgICAgIGxldCBjYW5kaWRhdGVzID0gdmVjIVsKICAgICAgICAgICAgY2FuZCgiYSIsIFNvbWUobm93ICsgMzAgKiAyNCAqIDM2MDBfMDAwKSwgMTAwLjAsIHRydWUpLAogICAgICAgICAgICBjYW5kKCJiIiwgU29tZShub3cgKyAxICogMjQgKiAzNjAwXzAwMCksIDUwLjAsIHRydWUpLAogICAgICAgIF07CiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgZHQoJmNhbmRpZGF0ZXMsIFNvbWUoImEiKSksCiAgICAgICAgICAgIERlY2lzaW9uOjpTd2l0Y2goImIiLnRvX3N0cmluZygpKQogICAgICAgICk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gbm9vcF93aGVuX2N1cnJlbnRfaXNfbW9zdF91cmdlbnQoKSB7CiAgICAgICAgbGV0IG5vdyA9IG5vd19tcygpOwogICAgICAgIGxldCBjYW5kaWRhdGVzID0gdmVjIVsKICAgICAgICAgICAgY2FuZCgiYSIsIFNvbWUobm93ICsgMSAqIDI0ICogMzYwMF8wMDApLCA1MC4wLCB0cnVlKSwKICAgICAgICAgICAgY2FuZCgiYiIsIFNvbWUobm93ICsgMzAgKiAyNCAqIDM2MDBfMDAwKSwgMTAwLjAsIHRydWUpLAogICAgICAgIF07CiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgZHQoJmNhbmRpZGF0ZXMsIFNvbWUoImEiKSksCiAgICAgICAgICAgIERlY2lzaW9uOjpTa2lwKCLlvZPliY3otKblj7flt7LmmK/mnIDntKfov6votKblj7ciLnRvX3N0cmluZygpKQogICAgICAgICk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gc2tpcHNfd2hlbl9nYXBfYmVsb3dfdGhyZXNob2xkKCkgewogICAgICAgIC8vIOebruaghyBjIOavlOW9k+WJjSBhIOaXqeWIsOacn++8jOS9huW3ruW8giA8IDI0aCDihpIg5LiN5YiH77yI6Ziy5oqW5Yqo77yJCiAgICAgICAgbGV0IG5vdyA9IG5vd19tcygpOwogICAgICAgIGxldCBjYW5kaWRhdGVzID0gdmVjIVsKICAgICAgICAgICAgY2FuZCgiYSIsIFNvbWUobm93ICsgMjQgKiAzNjAwXzAwMCksIDUwLjAsIHRydWUpLAogICAgICAgICAgICBjYW5kKCJiIiwgU29tZShub3cgKyAyMiAqIDM2MDBfMDAwKSwgNjAuMCwgdHJ1ZSksCiAgICAgICAgICAgIGNhbmQoImMiLCBTb21lKG5vdyArIDIxICogMzYwMF8wMDApLCA3MC4wLCB0cnVlKSwKICAgICAgICBdOwogICAgICAgIGFzc2VydF9lcSEoCiAgICAgICAgICAgIGR0KCZjYW5kaWRhdGVzLCBTb21lKCJhIikpLAogICAgICAgICAgICBEZWNpc2lvbjo6U2tpcCgi55uu5qCH5Yiw5pyf5LuF5pepIDMg5bCP5pe277yM5pyq6L6+5YiH5o2i6ZiI5YC877yIMjQg5bCP5pe277yJIi50b19zdHJpbmcoKSkKICAgICAgICApOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHN3aXRjaGVzX3doZW5fZ2FwX2Fib3ZlX3RocmVzaG9sZCgpIHsKICAgICAgICBsZXQgbm93ID0gbm93X21zKCk7CiAgICAgICAgbGV0IGNhbmRpZGF0ZXMgPSB2ZWMhWwogICAgICAgICAgICBjYW5kKCJhIiwgU29tZShub3cgKyAzMCAqIDI0ICogMzYwMF8wMDApLCAxMDAuMCwgdHJ1ZSksCiAgICAgICAgICAgIGNhbmQoImIiLCBTb21lKG5vdyArIDEgKiAyNCAqIDM2MDBfMDAwKSwgNTAuMCwgdHJ1ZSksCiAgICAgICAgXTsKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBkdCgmY2FuZGlkYXRlcywgU29tZSgiYSIpKSwKICAgICAgICAgICAgRGVjaXNpb246OlN3aXRjaCgiYiIudG9fc3RyaW5nKCkpCiAgICAgICAgKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByZXNwZWN0c19jb29sZG93bigpIHsKICAgICAgICBsZXQgbm93ID0gbm93X21zKCk7CiAgICAgICAgbGV0IGNhbmRpZGF0ZXMgPSB2ZWMhWwogICAgICAgICAgICBjYW5kKCJhIiwgU29tZShub3cgKyAzMCAqIDI0ICogMzYwMF8wMDApLCAxMDAuMCwgdHJ1ZSksCiAgICAgICAgICAgIGNhbmQoImIiLCBTb21lKG5vdyArIDEgKiAyNCAqIDM2MDBfMDAwKSwgNTAuMCwgdHJ1ZSksCiAgICAgICAgXTsKICAgICAgICAvLyDliJrliIfov4fvvIgxMCDliIbpkp/liY3vvInvvIzlhrfljbQgMzAg5YiG6ZKfIOKGkiDkuI3liIcKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBkZWNpZGVfdGFyZ2V0KAogICAgICAgICAgICAgICAgJmNhbmRpZGF0ZXMsCiAgICAgICAgICAgICAgICBTb21lKCJhIiksCiAgICAgICAgICAgICAgICBTb21lKG5vdyAtIDEwICogNjBfMDAwKSwKICAgICAgICAgICAgICAgIDMwICogNjBfMDAwLAogICAgICAgICAgICAgICAgR0FQLAogICAgICAgICAgICAgICAgVVJHLAogICAgICAgICAgICAgICAgTm9uZSwKICAgICAgICAgICAgICAgIEdVQVJELAogICAgICAgICAgICAgICAgMC4wCiAgICAgICAgICAgICksCiAgICAgICAgICAgIERlY2lzaW9uOjpTa2lwKCLlpITkuo7liIfmjaLlhrfljbTmnJ8iLnRvX3N0cmluZygpKQogICAgICAgICk7CiAgICAgICAgLy8g5Ya35Y2057uT5p2fIOKGkiDliIcKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBkZWNpZGVfdGFyZ2V0KAogICAgICAgICAgICAgICAgJmNhbmRpZGF0ZXMsCiAgICAgICAgICAgICAgICBTb21lKCJhIiksCiAgICAgICAgICAgICAgICBTb21lKG5vdyAtIDQwICogNjBfMDAwKSwKICAgICAgICAgICAgICAgIDMwICogNjBfMDAwLAogICAgICAgICAgICAgICAgR0FQLAogICAgICAgICAgICAgICAgVVJHLAogICAgICAgICAgICAgICAgTm9uZSwKICAgICAgICAgICAgICAgIEdVQVJELAogICAgICAgICAgICAgICAgMC4wCiAgICAgICAgICAgICksCiAgICAgICAgICAgIERlY2lzaW9uOjpTd2l0Y2goImIiLnRvX3N0cmluZygpKQogICAgICAgICk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZXhwaXJlZF9hbmRfZmFpbGVkX2FjY291bnRzX2V4Y2x1ZGVkKCkgewogICAgICAgIGxldCBub3cgPSBub3dfbXMoKTsKICAgICAgICBsZXQgY2FuZGlkYXRlcyA9IHZlYyFbCiAgICAgICAgICAgIGNhbmQoImEiLCBTb21lKG5vdyArIDIgKiAyNCAqIDM2MDBfMDAwKSwgMTAwLjAsIHRydWUpLAogICAgICAgICAgICBjYW5kKCJleHBpcmVkIiwgU29tZShub3cgLSAxICogMzYwMF8wMDApLCAwLjAsIGZhbHNlKSwKICAgICAgICAgICAgY2FuZCgiZmFpbGVkIiwgTm9uZSwgMC4wLCBmYWxzZSksCiAgICAgICAgXTsKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBkdCgmY2FuZGlkYXRlcywgU29tZSgiZXhwaXJlZCIpKSwKICAgICAgICAgICAgRGVjaXNpb246OlN3aXRjaCgiYSIudG9fc3RyaW5nKCkpCiAgICAgICAgKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBub192YWxpZF9jYW5kaWRhdGVzX3NraXBzKCkgewogICAgICAgIGxldCBjYW5kaWRhdGVzID0gdmVjIVsKICAgICAgICAgICAgY2FuZCgiYSIsIFNvbWUobm93X21zKCkpLCAwLjAsIGZhbHNlKSwKICAgICAgICAgICAgY2FuZCgiYiIsIE5vbmUsIDAuMCwgZmFsc2UpLAogICAgICAgIF07CiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgZHQoJmNhbmRpZGF0ZXMsIFNvbWUoImEiKSksCiAgICAgICAgICAgIERlY2lzaW9uOjpTa2lwKCLmsqHmnInlj6/nlKjotKblj7fvvIjmn6Xor6LlpLHotKUv5bey6L+H5pyfL+aXoOWJqeS9meenr+WIhu+8iSIudG9fc3RyaW5nKCkpCiAgICAgICAgKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBza2lwc193aGVuX25vdGhpbmdfdXJnZW50KCkgewogICAgICAgIC8vIOaJgOaciei0puWPtyA1IOWkqeWQjuaJjei/h+acn++8muacgOe0p+i/q+WJqeS9mSA+IDcyaCDihpIg5LiN5YiHCiAgICAgICAgbGV0IG5vdyA9IG5vd19tcygpOwogICAgICAgIGxldCBjYW5kaWRhdGVzID0gdmVjIVsKICAgICAgICAgICAgY2FuZCgiYSIsIFNvbWUobm93ICsgNiAqIDI0ICogMzYwMF8wMDApLCAxMDAuMCwgdHJ1ZSksCiAgICAgICAgICAgIGNhbmQoImIiLCBTb21lKG5vdyArIDUgKiAyNCAqIDM2MDBfMDAwKSwgNTAuMCwgdHJ1ZSksCiAgICAgICAgXTsKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBkdCgmY2FuZGlkYXRlcywgU29tZSgiYSIpKSwKICAgICAgICAgICAgRGVjaXNpb246OlNraXAoIuaJgOaciei0puWPt+WIsOacn+mDvei/mOaXqe+8iOacgOe0p+i/q+eahOi/mOWJqSA1IOWkqe+8ie+8jOaXoOmcgOWIh+aNoiIudG9fc3RyaW5nKCkpCiAgICAgICAgKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBza2lwc193aGVuX2NsaV9hY3RpdmUoKSB7CiAgICAgICAgbGV0IG5vdyA9IG5vd19tcygpOwogICAgICAgIGxldCBjYW5kaWRhdGVzID0gdmVjIVsKICAgICAgICAgICAgY2FuZCgiYSIsIFNvbWUobm93ICsgMzAgKiAyNCAqIDM2MDBfMDAwKSwgMTAwLjAsIHRydWUpLAogICAgICAgICAgICBjYW5kKCJiIiwgU29tZShub3cgKyAxICogMjQgKiAzNjAwXzAwMCksIDUwLjAsIHRydWUpLAogICAgICAgIF07CiAgICAgICAgLy8gMTAg5YiG6ZKf5YmN5pyJ5Lya6K+d5YaZ5YWlIOKGkiDmtLvot4Pkv53miqTvvIzkuI3liIcKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBkZWNpZGVfdGFyZ2V0KAogICAgICAgICAgICAgICAgJmNhbmRpZGF0ZXMsCiAgICAgICAgICAgICAgICBTb21lKCJhIiksCiAgICAgICAgICAgICAgICBOb25lLAogICAgICAgICAgICAgICAgMCwKICAgICAgICAgICAgICAgIEdBUCwKICAgICAgICAgICAgICAgIFVSRywKICAgICAgICAgICAgICAgIFNvbWUobm93IC0gMTAgKiA2MF8wMDApLAogICAgICAgICAgICAgICAgR1VBUkQsCiAgICAgICAgICAgICAgICAwLjAKICAgICAgICAgICAgKSwKICAgICAgICAgICAgRGVjaXNpb246OlNraXAoIkNMSSDmraPlnKjkvb/nlKjkuK3vvIzmmoLkuI3liIfmjaIiLnRvX3N0cmluZygpKQogICAgICAgICk7CiAgICAgICAgLy8gMSDlsI/ml7bliY3mnInkvJror53lhpnlhaUg4oaSIOW3sui/h+eql+WPo++8jOato+W4uOWIhwogICAgICAgIGFzc2VydF9lcSEoCiAgICAgICAgICAgIGRlY2lkZV90YXJnZXQoCiAgICAgICAgICAgICAgICAmY2FuZGlkYXRlcywKICAgICAgICAgICAgICAgIFNvbWUoImEiKSwKICAgICAgICAgICAgICAgIE5vbmUsCiAgICAgICAgICAgICAgICAwLAogICAgICAgICAgICAgICAgR0FQLAogICAgICAgICAgICAgICAgVVJHLAogICAgICAgICAgICAgICAgU29tZShub3cgLSA2MCAqIDYwXzAwMCksCiAgICAgICAgICAgICAgICBHVUFSRCwKICAgICAgICAgICAgICAgIDAuMAogICAgICAgICAgICApLAogICAgICAgICAgICBEZWNpc2lvbjo6U3dpdGNoKCJiIi50b19zdHJpbmcoKSkKICAgICAgICApOwogICAgICAgIC8vIOaXoOS8muivneaWh+S7tu+8iE5vbmXvvInihpIg5q2j5bi45YiHCiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgZGVjaWRlX3RhcmdldCgmY2FuZGlkYXRlcywgU29tZSgiYSIpLCBOb25lLCAwLCBHQVAsIFVSRywgTm9uZSwgR1VBUkQsIDAuMCksCiAgICAgICAgICAgIERlY2lzaW9uOjpTd2l0Y2goImIiLnRvX3N0cmluZygpKQogICAgICAgICk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gc2tpcHNfd2hlbl90YXJnZXRfbG93X3JlbWFpbmluZygpIHsKICAgICAgICBsZXQgbm93ID0gbm93X21zKCk7CiAgICAgICAgbGV0IGNhbmRpZGF0ZXMgPSB2ZWMhWwogICAgICAgICAgICBjYW5kKCJhIiwgU29tZShub3cgKyAzMCAqIDI0ICogMzYwMF8wMDApLCAxMDAuMCwgdHJ1ZSksCiAgICAgICAgICAgIGNhbmQoImIiLCBTb21lKG5vdyArIDEgKiAyNCAqIDM2MDBfMDAwKSwgMTAuMCwgdHJ1ZSksCiAgICAgICAgXTsKICAgICAgICAvLyDnm67moIfliankvZkgMTAgPCDpmIjlgLwgMzAg4oaSIOS4jeWAvOW+l+WIhwogICAgICAgIGFzc2VydF9lcSEoCiAgICAgICAgICAgIGRlY2lkZV90YXJnZXQoJmNhbmRpZGF0ZXMsIFNvbWUoImEiKSwgTm9uZSwgMCwgR0FQLCBVUkcsIE5vbmUsIEdVQVJELCAzMC4wKSwKICAgICAgICAgICAgRGVjaXNpb246OlNraXAoIuebruagh+i0puWPt+WJqeS9meenr+WIhuS4jei2s++8iDEw77yM6ZiI5YC8IDMw77yJ77yM5LiN5YC85b6X5YiH5o2iIi50b19zdHJpbmcoKSkKICAgICAgICApOwogICAgICAgIC8vIOmYiOWAvCA177ya55uu5qCH5Ymp5L2ZIDEwIOi+vuaghyDihpIg5YiHCiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgZGVjaWRlX3RhcmdldCgmY2FuZGlkYXRlcywgU29tZSgiYSIpLCBOb25lLCAwLCBHQVAsIFVSRywgTm9uZSwgR1VBUkQsIDUuMCksCiAgICAgICAgICAgIERlY2lzaW9uOjpTd2l0Y2goImIiLnRvX3N0cmluZygpKQogICAgICAgICk7CiAgICB9Cn0K
+//! CodeBuddy CLI 账号自动轮换（防积分过期浪费）。
+//!
+//! 后台周期检查所有账号的积分到期情况，把 CodeBuddy CLI 切到"最紧迫"的账号
+//! （最早到期且仍有剩余积分），防止积分过期浪费。只写 `~/.codebuddy-rotate/state.json`
+//! （复用 codebuddy_cli::set_active_account），不影响 WorkBuddy App。
+//!
+//! 防抖动约束（核心）：
+//! - 冷却期：切换后 cooldown_minutes 内不重复切；
+//! - 到期差异阈值：目标比当前账号早到期超过 min_gap_hours 才切，
+//!   避免"三个账号都是明天到期"时来回切换。
+
+use serde_json::{json, Value};
+use std::sync::atomic::{AtomicBool, AtomicI64, Ordering};
+
+use crate::modules::account;
+use crate::modules::codebuddy_cli;
+use crate::modules::config::{
+    add_rotate_log, load_auto_rotate_config, load_rotate_logs, now_ms, RunFlagGuard,
+};
+use crate::modules::credits;
+
+static ROTATE_RUNNING: AtomicBool = AtomicBool::new(false);
+static LAST_CHECK_AT: AtomicI64 = AtomicI64::new(0);
+static LAST_SWITCH_AT: AtomicI64 = AtomicI64::new(0);
+
+/// 单个账号的积分候选（从 get_credit_expiry 提取，不携带 token）。
+#[derive(Debug, Clone)]
+pub struct Candidate {
+    pub account_id: String,
+    pub display_name: String,
+    /// 剩余积分中最早到期时间（毫秒）；无剩余积分资源时为 None。
+    pub soonest_expire_at: Option<i64>,
+    pub total_remaining: f64,
+    /// 查询成功、未过期、有剩余积分 → 可被选为目标。
+    pub valid: bool,
+    pub error: Option<String>,
+}
+
+impl Candidate {
+    /// 紧迫度排序键：到期越早越紧迫；无到期时间排最后。
+    fn urgency_key(&self) -> (i64, i64) {
+        match self.soonest_expire_at {
+            Some(ts) => (0, ts),
+            None => (1, 0),
+        }
+    }
+}
+
+/// 从积分查询结果提取候选（失败时生成 invalid 候选，供日志/防抖动参照）。
+fn to_candidate(account: &Value, credit: &Value) -> Candidate {
+    let account_id = account
+        .get("id")
+        .and_then(|v| v.as_str())
+        .unwrap_or("")
+        .to_string();
+    let display_name = account_display_name_or(account);
+    let ok = credit.get("ok").and_then(|v| v.as_bool()) == Some(true);
+    let expired = credit.get("expired").and_then(|v| v.as_bool()) == Some(true);
+    let total_remaining = credit
+        .get("totalRemaining")
+        .and_then(|v| v.as_f64())
+        .unwrap_or(0.0);
+    let soonest_expire_at = credit.get("soonestExpireAt").and_then(|v| v.as_i64());
+    let error = credit
+        .get("error")
+        .and_then(|v| v.as_str())
+        .map(|s| s.to_string());
+
+    Candidate {
+        valid: ok && !expired && total_remaining > 0.0,
+        account_id,
+        display_name,
+        soonest_expire_at,
+        total_remaining,
+        error,
+    }
+}
+
+fn account_display_name_or(account: &Value) -> String {
+    account::account_display_name(account)
+}
+
+/// 决策结果。
+#[derive(Debug, PartialEq)]
+pub enum Decision {
+    /// 不切，附原因。
+    Skip(String),
+    /// 切到目标账号 id。
+    Switch(String),
+}
+
+/// 纯策略函数：在候选里选目标并判断是否切换（可单测）。
+///
+/// - `current_account_id`：当前 CLI 账号（可能不在候选中）。
+/// - `last_switch_at_ms`：上次切换时间，None 视为从未切换。
+/// - `min_urgency_ms`：紧迫度阈值——目标到期剩余超过该值则不切（都还早，无需切）。
+/// - `cli_recent_activity_ms`：CLI 会话最近写入时间，None 视为无会话。
+/// - `active_guard_ms`：活跃保护窗口——最近活动距今 < 该值则不切（正在用）。
+/// - `min_remaining`：目标最小剩余积分，低于则不切（默认 0 关闭）。
+pub fn decide_target(
+    candidates: &[Candidate],
+    current_account_id: Option<&str>,
+    last_switch_at_ms: Option<i64>,
+    cooldown_ms: i64,
+    min_gap_ms: i64,
+    min_urgency_ms: i64,
+    cli_recent_activity_ms: Option<i64>,
+    active_guard_ms: i64,
+    min_remaining: f64,
+) -> Decision {
+    // 1) 有效候选（可被选为目标）
+    let mut valid: Vec<&Candidate> = candidates.iter().filter(|c| c.valid).collect();
+    if valid.is_empty() {
+        return Decision::Skip("没有可用账号（查询失败/已过期/无剩余积分）".to_string());
+    }
+    // 2) 目标 = 紧迫度最高（到期最早）
+    valid.sort_by_key(|c| c.urgency_key());
+    let target = valid[0];
+    // 3) 紧迫度检查：目标到期还早（> 阈值）→ 无需切换
+    if let Some(target_ts) = target.soonest_expire_at {
+        let remaining_ms = target_ts - now_ms();
+        if remaining_ms > min_urgency_ms {
+            return Decision::Skip(format!(
+                "所有账号到期都还早（最紧迫的还剩 {} 天），无需切换",
+                remaining_ms / (24 * 3600_000)
+            ));
+        }
+    }
+    // 4) 已是目标 → 不切
+    if current_account_id == Some(target.account_id.as_str()) {
+        return Decision::Skip("当前账号已是最紧迫账号".to_string());
+    }
+    // 5) 冷却期
+    if let Some(ts) = last_switch_at_ms {
+        if ts + cooldown_ms > now_ms() {
+            return Decision::Skip("处于切换冷却期".to_string());
+        }
+    }
+    // 6) 活跃保护：CLI 会话最近有写入 → 不切（正在用）
+    if let Some(activity) = cli_recent_activity_ms {
+        if activity + active_guard_ms > now_ms() {
+            return Decision::Skip("CLI 正在使用中，暂不切换".to_string());
+        }
+    }
+    // 7) 价值过滤：目标剩余积分太少，切过去不值得
+    if min_remaining > 0.0 && target.total_remaining < min_remaining {
+        return Decision::Skip(format!(
+            "目标账号剩余积分不足（{}，阈值 {}），不值得切换",
+            target.total_remaining, min_remaining
+        ));
+    }
+    // 8) 防抖动：目标比当前早到期，但差异 < 阈值 → 不切
+    if let Some(current) = candidates
+        .iter()
+        .find(|c| c.account_id == current_account_id.unwrap_or(""))
+    {
+        if let (Some(cur_ts), Some(target_ts)) =
+            (current.soonest_expire_at, target.soonest_expire_at)
+        {
+            if cur_ts > 0 && target_ts < cur_ts && cur_ts - target_ts < min_gap_ms {
+                return Decision::Skip(format!(
+                    "目标到期仅早 {} 小时，未达切换阈值（{} 小时）",
+                    (cur_ts - target_ts) / 3600_000,
+                    min_gap_ms / 3600_000
+                ));
+            }
+        }
+    }
+    Decision::Switch(target.account_id.clone())
+}
+
+/// 最近 CLI 会话活动时间：递归扫 `~/.codebuddy/projects/**/*.jsonl`
+/// （含 subagents/ 子目录），取最新 mtime（毫秒）；无会话文件返回 None。
+pub fn cli_recent_activity() -> Option<i64> {
+    let projects = crate::modules::config::home_dir()
+        .join(".codebuddy")
+        .join("projects");
+    if !projects.is_dir() {
+        return None;
+    }
+    let mut newest: Option<i64> = None;
+    let mut stack = vec![projects];
+    while let Some(dir) = stack.pop() {
+        let Ok(entries) = std::fs::read_dir(&dir) else {
+            continue;
+        };
+        for entry in entries.flatten() {
+            let path = entry.path();
+            if path.is_dir() {
+                stack.push(path);
+            } else if path.extension().and_then(|e| e.to_str()) == Some("jsonl") {
+                if let Ok(meta) = std::fs::metadata(&path) {
+                    if let Ok(modified) = meta.modified() {
+                        if let Ok(dur) = modified.duration_since(std::time::UNIX_EPOCH) {
+                            let ms = dur.as_millis() as i64;
+                            newest = Some(newest.map_or(ms, |n| n.max(ms)));
+                        }
+                    }
+                }
+            }
+        }
+    }
+    newest
+}
+
+/// 一次轮换周期（后台定时任务 / 手动触发共用）。
+pub async fn run_rotate_cycle() -> Value {
+    let Some(_guard) = RunFlagGuard::try_acquire(&ROTATE_RUNNING) else {
+        return json!({"status": "skipped", "reason": "already_running"});
+    };
+
+    let cfg = load_auto_rotate_config();
+    if cfg.get("enabled").and_then(|v| v.as_bool()) != Some(true) {
+        return json!({"status": "disabled"});
+    }
+
+    let cooldown_minutes = cfg
+        .get("cooldown_minutes")
+        .and_then(|v| v.as_i64())
+        .unwrap_or(120)
+        .max(1);
+    let min_gap_hours = cfg
+        .get("min_gap_hours")
+        .and_then(|v| v.as_i64())
+        .unwrap_or(24)
+        .max(0);
+    let min_urgency_hours = cfg
+        .get("min_urgency_hours")
+        .and_then(|v| v.as_i64())
+        .unwrap_or(72)
+        .max(0);
+    let active_guard_minutes = cfg
+        .get("active_guard_minutes")
+        .and_then(|v| v.as_i64())
+        .unwrap_or(30)
+        .max(0);
+    let min_remaining_credits = cfg
+        .get("min_remaining_credits")
+        .and_then(|v| v.as_f64())
+        .unwrap_or(0.0)
+        .max(0.0);
+
+    // 拉取所有账号积分
+    let accounts = account::load_accounts();
+    let mut candidates: Vec<Candidate> = Vec::with_capacity(accounts.len());
+    for acc in &accounts {
+        let credit = credits::get_credit_expiry(acc).await;
+        candidates.push(to_candidate(acc, &credit));
+    }
+
+    // 当前 CLI 账号
+    let cli_status = codebuddy_cli::status();
+    let current_id = cli_status
+        .get("activeAccountId")
+        .and_then(|v| v.as_str())
+        .map(|s| s.to_string());
+
+    let last_switch = LAST_SWITCH_AT.load(Ordering::SeqCst);
+    let last_switch_opt = (last_switch > 0).then_some(last_switch);
+    let decision = decide_target(
+        &candidates,
+        current_id.as_deref(),
+        last_switch_opt,
+        cooldown_minutes * 60_000,
+        min_gap_hours * 3600_000,
+        min_urgency_hours * 3600_000,
+        cli_recent_activity(),
+        active_guard_minutes * 60_000,
+        min_remaining_credits,
+    );
+
+    let now = now_ms();
+    LAST_CHECK_AT.store(now, Ordering::SeqCst);
+
+    let mut log = json!({
+        "ts": now,
+        "action": "noop",
+        "reason": Value::Null,
+        "from": Value::Null,
+        "to": Value::Null,
+    });
+    // 每次检查记录各账号积分快照（供观察后调整 min_remaining_credits）
+    log["detail"] = json!(candidates
+        .iter()
+        .map(|c| json!({
+            "name": c.display_name,
+            "remaining": c.total_remaining,
+            "soonestExpireAt": c.soonest_expire_at,
+            "valid": c.valid,
+        }))
+        .collect::<Vec<_>>());
+    if let Some(id) = &current_id {
+        log["from"] = json!({"id": id, "name": cli_status.get("activeAccountName").cloned().unwrap_or_else(|| json!(null))});
+    }
+
+    let result = match decision {
+        Decision::Skip(reason) => {
+            log["action"] = json!("skipped");
+            log["reason"] = json!(reason);
+            json!({"status": "skipped", "reason": reason})
+        }
+        Decision::Switch(target_id) => {
+            log["to"] = json!({"id": target_id, "name": candidates.iter().find(|c| c.account_id == target_id).map(|c| c.display_name.clone()).unwrap_or_default()});
+            match codebuddy_cli::set_active_account(&target_id) {
+                Ok(res) => {
+                    LAST_SWITCH_AT.store(now, Ordering::SeqCst);
+                    log["action"] = json!("switched");
+                    json!({"status": "switched", "to": target_id, "detail": res})
+                }
+                Err(e) => {
+                    log["action"] = json!("error");
+                    log["reason"] = json!(e);
+                    json!({"status": "error", "error": e})
+                }
+            }
+        }
+    };
+    add_rotate_log(&log);
+    result
+}
+
+/// 轮换状态（配置 + 上次检查/切换 + 当前 CLI 账号），供前端展示。
+pub fn rotate_status() -> Value {
+    let cfg = load_auto_rotate_config();
+    let cli_status = codebuddy_cli::status();
+    let last_check = LAST_CHECK_AT.load(Ordering::SeqCst);
+    let last_switch = LAST_SWITCH_AT.load(Ordering::SeqCst);
+    json!({
+        "config": cfg,
+        "cliConfigured": cli_status.get("configured").cloned().unwrap_or_else(|| json!(false)),
+        "activeAccountId": cli_status.get("activeAccountId").cloned().unwrap_or_else(|| json!(null)),
+        "activeAccountName": cli_status.get("activeAccountName").cloned().unwrap_or_else(|| json!(null)),
+        "lastCheckAt": (last_check > 0).then_some(last_check),
+        "lastSwitchAt": (last_switch > 0).then_some(last_switch),
+    })
+}
+
+/// 最近轮换日志（新→旧）。
+pub fn rotate_logs() -> Vec<Value> {
+    let mut logs = load_rotate_logs();
+    logs.reverse();
+    logs
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const GAP: i64 = 24 * 3600_000; // 防抖动差异阈值
+    const URG: i64 = 72 * 3600_000; // 紧迫度阈值
+    const GUARD: i64 = 30 * 60_000; // 活跃保护窗口
+
+    fn cand(id: &str, expire_at: Option<i64>, remaining: f64, valid: bool) -> Candidate {
+        Candidate {
+            account_id: id.to_string(),
+            display_name: id.to_string(),
+            soonest_expire_at: expire_at,
+            total_remaining: remaining,
+            valid,
+            error: None,
+        }
+    }
+
+    /// 默认参数调用：无冷却、无活跃会话、无价值过滤。
+    fn dt(candidates: &[Candidate], current: Option<&str>) -> Decision {
+        decide_target(candidates, current, None, 0, GAP, URG, None, GUARD, 0.0)
+    }
+
+    #[test]
+    fn switches_to_most_urgent_account() {
+        let now = now_ms();
+        let candidates = vec![
+            cand("a", Some(now + 30 * 24 * 3600_000), 100.0, true),
+            cand("b", Some(now + 1 * 24 * 3600_000), 50.0, true),
+        ];
+        assert_eq!(
+            dt(&candidates, Some("a")),
+            Decision::Switch("b".to_string())
+        );
+    }
+
+    #[test]
+    fn noop_when_current_is_most_urgent() {
+        let now = now_ms();
+        let candidates = vec![
+            cand("a", Some(now + 1 * 24 * 3600_000), 50.0, true),
+            cand("b", Some(now + 30 * 24 * 3600_000), 100.0, true),
+        ];
+        assert_eq!(
+            dt(&candidates, Some("a")),
+            Decision::Skip("当前账号已是最紧迫账号".to_string())
+        );
+    }
+
+    #[test]
+    fn skips_when_gap_below_threshold() {
+        // 目标 c 比当前 a 早到期，但差异 < 24h → 不切（防抖动）
+        let now = now_ms();
+        let candidates = vec![
+            cand("a", Some(now + 24 * 3600_000), 50.0, true),
+            cand("b", Some(now + 22 * 3600_000), 60.0, true),
+            cand("c", Some(now + 21 * 3600_000), 70.0, true),
+        ];
+        assert_eq!(
+            dt(&candidates, Some("a")),
+            Decision::Skip("目标到期仅早 3 小时，未达切换阈值（24 小时）".to_string())
+        );
+    }
+
+    #[test]
+    fn switches_when_gap_above_threshold() {
+        let now = now_ms();
+        let candidates = vec![
+            cand("a", Some(now + 30 * 24 * 3600_000), 100.0, true),
+            cand("b", Some(now + 1 * 24 * 3600_000), 50.0, true),
+        ];
+        assert_eq!(
+            dt(&candidates, Some("a")),
+            Decision::Switch("b".to_string())
+        );
+    }
+
+    #[test]
+    fn respects_cooldown() {
+        let now = now_ms();
+        let candidates = vec![
+            cand("a", Some(now + 30 * 24 * 3600_000), 100.0, true),
+            cand("b", Some(now + 1 * 24 * 3600_000), 50.0, true),
+        ];
+        // 刚切过（10 分钟前），冷却 30 分钟 → 不切
+        assert_eq!(
+            decide_target(
+                &candidates,
+                Some("a"),
+                Some(now - 10 * 60_000),
+                30 * 60_000,
+                GAP,
+                URG,
+                None,
+                GUARD,
+                0.0
+            ),
+            Decision::Skip("处于切换冷却期".to_string())
+        );
+        // 冷却结束 → 切
+        assert_eq!(
+            decide_target(
+                &candidates,
+                Some("a"),
+                Some(now - 40 * 60_000),
+                30 * 60_000,
+                GAP,
+                URG,
+                None,
+                GUARD,
+                0.0
+            ),
+            Decision::Switch("b".to_string())
+        );
+    }
+
+    #[test]
+    fn expired_and_failed_accounts_excluded() {
+        let now = now_ms();
+        let candidates = vec![
+            cand("a", Some(now + 2 * 24 * 3600_000), 100.0, true),
+            cand("expired", Some(now - 1 * 3600_000), 0.0, false),
+            cand("failed", None, 0.0, false),
+        ];
+        assert_eq!(
+            dt(&candidates, Some("expired")),
+            Decision::Switch("a".to_string())
+        );
+    }
+
+    #[test]
+    fn no_valid_candidates_skips() {
+        let candidates = vec![
+            cand("a", Some(now_ms()), 0.0, false),
+            cand("b", None, 0.0, false),
+        ];
+        assert_eq!(
+            dt(&candidates, Some("a")),
+            Decision::Skip("没有可用账号（查询失败/已过期/无剩余积分）".to_string())
+        );
+    }
+
+    #[test]
+    fn skips_when_nothing_urgent() {
+        // 所有账号 5 天后才过期：最紧迫剩余 > 72h → 不切
+        let now = now_ms();
+        let candidates = vec![
+            cand("a", Some(now + 6 * 24 * 3600_000), 100.0, true),
+            cand("b", Some(now + 5 * 24 * 3600_000), 50.0, true),
+        ];
+        assert_eq!(
+            dt(&candidates, Some("a")),
+            Decision::Skip("所有账号到期都还早（最紧迫的还剩 5 天），无需切换".to_string())
+        );
+    }
+
+    #[test]
+    fn skips_when_cli_active() {
+        let now = now_ms();
+        let candidates = vec![
+            cand("a", Some(now + 30 * 24 * 3600_000), 100.0, true),
+            cand("b", Some(now + 1 * 24 * 3600_000), 50.0, true),
+        ];
+        // 10 分钟前有会话写入 → 活跃保护，不切
+        assert_eq!(
+            decide_target(
+                &candidates,
+                Some("a"),
+                None,
+                0,
+                GAP,
+                URG,
+                Some(now - 10 * 60_000),
+                GUARD,
+                0.0
+            ),
+            Decision::Skip("CLI 正在使用中，暂不切换".to_string())
+        );
+        // 1 小时前有会话写入 → 已过窗口，正常切
+        assert_eq!(
+            decide_target(
+                &candidates,
+                Some("a"),
+                None,
+                0,
+                GAP,
+                URG,
+                Some(now - 60 * 60_000),
+                GUARD,
+                0.0
+            ),
+            Decision::Switch("b".to_string())
+        );
+        // 无会话文件（None）→ 正常切
+        assert_eq!(
+            decide_target(&candidates, Some("a"), None, 0, GAP, URG, None, GUARD, 0.0),
+            Decision::Switch("b".to_string())
+        );
+    }
+
+    #[test]
+    fn skips_when_target_low_remaining() {
+        let now = now_ms();
+        let candidates = vec![
+            cand("a", Some(now + 30 * 24 * 3600_000), 100.0, true),
+            cand("b", Some(now + 1 * 24 * 3600_000), 10.0, true),
+        ];
+        // 目标剩余 10 < 阈值 30 → 不值得切
+        assert_eq!(
+            decide_target(&candidates, Some("a"), None, 0, GAP, URG, None, GUARD, 30.0),
+            Decision::Skip("目标账号剩余积分不足（10，阈值 30），不值得切换".to_string())
+        );
+        // 阈值 5：目标剩余 10 达标 → 切
+        assert_eq!(
+            decide_target(&candidates, Some("a"), None, 0, GAP, URG, None, GUARD, 5.0),
+            Decision::Switch("b".to_string())
+        );
+    }
+}

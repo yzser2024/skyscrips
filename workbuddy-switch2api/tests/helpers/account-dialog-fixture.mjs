@@ -1,1 +1,144 @@
-aW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gIm5vZGU6dXJsIjsKaW1wb3J0IHsgcnVubmVySW1wb3J0IH0gZnJvbSAidml0ZSI7CmltcG9ydCB0cyBmcm9tICJ0eXBlc2NyaXB0IjsKCmNvbnN0IHJvb3QgPSBmaWxlVVJMVG9QYXRoKG5ldyBVUkwoIi4uLy4uLyIsIGltcG9ydC5tZXRhLnVybCkpLnJlcGxhY2VBbGwoIlxcIiwgIi8iKS5yZXBsYWNlKC9cLyQvLCAiIik7CmNvbnN0IHNvdXJjZSA9IGAke3Jvb3R9L3NyY2A7CmNvbnN0IGhvb2tzID0gZmlsZVVSTFRvUGF0aChuZXcgVVJMKCIuL2Zyb250ZW5kLWhvb2tzLm1qcyIsIGltcG9ydC5tZXRhLnVybCkpLnJlcGxhY2VBbGwoIlxcIiwgIi8iKTsKCmV4cG9ydCBmdW5jdGlvbiBkZWZlcnJlZCgpIHsKICBsZXQgcmVzb2x2ZTsKICBsZXQgcmVqZWN0OwogIGNvbnN0IHByb21pc2UgPSBuZXcgUHJvbWlzZSgoeWVzLCBubykgPT4geyByZXNvbHZlID0geWVzOyByZWplY3QgPSBubzsgfSk7CiAgcmV0dXJuIHsgcHJvbWlzZSwgcmVzb2x2ZSwgcmVqZWN0IH07Cn0KZXhwb3J0IGNvbnN0IHNldHRsZSA9ICgpID0+IG5ldyBQcm9taXNlKChyZXNvbHZlKSA9PiBzZXRJbW1lZGlhdGUocmVzb2x2ZSkpOwoKLy8gSXNvbGF0ZSB0aGUgcmVhbCBkaWFsb2dzL3N0b3JlIGZyb20gYWxsIGhvc3QgQVBJcywgZGlzaywgdGltZXJzIGFuZCBuZXR3b3JraW5nLgovLyBUaGUgZXhpc3Rpbmcgc2hhcmVkIGZpeHR1cmUgaXMgZGVsaWJlcmF0ZWx5IG5vdCBtb2RpZmllZC4KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGxvYWRBY2NvdW50RGlhbG9ncyh0KSB7CiAgY29uc3QgZHJpdmVycyA9IFtdOwogIHQuYWZ0ZXIoKCkgPT4geyBmb3IgKGNvbnN0IGRyaXZlciBvZiBkcml2ZXJzKSBkcml2ZXIudW5tb3VudCgpOyB9KTsKICBjb25zdCByZWFkZXJzID0gW107CiAgY29uc3QgdGltZXJzID0gbmV3IE1hcCgpOwogIGNvbnN0IG9wZW5lZCA9IFtdOwogIGxldCB0aW1lcklkID0gMDsKICBjb25zdCBzY2hlZHVsZSA9IChmbikgPT4geyB0aW1lcnMuc2V0KCsrdGltZXJJZCwgZm4pOyByZXR1cm4gdGltZXJJZDsgfTsKICBjb25zdCBjbGVhciA9IChpZCkgPT4gdGltZXJzLmRlbGV0ZShpZCk7CiAgY2xhc3MgTW9ja0ZpbGVSZWFkZXIgewogICAgcmVzdWx0ID0gbnVsbDsKICAgIGVycm9yID0gbnVsbDsKICAgIG9ubG9hZCA9IG51bGw7CiAgICBvbmVycm9yID0gbnVsbDsKICAgIG9uYWJvcnQgPSBudWxsOwogICAgcmVhZEFzVGV4dChmaWxlKSB7IHRoaXMuZmlsZSA9IGZpbGU7IHJlYWRlcnMucHVzaCh0aGlzKTsgfQogICAgYWJvcnQoKSB7IHRoaXMuYWJvcnRlZCA9IHRydWU7IHRoaXMub25hYm9ydD8uKCk7IH0KICAgIGNvbXBsZXRlKHRleHQpIHsgdGhpcy5yZXN1bHQgPSB0ZXh0OyB0aGlzLm9ubG9hZD8uKCk7IH0KICAgIGZhaWwoKSB7IHRoaXMuZXJyb3IgPSBuZXcgRXJyb3IoInN5bnRoZXRpYyByZWFkIGVycm9yIik7IHRoaXMub25lcnJvcj8uKCk7IH0KICB9CiAgY29uc3QgZ2xvYmFscyA9IHsKICAgIEZpbGVSZWFkZXI6IE1vY2tGaWxlUmVhZGVyLAogICAgd2luZG93OiB7IHNldFRpbWVvdXQ6IHNjaGVkdWxlLCBjbGVhclRpbWVvdXQ6IGNsZWFyLCBzZXRJbnRlcnZhbDogc2NoZWR1bGUsIGNsZWFySW50ZXJ2YWw6IGNsZWFyLAogICAgICBvcGVuOiAoLi4uYXJncykgPT4geyBvcGVuZWQucHVzaChhcmdzKTsgcmV0dXJuIG51bGw7IH0gfSwKICAgIHNldEludGVydmFsOiBzY2hlZHVsZSwKICAgIGNsZWFySW50ZXJ2YWw6IGNsZWFyLAogIH07CiAgZm9yIChjb25zdCBba2V5LCB2YWx1ZV0gb2YgT2JqZWN0LmVudHJpZXMoZ2xvYmFscykpIHsKICAgIGNvbnN0IG9yaWdpbmFsID0gT2JqZWN0LmdldE93blByb3BlcnR5RGVzY3JpcHRvcihnbG9iYWxUaGlzLCBrZXkpOwogICAgT2JqZWN0LmRlZmluZVByb3BlcnR5KGdsb2JhbFRoaXMsIGtleSwgeyBjb25maWd1cmFibGU6IHRydWUsIHZhbHVlIH0pOwogICAgdC5hZnRlcigoKSA9PiB7CiAgICAgIGlmIChvcmlnaW5hbCkgT2JqZWN0LmRlZmluZVByb3BlcnR5KGdsb2JhbFRoaXMsIGtleSwgb3JpZ2luYWwpOwogICAgICBlbHNlIGRlbGV0ZSBnbG9iYWxUaGlzW2tleV07CiAgICB9KTsKICB9CiAgdC5tb2NrLm1ldGhvZChnbG9iYWxUaGlzLCAiZmV0Y2giLCAoKSA9PiB7IHRocm93IG5ldyBFcnJvcigiUmVhbCBuZXR3b3JrIHJlcXVlc3RzIGFyZSBmb3JiaWRkZW4gaW4gYWNjb3VudCBkaWFsb2cgdGVzdHMiKTsgfSk7CgogIGNvbnN0IG5hbWVzID0gWyJnZXRTdGF0dXMiLCAiZ2V0QWNjb3VudHMiLCAiZGVsZXRlQWNjb3VudCIsICJpbXBvcnRMb2NhbCIsICJpbXBvcnRMb2NhbEFsbEVkaXRpb25zIiwKICAgICJnZXRDcmVkaXRFeHBpcnkiLCAicHJldmlld0ltcG9ydEFjY291bnRzIiwgImltcG9ydEFjY291bnRzIiwgIm9hdXRoU3RhcnQiLCAib2F1dGhTdGF0dXMiLAogICAgImxpc3RTZXNzaW9ucyIsICJzd2l0Y2hQcm9ncmVzcyIsICJzd2l0Y2hBY2NvdW50IiwgIm9wZW5QZXJtaXNzaW9uU2V0dGluZ3MiLCAiY2hlY2tBdXRoUGVybWlzc2lvbiIsICJyZXZlYWxBcHBJbkZpbmRlciJdOwogIGNvbnN0IG1vZHVsZXMgPSBuZXcgTWFwKFsKICAgIFsiYWNjb3VudC10ZXN0OmVudHJ5IiwgYAogICAgICBleHBvcnQgeyB1c2VBY2NvdW50c1N0b3JlIGFzIHN0b3JlIH0gZnJvbSAke0pTT04uc3RyaW5naWZ5KGAke3NvdXJjZX0vc3RvcmVzL2FjY291bnRzLnRzYCl9OwogICAgICBleHBvcnQgeyBJbXBvcnRBY2NvdW50c0RpYWxvZyB9IGZyb20gJHtKU09OLnN0cmluZ2lmeShgJHtzb3VyY2V9L2NvbXBvbmVudHMvaW1wb3J0LWFjY291bnRzLWRpYWxvZy50c3hgKX07CiAgICAgIGV4cG9ydCB7IE9BdXRoTG9naW5EaWFsb2cgfSBmcm9tICR7SlNPTi5zdHJpbmdpZnkoYCR7c291cmNlfS9jb21wb25lbnRzL29hdXRoLWxvZ2luLWRpYWxvZy50c3hgKX07CiAgICAgIGV4cG9ydCB7IFN3aXRjaEFjY291bnREaWFsb2cgfSBmcm9tICR7SlNPTi5zdHJpbmdpZnkoYCR7c291cmNlfS9jb21wb25lbnRzL3N3aXRjaC1hY2NvdW50LWRpYWxvZy50c3hgKX07CiAgICAgIGV4cG9ydCB7IGNhbGxzLCBtb2NrQXBpIH0gZnJvbSAiYWNjb3VudC10ZXN0OmFwaSI7CiAgICAgIGV4cG9ydCB7IGNyZWF0ZUhvb2tEcml2ZXIgfSBmcm9tICR7SlNPTi5zdHJpbmdpZnkoaG9va3MpfTsKICAgIGBdLAogICAgWyJhY2NvdW50LXRlc3Q6YXBpIiwgYAogICAgICBleHBvcnQgY29uc3QgY2FsbHMgPSBbXTsKICAgICAgY29uc3Qgb3ZlcnJpZGVzID0gbmV3IE1hcCgpOwogICAgICBleHBvcnQgZnVuY3Rpb24gbW9ja0FwaShuYW1lLCBpbXBsZW1lbnRhdGlvbikgeyBvdmVycmlkZXMuc2V0KG5hbWUsIGltcGxlbWVudGF0aW9uKTsgfQogICAgICBmdW5jdGlvbiBjYWxsKG5hbWUsIGFyZ3MpIHsKICAgICAgICBjYWxscy5wdXNoKHsgbmFtZSwgYXJncyB9KTsKICAgICAgICBpZiAob3ZlcnJpZGVzLmhhcyhuYW1lKSkgcmV0dXJuIG92ZXJyaWRlcy5nZXQobmFtZSkoLi4uYXJncyk7CiAgICAgICAgdGhyb3cgbmV3IEVycm9yKCJVbmNvbmZpZ3VyZWQgQVBJIG1vY2s6ICIgKyBuYW1lKTsKICAgICAgfQogICAgICAke25hbWVzLm1hcCgobmFtZSkgPT4gYGV4cG9ydCBjb25zdCAke25hbWV9ID0gKC4uLmFyZ3MpID0+IGNhbGwoJHtKU09OLnN0cmluZ2lmeShuYW1lKX0sIGFyZ3MpO2ApLmpvaW4oIlxuIil9CiAgICAgIGV4cG9ydCBjb25zdCBhc0Vycm9yID0gZXJyb3IgPT4gZXJyb3IgaW5zdGFuY2VvZiBFcnJvciA/IGVycm9yLm1lc3NhZ2UgOiBTdHJpbmcoZXJyb3IpOwogICAgICBleHBvcnQgY29uc3QgaXNXZWJ1aSA9ICgpID0+IHRydWU7CiAgICBgXSwKICAgIFsiYWNjb3VudC10ZXN0OmkxOG4iLCAnZXhwb3J0IGNvbnN0IHQgPSAodmFsdWUsIGFyZ3MgPSB7fSkgPT4gdmFsdWUucmVwbGFjZSgvXFx7KFxcdyspXFx9L2csIChfLCBrZXkpID0+IFN0cmluZyhhcmdzW2tleV0gPz8ga2V5KSk7J10sCiAgICBbImFjY291bnQtdGVzdDpzdG9yZS1ob29rIiwgYAogICAgICBpbXBvcnQgeyB1c2VBY2NvdW50c1N0b3JlIGFzIHN0b3JlIH0gZnJvbSAke0pTT04uc3RyaW5naWZ5KGAke3NvdXJjZX0vc3RvcmVzL2FjY291bnRzLnRzYCl9OwogICAgICBleHBvcnQgY29uc3QgdXNlQWNjb3VudHNTdG9yZSA9IE9iamVjdC5hc3NpZ24oKHNlbGVjdCA9IHN0YXRlID0+IHN0YXRlKSA9PiBzZWxlY3Qoc3RvcmUuZ2V0U3RhdGUoKSksIHN0b3JlKTsKICAgIGBdLAogICAgWyJhY2NvdW50LXRlc3Q6ZXZlbnQiLCAiZXhwb3J0IGNvbnN0IGxpc3RlbiA9IGFzeW5jICgpID0+ICgpID0+IHt9OyJdLAogICAgWyJhY2NvdW50LXRlc3Q6dG9hc3QiLCAiZXhwb3J0IGNvbnN0IHRvYXN0ID0geyBzdWNjZXNzKCkge30sIGVycm9yKCkge30gfTsiXSwKICBdKTsKICBjb25zdCBzdHViRXhwb3J0cyA9IG5ldyBNYXAoKTsKICBjb25zdCB7IG1vZHVsZSB9ID0gYXdhaXQgcnVubmVySW1wb3J0KCJhY2NvdW50LXRlc3Q6ZW50cnkiLCB7CiAgICByb290LCBjb25maWdGaWxlOiBmYWxzZSwgZW52RmlsZTogZmFsc2UsIGVzYnVpbGQ6IHsganN4OiAiYXV0b21hdGljIiB9LAogICAgcmVzb2x2ZTogeyBhbGlhczogWwogICAgICB7IGZpbmQ6ICJAL2xpYi9hcGkiLCByZXBsYWNlbWVudDogImFjY291bnQtdGVzdDphcGkiIH0sCiAgICAgIHsgZmluZDogIkAvbGliL2kxOG4iLCByZXBsYWNlbWVudDogImFjY291bnQtdGVzdDppMThuIiB9LAogICAgICB7IGZpbmQ6ICJAdGF1cmktYXBwcy9hcGkvZXZlbnQiLCByZXBsYWNlbWVudDogImFjY291bnQtdGVzdDpldmVudCIgfSwKICAgICAgeyBmaW5kOiAic29ubmVyIiwgcmVwbGFjZW1lbnQ6ICJhY2NvdW50LXRlc3Q6dG9hc3QiIH0sCiAgICAgIHsgZmluZDogIkAiLCByZXBsYWNlbWVudDogc291cmNlIH0sCiAgICBdIH0sCiAgICBwbHVnaW5zOiBbewogICAgICBuYW1lOiAiaXNvbGF0ZWQtYWNjb3VudC1kaWFsb2ctZml4dHVyZSIsCiAgICAgIHJlc29sdmVJZChpZCkgeyBpZiAobW9kdWxlcy5oYXMoaWQpKSByZXR1cm4gYFwwJHtpZH1gOyB9LAogICAgICBsb2FkKGlkKSB7IHJldHVybiBtb2R1bGVzLmdldChpZC5zbGljZSgxKSk7IH0sCiAgICAgIHRyYW5zZm9ybShjb2RlLCBpZCkgewogICAgICAgIGNvbnN0IGZpbGVuYW1lID0gaWQucmVwbGFjZUFsbCgiXFwiLCAiLyIpOwogICAgICAgIGlmICghWyJpbXBvcnQtYWNjb3VudHMtZGlhbG9nIiwgIm9hdXRoLWxvZ2luLWRpYWxvZyIsICJzd2l0Y2gtYWNjb3VudC1kaWFsb2ciXS5zb21lKChuYW1lKSA9PiBmaWxlbmFtZSA9PT0gYCR7c291cmNlfS9jb21wb25lbnRzLyR7bmFtZX0udHN4YCkpIHJldHVybjsKICAgICAgICBjb25zdCBwYXJzZWQgPSB0cy5jcmVhdGVTb3VyY2VGaWxlKGZpbGVuYW1lLCBjb2RlLCB0cy5TY3JpcHRUYXJnZXQuTGF0ZXN0LCB0cnVlLCB0cy5TY3JpcHRLaW5kLlRTWCk7CiAgICAgICAgY29uc3QgZWRpdHMgPSBbXTsKICAgICAgICBmb3IgKGNvbnN0IG5vZGUgb2YgcGFyc2VkLnN0YXRlbWVudHMpIHsKICAgICAgICAgIGlmICghdHMuaXNJbXBvcnREZWNsYXJhdGlvbihub2RlKSkgY29udGludWU7CiAgICAgICAgICBjb25zdCBzcGVjaWZpZXIgPSBub2RlLm1vZHVsZVNwZWNpZmllci50ZXh0OwogICAgICAgICAgbGV0IHJlcGxhY2VtZW50OwogICAgICAgICAgaWYgKHNwZWNpZmllciA9PT0gInJlYWN0IikgcmVwbGFjZW1lbnQgPSBob29rczsKICAgICAgICAgIGVsc2UgaWYgKHNwZWNpZmllciA9PT0gIkAvc3RvcmVzL2FjY291bnRzIikgcmVwbGFjZW1lbnQgPSAiYWNjb3VudC10ZXN0OnN0b3JlLWhvb2siOwogICAgICAgICAgZWxzZSBpZiAoc3BlY2lmaWVyLnN0YXJ0c1dpdGgoIkAvY29tcG9uZW50cy91aS8iKSkgewogICAgICAgICAgICByZXBsYWNlbWVudCA9IGBhY2NvdW50LXRlc3Q6dWk6JHtzcGVjaWZpZXJ9YDsKICAgICAgICAgICAgY29uc3QgbmFtZXMgPSBzdHViRXhwb3J0cy5nZXQocmVwbGFjZW1lbnQpID8/IG5ldyBTZXQoKTsKICAgICAgICAgICAgZm9yIChjb25zdCBlbGVtZW50IG9mIG5vZGUuaW1wb3J0Q2xhdXNlPy5uYW1lZEJpbmRpbmdzPy5lbGVtZW50cyA/PyBbXSkgbmFtZXMuYWRkKGVsZW1lbnQucHJvcGVydHlOYW1lPy50ZXh0ID8/IGVsZW1lbnQubmFtZS50ZXh0KTsKICAgICAgICAgICAgc3R1YkV4cG9ydHMuc2V0KHJlcGxhY2VtZW50LCBuYW1lcyk7CiAgICAgICAgICAgIG1vZHVsZXMuc2V0KHJlcGxhY2VtZW50LCBbLi4ubmFtZXNdLm1hcCgobmFtZSkgPT4gYGV4cG9ydCBmdW5jdGlvbiAke25hbWV9KCkgeyByZXR1cm4gbnVsbDsgfWApLmpvaW4oIlxuIikpOwogICAgICAgICAgfQogICAgICAgICAgaWYgKHJlcGxhY2VtZW50KSBlZGl0cy5wdXNoKHsgc3RhcnQ6IG5vZGUubW9kdWxlU3BlY2lmaWVyLmdldFN0YXJ0KHBhcnNlZCksIGVuZDogbm9kZS5tb2R1bGVTcGVjaWZpZXIuZW5kLCB0ZXh0OiBKU09OLnN0cmluZ2lmeShyZXBsYWNlbWVudCkgfSk7CiAgICAgICAgfQogICAgICAgIGZvciAoY29uc3QgZWRpdCBvZiBlZGl0cy5yZXZlcnNlKCkpIGNvZGUgPSBjb2RlLnNsaWNlKDAsIGVkaXQuc3RhcnQpICsgZWRpdC50ZXh0ICsgY29kZS5zbGljZShlZGl0LmVuZCk7CiAgICAgICAgcmV0dXJuIHsgY29kZSwgbWFwOiBudWxsIH07CiAgICAgIH0sCiAgICB9XSwKICB9KTsKICByZXR1cm4gewogICAgLi4ubW9kdWxlLCByZWFkZXJzLCB0aW1lcnMsIG9wZW5lZCwKICAgIGNyZWF0ZVZpZXcoQ29tcG9uZW50LCBpbml0aWFsUHJvcHMpIHsKICAgICAgbGV0IHByb3BzID0gaW5pdGlhbFByb3BzOwogICAgICBjb25zdCBkcml2ZXIgPSBtb2R1bGUuY3JlYXRlSG9va0RyaXZlcigoKSA9PiBDb21wb25lbnQocHJvcHMpKTsKICAgICAgZHJpdmVycy5wdXNoKGRyaXZlcik7CiAgICAgIHJldHVybiB7CiAgICAgICAgZHJpdmVyLAogICAgICAgIHJlbmRlcihwYXRjaCkgewogICAgICAgICAgcHJvcHMgPSB7IC4uLnByb3BzLCAuLi5wYXRjaCB9OwogICAgICAgICAgZHJpdmVyLnJlbmRlcigpOyBkcml2ZXIuY29tbWl0KCk7CiAgICAgICAgICByZXR1cm4gZHJpdmVyLnJlbmRlcigpOwogICAgICAgIH0sCiAgICAgIH07CiAgICB9LAogIH07Cn0K
+import { fileURLToPath } from "node:url";
+import { runnerImport } from "vite";
+import ts from "typescript";
+
+const root = fileURLToPath(new URL("../../", import.meta.url)).replaceAll("\\", "/").replace(/\/$/, "");
+const source = `${root}/src`;
+const hooks = fileURLToPath(new URL("./frontend-hooks.mjs", import.meta.url)).replaceAll("\\", "/");
+
+export function deferred() {
+  let resolve;
+  let reject;
+  const promise = new Promise((yes, no) => { resolve = yes; reject = no; });
+  return { promise, resolve, reject };
+}
+export const settle = () => new Promise((resolve) => setImmediate(resolve));
+
+// Isolate the real dialogs/store from all host APIs, disk, timers and networking.
+// The existing shared fixture is deliberately not modified.
+export async function loadAccountDialogs(t) {
+  const drivers = [];
+  t.after(() => { for (const driver of drivers) driver.unmount(); });
+  const readers = [];
+  const timers = new Map();
+  const opened = [];
+  let timerId = 0;
+  const schedule = (fn) => { timers.set(++timerId, fn); return timerId; };
+  const clear = (id) => timers.delete(id);
+  class MockFileReader {
+    result = null;
+    error = null;
+    onload = null;
+    onerror = null;
+    onabort = null;
+    readAsText(file) { this.file = file; readers.push(this); }
+    abort() { this.aborted = true; this.onabort?.(); }
+    complete(text) { this.result = text; this.onload?.(); }
+    fail() { this.error = new Error("synthetic read error"); this.onerror?.(); }
+  }
+  const globals = {
+    FileReader: MockFileReader,
+    window: { setTimeout: schedule, clearTimeout: clear, setInterval: schedule, clearInterval: clear,
+      open: (...args) => { opened.push(args); return null; } },
+    setInterval: schedule,
+    clearInterval: clear,
+  };
+  for (const [key, value] of Object.entries(globals)) {
+    const original = Object.getOwnPropertyDescriptor(globalThis, key);
+    Object.defineProperty(globalThis, key, { configurable: true, value });
+    t.after(() => {
+      if (original) Object.defineProperty(globalThis, key, original);
+      else delete globalThis[key];
+    });
+  }
+  t.mock.method(globalThis, "fetch", () => { throw new Error("Real network requests are forbidden in account dialog tests"); });
+
+  const names = ["getStatus", "getAccounts", "deleteAccount", "importLocal", "importLocalAllEditions",
+    "getCreditExpiry", "previewImportAccounts", "importAccounts", "oauthStart", "oauthStatus",
+    "listSessions", "switchProgress", "switchAccount", "openPermissionSettings", "checkAuthPermission", "revealAppInFinder"];
+  const modules = new Map([
+    ["account-test:entry", `
+      export { useAccountsStore as store } from ${JSON.stringify(`${source}/stores/accounts.ts`)};
+      export { ImportAccountsDialog } from ${JSON.stringify(`${source}/components/import-accounts-dialog.tsx`)};
+      export { OAuthLoginDialog } from ${JSON.stringify(`${source}/components/oauth-login-dialog.tsx`)};
+      export { SwitchAccountDialog } from ${JSON.stringify(`${source}/components/switch-account-dialog.tsx`)};
+      export { calls, mockApi } from "account-test:api";
+      export { createHookDriver } from ${JSON.stringify(hooks)};
+    `],
+    ["account-test:api", `
+      export const calls = [];
+      const overrides = new Map();
+      export function mockApi(name, implementation) { overrides.set(name, implementation); }
+      function call(name, args) {
+        calls.push({ name, args });
+        if (overrides.has(name)) return overrides.get(name)(...args);
+        throw new Error("Unconfigured API mock: " + name);
+      }
+      ${names.map((name) => `export const ${name} = (...args) => call(${JSON.stringify(name)}, args);`).join("\n")}
+      export const asError = error => error instanceof Error ? error.message : String(error);
+      export const isWebui = () => true;
+    `],
+    ["account-test:i18n", 'export const t = (value, args = {}) => value.replace(/\\{(\\w+)\\}/g, (_, key) => String(args[key] ?? key));'],
+    ["account-test:store-hook", `
+      import { useAccountsStore as store } from ${JSON.stringify(`${source}/stores/accounts.ts`)};
+      export const useAccountsStore = Object.assign((select = state => state) => select(store.getState()), store);
+    `],
+    ["account-test:event", "export const listen = async () => () => {};"],
+    ["account-test:toast", "export const toast = { success() {}, error() {} };"],
+  ]);
+  const stubExports = new Map();
+  const { module } = await runnerImport("account-test:entry", {
+    root, configFile: false, envFile: false, esbuild: { jsx: "automatic" },
+    resolve: { alias: [
+      { find: "@/lib/api", replacement: "account-test:api" },
+      { find: "@/lib/i18n", replacement: "account-test:i18n" },
+      { find: "@tauri-apps/api/event", replacement: "account-test:event" },
+      { find: "sonner", replacement: "account-test:toast" },
+      { find: "@", replacement: source },
+    ] },
+    plugins: [{
+      name: "isolated-account-dialog-fixture",
+      resolveId(id) { if (modules.has(id)) return `\0${id}`; },
+      load(id) { return modules.get(id.slice(1)); },
+      transform(code, id) {
+        const filename = id.replaceAll("\\", "/");
+        if (!["import-accounts-dialog", "oauth-login-dialog", "switch-account-dialog"].some((name) => filename === `${source}/components/${name}.tsx`)) return;
+        const parsed = ts.createSourceFile(filename, code, ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
+        const edits = [];
+        for (const node of parsed.statements) {
+          if (!ts.isImportDeclaration(node)) continue;
+          const specifier = node.moduleSpecifier.text;
+          let replacement;
+          if (specifier === "react") replacement = hooks;
+          else if (specifier === "@/stores/accounts") replacement = "account-test:store-hook";
+          else if (specifier.startsWith("@/components/ui/")) {
+            replacement = `account-test:ui:${specifier}`;
+            const names = stubExports.get(replacement) ?? new Set();
+            for (const element of node.importClause?.namedBindings?.elements ?? []) names.add(element.propertyName?.text ?? element.name.text);
+            stubExports.set(replacement, names);
+            modules.set(replacement, [...names].map((name) => `export function ${name}() { return null; }`).join("\n"));
+          }
+          if (replacement) edits.push({ start: node.moduleSpecifier.getStart(parsed), end: node.moduleSpecifier.end, text: JSON.stringify(replacement) });
+        }
+        for (const edit of edits.reverse()) code = code.slice(0, edit.start) + edit.text + code.slice(edit.end);
+        return { code, map: null };
+      },
+    }],
+  });
+  return {
+    ...module, readers, timers, opened,
+    createView(Component, initialProps) {
+      let props = initialProps;
+      const driver = module.createHookDriver(() => Component(props));
+      drivers.push(driver);
+      return {
+        driver,
+        render(patch) {
+          props = { ...props, ...patch };
+          driver.render(); driver.commit();
+          return driver.render();
+        },
+      };
+    },
+  };
+}

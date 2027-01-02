@@ -1,1 +1,33 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovLyB3Yi1zd2l0Y2ggbnBtIOWFpeWPo++8mnNwYXduIOW5s+WPsOS6jOi/m+WItu+8iHBvc3RpbnN0YWxsIOS4i+i9ve+8jOingSBzY3JpcHRzL2luc3RhbGwuanPvvInjgIIKY29uc3QgeyBzcGF3blN5bmMgfSA9IHJlcXVpcmUoImNoaWxkX3Byb2Nlc3MiKTsKY29uc3QgZnMgPSByZXF1aXJlKCJmcyIpOwpjb25zdCBwYXRoID0gcmVxdWlyZSgicGF0aCIpOwoKY29uc3QgYmluRGlyID0gcGF0aC5qb2luKF9fZGlybmFtZSwgIi4uIiwgImJpbiIpOwoKLy8g5bmz5Y+wIOKGkiDkuozov5vliLbmlofku7blkI3vvIjkuI4gaW5zdGFsbC5qcyDkv53mjIHkuIDoh7TvvIkKY29uc3QgRklMRSA9IHsKICAiZGFyd2luLWFybTY0IjogIndiLXN3aXRjaC1kYXJ3aW4tYXJtNjQiLAogICJkYXJ3aW4teDY0IjogIndiLXN3aXRjaC1kYXJ3aW4teDY0IiwKICAid2luMzIteDY0IjogIndiLXN3aXRjaC13aW4zMi14NjQuZXhlIiwKICAibGludXgteDY0IjogIndiLXN3aXRjaC1saW51eC14NjQiLAogIC8vIOWIu+aEj+S4jeWIlyBsaW51eC1hcm02NO+8mkNJIG1hdHJpeCDmsqHmnInor6XlubPlj7DvvIzlubPlj7DljIXku47mnKrlj5HluIPov4fvvIwKICAvLyDliJflnKjov5nph4zlj6rkvJrorqnnlKjmiLfotbDliLAi5bmz5Y+w5YyF5pyq5a6J6KOFIueahOaKpemUmeWIhuaUr+OAggp9W2Ake3Byb2Nlc3MucGxhdGZvcm19LSR7cHJvY2Vzcy5hcmNofWBdOwoKaWYgKCFGSUxFKSB7CiAgY29uc29sZS5lcnJvcihgd2Itc3dpdGNoOiDkuI3mlK/mjIHlubPlj7AgJHtwcm9jZXNzLnBsYXRmb3JtfS0ke3Byb2Nlc3MuYXJjaH1gKTsKICBwcm9jZXNzLmV4aXQoMSk7Cn0KCmNvbnN0IGJpblBhdGggPSBwYXRoLmpvaW4oYmluRGlyLCBGSUxFKTsKaWYgKCFmcy5leGlzdHNTeW5jKGJpblBhdGgpKSB7CiAgY29uc29sZS5lcnJvcigKICAgICJ3Yi1zd2l0Y2g6IOacquaJvuWIsOW5s+WPsOS6jOi/m+WItu+8jOivt+mHjeaWsOWuieijhe+8iG5wbSBpbnN0YWxsIC1nIHdvcmtidWRkeS1zd2l0Y2gyYXBpIOinpuWPkeS4i+i9ve+8iSIsCiAgKTsKICBwcm9jZXNzLmV4aXQoMSk7Cn0KCmNvbnN0IHJlc3VsdCA9IHNwYXduU3luYyhiaW5QYXRoLCBwcm9jZXNzLmFyZ3Yuc2xpY2UoMiksIHsgc3RkaW86ICJpbmhlcml0IiB9KTsKcHJvY2Vzcy5leGl0KHJlc3VsdC5zdGF0dXMgPz8gMSk7Cg==
+#!/usr/bin/env node
+// wb-switch npm 入口：spawn 平台二进制（postinstall 下载，见 scripts/install.js）。
+const { spawnSync } = require("child_process");
+const fs = require("fs");
+const path = require("path");
+
+const binDir = path.join(__dirname, "..", "bin");
+
+// 平台 → 二进制文件名（与 install.js 保持一致）
+const FILE = {
+  "darwin-arm64": "wb-switch-darwin-arm64",
+  "darwin-x64": "wb-switch-darwin-x64",
+  "win32-x64": "wb-switch-win32-x64.exe",
+  "linux-x64": "wb-switch-linux-x64",
+  // 刻意不列 linux-arm64：CI matrix 没有该平台，平台包从未发布过，
+  // 列在这里只会让用户走到"平台包未安装"的报错分支。
+}[`${process.platform}-${process.arch}`];
+
+if (!FILE) {
+  console.error(`wb-switch: 不支持平台 ${process.platform}-${process.arch}`);
+  process.exit(1);
+}
+
+const binPath = path.join(binDir, FILE);
+if (!fs.existsSync(binPath)) {
+  console.error(
+    "wb-switch: 未找到平台二进制，请重新安装（npm install -g workbuddy-switch2api 触发下载）",
+  );
+  process.exit(1);
+}
+
+const result = spawnSync(binPath, process.argv.slice(2), { stdio: "inherit" });
+process.exit(result.status ?? 1);

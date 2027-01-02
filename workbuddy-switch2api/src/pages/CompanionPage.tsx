@@ -1,1 +1,59 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSB9IGZyb20gInJlYWN0IjsNCmltcG9ydCB7IEFycm93UmlnaHQsIEJhckNoYXJ0MywgQmVsbCwgSGVhcnQsIFBhd1ByaW50LCBTZXR0aW5nczIsIFNoaXJ0IH0gZnJvbSAibHVjaWRlLXJlYWN0IjsNCmltcG9ydCB7IENvbXBhbmlvbkNhcmUgfSBmcm9tICJAL2NvbXBvbmVudHMvY29tcGFuaW9uLWNhcmUiOw0KaW1wb3J0IHsgQWdlbnRXYXRjaCB9IGZyb20gIkAvY29tcG9uZW50cy9hZ2VudC13YXRjaCI7DQppbXBvcnQgeyBDb21wYW5pb25Vc2FnZSB9IGZyb20gIkAvY29tcG9uZW50cy9jb21wYW5pb24tdXNhZ2UiOw0KaW1wb3J0IHsgQ29tcGFuaW9uU2V0dGluZ3MgfSBmcm9tICJAL2NvbXBvbmVudHMvY29tcGFuaW9uLXNldHRpbmdzIjsNCmltcG9ydCB7IFdhcmRyb2JlIH0gZnJvbSAiQC9jb21wb25lbnRzL2NvbXBhbmlvbi1kaWFsb2ciOw0KaW1wb3J0IHsgQ29tZXRDYXQgfSBmcm9tICJAL2NvbXBvbmVudHMvY29tZXQtY2F0IjsNCmltcG9ydCB7IENhcmQsIENhcmRDb250ZW50IH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2NhcmQiOw0KaW1wb3J0IHsgQnV0dG9uIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2J1dHRvbiI7DQppbXBvcnQgeyBUYWJzLCBUYWJzQ29udGVudCwgVGFic0xpc3QsIFRhYnNUcmlnZ2VyIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL3RhYnMiOw0KaW1wb3J0IHsgYWN0aXZlRGF5cyB9IGZyb20gIkAvbGliL2NvbXBhbmlvbiI7DQppbXBvcnQgeyB0IH0gZnJvbSAiQC9saWIvaTE4biI7DQppbXBvcnQgeyB1c2VDb21wYW5pb24gfSBmcm9tICJAL3N0b3Jlcy9jb21wYW5pb24iOw0KaW1wb3J0IHsgZm9ybWF0VG9rZW5zLCB0b2RheVRva2VucywgdXNlQWdlbnRXYXRjaCwgd2F0Y2hBZ2VudHMgfSBmcm9tICJAL3N0b3Jlcy9hZ2VudC13YXRjaCI7DQoNCmNvbnN0IHNlY3Rpb25zID0gWw0KICB7IHZhbHVlOiAiZGFpbHkiLCBsYWJlbDogIuaXpeW4uOmZquS8tCIsIGljb246IEhlYXJ0IH0sDQogIHsgdmFsdWU6ICJ1c2FnZSIsIGxhYmVsOiAi55So6YeP57uf6K6hIiwgaWNvbjogQmFyQ2hhcnQzIH0sDQogIHsgdmFsdWU6ICJhZ2VudHMiLCBsYWJlbDogIkFnZW50IOaPkOmGkiIsIGljb246IEJlbGwgfSwNCiAgeyB2YWx1ZTogIndhcmRyb2JlIiwgbGFiZWw6ICLmjaLoo4XooaPmqbEiLCBpY29uOiBTaGlydCB9LA0KICB7IHZhbHVlOiAic2V0dGluZ3MiLCBsYWJlbDogIuahjOWuoOiuvue9riIsIGljb246IFNldHRpbmdzMiB9LA0KXSBhcyBjb25zdDsNCg0KZXhwb3J0IGRlZmF1bHQgZnVuY3Rpb24gQ29tcGFuaW9uUGFnZSgpIHsNCiAgY29uc3QgeyBjb21wYW5pb24gfSA9IHVzZUNvbXBhbmlvbigpOw0KICBjb25zdCBbc2VjdGlvbiwgc2V0U2VjdGlvbl0gPSB1c2VTdGF0ZSgiZGFpbHkiKTsNCiAgY29uc3QgdG9rZW5zID0gdXNlQWdlbnRXYXRjaChzdGF0ZSA9PiB0b2RheVRva2VucyhzdGF0ZS5zbmFwc2hvdC5zb3VyY2VzKSk7DQogIC8vIOWFjSBTdGFyIOmqjOivge+8mumhtemdouWni+e7iOino+mUge+8jOW5tuW8gOWni+iusOW9lSBBZ2VudCDmtLvliqjjgIINCiAgdXNlRWZmZWN0KCgpID0+IHsgdm9pZCB3YXRjaEFnZW50cygpOyB9LCBbXSk7DQogIGNvbnN0IGRheXMgPSBhY3RpdmVEYXlzKGNvbXBhbmlvbiwgbmV3IERhdGUoKSk7DQogIGNvbnN0IHByZXZpZXcgPSA8Q29tZXRDYXQgc2NhcmY9e2NvbXBhbmlvbi5zY2FyZn0gYWNjZXNzb3J5PXtjb21wYW5pb24uYWNjZXNzb3J5fSBzY2VuZURheXM9e2RheXN9IGNsYXNzTmFtZT0idy1mdWxsIG1heC13LTcyIiAvPjsNCiAgcmV0dXJuIDxkaXYgY2xhc3NOYW1lPSJteC1hdXRvIG1pbi13LTAgbWF4LXctNnhsIHNwYWNlLXktNiBwLTQgc206cC02IGxnOnAtOCI+DQogICAgPGhlYWRlciBjbGFzc05hbWU9ImZsZXggaXRlbXMtc3RhcnQgZ2FwLTMiPg0KICAgICAgPHNwYW4gY2xhc3NOYW1lPSJmbGV4IHNpemUtMTEgc2hyaW5rLTAgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHJvdW5kZWQtMnhsIGJnLXByaW1hcnkvMTAgdGV4dC1wcmltYXJ5Ij48UGF3UHJpbnQgY2xhc3NOYW1lPSJzaXplLTYiIGFyaWEtaGlkZGVuIC8+PC9zcGFuPg0KICAgICAgPGRpdj48aDEgY2xhc3NOYW1lPSJ0ZXh0LTJ4bCBmb250LXNlbWlib2xkIHRyYWNraW5nLXRpZ2h0Ij57dCgi5b2X5pif5Za1Iil9PC9oMT48cCBjbGFzc05hbWU9Im10LTEuNSB0ZXh0LXNtIGxlYWRpbmctcmVsYXhlZCB0ZXh0LW11dGVkLWZvcmVncm91bmQiPnt0KCLpmarkvaDlt6XkvZzvvIzkuZ/pmarkvaDlpb3lpb3kvJHmga/jgIIiKX08L3A+PC9kaXY+DQogICAgPC9oZWFkZXI+DQogICAgPFRhYnMgdmFsdWU9e3NlY3Rpb259IG9uVmFsdWVDaGFuZ2U9e3NldFNlY3Rpb259IGNsYXNzTmFtZT0ibWluLXctMCBnYXAtNiI+DQogICAgICA8ZGl2IGNsYXNzTmFtZT0ic3RpY2t5IHRvcC0wIHotMjAgYm9yZGVyLWIgYmctYmFja2dyb3VuZC85NSBiYWNrZHJvcC1ibHVyLXNtIj4NCiAgICAgICAgPFRhYnNMaXN0IGFyaWEtbGFiZWw9e3QoIuW9l+aYn+WWteWKn+iDveWvvOiIqiIpfSBjbGFzc05hbWU9ImdyaWQgaC1hdXRvIHctZnVsbCBncmlkLWNvbHMtNSBnYXAtMSByb3VuZGVkLW5vbmUgYmctdHJhbnNwYXJlbnQgcC0wIj4NCiAgICAgICAgICB7c2VjdGlvbnMubWFwKCh7IHZhbHVlLCBsYWJlbCwgaWNvbjogSWNvbiB9KSA9PiA8VGFic1RyaWdnZXIga2V5PXt2YWx1ZX0gdmFsdWU9e3ZhbHVlfSBjbGFzc05hbWU9ImgtYXV0byBtaW4taC0xNCBtaW4tdy0wIGZsZXgtY29sIGdhcC0xLjUgcm91bmRlZC1ub25lIGJvcmRlci1iLTIgYm9yZGVyLXRyYW5zcGFyZW50IHB4LTEgcHktMyB0ZXh0LXhzIGRhdGEtW3N0YXRlPWFjdGl2ZV06Ym9yZGVyLXByaW1hcnkgZGF0YS1bc3RhdGU9YWN0aXZlXTpiZy10cmFuc3BhcmVudCBkYXRhLVtzdGF0ZT1hY3RpdmVdOnRleHQtcHJpbWFyeSBkYXRhLVtzdGF0ZT1hY3RpdmVdOnNoYWRvdy1ub25lIHNtOmZsZXgtcm93IHNtOmdhcC0yIHNtOnB4LTMgc206dGV4dC1zbSI+PEljb24gY2xhc3NOYW1lPSJzaXplLTQgc2hyaW5rLTAiIGFyaWEtaGlkZGVuIC8+PHNwYW4+e3QobGFiZWwpfTwvc3Bhbj48L1RhYnNUcmlnZ2VyPil9DQogICAgICAgIDwvVGFic0xpc3Q+DQogICAgICA8L2Rpdj4NCiAgICAgIDxUYWJzQ29udGVudCB2YWx1ZT0iZGFpbHkiIGNsYXNzTmFtZT0ibWluLXctMCBzcGFjZS15LTUiPg0KICAgICAgICA8Q29tcGFuaW9uQ2FyZSAvPg0KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LXdyYXAgaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBnYXAtMiByb3VuZGVkLXhsIGJvcmRlciBiZy1jYXJkIHB4LTQgcHktMiI+PEJ1dHRvbiB2YXJpYW50PSJnaG9zdCIgc2l6ZT0ic20iIG9uQ2xpY2s9eygpID0+IHNldFNlY3Rpb24oInVzYWdlIil9IGNsYXNzTmFtZT0idGV4dC1wcmltYXJ5Ij48QmFyQ2hhcnQzIGNsYXNzTmFtZT0ic2l6ZS00IiBhcmlhLWhpZGRlbiAvPnt0KCLku4rml6XnlKjph48iKX0gPHNwYW4gY2xhc3NOYW1lPSJmb250LXNlbWlib2xkIHRhYnVsYXItbnVtcyI+e2Zvcm1hdFRva2Vucyh0b2tlbnMpfTwvc3Bhbj48c3BhbiBjbGFzc05hbWU9InRleHQtWzEwcHhdIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+dG9rZW5zPC9zcGFuPjxBcnJvd1JpZ2h0IGNsYXNzTmFtZT0ic2l6ZS0zLjUiIGFyaWEtaGlkZGVuIC8+PC9CdXR0b24+PEJ1dHRvbiB2YXJpYW50PSJnaG9zdCIgc2l6ZT0ic20iIG9uQ2xpY2s9eygpID0+IHNldFNlY3Rpb24oImFnZW50cyIpfSBjbGFzc05hbWU9InRleHQtcHJpbWFyeSI+e3QoIueuoeeQhiBBZ2VudCDmj5DphpIiKX08QXJyb3dSaWdodCBjbGFzc05hbWU9InNpemUtMy41IiBhcmlhLWhpZGRlbiAvPjwvQnV0dG9uPjwvZGl2Pg0KICAgICAgPC9UYWJzQ29udGVudD4NCiAgICAgIDxUYWJzQ29udGVudCB2YWx1ZT0idXNhZ2UiIGNsYXNzTmFtZT0ibWluLXctMCI+PENvbXBhbmlvblVzYWdlIC8+PC9UYWJzQ29udGVudD4NCiAgICAgIDxUYWJzQ29udGVudCB2YWx1ZT0iYWdlbnRzIiBjbGFzc05hbWU9Im1pbi13LTAiPjxBZ2VudFdhdGNoIG9uVXNhZ2U9eygpID0+IHNldFNlY3Rpb24oInVzYWdlIil9IC8+PC9UYWJzQ29udGVudD4NCiAgICAgIDxUYWJzQ29udGVudCB2YWx1ZT0id2FyZHJvYmUiIGNsYXNzTmFtZT0ibWluLXctMCI+DQogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIG1pbi13LTAgaXRlbXMtc3RhcnQgZ2FwLTUgbGc6Z3JpZC1jb2xzLVttaW5tYXgoMCwwLjhmcilfbWlubWF4KDAsMS4yZnIpXSI+DQogICAgICAgICAgPENhcmQgY2xhc3NOYW1lPSJjb21ldC1zY2VuZSBtaW4tdy0wIG92ZXJmbG93LWhpZGRlbiBib3JkZXItcHJpbWFyeS8xNSBsZzpzdGlja3kgbGc6dG9wLTIwIj48Q2FyZENvbnRlbnQgY2xhc3NOYW1lPSJmbGV4IGZsZXgtY29sIGl0ZW1zLWNlbnRlciBwLTUgc206cC02Ij48aDIgY2xhc3NOYW1lPSJzZWxmLXN0YXJ0IHRleHQtc20gZm9udC1tZWRpdW0gdGV4dC1wcmltYXJ5Ij57dCgi5b2T5YmN6KOF5omuIil9PC9oMj48ZGl2IGNsYXNzTmFtZT0iZmxleCB3LWZ1bGwganVzdGlmeS1jZW50ZXIgcHktNSI+e3ByZXZpZXd9PC9kaXY+PHAgY2xhc3NOYW1lPSJ0ZXh0LWNlbnRlciB0ZXh0LXhzIGxlYWRpbmctNSB0ZXh0LXByaW1hcnkiPnt0KCLpgInlpb3oo4Xmia7vvIzmoYzpnaLkuIrnmoTlvZfmmJ/llrXkuZ/kvJrkuIDotbfmjaLkuIrjgIIiKX08L3A+PC9DYXJkQ29udGVudD48L0NhcmQ+DQogICAgICAgICAgPENhcmQgY2xhc3NOYW1lPSJtaW4tdy0wIj48Q2FyZENvbnRlbnQgY2xhc3NOYW1lPSJwLTUgc206cC02Ij48aDIgY2xhc3NOYW1lPSJ0ZXh0LWJhc2UgZm9udC1zZW1pYm9sZCI+e3QoIuaNouijheiho+apsSIpfTwvaDI+PHAgY2xhc3NOYW1lPSJtdC0xLjUgbWItNSB0ZXh0LXhzIGxlYWRpbmctNSB0ZXh0LW11dGVkLWZvcmVncm91bmQiPnt0KCLmjJHkuIDmnaHlm7Tlt77vvIzlho3mkK3kuIDku7bllpzmrKLnmoTphY3ppbDjgIIiKX08L3A+PFdhcmRyb2JlIGRheXM9e2RheXN9IC8+PC9DYXJkQ29udGVudD48L0NhcmQ+DQogICAgICAgIDwvZGl2Pg0KICAgICAgPC9UYWJzQ29udGVudD4NCiAgICAgIDxUYWJzQ29udGVudCB2YWx1ZT0ic2V0dGluZ3MiIGNsYXNzTmFtZT0ibWluLXctMCI+PENvbXBhbmlvblNldHRpbmdzIC8+PC9UYWJzQ29udGVudD4NCiAgICA8L1RhYnM+DQogIDwvZGl2PjsNCn0NCg==
+import { useEffect, useState } from "react";
+import { ArrowRight, BarChart3, Bell, Heart, PawPrint, Settings2, Shirt } from "lucide-react";
+import { CompanionCare } from "@/components/companion-care";
+import { AgentWatch } from "@/components/agent-watch";
+import { CompanionUsage } from "@/components/companion-usage";
+import { CompanionSettings } from "@/components/companion-settings";
+import { Wardrobe } from "@/components/companion-dialog";
+import { CometCat } from "@/components/comet-cat";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { activeDays } from "@/lib/companion";
+import { t } from "@/lib/i18n";
+import { useCompanion } from "@/stores/companion";
+import { formatTokens, todayTokens, useAgentWatch, watchAgents } from "@/stores/agent-watch";
+
+const sections = [
+  { value: "daily", label: "日常陪伴", icon: Heart },
+  { value: "usage", label: "用量统计", icon: BarChart3 },
+  { value: "agents", label: "Agent 提醒", icon: Bell },
+  { value: "wardrobe", label: "换装衣橱", icon: Shirt },
+  { value: "settings", label: "桌宠设置", icon: Settings2 },
+] as const;
+
+export default function CompanionPage() {
+  const { companion } = useCompanion();
+  const [section, setSection] = useState("daily");
+  const tokens = useAgentWatch(state => todayTokens(state.snapshot.sources));
+  // 免 Star 验证：页面始终解锁，并开始记录 Agent 活动。
+  useEffect(() => { void watchAgents(); }, []);
+  const days = activeDays(companion, new Date());
+  const preview = <CometCat scarf={companion.scarf} accessory={companion.accessory} sceneDays={days} className="w-full max-w-72" />;
+  return <div className="mx-auto min-w-0 max-w-6xl space-y-6 p-4 sm:p-6 lg:p-8">
+    <header className="flex items-start gap-3">
+      <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl bg-primary/10 text-primary"><PawPrint className="size-6" aria-hidden /></span>
+      <div><h1 className="text-2xl font-semibold tracking-tight">{t("彗星喵")}</h1><p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{t("陪你工作，也陪你好好休息。")}</p></div>
+    </header>
+    <Tabs value={section} onValueChange={setSection} className="min-w-0 gap-6">
+      <div className="sticky top-0 z-20 border-b bg-background/95 backdrop-blur-sm">
+        <TabsList aria-label={t("彗星喵功能导航")} className="grid h-auto w-full grid-cols-5 gap-1 rounded-none bg-transparent p-0">
+          {sections.map(({ value, label, icon: Icon }) => <TabsTrigger key={value} value={value} className="h-auto min-h-14 min-w-0 flex-col gap-1.5 rounded-none border-b-2 border-transparent px-1 py-3 text-xs data-[state=active]:border-primary data-[state=active]:bg-transparent data-[state=active]:text-primary data-[state=active]:shadow-none sm:flex-row sm:gap-2 sm:px-3 sm:text-sm"><Icon className="size-4 shrink-0" aria-hidden /><span>{t(label)}</span></TabsTrigger>)}
+        </TabsList>
+      </div>
+      <TabsContent value="daily" className="min-w-0 space-y-5">
+        <CompanionCare />
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border bg-card px-4 py-2"><Button variant="ghost" size="sm" onClick={() => setSection("usage")} className="text-primary"><BarChart3 className="size-4" aria-hidden />{t("今日用量")} <span className="font-semibold tabular-nums">{formatTokens(tokens)}</span><span className="text-[10px] text-muted-foreground">tokens</span><ArrowRight className="size-3.5" aria-hidden /></Button><Button variant="ghost" size="sm" onClick={() => setSection("agents")} className="text-primary">{t("管理 Agent 提醒")}<ArrowRight className="size-3.5" aria-hidden /></Button></div>
+      </TabsContent>
+      <TabsContent value="usage" className="min-w-0"><CompanionUsage /></TabsContent>
+      <TabsContent value="agents" className="min-w-0"><AgentWatch onUsage={() => setSection("usage")} /></TabsContent>
+      <TabsContent value="wardrobe" className="min-w-0">
+        <div className="grid min-w-0 items-start gap-5 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
+          <Card className="comet-scene min-w-0 overflow-hidden border-primary/15 lg:sticky lg:top-20"><CardContent className="flex flex-col items-center p-5 sm:p-6"><h2 className="self-start text-sm font-medium text-primary">{t("当前装扮")}</h2><div className="flex w-full justify-center py-5">{preview}</div><p className="text-center text-xs leading-5 text-primary">{t("选好装扮，桌面上的彗星喵也会一起换上。")}</p></CardContent></Card>
+          <Card className="min-w-0"><CardContent className="p-5 sm:p-6"><h2 className="text-base font-semibold">{t("换装衣橱")}</h2><p className="mt-1.5 mb-5 text-xs leading-5 text-muted-foreground">{t("挑一条围巾，再搭一件喜欢的配饰。")}</p><Wardrobe days={days} /></CardContent></Card>
+        </div>
+      </TabsContent>
+      <TabsContent value="settings" className="min-w-0"><CompanionSettings /></TabsContent>
+    </Tabs>
+  </div>;
+}

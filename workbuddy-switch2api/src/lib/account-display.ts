@@ -1,1 +1,79 @@
-aW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwppbXBvcnQgdHlwZSB7IEFjY291bnRNZXRhLCBEaXNwbGF5RmllbGQgfSBmcm9tICJAL2xpYi90eXBlcyI7CgovKiog5pi+56S65a2X5q615YGP5aW977yabm90ZSA9IOWkh+azqOWQjeensCAvIHBob25lID0g5omL5py65Y+3IC8gbmlja25hbWUgPSDmmLXnp7DjgIIgKi8KZXhwb3J0IHR5cGUgeyBEaXNwbGF5RmllbGQgfTsKCi8qKiDmmL7npLrlkI3orqHnrpfmiYDpnIDlrZfmrrXvvIjlnYflj6/nvLrnnIHvvInvvJrmnKzlnLDotKblj7forrDlvZXjgIHlvZPliY3nmbvlvZXmgIHjgIHlpIfku73pooTop4jorrDlvZXpg73og73nm7TmjqXkvKDlhaXjgIIgKi8KZXhwb3J0IGludGVyZmFjZSBEaXNwbGF5YWJsZUFjY291bnQgewogIG5pY2tuYW1lPzogc3RyaW5nIHwgbnVsbDsKICB1aWQ/OiBzdHJpbmcgfCBudWxsOwogIGlkPzogc3RyaW5nIHwgbnVsbDsKICBlbWFpbD86IHN0cmluZyB8IG51bGw7CiAgLyoqIOWumOaWueaJi+acuuWPt++8iOS7heWbveWGheeJiOi0puWPt+WPr+iDveacie+8jOmAmuW4uOiEseaVj++8ieOAgiAqLwogIHBob25lTnVtYmVyPzogc3RyaW5nIHwgbnVsbDsKICAvKiog5pys5Zyw6Ieq5aGr55qE5a6M5pW05omL5py65Y+377yM5LyY5YWI5LqO5a6Y5pa56ISx5pWP5Y+344CCICovCiAgcGhvbmVOb3RlPzogc3RyaW5nIHwgbnVsbDsKICAvKiog5pys5Zyw5aSH5rOo44CCICovCiAgbm90ZT86IHN0cmluZyB8IG51bGw7CiAgLyoqIEBkZXByZWNhdGVkIOaXp+eJiOaYvuekuuWtl+auteWBj+Wlve+8jOS/neeVmeWFvOWuue+8jOS4jeWPguS4juWxleekuuiuoeeul+OAgiAqLwogIGRpc3BsYXlGaWVsZD86IERpc3BsYXlGaWVsZCB8IG51bGw7Cn0KCi8qKiDmiYvmnLrlj7fohLHmlY/vvJoxMSDkvY3lj4rku6XkuIrkv53nlZnliY0gMyDlkI4gNO+8jOi+g+efreWPt+eggeS/neeVmeWJjSAyIOWQjiAy77yb5LiN6LazIDcg5L2N5Y6f5qC36L+U5Zue44CCICovCmZ1bmN0aW9uIG1hc2tQaG9uZSh2YWx1ZTogc3RyaW5nKTogc3RyaW5nIHsKICAvLyDlrpjmlrnkuIvlj5HnmoTlj7fnoIHpgJrluLjlt7Lnu4/miZPov4fnoIHvvJvlho3mrKHohLHmlY/kvJrmiorkuK3pl7TnmoQgKiDlkozmlbDlrZfmt7flnKjkuIDotbfmlLnlnY/jgIIKICBpZiAodmFsdWUuaW5jbHVkZXMoIioiKSkgcmV0dXJuIHZhbHVlOwogIGNvbnN0IGRpZ2l0cyA9IHZhbHVlLnJlcGxhY2UoL1xEL2csICIiKTsKICBpZiAoZGlnaXRzLmxlbmd0aCA8IDcpIHJldHVybiB2YWx1ZTsKICAvLyA34oCTMTAg5L2N6Iul5rK/55So44CM5YmNIDMg5ZCOIDTjgI3vvIzpga7nvankuLrnqbrkvJrmiorlj7fnoIHljp/moLflsZXnpLrlh7rljrvjgIIKICBjb25zdCBoZWFkID0gZGlnaXRzLmxlbmd0aCA+PSAxMSA/IDMgOiAyOwogIGNvbnN0IHRhaWwgPSBkaWdpdHMubGVuZ3RoID49IDExID8gNCA6IDI7CiAgcmV0dXJuIGAke2RpZ2l0cy5zbGljZSgwLCBoZWFkKX0keyIqIi5yZXBlYXQoZGlnaXRzLmxlbmd0aCAtIGhlYWQgLSB0YWlsKX0ke2RpZ2l0cy5zbGljZSgtdGFpbCl9YDsKfQoKLyoqCiAqIOi0puWPt+aYvuekuuWQje+8muWkh+azqO+8iOWQjeensO+8ieS8mOWFiO+8jOWQjuaLvOaJi+acuuWPt++8iOiHquWhq+WujOaVtOWPt+S8mOWFiO+8jOWumOaWueiEseaVj+WPt+WFnOW6le+8ieOAggogKgogKiDlsZXnpLrop4TliJnlm7rlrprkuLrjgIzlpIfms6ggKyDmiYvmnLrlj7fjgI3vvIzkuI3lho3mj5DkvpsgZGlzcGxheUZpZWxkIOS4iemAieS4gCDigJTigJQg6K+l5a2X5q615L+d55WZ5Zyo6LSm5Y+35bqT5LitCiAqIOS7heS4uuWFvOWuueaXp+aVsOaNru+8jOS4jeWPguS4juWxleekuuiuoeeul+OAguWbnumAgOmTvu+8mm5vdGUg4oaSIGVtYWlsIOKGkiBuaWNrbmFtZSDihpIgdWlkIOKGkiBpZOOAggogKiDmiYDmnInlsZXnpLrotKblj7flkI3nmoTkvY3nva7nu5/kuIDotbDmnKzlh73mlbDvvIzkv53or4HljaHniYfjgIHliLDmnJ/mn6Xor6LjgIHliIfmjaLlvLnnqpfnrYnlkI3np7DkuIDoh7TjgIIKICoKICogYG9wdGlvbnMubWFza1Bob25lID0gZmFsc2VgIG9ubHkgcmV2ZWFscyB0aGUgY29tcGxldGUgcGhvbmUgaW4gYSBwcml2YXRlLCBleHBsaWNpdCBjb250ZXh0LgogKi8KZXhwb3J0IGZ1bmN0aW9uIGRpc3BsYXlOYW1lKGFjY291bnQ6IERpc3BsYXlhYmxlQWNjb3VudCwgb3B0aW9ucz86IHsgbWFza1Bob25lPzogYm9vbGVhbiB9KTogc3RyaW5nIHsKICBjb25zdCByYXdQaG9uZSA9IGFjY291bnQucGhvbmVOb3RlIHx8IGFjY291bnQucGhvbmVOdW1iZXI7CiAgY29uc3QgcGhvbmUgPSByYXdQaG9uZSAmJiBvcHRpb25zPy5tYXNrUGhvbmUgIT09IGZhbHNlID8gbWFza1Bob25lKHJhd1Bob25lKSA6IHJhd1Bob25lOwogIGNvbnN0IG5hbWUgPQogICAgYWNjb3VudC5ub3RlIHx8CiAgICBhY2NvdW50LmVtYWlsIHx8CiAgICBhY2NvdW50Lm5pY2tuYW1lIHx8CiAgICBhY2NvdW50LnVpZCB8fAogICAgYWNjb3VudC5pZCB8fAogICAgdCgi5pyq5ZG95ZCN6LSm5Y+3Iik7CiAgcmV0dXJuIHBob25lICYmIHBob25lICE9PSBuYW1lID8gYCR7bmFtZX0gJHtwaG9uZX1gIDogbmFtZTsKfQoKLyoqIOi0puWPt+i6q+S7veihjO+8mumCrueuseiEseaVj+Wxleekuu+8iOacrOWcsOauteWPqueVmemmluWtl+espu+8ie+8jOaXoOmCrueuseaXtuWbnumAgCBVSUQgLyBJROOAgiAqLwpleHBvcnQgZnVuY3Rpb24gYWNjb3VudElkZW50aXR5KGFjY291bnQ6IERpc3BsYXlhYmxlQWNjb3VudCk6IHN0cmluZyB7CiAgaWYgKGFjY291bnQuZW1haWwpIHsKICAgIGNvbnN0IFtsb2NhbCwgZG9tYWluXSA9IGFjY291bnQuZW1haWwuc3BsaXQoIkAiKTsKICAgIGlmICghZG9tYWluKSByZXR1cm4gYWNjb3VudC5lbWFpbDsKICAgIHJldHVybiBgJHtsb2NhbC5zbGljZSgwLCAxKX0keyIqIi5yZXBlYXQoTWF0aC5tYXgoMywgbG9jYWwubGVuZ3RoIC0gMSkpfUAke2RvbWFpbn1gOwogIH0KICByZXR1cm4gYWNjb3VudC51aWQgPyBgVUlEIMK3ICR7YWNjb3VudC51aWR9YCA6IGBJRCDCtyAke2FjY291bnQuaWR9YDsKfQoKLyoqIEFjY291bnRNZXRhIOS+v+aNt+i9rOaNou+8muWQjuerr+W3suS4i+WPkeWFqOmDqOWxleekuuWtl+auteOAgiAqLwpleHBvcnQgZnVuY3Rpb24gbWV0YVRvRGlzcGxheWFibGUobWV0YTogQWNjb3VudE1ldGEpOiBEaXNwbGF5YWJsZUFjY291bnQgewogIHJldHVybiB7CiAgICBuaWNrbmFtZTogbWV0YS5uaWNrbmFtZSwKICAgIHVpZDogbWV0YS51aWQsCiAgICBpZDogbWV0YS5pZCwKICAgIGVtYWlsOiBtZXRhLmVtYWlsLAogICAgcGhvbmVOdW1iZXI6IG1ldGEucGhvbmVOdW1iZXIsCiAgICBwaG9uZU5vdGU6IG1ldGEucGhvbmVOb3RlLAogICAgbm90ZTogbWV0YS5ub3RlLAogICAgZGlzcGxheUZpZWxkOiBtZXRhLmRpc3BsYXlGaWVsZCwKICB9Owp9Cg==
+import { t } from "@/lib/i18n";
+import type { AccountMeta, DisplayField } from "@/lib/types";
+
+/** 显示字段偏好：note = 备注名称 / phone = 手机号 / nickname = 昵称。 */
+export type { DisplayField };
+
+/** 显示名计算所需字段（均可缺省）：本地账号记录、当前登录态、备份预览记录都能直接传入。 */
+export interface DisplayableAccount {
+  nickname?: string | null;
+  uid?: string | null;
+  id?: string | null;
+  email?: string | null;
+  /** 官方手机号（仅国内版账号可能有，通常脱敏）。 */
+  phoneNumber?: string | null;
+  /** 本地自填的完整手机号，优先于官方脱敏号。 */
+  phoneNote?: string | null;
+  /** 本地备注。 */
+  note?: string | null;
+  /** @deprecated 旧版显示字段偏好，保留兼容，不参与展示计算。 */
+  displayField?: DisplayField | null;
+}
+
+/** 手机号脱敏：11 位及以上保留前 3 后 4，较短号码保留前 2 后 2；不足 7 位原样返回。 */
+function maskPhone(value: string): string {
+  // 官方下发的号码通常已经打过码；再次脱敏会把中间的 * 和数字混在一起改坏。
+  if (value.includes("*")) return value;
+  const digits = value.replace(/\D/g, "");
+  if (digits.length < 7) return value;
+  // 7–10 位若沿用「前 3 后 4」，遮罩为空会把号码原样展示出去。
+  const head = digits.length >= 11 ? 3 : 2;
+  const tail = digits.length >= 11 ? 4 : 2;
+  return `${digits.slice(0, head)}${"*".repeat(digits.length - head - tail)}${digits.slice(-tail)}`;
+}
+
+/**
+ * 账号显示名：备注（名称）优先，后拼手机号（自填完整号优先，官方脱敏号兜底）。
+ *
+ * 展示规则固定为「备注 + 手机号」，不再提供 displayField 三选一 —— 该字段保留在账号库中
+ * 仅为兼容旧数据，不参与展示计算。回退链：note → email → nickname → uid → id。
+ * 所有展示账号名的位置统一走本函数，保证卡片、到期查询、切换弹窗等名称一致。
+ *
+ * `options.maskPhone = false` only reveals the complete phone in a private, explicit context.
+ */
+export function displayName(account: DisplayableAccount, options?: { maskPhone?: boolean }): string {
+  const rawPhone = account.phoneNote || account.phoneNumber;
+  const phone = rawPhone && options?.maskPhone !== false ? maskPhone(rawPhone) : rawPhone;
+  const name =
+    account.note ||
+    account.email ||
+    account.nickname ||
+    account.uid ||
+    account.id ||
+    t("未命名账号");
+  return phone && phone !== name ? `${name} ${phone}` : name;
+}
+
+/** 账号身份行：邮箱脱敏展示（本地段只留首字符），无邮箱时回退 UID / ID。 */
+export function accountIdentity(account: DisplayableAccount): string {
+  if (account.email) {
+    const [local, domain] = account.email.split("@");
+    if (!domain) return account.email;
+    return `${local.slice(0, 1)}${"*".repeat(Math.max(3, local.length - 1))}@${domain}`;
+  }
+  return account.uid ? `UID · ${account.uid}` : `ID · ${account.id}`;
+}
+
+/** AccountMeta 便捷转换：后端已下发全部展示字段。 */
+export function metaToDisplayable(meta: AccountMeta): DisplayableAccount {
+  return {
+    nickname: meta.nickname,
+    uid: meta.uid,
+    id: meta.id,
+    email: meta.email,
+    phoneNumber: meta.phoneNumber,
+    phoneNote: meta.phoneNote,
+    note: meta.note,
+    displayField: meta.displayField,
+  };
+}

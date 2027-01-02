@@ -1,1 +1,80 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VSZWYsIHR5cGUgUmVhY3ROb2RlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBFeWUsIEV5ZU9mZiwgU2hpZWxkQ2hlY2ssIFVzZXJSb3VuZCB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IHQsIHVzZUxhbmcgfSBmcm9tICJAL2xpYi9pMThuIjsKaW1wb3J0IHsgc2V0UHJpdmFjeU1vZGUsIHVzZUhpZGRlbkJhbGFuY2UsIHVzZVByaXZhY3lNb2RlIH0gZnJvbSAiQC9zdG9yZXMvcHJpdmFjeSI7CmltcG9ydCB7IEJ1dHRvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9idXR0b24iOwppbXBvcnQgeyBjbiB9IGZyb20gIkAvbGliL3V0aWxzIjsKCmV4cG9ydCBmdW5jdGlvbiBQcml2YWN5QnV0dG9uKHsgY29tcGFjdCB9OiB7IGNvbXBhY3Q6IGJvb2xlYW4gfSkgewogIGNvbnN0IGFjdGl2ZSA9IHVzZVByaXZhY3lNb2RlKCk7CiAgY29uc3QgSWNvbiA9IGFjdGl2ZSA/IEV5ZU9mZiA6IEV5ZTsKICBjb25zdCBsYWJlbCA9IHQoYWN0aXZlID8gIumAgOWHuumakOengeaooeW8jyIgOiAi5byA5ZCv6ZqQ56eB5qih5byPIik7CiAgcmV0dXJuIDxCdXR0b24gdmFyaWFudD0iZ2hvc3QiIHNpemU9Imljb24iIGNsYXNzTmFtZT17Y24oIm1sLWF1dG8gc2l6ZS04IHNocmluay0wIiwgY29tcGFjdCAmJiAic206aGlkZGVuIiwgYWN0aXZlICYmICJiZy1zaWRlYmFyLWFjY2VudCB0ZXh0LXByaW1hcnkiKX0KICAgIGFyaWEtbGFiZWw9e2xhYmVsfSBhcmlhLXByZXNzZWQ9e2FjdGl2ZX0gYXJpYS1rZXlzaG9ydGN1dHM9IkNvbnRyb2wrU2hpZnQrSCBNZXRhK1NoaWZ0K0giCiAgICB0aXRsZT17bGFiZWwgKyAiIMK3IEN0cmwgLyDijJggKyBTaGlmdCArIEgifSBvbkNsaWNrPXsoKSA9PiBzZXRQcml2YWN5TW9kZSghYWN0aXZlKX0+PEljb24gYXJpYS1oaWRkZW4gLz48L0J1dHRvbj47Cn0KCmV4cG9ydCBmdW5jdGlvbiBQcml2YWN5UHJvZmlsZSh7IGNvbGxhcHNlZCB9OiB7IGNvbGxhcHNlZDogYm9vbGVhbiB9KSB7CiAgcmV0dXJuIDxkaXYgY2xhc3NOYW1lPSJtdC0yIGZsZXggaXRlbXMtY2VudGVyIGdhcC0yIGJvcmRlci10IHB0LTMgdGV4dC1zbSB0ZXh0LW11dGVkLWZvcmVncm91bmQiPgogICAgPGRpdiBjbGFzc05hbWU9ImdyaWQgc2l6ZS0xMCBzaHJpbmstMCBwbGFjZS1pdGVtcy1jZW50ZXIgcm91bmRlZC1mdWxsIGJnLW11dGVkIj48VXNlclJvdW5kIGNsYXNzTmFtZT0ic2l6ZS01IiAvPjwvZGl2PgogICAgPHNwYW4gY2xhc3NOYW1lPXtjb2xsYXBzZWQgPyAic206c3Itb25seSIgOiAiIn0+e3QoIuWMv+WQjeeUqOaItyIpfTwvc3Bhbj4KICA8L2Rpdj47Cn0KCmV4cG9ydCBmdW5jdGlvbiBQcml2YWN5Tm90aWNlKCkgewogIGNvbnN0IGhpZGRlbiA9IHVzZUhpZGRlbkJhbGFuY2UoKTsKICByZXR1cm4gPGRpdiBjbGFzc05hbWU9ImZpeGVkIGJvdHRvbS00IGxlZnQtMS8yIHotNDAgZmxleCBtYXgtdy1bY2FsYygxMDB2dy0ycmVtKV0gLXRyYW5zbGF0ZS14LTEvMiBmbGV4LXdyYXAgaXRlbXMtY2VudGVyIGdhcC14LTIgZ2FwLXktMSByb3VuZGVkLTJ4bCBib3JkZXIgYm9yZGVyLXByaW1hcnkvMTUgYmctY2FyZCBweC0zIHB5LTEuNSB0ZXh0LXhzIHRleHQtZm9yZWdyb3VuZCBzaGFkb3ctbGciPgogICAgPHNwYW4gY2xhc3NOYW1lPSJtci1hdXRvIGlubGluZS1mbGV4IGl0ZW1zLWNlbnRlciBnYXAtMS41IGZvbnQtbWVkaXVtIiByb2xlPSJzdGF0dXMiPjxTaGllbGRDaGVjayBjbGFzc05hbWU9InNpemUtNCIgLz57dCgi6ZqQ56eB5qih5byPIil9PC9zcGFuPgogICAgPEJ1dHRvbiBjbGFzc05hbWU9ImgtOCBweC0yIHRleHQteHMiIHNpemU9InNtIiB2YXJpYW50PSJnaG9zdCIgb25DbGljaz17KCkgPT4gc2V0UHJpdmFjeU1vZGUodHJ1ZSwgIWhpZGRlbil9Pnt0KGhpZGRlbiA/ICLmmL7npLrnp6/liIYiIDogIumakOiXj+enr+WIhiIpfTwvQnV0dG9uPgogICAgPEJ1dHRvbiBjbGFzc05hbWU9ImgtOCBweC0yIHRleHQteHMiIHNpemU9InNtIiB2YXJpYW50PSJnaG9zdCIgb25DbGljaz17KCkgPT4gc2V0UHJpdmFjeU1vZGUoZmFsc2UpfT57dCgi6YCA5Ye66ZqQ56eB5qih5byPIil9PC9CdXR0b24+CiAgPC9kaXY+Owp9CgovLyBUaGUgb3JpZ2luYWwgY29udGVudCBhbHdheXMgcmVtYWlucyBtb3VudGVkIGFuZCBrZWVwcyBpdHMgZXhhY3QgZGltZW5zaW9ucy4KLy8gT25seSBhdWRpdGVkIHJvdXRlcyBjYW4gc3RheSB2aXNpYmxlIHdoaWxlIGlkZW50aXRpZXMgYW5kIGJhbGFuY2VzIGFyZSBoaWRkZW4uCmNvbnN0IEFVRElURURfUk9VVEVTID0gbmV3IFNldChbIi8iLCAiL3JlcG9ydCIsICIvZGlhZ25vc3RpY3MiLCAiL2FjY291bnRzIiwgIi90b2tlbi1zdGF0cyIsICIvY3JlZGl0LXN0YXRzIl0pOwoKZXhwb3J0IGZ1bmN0aW9uIFByaXZhY3lXb3Jrc3BhY2VCb3VuZGFyeSh7IHBhdGgsIGNoaWxkcmVuIH06IHsgcGF0aDogc3RyaW5nOyBjaGlsZHJlbjogUmVhY3ROb2RlIH0pIHsKICB1c2VMYW5nKCk7CiAgY29uc3QgYWN0aXZlID0gdXNlUHJpdmFjeU1vZGUoKTsKICBjb25zdCBibG9ja2VkID0gYWN0aXZlICYmICFBVURJVEVEX1JPVVRFUy5oYXMocGF0aCk7CiAgY29uc3QgY29udGVudCA9IHVzZVJlZjxIVE1MRGl2RWxlbWVudD4obnVsbCk7CiAgY29uc3QgZXhpdCA9IHVzZVJlZjxIVE1MQnV0dG9uRWxlbWVudD4obnVsbCk7CiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIC8vIEEgc2hvcnRjdXQgY2FuIGJlIHByZXNzZWQgd2hpbGUgZm9jdXMgaXMgaW5zaWRlIHRoZSBuZXdseSBpbmVydCByZWdpb24uCiAgICBpZiAoYmxvY2tlZCAmJiB0eXBlb2YgZG9jdW1lbnQgIT09ICJ1bmRlZmluZWQiICYmIGNvbnRlbnQuY3VycmVudD8uY29udGFpbnMoZG9jdW1lbnQuYWN0aXZlRWxlbWVudCkpIHsKICAgICAgZXhpdC5jdXJyZW50Py5mb2N1cyh7IHByZXZlbnRTY3JvbGw6IHRydWUgfSk7CiAgICB9CiAgfSwgW2Jsb2NrZWRdKTsKICByZXR1cm4gPGRpdiBjbGFzc05hbWU9InByaXZhY3ktd29ya3NwYWNlIiBkYXRhLXByaXZhY3ktYmxvY2tlZD17YmxvY2tlZCB8fCB1bmRlZmluZWR9PgogICAgPGRpdiByZWY9e2NvbnRlbnR9IGNsYXNzTmFtZT0icHJpdmFjeS13b3Jrc3BhY2UtY29udGVudCIgaW5lcnQ9e2Jsb2NrZWQgfHwgdW5kZWZpbmVkfSBhcmlhLWhpZGRlbj17YmxvY2tlZCB8fCB1bmRlZmluZWR9PntjaGlsZHJlbn08L2Rpdj4KICAgIHtibG9ja2VkICYmIDxkaXYgY2xhc3NOYW1lPSJwcml2YWN5LXdvcmtzcGFjZS1jb3ZlciI+PGRpdiBjbGFzc05hbWU9InByaXZhY3ktd29ya3NwYWNlLW1lc3NhZ2UiIHJvbGU9InN0YXR1cyI+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIHNpemUtMTIgcGxhY2UtaXRlbXMtY2VudGVyIHJvdW5kZWQtMnhsIGJnLW11dGVkIj48RXllT2ZmIGNsYXNzTmFtZT0ic2l6ZS01IHRleHQtbXV0ZWQtZm9yZWdyb3VuZCIgYXJpYS1oaWRkZW4gLz48L2Rpdj4KICAgICAgPGgyIGNsYXNzTmFtZT0idGV4dC1iYXNlIGZvbnQtc2VtaWJvbGQiPnt0KCLmraTpobXpnaLlkKvmnInnp4Hlr4bkv6Hmga8iKX08L2gyPgogICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57dCgi6YCA5Ye66ZqQ56eB5qih5byP5ZCO5Y+v5p+l55yL5a6M5pW06aG16Z2i44CCIil9PC9wPgogICAgICA8QnV0dG9uIHJlZj17ZXhpdH0gdmFyaWFudD0ib3V0bGluZSIgb25DbGljaz17KCkgPT4gc2V0UHJpdmFjeU1vZGUoZmFsc2UpfT57dCgi6YCA5Ye66ZqQ56eB5qih5byPIil9PC9CdXR0b24+CiAgICA8L2Rpdj48L2Rpdj59CiAgPC9kaXY+Owp9CgovLyBIaWRpbmcgdGhlIG9yaWdpbmFsIGlubGluZSBjb250ZW50IHByZXNlcnZlcyBpdHMgbWVhc3VyZWQgd2lkdGggYW5kIGhlaWdodDsKLy8gcmVwbGFjaW5nIGEgbmFtZSBvciBudW1iZXIgd2l0aCBhc3Rlcmlza3Mgd291bGQgY2hhbmdlIHdyYXBwaW5nIGFuZCBjYXJkIHNpemUuCmV4cG9ydCBmdW5jdGlvbiBQcml2YWN5VGV4dCh7IGNoaWxkcmVuLCBiYWxhbmNlID0gZmFsc2UsIGNsYXNzTmFtZSB9OiB7IGNoaWxkcmVuOiBSZWFjdE5vZGU7IGJhbGFuY2U/OiBib29sZWFuOyBjbGFzc05hbWU/OiBzdHJpbmcgfSkgewogIGNvbnN0IHByaXZhdGVNb2RlID0gdXNlUHJpdmFjeU1vZGUoKTsKICBjb25zdCBoaWRkZW5CYWxhbmNlID0gdXNlSGlkZGVuQmFsYW5jZSgpOwogIGNvbnN0IGhpZGRlbiA9IGJhbGFuY2UgPyBoaWRkZW5CYWxhbmNlIDogcHJpdmF0ZU1vZGU7CiAgcmV0dXJuIDxzcGFuIGNsYXNzTmFtZT17Y24oInByaXZhY3ktdGV4dCIsIGNsYXNzTmFtZSl9IGRhdGEtcHJpdmF0ZT17aGlkZGVuIHx8IHVuZGVmaW5lZH0+CiAgICA8c3BhbiBjbGFzc05hbWU9InByaXZhY3ktdGV4dC1jb250ZW50IiBhcmlhLWhpZGRlbj17aGlkZGVuIHx8IHVuZGVmaW5lZH0+e2NoaWxkcmVufTwvc3Bhbj4KICAgIHtoaWRkZW4gJiYgPHNwYW4gY2xhc3NOYW1lPSJwcml2YWN5LXRleHQtbWFzayIgYXJpYS1sYWJlbD17dChiYWxhbmNlID8gIumakOiXj+enr+WIhiIgOiAi6ZqQ56eB5qih5byPIil9PuKAouKAouKAouKAojwvc3Bhbj59CiAgPC9zcGFuPjsKfQoKZXhwb3J0IGZ1bmN0aW9uIFByaXZhY3lSZWdpb24oeyBjaGlsZHJlbiwgYmFsYW5jZSA9IGZhbHNlLCBjbGFzc05hbWUgfTogeyBjaGlsZHJlbjogUmVhY3ROb2RlOyBiYWxhbmNlPzogYm9vbGVhbjsgY2xhc3NOYW1lPzogc3RyaW5nIH0pIHsKICBjb25zdCBwcml2YXRlTW9kZSA9IHVzZVByaXZhY3lNb2RlKCk7CiAgY29uc3QgaGlkZGVuQmFsYW5jZSA9IHVzZUhpZGRlbkJhbGFuY2UoKTsKICBjb25zdCBoaWRkZW4gPSBiYWxhbmNlID8gaGlkZGVuQmFsYW5jZSA6IHByaXZhdGVNb2RlOwogIHJldHVybiA8ZGl2IGNsYXNzTmFtZT17Y24oInByaXZhY3ktcmVnaW9uIiwgY2xhc3NOYW1lKX0gZGF0YS1wcml2YXRlPXtoaWRkZW4gfHwgdW5kZWZpbmVkfT4KICAgIDxkaXYgY2xhc3NOYW1lPSJwcml2YWN5LXJlZ2lvbi1jb250ZW50IiBpbmVydD17aGlkZGVuIHx8IHVuZGVmaW5lZH0gYXJpYS1oaWRkZW49e2hpZGRlbiB8fCB1bmRlZmluZWR9PntjaGlsZHJlbn08L2Rpdj4KICAgIHtoaWRkZW4gJiYgPGRpdiBjbGFzc05hbWU9InByaXZhY3ktcmVnaW9uLW1hc2siPjxFeWVPZmYgY2xhc3NOYW1lPSJzaXplLTQiIGFyaWEtaGlkZGVuIC8+PHNwYW4+e3QoYmFsYW5jZSA/ICLnp6/liIblt7LpmpDol48iIDogIumakOengeaooeW8jyIpfTwvc3Bhbj48L2Rpdj59CiAgPC9kaXY+Owp9Cg==
+import { useEffect, useRef, type ReactNode } from "react";
+import { Eye, EyeOff, ShieldCheck, UserRound } from "lucide-react";
+import { t, useLang } from "@/lib/i18n";
+import { setPrivacyMode, useHiddenBalance, usePrivacyMode } from "@/stores/privacy";
+import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
+
+export function PrivacyButton({ compact }: { compact: boolean }) {
+  const active = usePrivacyMode();
+  const Icon = active ? EyeOff : Eye;
+  const label = t(active ? "退出隐私模式" : "开启隐私模式");
+  return <Button variant="ghost" size="icon" className={cn("ml-auto size-8 shrink-0", compact && "sm:hidden", active && "bg-sidebar-accent text-primary")}
+    aria-label={label} aria-pressed={active} aria-keyshortcuts="Control+Shift+H Meta+Shift+H"
+    title={label + " · Ctrl / ⌘ + Shift + H"} onClick={() => setPrivacyMode(!active)}><Icon aria-hidden /></Button>;
+}
+
+export function PrivacyProfile({ collapsed }: { collapsed: boolean }) {
+  return <div className="mt-2 flex items-center gap-2 border-t pt-3 text-sm text-muted-foreground">
+    <div className="grid size-10 shrink-0 place-items-center rounded-full bg-muted"><UserRound className="size-5" /></div>
+    <span className={collapsed ? "sm:sr-only" : ""}>{t("匿名用户")}</span>
+  </div>;
+}
+
+export function PrivacyNotice() {
+  const hidden = useHiddenBalance();
+  return <div className="fixed bottom-4 left-1/2 z-40 flex max-w-[calc(100vw-2rem)] -translate-x-1/2 flex-wrap items-center gap-x-2 gap-y-1 rounded-2xl border border-primary/15 bg-card px-3 py-1.5 text-xs text-foreground shadow-lg">
+    <span className="mr-auto inline-flex items-center gap-1.5 font-medium" role="status"><ShieldCheck className="size-4" />{t("隐私模式")}</span>
+    <Button className="h-8 px-2 text-xs" size="sm" variant="ghost" onClick={() => setPrivacyMode(true, !hidden)}>{t(hidden ? "显示积分" : "隐藏积分")}</Button>
+    <Button className="h-8 px-2 text-xs" size="sm" variant="ghost" onClick={() => setPrivacyMode(false)}>{t("退出隐私模式")}</Button>
+  </div>;
+}
+
+// The original content always remains mounted and keeps its exact dimensions.
+// Only audited routes can stay visible while identities and balances are hidden.
+const AUDITED_ROUTES = new Set(["/", "/report", "/diagnostics", "/accounts", "/token-stats", "/credit-stats"]);
+
+export function PrivacyWorkspaceBoundary({ path, children }: { path: string; children: ReactNode }) {
+  useLang();
+  const active = usePrivacyMode();
+  const blocked = active && !AUDITED_ROUTES.has(path);
+  const content = useRef<HTMLDivElement>(null);
+  const exit = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    // A shortcut can be pressed while focus is inside the newly inert region.
+    if (blocked && typeof document !== "undefined" && content.current?.contains(document.activeElement)) {
+      exit.current?.focus({ preventScroll: true });
+    }
+  }, [blocked]);
+  return <div className="privacy-workspace" data-privacy-blocked={blocked || undefined}>
+    <div ref={content} className="privacy-workspace-content" inert={blocked || undefined} aria-hidden={blocked || undefined}>{children}</div>
+    {blocked && <div className="privacy-workspace-cover"><div className="privacy-workspace-message" role="status">
+      <div className="grid size-12 place-items-center rounded-2xl bg-muted"><EyeOff className="size-5 text-muted-foreground" aria-hidden /></div>
+      <h2 className="text-base font-semibold">{t("此页面含有私密信息")}</h2>
+      <p className="text-sm text-muted-foreground">{t("退出隐私模式后可查看完整页面。")}</p>
+      <Button ref={exit} variant="outline" onClick={() => setPrivacyMode(false)}>{t("退出隐私模式")}</Button>
+    </div></div>}
+  </div>;
+}
+
+// Hiding the original inline content preserves its measured width and height;
+// replacing a name or number with asterisks would change wrapping and card size.
+export function PrivacyText({ children, balance = false, className }: { children: ReactNode; balance?: boolean; className?: string }) {
+  const privateMode = usePrivacyMode();
+  const hiddenBalance = useHiddenBalance();
+  const hidden = balance ? hiddenBalance : privateMode;
+  return <span className={cn("privacy-text", className)} data-private={hidden || undefined}>
+    <span className="privacy-text-content" aria-hidden={hidden || undefined}>{children}</span>
+    {hidden && <span className="privacy-text-mask" aria-label={t(balance ? "隐藏积分" : "隐私模式")}>••••</span>}
+  </span>;
+}
+
+export function PrivacyRegion({ children, balance = false, className }: { children: ReactNode; balance?: boolean; className?: string }) {
+  const privateMode = usePrivacyMode();
+  const hiddenBalance = useHiddenBalance();
+  const hidden = balance ? hiddenBalance : privateMode;
+  return <div className={cn("privacy-region", className)} data-private={hidden || undefined}>
+    <div className="privacy-region-content" inert={hidden || undefined} aria-hidden={hidden || undefined}>{children}</div>
+    {hidden && <div className="privacy-region-mask"><EyeOff className="size-4" aria-hidden /><span>{t(balance ? "积分已隐藏" : "隐私模式")}</span></div>}
+  </div>;
+}

@@ -1,1 +1,34 @@
-aW1wb3J0IHR5cGUgeyBSZWFjdE5vZGUgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB0eXBlIHsgTHVjaWRlSWNvbiB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CgppbXBvcnQgeyBDYXJkQ29udGVudCB9IGZyb20gIkAvY29tcG9uZW50cy91aS9jYXJkIjsKCmV4cG9ydCBmdW5jdGlvbiBTdGF0TWV0cmljcyh7IGNoaWxkcmVuIH06IHsgY2hpbGRyZW46IFJlYWN0Tm9kZSB9KSB7CiAgcmV0dXJuICgKICAgIDxDYXJkQ29udGVudCBjbGFzc05hbWU9InN0YXRzLW1ldHJpY3MgbWluLXctMCBwLTAgc206cHktNSBzaG9ydC13aW5kb3c6cHktMiI+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJzdGF0cy1tZXRyaWNzLWdyaWQiPntjaGlsZHJlbn08L2Rpdj4KICAgIDwvQ2FyZENvbnRlbnQ+CiAgKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIFN0YXRNZXRyaWMoeyBpY29uOiBJY29uLCBsYWJlbCwgdmFsdWUgfTogewogIGljb246IEx1Y2lkZUljb247CiAgbGFiZWw6IHN0cmluZzsKICB2YWx1ZTogUmVhY3ROb2RlOwp9KSB7CiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPSJzdGF0LW1ldHJpYyBmbGV4IG1pbi13LTAgZmxleC1jb2wgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHB4LTQgcHktNSB0ZXh0LWNlbnRlciBzbTpweS0zIHNob3J0LXdpbmRvdzpweC0yIHNob3J0LXdpbmRvdzpweS0xIj4KICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggbWF4LXctZnVsbCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgZ2FwLTIgdGV4dC1bMTNweF0gZm9udC1tZWRpdW0gbGVhZGluZy01IHRleHQtbXV0ZWQtZm9yZWdyb3VuZCBzaG9ydC13aW5kb3c6Z2FwLTEuNSI+CiAgICAgICAgPEljb24gY2xhc3NOYW1lPSJzaXplLTQgc2hyaW5rLTAgc3Ryb2tlLVsxLjc1XSIgYXJpYS1oaWRkZW4gLz4KICAgICAgICA8c3BhbiBjbGFzc05hbWU9InRydW5jYXRlIiB0aXRsZT17bGFiZWx9PntsYWJlbH08L3NwYW4+CiAgICAgIDwvZGl2PgogICAgICA8ZGl2CiAgICAgICAgY2xhc3NOYW1lPSJzdGF0LW1ldHJpYy12YWx1ZSBtdC0zIG1heC13LWZ1bGwgZm9udC1zZW1pYm9sZCBsZWFkaW5nLTggdHJhY2tpbmctWy0wLjAyNWVtXSB0ZXh0LWZvcmVncm91bmQgdGFidWxhci1udW1zIHNob3J0LXdpbmRvdzptdC0xIHNob3J0LXdpbmRvdzpsZWFkaW5nLTciCiAgICAgICAgc3R5bGU9e3sgZm9udEZhbWlseTogJyJCcmljb2xhZ2UgR3JvdGVzcXVlIFZhcmlhYmxlIiwgIlNGIFBybyBEaXNwbGF5IiwgdWktc2Fucy1zZXJpZiwgc2Fucy1zZXJpZicgfX0KICAgICAgICB0aXRsZT17dHlwZW9mIHZhbHVlID09PSAic3RyaW5nIiA/IHZhbHVlIDogdW5kZWZpbmVkfQogICAgICA+CiAgICAgICAge3ZhbHVlfQogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogICk7Cn0K
+import type { ReactNode } from "react";
+import type { LucideIcon } from "lucide-react";
+
+import { CardContent } from "@/components/ui/card";
+
+export function StatMetrics({ children }: { children: ReactNode }) {
+  return (
+    <CardContent className="stats-metrics min-w-0 p-0 sm:py-5 short-window:py-2">
+      <div className="stats-metrics-grid">{children}</div>
+    </CardContent>
+  );
+}
+
+export function StatMetric({ icon: Icon, label, value }: {
+  icon: LucideIcon;
+  label: string;
+  value: ReactNode;
+}) {
+  return (
+    <div className="stat-metric flex min-w-0 flex-col items-center justify-center px-4 py-5 text-center sm:py-3 short-window:px-2 short-window:py-1">
+      <div className="flex max-w-full items-center justify-center gap-2 text-[13px] font-medium leading-5 text-muted-foreground short-window:gap-1.5">
+        <Icon className="size-4 shrink-0 stroke-[1.75]" aria-hidden />
+        <span className="truncate" title={label}>{label}</span>
+      </div>
+      <div
+        className="stat-metric-value mt-3 max-w-full font-semibold leading-8 tracking-[-0.025em] text-foreground tabular-nums short-window:mt-1 short-window:leading-7"
+        style={{ fontFamily: '"Bricolage Grotesque Variable", "SF Pro Display", ui-sans-serif, sans-serif' }}
+        title={typeof value === "string" ? value : undefined}
+      >
+        {value}
+      </div>
+    </div>
+  );
+}

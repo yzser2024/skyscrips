@@ -1,1 +1,91 @@
-Ly8hIOaJk+WNsOS4pOS4queJiOacrOeahOOAjOWPr+WvvOWHuuWGheWuueOAjeaJq+aPj+e7k+aenOOAggovLyEKLy8hIGBjYXJnbyBydW4gLS1yZWxlYXNlIC1wIHdiLXN3aXRjaC1jb3JlIC0tZXhhbXBsZSB0cmFuc2Zlcl9zY2FuYAoKdXNlIHdiX3N3aXRjaF9jb3JlOjptb2R1bGVzOjplZGl0aW9uOjpFZGl0aW9uOwp1c2Ugd2Jfc3dpdGNoX2NvcmU6Om1vZHVsZXM6OnRyYW5zZmVyOwoKZm4gbWIobjogdTY0KSAtPiBTdHJpbmcgewogICAgbGV0IGYgPSBuIGFzIGY2NDsKICAgIGlmIGYgPj0gMTAyNC4wICogMTAyNC4wICogMTAyNC4wIHsKICAgICAgICBmb3JtYXQhKCJ7Oi4yfSBHQiIsIGYgLyAxMDI0LjAgLyAxMDI0LjAgLyAxMDI0LjApCiAgICB9IGVsc2UgaWYgZiA+PSAxMDI0LjAgKiAxMDI0LjAgewogICAgICAgIGZvcm1hdCEoIns6LjF9IE1CIiwgZiAvIDEwMjQuMCAvIDEwMjQuMCkKICAgIH0gZWxzZSBpZiBmID49IDEwMjQuMCB7CiAgICAgICAgZm9ybWF0ISgiezouMX0gS0IiLCBmIC8gMTAyNC4wKQogICAgfSBlbHNlIHsKICAgICAgICBmb3JtYXQhKCJ7bn0gQiIpCiAgICB9Cn0KCmZuIG1haW4oKSB7CiAgICBmb3IgZWQgaW4gW0VkaXRpb246OkRvbWVzdGljLCBFZGl0aW9uOjpJbnRlcm5hdGlvbmFsXSB7CiAgICAgICAgbGV0IHYgPSB0cmFuc2Zlcjo6c2Nhbl9leHBvcnRhYmxlKGVkKTsKICAgICAgICBwcmludGxuISgie30iLCAiPSIucmVwZWF0KDcyKSk7CiAgICAgICAgcHJpbnRsbiEoCiAgICAgICAgICAgICJ7fSAgKHt9KSAgdWlkPXt9IiwKICAgICAgICAgICAgdlsiZWRpdGlvbkxhYmVsIl0uYXNfc3RyKCkudW53cmFwX29yKCI/IiksCiAgICAgICAgICAgIHZbImRhdGFEaXIiXS5hc19zdHIoKS51bndyYXBfb3IoIj8iKSwKICAgICAgICAgICAgdlsidWlkIl0uYXNfc3RyKCkudW53cmFwX29yKCIo5pyq55m75b2VKSIpCiAgICAgICAgKTsKCiAgICAgICAgbGV0IHdzID0gdlsid29ya3NwYWNlcyJdLmFzX2FycmF5KCkuY2xvbmVkKCkudW53cmFwX29yX2RlZmF1bHQoKTsKICAgICAgICBwcmludGxuISgKICAgICAgICAgICAgIlxu5bel5L2c5Yy6IHt9IOS4qu+8iOS8muivneaWh+S7tiB7fSDkuKrvvInvvJoiLAogICAgICAgICAgICB2WyJ3b3Jrc3BhY2VDb3VudCJdLmFzX3U2NCgpLnVud3JhcF9vcigwKSwKICAgICAgICAgICAgdlsic2Vzc2lvbkZpbGVzIl0uYXNfdTY0KCkudW53cmFwX29yKDApCiAgICAgICAgKTsKICAgICAgICBmb3IgdyBpbiB3cy5pdGVyKCkudGFrZSg4KSB7CiAgICAgICAgICAgIHByaW50bG4hKAogICAgICAgICAgICAgICAgIiAgIHs6PjV9IOS8muivnSAgezo+MTB9ICB7Oj42fSDmlofku7YgICB7fSIsCiAgICAgICAgICAgICAgICB3WyJzZXNzaW9ucyJdLmFzX3U2NCgpLnVud3JhcF9vcigwKSwKICAgICAgICAgICAgICAgIG1iKHdbImJ5dGVzIl0uYXNfdTY0KCkudW53cmFwX29yKDApKSwKICAgICAgICAgICAgICAgIHdbImZpbGVzIl0uYXNfdTY0KCkudW53cmFwX29yKDApLAogICAgICAgICAgICAgICAgd1sidGl0bGUiXS5hc19zdHIoKS51bndyYXBfb3IoIj8iKQogICAgICAgICAgICApOwogICAgICAgIH0KICAgICAgICBpZiB3cy5sZW4oKSA+IDggewogICAgICAgICAgICBwcmludGxuISgiICAg4oCmIOWPpiB7fSDkuKrlt6XkvZzljLoiLCB3cy5sZW4oKSAtIDgpOwogICAgICAgIH0KCiAgICAgICAgcHJpbnRsbiEoIlxu6YWN572u6aG577yaIik7CiAgICAgICAgZm9yIGMgaW4gdlsiY29uZmlnIl0uYXNfYXJyYXkoKS5jbG9uZWQoKS51bndyYXBfb3JfZGVmYXVsdCgpIHsKICAgICAgICAgICAgbGV0IG9wdCA9IGlmIGNbIm9wdGlvbmFsIl0uYXNfYm9vbCgpLnVud3JhcF9vcihmYWxzZSkgewogICAgICAgICAgICAgICAgIiBb5Y+v6YCJXSIKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICIiCiAgICAgICAgICAgIH07CiAgICAgICAgICAgIHByaW50bG4hKAogICAgICAgICAgICAgICAgIiAgIHs6PDh9IHs6PjEwfSAgezo+Nn0g5paH5Lu2ICAge317fSIsCiAgICAgICAgICAgICAgICBjWyJrZXkiXS5hc19zdHIoKS51bndyYXBfb3IoIj8iKSwKICAgICAgICAgICAgICAgIG1iKGNbImJ5dGVzIl0uYXNfdTY0KCkudW53cmFwX29yKDApKSwKICAgICAgICAgICAgICAgIGNbImZpbGVzIl0uYXNfdTY0KCkudW53cmFwX29yKDApLAogICAgICAgICAgICAgICAgY1sibGFiZWwiXS5hc19zdHIoKS51bndyYXBfb3IoIj8iKSwKICAgICAgICAgICAgICAgIG9wdAogICAgICAgICAgICApOwogICAgICAgIH0KCiAgICAgICAgbGV0IGUgPSAmdlsiZXh0cmFzIl07CiAgICAgICAgcHJpbnRsbiEoIlxu6ZmE5bGe5pWw5o2u77yaIik7CiAgICAgICAgZm9yIGsgaW4gWwogICAgICAgICAgICAiYmxvYnMiLAogICAgICAgICAgICAiZmlsZUhpc3RvcnkiLAogICAgICAgICAgICAidGFza3MiLAogICAgICAgICAgICAiYXJ0aWZhY3RJbmRleCIsCiAgICAgICAgICAgICJ3b3Jrc3BhY2VTbmFwc2hvdHMiLAogICAgICAgIF0gewogICAgICAgICAgICBwcmludGxuISgKICAgICAgICAgICAgICAgICIgICB7OjwyMH0gezo+MTB9ICB7Oj43fSDmlofku7YiLAogICAgICAgICAgICAgICAgaywKICAgICAgICAgICAgICAgIG1iKGVba11bImJ5dGVzIl0uYXNfdTY0KCkudW53cmFwX29yKDApKSwKICAgICAgICAgICAgICAgIGVba11bImZpbGVzIl0uYXNfdTY0KCkudW53cmFwX29yKDApCiAgICAgICAgICAgICk7CiAgICAgICAgfQogICAgICAgIHByaW50bG4hKAogICAgICAgICAgICAiICAgezo8MjB9IHs6PjEwfSIsCiAgICAgICAgICAgICJkYXRhYmFzZSIsCiAgICAgICAgICAgIG1iKGVbImRhdGFiYXNlIl1bImJ5dGVzIl0uYXNfdTY0KCkudW53cmFwX29yKDApKQogICAgICAgICk7CiAgICAgICAgcHJpbnRsbiEoKTsKICAgIH0KfQo=
+//! 打印两个版本的「可导出内容」扫描结果。
+//!
+//! `cargo run --release -p wb-switch-core --example transfer_scan`
+
+use wb_switch_core::modules::edition::Edition;
+use wb_switch_core::modules::transfer;
+
+fn mb(n: u64) -> String {
+    let f = n as f64;
+    if f >= 1024.0 * 1024.0 * 1024.0 {
+        format!("{:.2} GB", f / 1024.0 / 1024.0 / 1024.0)
+    } else if f >= 1024.0 * 1024.0 {
+        format!("{:.1} MB", f / 1024.0 / 1024.0)
+    } else if f >= 1024.0 {
+        format!("{:.1} KB", f / 1024.0)
+    } else {
+        format!("{n} B")
+    }
+}
+
+fn main() {
+    for ed in [Edition::Domestic, Edition::International] {
+        let v = transfer::scan_exportable(ed);
+        println!("{}", "=".repeat(72));
+        println!(
+            "{}  ({})  uid={}",
+            v["editionLabel"].as_str().unwrap_or("?"),
+            v["dataDir"].as_str().unwrap_or("?"),
+            v["uid"].as_str().unwrap_or("(未登录)")
+        );
+
+        let ws = v["workspaces"].as_array().cloned().unwrap_or_default();
+        println!(
+            "\n工作区 {} 个（会话文件 {} 个）：",
+            v["workspaceCount"].as_u64().unwrap_or(0),
+            v["sessionFiles"].as_u64().unwrap_or(0)
+        );
+        for w in ws.iter().take(8) {
+            println!(
+                "   {:>5} 会话  {:>10}  {:>6} 文件   {}",
+                w["sessions"].as_u64().unwrap_or(0),
+                mb(w["bytes"].as_u64().unwrap_or(0)),
+                w["files"].as_u64().unwrap_or(0),
+                w["title"].as_str().unwrap_or("?")
+            );
+        }
+        if ws.len() > 8 {
+            println!("   … 另 {} 个工作区", ws.len() - 8);
+        }
+
+        println!("\n配置项：");
+        for c in v["config"].as_array().cloned().unwrap_or_default() {
+            let opt = if c["optional"].as_bool().unwrap_or(false) {
+                " [可选]"
+            } else {
+                ""
+            };
+            println!(
+                "   {:<8} {:>10}  {:>6} 文件   {}{}",
+                c["key"].as_str().unwrap_or("?"),
+                mb(c["bytes"].as_u64().unwrap_or(0)),
+                c["files"].as_u64().unwrap_or(0),
+                c["label"].as_str().unwrap_or("?"),
+                opt
+            );
+        }
+
+        let e = &v["extras"];
+        println!("\n附属数据：");
+        for k in [
+            "blobs",
+            "fileHistory",
+            "tasks",
+            "artifactIndex",
+            "workspaceSnapshots",
+        ] {
+            println!(
+                "   {:<20} {:>10}  {:>7} 文件",
+                k,
+                mb(e[k]["bytes"].as_u64().unwrap_or(0)),
+                e[k]["files"].as_u64().unwrap_or(0)
+            );
+        }
+        println!(
+            "   {:<20} {:>10}",
+            "database",
+            mb(e["database"]["bytes"].as_u64().unwrap_or(0))
+        );
+        println!();
+    }
+}

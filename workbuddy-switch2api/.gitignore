@@ -1,1 +1,63 @@
-IyBMb2dzCmxvZ3MKKi5sb2cKbnBtLWRlYnVnLmxvZyoKeWFybi1kZWJ1Zy5sb2cqCnlhcm4tZXJyb3IubG9nKgpwbnBtLWRlYnVnLmxvZyoKbGVybmEtZGVidWcubG9nKgoKbm9kZV9tb2R1bGVzCmRpc3QKZGlzdC1zc3IKKi5sb2NhbAoKIyBSdXN0IC8gVGF1cmkg5p6E5bu65Lqn54mp77yId29ya3NwYWNlIHRhcmdldO+8iQp0YXJnZXQvCnNyYy10YXVyaS90YXJnZXQvCgojIG5wbSDljIUgcG9zdGluc3RhbGwg5LiL6L2955qE5bmz5Y+w5LqM6L+b5Yi2Cm5wbS9iaW4vd2Itc3dpdGNoLSoKCiMg5pys5Zyw6L+Q6KGM5pe25pWw5o2uCmFjY291bnRzLmpzb24KYmFja3Vwcy8KCiMgRWRpdG9yIGRpcmVjdG9yaWVzIGFuZCBmaWxlcwoudnNjb2RlLyoKIS52c2NvZGUvZXh0ZW5zaW9ucy5qc29uCi5pZGVhCi5EU19TdG9yZQoqLnN1bwoqLm50dnMqCioubmpzcHJvagoqLnNsbgoqLnN3PwpucG0vcGxhdGZvcm0vKi9iaW4vCgojIOS4quS6uuW8gOWPkeW3peS9nOa1ge+8iHRyZWxsaXPvvIkKLnRyZWxsaXMvCgojIEFJIOW3peWFt+acrOWcsOmFjee9rgouY29kZWJ1ZGR5LwouY3Vyc29yLwouYWdlbnRzLwouY29kZXgvCi5ncm9rLwovLndvcmtidWRkeS8KCiMg5o2i5Zu+5qCH5pe25L+d5a2Y55qE5Y6f5aeL57Sg5p2Q5aSH5Lu977yI5pys5Zyw55So77yM5LiN5YWl5bqT77yJCmljb25zLW9yaWdpbmFsLwoKIyDmnKzmnLrkuJPnlKjnmoTkuIDplK7mnoTlu7rohJrmnKzvvIjph4zpnaLlhpnmrbvkuobmnKzmnLrot6/lvoTvvIzkuI3lhaXlupPvvIkKYnVpbGQtYW5kLWRlcGxveS5iYXQKCiMg5p6E5bu65YmN56uv5pe26KKr5pS55ZCN56e76LWw55qE5Li05pe2IGRpc3TvvIjliKDpmaTmi6bmiKrlmajnu5XooYzkuqfnianvvIzop4HmnoTlu7ror7TmmI7vvIkKZGlzdC0qCmRpc3QuYmFrLSoKCiMg5aSH5Lu9IGRpc3Qg55So55qE55uu5b2V77yI6K+v5o+Q5Lqk6L+H5LiA5qyh77yJCmRpc3QucmVsZWFzZS8KCiMgR2l0IHdvcmt0cmVlcyBjcmVhdGVkIGxvY2FsbHkKLndvcmt0cmVlcy8K
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Rust / Tauri 构建产物（workspace target）
+target/
+src-tauri/target/
+
+# npm 包 postinstall 下载的平台二进制
+npm/bin/wb-switch-*
+
+# 本地运行时数据
+accounts.json
+backups/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+npm/platform/*/bin/
+
+# 个人开发工作流（trellis）
+.trellis/
+
+# AI 工具本地配置
+.codebuddy/
+.cursor/
+.agents/
+.codex/
+.grok/
+/.workbuddy/
+
+# 换图标时保存的原始素材备份（本地用，不入库）
+icons-original/
+
+# 本机专用的一键构建脚本（里面写死了本机路径，不入库）
+build-and-deploy.bat
+
+# 构建前端时被改名移走的临时 dist（删除拦截器绕行产物，见构建说明）
+dist-*
+dist.bak-*
+
+# 备份 dist 用的目录（误提交过一次）
+dist.release/
+
+# Git worktrees created locally
+.worktrees/

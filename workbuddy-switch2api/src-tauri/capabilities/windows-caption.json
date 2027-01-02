@@ -1,1 +1,12 @@
-ewogICIkc2NoZW1hIjogIi4uL2dlbi9zY2hlbWFzL2Rlc2t0b3Atc2NoZW1hLmpzb24iLAogICJpZGVudGlmaWVyIjogIndpbmRvd3MtY2FwdGlvbiIsCiAgIndpbmRvd3MiOiBbIm1haW4iXSwKICAicGxhdGZvcm1zIjogWyJ3aW5kb3dzIl0sCiAgInBlcm1pc3Npb25zIjogWwogICAgImNvcmU6d2luZG93OmFsbG93LXNldC1kZWNvcmF0aW9ucyIsCiAgICAiY29yZTp3aW5kb3c6YWxsb3ctbWluaW1pemUiLAogICAgImNvcmU6d2luZG93OmFsbG93LXRvZ2dsZS1tYXhpbWl6ZSIsCiAgICAiY29yZTp3aW5kb3c6YWxsb3ctY2xvc2UiCiAgXQp9Cg==
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "windows-caption",
+  "windows": ["main"],
+  "platforms": ["windows"],
+  "permissions": [
+    "core:window:allow-set-decorations",
+    "core:window:allow-minimize",
+    "core:window:allow-toggle-maximize",
+    "core:window:allow-close"
+  ]
+}

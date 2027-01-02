@@ -1,1 +1,216 @@
-Ly8hIOaMieeJiOacrOaOp+WItiBXb3JrQnVkZHkgLyBXb3JrQnVkZHlBSSDmoYzpnaLlrqLmiLfnq6/ov5vnqIvjgIIKLy8hCi8vISAqKuS4uuS7gOS5iOS4jeaUuSBgcHJvY2Vzcy5yc2AqKu+8mumCo+i+ueaVtOWll+mAu+i+ke+8iOeql+WPo+aemuS4vuOAgeWGheW1jCBQb3dlclNoZWxsIOiEmuacrOOAgQovLyEgZXhlIOi3r+W+hOe8k+WtmOOAgW1hY09TIGJ1bmRsZSBpZCAvIG9zYXNjcmlwdO+8iemDvea3seW6pue7keWumuOAjOWbveWGheeJiCBXb3JrQnVkZHnjgI3ov5nkuIDkuKrlkI3lrZfvvIwKLy8hIGAiV29ya0J1ZGR5LmV4ZSJgIOaVo+iQveWcqOWNgeWHoOWkhOOAguWFqOmHj+WPguaVsOWMluaUtuebiuS4jeWkp+OAgeWbnuW9kumjjumZqemrmOOAggovLyEKLy8hIOi/memHjOWPquWunueOsOWbvemZheeJiOecn+ato+mcgOimgeeahOWbm+S7tuS6i++8muaJviBleGUgLyDmn6XmmK/lkKblnKjot5EgLyDlhbMgLyDlvIDjgIIKLy8hIOiHquWMheWQq++8jOS4jeaUueWKqOS7u+S9leeOsOacieWHveaVsOOAggoKdXNlIHN0ZDo6cGF0aDo6UGF0aEJ1ZjsKdXNlIHN0ZDo6cHJvY2Vzczo6e0NvbW1hbmQsIFN0ZGlvfTsKCnVzZSBjcmF0ZTo6bW9kdWxlczo6ZWRpdGlvbjo6RWRpdGlvbjsKCi8vLyDlkITniYjmnKznmoTlrqLmiLfnq6/lj6/miafooYzmlofku7blkI3vvIjnsr7noa7ljLnphY3nlKjvvIzkuI3og73nlKjlrZDkuLLvvInjgIIKcHViIGZuIGV4ZV9uYW1lKGVkaXRpb246IEVkaXRpb24pIC0+ICYnc3RhdGljIHN0ciB7CiAgICBtYXRjaCBlZGl0aW9uIHsKICAgICAgICBFZGl0aW9uOjpEb21lc3RpYyA9PiAiV29ya0J1ZGR5LmV4ZSIsCiAgICAgICAgRWRpdGlvbjo6SW50ZXJuYXRpb25hbCA9PiAiV29ya0J1ZGR5QUkuZXhlIiwKICAgIH0KfQoKLy8vIOaXoOaOp+WItuWPsOeql+WPo+agh+W/l+OAguacrCBBcHAg5pivIEdVSSDnqIvluo/vvIzosIMgdGFza2xpc3QgLyB0YXNra2lsbCDml7bliKvpl6rpu5HmoYbjgIIKI1tjZmcodGFyZ2V0X29zID0gIndpbmRvd3MiKV0KY29uc3QgQ1JFQVRFX05PX1dJTkRPVzogdTMyID0gMHgwODAwXzAwMDA7CgojW2NmZyh0YXJnZXRfb3MgPSAid2luZG93cyIpXQpmbiBoaWRkZW4oY21kOiAmbXV0IENvbW1hbmQpIC0+ICZtdXQgQ29tbWFuZCB7CiAgICB1c2Ugc3RkOjpvczo6d2luZG93czo6cHJvY2Vzczo6Q29tbWFuZEV4dDsKICAgIGNtZC5jcmVhdGlvbl9mbGFncyhDUkVBVEVfTk9fV0lORE9XKQp9CgovLy8g5Zyo5YCZ6YCJ5a6J6KOF55uu5b2V6YeM5om+5a6i5oi356uvIGV4ZeOAggovLy8KLy8vIOWunua1i+acrOacuuS4pOS4quWuouaIt+err+mDveWcqCBgRjpcQWRvYmVBbGxcPFdvcmtCdWRkeXxXb3JrQnVkZHlBST5cYO+8jAovLy8g5Lmf6KaG55uWIGAlTE9DQUxBUFBEQVRBJVxQcm9ncmFtc1xgIOi/meenjeW4uOingeijheazleOAggpwdWIgZm4gZmluZF9jbGllbnRfZXhlKGVkaXRpb246IEVkaXRpb24pIC0+IE9wdGlvbjxQYXRoQnVmPiB7CiAgICBsZXQgbmFtZSA9IGV4ZV9uYW1lKGVkaXRpb24pOwogICAgbGV0IG11dCBkaXJzOiBWZWM8UGF0aEJ1Zj4gPSBWZWM6Om5ldygpOwoKICAgIGlmIGxldCBPayhsb2NhbCkgPSBzdGQ6OmVudjo6dmFyKCJMT0NBTEFQUERBVEEiKSB7CiAgICAgICAgbGV0IGJhc2UgPSBQYXRoQnVmOjpmcm9tKCZsb2NhbCk7CiAgICAgICAgZGlycy5wdXNoKGJhc2Uuam9pbigiUHJvZ3JhbXMiKS5qb2luKGVkaXRpb24ucHJvY2Vzc19uYW1lKCkpKTsKICAgICAgICBkaXJzLnB1c2goYmFzZS5qb2luKGVkaXRpb24ucHJvY2Vzc19uYW1lKCkpKTsKICAgIH0KICAgIC8vIOacrOacuuWunumZheaDheWGte+8muijheWcqCBGOlxBZG9iZUFsbCDkuIvvvJvlhbblroPnm5jnrKbkuZ/miavkuIDpgY3jgIIKICAgIGZvciBsZXR0ZXIgaW4gWyJDIiwgIkQiLCAiRSIsICJGIiwgIkciXSB7CiAgICAgICAgbGV0IHJvb3QgPSBQYXRoQnVmOjpmcm9tKGZvcm1hdCEoIntsZXR0ZXJ9OlxcIikpOwogICAgICAgIGlmICFyb290LmV4aXN0cygpIHsKICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgfQogICAgICAgIGRpcnMucHVzaChyb290LmpvaW4oIkFkb2JlQWxsIikuam9pbihlZGl0aW9uLnByb2Nlc3NfbmFtZSgpKSk7CiAgICAgICAgZGlycy5wdXNoKHJvb3Quam9pbihlZGl0aW9uLnByb2Nlc3NfbmFtZSgpKSk7CiAgICB9CgogICAgZm9yIGRpciBpbiBkaXJzIHsKICAgICAgICBsZXQgY2FuZGlkYXRlID0gZGlyLmpvaW4obmFtZSk7CiAgICAgICAgaWYgY2FuZGlkYXRlLmlzX2ZpbGUoKSB7CiAgICAgICAgICAgIHJldHVybiBTb21lKGNhbmRpZGF0ZSk7CiAgICAgICAgfQogICAgfQogICAgTm9uZQp9CgovLy8g5a6i5oi356uv5piv5ZCm5Zyo6L+Q6KGM44CCCi8vLwovLy8g55SoIGB0YXNrbGlzdGAg55qE6ZWc5YOP5ZCNKirnsr7noa4qKuavlOWvue+8mmBXb3JrQnVkZHlBSS5leGVgIOeahOWJjee8gOWQqyBgV29ya0J1ZGR5YO+8jAovLy8g55So5a2Q5Liy5Yy56YWN5Lya5oqK5Zu96ZmF54mI6K+v5Yik5oiQ5Zu95YaF54mI44CCCnB1YiBmbiBpc19ydW5uaW5nKGVkaXRpb246IEVkaXRpb24pIC0+IGJvb2wgewogICAgI1tjZmcodGFyZ2V0X29zID0gIndpbmRvd3MiKV0KICAgIHsKICAgICAgICBsZXQgbmFtZSA9IGV4ZV9uYW1lKGVkaXRpb24pOwogICAgICAgIGxldCBtdXQgY21kID0gQ29tbWFuZDo6bmV3KCJ0YXNrbGlzdCIpOwogICAgICAgIGNtZC5hcmdzKFsiL0ZJIiwgJmZvcm1hdCEoIklNQUdFTkFNRSBlcSB7bmFtZX0iKSwgIi9GTyIsICJDU1YiLCAiL05IIl0pOwogICAgICAgIGxldCBvdXQgPSBtYXRjaCBoaWRkZW4oJm11dCBjbWQpLm91dHB1dCgpIHsKICAgICAgICAgICAgT2sobykgPT4gbywKICAgICAgICAgICAgLy8g5p+l5LiN5Yiw5bCx6K6k5Li65rKh5Zyo6LeR77yM6YG/5YWN5Zug5Li65p+l6K+i5aSx6LSl6ICM5oqK55So5oi35oyh5Zyo6Zeo5aSW44CCCiAgICAgICAgICAgIEVycihfKSA9PiByZXR1cm4gZmFsc2UsCiAgICAgICAgfTsKICAgICAgICBsZXQgdGV4dCA9IFN0cmluZzo6ZnJvbV91dGY4X2xvc3N5KCZvdXQuc3Rkb3V0KS50b19hc2NpaV9sb3dlcmNhc2UoKTsKICAgICAgICAvLyBDU1Yg5q+P6KGM5b2i5aaCIGAiV29ya0J1ZGR5QUkuZXhlIiwiMTIzNCIsLi4uYO+8m+eyvuehruavlOWvueesrOS4gOWIl+OAggogICAgICAgIHRleHQubGluZXMoKS5hbnkofGxpbmV8IHsKICAgICAgICAgICAgbGluZS5zcGxpdCgiXCIsXCIiKQogICAgICAgICAgICAgICAgLm5leHQoKQogICAgICAgICAgICAgICAgLm1hcCh8Zmlyc3R8IGZpcnN0LnRyaW1fc3RhcnRfbWF0Y2hlcygnIicpLmVxX2lnbm9yZV9hc2NpaV9jYXNlKG5hbWUpKQogICAgICAgICAgICAgICAgLnVud3JhcF9vcihmYWxzZSkKICAgICAgICB9KQogICAgfQogICAgI1tjZmcobm90KHRhcmdldF9vcyA9ICJ3aW5kb3dzIikpXQogICAgewogICAgICAgIGxldCBfID0gZWRpdGlvbjsKICAgICAgICBmYWxzZQogICAgfQp9CgovLy8g5YWz6Zet5a6i5oi356uv77ya5YWI5LiN5bimIGAvRmAg6K6p56qX5Y+j5pS25Yiw5YWz6Zet5L+h5Y+377yM6LaF5pe25YaN5by65p2A44CCCi8vLwovLy8g5LiOIGBwcm9jZXNzLnJzYCDnmoTlm73lhoXniYjmtYHnqIvnm7jmr5Tov5nmmK/nroDljJbniYjvvIjkuI3lgZrnqpflj6Pmtojmga/mnprkuL7vvInvvIwKLy8vIOWvueWbvemZheeJiOWkn+eUqO+8m+Wksei0peaXtuS8mui/lOWbnuaYjuehrumUmeivr+iuqeeUqOaIt+aJi+WKqOWFs+mXreOAggpwdWIgZm4gY2xvc2UoZWRpdGlvbjogRWRpdGlvbiwgdGltZW91dF9zZWNzOiBpNjQpIC0+IFJlc3VsdDwoKSwgU3RyaW5nPiB7CiAgICAjW2NmZyh0YXJnZXRfb3MgPSAid2luZG93cyIpXQogICAgewogICAgICAgIGxldCBuYW1lID0gZXhlX25hbWUoZWRpdGlvbik7CiAgICAgICAgaWYgIWlzX3J1bm5pbmcoZWRpdGlvbikgewogICAgICAgICAgICByZXR1cm4gT2soKCkpOwogICAgICAgIH0KCiAgICAgICAgLy8gMSkg5YWI6K+V5rip5ZKM5YWz6ZetCiAgICAgICAgbGV0IG11dCBncmFjZWZ1bCA9IENvbW1hbmQ6Om5ldygidGFza2tpbGwiKTsKICAgICAgICBncmFjZWZ1bC5hcmdzKFsiL0lNIiwgbmFtZSwgIi9UIl0pOwogICAgICAgIGxldCBfID0gaGlkZGVuKCZtdXQgZ3JhY2VmdWwpLm91dHB1dCgpOwoKICAgICAgICBpZiB3YWl0X2dvbmUoZWRpdGlvbiwgdGltZW91dF9zZWNzIGFzIGY2NCkgewogICAgICAgICAgICByZXR1cm4gT2soKCkpOwogICAgICAgIH0KCiAgICAgICAgLy8gMikg6LaF5pe25YiZ5by65p2ACiAgICAgICAgZXByaW50bG4hKCJbY2xpZW50LWN0bF0ge25hbWV9IOa4qeWSjOWFs+mXrei2heaXtu+8jOW8uuWItue7k+adnyIpOwogICAgICAgIGxldCBtdXQgZm9yY2UgPSBDb21tYW5kOjpuZXcoInRhc2traWxsIik7CiAgICAgICAgZm9yY2UuYXJncyhbIi9JTSIsIG5hbWUsICIvVCIsICIvRiJdKTsKICAgICAgICBsZXQgXyA9IGhpZGRlbigmbXV0IGZvcmNlKS5vdXRwdXQoKTsKCiAgICAgICAgaWYgd2FpdF9nb25lKGVkaXRpb24sIHRpbWVvdXRfc2VjcyBhcyBmNjQpIHsKICAgICAgICAgICAgT2soKCkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgRXJyKGZvcm1hdCEoCiAgICAgICAgICAgICAgICAi5peg5rOV5YWz6ZetIHt977yM6K+35omL5Yqo5a6M5YWo6YCA5Ye65ZCO6YeN6K+VIiwKICAgICAgICAgICAgICAgIGVkaXRpb24ucHJvY2Vzc19uYW1lKCkKICAgICAgICAgICAgKSkKICAgICAgICB9CiAgICB9CiAgICAjW2NmZyhub3QodGFyZ2V0X29zID0gIndpbmRvd3MiKSldCiAgICB7CiAgICAgICAgbGV0IF8gPSAoZWRpdGlvbiwgdGltZW91dF9zZWNzKTsKICAgICAgICBPaygoKSkKICAgIH0KfQoKLy8vIOi9ruivouetieW+hei/m+eoi+a2iOWkseOAggovLy8KLy8vIOKaoO+4jyAqKuW/hemhu+aMgiBgI1tjZmcodGFyZ2V0X29zID0gIndpbmRvd3MiKV1gKirvvJrlroPlj6rooqsgYGNsb3NlKClgIOeahCBXaW5kb3dzIOWIhuaUr+iwg+eUqO+8jAovLy8g5ZyoIExpbnV4IC8gbWFjT1Mg5LiK5pivIGRlYWQgY29kZe+8jOiAjCBDSSDluKYgYC1EIHdhcm5pbmdzYCDih5Ig6Z2eIFdpbmRvd3Mg5bmz5Y+w5p6E5bu655u05o6l5aSx6LSlCi8vLyDvvIh2MC42LjAg56ys5LiA5qyh5omTIHRhZyDlsLHmmK/ov5nkuYjmjILnmoTvvIzkuInkuKrlubPlj7DlhajnuqLvvInjgIIKI1tjZmcodGFyZ2V0X29zID0gIndpbmRvd3MiKV0KZm4gd2FpdF9nb25lKGVkaXRpb246IEVkaXRpb24sIHRpbWVvdXRfc2VjczogZjY0KSAtPiBib29sIHsKICAgIGxldCBkZWFkbGluZSA9IHN0ZDo6dGltZTo6SW5zdGFudDo6bm93KCkgKyBzdGQ6OnRpbWU6OkR1cmF0aW9uOjpmcm9tX3NlY3NfZjY0KHRpbWVvdXRfc2Vjcyk7CiAgICB3aGlsZSBzdGQ6OnRpbWU6Okluc3RhbnQ6Om5vdygpIDwgZGVhZGxpbmUgewogICAgICAgIGlmICFpc19ydW5uaW5nKGVkaXRpb24pIHsKICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgfQogICAgICAgIHN0ZDo6dGhyZWFkOjpzbGVlcChzdGQ6OnRpbWU6OkR1cmF0aW9uOjpmcm9tX21pbGxpcyg1MDApKTsKICAgIH0KICAgICFpc19ydW5uaW5nKGVkaXRpb24pCn0KCi8vLyDlkK/liqjlrqLmiLfnq6/vvIjlkI7lj7DohLHnprvvvIzkuI3pmLvloZ7vvInjgIIKcHViIGZuIGxhdW5jaChlZGl0aW9uOiBFZGl0aW9uKSAtPiBSZXN1bHQ8KCksIFN0cmluZz4gewogICAgbGV0IGV4ZSA9IGZpbmRfY2xpZW50X2V4ZShlZGl0aW9uKS5va19vcl9lbHNlKHx8IHsKICAgICAgICBmb3JtYXQhKAogICAgICAgICAgICAi5pyq5om+5YiwIHt9IOeoi+W6j+OAguivt+WFiOaJi+WKqOaJk+W8gOS4gOasoe+8jOaIluehruiupOW3suWuieijheOAgiIsCiAgICAgICAgICAgIGVkaXRpb24ucHJvY2Vzc19uYW1lKCkKICAgICAgICApCiAgICB9KT87CgogICAgI1tjZmcodGFyZ2V0X29zID0gIndpbmRvd3MiKV0KICAgIHsKICAgICAgICBoaWRkZW4oJm11dCBDb21tYW5kOjpuZXcoJmV4ZSkpCiAgICAgICAgICAgIC5zdGRvdXQoU3RkaW86Om51bGwoKSkKICAgICAgICAgICAgLnN0ZGVycihTdGRpbzo6bnVsbCgpKQogICAgICAgICAgICAuc3Bhd24oKQogICAgICAgICAgICAubWFwX2Vycih8ZXwgZm9ybWF0ISgi5ZCv5YqoIHt9IOWksei0pToge2V9IiwgZXhlLmRpc3BsYXkoKSkpPzsKICAgIH0KICAgICNbY2ZnKG5vdCh0YXJnZXRfb3MgPSAid2luZG93cyIpKV0KICAgIHsKICAgICAgICBDb21tYW5kOjpuZXcoJmV4ZSkKICAgICAgICAgICAgLnN0ZG91dChTdGRpbzo6bnVsbCgpKQogICAgICAgICAgICAuc3RkZXJyKFN0ZGlvOjpudWxsKCkpCiAgICAgICAgICAgIC5zcGF3bigpCiAgICAgICAgICAgIC5tYXBfZXJyKHxlfCBmb3JtYXQhKCLlkK/liqgge30g5aSx6LSlOiB7ZX0iLCBleGUuZGlzcGxheSgpKSk/OwogICAgfQogICAgT2soKCkpCn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIGV4ZV9uYW1lc19hcmVfZGlzdGluY3RfYW5kX2V4YWN0KCkgewogICAgICAgIGFzc2VydF9lcSEoZXhlX25hbWUoRWRpdGlvbjo6RG9tZXN0aWMpLCAiV29ya0J1ZGR5LmV4ZSIpOwogICAgICAgIGFzc2VydF9lcSEoZXhlX25hbWUoRWRpdGlvbjo6SW50ZXJuYXRpb25hbCksICJXb3JrQnVkZHlBSS5leGUiKTsKICAgICAgICAvLyDlhbPplK7vvJrlm73pmYXniYjplZzlg4/lkI3kuI3og73ooqvlrZDkuLLljLnphY3or6/liKTmiJDlm73lhoXniYgKICAgICAgICBhc3NlcnQhKCFleGVfbmFtZShFZGl0aW9uOjpJbnRlcm5hdGlvbmFsKS5jb250YWlucyhleGVfbmFtZShFZGl0aW9uOjpEb21lc3RpYykpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBmaW5kX2NsaWVudF9leGVfcmV0dXJuc19leGVfb3Jfbm9uZSgpIHsKICAgICAgICAvLyDmnKzmnLrkuKTkuKrlrqLmiLfnq6/pg73oo4XkuobvvIzkvYbmjaLmnLrlmajkuI3or6XlpLHotKXvvIzmiYDku6Xlj6rmlq3oqIAi5om+5Yiw5bCx5pivIGV4ZSLjgIIKICAgICAgICBmb3IgZSBpbiBFZGl0aW9uOjpBTEwgewogICAgICAgICAgICBpZiBsZXQgU29tZShwKSA9IGZpbmRfY2xpZW50X2V4ZShlKSB7CiAgICAgICAgICAgICAgICBhc3NlcnQhKHAuaXNfZmlsZSgpLCAie3A6P30g5LiN5a2Y5ZyoIik7CiAgICAgICAgICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICAgICAgICAgIHAuZmlsZV9uYW1lKCkudW53cmFwKCkudG9fc3RyaW5nX2xvc3N5KCkudG9fYXNjaWlfbG93ZXJjYXNlKCksCiAgICAgICAgICAgICAgICAgICAgZXhlX25hbWUoZSkudG9fYXNjaWlfbG93ZXJjYXNlKCkKICAgICAgICAgICAgICAgICk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gaXNfcnVubmluZ19kb2VzX25vdF9wYW5pYygpIHsKICAgICAgICBmb3IgZSBpbiBFZGl0aW9uOjpBTEwgewogICAgICAgICAgICBsZXQgXyA9IGlzX3J1bm5pbmcoZSk7CiAgICAgICAgfQogICAgfQp9Cg==
+//! 按版本控制 WorkBuddy / WorkBuddyAI 桌面客户端进程。
+//!
+//! **为什么不改 `process.rs`**：那边整套逻辑（窗口枚举、内嵌 PowerShell 脚本、
+//! exe 路径缓存、macOS bundle id / osascript）都深度绑定「国内版 WorkBuddy」这一个名字，
+//! `"WorkBuddy.exe"` 散落在十几处。全量参数化收益不大、回归风险高。
+//!
+//! 这里只实现国际版真正需要的四件事：找 exe / 查是否在跑 / 关 / 开。
+//! 自包含，不改动任何现有函数。
+
+use std::path::PathBuf;
+use std::process::{Command, Stdio};
+
+use crate::modules::edition::Edition;
+
+/// 各版本的客户端可执行文件名（精确匹配用，不能用子串）。
+pub fn exe_name(edition: Edition) -> &'static str {
+    match edition {
+        Edition::Domestic => "WorkBuddy.exe",
+        Edition::International => "WorkBuddyAI.exe",
+    }
+}
+
+/// 无控制台窗口标志。本 App 是 GUI 程序，调 tasklist / taskkill 时别闪黑框。
+#[cfg(target_os = "windows")]
+const CREATE_NO_WINDOW: u32 = 0x0800_0000;
+
+#[cfg(target_os = "windows")]
+fn hidden(cmd: &mut Command) -> &mut Command {
+    use std::os::windows::process::CommandExt;
+    cmd.creation_flags(CREATE_NO_WINDOW)
+}
+
+/// 在候选安装目录里找客户端 exe。
+///
+/// 实测本机两个客户端都在 `F:\AdobeAll\<WorkBuddy|WorkBuddyAI>\`，
+/// 也覆盖 `%LOCALAPPDATA%\Programs\` 这种常见装法。
+pub fn find_client_exe(edition: Edition) -> Option<PathBuf> {
+    let name = exe_name(edition);
+    let mut dirs: Vec<PathBuf> = Vec::new();
+
+    if let Ok(local) = std::env::var("LOCALAPPDATA") {
+        let base = PathBuf::from(&local);
+        dirs.push(base.join("Programs").join(edition.process_name()));
+        dirs.push(base.join(edition.process_name()));
+    }
+    // 本机实际情况：装在 F:\AdobeAll 下；其它盘符也扫一遍。
+    for letter in ["C", "D", "E", "F", "G"] {
+        let root = PathBuf::from(format!("{letter}:\\"));
+        if !root.exists() {
+            continue;
+        }
+        dirs.push(root.join("AdobeAll").join(edition.process_name()));
+        dirs.push(root.join(edition.process_name()));
+    }
+
+    for dir in dirs {
+        let candidate = dir.join(name);
+        if candidate.is_file() {
+            return Some(candidate);
+        }
+    }
+    None
+}
+
+/// 客户端是否在运行。
+///
+/// 用 `tasklist` 的镜像名**精确**比对：`WorkBuddyAI.exe` 的前缀含 `WorkBuddy`，
+/// 用子串匹配会把国际版误判成国内版。
+pub fn is_running(edition: Edition) -> bool {
+    #[cfg(target_os = "windows")]
+    {
+        let name = exe_name(edition);
+        let mut cmd = Command::new("tasklist");
+        cmd.args(["/FI", &format!("IMAGENAME eq {name}"), "/FO", "CSV", "/NH"]);
+        let out = match hidden(&mut cmd).output() {
+            Ok(o) => o,
+            // 查不到就认为没在跑，避免因为查询失败而把用户挡在门外。
+            Err(_) => return false,
+        };
+        let text = String::from_utf8_lossy(&out.stdout).to_ascii_lowercase();
+        // CSV 每行形如 `"WorkBuddyAI.exe","1234",...`；精确比对第一列。
+        text.lines().any(|line| {
+            line.split("\",\"")
+                .next()
+                .map(|first| first.trim_start_matches('"').eq_ignore_ascii_case(name))
+                .unwrap_or(false)
+        })
+    }
+    #[cfg(not(target_os = "windows"))]
+    {
+        let _ = edition;
+        false
+    }
+}
+
+/// 关闭客户端：先不带 `/F` 让窗口收到关闭信号，超时再强杀。
+///
+/// 与 `process.rs` 的国内版流程相比这是简化版（不做窗口消息枚举），
+/// 对国际版够用；失败时会返回明确错误让用户手动关闭。
+pub fn close(edition: Edition, timeout_secs: i64) -> Result<(), String> {
+    #[cfg(target_os = "windows")]
+    {
+        let name = exe_name(edition);
+        if !is_running(edition) {
+            return Ok(());
+        }
+
+        // 1) 先试温和关闭
+        let mut graceful = Command::new("taskkill");
+        graceful.args(["/IM", name, "/T"]);
+        let _ = hidden(&mut graceful).output();
+
+        if wait_gone(edition, timeout_secs as f64) {
+            return Ok(());
+        }
+
+        // 2) 超时则强杀
+        eprintln!("[client-ctl] {name} 温和关闭超时，强制结束");
+        let mut force = Command::new("taskkill");
+        force.args(["/IM", name, "/T", "/F"]);
+        let _ = hidden(&mut force).output();
+
+        if wait_gone(edition, timeout_secs as f64) {
+            Ok(())
+        } else {
+            Err(format!(
+                "无法关闭 {}，请手动完全退出后重试",
+                edition.process_name()
+            ))
+        }
+    }
+    #[cfg(not(target_os = "windows"))]
+    {
+        let _ = (edition, timeout_secs);
+        Ok(())
+    }
+}
+
+/// 轮询等待进程消失。
+///
+/// ⚠️ **必须挂 `#[cfg(target_os = "windows")]`**：它只被 `close()` 的 Windows 分支调用，
+/// 在 Linux / macOS 上是 dead code，而 CI 带 `-D warnings` ⇒ 非 Windows 平台构建直接失败
+/// （v0.6.0 第一次打 tag 就是这么挂的，三个平台全红）。
+#[cfg(target_os = "windows")]
+fn wait_gone(edition: Edition, timeout_secs: f64) -> bool {
+    let deadline = std::time::Instant::now() + std::time::Duration::from_secs_f64(timeout_secs);
+    while std::time::Instant::now() < deadline {
+        if !is_running(edition) {
+            return true;
+        }
+        std::thread::sleep(std::time::Duration::from_millis(500));
+    }
+    !is_running(edition)
+}
+
+/// 启动客户端（后台脱离，不阻塞）。
+pub fn launch(edition: Edition) -> Result<(), String> {
+    let exe = find_client_exe(edition).ok_or_else(|| {
+        format!(
+            "未找到 {} 程序。请先手动打开一次，或确认已安装。",
+            edition.process_name()
+        )
+    })?;
+
+    #[cfg(target_os = "windows")]
+    {
+        hidden(&mut Command::new(&exe))
+            .stdout(Stdio::null())
+            .stderr(Stdio::null())
+            .spawn()
+            .map_err(|e| format!("启动 {} 失败: {e}", exe.display()))?;
+    }
+    #[cfg(not(target_os = "windows"))]
+    {
+        Command::new(&exe)
+            .stdout(Stdio::null())
+            .stderr(Stdio::null())
+            .spawn()
+            .map_err(|e| format!("启动 {} 失败: {e}", exe.display()))?;
+    }
+    Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn exe_names_are_distinct_and_exact() {
+        assert_eq!(exe_name(Edition::Domestic), "WorkBuddy.exe");
+        assert_eq!(exe_name(Edition::International), "WorkBuddyAI.exe");
+        // 关键：国际版镜像名不能被子串匹配误判成国内版
+        assert!(!exe_name(Edition::International).contains(exe_name(Edition::Domestic)));
+    }
+
+    #[test]
+    fn find_client_exe_returns_exe_or_none() {
+        // 本机两个客户端都装了，但换机器不该失败，所以只断言"找到就是 exe"。
+        for e in Edition::ALL {
+            if let Some(p) = find_client_exe(e) {
+                assert!(p.is_file(), "{p:?} 不存在");
+                assert_eq!(
+                    p.file_name().unwrap().to_string_lossy().to_ascii_lowercase(),
+                    exe_name(e).to_ascii_lowercase()
+                );
+            }
+        }
+    }
+
+    #[test]
+    fn is_running_does_not_panic() {
+        for e in Edition::ALL {
+            let _ = is_running(e);
+        }
+    }
+}

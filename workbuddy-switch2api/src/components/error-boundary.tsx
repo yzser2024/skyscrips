@@ -1,1 +1,86 @@
-aW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwppbXBvcnQgeyBDb21wb25lbnQsIHR5cGUgRXJyb3JJbmZvLCB0eXBlIFJlYWN0Tm9kZSB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgQWxlcnRUcmlhbmdsZSwgUm90YXRlQ2N3IH0gZnJvbSAibHVjaWRlLXJlYWN0IjsKCmltcG9ydCB7IEJ1dHRvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9idXR0b24iOwoKaW50ZXJmYWNlIFByb3BzIHsKICBjaGlsZHJlbjogUmVhY3ROb2RlOwogIHByaXZhY3k/OiBib29sZWFuOwogIC8qKiDlh7rplJnml7bpnaLmnb/kuIrmmL7npLrnmoTmqKHlnZflkI3vvIzkvr/kuo7lrprkvY3mmK/lk6rkuIDlnZfltKnkuobjgIIgKi8KICBsYWJlbD86IHN0cmluZzsKfQoKaW50ZXJmYWNlIFN0YXRlIHsKICBlcnJvcjogRXJyb3IgfCBudWxsOwp9CgovKioKICog6aG16Z2i57qn6ZSZ6K+v6L6555WM77ya5o2V6I635a2Q5qCRKirmuLLmn5PmnJ8qKuaKm+WHuueahOiHtOWRvemUmeivr++8jOaYvuekuuWPr+aBouWkjeeahOmUmeivr+mdouadv++8jAogKiDogIzkuI3mmK/orqnmlbTkuKrnqpflj6PmsLjkuYXnmb3lsY/jgIIKICoKICog5Li65LuA5LmI5b+F6aG75pyJ77yaUmVhY3Qg5LiA5pem5Zyo5riy5p+T5pyf5oqb6ZSZ5LiU5rKh5pyJ6ZSZ6K+v6L6555WM77yM5Lya5Y246L295pW05qO15qCR77yMCiAqIOeUqOaIt+eci+WIsOeahOWwseaYr+S4gOS4que6r+eZveeql+WPoyDigJTigJQg5rKh5pyJ5oql6ZSZ44CB5rKh5rOV6YeN6K+V77yM5Y+q6IO95p2A6L+b56iL44CCCiAqIOW3suefpeiDveinpuWPkei/meenjeaDheWGteeahOS4gOexu+aVsOaNruaYr+OAjOWQjuerr+aKiuWvueixoemAj+S8oOWIsOWJjeerr++8jOiiq+W9k+S9nCBSZWFjdCDlrZDoioLngrnmuLLmn5PjgI3vvIwKICog5L6L5aaCIDIwMjYtMDktMjMgV29ya0J1ZGR5IOabtOaWsOWQjumJtOadg+aWh+S7tumHjOeahOWKoOWvhuS/oeWwgQogKiBgeyAkd2JFbmNyeXB0ZWQsIGVudmVsb3BlIH1gIOKGkiBSZWFjdCAjMzHvvIhPYmplY3RzIGFyZSBub3QgdmFsaWQgYXMgYSBSZWFjdCBjaGlsZO+8ieOAggogKiDlkI7nq6/lt7Llr7notKblj7flhYPmlbDmja7lgZrmlLbmlZvvvIzov5nph4zlho3liqDkuIDlsYLvvIzku7vkvZUqKuWwhuadpSoq55qE5pWw5o2u5byC5bi46YO96IO96Ieq5pWR44CCCiAqCiAqIOazqOaEj++8muWPquiDveeUqCBjbGFzcyDnu4Tku7bvvIhSZWFjdCDop4TlrpogaG9vayDml6Dms5XmjZXojrfmuLLmn5PplJnor6/vvInjgIIKICovCmV4cG9ydCBjbGFzcyBQYWdlRXJyb3JCb3VuZGFyeSBleHRlbmRzIENvbXBvbmVudDxQcm9wcywgU3RhdGU+IHsKICBzdGF0ZTogU3RhdGUgPSB7IGVycm9yOiBudWxsIH07CgogIHN0YXRpYyBnZXREZXJpdmVkU3RhdGVGcm9tRXJyb3IoZXJyb3I6IEVycm9yKTogU3RhdGUgewogICAgcmV0dXJuIHsgZXJyb3IgfTsKICB9CgogIGNvbXBvbmVudERpZENhdGNoKGVycm9yOiBFcnJvciwgaW5mbzogRXJyb3JJbmZvKSB7CiAgICAvLyDmiZPliLDmjqfliLblj7DvvIznlKjmiLfmjIkgRjEyIOWwseiDveaKiuWghuagiOi0tOWHuuadpeOAggogICAgY29uc29sZS5lcnJvcigiW1BhZ2VFcnJvckJvdW5kYXJ5XSDpobXpnaLmuLLmn5PltKnmuoPvvJoiLCBlcnJvciwgaW5mby5jb21wb25lbnRTdGFjayk7CiAgfQoKICBwcml2YXRlIGhhbmRsZVJldHJ5ID0gKCkgPT4gewogICAgdGhpcy5zZXRTdGF0ZSh7IGVycm9yOiBudWxsIH0pOwogIH07CgogIHByaXZhdGUgaGFuZGxlUmVsb2FkID0gKCkgPT4gewogICAgd2luZG93LmxvY2F0aW9uLnJlbG9hZCgpOwogIH07CgogIHJlbmRlcigpIHsKICAgIGNvbnN0IHsgZXJyb3IgfSA9IHRoaXMuc3RhdGU7CiAgICBpZiAoIWVycm9yKSByZXR1cm4gdGhpcy5wcm9wcy5jaGlsZHJlbjsKCiAgICByZXR1cm4gKAogICAgICA8ZGl2CiAgICAgICAgcm9sZT0iYWxlcnQiCiAgICAgICAgY2xhc3NOYW1lPSJmbGV4IG1pbi1oLVs2MHZoXSBmbGV4LWNvbCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgZ2FwLTQgcC0xMCB0ZXh0LWNlbnRlciIKICAgICAgPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IHctZnVsbCBtYXgtdy1tZCBmbGV4LWNvbCBpdGVtcy1jZW50ZXIiPgogICAgICAgICAgPEFsZXJ0VHJpYW5nbGUgY2xhc3NOYW1lPSJzaXplLTEwIHRleHQtZGVzdHJ1Y3RpdmUiIGFyaWEtaGlkZGVuPSJ0cnVlIiAvPgogICAgICAgICAgPGgyIGNsYXNzTmFtZT0ibXQtMyB0ZXh0LWxnIGZvbnQtc2VtaWJvbGQgdGV4dC1mb3JlZ3JvdW5kIj4KICAgICAgICAgICAge3RoaXMucHJvcHMubGFiZWwgPyB0KCJ7cDB96aG16Z2i5riy5p+T5Ye66ZSZIiwgeyBwMDogKHRoaXMucHJvcHMubGFiZWwpIH0pIDogdCgi6aG16Z2i5riy5p+T5Ye66ZSZIil9CiAgICAgICAgICA8L2gyPgogICAgICAgICAgeyF0aGlzLnByb3BzLnByaXZhY3kgJiYgPD4KICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtMiB0ZXh0LXNtIGxlYWRpbmctNiB0ZXh0LW11dGVkLWZvcmVncm91bmQiPgogICAgICAgICAgICB7dCgi5pys6aG16YGH5Yiw5LqG5oSP5aSW55qE5riy5p+T6ZSZ6K+v44CC5YWI54K544CM6YeN6K+V44CN77yb6Iul5Y+N5aSN5Ye6546w77yM5oyJIEYxMiDmiZPlvIDmjqfliLblj7DmiornuqLoibLloIbmoIjmiKrkuIvmnaXlj43ppojjgIIiKX0KICAgICAgICAgIDwvcD4KICAgICAgICAgIDxwcmUgY2xhc3NOYW1lPSJtdC0zIG1heC1oLTQ0IHctZnVsbCBvdmVyZmxvdy1hdXRvIHJvdW5kZWQtbWQgYmctbXV0ZWQgcC0zIHRleHQtbGVmdCB0ZXh0LXhzIHdoaXRlc3BhY2UtcHJlLXdyYXAgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4KICAgICAgICAgICAge1N0cmluZyhlcnJvci5tZXNzYWdlIHx8IGVycm9yKX0KICAgICAgICAgIDwvcHJlPgogICAgICAgICAgPC8+fQogICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im10LTQgZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTIiPgogICAgICAgICAgICA8QnV0dG9uIG9uQ2xpY2s9e3RoaXMuaGFuZGxlUmV0cnl9IGNsYXNzTmFtZT0iZ2FwLTEuNSI+CiAgICAgICAgICAgICAgPFJvdGF0ZUNjdyBjbGFzc05hbWU9InNpemUtNCIgLz4KICAgICAgICAgICAgICB7dCgi6YeN6K+VIil9CiAgICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgICAgICA8QnV0dG9uIHZhcmlhbnQ9Im91dGxpbmUiIG9uQ2xpY2s9e3RoaXMuaGFuZGxlUmVsb2FkfT4KICAgICAgICAgICAgICB7dCgi6YeN5paw6L295YWl55WM6Z2iIil9CiAgICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgogICAgKTsKICB9Cn0K
+import { t } from "@/lib/i18n";
+import { Component, type ErrorInfo, type ReactNode } from "react";
+import { AlertTriangle, RotateCcw } from "lucide-react";
+
+import { Button } from "@/components/ui/button";
+
+interface Props {
+  children: ReactNode;
+  privacy?: boolean;
+  /** 出错时面板上显示的模块名，便于定位是哪一块崩了。 */
+  label?: string;
+}
+
+interface State {
+  error: Error | null;
+}
+
+/**
+ * 页面级错误边界：捕获子树**渲染期**抛出的致命错误，显示可恢复的错误面板，
+ * 而不是让整个窗口永久白屏。
+ *
+ * 为什么必须有：React 一旦在渲染期抛错且没有错误边界，会卸载整棵树，
+ * 用户看到的就是一个纯白窗口 —— 没有报错、没法重试，只能杀进程。
+ * 已知能触发这种情况的一类数据是「后端把对象透传到前端，被当作 React 子节点渲染」，
+ * 例如 2026-09-23 WorkBuddy 更新后鉴权文件里的加密信封
+ * `{ $wbEncrypted, envelope }` → React #31（Objects are not valid as a React child）。
+ * 后端已对账号元数据做收敛，这里再加一层，任何**将来**的数据异常都能自救。
+ *
+ * 注意：只能用 class 组件（React 规定 hook 无法捕获渲染错误）。
+ */
+export class PageErrorBoundary extends Component<Props, State> {
+  state: State = { error: null };
+
+  static getDerivedStateFromError(error: Error): State {
+    return { error };
+  }
+
+  componentDidCatch(error: Error, info: ErrorInfo) {
+    // 打到控制台，用户按 F12 就能把堆栈贴出来。
+    console.error("[PageErrorBoundary] 页面渲染崩溃：", error, info.componentStack);
+  }
+
+  private handleRetry = () => {
+    this.setState({ error: null });
+  };
+
+  private handleReload = () => {
+    window.location.reload();
+  };
+
+  render() {
+    const { error } = this.state;
+    if (!error) return this.props.children;
+
+    return (
+      <div
+        role="alert"
+        className="flex min-h-[60vh] flex-col items-center justify-center gap-4 p-10 text-center"
+      >
+        <div className="flex w-full max-w-md flex-col items-center">
+          <AlertTriangle className="size-10 text-destructive" aria-hidden="true" />
+          <h2 className="mt-3 text-lg font-semibold text-foreground">
+            {this.props.label ? t("{p0}页面渲染出错", { p0: (this.props.label) }) : t("页面渲染出错")}
+          </h2>
+          {!this.props.privacy && <>
+          <p className="mt-2 text-sm leading-6 text-muted-foreground">
+            {t("本页遇到了意外的渲染错误。先点「重试」；若反复出现，按 F12 打开控制台把红色堆栈截下来反馈。")}
+          </p>
+          <pre className="mt-3 max-h-44 w-full overflow-auto rounded-md bg-muted p-3 text-left text-xs whitespace-pre-wrap text-muted-foreground">
+            {String(error.message || error)}
+          </pre>
+          </>}
+          <div className="mt-4 flex items-center gap-2">
+            <Button onClick={this.handleRetry} className="gap-1.5">
+              <RotateCcw className="size-4" />
+              {t("重试")}
+            </Button>
+            <Button variant="outline" onClick={this.handleReload}>
+              {t("重新载入界面")}
+            </Button>
+          </div>
+        </div>
+      </div>
+    );
+  }
+}

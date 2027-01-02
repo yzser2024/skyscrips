@@ -1,1 +1,442 @@
-Ly8hIFdlYlZpZXcyIOeZveWxj+iHquaEiOOAggovLyEKLy8hICMg546w6LGhCi8vIQovLyEg5Li756qX5Y+j5Y+q5pyJ5Y6f55Sf5qCH6aKY5qCP77yM5YaF5a655Yy656m655m9IOKAlOKAlCAqKuWJjeerr+WOi+agueayoei3kei1t+adpSoq77yMCi8vISDmiYDku6UgYFBhZ2VFcnJvckJvdW5kYXJ5YCDkuZ/msqHmnLrkvJrmmL7npLrvvIjlroPlvpflhYjmnIkgSlMg5Zyo6LeR77yJ44CCCi8vIQovLyEgIyDmoLnlm6DvvIgyMDI2LTA5LTI2IOWunua1i+ehruiupO+8iQovLyEKLy8hIFdlYlZpZXcyIOeahCoq55So5oi35pWw5o2u55uu5b2V5Z2P5LqGKirvvJpgJUxPQ0FMQVBQREFUQSVcPGlkZW50aWZpZXI+XEVCV2ViVmlld2DjgIIKLy8hIOWGs+WumuaAp+WvueeFp+WunumqjO+8mgovLyEKLy8hIHwg5p2h5Lu2IHwg5YmN56uv5piv5ZCm5bCx57uqIHwKLy8hIHwtLS18LS0tfAovLyEgfCDljp/moLflkK/liqjvvIjmsr/nlKjml6cgcHJvZmlsZe+8jDExNCBNQu+8iSB8IOKclyAyMiDnp5Lpg73msqHlsLHnu6ogfAovLyEgfCDmioogYEVCV2ViVmlld2Ag5pS55ZCN5oyq6LWw77yM6YeN5paw5ZCv5YqoIHwg4pyTIDQg56eS5YaF5bCx57uqIHwKLy8hCi8vISDov5vnqIvooqvlvLrmnYDvvIjku7vliqHnrqHnkIblmaggLyBgdGFza2tpbGwgL0ZgIC8g5bSp5rqD77yJ5pe2IHByb2ZpbGUg5Y+v6IO96KKr5YaZ5Z2P77yMCi8vISDmraTlkI4qKuavj+asoeWQr+WKqOmDveeZveWxjyoq77yM6YeN5ZCv5py65Zmo5Lmf5pWR5LiN5Zue5p2lIOKAlOKAlCDnlKjmiLflj6rog73lubLnnqrnnLzjgIIKLy8hIO+8iOa4hSBgbXNlZGdld2VidmlldzIuZXhlYCDmrovnlZnov5vnqIvmsqHnlKjvvJrlnY/nmoTmmK/no4Hnm5jkuIrnmoTnm67lvZXvvIzkuI3mmK/ov5vnqIvjgILvvIkKLy8hCi8vISAjIOWvueetlgovLyEKLy8hIOS4jeeMnCLku4DkuYjml7blgJnkvJrlnY8i77yM6ICM5pivKirnlKjnu5Pmnpzlj43mjqgqKu+8mgovLyEKLy8hIDEuIOWJjeerr+aMgui9veaIkOWKn+WQjuiwgyBgdWlfcmVhZHlg77yIYGNvbW1hbmRzOjp1aV9yZWFkeWDvvInihpIgW2BtYXJrX3JlYWR5YF3jgIIKLy8hIDIuIOeci+mXqOeLlyAxMnMg562J5LiN5Yiw5o+h5omLIOKHkiDnq4vliLvlhpnkuIvmoIforrDvvIhbYE1BUktFUmBd77yJ5bm2IGByZWxvYWQoKWAg5LiA5qyh77ybCi8vISAgICDlho0gMTVzIOetieS4jeWIsOWwsemHjeWQr+i/m+eoi+OAggovLyEgMy4g5LiL5qyh5ZCv5Yqo5pe2IFtgcHJlZmxpZ2h0YF0g55yL5Yiw5qCH6K6wIOKHkiDmuIXmjonmrovnlZkgV2ViVmlldzIg5a2Q6L+b56iL44CB5oqK5Z2PIHByb2ZpbGUKLy8hICAgIOaMqui1sO+8jOiuqSBXZWJWaWV3MiDph43mlrDlu7rkuIDkuKrjgIIKLy8hCi8vISDkuo7mmK8i5rC45LmF55m95bGPIumZjee6p+S4uiLmnIDlpJrnmb3kuIDmrKHvvIzkuIvmrKHlkK/liqjoh6rliqjmgaLlpI0i77ybCi8vISDlj6blpJbmiZjnm5jjgI7ph43ovb3nlYzpnaLjgI/nu5nkuIDkuKrmiYvliqjlhZzlupXvvIjnmb3lsY/ml7bmiZjnm5joj5zljZXku43nhLblj6/nlKjvvInjgIIKLy8hCi8vISAjIDIwMjYtMDktMjYg5L+u55qE5Lik5Liq6Ie05ZG957y66Zm3Ci8vIQovLyEg5Y6f5a6e546w5pyJ5Lik5Liq5rSe77yM5a6e5rWL5Lya6K6pIuawuOS5heeZveWxjyLnnJ/nmoTlj5jmiJDmsLjkuYXvvJoKLy8hCi8vISAxLiAqKmBwcmVmbGlnaHRgIOaMqiBwcm9maWxlIOWksei0peS5n+eFp+agt+a4heagh+iusCoqIOKHkiDkuIDml6YgcHJvZmlsZSDooqvmrovnlZnnmoQKLy8hICAgIGBtc2VkZ2V3ZWJ2aWV3Mi5leGVgIOWNoOedgO+8iHJlbmFtZSDlpLHotKXvvInvvIzmoIforrDlsLHooqvlkIPmjonvvIzkuIvmrKHlkK/liqjkuI3lho3ph43or5XjgIIKLy8hICAgIOeOsOWcqO+8muWPquaciSoq56Gu6K6k5oyq6LWwKirvvIjmiJbmnKzmnaXlsLHkuI3lrZjlnKjvvInmiY3muIXmoIforrDvvIzlkKbliJnkv53nlZnnu5nkuIvmrKHvvJsKLy8hICAgIOW5tuS4lOaMquS5i+WJjeWFiOadgOaOieWxnuS6juacrOW6lOeUqOeahOaui+eVmSBXZWJWaWV3MiDlrZDov5vnqIvjgIIKLy8hIDIuICoq5qCH6K6w6KaB562JIDI3IOenku+8iDEyKzE177yJ5omN5YaZKiog4oeSIOeUqOaIt+WcqOi/meS5i+WJjeaJi+WKqOWFs+aOiei/m+eoi++8jOagh+iusOWwseS4ouS6huOAggovLyEgICAg546w5Zyo77ya56ys5LiA5qyh6LaF5pe277yIMTJz77yJ5bCx5YaZ5qCH6K6w77yM6K+t5LmJ5pS55Li644CM6L+Z5qyh5ZCv5Yqo55WM6Z2i5LiK5LiN5p2l44CN77ybCi8vISAgICByZWxvYWQg5ZCO6Iul5oGi5aSN77yMYG1hcmtfcmVhZHkoKWAg5Lya5oqK5qCH6K6w5riF5o6J44CCCi8vIQovLyEg4pqg77iPIOmYsumHjeWQr+mjjuaatO+8mumHjeWQr+i/m+eoi+S7jeWPlyBbYENPT0xET1dOYF0g6ZmQ5Yi277yM5L2GKirph43nva4gcHJvZmlsZSDkuI3lj5fpmZAqKgovLyEg77yI6YeN572u5piv5bmC562J55qE44CB5Yeg5LmO5oC75piv5pyJ5pWI77yM6ZmQ5Yi25a6D5Y+q5Lya6K6p55m95bGP5Y2h5q2777yJ44CCCgp1c2Ugc3RkOjpwYXRoOjpQYXRoQnVmOwp1c2Ugc3RkOjpzeW5jOjphdG9taWM6OntBdG9taWNCb29sLCBPcmRlcmluZ307CnVzZSBzdGQ6OnN5bmM6Ok9uY2VMb2NrOwp1c2Ugc3RkOjp0aW1lOjp7RHVyYXRpb24sIFN5c3RlbVRpbWUsIFVOSVhfRVBPQ0h9OwoKdXNlIHRhdXJpOjp7QXBwSGFuZGxlLCBNYW5hZ2VyLCBSdW50aW1lfTsKCi8vLyDlj6rnm5HmjqfpppbmrKHlkK/liqjjgILkuLvnqpflj6PkuLvliqjplIDmr4HlkI7vvIzph43lu7rnqpflj6PkuI3og73ph43mlrDmv4DmtLvml6forqHml7blmajjgIIKc3RhdGljIFNUQVJUVVBfUEVORElORzogQXRvbWljQm9vbCA9IEF0b21pY0Jvb2w6Om5ldyh0cnVlKTsKCi8vLyDlupTnlKjmoIfor4bvvIg9IGAlTE9DQUxBUFBEQVRBJWAg5LiL55qE55uu5b2V5ZCNIC8gV2ViVmlldzIgcHJvZmlsZSDnmoTniLbnm67lvZXvvInjgIIKLy8vIOeUsSBbYHByZWZsaWdodGBdIOWcqOacgOaXqeaXtuacuuWGmeWFpe+8jOS5i+WQjueahCBbYG1hcmtfcmVhZHlgXSDnm7TmjqXlpI3nlKjjgIIKc3RhdGljIElERU5USUZJRVI6IE9uY2VMb2NrPFN0cmluZz4gPSBPbmNlTG9jazo6bmV3KCk7CgovLy8g5LiK5qyh5ZCv5Yqo55WM6Z2i5rKh6LW35p2lIOKAlOKAlCDlrZjlnKjlsLHor7TmmI7or6Xph43nva4gcHJvZmlsZSDkuobjgIIKY29uc3QgTUFSS0VSOiAmc3RyID0gIi53ZWJ2aWV3LWJyb2tlbiI7Ci8vLyDkuIrmrKHph43nva4gcHJvZmlsZSDnmoTml7bliLvvvIhlcG9jaCDnp5LvvInvvIznlKjkuo7pmLLph43lkK/po47mmrTjgIIKY29uc3QgQ09PTERPV046ICZzdHIgPSAiLndlYnZpZXctcmVzZXQtYXQiOwovLy8g5Ya35Y205pyf5YaF5LiN5YaN6YeN572uL+mHjeWQr++8jOmBv+WFjSLph43nva7kuZ/kv67kuI3lpb0i5pe25peg6ZmQ6YeN5ZCv44CCCmNvbnN0IENPT0xET1dOX1NFQ1M6IHU2NCA9IDYwMDsKCi8vLyDnrYnliY3nq6/mj6HmiYvnmoTkuIrpmZDjgILlhrflkK/liqggKyDpppblsY/mi4nmlbDmja4gMn41IOenku+8jDEyIOenkui2s+Wkn+WuveadvuOAggpjb25zdCBGSVJTVF9XQUlUOiBEdXJhdGlvbiA9IER1cmF0aW9uOjpmcm9tX3NlY3MoMTIpOwovLy8gcmVsb2FkIOS5i+WQjuWGjeetieWkmuS5heOAggpjb25zdCBTRUNPTkRfV0FJVDogRHVyYXRpb24gPSBEdXJhdGlvbjo6ZnJvbV9zZWNzKDE1KTsKCmZuIG5vd19zZWNzKCkgLT4gdTY0IHsKICAgIFN5c3RlbVRpbWU6Om5vdygpCiAgICAgICAgLmR1cmF0aW9uX3NpbmNlKFVOSVhfRVBPQ0gpCiAgICAgICAgLm1hcCh8ZHwgZC5hc19zZWNzKCkpCiAgICAgICAgLnVud3JhcF9vcigwKQp9CgovLy8g54q25oCB5paH5Lu25omA5Zyo55uu5b2V77yI5LiOIFdlYlZpZXcyIHByb2ZpbGUg5ZCM57qn77yM6YO95ZyoIGAlTE9DQUxBUFBEQVRBJVw8aWRlbnRpZmllcj5g77yJ44CCCmZuIHN0YXRlX2RpcihpZGVudGlmaWVyOiAmc3RyKSAtPiBPcHRpb248UGF0aEJ1Zj4gewogICAgc3RkOjplbnY6OnZhcl9vcygiTE9DQUxBUFBEQVRBIikubWFwKHxiYXNlfCBQYXRoQnVmOjpmcm9tKGJhc2UpLmpvaW4oaWRlbnRpZmllcikpCn0KCi8vLyDpu5jorqQgcHJvZmlsZSDnm67lvZXjgIIKZm4gcHJvZmlsZV9kaXIoaWRlbnRpZmllcjogJnN0cikgLT4gT3B0aW9uPFBhdGhCdWY+IHsKICAgIHN0YXRlX2RpcihpZGVudGlmaWVyKS5tYXAofGRpcnwgZGlyLmpvaW4oIkVCV2ViVmlldyIpKQp9CgovLy8gKirlv4XpobvlnKggYHRhdXJpOjpCdWlsZGVyOjpidWlsZCgpYCDkuYvliY3osIPnlKjjgIIqKgovLy8KLy8vIOS4iuS4gOasoeWQr+WKqOWmguaenOayoeiDveiuqeWJjeerr+Wwsee7qu+8jOWwseaKiuWdj+aOieeahCBXZWJWaWV3MiDnlKjmiLfmlbDmja7nm67lvZXmjKrliLDkuIDovrnvvIwKLy8vIFdlYlZpZXcyIOS4i+asoeS8muiHquW3seW7uuS4gOS4quW5suWHgOeahOOAggovLy8KLy8vIOWPquaMquS4jeaUueWQjeWGheWuue+8jOS4lOeUqOW4puaXtumXtOaIs+eahOaWsOWQjeWtl++8jOWHuumXrumimOi/mOiDvee/u+WbnuWOu+eci+OAggpwdWIgZm4gcHJlZmxpZ2h0KGlkZW50aWZpZXI6ICZzdHIpIHsKICAgIGxldCBfID0gSURFTlRJRklFUi5zZXQoaWRlbnRpZmllci50b19zdHJpbmcoKSk7CiAgICBsZXQgU29tZShkaXIpID0gc3RhdGVfZGlyKGlkZW50aWZpZXIpIGVsc2UgewogICAgICAgIHJldHVybjsKICAgIH07CgogICAgLy8g4pGgIOavj+asoemDveWBmu+8mua4heaOieS4iuS4gOi9ruiiq+W8uuadgOeVmeS4i+eahCBXZWJWaWV3MiDlraTlhL/jgIIKICAgIC8vICAgIOWug+S7rOWNoOedgCBwcm9maWxlIOebruW9le+8jOaWsOWunuS+i+eahCBXZWJWaWV3MiDliJ3lp4vljJbkuI3kuoYg4oeSIOepuueql+WPo+OAggogICAgLy8gICAg6L+Z5LiA5q2l54us56uL5LqOIE1BUktFUiDigJTigJQg5aSn5aSa5pWwIueZveWxjyLliLDov5nkuIDmraXlsLHlpb3kuobvvIzkuI3pnIDopoHph43nva4gcHJvZmlsZeOAggogICAgbGV0IG9ycGhhbnMgPSBraWxsX29ycGhhbl93ZWJ2aWV3cyhpZGVudGlmaWVyKTsKICAgIGlmIG9ycGhhbnMgPiAwIHsKICAgICAgICBlcHJpbnRsbiEoIlt3ZWJ2aWV3LWd1YXJkXSDmuIXmjokge29ycGhhbnN9IOS4quaui+eVmSBXZWJWaWV3MiDlrZDov5vnqIsiKTsKICAgICAgICBzdGQ6OnRocmVhZDo6c2xlZXAoc3RkOjp0aW1lOjpEdXJhdGlvbjo6ZnJvbV9taWxsaXMoNjAwKSk7CiAgICB9CgogICAgLy8g4pGhIOWPquacieS4iuasoeWQr+WKqOehruWunuayoei1t+adpe+8jOaJjeWKqCBwcm9maWxl44CCCiAgICBsZXQgbWFya2VyID0gZGlyLmpvaW4oTUFSS0VSKTsKICAgIGlmICFtYXJrZXIuaXNfZmlsZSgpIHsKICAgICAgICByZXR1cm47CiAgICB9CgogICAgZXByaW50bG4hKCJbd2Vidmlldy1ndWFyZF0g5LiK5qyh5ZCv5Yqo55WM6Z2i5rKh6LW35p2l77yM6YeN572uIFdlYlZpZXcyIOeUqOaIt+aVsOaNruebruW9lSIpOwoKICAgIGxldCBtdXQgbW92ZWQgPSBmYWxzZTsKICAgIG1hdGNoIHByb2ZpbGVfZGlyKGlkZW50aWZpZXIpIHsKICAgICAgICBTb21lKHByb2ZpbGUpIGlmIHByb2ZpbGUuZXhpc3RzKCkgPT4gewogICAgICAgICAgICBsZXQgYXNpZGUgPSBwcm9maWxlLndpdGhfZmlsZV9uYW1lKGZvcm1hdCEoIkVCV2ViVmlldy1icm9rZW4te30iLCBub3dfc2VjcygpKSk7CiAgICAgICAgICAgIG1hdGNoIHN0ZDo6ZnM6OnJlbmFtZSgmcHJvZmlsZSwgJmFzaWRlKSB7CiAgICAgICAgICAgICAgICBPaygoKSkgPT4gewogICAgICAgICAgICAgICAgICAgIG1vdmVkID0gdHJ1ZTsKICAgICAgICAgICAgICAgICAgICBlcHJpbnRsbiEoIlt3ZWJ2aWV3LWd1YXJkXSDlt7LmjKrotbAgcHJvZmlsZSAtPiB7fSIsIGFzaWRlLmRpc3BsYXkoKSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBFcnIoZXJyb3IpID0+IHsKICAgICAgICAgICAgICAgICAgICBlcHJpbnRsbiEoIlt3ZWJ2aWV3LWd1YXJkXSDmjKogcHJvZmlsZSDlpLHotKXvvIjku43ooqvljaDnlKjvvJ/vvIk6IHtlcnJvcn0iKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIC8vIHByb2ZpbGUg5pys5p2l5bCx5LiN5ZyoIOKAlOKAlCDkuIrmrKHlt7Lnu4/mjKrotbDkuobvvIzov5nmrKEgV2ViVmlldzIg5Lya5paw5bu65LiA5Liq5bmy5YeA55qE44CCCiAgICAgICAgXyA9PiBtb3ZlZCA9IHRydWUsCiAgICB9CgogICAgLy8g8J+UtCDmoIforrDlj6rlnKgqKuehruiupCBwcm9maWxlIOW3suaMqui1sCoq5pe25omN5riF44CC5oyq5aSx6LSl5bCx55WZ552A77yM5LiL5qyh5ZCv5Yqo57un57ut6K+V44CCCiAgICAvLyDvvIjkuYvliY3ml6DmnaHku7bmuIXmoIforrAg4oeSIHJlbmFtZSDkuIDml6booqvljaDnlKjlpLHotKXlsLHmsLjov5zkuI3lho3ph43or5XvvIznmb3lsY/lj5jmiJDmsLjkuYXnmoTjgILvvIkKICAgIGlmIG1vdmVkIHsKICAgICAgICBsZXQgXyA9IHN0ZDo6ZnM6OnJlbW92ZV9maWxlKCZtYXJrZXIpOwogICAgICAgIGxldCBfID0gc3RkOjpmczo6d3JpdGUoZGlyLmpvaW4oQ09PTERPV04pLCBub3dfc2VjcygpLnRvX3N0cmluZygpKTsKICAgIH0gZWxzZSB7CiAgICAgICAgZXByaW50bG4hKCJbd2Vidmlldy1ndWFyZF0g5L+d55WZ5aSx6LSl5qCH6K6w77yM5LiL5qyh5ZCv5Yqo57un57ut5bCd6K+V6YeN572uIik7CiAgICB9Cn0KCi8vLyDmnYDmjokqKuWtpOWEvyoqIGBtc2VkZ2V3ZWJ2aWV3Mi5leGVg77yI54i26L+b56iL5bey6YCA5Ye677yJ4oCU4oCUIOWPquWKqOWxnuS6juacrOW6lOeUqOeahOmCo+S6m+OAggovLy8KLy8vICMg5Li65LuA5LmI6ZyA6KaB77yIMjAyNi0wOS0yNiDlrp7mtYvkv67mraPvvIkKLy8vCi8vLyDkuYvliY3miornmb3lsY/lvZLlm6DkuLoicHJvZmlsZSDmjZ/lnY8i77yM6L+b5LiA5q2l5a6e5rWL5Y+R546wICoqcHJvZmlsZSDlvoDlvoDmmK/lpb3nmoQqKu+8mgovLy8g5oqK5ZCM5LiA5LiqIHByb2ZpbGUg5Zyo5LiL5qyh5ZCv5Yqo5pe25pS+5Zue5Y6777yMMyDnp5LlsLHmraPluLjmuLLmn5PjgIIKLy8vIOecn+ato+WNoeS9j+eahOaYryoq5LiK5LiA6L2u6KKr5by65p2A55qEIFdlYlZpZXcyIOWtkOi/m+eoi+i/mOWNoOedgCBwcm9maWxlIOebruW9lSoq77yMCi8vLyDmlrDlrp7kvovnmoQgV2ViVmlldzIg5Yid5aeL5YyW5LiN5LqG77yM5LqO5piv5Y+q5Ymp5LiA5Liq56m656qX5Y+j44CCCi8vLwovLy8g5omA5Lul6KaBKirmr4/mrKHlkK/liqjpg73muIXkuIDmrKHlraTlhL8qKu+8jOiAjOS4jeaYr+etieeci+mXqOeLl+WIpOWumuWksei0peOAggovLy8g5Y+q5p2A54i26L+b56iL5bey6YCA5Ye655qE77yaYXBwIOato+W4uOi/kOihjOaXtuWug+eahCBXZWJWaWV3MiDlraTlhL/liKTlrprkuI3miJDnq4vvvIzkuI3kvJror6/kvKQKLy8vIO+8iOS5n+WwseS4jeS8muWHuueOsCLlvIDnrKzkuozkuKrlrp7kvovmiornrKzkuIDkuKrnmoQgd2VidmlldyDmiZPmrbsi77yJ44CCCiNbY2ZnKHRhcmdldF9vcyA9ICJ3aW5kb3dzIildCmZuIGtpbGxfb3JwaGFuX3dlYnZpZXdzKGlkZW50aWZpZXI6ICZzdHIpIC0+IHVzaXplIHsKICAgIHVzZSBzdGQ6Om9zOjp3aW5kb3dzOjpwcm9jZXNzOjpDb21tYW5kRXh0OwogICAgdXNlIHN0ZDo6cHJvY2Vzczo6Q29tbWFuZDsKICAgIC8vLyBDUkVBVEVfTk9fV0lORE9XIOKAlOKAlCDpgb/lhY3lkK/liqggcG93ZXJzaGVsbCDml7bpl6rpu5HmoYbjgIIKICAgIGNvbnN0IENSRUFURV9OT19XSU5ET1c6IHUzMiA9IDB4MDgwMF8wMDAwOwoKICAgIGxldCBzY3JpcHQgPSBmb3JtYXQhKAogICAgICAgICJHZXQtQ2ltSW5zdGFuY2UgV2luMzJfUHJvY2VzcyAtRmlsdGVyIFwiTmFtZT0nbXNlZGdld2VidmlldzIuZXhlJ1wiIHwgXAogICAgICAgICBXaGVyZS1PYmplY3Qge3sgXAogICAgICAgICAgICBcIiQoJF8uQ29tbWFuZExpbmUpXCIgLWxpa2UgJyp7aWRlbnRpZmllcn0qJyAtYW5kIFwKICAgICAgICAgICAgLW5vdCAoR2V0LVByb2Nlc3MgLUlkICRfLlBhcmVudFByb2Nlc3NJZCAtRXJyb3JBY3Rpb24gU2lsZW50bHlDb250aW51ZSkgXAogICAgICAgICB9fSB8IFwKICAgICAgICAgRm9yRWFjaC1PYmplY3Qge3sgU3RvcC1Qcm9jZXNzIC1JZCAkXy5Qcm9jZXNzSWQgLUZvcmNlIC1FcnJvckFjdGlvbiBTaWxlbnRseUNvbnRpbnVlOyBcCiAgICAgICAgIFdyaXRlLU91dHB1dCAkXy5Qcm9jZXNzSWQgfX0iCiAgICApOwogICAgbWF0Y2ggQ29tbWFuZDo6bmV3KCJwb3dlcnNoZWxsIikKICAgICAgICAuYXJncyhbIi1Ob1Byb2ZpbGUiLCAiLU5vbkludGVyYWN0aXZlIiwgIi1Db21tYW5kIiwgJnNjcmlwdF0pCiAgICAgICAgLmNyZWF0aW9uX2ZsYWdzKENSRUFURV9OT19XSU5ET1cpCiAgICAgICAgLm91dHB1dCgpCiAgICB7CiAgICAgICAgT2sob3V0KSA9PiBTdHJpbmc6OmZyb21fdXRmOF9sb3NzeSgmb3V0LnN0ZG91dCkKICAgICAgICAgICAgLnNwbGl0X3doaXRlc3BhY2UoKQogICAgICAgICAgICAuZmlsdGVyKHxzfCBzLnBhcnNlOjo8dTMyPigpLmlzX29rKCkpCiAgICAgICAgICAgIC5jb3VudCgpLAogICAgICAgIEVycihfKSA9PiAwLAogICAgfQp9CgojW2NmZyhub3QodGFyZ2V0X29zID0gIndpbmRvd3MiKSldCmZuIGtpbGxfb3JwaGFuX3dlYnZpZXdzKF9pZGVudGlmaWVyOiAmc3RyKSAtPiB1c2l6ZSB7CiAgICAwCn0KCi8vLyDnlLEgYGNvbW1hbmRzOjp1aV9yZWFkeWAg6LCD55So77yb5ZCM5pe25riF5o6J5aSx6LSl5qCH6K6w44CCCnB1YiBmbiBtYXJrX3JlYWR5KCkgewogICAgaWYgY2FuY2VsX3N0YXJ0dXAoKSB7CiAgICAgICAgZXByaW50bG4hKCJbd2Vidmlldy1ndWFyZF0g5YmN56uv5bey5bCx57uqIik7CiAgICB9Cn0KCnB1YiBmbiBjYW5jZWxfc3RhcnR1cCgpIC0+IGJvb2wgewogICAgbGV0IGRpciA9IElERU5USUZJRVIuZ2V0KCkuYW5kX3RoZW4ofGlkfCBzdGF0ZV9kaXIoaWQpKTsKICAgIGZpbmlzaF9zdGFydHVwKCZTVEFSVFVQX1BFTkRJTkcsIGRpci5hc19kZXJlZigpKQp9CgpmbiBmaW5pc2hfc3RhcnR1cChwZW5kaW5nOiAmQXRvbWljQm9vbCwgZGlyOiBPcHRpb248JnN0ZDo6cGF0aDo6UGF0aD4pIC0+IGJvb2wgewogICAgbGV0IHdhc19wZW5kaW5nID0gcGVuZGluZy5zd2FwKGZhbHNlLCBPcmRlcmluZzo6QWNxUmVsKTsKICAgIGlmIGxldCBTb21lKGRpcikgPSBkaXIgewogICAgICAgIGxldCBfID0gc3RkOjpmczo6cmVtb3ZlX2ZpbGUoZGlyLmpvaW4oTUFSS0VSKSk7CiAgICB9CiAgICB3YXNfcGVuZGluZwp9CgpmbiBwcmVwYXJlX3JlbG9hZChwZW5kaW5nOiAmQXRvbWljQm9vbCwgZGlyOiBPcHRpb248JnN0ZDo6cGF0aDo6UGF0aD4pIC0+IGJvb2wgewogICAgaWYgIXBlbmRpbmcubG9hZChPcmRlcmluZzo6QWNxdWlyZSkgewogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KICAgIGlmIGxldCBTb21lKGRpcikgPSBkaXIgewogICAgICAgIGxldCBfID0gc3RkOjpmczo6Y3JlYXRlX2Rpcl9hbGwoZGlyKTsKICAgICAgICBsZXQgXyA9IHN0ZDo6ZnM6OndyaXRlKGRpci5qb2luKE1BUktFUiksIG5vd19zZWNzKCkudG9fc3RyaW5nKCkpOwogICAgfQogICAgLy8g5YmN56uv5o+h5omL5Y+v6IO95oGw5aW95Zyo5paH5Lu25YaZ5YWl5pyf6Ze05Yiw6L6+44CCCiAgICBpZiAhcGVuZGluZy5sb2FkKE9yZGVyaW5nOjpBY3F1aXJlKSB7CiAgICAgICAgZmluaXNoX3N0YXJ0dXAocGVuZGluZywgZGlyKTsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgICB0cnVlCn0KCmZuIGNvb2xkb3duX2FjdGl2ZShpZGVudGlmaWVyOiAmc3RyKSAtPiBib29sIHsKICAgIGxldCBTb21lKGRpcikgPSBzdGF0ZV9kaXIoaWRlbnRpZmllcikgZWxzZSB7CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfTsKICAgIGxldCBPayh0ZXh0KSA9IHN0ZDo6ZnM6OnJlYWRfdG9fc3RyaW5nKGRpci5qb2luKENPT0xET1dOKSkgZWxzZSB7CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfTsKICAgIGxldCBPayhhdCkgPSB0ZXh0LnRyaW0oKS5wYXJzZTo6PHU2ND4oKSBlbHNlIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9OwogICAgbm93X3NlY3MoKS5zYXR1cmF0aW5nX3N1YihhdCkgPCBDT09MRE9XTl9TRUNTCn0KCi8vLyDmiYvliqjph43ovb3kuLvnlYzpnaLvvIjmiZjnm5joj5zljZXnlKjvvInjgIIKcHViIGZuIHJlbG9hZF9tYWluPFI6IFJ1bnRpbWU+KGFwcDogJkFwcEhhbmRsZTxSPikgewogICAgbGV0IGV4aXN0aW5nID0gYXBwLmdldF93ZWJ2aWV3X3dpbmRvdyhjcmF0ZTo6dHJheTo6TUFJTl9XSU5ET1dfTEFCRUwpOwogICAgY3JhdGU6OnRyYXk6OnNob3dfbWFpbl93aW5kb3coYXBwKTsKICAgIC8vIOi9u+mHj+aooeW8j+mAgOWHuuaXtuWImuWIm+W7uueahOeql+WPo+W3sue7j+WcqOWKoOi9veOAggogICAgaWYgbGV0IFNvbWUod2luZG93KSA9IGV4aXN0aW5nIHsKICAgICAgICBsZXQgXyA9IHdpbmRvdy5yZWxvYWQoKTsKICAgIH0KfQoKLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCi8vIOWNleWunuS+i+S/neaKpO+8iDIwMjYtMDktMjYg5a6e5rWL77ya5Lik5Liq5a6e5L6L5Lya5LqJ5oqi5ZCM5LiA5LiqIFdlYlZpZXcyIHByb2ZpbGXvvIzlj4zlj4zpu5HlsY/vvIkKLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgovLy8g56ys5LqM5Liq5a6e5L6L55WZ57uZ56ys5LiA5Liq5a6e5L6L55qE44CM6K+35oqK56qX5Y+j5pi+56S65Ye65p2l44CN6K+35rGC5paH5Lu244CCCmNvbnN0IFNIT1dfUkVRVUVTVDogJnN0ciA9ICIuc2hvdy1yZXF1ZXN0IjsKCi8vLyDmmK/lkKblt7LmnIkqKuWPpuS4gOS4qioq5pys5bqU55So5a6e5L6L5Zyo6L+Q6KGM44CCCi8vLwovLy8gIyDkuLrku4DkuYjopoHmjKEKLy8vCi8vLyDkuKTkuKrlrp7kvovlhbHnlKggYCVMT0NBTEFQUERBVEElXDxpZGVudGlmaWVyPlxFQldlYlZpZXdg44CC5a6e5rWL77yIMjAyNi0wOS0yNu+8ie+8mgovLy8g5Y+M5a6e5L6L5bm25a2Y5pe2KirkuKTkuKrnqpflj6Ppg73lj6rmnInljp/nlJ/moIfpopjmoI/jgIHlhoXlrrnljLrlhajpu5EqKu+8jOaXpeW/l+mHjOi/mOS8tOmajwovLy8gYOebkeWQrCAxMjcuMC4wLjE6Nzg2MyDlpLHotKU6IG9zIGVycm9yIDEwMDQ4YO+8iOWQjuWQr+WKqOeahOmCo+S4quaKouS4jeWIsOWPjeS7o+err+WPo++8ieOAggovLy8g55So5oi35a+56L+Z56eN5oOF5Ya155qE5o+P6L+w5bCx5pivIueCueW8gOaYr+eZveWxjyLjgIIKLy8vCi8vLyDnlKggYHRhc2tsaXN0YCDmn6XlkIzlkI3ov5vnqIvlubbmjIkgUElEIOaOkumZpOiHquW3sSDigJTigJQg5LiN5byV5YWl5paw5L6d6LWW77yMCi8vLyDkuZ/kuI3kvp3otZbmlofku7bplIHvvIjmlofku7bplIHlnKjov5vnqIvooqvlvLrmnYDml7bkvJrnlZnkuIvlgYfplIHvvInjgIIKI1tjZmcodGFyZ2V0X29zID0gIndpbmRvd3MiKV0KcHViIGZuIGFub3RoZXJfaW5zdGFuY2VfcnVubmluZygpIC0+IGJvb2wgewogICAgdXNlIHN0ZDo6b3M6OndpbmRvd3M6OnByb2Nlc3M6OkNvbW1hbmRFeHQ7CiAgICB1c2Ugc3RkOjpwcm9jZXNzOjpDb21tYW5kOwogICAgY29uc3QgQ1JFQVRFX05PX1dJTkRPVzogdTMyID0gMHgwODAwXzAwMDA7CgogICAgbGV0IE9rKG91dHB1dCkgPSBDb21tYW5kOjpuZXcoInRhc2tsaXN0IikKICAgICAgICAuYXJncyhbIi9GSSIsICJJTUFHRU5BTUUgZXEgd2Itc3dpdGNoLXJ1c3QuZXhlIiwgIi9OSCIsICIvRk8iLCAiQ1NWIl0pCiAgICAgICAgLmNyZWF0aW9uX2ZsYWdzKENSRUFURV9OT19XSU5ET1cpCiAgICAgICAgLm91dHB1dCgpCiAgICBlbHNlIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9OwogICAgbGV0IHRleHQgPSBTdHJpbmc6OmZyb21fdXRmOF9sb3NzeSgmb3V0cHV0LnN0ZG91dCk7CiAgICBsZXQgbWUgPSBzdGQ6OnByb2Nlc3M6OmlkKCkudG9fc3RyaW5nKCk7CiAgICB0ZXh0LmxpbmVzKCkKICAgICAgICAuZmlsdGVyKHxsaW5lfCBsaW5lLmNvbnRhaW5zKCJ3Yi1zd2l0Y2gtcnVzdC5leGUiKSkKICAgICAgICAuZmlsdGVyKHxsaW5lfCB7CiAgICAgICAgICAgIC8vIENTVjogIndiLXN3aXRjaC1ydXN0LmV4ZSIsIjEyMzQ1IiwiQ29uc29sZSIsLi4uCiAgICAgICAgICAgIGxldCBwYXJ0czogVmVjPCZzdHI+ID0gbGluZS5zcGxpdCgiXCIsXCIiKS5jb2xsZWN0KCk7CiAgICAgICAgICAgICEocGFydHMubGVuKCkgPiAxICYmIHBhcnRzWzFdLnRyaW1fbWF0Y2hlcygnIicpID09IG1lKQogICAgICAgIH0pCiAgICAgICAgLmNvdW50KCkKICAgICAgICA+IDAKfQoKI1tjZmcobm90KHRhcmdldF9vcyA9ICJ3aW5kb3dzIikpXQpwdWIgZm4gYW5vdGhlcl9pbnN0YW5jZV9ydW5uaW5nKCkgLT4gYm9vbCB7CiAgICBmYWxzZQp9CgovLy8g6K+35rGC5bey57uP5Zyo6LeR55qE6YKj5Liq5a6e5L6L5oqK5Li756qX5Y+j5pi+56S65Ye65p2l77yI5oiR5Lus6ZqP5ZCO5bCx6YCA5Ye677yJ44CCCnB1YiBmbiByZXF1ZXN0X3Nob3coaWRlbnRpZmllcjogJnN0cikgewogICAgaWYgbGV0IFNvbWUoZGlyKSA9IHN0YXRlX2RpcihpZGVudGlmaWVyKSB7CiAgICAgICAgbGV0IF8gPSBzdGQ6OmZzOjpjcmVhdGVfZGlyX2FsbCgmZGlyKTsKICAgICAgICBsZXQgXyA9IHN0ZDo6ZnM6OndyaXRlKGRpci5qb2luKFNIT1dfUkVRVUVTVCksIG5vd19zZWNzKCkudG9fc3RyaW5nKCkpOwogICAgfQp9CgovLy8g5raI6LS55LiA5qyh44CM5pi+56S656qX5Y+j44CN6K+35rGC77yb5pyJ6K+35rGC6L+U5ZueIHRydWXvvIjlubbliKDmjonmlofku7bvvInjgIIKZm4gdGFrZV9zaG93X3JlcXVlc3QoaWRlbnRpZmllcjogJnN0cikgLT4gYm9vbCB7CiAgICBsZXQgU29tZShkaXIpID0gc3RhdGVfZGlyKGlkZW50aWZpZXIpIGVsc2UgewogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH07CiAgICBsZXQgZmlsZSA9IGRpci5qb2luKFNIT1dfUkVRVUVTVCk7CiAgICBpZiBmaWxlLmlzX2ZpbGUoKSB7CiAgICAgICAgbGV0IF8gPSBzdGQ6OmZzOjpyZW1vdmVfZmlsZSgmZmlsZSk7CiAgICAgICAgdHJ1ZQogICAgfSBlbHNlIHsKICAgICAgICBmYWxzZQogICAgfQp9CgovLy8g5ZCv5Yqo55yL6Zeo54uX77ya562J5LiN5Yiw5YmN56uv5o+h5omL5bCx6Ieq5oSI44CCCnB1YiBmbiBzcGF3bl93YXRjaGRvZzxSOiBSdW50aW1lPihhcHA6IEFwcEhhbmRsZTxSPikgewogICAgbGV0IGlkZW50aWZpZXIgPSBhcHAuY29uZmlnKCkuaWRlbnRpZmllci5jbG9uZSgpOwogICAgdGF1cmk6OmFzeW5jX3J1bnRpbWU6OnNwYXduKGFzeW5jIG1vdmUgewogICAgICAgIGlmIHN0YXJ0dXBfdGltZWRfb3V0KEZJUlNUX1dBSVQpLmF3YWl0IHsKICAgICAgICAgICAgZXByaW50bG4hKAogICAgICAgICAgICAgICAgIlt3ZWJ2aWV3LWd1YXJkXSDkuLvnlYzpnaIge31zIOWGheayoeacieWwsee7quS/oeWPt++8jOWFiOWwneivlemHjei9vSIsCiAgICAgICAgICAgICAgICBGSVJTVF9XQUlULmFzX3NlY3MoKQogICAgICAgICAgICApOwogICAgICAgICAgICAvLyDwn5S0IOesrOS4gOasoei2heaXtuWwseiQveagh+iusO+8muagh+iusOeahOivreS5ieaYr+OAjOi/measoeWQr+WKqOeVjOmdouS4iuS4jeadpeOAje+8jAogICAgICAgICAgICAvLyDogIzkuI3mmK/jgIzph43ovb3kuZ/msqHmlZHjgI3jgILov5nmoLfljbPkvb/nlKjmiLflnKjov5nkuYvlkI7miYvliqjlhbPmjonov5vnqIvvvIwKICAgICAgICAgICAgLy8g5LiL5qyh5ZCv5YqoIHByZWZsaWdodCDku43og73nnIvliLDmoIforrDlubbph43nva4gcHJvZmlsZeOAggogICAgICAgICAgICAvLyDoi6UgcmVsb2FkIOWQjuaBouWkjeato+W4uO+8jG1hcmtfcmVhZHkoKSDkvJrmiormoIforrDmuIXmjonjgIIKICAgICAgICAgICAgaWYgcmV0cnlfc3RhcnR1cCgmYXBwKS5hd2FpdCAmJiBzdGFydHVwX3RpbWVkX291dChTRUNPTkRfV0FJVCkuYXdhaXQgewogICAgICAgICAgICAgICAgZXByaW50bG4hKCJbd2Vidmlldy1ndWFyZF0g6YeN6L295peg5pWIIOKHkiDliKTlrpogV2ViVmlldzIg55So5oi35pWw5o2u55uu5b2V5bey5o2f5Z2PIik7CiAgICAgICAgICAgICAgICBpZiBjb29sZG93bl9hY3RpdmUoJmlkZW50aWZpZXIpIHsKICAgICAgICAgICAgICAgICAgICBlcHJpbnRsbiEoCiAgICAgICAgICAgICAgICAgICAgICAgICJbd2Vidmlldy1ndWFyZF0g5pyA6L+R5bey6YeN572u6L+HIHByb2ZpbGUg5LuN5pyq5oGi5aSN77yM5LiN5YaN6YeN5ZCv77yI6YG/5YWN6YeN5ZCv6aOO5pq077yJ77ybXAogICAgICAgICAgICAgICAgICAgICAgICAg5Y+v5omY55uY44CO6YeN6L2955WM6Z2i44CP5oiW5omL5Yqo6YeN5byAIgogICAgICAgICAgICAgICAgICAgICk7CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGVwcmludGxuISgiW3dlYnZpZXctZ3VhcmRdIOmHjeWQr+i/m+eoi++8jOS4i+asoeWQr+WKqOS8muiHquWKqOmHjeW7uiBwcm9maWxlIik7CiAgICAgICAgICAgICAgICAgICAgLy8gYHJlc3RhcnQoKWAg6L+U5ZueIGAhYO+8jOi/memHjOS5i+WQjuS4jeS8muWGjeW+gOS4i+i1sOOAggogICAgICAgICAgICAgICAgICAgIGxldCBoYW5kbGUgPSBhcHAuY2xvbmUoKTsKICAgICAgICAgICAgICAgICAgICBsZXQgXyA9IGFwcC5ydW5fb25fbWFpbl90aHJlYWQobW92ZSB8fCB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIFNUQVJUVVBfUEVORElORy5sb2FkKE9yZGVyaW5nOjpBY3F1aXJlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgJiYgaGFuZGxlLmdldF93ZWJ2aWV3X3dpbmRvdyhjcmF0ZTo6dHJheTo6TUFJTl9XSU5ET1dfTEFCRUwpLmlzX3NvbWUoKQogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBoYW5kbGUucmVzdGFydCgpOwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIC8vIOWwsee7quWQjuW4uOmpu++8muesrOS6jOS4quWunuS+i+S8muWGmSBgLnNob3ctcmVxdWVzdGDvvIzor7fmiJHku6zmiornqpflj6PmmL7npLrlh7rmnaXjgIIKICAgICAgICAvLyDov5nmoLfnlKjmiLfph43lpI3ngrnlm77moIfkuI3lho3kuqfnlJ/nrKzkuozkuKrpu5Hnqpflj6PvvIzogIzmmK/miorlt7LmnInnqpflj6PllKTliLDliY3pnaLjgIIKICAgICAgICBsb29wIHsKICAgICAgICAgICAgdG9raW86OnRpbWU6OnNsZWVwKER1cmF0aW9uOjpmcm9tX3NlY3MoMSkpLmF3YWl0OwogICAgICAgICAgICBpZiB0YWtlX3Nob3dfcmVxdWVzdCgmaWRlbnRpZmllcikgewogICAgICAgICAgICAgICAgZXByaW50bG4hKCJbd2Vidmlldy1ndWFyZF0g5pS25Yiw5pi+56S656qX5Y+j6K+35rGCIik7CiAgICAgICAgICAgICAgICBjcmF0ZTo6dHJheTo6c2hvd19tYWluX3dpbmRvdygmYXBwKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0pOwp9CgovLy8g5LiO5omY55uY5pON5L2c5Liy6KGM77yM6YG/5YWN5bey5o6S6Zif55qE6LaF5pe25Zue6LCD5Zyo6L276YeP5qih5byP5Lit6YeN5bu65Li756qX5Y+j44CCCmFzeW5jIGZuIHJldHJ5X3N0YXJ0dXA8UjogUnVudGltZT4oYXBwOiAmQXBwSGFuZGxlPFI+KSAtPiBib29sIHsKICAgIGxldCBoYW5kbGUgPSBhcHAuY2xvbmUoKTsKICAgIGxldCAoc2VuZCwgcmVjZWl2ZSkgPSB0b2tpbzo6c3luYzo6b25lc2hvdDo6Y2hhbm5lbCgpOwogICAgbGV0IHF1ZXVlZCA9IGFwcC5ydW5fb25fbWFpbl90aHJlYWQobW92ZSB8fCB7CiAgICAgICAgbGV0IFNvbWUod2luZG93KSA9IGhhbmRsZS5nZXRfd2Vidmlld193aW5kb3coY3JhdGU6OnRyYXk6Ok1BSU5fV0lORE9XX0xBQkVMKSBlbHNlIHsKICAgICAgICAgICAgY2FuY2VsX3N0YXJ0dXAoKTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH07CiAgICAgICAgbGV0IGRpciA9IHN0YXRlX2RpcigmaGFuZGxlLmNvbmZpZygpLmlkZW50aWZpZXIpOwogICAgICAgIGlmICFwcmVwYXJlX3JlbG9hZCgmU1RBUlRVUF9QRU5ESU5HLCBkaXIuYXNfZGVyZWYoKSkgewogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGxldCBfID0gd2luZG93LnJlbG9hZCgpOwogICAgICAgIGxldCBfID0gc2VuZC5zZW5kKCgpKTsKICAgIH0pOwogICAgcXVldWVkLmlzX29rKCkgJiYgcmVjZWl2ZS5hd2FpdC5pc19vaygpCn0KCi8vLyDliY3nq6/mj6HmiYvmiJDlip/miJbkuLvliqjov5vlhaXovbvph4/mqKHlvI/pg73kvJrnu4jmraLnrYnlvoXjgIIKYXN5bmMgZm4gc3RhcnR1cF90aW1lZF9vdXQobGltaXQ6IER1cmF0aW9uKSAtPiBib29sIHsKICAgIGxldCBzdGVwID0gRHVyYXRpb246OmZyb21fbWlsbGlzKDI1MCk7CiAgICBsZXQgbXV0IHdhaXRlZCA9IER1cmF0aW9uOjpaRVJPOwogICAgd2hpbGUgd2FpdGVkIDwgbGltaXQgewogICAgICAgIGlmICFTVEFSVFVQX1BFTkRJTkcubG9hZChPcmRlcmluZzo6QWNxdWlyZSkgewogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQogICAgICAgIHRva2lvOjp0aW1lOjpzbGVlcChzdGVwKS5hd2FpdDsKICAgICAgICB3YWl0ZWQgKz0gc3RlcDsKICAgIH0KICAgIFNUQVJUVVBfUEVORElORy5sb2FkKE9yZGVyaW5nOjpBY3F1aXJlKQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBsZWF2aW5nX3N0YXJ0dXBfY2FuY2Vsc19xdWV1ZWRfcmVsb2Fkc19hbmRfY2xlYXJzX2FueV9tYXJrZXIoKSB7CiAgICAgICAgbGV0IGRpciA9IHN0ZDo6ZW52Ojp0ZW1wX2RpcigpLmpvaW4oZm9ybWF0ISgid2Itc3RhcnR1cC17fSIsIHV1aWQ6OlV1aWQ6Om5ld192NCgpKSk7CiAgICAgICAgc3RkOjpmczo6Y3JlYXRlX2RpcigmZGlyKS51bndyYXAoKTsKICAgICAgICBsZXQgbWFya2VyID0gZGlyLmpvaW4oTUFSS0VSKTsKICAgICAgICBmb3IgdGltZWRfb3V0IGluIFtmYWxzZSwgdHJ1ZV0gewogICAgICAgICAgICBsZXQgcGVuZGluZyA9IEF0b21pY0Jvb2w6Om5ldyh0cnVlKTsKICAgICAgICAgICAgaWYgdGltZWRfb3V0IHsKICAgICAgICAgICAgICAgIGFzc2VydCEocHJlcGFyZV9yZWxvYWQoJnBlbmRpbmcsIFNvbWUoJmRpcikpKTsKICAgICAgICAgICAgICAgIGFzc2VydCEobWFya2VyLmlzX2ZpbGUoKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXNzZXJ0IShmaW5pc2hfc3RhcnR1cCgmcGVuZGluZywgU29tZSgmZGlyKSkpOwogICAgICAgICAgICBhc3NlcnQhKCFtYXJrZXIuZXhpc3RzKCkpOwogICAgICAgICAgICAvLyBBIGNhbGxiYWNrIHF1ZXVlZCBiZWZvcmUgdGhlIHRyYXkgYWN0aW9uIG1heSBydW4gYWZ0ZXIgd2luZG93IHJlY3JlYXRpb24uCiAgICAgICAgICAgIGFzc2VydCEoIXByZXBhcmVfcmVsb2FkKCZwZW5kaW5nLCBTb21lKCZkaXIpKSk7CiAgICAgICAgICAgIGFzc2VydCEoIW1hcmtlci5leGlzdHMoKSk7CiAgICAgICAgICAgIGFzc2VydCEoIWZpbmlzaF9zdGFydHVwKCZwZW5kaW5nLCBTb21lKCZkaXIpKSk7CiAgICAgICAgfQogICAgICAgIHN0ZDo6ZnM6OnJlbW92ZV9kaXIoZGlyKS51bndyYXAoKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBjb29sZG93bl9zZWNzX2lzX25vdF96ZXJvKCkgewogICAgICAgIC8vIOWGt+WNtOW/hemhu+WtmOWcqO+8jOWQpuWImSLph43nva7kuZ/kv67kuI3lpb0i5Lya5Y+Y5oiQ5peg6ZmQ6YeN5ZCv44CCCiAgICAgICAgYXNzZXJ0IShDT09MRE9XTl9TRUNTID49IDYwKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBmaXJzdF93YWl0X2lzX2dlbmVyb3VzX2Vub3VnaF9mb3JfY29sZF9zdGFydCgpIHsKICAgICAgICAvLyDlhrflkK/liqggKyDpppblsY/mi4nmlbDmja7lrp7mtYsgMn41IOenku+8jOWIq+aKiumYiOWAvOiwg+W+l+Wkqua/gOi/m+WvvOiHtOivr+WIpOOAggogICAgICAgIGFzc2VydCEoRklSU1RfV0FJVCA+PSBEdXJhdGlvbjo6ZnJvbV9zZWNzKDgpKTsKICAgIH0KfQo=
+//! WebView2 白屏自愈。
+//!
+//! # 现象
+//!
+//! 主窗口只有原生标题栏，内容区空白 —— **前端压根没跑起来**，
+//! 所以 `PageErrorBoundary` 也没机会显示（它得先有 JS 在跑）。
+//!
+//! # 根因（2026-09-26 实测确认）
+//!
+//! WebView2 的**用户数据目录坏了**：`%LOCALAPPDATA%\<identifier>\EBWebView`。
+//! 决定性对照实验：
+//!
+//! | 条件 | 前端是否就绪 |
+//! |---|---|
+//! | 原样启动（沿用旧 profile，114 MB） | ✗ 22 秒都没就绪 |
+//! | 把 `EBWebView` 改名挪走，重新启动 | ✓ 4 秒内就绪 |
+//!
+//! 进程被强杀（任务管理器 / `taskkill /F` / 崩溃）时 profile 可能被写坏，
+//! 此后**每次启动都白屏**，重启机器也救不回来 —— 用户只能干瞪眼。
+//! （清 `msedgewebview2.exe` 残留进程没用：坏的是磁盘上的目录，不是进程。）
+//!
+//! # 对策
+//!
+//! 不猜"什么时候会坏"，而是**用结果反推**：
+//!
+//! 1. 前端挂载成功后调 `ui_ready`（`commands::ui_ready`）→ [`mark_ready`]。
+//! 2. 看门狗 12s 等不到握手 ⇒ 立刻写下标记（[`MARKER`]）并 `reload()` 一次；
+//!    再 15s 等不到就重启进程。
+//! 3. 下次启动时 [`preflight`] 看到标记 ⇒ 清掉残留 WebView2 子进程、把坏 profile
+//!    挪走，让 WebView2 重新建一个。
+//!
+//! 于是"永久白屏"降级为"最多白一次，下次启动自动恢复"；
+//! 另外托盘『重载界面』给一个手动兜底（白屏时托盘菜单仍然可用）。
+//!
+//! # 2026-09-26 修的两个致命缺陷
+//!
+//! 原实现有两个洞，实测会让"永久白屏"真的变成永久：
+//!
+//! 1. **`preflight` 挪 profile 失败也照样清标记** ⇒ 一旦 profile 被残留的
+//!    `msedgewebview2.exe` 占着（rename 失败），标记就被吃掉，下次启动不再重试。
+//!    现在：只有**确认挪走**（或本来就不存在）才清标记，否则保留给下次；
+//!    并且挪之前先杀掉属于本应用的残留 WebView2 子进程。
+//! 2. **标记要等 27 秒（12+15）才写** ⇒ 用户在这之前手动关掉进程，标记就丢了。
+//!    现在：第一次超时（12s）就写标记，语义改为「这次启动界面上不来」；
+//!    reload 后若恢复，`mark_ready()` 会把标记清掉。
+//!
+//! ⚠️ 防重启风暴：重启进程仍受 [`COOLDOWN`] 限制，但**重置 profile 不受限**
+//! （重置是幂等的、几乎总是有效，限制它只会让白屏卡死）。
+
+use std::path::PathBuf;
+use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::OnceLock;
+use std::time::{Duration, SystemTime, UNIX_EPOCH};
+
+use tauri::{AppHandle, Manager, Runtime};
+
+/// 只监控首次启动。主窗口主动销毁后，重建窗口不能重新激活旧计时器。
+static STARTUP_PENDING: AtomicBool = AtomicBool::new(true);
+
+/// 应用标识（= `%LOCALAPPDATA%` 下的目录名 / WebView2 profile 的父目录）。
+/// 由 [`preflight`] 在最早时机写入，之后的 [`mark_ready`] 直接复用。
+static IDENTIFIER: OnceLock<String> = OnceLock::new();
+
+/// 上次启动界面没起来 —— 存在就说明该重置 profile 了。
+const MARKER: &str = ".webview-broken";
+/// 上次重置 profile 的时刻（epoch 秒），用于防重启风暴。
+const COOLDOWN: &str = ".webview-reset-at";
+/// 冷却期内不再重置/重启，避免"重置也修不好"时无限重启。
+const COOLDOWN_SECS: u64 = 600;
+
+/// 等前端握手的上限。冷启动 + 首屏拉数据 2~5 秒，12 秒足够宽松。
+const FIRST_WAIT: Duration = Duration::from_secs(12);
+/// reload 之后再等多久。
+const SECOND_WAIT: Duration = Duration::from_secs(15);
+
+fn now_secs() -> u64 {
+    SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .map(|d| d.as_secs())
+        .unwrap_or(0)
+}
+
+/// 状态文件所在目录（与 WebView2 profile 同级，都在 `%LOCALAPPDATA%\<identifier>`）。
+fn state_dir(identifier: &str) -> Option<PathBuf> {
+    std::env::var_os("LOCALAPPDATA").map(|base| PathBuf::from(base).join(identifier))
+}
+
+/// 默认 profile 目录。
+fn profile_dir(identifier: &str) -> Option<PathBuf> {
+    state_dir(identifier).map(|dir| dir.join("EBWebView"))
+}
+
+/// **必须在 `tauri::Builder::build()` 之前调用。**
+///
+/// 上一次启动如果没能让前端就绪，就把坏掉的 WebView2 用户数据目录挪到一边，
+/// WebView2 下次会自己建一个干净的。
+///
+/// 只挪不改名内容，且用带时间戳的新名字，出问题还能翻回去看。
+pub fn preflight(identifier: &str) {
+    let _ = IDENTIFIER.set(identifier.to_string());
+    let Some(dir) = state_dir(identifier) else {
+        return;
+    };
+
+    // ① 每次都做：清掉上一轮被强杀留下的 WebView2 孤儿。
+    //    它们占着 profile 目录，新实例的 WebView2 初始化不了 ⇒ 空窗口。
+    //    这一步独立于 MARKER —— 大多数"白屏"到这一步就好了，不需要重置 profile。
+    let orphans = kill_orphan_webviews(identifier);
+    if orphans > 0 {
+        eprintln!("[webview-guard] 清掉 {orphans} 个残留 WebView2 子进程");
+        std::thread::sleep(std::time::Duration::from_millis(600));
+    }
+
+    // ② 只有上次启动确实没起来，才动 profile。
+    let marker = dir.join(MARKER);
+    if !marker.is_file() {
+        return;
+    }
+
+    eprintln!("[webview-guard] 上次启动界面没起来，重置 WebView2 用户数据目录");
+
+    let mut moved = false;
+    match profile_dir(identifier) {
+        Some(profile) if profile.exists() => {
+            let aside = profile.with_file_name(format!("EBWebView-broken-{}", now_secs()));
+            match std::fs::rename(&profile, &aside) {
+                Ok(()) => {
+                    moved = true;
+                    eprintln!("[webview-guard] 已挪走 profile -> {}", aside.display());
+                }
+                Err(error) => {
+                    eprintln!("[webview-guard] 挪 profile 失败（仍被占用？）: {error}")
+                }
+            }
+        }
+        // profile 本来就不在 —— 上次已经挪走了，这次 WebView2 会新建一个干净的。
+        _ => moved = true,
+    }
+
+    // 🔴 标记只在**确认 profile 已挪走**时才清。挪失败就留着，下次启动继续试。
+    // （之前无条件清标记 ⇒ rename 一旦被占用失败就永远不再重试，白屏变成永久的。）
+    if moved {
+        let _ = std::fs::remove_file(&marker);
+        let _ = std::fs::write(dir.join(COOLDOWN), now_secs().to_string());
+    } else {
+        eprintln!("[webview-guard] 保留失败标记，下次启动继续尝试重置");
+    }
+}
+
+/// 杀掉**孤儿** `msedgewebview2.exe`（父进程已退出）—— 只动属于本应用的那些。
+///
+/// # 为什么需要（2026-09-26 实测修正）
+///
+/// 之前把白屏归因为"profile 损坏"，进一步实测发现 **profile 往往是好的**：
+/// 把同一个 profile 在下次启动时放回去，3 秒就正常渲染。
+/// 真正卡住的是**上一轮被强杀的 WebView2 子进程还占着 profile 目录**，
+/// 新实例的 WebView2 初始化不了，于是只剩一个空窗口。
+///
+/// 所以要**每次启动都清一次孤儿**，而不是等看门狗判定失败。
+/// 只杀父进程已退出的：app 正常运行时它的 WebView2 孤儿判定不成立，不会误伤
+/// （也就不会出现"开第二个实例把第一个的 webview 打死"）。
+#[cfg(target_os = "windows")]
+fn kill_orphan_webviews(identifier: &str) -> usize {
+    use std::os::windows::process::CommandExt;
+    use std::process::Command;
+    /// CREATE_NO_WINDOW —— 避免启动 powershell 时闪黑框。
+    const CREATE_NO_WINDOW: u32 = 0x0800_0000;
+
+    let script = format!(
+        "Get-CimInstance Win32_Process -Filter \"Name='msedgewebview2.exe'\" | \
+         Where-Object {{ \
+            \"$($_.CommandLine)\" -like '*{identifier}*' -and \
+            -not (Get-Process -Id $_.ParentProcessId -ErrorAction SilentlyContinue) \
+         }} | \
+         ForEach-Object {{ Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue; \
+         Write-Output $_.ProcessId }}"
+    );
+    match Command::new("powershell")
+        .args(["-NoProfile", "-NonInteractive", "-Command", &script])
+        .creation_flags(CREATE_NO_WINDOW)
+        .output()
+    {
+        Ok(out) => String::from_utf8_lossy(&out.stdout)
+            .split_whitespace()
+            .filter(|s| s.parse::<u32>().is_ok())
+            .count(),
+        Err(_) => 0,
+    }
+}
+
+#[cfg(not(target_os = "windows"))]
+fn kill_orphan_webviews(_identifier: &str) -> usize {
+    0
+}
+
+/// 由 `commands::ui_ready` 调用；同时清掉失败标记。
+pub fn mark_ready() {
+    if cancel_startup() {
+        eprintln!("[webview-guard] 前端已就绪");
+    }
+}
+
+pub fn cancel_startup() -> bool {
+    let dir = IDENTIFIER.get().and_then(|id| state_dir(id));
+    finish_startup(&STARTUP_PENDING, dir.as_deref())
+}
+
+fn finish_startup(pending: &AtomicBool, dir: Option<&std::path::Path>) -> bool {
+    let was_pending = pending.swap(false, Ordering::AcqRel);
+    if let Some(dir) = dir {
+        let _ = std::fs::remove_file(dir.join(MARKER));
+    }
+    was_pending
+}
+
+fn prepare_reload(pending: &AtomicBool, dir: Option<&std::path::Path>) -> bool {
+    if !pending.load(Ordering::Acquire) {
+        return false;
+    }
+    if let Some(dir) = dir {
+        let _ = std::fs::create_dir_all(dir);
+        let _ = std::fs::write(dir.join(MARKER), now_secs().to_string());
+    }
+    // 前端握手可能恰好在文件写入期间到达。
+    if !pending.load(Ordering::Acquire) {
+        finish_startup(pending, dir);
+        return false;
+    }
+    true
+}
+
+fn cooldown_active(identifier: &str) -> bool {
+    let Some(dir) = state_dir(identifier) else {
+        return false;
+    };
+    let Ok(text) = std::fs::read_to_string(dir.join(COOLDOWN)) else {
+        return false;
+    };
+    let Ok(at) = text.trim().parse::<u64>() else {
+        return false;
+    };
+    now_secs().saturating_sub(at) < COOLDOWN_SECS
+}
+
+/// 手动重载主界面（托盘菜单用）。
+pub fn reload_main<R: Runtime>(app: &AppHandle<R>) {
+    let existing = app.get_webview_window(crate::tray::MAIN_WINDOW_LABEL);
+    crate::tray::show_main_window(app);
+    // 轻量模式退出时刚创建的窗口已经在加载。
+    if let Some(window) = existing {
+        let _ = window.reload();
+    }
+}
+
+// ---------------------------------------------------------------------------
+// 单实例保护（2026-09-26 实测：两个实例会争抢同一个 WebView2 profile，双双黑屏）
+// ---------------------------------------------------------------------------
+
+/// 第二个实例留给第一个实例的「请把窗口显示出来」请求文件。
+const SHOW_REQUEST: &str = ".show-request";
+
+/// 是否已有**另一个**本应用实例在运行。
+///
+/// # 为什么要挡
+///
+/// 两个实例共用 `%LOCALAPPDATA%\<identifier>\EBWebView`。实测（2026-09-26）：
+/// 双实例并存时**两个窗口都只有原生标题栏、内容区全黑**，日志里还伴随
+/// `监听 127.0.0.1:7863 失败: os error 10048`（后启动的那个抢不到反代端口）。
+/// 用户对这种情况的描述就是"点开是白屏"。
+///
+/// 用 `tasklist` 查同名进程并按 PID 排除自己 —— 不引入新依赖，
+/// 也不依赖文件锁（文件锁在进程被强杀时会留下假锁）。
+#[cfg(target_os = "windows")]
+pub fn another_instance_running() -> bool {
+    use std::os::windows::process::CommandExt;
+    use std::process::Command;
+    const CREATE_NO_WINDOW: u32 = 0x0800_0000;
+
+    let Ok(output) = Command::new("tasklist")
+        .args(["/FI", "IMAGENAME eq wb-switch-rust.exe", "/NH", "/FO", "CSV"])
+        .creation_flags(CREATE_NO_WINDOW)
+        .output()
+    else {
+        return false;
+    };
+    let text = String::from_utf8_lossy(&output.stdout);
+    let me = std::process::id().to_string();
+    text.lines()
+        .filter(|line| line.contains("wb-switch-rust.exe"))
+        .filter(|line| {
+            // CSV: "wb-switch-rust.exe","12345","Console",...
+            let parts: Vec<&str> = line.split("\",\"").collect();
+            !(parts.len() > 1 && parts[1].trim_matches('"') == me)
+        })
+        .count()
+        > 0
+}
+
+#[cfg(not(target_os = "windows"))]
+pub fn another_instance_running() -> bool {
+    false
+}
+
+/// 请求已经在跑的那个实例把主窗口显示出来（我们随后就退出）。
+pub fn request_show(identifier: &str) {
+    if let Some(dir) = state_dir(identifier) {
+        let _ = std::fs::create_dir_all(&dir);
+        let _ = std::fs::write(dir.join(SHOW_REQUEST), now_secs().to_string());
+    }
+}
+
+/// 消费一次「显示窗口」请求；有请求返回 true（并删掉文件）。
+fn take_show_request(identifier: &str) -> bool {
+    let Some(dir) = state_dir(identifier) else {
+        return false;
+    };
+    let file = dir.join(SHOW_REQUEST);
+    if file.is_file() {
+        let _ = std::fs::remove_file(&file);
+        true
+    } else {
+        false
+    }
+}
+
+/// 启动看门狗：等不到前端握手就自愈。
+pub fn spawn_watchdog<R: Runtime>(app: AppHandle<R>) {
+    let identifier = app.config().identifier.clone();
+    tauri::async_runtime::spawn(async move {
+        if startup_timed_out(FIRST_WAIT).await {
+            eprintln!(
+                "[webview-guard] 主界面 {}s 内没有就绪信号，先尝试重载",
+                FIRST_WAIT.as_secs()
+            );
+            // 🔴 第一次超时就落标记：标记的语义是「这次启动界面上不来」，
+            // 而不是「重载也没救」。这样即使用户在这之后手动关掉进程，
+            // 下次启动 preflight 仍能看到标记并重置 profile。
+            // 若 reload 后恢复正常，mark_ready() 会把标记清掉。
+            if retry_startup(&app).await && startup_timed_out(SECOND_WAIT).await {
+                eprintln!("[webview-guard] 重载无效 ⇒ 判定 WebView2 用户数据目录已损坏");
+                if cooldown_active(&identifier) {
+                    eprintln!(
+                        "[webview-guard] 最近已重置过 profile 仍未恢复，不再重启（避免重启风暴）；\
+                         可托盘『重载界面』或手动重开"
+                    );
+                } else {
+                    eprintln!("[webview-guard] 重启进程，下次启动会自动重建 profile");
+                    // `restart()` 返回 `!`，这里之后不会再往下走。
+                    let handle = app.clone();
+                    let _ = app.run_on_main_thread(move || {
+                        if STARTUP_PENDING.load(Ordering::Acquire)
+                            && handle.get_webview_window(crate::tray::MAIN_WINDOW_LABEL).is_some()
+                        {
+                            handle.restart();
+                        }
+                    });
+                }
+            }
+        }
+
+        // 就绪后常驻：第二个实例会写 `.show-request`，请我们把窗口显示出来。
+        // 这样用户重复点图标不再产生第二个黑窗口，而是把已有窗口唤到前面。
+        loop {
+            tokio::time::sleep(Duration::from_secs(1)).await;
+            if take_show_request(&identifier) {
+                eprintln!("[webview-guard] 收到显示窗口请求");
+                crate::tray::show_main_window(&app);
+            }
+        }
+    });
+}
+
+/// 与托盘操作串行，避免已排队的超时回调在轻量模式中重建主窗口。
+async fn retry_startup<R: Runtime>(app: &AppHandle<R>) -> bool {
+    let handle = app.clone();
+    let (send, receive) = tokio::sync::oneshot::channel();
+    let queued = app.run_on_main_thread(move || {
+        let Some(window) = handle.get_webview_window(crate::tray::MAIN_WINDOW_LABEL) else {
+            cancel_startup();
+            return;
+        };
+        let dir = state_dir(&handle.config().identifier);
+        if !prepare_reload(&STARTUP_PENDING, dir.as_deref()) {
+            return;
+        }
+        let _ = window.reload();
+        let _ = send.send(());
+    });
+    queued.is_ok() && receive.await.is_ok()
+}
+
+/// 前端握手成功或主动进入轻量模式都会终止等待。
+async fn startup_timed_out(limit: Duration) -> bool {
+    let step = Duration::from_millis(250);
+    let mut waited = Duration::ZERO;
+    while waited < limit {
+        if !STARTUP_PENDING.load(Ordering::Acquire) {
+            return false;
+        }
+        tokio::time::sleep(step).await;
+        waited += step;
+    }
+    STARTUP_PENDING.load(Ordering::Acquire)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn leaving_startup_cancels_queued_reloads_and_clears_any_marker() {
+        let dir = std::env::temp_dir().join(format!("wb-startup-{}", uuid::Uuid::new_v4()));
+        std::fs::create_dir(&dir).unwrap();
+        let marker = dir.join(MARKER);
+        for timed_out in [false, true] {
+            let pending = AtomicBool::new(true);
+            if timed_out {
+                assert!(prepare_reload(&pending, Some(&dir)));
+                assert!(marker.is_file());
+            }
+            assert!(finish_startup(&pending, Some(&dir)));
+            assert!(!marker.exists());
+            // A callback queued before the tray action may run after window recreation.
+            assert!(!prepare_reload(&pending, Some(&dir)));
+            assert!(!marker.exists());
+            assert!(!finish_startup(&pending, Some(&dir)));
+        }
+        std::fs::remove_dir(dir).unwrap();
+    }
+
+    #[test]
+    fn cooldown_secs_is_not_zero() {
+        // 冷却必须存在，否则"重置也修不好"会变成无限重启。
+        assert!(COOLDOWN_SECS >= 60);
+    }
+
+    #[test]
+    fn first_wait_is_generous_enough_for_cold_start() {
+        // 冷启动 + 首屏拉数据实测 2~5 秒，别把阈值调得太激进导致误判。
+        assert!(FIRST_WAIT >= Duration::from_secs(8));
+    }
+}

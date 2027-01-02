@@ -1,1 +1,328 @@
-Ly8hIFR1cmluZyDorr7lpIfku6TniYzvvIhgWC1EZXZpY2UtVG9rZW5g77yJ6YeH6ZuG44CCCi8vIQovLyEgIyMg5Li65LuA5LmI6ZyA6KaB5a6DCi8vIQovLyEgV29ya0J1ZGR5IDUuMTMueCDmoYzpnaLnq6/lnKgqKuavj+adoeaooeWei+ivt+axgioq5ZKMICoqdG9rZW4g5Yi35paw5YmNKirpg73kvJrosIPnlKgKLy8hIGBuYXRpdmUvdHVyaW5nLXNka2Ag5Y+W5LiA5p6aIGB2MzpgIOW8gOWktOeahOiuvuWkh+S7pOeJjO+8jOaUvui/myBgWC1EZXZpY2UtVG9rZW5g44CCCi8vISDov5nmmK/lrpjmlrnor7fmsYLlvaLnirbph4zllK/kuIDml6Dms5XnlKjmma7pgJogSFRUUCDlpLTkvKrpgKDnmoTpg6jliIbvvJoKLy8hCi8vISAtIOWumOaWuSBgbWFpbi9zZXJ2ZXIuanNgIOeahCBgY29udmVyc2F0aW9uRGV2aWNlUmlza0hlYWRlcnMoKWAg5ZyoIHdpbjMyIOS4igovLyEgICDlhYjlj5borr7lpIfpo47pmanlv6vnhafvvIzlho3mioogYFgtRGV2aWNlLVRva2VuYCDms6jlhaUgQUNQIOS8muivne+8mwovLyEgLSBgbWFpbi9kZXZpY2UtdG9rZW4uanNgIOi/mOS4k+mXqOe7mSBgL2F1dGgvdG9rZW4vcmVmcmVzaGDvvIgzcyDpooTnrpfvvInlkowKLy8hICAgYC9hdXRoL3Rva2VuYCDnrb7lj5Hpk77ot6/mjILlkIzkuIDmnprku6TniYzvvJsKLy8hIC0g5Y+N5Luj5q2k5YmN5a6M5YWo5rKh5pyJ6L+Z5Liq5aS077yM6K+35rGC5Zyo44CM5Lya6K+d57qn6aOO5o6n44CN55yL5p2l5bCx5pivKirpnZ7lrpjmlrnlrqLmiLfnq68qKu+8mgovLyEgICDnrKzkuIDmnaHmlL7ooYzjgIHpmo/lkI7mlbTkuKogdG9rZW4g5a625peP6KKr5ZCK6ZSA77yIaXNzdWUgIzExIOeahCAyMDAg4oaSIDQwMSDml7bluo/vvInjgIIKLy8hCi8vISAjIyDlrp7njrDmlrnlvI8KLy8hCi8vISDlrpjmlrkgU0RLIOaYryBOLUFQSSDljp/nlJ/mqKHlnZfvvIxSdXN0IOS4jeiDveebtOaOpeiwg+eUqOOAgui/memHjOWkjeeUqCoq55So5oi35py65Zmo5LiK5bey57uPCi8vISDlronoo4XnmoQgV29ya0J1ZGR5IOiHquW4piBFbGVjdHJvbioq77yIYEVMRUNUUk9OX1JVTl9BU19OT0RFPTFgIOaXtuWwseaYryBOb2Rl77yJ77yMCi8vISDnlLHkuIDkuKrlh6DljYHooYznmoTovoXliqnohJrmnKzliqDovb0gYHR1cmluZ19zZGsubm9kZWAg5bm26L6T5Ye6IEpTT07jgILov5nmoLfvvJoKLy8hCi8vISAtIOS4jeW8leWFpSBOb2RlIOi/kOihjOaXtuS+nei1lu+8iFdvcmtCdWRkeSDmnKzouqvlsLHmmK/mnKzlt6XlhbfnmoTov5DooYzliY3mj5DvvInvvJsKLy8hIC0g5LiN5aSN5Yi244CB5LiN5L+u5pS55a6Y5pa55Y6f55Sf5paH5Lu277yM5Y+q6K+75Yqg6L2977ybCi8vISAtIOaXoOeql+WPo+WQr+WKqO+8iGBDUkVBVEVfTk9fV0lORE9XYO+8ie+8jOS4jeW8uee7iOerr+OAggovLyEKLy8hIOS7pOeJjOe8k+WtmCA0IOWIhumSn++8iOWumOaWueWQjuWPsOWIt+aWsOmXtOmalOaYryA1IOWIhumSn++8ieOAguWksei0peaXtuefreacn+eGlOaWre+8jOmBv+WFjeavj+adoQovLyEg6K+35rGC6YO95ouJ6LW35LiA5qyh5a2Q6L+b56iL44CCCgojW2NmZyh3aW5kb3dzKV0KdXNlIHN0ZDo6cGF0aDo6e1BhdGgsIFBhdGhCdWZ9Owp1c2Ugc3RkOjpzeW5jOjpNdXRleDsKdXNlIHN0ZDo6dGltZTo6e0R1cmF0aW9uLCBJbnN0YW50fTsKCiNbY2ZnKHdpbmRvd3MpXQp1c2Ugc2VyZGVfanNvbjo6VmFsdWU7CgojW2NmZyh3aW5kb3dzKV0KdXNlIGNyYXRlOjptb2R1bGVzOjplZGl0aW9uOjp7ZGVza3RvcF92ZXJzaW9uLCBFZGl0aW9ufTsKCi8vLyDlrpjmlrnkuqflk4HphY3nva7ph4znmoQgYGNvbmZpZy50dXJpbmdTZGsuY2hhbm5lbElkYO+8iFdvcmtCdWRkeSDlm73lhoXniYjvvInjgIIKI1tjZmcod2luZG93cyldCmNvbnN0IERFRkFVTFRfQ0hBTk5FTF9JRDogdTY0ID0gMTA5MTQ0OwovLy8g5Luk54mM5Zyo5pys5Zyw57yT5a2Y5aSa5LmF44CC5a6Y5pa55q+PIDUg5YiG6ZKf5Yi35paw5LiA5qyh77yM6L+Z6YeM55WZIDEg5YiG6ZKf5L2Z6YeP44CCCmNvbnN0IENBQ0hFX1RUTDogRHVyYXRpb24gPSBEdXJhdGlvbjo6ZnJvbV9zZWNzKDI0MCk7Ci8vLyDlj5bku6TniYzlrZDov5vnqIvnmoTnoazotoXml7bjgIIKI1tjZmcod2luZG93cyldCmNvbnN0IEZFVENIX1RJTUVPVVQ6IER1cmF0aW9uID0gRHVyYXRpb246OmZyb21fc2VjcygxMik7Ci8vLyDlpLHotKXlkI7nmoTnhpTmlq3ml7bpl7TvvIzpgb/lhY3mr4/kuKogY2hhdCDor7fmsYLpg73ph43mlrDmi4notbflrZDov5vnqIvjgIIKY29uc3QgRkFJTFVSRV9CQUNLT0ZGOiBEdXJhdGlvbiA9IER1cmF0aW9uOjpmcm9tX3NlY3MoNjApOwoKI1tkZXJpdmUoRGVmYXVsdCldCnN0cnVjdCBDYWNoZSB7CiAgICB0b2tlbjogT3B0aW9uPFN0cmluZz4sCiAgICBhdDogT3B0aW9uPEluc3RhbnQ+LAogICAgZmFpbGVkX2F0OiBPcHRpb248SW5zdGFudD4sCiAgICBsYXN0X2Vycm9yOiBPcHRpb248U3RyaW5nPiwKfQoKc3RhdGljIENBQ0hFOiBNdXRleDxDYWNoZT4gPSBNdXRleDo6bmV3KENhY2hlIHsKICAgIHRva2VuOiBOb25lLAogICAgYXQ6IE5vbmUsCiAgICBmYWlsZWRfYXQ6IE5vbmUsCiAgICBsYXN0X2Vycm9yOiBOb25lLAp9KTsKCnN0YXRpYyBGRVRDSF9MT0NLOiB0b2tpbzo6c3luYzo6TXV0ZXg8KCk+ID0gdG9raW86OnN5bmM6Ok11dGV4Ojpjb25zdF9uZXcoKCkpOwoKLy8vIOWPluW9k+WJjeWPr+eUqOeahOiuvuWkh+S7pOeJjO+8m+S4jeWPr+eUqOaXtui/lOWbniBgTm9uZWDvvIjkuI7lrpjmlrnotoXml7bpmY3nuqfkuIDoh7TvvInjgIIKcHViIGFzeW5jIGZuIGN1cnJlbnQoKSAtPiBPcHRpb248U3RyaW5nPiB7CiAgICBpZiBzdGQ6OmVudjo6dmFyX29zKCJXQl9TV0lUQ0hfRElTQUJMRV9ERVZJQ0VfVE9LRU4iKS5pc19zb21lKCkgewogICAgICAgIHJldHVybiBOb25lOwogICAgfQogICAgLy8g5Y+q5pyJIFdpbmRvd3Mg5a6e546w5LqG6YeH6ZuG77yb5YW25a6D5bmz5Y+w5q+P5qyh6YO96LWw5LiA6YGN5aSx6LSlICsg54aU5pat5pel5b+X5rKh5pyJ5oSP5LmJ44CCCiAgICBpZiAhY2ZnISh3aW5kb3dzKSB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBpZiBsZXQgU29tZSh0b2tlbikgPSBmcmVzaF9jYWNoZWQoKSB7CiAgICAgICAgcmV0dXJuIFNvbWUodG9rZW4pOwogICAgfQogICAgbGV0IF9ndWFyZCA9IEZFVENIX0xPQ0subG9jaygpLmF3YWl0OwogICAgLy8g562J6ZSB5pyf6Ze05Yir55qE6K+35rGC5Y+v6IO95bey57uP5Yi35paw5aW95LqG44CCCiAgICBpZiBsZXQgU29tZSh0b2tlbikgPSBmcmVzaF9jYWNoZWQoKSB7CiAgICAgICAgcmV0dXJuIFNvbWUodG9rZW4pOwogICAgfQogICAgaWYgaW5fZmFpbHVyZV9iYWNrb2ZmKCkgewogICAgICAgIHJldHVybiBOb25lOwogICAgfQogICAgbWF0Y2ggZmV0Y2goKS5hd2FpdCB7CiAgICAgICAgT2sodG9rZW4pID0+IHsKICAgICAgICAgICAgbGV0IG11dCBjYWNoZSA9IENBQ0hFLmxvY2soKS51bndyYXAoKTsKICAgICAgICAgICAgY2FjaGUudG9rZW4gPSBTb21lKHRva2VuLmNsb25lKCkpOwogICAgICAgICAgICBjYWNoZS5hdCA9IFNvbWUoSW5zdGFudDo6bm93KCkpOwogICAgICAgICAgICBjYWNoZS5mYWlsZWRfYXQgPSBOb25lOwogICAgICAgICAgICBjYWNoZS5sYXN0X2Vycm9yID0gTm9uZTsKICAgICAgICAgICAgU29tZSh0b2tlbikKICAgICAgICB9CiAgICAgICAgRXJyKGVycm9yKSA9PiB7CiAgICAgICAgICAgIGxldCBtdXQgY2FjaGUgPSBDQUNIRS5sb2NrKCkudW53cmFwKCk7CiAgICAgICAgICAgIGNhY2hlLmZhaWxlZF9hdCA9IFNvbWUoSW5zdGFudDo6bm93KCkpOwogICAgICAgICAgICBjYWNoZS5sYXN0X2Vycm9yID0gU29tZShlcnJvci5jbG9uZSgpKTsKICAgICAgICAgICAgZHJvcChjYWNoZSk7CiAgICAgICAgICAgIGVwcmludGxuISgiW+iuvuWkh+S7pOeJjF0g6I635Y+W5aSx6LSl77yM5pys6K+35rGC6ZmN57qn5Li65LiN5bimIFgtRGV2aWNlLVRva2VuOiB7ZXJyb3J9Iik7CiAgICAgICAgICAgIE5vbmUKICAgICAgICB9CiAgICB9Cn0KCmZuIGZyZXNoX2NhY2hlZCgpIC0+IE9wdGlvbjxTdHJpbmc+IHsKICAgIGxldCBjYWNoZSA9IENBQ0hFLmxvY2soKS51bndyYXAoKTsKICAgIG1hdGNoICgmY2FjaGUudG9rZW4sIGNhY2hlLmF0KSB7CiAgICAgICAgKFNvbWUodG9rZW4pLCBTb21lKGF0KSkgaWYgYXQuZWxhcHNlZCgpIDwgQ0FDSEVfVFRMID0+IFNvbWUodG9rZW4uY2xvbmUoKSksCiAgICAgICAgXyA9PiBOb25lLAogICAgfQp9CgpmbiBpbl9mYWlsdXJlX2JhY2tvZmYoKSAtPiBib29sIHsKICAgIGxldCBjYWNoZSA9IENBQ0hFLmxvY2soKS51bndyYXAoKTsKICAgIGNhY2hlCiAgICAgICAgLmZhaWxlZF9hdAogICAgICAgIC5tYXAofGF0fCBhdC5lbGFwc2VkKCkgPCBGQUlMVVJFX0JBQ0tPRkYpCiAgICAgICAgLnVud3JhcF9vcihmYWxzZSkKfQoKYXN5bmMgZm4gZmV0Y2goKSAtPiBSZXN1bHQ8U3RyaW5nLCBTdHJpbmc+IHsKICAgICNbY2ZnKG5vdCh3aW5kb3dzKSldCiAgICB7CiAgICAgICAgcmV0dXJuIEVycigi5LuFIFdpbmRvd3Mg5qGM6Z2i56uv5o+Q5L6bIFR1cmluZyBTREsiLnRvX3N0cmluZygpKTsKICAgIH0KCiAgICAjW2NmZyh3aW5kb3dzKV0KICAgIHsKICAgICAgICBsZXQgZXhlID0gd29ya2J1ZGR5X25vZGVfZXhlKCkKICAgICAgICAgICAgLm9rX29yX2Vsc2UofHwgIuacquaJvuWIsOW3suWuieijheeahCBXb3JrQnVkZHnvvIjml6Dms5XliqDovb0gVHVyaW5nIFNES++8iSIudG9fc3RyaW5nKCkpPzsKICAgICAgICBsZXQgbW9kdWxlX2RpciA9IHR1cmluZ19zZGtfZGlyKCZleGUpCiAgICAgICAgICAgIC5va19vcl9lbHNlKHx8IGZvcm1hdCEoInt9IOe8uuWwkSBuYXRpdmUvdHVyaW5nLXNkayIsIGV4ZS5kaXNwbGF5KCkpKT87CiAgICAgICAgbGV0IHNjcmlwdCA9IGVuc3VyZV9oZWxwZXJfc2NyaXB0KCk/OwogICAgICAgIGxldCBjaGFubmVsID0gc3RkOjplbnY6OnZhcigiV0JfU1dJVENIX1RVUklOR19DSEFOTkVMX0lEIikKICAgICAgICAgICAgLm9rKCkKICAgICAgICAgICAgLmFuZF90aGVuKHx2fCB2LnRyaW0oKS5wYXJzZTo6PHU2ND4oKS5vaygpKQogICAgICAgICAgICAuZmlsdGVyKHx2fCAqdiA+IDApCiAgICAgICAgICAgIC51bndyYXBfb3IoREVGQVVMVF9DSEFOTkVMX0lEKTsKICAgICAgICBsZXQgdmVyc2lvbiA9IGRlc2t0b3BfdmVyc2lvbigpOwogICAgICAgIGxldCBwcm9kdWN0ID0gIldvcmtCdWRkeSI7CgogICAgICAgIGxldCBtdXQgY21kID0gdG9raW86OnByb2Nlc3M6OkNvbW1hbmQ6Om5ldygmZXhlKTsKICAgICAgICBjbWQuYXJnKCZzY3JpcHQpCiAgICAgICAgICAgIC5hcmcoJm1vZHVsZV9kaXIpCiAgICAgICAgICAgIC5hcmcoY2hhbm5lbC50b19zdHJpbmcoKSkKICAgICAgICAgICAgLmFyZyhwcm9kdWN0KQogICAgICAgICAgICAuYXJnKCZ2ZXJzaW9uKQogICAgICAgICAgICAuZW52KCJFTEVDVFJPTl9SVU5fQVNfTk9ERSIsICIxIikKICAgICAgICAgICAgLmVudigiRUxFQ1RST05fTk9fQVRUQUNIX0NPTlNPTEUiLCAiMSIpCiAgICAgICAgICAgIC5zdGRpbihzdGQ6OnByb2Nlc3M6OlN0ZGlvOjpudWxsKCkpCiAgICAgICAgICAgIC5zdGRvdXQoc3RkOjpwcm9jZXNzOjpTdGRpbzo6cGlwZWQoKSkKICAgICAgICAgICAgLnN0ZGVycihzdGQ6OnByb2Nlc3M6OlN0ZGlvOjpwaXBlZCgpKQogICAgICAgICAgICAua2lsbF9vbl9kcm9wKHRydWUpOwogICAgICAgICNbY2ZnKHdpbmRvd3MpXQogICAgICAgIHsKICAgICAgICAgICAgLy8gQ1JFQVRFX05PX1dJTkRPV++8mue7neS4jeW8ueaOp+WItuWPsOeql+WPo++8iHRva2lvOjpwcm9jZXNzOjpDb21tYW5kIOWcqAogICAgICAgICAgICAvLyBXaW5kb3dzIOS4iuiHquW4puivpSBzZXR0ZXLvvInjgIIKICAgICAgICAgICAgY21kLmNyZWF0aW9uX2ZsYWdzKDB4MDgwMF8wMDAwKTsKICAgICAgICB9CgogICAgICAgIGxldCBvdXRwdXQgPSB0b2tpbzo6dGltZTo6dGltZW91dChGRVRDSF9USU1FT1VULCBjbWQub3V0cHV0KCkpCiAgICAgICAgICAgIC5hd2FpdAogICAgICAgICAgICAubWFwX2Vycih8X3wgZm9ybWF0ISgiVHVyaW5nIFNESyDovoXliqnov5vnqIvotoXml7bvvIh7fXPvvIkiLCBGRVRDSF9USU1FT1VULmFzX3NlY3MoKSkpPwogICAgICAgICAgICAubWFwX2Vycih8ZXwgZm9ybWF0ISgi5ouJ6LW3IFR1cmluZyBTREsg6L6F5Yqp6L+b56iL5aSx6LSlOiB7ZX0iKSk/OwoKICAgICAgICBsZXQgc3Rkb3V0ID0gU3RyaW5nOjpmcm9tX3V0ZjhfbG9zc3koJm91dHB1dC5zdGRvdXQpOwogICAgICAgIGxldCBzdGRlcnIgPSBTdHJpbmc6OmZyb21fdXRmOF9sb3NzeSgmb3V0cHV0LnN0ZGVycik7CiAgICAgICAgbGV0IGxpbmUgPSBzdGRvdXQKICAgICAgICAgICAgLmxpbmVzKCkKICAgICAgICAgICAgLnJldigpCiAgICAgICAgICAgIC5maW5kKHxsfCBsLnRyaW1fc3RhcnQoKS5zdGFydHNfd2l0aCgneycpKQogICAgICAgICAgICAub2tfb3JfZWxzZSh8fCB7CiAgICAgICAgICAgICAgICBsZXQgdGFpbCA9IHN0ZGVycgogICAgICAgICAgICAgICAgICAgIC5jaGFycygpCiAgICAgICAgICAgICAgICAgICAgLnJldigpCiAgICAgICAgICAgICAgICAgICAgLnRha2UoMzAwKQogICAgICAgICAgICAgICAgICAgIC5jb2xsZWN0Ojo8U3RyaW5nPigpCiAgICAgICAgICAgICAgICAgICAgLmNoYXJzKCkKICAgICAgICAgICAgICAgICAgICAucmV2KCkKICAgICAgICAgICAgICAgICAgICAuY29sbGVjdDo6PFN0cmluZz4oKTsKICAgICAgICAgICAgICAgIGZvcm1hdCEoIui+heWKqei/m+eoi+ayoeaciei+k+WHuuS7pOeJjO+8iGV4aXQ9ezo/fe+8iToge3RhaWx9Iiwgb3V0cHV0LnN0YXR1cy5jb2RlKCkpCiAgICAgICAgICAgIH0pPzsKICAgICAgICBsZXQgcGFyc2VkOiBWYWx1ZSA9IHNlcmRlX2pzb246OmZyb21fc3RyKGxpbmUudHJpbSgpKQogICAgICAgICAgICAubWFwX2Vycih8ZXwgZm9ybWF0ISgi6L6F5Yqp6L+b56iL6L6T5Ye65LiN5piv5ZCI5rOVIEpTT046IHtlfSIpKT87CiAgICAgICAgaWYgcGFyc2VkLmdldCgib2siKS5hbmRfdGhlbihWYWx1ZTo6YXNfYm9vbCkgIT0gU29tZSh0cnVlKSB7CiAgICAgICAgICAgIGxldCBlcnIgPSBwYXJzZWQKICAgICAgICAgICAgICAgIC5nZXQoImVycm9yIikKICAgICAgICAgICAgICAgIC5hbmRfdGhlbihWYWx1ZTo6YXNfc3RyKQogICAgICAgICAgICAgICAgLnVud3JhcF9vcigidW5rbm93biIpOwogICAgICAgICAgICByZXR1cm4gRXJyKGZvcm1hdCEoIlR1cmluZyBTREsg6L+U5Zue6ZSZ6K+vOiB7ZXJyfSIpKTsKICAgICAgICB9CiAgICAgICAgbGV0IHRva2VuID0gcGFyc2VkCiAgICAgICAgICAgIC5nZXQoInRva2VuIikKICAgICAgICAgICAgLmFuZF90aGVuKFZhbHVlOjphc19zdHIpCiAgICAgICAgICAgIC5tYXAoc3RyOjp0cmltKQogICAgICAgICAgICAuZmlsdGVyKHx0fCAhdC5pc19lbXB0eSgpKQogICAgICAgICAgICAub2tfb3JfZWxzZSh8fCAiVHVyaW5nIFNESyDov5Tlm57nqbrku6TniYwiLnRvX3N0cmluZygpKT87CiAgICAgICAgT2sodG9rZW4udG9fc3RyaW5nKCkpCiAgICB9Cn0KCi8vLyDlt7Llronoo4XnmoQgV29ya0J1ZGR5IOWPr+aJp+ihjOaWh+S7tuOAguS8mOWFiCBgV29ya0J1ZGR5LWFwcC5leGVg77yINS4xMy4xKyDkuLvov5vnqIvvvIwKLy8vIOWPr+ebtOaOpeS7pSBOb2RlIOaooeW8j+i/kOihjO+8ie+8jOaJvuS4jeWIsOWGjemAgOWbnuWQr+WKqOWZqOOAggojW2NmZyh3aW5kb3dzKV0KZm4gd29ya2J1ZGR5X25vZGVfZXhlKCkgLT4gT3B0aW9uPFBhdGhCdWY+IHsKICAgIGxldCBleGUgPSBjcmF0ZTo6bW9kdWxlczo6cHJvY2Vzczo6d2luZG93c193b3JrYnVkZHlfZXhlX3BhdGhfZm9yKEVkaXRpb246OkRvbWVzdGljKT87CiAgICBpZiBleGUKICAgICAgICAuZmlsZV9uYW1lKCkKICAgICAgICAuYW5kX3RoZW4ofHN8IHMudG9fc3RyKCkpCiAgICAgICAgLm1hcCh8bmFtZXwgbmFtZS5lcV9pZ25vcmVfYXNjaWlfY2FzZSgiV29ya0J1ZGR5LWFwcC5leGUiKSkKICAgICAgICAudW53cmFwX29yKGZhbHNlKQogICAgICAgICYmIGV4ZS5pc19maWxlKCkKICAgIHsKICAgICAgICByZXR1cm4gU29tZShleGUpOwogICAgfQogICAgaWYgbGV0IFNvbWUoZGlyKSA9IGV4ZS5wYXJlbnQoKSB7CiAgICAgICAgbGV0IGFwcCA9IGRpci5qb2luKCJXb3JrQnVkZHktYXBwLmV4ZSIpOwogICAgICAgIGlmIGFwcC5pc19maWxlKCkgewogICAgICAgICAgICByZXR1cm4gU29tZShhcHApOwogICAgICAgIH0KICAgIH0KICAgIFNvbWUoZXhlKQp9CgojW2NmZyh3aW5kb3dzKV0KZm4gdHVyaW5nX3Nka19kaXIoZXhlOiAmUGF0aCkgLT4gT3B0aW9uPFBhdGhCdWY+IHsKICAgIGxldCByZXNvdXJjZXMgPSBleGUucGFyZW50KCk/LmpvaW4oInJlc291cmNlcyIpOwogICAgbGV0IGRpciA9IHJlc291cmNlcwogICAgICAgIC5qb2luKCJhcHAuYXNhci51bnBhY2tlZCIpCiAgICAgICAgLmpvaW4oIm5hdGl2ZSIpCiAgICAgICAgLmpvaW4oInR1cmluZy1zZGsiKTsKICAgIGlmIGRpci5qb2luKCJpbmRleC5janMiKS5pc19maWxlKCkgewogICAgICAgIFNvbWUoZGlyKQogICAgfSBlbHNlIHsKICAgICAgICBOb25lCiAgICB9Cn0KCiNbY2ZnKHdpbmRvd3MpXQpmbiBoZWxwZXJfc2NyaXB0X3BhdGgoKSAtPiBQYXRoQnVmIHsKICAgIGNyYXRlOjptb2R1bGVzOjpjb25maWc6OnN0b3JlX2RpcigpLmpvaW4oInR1cmluZ19kZXZpY2VfdG9rZW4uY2pzIikKfQoKLy8vIOi+heWKqeiEmuacrOWGheWuueOAguWPguaVsO+8mmA8bW9kdWxlRGlyPiA8Y2hhbm5lbElkPiA8cHJvZHVjdE5hbWU+IDxwcm9kdWN0VmVyc2lvbj5g44CCCiNbY2ZnKGFueSh3aW5kb3dzLCB0ZXN0KSldCmNvbnN0IEhFTFBFUl9TQ1JJUFQ6ICZzdHIgPSByIyIndXNlIHN0cmljdCc7Ci8vIOeUsSB3Yi1zd2l0Y2gg5YaZ5YWl55qE5Y+q6K+76L6F5Yqp6ISa5pys77ya5Yqg6L29IFdvcmtCdWRkeSDoh6rluKbnmoQgVHVyaW5nIE4tQVBJIOaooeWdl++8jAovLyDovpPlh7rkuIDmnpogWC1EZXZpY2UtVG9rZW7jgILkuI3opoHlnKjov5nph4zlgZrku7vkvZXnvZHnu5zor7fmsYLmiJbno4Hnm5jlhpnlhaXjgIIKY29uc3QgcGF0aCA9IHJlcXVpcmUoJ25vZGU6cGF0aCcpOwpjb25zdCBbLCAsIG1vZHVsZURpciwgY2hhbm5lbElkLCBwcm9kdWN0TmFtZSwgcHJvZHVjdFZlcnNpb25dID0gcHJvY2Vzcy5hcmd2OwoKZnVuY3Rpb24gZmluaXNoKHBheWxvYWQpIHsKICB0cnkgeyBwcm9jZXNzLnN0ZG91dC53cml0ZShKU09OLnN0cmluZ2lmeShwYXlsb2FkKSk7IH0gY2F0Y2gge30KICBwcm9jZXNzLmV4aXQoMCk7Cn0KCihhc3luYyAoKSA9PiB7CiAgdHJ5IHsKICAgIGNvbnN0IGJpbmRpbmcgPSByZXF1aXJlKHBhdGguam9pbihtb2R1bGVEaXIsICdpbmRleC5janMnKSk7CiAgICBpZiAoIWJpbmRpbmcuaXNTdXBwb3J0ZWQgfHwgIWJpbmRpbmcuaXNTdXBwb3J0ZWQoKSkgewogICAgICBmaW5pc2goeyBvazogZmFsc2UsIGVycm9yOiBiaW5kaW5nLmdldExvYWRFcnJvciA/IGJpbmRpbmcuZ2V0TG9hZEVycm9yKCkgOiAndW5zdXBwb3J0ZWQnIH0pOwogICAgICByZXR1cm47CiAgICB9CiAgICBiaW5kaW5nLmNvbmZpZ3VyZShOdW1iZXIoY2hhbm5lbElkKSwgcHJvZHVjdE5hbWUsIHByb2R1Y3RWZXJzaW9uKTsKICAgIGNvbnN0IHRva2VuID0gYXdhaXQgYmluZGluZy5mZXRjaERldmljZVRva2VuKHsKICAgICAgdXNpbmdDYWNoZWRNZXNzYWdlOiB0cnVlLAogICAgICBpbmNsdWRlc091dGRhdGVkTWVzc2FnZTogZmFsc2UsCiAgICAgIGluY2x1ZGVzRGV2aWNlSW5mbzogdHJ1ZSwKICAgICAgdGltZW91dE1zOiAxMDAwMCwKICAgIH0pOwogICAgaWYgKHR5cGVvZiB0b2tlbiAhPT0gJ3N0cmluZycgfHwgdG9rZW4udHJpbSgpID09PSAnJykgewogICAgICBmaW5pc2goeyBvazogZmFsc2UsIGVycm9yOiAnZW1wdHkgdG9rZW4nIH0pOwogICAgICByZXR1cm47CiAgICB9CiAgICBmaW5pc2goeyBvazogdHJ1ZSwgdG9rZW46IHRva2VuLnRyaW0oKSB9KTsKICB9IGNhdGNoIChlcnJvcikgewogICAgZmluaXNoKHsgb2s6IGZhbHNlLCBlcnJvcjogU3RyaW5nKChlcnJvciAmJiAoZXJyb3IubWVzc2FnZSB8fCBlcnJvcikpIHx8IGVycm9yKSB9KTsKICB9Cn0pKCk7CiIjOwoKI1tjZmcod2luZG93cyldCmZuIGVuc3VyZV9oZWxwZXJfc2NyaXB0KCkgLT4gUmVzdWx0PFBhdGhCdWYsIFN0cmluZz4gewogICAgbGV0IHBhdGggPSBoZWxwZXJfc2NyaXB0X3BhdGgoKTsKICAgIGlmIGxldCBPayhleGlzdGluZykgPSBzdGQ6OmZzOjpyZWFkX3RvX3N0cmluZygmcGF0aCkgewogICAgICAgIGlmIGV4aXN0aW5nID09IEhFTFBFUl9TQ1JJUFQgewogICAgICAgICAgICByZXR1cm4gT2socGF0aCk7CiAgICAgICAgfQogICAgfQogICAgaWYgbGV0IFNvbWUocGFyZW50KSA9IHBhdGgucGFyZW50KCkgewogICAgICAgIHN0ZDo6ZnM6OmNyZWF0ZV9kaXJfYWxsKHBhcmVudCkKICAgICAgICAgICAgLm1hcF9lcnIofGV8IGZvcm1hdCEoIuWIm+W7uui+heWKqeiEmuacrOebruW9leWksei0pToge2V9IikpPzsKICAgIH0KICAgIHN0ZDo6ZnM6OndyaXRlKCZwYXRoLCBIRUxQRVJfU0NSSVBUKS5tYXBfZXJyKHxlfCBmb3JtYXQhKCLlhpnlhaXovoXliqnohJrmnKzlpLHotKU6IHtlfSIpKT87CiAgICBPayhwYXRoKQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBoZWxwZXJfc2NyaXB0X2lzX25vdF9lbXB0eV9hbmRfdXNlc19pbmRleF9janMoKSB7CiAgICAgICAgYXNzZXJ0IShIRUxQRVJfU0NSSVBULmNvbnRhaW5zKCJpbmRleC5janMiKSk7CiAgICAgICAgYXNzZXJ0IShIRUxQRVJfU0NSSVBULmNvbnRhaW5zKCJmZXRjaERldmljZVRva2VuIikpOwogICAgICAgIGFzc2VydCEoSEVMUEVSX1NDUklQVC5jb250YWlucygiY29uZmlndXJlIikpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGRpc2FibGluZ19lbnZfc2hvcnRfY2lyY3VpdHMoKSB7CiAgICAgICAgLy8g5Y+q6aqM6K+B57yT5a2YL+eOr+Wig+WIhuaUr+S4jSBwYW5pY++8m+ecn+WunueahCBTREsg6LCD55So5LiN5Zyo5Y2V5rWL6YeM5YGa44CCCiAgICAgICAgYXNzZXJ0IShmcmVzaF9jYWNoZWQoKS5pc19ub25lKCkpOwogICAgfQoKICAgIC8vLyDnnJ/mnLrlhpLng5/vvJrpnIDopoHmnKzmnLrlronoo4UgV29ya0J1ZGR5IDUuMTMueOOAgum7mOiupOW/veeVpe+8jOWPkeW4g+WJjeaJi+WKqOi3ke+8mgogICAgLy8vIGBjYXJnbyB0ZXN0IC1wIHdiLXN3aXRjaC1jb3JlIC0tbGliIGRldmljZV90b2tlbiAtLSAtLWlnbm9yZWQgLS1ub2NhcHR1cmVgCiAgICAjW3Rva2lvOjp0ZXN0XQogICAgI1tpZ25vcmVdCiAgICBhc3luYyBmbiBmZXRjaF9kZXZpY2VfdG9rZW5fZnJvbV9pbnN0YWxsZWRfd29ya2J1ZGR5KCkgewogICAgICAgIGxldCB0b2tlbiA9IGZldGNoKCkuYXdhaXQuZXhwZWN0KCLmnKzmnLrlupTog73lj5bliLAgVHVyaW5nIOiuvuWkh+S7pOeJjCIpOwogICAgICAgIGFzc2VydCEodG9rZW4uc3RhcnRzX3dpdGgoInYzOiIpLCAi5Luk54mM5YmN57yA5byC5bi4OiB7fSIsICZ0b2tlblsuLjgubWluKHRva2VuLmxlbigpKV0pOwogICAgICAgIGFzc2VydCEodG9rZW4ubGVuKCkgPiAxMDAsICLku6TniYzplb/luqblvILluLg6IHt9IiwgdG9rZW4ubGVuKCkpOwogICAgICAgIGVwcmludGxuISgiW+iuvuWkh+S7pOeJjF0gc21va2Ugb2ssIGxlbmd0aD17fSIsIHRva2VuLmxlbigpKTsKICAgIH0KfQo=
+//! Turing 设备令牌（`X-Device-Token`）采集。
+//!
+//! ## 为什么需要它
+//!
+//! WorkBuddy 5.13.x 桌面端在**每条模型请求**和 **token 刷新前**都会调用
+//! `native/turing-sdk` 取一枚 `v3:` 开头的设备令牌，放进 `X-Device-Token`。
+//! 这是官方请求形状里唯一无法用普通 HTTP 头伪造的部分：
+//!
+//! - 官方 `main/server.js` 的 `conversationDeviceRiskHeaders()` 在 win32 上
+//!   先取设备风险快照，再把 `X-Device-Token` 注入 ACP 会话；
+//! - `main/device-token.js` 还专门给 `/auth/token/refresh`（3s 预算）和
+//!   `/auth/token` 签发链路挂同一枚令牌；
+//! - 反代此前完全没有这个头，请求在「会话级风控」看来就是**非官方客户端**：
+//!   第一条放行、随后整个 token 家族被吊销（issue #11 的 200 → 401 时序）。
+//!
+//! ## 实现方式
+//!
+//! 官方 SDK 是 N-API 原生模块，Rust 不能直接调用。这里复用**用户机器上已经
+//! 安装的 WorkBuddy 自带 Electron**（`ELECTRON_RUN_AS_NODE=1` 时就是 Node），
+//! 由一个几十行的辅助脚本加载 `turing_sdk.node` 并输出 JSON。这样：
+//!
+//! - 不引入 Node 运行时依赖（WorkBuddy 本身就是本工具的运行前提）；
+//! - 不复制、不修改官方原生文件，只读加载；
+//! - 无窗口启动（`CREATE_NO_WINDOW`），不弹终端。
+//!
+//! 令牌缓存 4 分钟（官方后台刷新间隔是 5 分钟）。失败时短期熔断，避免每条
+//! 请求都拉起一次子进程。
+
+#[cfg(windows)]
+use std::path::{Path, PathBuf};
+use std::sync::Mutex;
+use std::time::{Duration, Instant};
+
+#[cfg(windows)]
+use serde_json::Value;
+
+#[cfg(windows)]
+use crate::modules::edition::{desktop_version, Edition};
+
+/// 官方产品配置里的 `config.turingSdk.channelId`（WorkBuddy 国内版）。
+#[cfg(windows)]
+const DEFAULT_CHANNEL_ID: u64 = 109144;
+/// 令牌在本地缓存多久。官方每 5 分钟刷新一次，这里留 1 分钟余量。
+const CACHE_TTL: Duration = Duration::from_secs(240);
+/// 取令牌子进程的硬超时。
+#[cfg(windows)]
+const FETCH_TIMEOUT: Duration = Duration::from_secs(12);
+/// 失败后的熔断时间，避免每个 chat 请求都重新拉起子进程。
+const FAILURE_BACKOFF: Duration = Duration::from_secs(60);
+
+#[derive(Default)]
+struct Cache {
+    token: Option<String>,
+    at: Option<Instant>,
+    failed_at: Option<Instant>,
+    last_error: Option<String>,
+}
+
+static CACHE: Mutex<Cache> = Mutex::new(Cache {
+    token: None,
+    at: None,
+    failed_at: None,
+    last_error: None,
+});
+
+static FETCH_LOCK: tokio::sync::Mutex<()> = tokio::sync::Mutex::const_new(());
+
+/// 取当前可用的设备令牌；不可用时返回 `None`（与官方超时降级一致）。
+pub async fn current() -> Option<String> {
+    if std::env::var_os("WB_SWITCH_DISABLE_DEVICE_TOKEN").is_some() {
+        return None;
+    }
+    // 只有 Windows 实现了采集；其它平台每次都走一遍失败 + 熔断日志没有意义。
+    if !cfg!(windows) {
+        return None;
+    }
+    if let Some(token) = fresh_cached() {
+        return Some(token);
+    }
+    let _guard = FETCH_LOCK.lock().await;
+    // 等锁期间别的请求可能已经刷新好了。
+    if let Some(token) = fresh_cached() {
+        return Some(token);
+    }
+    if in_failure_backoff() {
+        return None;
+    }
+    match fetch().await {
+        Ok(token) => {
+            let mut cache = CACHE.lock().unwrap();
+            cache.token = Some(token.clone());
+            cache.at = Some(Instant::now());
+            cache.failed_at = None;
+            cache.last_error = None;
+            Some(token)
+        }
+        Err(error) => {
+            let mut cache = CACHE.lock().unwrap();
+            cache.failed_at = Some(Instant::now());
+            cache.last_error = Some(error.clone());
+            drop(cache);
+            eprintln!("[设备令牌] 获取失败，本请求降级为不带 X-Device-Token: {error}");
+            None
+        }
+    }
+}
+
+fn fresh_cached() -> Option<String> {
+    let cache = CACHE.lock().unwrap();
+    match (&cache.token, cache.at) {
+        (Some(token), Some(at)) if at.elapsed() < CACHE_TTL => Some(token.clone()),
+        _ => None,
+    }
+}
+
+fn in_failure_backoff() -> bool {
+    let cache = CACHE.lock().unwrap();
+    cache
+        .failed_at
+        .map(|at| at.elapsed() < FAILURE_BACKOFF)
+        .unwrap_or(false)
+}
+
+async fn fetch() -> Result<String, String> {
+    #[cfg(not(windows))]
+    {
+        return Err("仅 Windows 桌面端提供 Turing SDK".to_string());
+    }
+
+    #[cfg(windows)]
+    {
+        let exe = workbuddy_node_exe()
+            .ok_or_else(|| "未找到已安装的 WorkBuddy（无法加载 Turing SDK）".to_string())?;
+        let module_dir = turing_sdk_dir(&exe)
+            .ok_or_else(|| format!("{} 缺少 native/turing-sdk", exe.display()))?;
+        let script = ensure_helper_script()?;
+        let channel = std::env::var("WB_SWITCH_TURING_CHANNEL_ID")
+            .ok()
+            .and_then(|v| v.trim().parse::<u64>().ok())
+            .filter(|v| *v > 0)
+            .unwrap_or(DEFAULT_CHANNEL_ID);
+        let version = desktop_version();
+        let product = "WorkBuddy";
+
+        let mut cmd = tokio::process::Command::new(&exe);
+        cmd.arg(&script)
+            .arg(&module_dir)
+            .arg(channel.to_string())
+            .arg(product)
+            .arg(&version)
+            .env("ELECTRON_RUN_AS_NODE", "1")
+            .env("ELECTRON_NO_ATTACH_CONSOLE", "1")
+            .stdin(std::process::Stdio::null())
+            .stdout(std::process::Stdio::piped())
+            .stderr(std::process::Stdio::piped())
+            .kill_on_drop(true);
+        #[cfg(windows)]
+        {
+            // CREATE_NO_WINDOW：绝不弹控制台窗口（tokio::process::Command 在
+            // Windows 上自带该 setter）。
+            cmd.creation_flags(0x0800_0000);
+        }
+
+        let output = tokio::time::timeout(FETCH_TIMEOUT, cmd.output())
+            .await
+            .map_err(|_| format!("Turing SDK 辅助进程超时（{}s）", FETCH_TIMEOUT.as_secs()))?
+            .map_err(|e| format!("拉起 Turing SDK 辅助进程失败: {e}"))?;
+
+        let stdout = String::from_utf8_lossy(&output.stdout);
+        let stderr = String::from_utf8_lossy(&output.stderr);
+        let line = stdout
+            .lines()
+            .rev()
+            .find(|l| l.trim_start().starts_with('{'))
+            .ok_or_else(|| {
+                let tail = stderr
+                    .chars()
+                    .rev()
+                    .take(300)
+                    .collect::<String>()
+                    .chars()
+                    .rev()
+                    .collect::<String>();
+                format!("辅助进程没有输出令牌（exit={:?}）: {tail}", output.status.code())
+            })?;
+        let parsed: Value = serde_json::from_str(line.trim())
+            .map_err(|e| format!("辅助进程输出不是合法 JSON: {e}"))?;
+        if parsed.get("ok").and_then(Value::as_bool) != Some(true) {
+            let err = parsed
+                .get("error")
+                .and_then(Value::as_str)
+                .unwrap_or("unknown");
+            return Err(format!("Turing SDK 返回错误: {err}"));
+        }
+        let token = parsed
+            .get("token")
+            .and_then(Value::as_str)
+            .map(str::trim)
+            .filter(|t| !t.is_empty())
+            .ok_or_else(|| "Turing SDK 返回空令牌".to_string())?;
+        Ok(token.to_string())
+    }
+}
+
+/// 已安装的 WorkBuddy 可执行文件。优先 `WorkBuddy-app.exe`（5.13.1+ 主进程，
+/// 可直接以 Node 模式运行），找不到再退回启动器。
+#[cfg(windows)]
+fn workbuddy_node_exe() -> Option<PathBuf> {
+    let exe = crate::modules::process::windows_workbuddy_exe_path_for(Edition::Domestic)?;
+    if exe
+        .file_name()
+        .and_then(|s| s.to_str())
+        .map(|name| name.eq_ignore_ascii_case("WorkBuddy-app.exe"))
+        .unwrap_or(false)
+        && exe.is_file()
+    {
+        return Some(exe);
+    }
+    if let Some(dir) = exe.parent() {
+        let app = dir.join("WorkBuddy-app.exe");
+        if app.is_file() {
+            return Some(app);
+        }
+    }
+    Some(exe)
+}
+
+#[cfg(windows)]
+fn turing_sdk_dir(exe: &Path) -> Option<PathBuf> {
+    let resources = exe.parent()?.join("resources");
+    let dir = resources
+        .join("app.asar.unpacked")
+        .join("native")
+        .join("turing-sdk");
+    if dir.join("index.cjs").is_file() {
+        Some(dir)
+    } else {
+        None
+    }
+}
+
+#[cfg(windows)]
+fn helper_script_path() -> PathBuf {
+    crate::modules::config::store_dir().join("turing_device_token.cjs")
+}
+
+/// 辅助脚本内容。参数：`<moduleDir> <channelId> <productName> <productVersion>`。
+#[cfg(any(windows, test))]
+const HELPER_SCRIPT: &str = r#"'use strict';
+// 由 wb-switch 写入的只读辅助脚本：加载 WorkBuddy 自带的 Turing N-API 模块，
+// 输出一枚 X-Device-Token。不要在这里做任何网络请求或磁盘写入。
+const path = require('node:path');
+const [, , moduleDir, channelId, productName, productVersion] = process.argv;
+
+function finish(payload) {
+  try { process.stdout.write(JSON.stringify(payload)); } catch {}
+  process.exit(0);
+}
+
+(async () => {
+  try {
+    const binding = require(path.join(moduleDir, 'index.cjs'));
+    if (!binding.isSupported || !binding.isSupported()) {
+      finish({ ok: false, error: binding.getLoadError ? binding.getLoadError() : 'unsupported' });
+      return;
+    }
+    binding.configure(Number(channelId), productName, productVersion);
+    const token = await binding.fetchDeviceToken({
+      usingCachedMessage: true,
+      includesOutdatedMessage: false,
+      includesDeviceInfo: true,
+      timeoutMs: 10000,
+    });
+    if (typeof token !== 'string' || token.trim() === '') {
+      finish({ ok: false, error: 'empty token' });
+      return;
+    }
+    finish({ ok: true, token: token.trim() });
+  } catch (error) {
+    finish({ ok: false, error: String((error && (error.message || error)) || error) });
+  }
+})();
+"#;
+
+#[cfg(windows)]
+fn ensure_helper_script() -> Result<PathBuf, String> {
+    let path = helper_script_path();
+    if let Ok(existing) = std::fs::read_to_string(&path) {
+        if existing == HELPER_SCRIPT {
+            return Ok(path);
+        }
+    }
+    if let Some(parent) = path.parent() {
+        std::fs::create_dir_all(parent)
+            .map_err(|e| format!("创建辅助脚本目录失败: {e}"))?;
+    }
+    std::fs::write(&path, HELPER_SCRIPT).map_err(|e| format!("写入辅助脚本失败: {e}"))?;
+    Ok(path)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn helper_script_is_not_empty_and_uses_index_cjs() {
+        assert!(HELPER_SCRIPT.contains("index.cjs"));
+        assert!(HELPER_SCRIPT.contains("fetchDeviceToken"));
+        assert!(HELPER_SCRIPT.contains("configure"));
+    }
+
+    #[test]
+    fn disabling_env_short_circuits() {
+        // 只验证缓存/环境分支不 panic；真实的 SDK 调用不在单测里做。
+        assert!(fresh_cached().is_none());
+    }
+
+    /// 真机冒烟：需要本机安装 WorkBuddy 5.13.x。默认忽略，发布前手动跑：
+    /// `cargo test -p wb-switch-core --lib device_token -- --ignored --nocapture`
+    #[tokio::test]
+    #[ignore]
+    async fn fetch_device_token_from_installed_workbuddy() {
+        let token = fetch().await.expect("本机应能取到 Turing 设备令牌");
+        assert!(token.starts_with("v3:"), "令牌前缀异常: {}", &token[..8.min(token.len())]);
+        assert!(token.len() > 100, "令牌长度异常: {}", token.len());
+        eprintln!("[设备令牌] smoke ok, length={}", token.len());
+    }
+}

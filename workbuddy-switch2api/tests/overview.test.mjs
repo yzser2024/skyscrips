@@ -1,1 +1,55 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHsgbW9kdWxlOiB7IGFjdGl2aXR5VHJlbmQsIGNyZWRpdFNuYXBzaG90IH0gfSA9IGF3YWl0IHJ1bm5lckltcG9ydCgiLi9zcmMvbGliL292ZXJ2aWV3LnRzIiwgeyBjb25maWdGaWxlOiBmYWxzZSwgZW52RmlsZTogZmFsc2UgfSk7CmNvbnN0IG5vdyA9IG5ldyBEYXRlKDIwMjYsIDAsIDIsIDEyKTsKCnRlc3QoInJlcG9ydHMsIG92ZXJ2aWV3IGFuZCBjcmVkaXRzIGFncmVlIG9uIHRoZSBzZXJ2ZXIgZGF5IGFjcm9zcyBtaWRuaWdodCIsIGFzeW5jICgpID0+IHsKICBjb25zdCB7IG1vZHVsZTogeyByZXBvcnRTbmFwc2hvdCwgY29kaW5nUmVwb3J0IH0gfSA9IGF3YWl0IHJ1bm5lckltcG9ydCgiLi9zcmMvbGliL2NvZGluZy1yZXBvcnQudHMiLCB7IGNvbmZpZ0ZpbGU6IGZhbHNlIH0pOwogIGNvbnN0IGdlbmVyYXRlZEF0ID0gRGF0ZS5wYXJzZSgiMjAyNi0wMS0wMVQxNzowMDowMFoiKTsKICBjb25zdCBkYXRlID0gIjIwMjYtMDEtMDIiOwogIGNvbnN0IHRpbWUgPSB7IGdlbmVyYXRlZEF0LCBnZW5lcmF0ZWREYXRlOiBkYXRlLCB1dGNPZmZzZXRNaW51dGVzOiA0ODAgfTsKICBjb25zdCBzbmFwc2hvdCA9IHJlcG9ydFNuYXBzaG90KHsgLi4udGltZSwgc291cmNlczogW3sgc291cmNlOiAid29ya2J1ZGR5Iiwgc3VtbWFyeTogeyByZWNvcmRzOiAxIH0sCiAgICBkYWlseTogW3sga2V5OiBkYXRlLCBpbnB1dDogNCwgb3V0cHV0OiAzLCBjYWNoZVdyaXRlOiAyLCBjYWNoZVJlYWQ6IDEsIHJlY29yZHM6IDEgfV0gfV0gfSk7CiAgYXNzZXJ0LmVxdWFsKHNuYXBzaG90LmdlbmVyYXRlZERhdGUsIGRhdGUpOwogIGFzc2VydC5lcXVhbChjb2RpbmdSZXBvcnQoc25hcHNob3QsICJhbGwiLCB7IHN0YXJ0OiBkYXRlLCBlbmQ6IGRhdGUgfSkudG90YWwsIDkpOwogIGFzc2VydC5kZWVwRXF1YWwoYWN0aXZpdHlUcmVuZChzbmFwc2hvdCwgImFsbCIsIDcpLnBvaW50cy5hdCgtMSksIHsgZGF0ZSwgdmFsdWU6IDkgfSk7CiAgY29uc3QgY3JlZGl0cyA9IHsgLi4udGltZSwgZGFpbHk6IFt7IGRhdGUsIHVzYWdlOiA3IH1dLCBhY2NvdW50czogW10gfTsKICBhc3NlcnQuZXF1YWwoY3JlZGl0U25hcHNob3QoY3JlZGl0cywgbmV3IERhdGUoZ2VuZXJhdGVkQXQpKS51c2FnZSwgNyk7Cn0pOwoKdGVzdCgib3ZlcnZpZXcgdHJlbmRzIHNoYXJlIGxvY2FsIGRhdGVzIGFuZCB0b2tlbiB0b3RhbHMgd2l0aCB0aGUgY29kaW5nIHJlcG9ydCIsICgpID0+IHsKICBjb25zdCBnZW5lcmF0ZWRBdCA9IG5vdy5nZXRUaW1lKCk7CiAgY29uc3Qgcm93ID0geyBpbnB1dDogNSwgb3V0cHV0OiA3LCBjYWNoZVdyaXRlOiAzLCBjYWNoZVJlYWQ6IDQsIHJlY29yZHM6IDEgfTsKICBjb25zdCBzbmFwc2hvdCA9IHsgZ2VuZXJhdGVkQXQsIHNvdXJjZXM6IFsKICAgIHsgc291cmNlOiAid29ya2J1ZGR5IiwgcGFydGlhbDogZmFsc2UsIGRhaWx5OiB7ICIyMDI1LTEyLTMxIjogcm93IH0gfSwKICAgIHsgc291cmNlOiAiY29kZWJ1ZGR5LWlkZSIsIHBhcnRpYWw6IHRydWUsIGRhaWx5OiB7ICIyMDI2LTAxLTAyIjogcm93IH0gfSwKICBdIH07CiAgY29uc3QgdHJlbmQgPSBhY3Rpdml0eVRyZW5kKHNuYXBzaG90LCAiYWxsIiwgNyk7CiAgYXNzZXJ0LmVxdWFsKHRyZW5kLnBvaW50cy5sZW5ndGgsIDcpOwogIGFzc2VydC5kZWVwRXF1YWwodHJlbmQucG9pbnRzLmZpbHRlcihwb2ludCA9PiBwb2ludC52YWx1ZSksIFsKICAgIHsgZGF0ZTogIjIwMjUtMTItMzEiLCB2YWx1ZTogMTUgfSwgeyBkYXRlOiAiMjAyNi0wMS0wMiIsIHZhbHVlOiAxNSB9LAogIF0pOwogIGFzc2VydC5lcXVhbCh0cmVuZC50b3RhbCwgMzApOwogIGFzc2VydC5lcXVhbCh0cmVuZC5wYXJ0aWFsLCB0cnVlKTsKICBhc3NlcnQuZXF1YWwoYWN0aXZpdHlUcmVuZChzbmFwc2hvdCwgIndvcmtidWRkeSIsIDMwKS50b3RhbCwgMTUpOwp9KTsKCnRlc3QoImNyZWRpdCBvdmVydmlldyBleGNsdWRlcyByZW1vdmVkIGFjY291bnRzIGFuZCBwcmVzZXJ2ZXMgYW4gb2JzZXJ2ZWQgemVybyIsICgpID0+IHsKICBjb25zdCBkYXRlID0gIjIwMjYtMDEtMDIiOwogIGNvbnN0IHN0YXRzID0gewogICAgZGFpbHk6IFt7IGRhdGUsIHVzYWdlOiA4IH1dLAogICAgYWNjb3VudHM6IFsKICAgICAgeyBpc0N1cnJlbnQ6IHRydWUsIGxhc3RTbmFwc2hvdEF0OiArbm93IC0gMSwgY3VycmVudFJlbWFpbmluZzogMCB9LAogICAgICB7IGlzQ3VycmVudDogdHJ1ZSwgbGFzdFNuYXBzaG90QXQ6ICtub3cgKyAxLCBjdXJyZW50UmVtYWluaW5nOiAxMCB9LAogICAgICB7IGlzQ3VycmVudDogZmFsc2UsIGxhc3RTbmFwc2hvdEF0OiArbm93IC0gMiwgY3VycmVudFJlbWFpbmluZzogOTkgfSwKICAgIF0sCiAgICBvZmZpY2lhbFVzYWdlOiB7IHN0YXR1czogImNvbXBsZXRlIiwgcmFuZ2VTdGFydDogZGF0ZSwgcmFuZ2VFbmQ6IGRhdGUsIGRhaWx5OiBbeyBkYXRlLCB1c2FnZTogMCB9XSB9LAogIH07CiAgYXNzZXJ0LmRlZXBFcXVhbChjcmVkaXRTbmFwc2hvdChzdGF0cywgbm93KSwgewogICAgcmVtYWluaW5nOiAwLCBrbm93bjogMSwgYWNjb3VudHM6IDIsIHVzYWdlOiAwLCBvZmZpY2lhbDogdHJ1ZSwgb2xkZXN0OiArbm93IC0gMSwKICB9KTsKICBjb25zdCBleHBpcmVkID0geyAuLi5zdGF0cywgb2ZmaWNpYWxVc2FnZTogeyAuLi5zdGF0cy5vZmZpY2lhbFVzYWdlLCByYW5nZVN0YXJ0OiAiMjAyNi0wMS0wMSIsIHJhbmdlRW5kOiAiMjAyNi0wMS0wMSIgfSB9OwogIGFzc2VydC5lcXVhbChjcmVkaXRTbmFwc2hvdChleHBpcmVkLCBub3cpLnVzYWdlLCA4KTsKfSk7Cg==
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const { module: { activityTrend, creditSnapshot } } = await runnerImport("./src/lib/overview.ts", { configFile: false, envFile: false });
+const now = new Date(2026, 0, 2, 12);
+
+test("reports, overview and credits agree on the server day across midnight", async () => {
+  const { module: { reportSnapshot, codingReport } } = await runnerImport("./src/lib/coding-report.ts", { configFile: false });
+  const generatedAt = Date.parse("2026-01-01T17:00:00Z");
+  const date = "2026-01-02";
+  const time = { generatedAt, generatedDate: date, utcOffsetMinutes: 480 };
+  const snapshot = reportSnapshot({ ...time, sources: [{ source: "workbuddy", summary: { records: 1 },
+    daily: [{ key: date, input: 4, output: 3, cacheWrite: 2, cacheRead: 1, records: 1 }] }] });
+  assert.equal(snapshot.generatedDate, date);
+  assert.equal(codingReport(snapshot, "all", { start: date, end: date }).total, 9);
+  assert.deepEqual(activityTrend(snapshot, "all", 7).points.at(-1), { date, value: 9 });
+  const credits = { ...time, daily: [{ date, usage: 7 }], accounts: [] };
+  assert.equal(creditSnapshot(credits, new Date(generatedAt)).usage, 7);
+});
+
+test("overview trends share local dates and token totals with the coding report", () => {
+  const generatedAt = now.getTime();
+  const row = { input: 5, output: 7, cacheWrite: 3, cacheRead: 4, records: 1 };
+  const snapshot = { generatedAt, sources: [
+    { source: "workbuddy", partial: false, daily: { "2025-12-31": row } },
+    { source: "codebuddy-ide", partial: true, daily: { "2026-01-02": row } },
+  ] };
+  const trend = activityTrend(snapshot, "all", 7);
+  assert.equal(trend.points.length, 7);
+  assert.deepEqual(trend.points.filter(point => point.value), [
+    { date: "2025-12-31", value: 15 }, { date: "2026-01-02", value: 15 },
+  ]);
+  assert.equal(trend.total, 30);
+  assert.equal(trend.partial, true);
+  assert.equal(activityTrend(snapshot, "workbuddy", 30).total, 15);
+});
+
+test("credit overview excludes removed accounts and preserves an observed zero", () => {
+  const date = "2026-01-02";
+  const stats = {
+    daily: [{ date, usage: 8 }],
+    accounts: [
+      { isCurrent: true, lastSnapshotAt: +now - 1, currentRemaining: 0 },
+      { isCurrent: true, lastSnapshotAt: +now + 1, currentRemaining: 10 },
+      { isCurrent: false, lastSnapshotAt: +now - 2, currentRemaining: 99 },
+    ],
+    officialUsage: { status: "complete", rangeStart: date, rangeEnd: date, daily: [{ date, usage: 0 }] },
+  };
+  assert.deepEqual(creditSnapshot(stats, now), {
+    remaining: 0, known: 1, accounts: 2, usage: 0, official: true, oldest: +now - 1,
+  });
+  const expired = { ...stats, officialUsage: { ...stats.officialUsage, rangeStart: "2026-01-01", rangeEnd: "2026-01-01" } };
+  assert.equal(creditSnapshot(expired, now).usage, 8);
+});

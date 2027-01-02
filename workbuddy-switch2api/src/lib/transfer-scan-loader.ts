@@ -1,1 +1,45 @@
-aW1wb3J0IHR5cGUgeyBUcmFuc2ZlclNjYW4gfSBmcm9tICIuL3R5cGVzIjsKCi8qKiDnn63mmoLlpI3nlKjmiJDlip/miavmj4/vvIzpgb/lhY3kvqfmoI/lvoDov5TmiJYgU3RyaWN0TW9kZSDph43mjILovb3lj43lpI3pgY3ljobno4Hnm5jjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZVRyYW5zZmVyU2NhbkxvYWRlcigKICByZXF1ZXN0OiAoZWRpdGlvbjogc3RyaW5nKSA9PiBQcm9taXNlPFRyYW5zZmVyU2Nhbj4sCiAgbWF4QWdlTXMgPSA2MF8wMDAsCikgewogIGNvbnN0IGVudHJpZXMgPSBuZXcgTWFwPHN0cmluZywgewogICAgY3VycmVudDogVHJhbnNmZXJTY2FuIHwgbnVsbDsKICAgIGxvYWRlZEF0OiBudW1iZXI7CiAgICBwZW5kaW5nOiBQcm9taXNlPFRyYW5zZmVyU2Nhbj4gfCBudWxsOwogIH0+KCk7CgogIGZ1bmN0aW9uIGVudHJ5KGVkaXRpb246IHN0cmluZykgewogICAgbGV0IHN0YXRlID0gZW50cmllcy5nZXQoZWRpdGlvbik7CiAgICBpZiAoIXN0YXRlKSB7CiAgICAgIHN0YXRlID0geyBjdXJyZW50OiBudWxsLCBsb2FkZWRBdDogMCwgcGVuZGluZzogbnVsbCB9OwogICAgICBlbnRyaWVzLnNldChlZGl0aW9uLCBzdGF0ZSk7CiAgICB9CiAgICByZXR1cm4gc3RhdGU7CiAgfQoKICBmdW5jdGlvbiBsb2FkKGVkaXRpb246IHN0cmluZywgcmVmcmVzaCA9IGZhbHNlKTogUHJvbWlzZTxUcmFuc2ZlclNjYW4+IHsKICAgIGNvbnN0IHN0YXRlID0gZW50cnkoZWRpdGlvbik7CiAgICBpZiAoc3RhdGUucGVuZGluZykgcmV0dXJuIHN0YXRlLnBlbmRpbmc7CiAgICBpZiAoIXJlZnJlc2ggJiYgc3RhdGUuY3VycmVudCAmJiBEYXRlLm5vdygpIC0gc3RhdGUubG9hZGVkQXQgPCBtYXhBZ2VNcykgewogICAgICByZXR1cm4gUHJvbWlzZS5yZXNvbHZlKHN0YXRlLmN1cnJlbnQpOwogICAgfQogICAgc3RhdGUucGVuZGluZyA9IHJlcXVlc3QoZWRpdGlvbikKICAgICAgLnRoZW4oKG5leHQpID0+IHsKICAgICAgICBzdGF0ZS5jdXJyZW50ID0gbmV4dDsKICAgICAgICBzdGF0ZS5sb2FkZWRBdCA9IERhdGUubm93KCk7CiAgICAgICAgcmV0dXJuIG5leHQ7CiAgICAgIH0pCiAgICAgIC5maW5hbGx5KCgpID0+IHsgc3RhdGUucGVuZGluZyA9IG51bGw7IH0pOwogICAgcmV0dXJuIHN0YXRlLnBlbmRpbmc7CiAgfQoKICByZXR1cm4gewogICAgY3VycmVudDogKGVkaXRpb246IHN0cmluZykgPT4gZW50cnkoZWRpdGlvbikuY3VycmVudCwKICAgIGxvYWQsCiAgICAvLyDlr7zlhaXlrozmiJDlkI7kuIvkuIDmrKHmiavmj4/lv4Xpobvlj43mmKDmlrDmlofku7bvvIzov5vooYzkuK3nmoTml6fmiavmj4/kuZ/kuI3og73lhpnlm57lvZPliY3nvJPlrZjjgIIKICAgIGludmFsaWRhdGU6IChlZGl0aW9uOiBzdHJpbmcpID0+IHsgZW50cmllcy5kZWxldGUoZWRpdGlvbik7IH0sCiAgfTsKfQo=
+import type { TransferScan } from "./types";
+
+/** 短暂复用成功扫描，避免侧栏往返或 StrictMode 重挂载反复遍历磁盘。 */
+export function createTransferScanLoader(
+  request: (edition: string) => Promise<TransferScan>,
+  maxAgeMs = 60_000,
+) {
+  const entries = new Map<string, {
+    current: TransferScan | null;
+    loadedAt: number;
+    pending: Promise<TransferScan> | null;
+  }>();
+
+  function entry(edition: string) {
+    let state = entries.get(edition);
+    if (!state) {
+      state = { current: null, loadedAt: 0, pending: null };
+      entries.set(edition, state);
+    }
+    return state;
+  }
+
+  function load(edition: string, refresh = false): Promise<TransferScan> {
+    const state = entry(edition);
+    if (state.pending) return state.pending;
+    if (!refresh && state.current && Date.now() - state.loadedAt < maxAgeMs) {
+      return Promise.resolve(state.current);
+    }
+    state.pending = request(edition)
+      .then((next) => {
+        state.current = next;
+        state.loadedAt = Date.now();
+        return next;
+      })
+      .finally(() => { state.pending = null; });
+    return state.pending;
+  }
+
+  return {
+    current: (edition: string) => entry(edition).current,
+    load,
+    // 导入完成后下一次扫描必须反映新文件，进行中的旧扫描也不能写回当前缓存。
+    invalidate: (edition: string) => { entries.delete(edition); },
+  };
+}

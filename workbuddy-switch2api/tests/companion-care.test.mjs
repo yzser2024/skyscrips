@@ -1,1 +1,30 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKY29uc3QgeyBtb2R1bGU6IGxpYiB9ID0gYXdhaXQgcnVubmVySW1wb3J0KCIuL3NyYy9saWIvY29tcGFuaW9uLWNhcmUudHMiLCB7IGNvbmZpZ0ZpbGU6IGZhbHNlIH0pOwpjb25zdCBub3cgPSAxXzgwMF8wMDBfMDAwXzAwMDsKCnRlc3QoImZlZWRpbmcsIHBsYXkgYW5kIHBhdHMgaGF2ZSBpbmRlcGVuZGVudCBjb29sZG93bnMgdGhhdCBzdXJ2aXZlIHJlbG9hZGluZyIsICgpID0+IHsKICBsZXQgc3RhdGUgPSBsaWIuaW5pdGlhbENhcmUobm93KTsKICBzdGF0ZSA9IGxpYi5jYXJlRm9yKHN0YXRlLCAiZmVlZCIsIG5vdyk7CiAgYXNzZXJ0LmVxdWFsKGxpYi5jYXJlRm9yKHN0YXRlLCAiZmVlZCIsIG5vdyArIDEpLCBzdGF0ZSk7CiAgc3RhdGUgPSBsaWIuY2FyZUZvcihzdGF0ZSwgInBsYXkiLCBub3cpOwogIHN0YXRlID0gbGliLmNhcmVGb3Ioc3RhdGUsICJwYXQiLCBub3cpOwogIGFzc2VydC5kZWVwRXF1YWwoW3N0YXRlLnhwLCBzdGF0ZS5ib25kXSwgWzMyLCA4XSk7CiAgY29uc3QgcmVzdG9yZWQgPSBsaWIucGFyc2VDYXJlKEpTT04uc3RyaW5naWZ5KHN0YXRlKSwgbm93ICsgMTAwMCk7CiAgYXNzZXJ0LmVxdWFsKGxpYi5jYXJlV2FpdChyZXN0b3JlZCwgImZlZWQiLCBub3cgKyAxMDAwKSwgNCAqIDYwICogNjBfMDAwIC0gMTAwMCk7CiAgYXNzZXJ0LmVxdWFsKGxpYi5jYXJlRm9yKHJlc3RvcmVkLCAicGF0Iiwgbm93ICsgMjlfOTk5KSwgcmVzdG9yZWQpOwogIGFzc2VydC5lcXVhbChsaWIuY2FyZUZvcihyZXN0b3JlZCwgInBhdCIsIG5vdyArIDMwXzAwMCkueHAsIDM0KTsKICBhc3NlcnQuZXF1YWwobGliLmNhcmVGb3IocmVzdG9yZWQsICJmZWVkIiwgbm93ICsgNCAqIDYwICogNjBfMDAwKS54cCwgNDQpOwp9KTsKCnRlc3QoImdyb3d0aCBhbmQgbmVlZHMgcmVtYWluIGJvdW5kZWQgYWZ0ZXIgbG9uZyBhYnNlbmNlcyBhbmQgZGFtYWdlZCBsb2NhbCBzYXZlcyIsICgpID0+IHsKICBjb25zdCBzdGF0ZSA9IGxpYi5wYXJzZUNhcmUoSlNPTi5zdHJpbmdpZnkoeyBib3JuQXQ6IG5vdywgeHA6IDEwICoqIDksIGJvbmQ6IDk5OSwgbGFzdEZlZDogbm93ICsgMTAwMCwgbGFzdFBsYXllZDogLTEsIHByaXZhdGU6ICJpZ25vcmVkIiB9KSwgbm93KTsKICBjb25zdCBzdGF0cyA9IGxpYi5jYXJlU3RhdHMoc3RhdGUsIG5vdyArIDM2NSAqIDI0ICogNjAgKiA2MF8wMDApOwogIGFzc2VydC5kZWVwRXF1YWwoW3N0YXRzLmxldmVsLCBzdGF0cy5wcm9ncmVzcywgc3RhdHMuZnVsbG5lc3MsIHN0YXRzLmhhcHBpbmVzc10sIFsyMCwgMTAwLCAwLCAwXSk7CiAgYXNzZXJ0LmVxdWFsKHN0YXRlLmJvbmQsIDEwMCk7CiAgYXNzZXJ0LmVxdWFsKHN0YXRlLmxhc3RGZWQsIDApOwogIGFzc2VydC5lcXVhbChPYmplY3QuaGFzT3duKHN0YXRlLCAicHJpdmF0ZSIpLCBmYWxzZSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChsaWIucGFyc2VDYXJlKCJ7Iiwgbm93KSwgbGliLmluaXRpYWxDYXJlKG5vdykpOwogIGFzc2VydC5lcXVhbChsaWIuY2FyZVN0YXRzKHsgLi4uc3RhdGUsIHhwOiA2MCB9LCBub3cpLmxldmVsLCAyKTsKfSk7Cg==
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+const { module: lib } = await runnerImport("./src/lib/companion-care.ts", { configFile: false });
+const now = 1_800_000_000_000;
+
+test("feeding, play and pats have independent cooldowns that survive reloading", () => {
+  let state = lib.initialCare(now);
+  state = lib.careFor(state, "feed", now);
+  assert.equal(lib.careFor(state, "feed", now + 1), state);
+  state = lib.careFor(state, "play", now);
+  state = lib.careFor(state, "pat", now);
+  assert.deepEqual([state.xp, state.bond], [32, 8]);
+  const restored = lib.parseCare(JSON.stringify(state), now + 1000);
+  assert.equal(lib.careWait(restored, "feed", now + 1000), 4 * 60 * 60_000 - 1000);
+  assert.equal(lib.careFor(restored, "pat", now + 29_999), restored);
+  assert.equal(lib.careFor(restored, "pat", now + 30_000).xp, 34);
+  assert.equal(lib.careFor(restored, "feed", now + 4 * 60 * 60_000).xp, 44);
+});
+
+test("growth and needs remain bounded after long absences and damaged local saves", () => {
+  const state = lib.parseCare(JSON.stringify({ bornAt: now, xp: 10 ** 9, bond: 999, lastFed: now + 1000, lastPlayed: -1, private: "ignored" }), now);
+  const stats = lib.careStats(state, now + 365 * 24 * 60 * 60_000);
+  assert.deepEqual([stats.level, stats.progress, stats.fullness, stats.happiness], [20, 100, 0, 0]);
+  assert.equal(state.bond, 100);
+  assert.equal(state.lastFed, 0);
+  assert.equal(Object.hasOwn(state, "private"), false);
+  assert.deepEqual(lib.parseCare("{", now), lib.initialCare(now));
+  assert.equal(lib.careStats({ ...state, xp: 60 }, now).level, 2);
+});

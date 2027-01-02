@@ -1,1 +1,34 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBkZWZlcnJlZCwgbG9hZEZyb250ZW5kLCBzZXR0bGUgfSBmcm9tICIuL2hlbHBlcnMvZnJvbnRlbmQtZml4dHVyZS5tanMiOwoKZnVuY3Rpb24gdGV4dChub2RlKSB7CiAgaWYgKG5vZGUgPT0gbnVsbCB8fCB0eXBlb2Ygbm9kZSA9PT0gImJvb2xlYW4iKSByZXR1cm4gIiI7CiAgaWYgKEFycmF5LmlzQXJyYXkobm9kZSkpIHJldHVybiBub2RlLm1hcCh0ZXh0KS5qb2luKCIgICIpOwogIHJldHVybiB0eXBlb2Ygbm9kZSA9PT0gIm9iamVjdCIgPyB0ZXh0KG5vZGUucHJvcHM/LmNoaWxkcmVuKSA6IFN0cmluZyhub2RlKTsKfQoKdGVzdCgicmV0dXJuaW5nIHRvIG92ZXJ2aWV3IHJlbmRlcnMgY2FjaGVkIG51bWJlcnMgb24gdGhlIGZpcnN0IGZyYW1lIGFuZCBwcmVzZXJ2ZXMgdGhlbSB3aGlsZSByZWFkcyBhcmUgcGVuZGluZyIsIGFzeW5jIHQgPT4gewogIGNvbnN0IGYgPSBhd2FpdCBsb2FkRnJvbnRlbmQodCk7CiAgY29uc3QgcGVuZGluZyA9IGRlZmVycmVkKCk7CiAgY29uc3QgZ2VuZXJhdGVkQXQgPSBEYXRlLm5vdygpOwogIGYuc3RvcmUuc2V0U3RhdGUoeyBhY2NvdW50czogW3sgaWQ6ICJhIiB9LCB7IGlkOiAiYiIsIGVkaXRpb246ICJpbnRlcm5hdGlvbmFsIiB9XSwgaW5pdGlhbGl6ZWQ6IHRydWUgfSk7CiAgZi5tb2NrQXBpKCJnZXRTdGF0dXMiLCAoKSA9PiBwZW5kaW5nLnByb21pc2UpOwogIGYubW9ja0FwaSgiZ2V0QWNjb3VudHMiLCAoKSA9PiBwZW5kaW5nLnByb21pc2UpOwogIGYubW9ja0FwaSgiZ2V0VG9rZW5TdGF0aXN0aWNzIiwgKCkgPT4gcGVuZGluZy5wcm9taXNlKTsKICBmLm1vY2tBcGkoImdldENyZWRpdFN0YXRpc3RpY3MiLCAoKSA9PiBwZW5kaW5nLnByb21pc2UpOwogIGYubW9ja0FwaSgiZ2V0Q2FjaGVkVG9rZW5TdGF0aXN0aWNzIiwgKCkgPT4gKHsgZ2VuZXJhdGVkQXQsIHNvdXJjZXM6IFtdIH0pKTsKICBmLm1vY2tBcGkoImdldENhY2hlZENyZWRpdFN0YXRpc3RpY3MiLCAoKSA9PiAoeyBnZW5lcmF0ZWRBdCwgZGFpbHk6IFtdLCBhY2NvdW50czogWwogICAgeyBpc0N1cnJlbnQ6IHRydWUsIGxhc3RTbmFwc2hvdEF0OiBnZW5lcmF0ZWRBdCAtIDEsIGN1cnJlbnRSZW1haW5pbmc6IDIzODgwLjM1IH0sCiAgXSB9KSk7CiAgY29uc3QgZHJpdmVyID0gZi5jcmVhdGVIb29rRHJpdmVyKCgpID0+IGYuT3ZlcnZpZXdQYWdlKHt9KSk7CiAgY29uc3QgZmlyc3QgPSB0ZXh0KGRyaXZlci5yZW5kZXIoKSk7CiAgYXNzZXJ0Lm1hdGNoKGZpcnN0LCAvMjMsODgwLjM1Lyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChmaXJzdCwgL+WKoOi9veS4rS8pOwogIGRyaXZlci5jb21taXQoKTsKICBhd2FpdCBzZXR0bGUoKTsKICBjb25zdCB3YWl0aW5nID0gdGV4dChkcml2ZXIucmVuZGVyKCkpOwogIGFzc2VydC5tYXRjaCh3YWl0aW5nLCAvMjMsODgwLjM1Lyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaCh3YWl0aW5nLCAv5Yqg6L295LitLyk7CiAgYXNzZXJ0LmVxdWFsKGYuc3RvcmUuZ2V0U3RhdGUoKS5sb2FkaW5nLCBmYWxzZSk7Cn0pOwo=
+import assert from "node:assert/strict";
+import test from "node:test";
+import { deferred, loadFrontend, settle } from "./helpers/frontend-fixture.mjs";
+
+function text(node) {
+  if (node == null || typeof node === "boolean") return "";
+  if (Array.isArray(node)) return node.map(text).join("  ");
+  return typeof node === "object" ? text(node.props?.children) : String(node);
+}
+
+test("returning to overview renders cached numbers on the first frame and preserves them while reads are pending", async t => {
+  const f = await loadFrontend(t);
+  const pending = deferred();
+  const generatedAt = Date.now();
+  f.store.setState({ accounts: [{ id: "a" }, { id: "b", edition: "international" }], initialized: true });
+  f.mockApi("getStatus", () => pending.promise);
+  f.mockApi("getAccounts", () => pending.promise);
+  f.mockApi("getTokenStatistics", () => pending.promise);
+  f.mockApi("getCreditStatistics", () => pending.promise);
+  f.mockApi("getCachedTokenStatistics", () => ({ generatedAt, sources: [] }));
+  f.mockApi("getCachedCreditStatistics", () => ({ generatedAt, daily: [], accounts: [
+    { isCurrent: true, lastSnapshotAt: generatedAt - 1, currentRemaining: 23880.35 },
+  ] }));
+  const driver = f.createHookDriver(() => f.OverviewPage({}));
+  const first = text(driver.render());
+  assert.match(first, /23,880.35/);
+  assert.doesNotMatch(first, /加载中/);
+  driver.commit();
+  await settle();
+  const waiting = text(driver.render());
+  assert.match(waiting, /23,880.35/);
+  assert.doesNotMatch(waiting, /加载中/);
+  assert.equal(f.store.getState().loading, false);
+});

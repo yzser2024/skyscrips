@@ -1,1 +1,65 @@
-IyB3b3JrYnVkZHktc3dpdGNoMmFwaQoKV29ya0J1ZGR577yI6IW+6K6vIEFJIOe8lueoi+WKqeaJi++8iei0puWPt+WIh+aNouW3peWFt+OAguS4pOenjeW9ouaAge+8mgoKLSAqKuahjOmdoiBBcHAqKu+8muS4i+i9vSBgLmFwcGAg5Y+M5Ye76L+Q6KGM77yIVGF1cmnvvIzmjqjojZDml6XluLjkvb/nlKjvvIkKLSAqKm5wbSAvIHdlYnVpKirvvJpgbnBtIGkgLWcgd29ya2J1ZGR5LXN3aXRjaDJhcGlgIOWQjui/kOihjCBgd29ya2J1ZGR5LXN3aXRjaGDvvIzmtY/op4jlmajmiZPlvIDmk43kvZznlYzpnaIKCuWkmui0puWPt+WFseS6q+eZu+W9leaAge+8iGB3b3JrYnVkZHktZGVza3RvcC5pbmZvYO+8ie+8jOS4gOmUruWIh+aNoiBXb3JrQnVkZHkg55m75b2V6LSm5Y+377yM5bm25pSv5oyB5bCG5b2T5YmN6LSm5Y+355qE5Lya6K+d5aSN5Yi257uZ55uu5qCH6LSm5Y+377yI5LqR56uv5b2S5bGe55uu5qCH77yJ44CCCgojIyDlv6vpgJ/lvIDlp4sKCiMjIyBucG0g5a6J6KOF77yId2VidWnvvIkKCmBgYGJhc2gKbnBtIGkgLWcgd29ya2J1ZGR5LXN3aXRjaDJhcGkKd29ya2J1ZGR5LXN3aXRjaCAgICAgICAgICAgICAgIyDlkK/liqjmnKzlnLDmnI3liqEgKyDoh6rliqjmiZPlvIDmtY/op4jlmagKd29ya2J1ZGR5LXN3aXRjaCBzdGF0dXMgICAgICAgIyDnu4jnq6/mn6XnnIvlvZPliY3otKblj7cKYGBgCgp3ZWJ1aSDnlYzpnaLkuI7moYzpnaIgQXBwIOS4gOiHtO+8mui0puWPt+euoeeQhuOAgeWIh+aNouOAgeS8muivneWkjeWItuOAgeiHquWKqOetvuWIsOOAgXRva2VuIOS/nea0u+OAgeabtOaWsOajgOafpeOAggoKIyMjIOahjOmdoiBBcHAKCuS7jiBHaXRIdWIgUmVsZWFzZXMg5LiL6L295a+55bqU5bmz5Y+wIGAuYXBwYO+8iG1hY09T77yJ5Y+M5Ye76L+Q6KGM44CCCgo+ICoqbWFjT1Mg5o+Q56S644CM5bey5o2f5Z2P77yM5peg5rOV5omT5byA44CN77yfKiog5pyq562+5ZCN5bqU55So5Lya6Kem5Y+R6ZqU56a75py65Yi277yM5Zyo57uI56uv5omn6KGM5LiA5qyh5Y2z5Y+v77yaCj4KPiBgYGBiYXNoCj4geGF0dHIgLXJkIGNvbS5hcHBsZS5xdWFyYW50aW5lICIvQXBwbGljYXRpb25zL1dvcmtCdWRkeS1Td2l0Y2gyYXBpLmFwcCIKPiBgYGAKCiMjIOWKn+iDvQoKfCDmqKHlnZcgfCDor7TmmI4gfAp8IC0tLSB8IC0tLSB8Cnwg6LSm5Y+3566h55CGIHwgT0F1dGgg5omr56CB55m75b2V44CB5LuO5pys5py65a+85YWl44CB5omL5Yqo5re75YqgIHRva2Vu44CB5Yig6Zmk6LSm5Y+3IHwKfCDotKblj7fliIfmjaIgfCDlpIfku73orqTor4Hmlofku7Yg4oaSIOWFs+mXrSBXb3JrQnVkZHkg4oaSIOWGmeWFpeebruagh+i0puWPtyDihpIg6YeN5ZCv77yM5YiH5o2i6L+H56iL5a6e5pe26L+b5bqm5Y+N6aaIIHwKfCDkvJror53lpI3liLYgfCDlsIblvZPliY3otKblj7fli77pgInnmoTkvJror53ku6XmlrAgaWQg5aSN5Yi257uZ55uu5qCH6LSm5Y+377yIanNvbmwg5q2j5paHICsgYHdvcmtidWRkeS5kYmAg57Si5byVICsgZWRnZS1zeW5jIOazqOWGjO+8iSB8Cnwg6Ieq5Yqo562+5YiwIHwg6buY6K6k5byA5ZCv77yb5ZCv5Yqo5pe256uL5Y2z5qOA5p+l77yM6L+Q6KGM5pyf6Ze05q+PIDMwIOWIhumSn+iHquWKqOihpeetvu+8m+S4gOmUruWFqOmDqOetvuWIsO+8mzMwIOWkqeetvuWIsOaXpeW/lyB8CnwgVG9rZW4g5L+d5rS7IHwg5oOw5oCn5Yi35paw77yI5pON5L2c5YmN5LiN6Laz6ZiI5YC85Yi35paw77yJKyDmr4/ml6Xkv53mtLvvvIjpu5jorqTmr4/lpKnml6DmnaHku7bliLfmlrDkuIDmrKHvvIzpmIjlgLwgPjAg5pe25LuF5Yi35paw5Ymp5L2Z5LiN6Laz6K+l5aSp5pWw55qE6LSm5Y+377yJ77yM6YG/5YWNIHJlZnJlc2ggdG9rZW4g6L+H5pyfIHwKfCDoh6rliqjmm7TmlrAgfCDphY3nva4gR2l0SHViIFJlbGVhc2VzIOa6kOajgOafpeaWsOeJiOacrO+8m+aVtOWMheabtOaWsOe7j+etvuWQjeagoemqjO+8iHRhdXJpLXVwZGF0ZXLvvIkgfAp8IOadg+mZkOajgOa1iyB8IG1hY09TIOaOiOadg+W8leWvvO+8iEFwcCDnrqHnkIYgLyDlrozlhajno4Hnm5jorr/pl67mi5bmi73mjojmnYMgKyDoh6rliqjmo4DmtYvvvIkgfAoKIyMg5L2/55SoCgoxLiAqKua3u+WKoOi0puWPtyoq77ya6LSm5Y+36aG1IOKGkuOAjOaJq+eggeeZu+W9leOAje+8iE9BdXRoIGRldmljZSBmbG9377yJ5oiW44CM5LuO5pys5py65a+85YWl44CN44CM5omL5Yqo5re75Yqg44CNCjIuICoq5YiH5o2i6LSm5Y+3KirvvJrotKblj7fljaHniYcg4oaS44CM5YiH5o2i44CN77yM5Y+v5Yu+6YCJ5aSN5Yi25b2T5YmN5Lya6K+dCjMuICoq6Ieq5Yqo562+5YiwKirvvJrotKblj7fpobXlj6/nm7TmjqXlvIDlhbPvvJvorr7nva7pobXlj6/osIPmlbTkv53mtLvlj4LmlbDjgIHnq4vljbPnrb7liLDlubbmn6XnnIvml6Xlv5cKNC4gKirmm7TmlrAqKu+8muiuvue9riDihpIg6Ieq5Yqo5pu05paw77yM5aGr5YaZIEdpdEh1YiBvd25lci9yZXBvL3Rva2VuIOWQjuajgOafpeabtOaWsAoKIyMjIG1hY09TIOadg+mZkOivtOaYjgoK5YiH5o2i6LSm5Y+36ZyA6KaB5YaZ5YWlIFdvcmtCdWRkeSDorqTor4Hmlofku7bvvIxtYWNPUyDopoHmsYLmjojmnYPjgIxBcHAg566h55CG44CN77yI5oiW44CM5a6M5YWo56OB55uY6K6/6Zeu44CN77yJ77yaCgoxLiDpppbmrKHliIfmjaLmiqXjgIzml6DmnYPpmZDjgI3ml7bvvIzngrnjgIzmiZPlvIDns7vnu5/orr7nva7jgI0KMi4g5LyY5YWI5ZyoICoqQXBwIOeuoeeQhioqIOmHjOaJk+W8gCBXb3JrQnVkZHktU3dpdGNoMmFwaSDlvIDlhbPvvJvoi6XmsqHmnInvvIzliJnljrsgKirlrozlhajno4Hnm5jorr/pl64qKiDmioogV29ya0J1ZGR5LVN3aXRjaDJhcGkg5ouW6L+b5bim566t5aS055qE5qGGCjMuIOaOiOadg+WQjumHjeWQr+acrOW6lOeUqOeUn+aViO+8m+iuvue9rumhteOAjOadg+mZkOajgOa1i+OAjeWPr+maj+aXtumqjOivgQoKPiB3ZWJ1aSDmqKHlvI/vvJrnlLHlkK/liqjmnI3liqHnmoTnu4jnq6/ov5vnqIvmnYPpmZDlhrPlrprvvJvoi6Xnu4jnq6/lt7LmjojmnYPlrozlhajno4Hnm5jorr/pl67liJnml6DpnIDpop3lpJbmk43kvZzjgIIKCiMjIOiuuOWPrwoKW01JVF0oaHR0cHM6Ly9naXRodWIuY29tL2N2LXN1cGVyZGluZy9Xb3JrQnVkZHktU3dpdGNoMmFwaS9ibG9iL21haW4vTElDRU5TRSkgwqkgMjAyNiB3Yi1zd2l0Y2ggLyBjdi1zdXBlcmRpbmcKCuesrOS4ieaWueWjsOaYjuingSBbVEhJUkQtUEFSVFktTk9USUNFUy5tZF0oaHR0cHM6Ly9naXRodWIuY29tL2N2LXN1cGVyZGluZy9Xb3JrQnVkZHktU3dpdGNoMmFwaS9ibG9iL21haW4vVEhJUkQtUEFSVFktTk9USUNFUy5tZCnjgIIK
+# workbuddy-switch2api
+
+WorkBuddy（腾讯 AI 编程助手）账号切换工具。两种形态：
+
+- **桌面 App**：下载 `.app` 双击运行（Tauri，推荐日常使用）
+- **npm / webui**：`npm i -g workbuddy-switch2api` 后运行 `workbuddy-switch`，浏览器打开操作界面
+
+多账号共享登录态（`workbuddy-desktop.info`），一键切换 WorkBuddy 登录账号，并支持将当前账号的会话复制给目标账号（云端归属目标）。
+
+## 快速开始
+
+### npm 安装（webui）
+
+```bash
+npm i -g workbuddy-switch2api
+workbuddy-switch              # 启动本地服务 + 自动打开浏览器
+workbuddy-switch status       # 终端查看当前账号
+```
+
+webui 界面与桌面 App 一致：账号管理、切换、会话复制、自动签到、token 保活、更新检查。
+
+### 桌面 App
+
+从 GitHub Releases 下载对应平台 `.app`（macOS）双击运行。
+
+> **macOS 提示「已损坏，无法打开」？** 未签名应用会触发隔离机制，在终端执行一次即可：
+>
+> ```bash
+> xattr -rd com.apple.quarantine "/Applications/WorkBuddy-Switch2api.app"
+> ```
+
+## 功能
+
+| 模块 | 说明 |
+| --- | --- |
+| 账号管理 | OAuth 扫码登录、从本机导入、手动添加 token、删除账号 |
+| 账号切换 | 备份认证文件 → 关闭 WorkBuddy → 写入目标账号 → 重启，切换过程实时进度反馈 |
+| 会话复制 | 将当前账号勾选的会话以新 id 复制给目标账号（jsonl 正文 + `workbuddy.db` 索引 + edge-sync 注册） |
+| 自动签到 | 默认开启；启动时立即检查，运行期间每 30 分钟自动补签；一键全部签到；30 天签到日志 |
+| Token 保活 | 惰性刷新（操作前不足阈值刷新）+ 每日保活（默认每天无条件刷新一次，阈值 >0 时仅刷新剩余不足该天数的账号），避免 refresh token 过期 |
+| 自动更新 | 配置 GitHub Releases 源检查新版本；整包更新经签名校验（tauri-updater） |
+| 权限检测 | macOS 授权引导（App 管理 / 完全磁盘访问拖拽授权 + 自动检测） |
+
+## 使用
+
+1. **添加账号**：账号页 →「扫码登录」（OAuth device flow）或「从本机导入」「手动添加」
+2. **切换账号**：账号卡片 →「切换」，可勾选复制当前会话
+3. **自动签到**：账号页可直接开关；设置页可调整保活参数、立即签到并查看日志
+4. **更新**：设置 → 自动更新，填写 GitHub owner/repo/token 后检查更新
+
+### macOS 权限说明
+
+切换账号需要写入 WorkBuddy 认证文件，macOS 要求授权「App 管理」（或「完全磁盘访问」）：
+
+1. 首次切换报「无权限」时，点「打开系统设置」
+2. 优先在 **App 管理** 里打开 WorkBuddy-Switch2api 开关；若没有，则去 **完全磁盘访问** 把 WorkBuddy-Switch2api 拖进带箭头的框
+3. 授权后重启本应用生效；设置页「权限检测」可随时验证
+
+> webui 模式：由启动服务的终端进程权限决定；若终端已授权完全磁盘访问则无需额外操作。
+
+## 许可
+
+[MIT](https://github.com/cv-superding/WorkBuddy-Switch2api/blob/main/LICENSE) © 2026 wb-switch / cv-superding
+
+第三方声明见 [THIRD-PARTY-NOTICES.md](https://github.com/cv-superding/WorkBuddy-Switch2api/blob/main/THIRD-PARTY-NOTICES.md)。

@@ -1,1 +1,254 @@
-aW1wb3J0IHsgdCB9IGZyb20gIkAvbGliL2kxOG4iOwppbXBvcnQgeyB1c2VFZmZlY3QsIHVzZU1lbW8sIHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBDYWxlbmRhckNsb2NrLCBDaGV2cm9uRG93biwgQ2hldnJvblJpZ2h0LCBMb2FkZXIyLCBSZWZyZXNoQ3cgfSBmcm9tICJsdWNpZGUtcmVhY3QiOwoKaW1wb3J0IHsgQmFkZ2UgfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvYmFkZ2UiOwppbXBvcnQgeyBCdXR0b24gfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvYnV0dG9uIjsKaW1wb3J0IHsKICBEaWFsb2csCiAgRGlhbG9nQ29udGVudCwKICBEaWFsb2dEZXNjcmlwdGlvbiwKICBEaWFsb2dGb290ZXIsCiAgRGlhbG9nSGVhZGVyLAogIERpYWxvZ1RpdGxlLAp9IGZyb20gIkAvY29tcG9uZW50cy91aS9kaWFsb2ciOwppbXBvcnQgeyBJbnB1dCB9IGZyb20gIkAvY29tcG9uZW50cy91aS9pbnB1dCI7CmltcG9ydCAqIGFzIGFwaSBmcm9tICJAL2xpYi9hcGkiOwppbXBvcnQgewogIGN1dG9mZkVuZE9mRGF5LAogIGN1cnJlbnRNb250aEVuZERhdGVJbnB1dFZhbHVlLAogIGZvcm1hdENyZWRpdEFtb3VudCwKICBmb3JtYXRFeHBpcnlEYXRlVGltZSwKICBxdWVyeUV4cGlyaW5nQ3JlZGl0cywKICB0b0RhdGVJbnB1dFZhbHVlLAogIHR5cGUgQWNjb3VudEV4cGlyaW5nQ3JlZGl0cywKfSBmcm9tICJAL2xpYi9jcmVkaXQtZXhwaXJ5LXF1ZXJ5IjsKaW1wb3J0IHR5cGUgeyBBY2NvdW50TWV0YSwgQ3JlZGl0RXhwaXJ5IH0gZnJvbSAiQC9saWIvdHlwZXMiOwppbXBvcnQgeyBjbiB9IGZyb20gIkAvbGliL3V0aWxzIjsKCmludGVyZmFjZSBQcm9wcyB7CiAgb3BlbjogYm9vbGVhbjsKICBvbk9wZW5DaGFuZ2U6IChvcGVuOiBib29sZWFuKSA9PiB2b2lkOwogIGFjY291bnRzOiBBY2NvdW50TWV0YVtdOwogIGNyZWRpdE1hcDogUmVjb3JkPHN0cmluZywgQ3JlZGl0RXhwaXJ5PjsKICBjcmVkaXRMb2FkaW5nTWFwOiBSZWNvcmQ8c3RyaW5nLCBib29sZWFuPjsKICBjcmVkaXRVcGRhdGVkQXRNYXA/OiBSZWNvcmQ8c3RyaW5nLCBudW1iZXI+OwogIHJlZnJlc2hpbmdDcmVkaXRzOiBib29sZWFuOwogIG9uUmVmcmVzaENyZWRpdHM6ICgpID0+IHZvaWQgfCBQcm9taXNlPHZvaWQ+Owp9CgpmdW5jdGlvbiBkYXRlQWZ0ZXJUb2RheShkYXlzOiBudW1iZXIpOiBzdHJpbmcgewogIGNvbnN0IGRhdGUgPSBuZXcgRGF0ZSgpOwogIGRhdGUuc2V0RGF0ZShkYXRlLmdldERhdGUoKSArIGRheXMpOwogIHJldHVybiB0b0RhdGVJbnB1dFZhbHVlKGRhdGUpOwp9CgpmdW5jdGlvbiBkZWZhdWx0Q3V0b2ZmKCk6IHN0cmluZyB7CiAgcmV0dXJuIGN1cnJlbnRNb250aEVuZERhdGVJbnB1dFZhbHVlKCk7Cn0KCmZ1bmN0aW9uIHN0YXR1c0JhZGdlKHJvdzogQWNjb3VudEV4cGlyaW5nQ3JlZGl0cyk6IHsgbGFiZWw6IHN0cmluZzsgdmFyaWFudDogInNlY29uZGFyeSIgfCAiZGVzdHJ1Y3RpdmUiIHwgIm91dGxpbmUiIH0gfCBudWxsIHsKICBzd2l0Y2ggKHJvdy5zdGF0dXMpIHsKICAgIGNhc2UgImxvYWRpbmciOgogICAgICByZXR1cm4geyBsYWJlbDogdCgi5p+l6K+i5LitIiksIHZhcmlhbnQ6ICJzZWNvbmRhcnkiIH07CiAgICBjYXNlICJlcnJvciI6CiAgICAgIHJldHVybiB7IGxhYmVsOiB0KCLmn6Xor6LlpLHotKUiKSwgdmFyaWFudDogImRlc3RydWN0aXZlIiB9OwogICAgY2FzZSAibWlzc2luZyI6CiAgICAgIHJldHVybiB7IGxhYmVsOiB0KCLmnKrph4fpm4YiKSwgdmFyaWFudDogIm91dGxpbmUiIH07CiAgICBjYXNlICJ1bmxpbWl0ZWQiOgogICAgICByZXR1cm4geyBsYWJlbDogdCgi5LiN6ZmQ6YePIiksIHZhcmlhbnQ6ICJzZWNvbmRhcnkiIH07CiAgICBkZWZhdWx0OgogICAgICByZXR1cm4gbnVsbDsKICB9Cn0KCmZ1bmN0aW9uIHVwZGF0ZWRBdExhYmVsKHRpbWVzdGFtcDogbnVtYmVyIHwgdW5kZWZpbmVkKTogc3RyaW5nIHsKICBpZiAoIXRpbWVzdGFtcCkgcmV0dXJuICIiOwogIGNvbnN0IGRhdGUgPSBuZXcgRGF0ZSh0aW1lc3RhbXApOwogIGlmIChOdW1iZXIuaXNOYU4oZGF0ZS5nZXRUaW1lKCkpKSByZXR1cm4gIiI7CiAgcmV0dXJuIHQoIntwMH06e3AxfSDmm7TmlrAiLCB7CiAgICBwMDogU3RyaW5nKGRhdGUuZ2V0SG91cnMoKSkucGFkU3RhcnQoMiwgIjAiKSwKICAgIHAxOiBTdHJpbmcoZGF0ZS5nZXRNaW51dGVzKCkpLnBhZFN0YXJ0KDIsICIwIiksCiAgfSk7Cn0KCi8qKiDotKblj7fpobXjgIzliLDmnJ/mn6Xor6LjgI3lvLnnqpfvvJrmjInotKbmiLfmsYfmgLvmiKrmraLml6XliY3ntK/orqHliLDmnJ/nmoTnp6/liIbvvIzlubblj6/lsZXlvIDnp6/liIbljIXmmI7nu4bjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIENyZWRpdEV4cGlyeURpYWxvZyh7CiAgb3BlbiwKICBvbk9wZW5DaGFuZ2UsCiAgYWNjb3VudHMsCiAgY3JlZGl0TWFwLAogIGNyZWRpdExvYWRpbmdNYXAsCiAgY3JlZGl0VXBkYXRlZEF0TWFwLAogIHJlZnJlc2hpbmdDcmVkaXRzLAogIG9uUmVmcmVzaENyZWRpdHMsCn06IFByb3BzKSB7CiAgY29uc3QgW2N1dG9mZiwgc2V0Q3V0b2ZmXSA9IHVzZVN0YXRlKGRlZmF1bHRDdXRvZmYpOwogIGNvbnN0IFtleHBhbmRlZCwgc2V0RXhwYW5kZWRdID0gdXNlU3RhdGU8U2V0PHN0cmluZz4+KCgpID0+IG5ldyBTZXQoKSk7CgogIC8vIOavj+asoeaJk+W8gOmHjee9ruaIkOOAjOW9k+aciOacgOWQjuS4gOWkqeOAje+8iOi3qOaciOWQjuaXp+m7mOiupOWAvOS8mui/h+acn++8ie+8jOW5tua4heepuuWxleW8gOeKtuaAge+8mwogIC8vIOaJk+W8gOacn+mXtOWFgeiuuOa4heepuuaXpeacn+i+k+WFpe+8jOS4jeiDveWGjeiiq+eri+WIu+Whq+Wbnum7mOiupOWAvOOAggogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAob3BlbikgewogICAgICBzZXRDdXRvZmYoZGVmYXVsdEN1dG9mZigpKTsKICAgICAgc2V0RXhwYW5kZWQobmV3IFNldCgpKTsKICAgIH0KICB9LCBbb3Blbl0pOwoKICBjb25zdCBjdXRvZmZNcyA9IHVzZU1lbW8oKCkgPT4gY3V0b2ZmRW5kT2ZEYXkoY3V0b2ZmKSwgW2N1dG9mZl0pOwogIGNvbnN0IHJvd3MgPSB1c2VNZW1vKAogICAgKCkgPT4KICAgICAgY3V0b2ZmTXMgPT09IG51bGwKICAgICAgICA/IFtdCiAgICAgICAgOiBxdWVyeUV4cGlyaW5nQ3JlZGl0cyhhY2NvdW50cywgY3JlZGl0TWFwLCBjdXRvZmZNcywgY3JlZGl0TG9hZGluZ01hcCksCiAgICBbYWNjb3VudHMsIGNyZWRpdE1hcCwgY3JlZGl0TG9hZGluZ01hcCwgY3V0b2ZmTXNdLAogICk7CiAgY29uc3QgZ3JhbmRUb3RhbCA9IHJvd3MucmVkdWNlKChzdW0sIHJvdykgPT4gc3VtICsgcm93LnRvdGFsLCAwKTsKCiAgZnVuY3Rpb24gdG9nZ2xlKGFjY291bnRJZDogc3RyaW5nKSB7CiAgICBzZXRFeHBhbmRlZCgocHJldikgPT4gewogICAgICBjb25zdCBuZXh0ID0gbmV3IFNldChwcmV2KTsKICAgICAgaWYgKG5leHQuaGFzKGFjY291bnRJZCkpIG5leHQuZGVsZXRlKGFjY291bnRJZCk7CiAgICAgIGVsc2UgbmV4dC5hZGQoYWNjb3VudElkKTsKICAgICAgcmV0dXJuIG5leHQ7CiAgICB9KTsKICB9CgogIHJldHVybiAoCiAgICA8RGlhbG9nIG9wZW49e29wZW59IG9uT3BlbkNoYW5nZT17b25PcGVuQ2hhbmdlfT4KICAgICAgPERpYWxvZ0NvbnRlbnQgY2xhc3NOYW1lPSJtYXgtaC1bOTBkdmhdIGdyaWQtY29scy1bbWlubWF4KDAsMWZyKV0gb3ZlcmZsb3cteS1hdXRvIG92ZXJzY3JvbGwtY29udGFpbiBiZy1jYXJkIHAtNCBzbTptYXgtdy0yeGwgc206cC02Ij4KICAgICAgICA8RGlhbG9nSGVhZGVyPgogICAgICAgICAgPERpYWxvZ1RpdGxlIGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTIiPgogICAgICAgICAgICA8Q2FsZW5kYXJDbG9jayBjbGFzc05hbWU9InNpemUtNCIgLz4KICAgICAgICAgICAge3QoIuenr+WIhuWIsOacn+afpeivoiIpfQogICAgICAgICAgPC9EaWFsb2dUaXRsZT4KICAgICAgICAgIDxEaWFsb2dEZXNjcmlwdGlvbj4KICAgICAgICAgICAge3QoIue7n+iuoeaIquatouaXpeacn+W9k+WkqeWPiuS5i+WJjeS8muWIsOacn+eahOenr+WIhuWMheWJqeS9memHj++8m+W3sui/h+acn+S9huS7jeacieS9memineeahOWMheS5n+S8muiuoeWFpeOAgiIpfQogICAgICAgICAgPC9EaWFsb2dEZXNjcmlwdGlvbj4KICAgICAgICA8L0RpYWxvZ0hlYWRlcj4KCiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggZmxleC13cmFwIGl0ZW1zLWVuZCBnYXAtMiI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibWluLXctWzE5MHB4XSBmbGV4LTEiPgogICAgICAgICAgICA8bGFiZWwgaHRtbEZvcj0iY3JlZGl0LWV4cGlyeS1jdXRvZmYiIGNsYXNzTmFtZT0idGV4dC14cyBmb250LW1lZGl1bSB0ZXh0LW11dGVkLWZvcmVncm91bmQiPgogICAgICAgICAgICAgIHt0KCLmiKrmraLml6XmnJ8iKX0KICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgPElucHV0CiAgICAgICAgICAgICAgaWQ9ImNyZWRpdC1leHBpcnktY3V0b2ZmIgogICAgICAgICAgICAgIHR5cGU9ImRhdGUiCiAgICAgICAgICAgICAgY2xhc3NOYW1lPSJtdC0xLjUiCiAgICAgICAgICAgICAgdmFsdWU9e2N1dG9mZn0KICAgICAgICAgICAgICBvbkNoYW5nZT17KGV2ZW50KSA9PiBzZXRDdXRvZmYoZXZlbnQudGFyZ2V0LnZhbHVlKX0KICAgICAgICAgICAgLz4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggZmxleC13cmFwIGl0ZW1zLWNlbnRlciBnYXAtMS41Ij4KICAgICAgICAgICAgPEJ1dHRvbiB2YXJpYW50PSJvdXRsaW5lIiBzaXplPSJzbSIgb25DbGljaz17KCkgPT4gc2V0Q3V0b2ZmKGRhdGVBZnRlclRvZGF5KDApKX0+CiAgICAgICAgICAgICAge3QoIuS7iuWkqSIpfQogICAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICAgICAgPEJ1dHRvbiB2YXJpYW50PSJvdXRsaW5lIiBzaXplPSJzbSIgb25DbGljaz17KCkgPT4gc2V0Q3V0b2ZmKGRhdGVBZnRlclRvZGF5KDcpKX0+CiAgICAgICAgICAgICAge3QoIjcg5aSp5YaFIil9CiAgICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgICAgICA8QnV0dG9uIHZhcmlhbnQ9Im91dGxpbmUiIHNpemU9InNtIiBvbkNsaWNrPXsoKSA9PiBzZXRDdXRvZmYoZGF0ZUFmdGVyVG9kYXkoMzApKX0+CiAgICAgICAgICAgICAge3QoIjMwIOWkqeWGhSIpfQogICAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICAgICAgPEJ1dHRvbgogICAgICAgICAgICAgIHZhcmlhbnQ9Imdob3N0IgogICAgICAgICAgICAgIHNpemU9InNtIgogICAgICAgICAgICAgIGRpc2FibGVkPXtyZWZyZXNoaW5nQ3JlZGl0cyB8fCBhcGkuaXNEZW1vTW9kZSgpIHx8IHJvd3MubGVuZ3RoID09PSAwfQogICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHZvaWQgb25SZWZyZXNoQ3JlZGl0cygpfQogICAgICAgICAgICAgIHRpdGxlPXthcGkuaXNEZW1vTW9kZSgpID8gdCgi5ryU56S65qih5byP5LiL5LiN5Y+v5pON5L2cIikgOiB0KCLph43mlrDmn6Xor6LmiYDmnInotKblj7fnp6/liIYiKX0KICAgICAgICAgICAgPgogICAgICAgICAgICAgIHtyZWZyZXNoaW5nQ3JlZGl0cyA/IDxMb2FkZXIyIGNsYXNzTmFtZT0iYW5pbWF0ZS1zcGluIiAvPiA6IDxSZWZyZXNoQ3cgLz59CiAgICAgICAgICAgICAge3QoIuWIt+aWsOenr+WIhiIpfQogICAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgoKICAgICAgICB7Y3V0b2ZmTXMgPT09IG51bGwgPyAoCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtNCByb3VuZGVkLWxnIGJvcmRlciBib3JkZXItZGVzdHJ1Y3RpdmUvNDAgcHgtNCBweS02IHRleHQtY2VudGVyIHRleHQtc20gdGV4dC1kZXN0cnVjdGl2ZSI+CiAgICAgICAgICAgIHt0KCLor7fpgInmi6nmnInmlYjnmoTmiKrmraLml6XmnJ/jgIIiKX0KICAgICAgICAgIDwvZGl2PgogICAgICAgICkgOiAoCiAgICAgICAgICA8PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtNCBmbGV4IGZsZXgtd3JhcCBpdGVtcy1jZW50ZXIganVzdGlmeS1iZXR3ZWVuIGdhcC0yIGJvcmRlci1iIHBiLTMgdGV4dC1zbSI+CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJ0ZXh0LW11dGVkLWZvcmVncm91bmQiPgogICAgICAgICAgICAgICAge3QoIntwMH0g5Liq6LSm5Y+3IMK3IOWQiOiuoSIsIHsgcDA6IHJvd3MubGVuZ3RoIH0pfXsiICJ9CiAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImZvbnQtc2VtaWJvbGQgdGV4dC1mb3JlZ3JvdW5kIj57Zm9ybWF0Q3JlZGl0QW1vdW50KGdyYW5kVG90YWwpfTwvc3Bhbj4ge3QoIuenr+WIhiIpfQogICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InRleHQteHMgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57dCgi5oyJ5Yiw5pyf56ev5YiG6ZmN5bqPIMK3IOeCuei0puWPt+WxleW8gOaYjue7hiIpfTwvc3Bhbj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzcGFjZS15LTIgc206bWF4LWgtWzU1dmhdIHNtOm92ZXJmbG93LXktYXV0byBzbTpwci0xIj4KICAgICAgICAgICAgICB7cm93cy5sZW5ndGggPT09IDAgPyAoCiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icHktMTAgdGV4dC1jZW50ZXIgdGV4dC1zbSB0ZXh0LW11dGVkLWZvcmVncm91bmQiPnt0KCLlvZPliY3moaPkvY3msqHmnInotKblj7fjgIIiKX08L2Rpdj4KICAgICAgICAgICAgICApIDogKAogICAgICAgICAgICAgICAgcm93cy5tYXAoKHJvdykgPT4gewogICAgICAgICAgICAgICAgICBjb25zdCBiYWRnZSA9IHN0YXR1c0JhZGdlKHJvdyk7CiAgICAgICAgICAgICAgICAgIGNvbnN0IGlzRXhwYW5kZWQgPSBleHBhbmRlZC5oYXMocm93LmFjY291bnRJZCk7CiAgICAgICAgICAgICAgICAgIGNvbnN0IGhhc1BhY2thZ2VzID0gcm93LnBhY2thZ2VzLmxlbmd0aCA+IDA7CiAgICAgICAgICAgICAgICAgIHJldHVybiAoCiAgICAgICAgICAgICAgICAgICAgPGRpdiBrZXk9e3Jvdy5hY2NvdW50SWR9IGNsYXNzTmFtZT0ibWluLXctMCBvdmVyZmxvdy1oaWRkZW4gcm91bmRlZC1sZyBib3JkZXIiPgogICAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0iZ3JpZCB3LWZ1bGwgbWluLXctMCBncmlkLWNvbHMtW2F1dG9fbWlubWF4KDAsMWZyKV9hdXRvXSBpdGVtcy1jZW50ZXIgZ2FwLXgtMiBnYXAteS0xIHB4LTMgcHktMi41IHRleHQtbGVmdCBob3ZlcjpiZy1hY2NlbnQvNjAgZm9jdXMtdmlzaWJsZTpyaW5nLTIgZm9jdXMtdmlzaWJsZTpyaW5nLWluc2V0IGZvY3VzLXZpc2libGU6cmluZy1yaW5nIGRpc2FibGVkOmhvdmVyOmJnLXRyYW5zcGFyZW50IHNtOmZsZXgiCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IGhhc1BhY2thZ2VzICYmIHRvZ2dsZShyb3cuYWNjb3VudElkKX0KICAgICAgICAgICAgICAgICAgICAgICAgYXJpYS1leHBhbmRlZD17aXNFeHBhbmRlZH0KICAgICAgICAgICAgICAgICAgICAgICAgZGlzYWJsZWQ9eyFoYXNQYWNrYWdlc30KICAgICAgICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgICAgICAge2hhc1BhY2thZ2VzID8gKAogICAgICAgICAgICAgICAgICAgICAgICAgIGlzRXhwYW5kZWQgPyA8Q2hldnJvbkRvd24gY2xhc3NOYW1lPSJzaXplLTQgc2hyaW5rLTAgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIiAvPiA6IDxDaGV2cm9uUmlnaHQgY2xhc3NOYW1lPSJzaXplLTQgc2hyaW5rLTAgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIiAvPgogICAgICAgICAgICAgICAgICAgICAgICApIDogKAogICAgICAgICAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idy00IHNocmluay0wIiAvPgogICAgICAgICAgICAgICAgICAgICAgICApfQogICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9Im1pbi13LTAgdHJ1bmNhdGUgdGV4dC1zbSBmb250LW1lZGl1bSIgdGl0bGU9e3Jvdy5hY2NvdW50TmFtZX0+e3Jvdy5hY2NvdW50TmFtZX08L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgICAgIHtiYWRnZSAmJiA8QmFkZ2UgdmFyaWFudD17YmFkZ2UudmFyaWFudH0gY2xhc3NOYW1lPSJjb2wtc3RhcnQtMiByb3ctc3RhcnQtMiBzaHJpbmstMCB0ZXh0LVsxMHB4XSI+e2JhZGdlLmxhYmVsfTwvQmFkZ2U+fQogICAgICAgICAgICAgICAgICAgICAgICB7Y3JlZGl0VXBkYXRlZEF0TWFwPy5bcm93LmFjY291bnRJZF0gJiYgKAogICAgICAgICAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT17Y24oImNvbC1zdGFydC0yIHNocmluay0wIHRleHQtWzExcHhdIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCIsIGJhZGdlID8gInJvdy1zdGFydC0zIiA6ICJyb3ctc3RhcnQtMiIpfT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHt1cGRhdGVkQXRMYWJlbChjcmVkaXRVcGRhdGVkQXRNYXBbcm93LmFjY291bnRJZF0pfQogICAgICAgICAgICAgICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJjb2wtc3RhcnQtMyByb3ctc3RhcnQtMSBtbC1hdXRvIHNocmluay0wIHRleHQtc20gZm9udC1zZW1pYm9sZCB0YWJ1bGFyLW51bXMiPgogICAgICAgICAgICAgICAgICAgICAgICAgIHtmb3JtYXRDcmVkaXRBbW91bnQocm93LnRvdGFsKX0ge3QoIuenr+WIhiIpfQogICAgICAgICAgICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgICAgIHtoYXNQYWNrYWdlcyAmJiA8c3BhbiBjbGFzc05hbWU9ImNvbC1zdGFydC0zIHJvdy1zdGFydC0yIHNocmluay0wIHRleHQtcmlnaHQgdGV4dC1bMTFweF0gdGFidWxhci1udW1zIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCBzbTptaW4tdy0xNCI+CiAgICAgICAgICAgICAgICAgICAgICAgICAge3QoIntwMH0g5Liq5YyFIiwgeyBwMDogcm93LnBhY2thZ2VzLmxlbmd0aCB9KX0KICAgICAgICAgICAgICAgICAgICAgICAgPC9zcGFuPn0KICAgICAgICAgICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICAgICAgICAgICAge3Jvdy5tZXNzYWdlICYmICFpc0V4cGFuZGVkICYmICgKICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InB4LTMgcGItMi41IHBsLTkgdGV4dC14cyB0ZXh0LW11dGVkLWZvcmVncm91bmQiPntyb3cubWVzc2FnZX08L2Rpdj4KICAgICAgICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAgICAgICAgICB7aXNFeHBhbmRlZCAmJiBoYXNQYWNrYWdlcyAmJiAoCiAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJkaXZpZGUteSBkaXZpZGUtYm9yZGVyLzYwIGJvcmRlci10Ij4KICAgICAgICAgICAgICAgICAgICAgICAgICB7cm93LnBhY2thZ2VzLm1hcCgoaXRlbSkgPT4gKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBrZXk9e2l0ZW0ua2V5fSBjbGFzc05hbWU9ImZsZXggbWluLXctMCBpdGVtcy1jZW50ZXIgZ2FwLTMgcHgtMyBweS0yIHBsLTkiPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibWluLXctMCBmbGV4LTEiPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ0cnVuY2F0ZSB0ZXh0LVsxM3B4XSBmb250LW1lZGl1bSI+e2l0ZW0ubmFtZX08L2Rpdj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9e2NuKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAibXQtMC41IHRleHQtWzExcHhdIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaXRlbS5leHBpcmVkID8gInRleHQtZGVzdHJ1Y3RpdmUiIDogInRleHQtbXV0ZWQtZm9yZWdyb3VuZCIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHtpdGVtLmV4cGlyZWQgPyB0KCLlt7LliLDmnJ8iKSA6IHQoIuWIsOacnyIpfSB7Zm9ybWF0RXhwaXJ5RGF0ZVRpbWUoaXRlbS5leHBpcmVBdCl9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic2hyaW5rLTAgdGV4dC1bMTNweF0gZm9udC1tZWRpdW0gdGFidWxhci1udW1zIj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB7Zm9ybWF0Q3JlZGl0QW1vdW50KGl0ZW0ucmVtYWluaW5nKX0ge3QoIuenr+WIhiIpfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICAgICAgICAgICkpfQogICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgICk7CiAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICl9CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC8+CiAgICAgICAgKX0KCiAgICAgICAgPERpYWxvZ0Zvb3Rlcj4KICAgICAgICAgIDxCdXR0b24gdmFyaWFudD0ib3V0bGluZSIgb25DbGljaz17KCkgPT4gb25PcGVuQ2hhbmdlKGZhbHNlKX0+e3QoIuWFs+mXrSIpfTwvQnV0dG9uPgogICAgICAgIDwvRGlhbG9nRm9vdGVyPgogICAgICA8L0RpYWxvZ0NvbnRlbnQ+CiAgICA8L0RpYWxvZz4KICApOwp9Cg==
+import { t } from "@/lib/i18n";
+import { useEffect, useMemo, useState } from "react";
+import { CalendarClock, ChevronDown, ChevronRight, Loader2, RefreshCw } from "lucide-react";
+
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
+import { Input } from "@/components/ui/input";
+import * as api from "@/lib/api";
+import {
+  cutoffEndOfDay,
+  currentMonthEndDateInputValue,
+  formatCreditAmount,
+  formatExpiryDateTime,
+  queryExpiringCredits,
+  toDateInputValue,
+  type AccountExpiringCredits,
+} from "@/lib/credit-expiry-query";
+import type { AccountMeta, CreditExpiry } from "@/lib/types";
+import { cn } from "@/lib/utils";
+
+interface Props {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  accounts: AccountMeta[];
+  creditMap: Record<string, CreditExpiry>;
+  creditLoadingMap: Record<string, boolean>;
+  creditUpdatedAtMap?: Record<string, number>;
+  refreshingCredits: boolean;
+  onRefreshCredits: () => void | Promise<void>;
+}
+
+function dateAfterToday(days: number): string {
+  const date = new Date();
+  date.setDate(date.getDate() + days);
+  return toDateInputValue(date);
+}
+
+function defaultCutoff(): string {
+  return currentMonthEndDateInputValue();
+}
+
+function statusBadge(row: AccountExpiringCredits): { label: string; variant: "secondary" | "destructive" | "outline" } | null {
+  switch (row.status) {
+    case "loading":
+      return { label: t("查询中"), variant: "secondary" };
+    case "error":
+      return { label: t("查询失败"), variant: "destructive" };
+    case "missing":
+      return { label: t("未采集"), variant: "outline" };
+    case "unlimited":
+      return { label: t("不限量"), variant: "secondary" };
+    default:
+      return null;
+  }
+}
+
+function updatedAtLabel(timestamp: number | undefined): string {
+  if (!timestamp) return "";
+  const date = new Date(timestamp);
+  if (Number.isNaN(date.getTime())) return "";
+  return t("{p0}:{p1} 更新", {
+    p0: String(date.getHours()).padStart(2, "0"),
+    p1: String(date.getMinutes()).padStart(2, "0"),
+  });
+}
+
+/** 账号页「到期查询」弹窗：按账户汇总截止日前累计到期的积分，并可展开积分包明细。 */
+export function CreditExpiryDialog({
+  open,
+  onOpenChange,
+  accounts,
+  creditMap,
+  creditLoadingMap,
+  creditUpdatedAtMap,
+  refreshingCredits,
+  onRefreshCredits,
+}: Props) {
+  const [cutoff, setCutoff] = useState(defaultCutoff);
+  const [expanded, setExpanded] = useState<Set<string>>(() => new Set());
+
+  // 每次打开重置成「当月最后一天」（跨月后旧默认值会过期），并清空展开状态；
+  // 打开期间允许清空日期输入，不能再被立刻填回默认值。
+  useEffect(() => {
+    if (open) {
+      setCutoff(defaultCutoff());
+      setExpanded(new Set());
+    }
+  }, [open]);
+
+  const cutoffMs = useMemo(() => cutoffEndOfDay(cutoff), [cutoff]);
+  const rows = useMemo(
+    () =>
+      cutoffMs === null
+        ? []
+        : queryExpiringCredits(accounts, creditMap, cutoffMs, creditLoadingMap),
+    [accounts, creditMap, creditLoadingMap, cutoffMs],
+  );
+  const grandTotal = rows.reduce((sum, row) => sum + row.total, 0);
+
+  function toggle(accountId: string) {
+    setExpanded((prev) => {
+      const next = new Set(prev);
+      if (next.has(accountId)) next.delete(accountId);
+      else next.add(accountId);
+      return next;
+    });
+  }
+
+  return (
+    <Dialog open={open} onOpenChange={onOpenChange}>
+      <DialogContent className="max-h-[90dvh] grid-cols-[minmax(0,1fr)] overflow-y-auto overscroll-contain bg-card p-4 sm:max-w-2xl sm:p-6">
+        <DialogHeader>
+          <DialogTitle className="flex items-center gap-2">
+            <CalendarClock className="size-4" />
+            {t("积分到期查询")}
+          </DialogTitle>
+          <DialogDescription>
+            {t("统计截止日期当天及之前会到期的积分包剩余量；已过期但仍有余额的包也会计入。")}
+          </DialogDescription>
+        </DialogHeader>
+
+        <div className="flex flex-wrap items-end gap-2">
+          <div className="min-w-[190px] flex-1">
+            <label htmlFor="credit-expiry-cutoff" className="text-xs font-medium text-muted-foreground">
+              {t("截止日期")}
+            </label>
+            <Input
+              id="credit-expiry-cutoff"
+              type="date"
+              className="mt-1.5"
+              value={cutoff}
+              onChange={(event) => setCutoff(event.target.value)}
+            />
+          </div>
+          <div className="flex flex-wrap items-center gap-1.5">
+            <Button variant="outline" size="sm" onClick={() => setCutoff(dateAfterToday(0))}>
+              {t("今天")}
+            </Button>
+            <Button variant="outline" size="sm" onClick={() => setCutoff(dateAfterToday(7))}>
+              {t("7 天内")}
+            </Button>
+            <Button variant="outline" size="sm" onClick={() => setCutoff(dateAfterToday(30))}>
+              {t("30 天内")}
+            </Button>
+            <Button
+              variant="ghost"
+              size="sm"
+              disabled={refreshingCredits || api.isDemoMode() || rows.length === 0}
+              onClick={() => void onRefreshCredits()}
+              title={api.isDemoMode() ? t("演示模式下不可操作") : t("重新查询所有账号积分")}
+            >
+              {refreshingCredits ? <Loader2 className="animate-spin" /> : <RefreshCw />}
+              {t("刷新积分")}
+            </Button>
+          </div>
+        </div>
+
+        {cutoffMs === null ? (
+          <div className="mt-4 rounded-lg border border-destructive/40 px-4 py-6 text-center text-sm text-destructive">
+            {t("请选择有效的截止日期。")}
+          </div>
+        ) : (
+          <>
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-b pb-3 text-sm">
+              <span className="text-muted-foreground">
+                {t("{p0} 个账号 · 合计", { p0: rows.length })}{" "}
+                <span className="font-semibold text-foreground">{formatCreditAmount(grandTotal)}</span> {t("积分")}
+              </span>
+              <span className="text-xs text-muted-foreground">{t("按到期积分降序 · 点账号展开明细")}</span>
+            </div>
+            <div className="space-y-2 sm:max-h-[55vh] sm:overflow-y-auto sm:pr-1">
+              {rows.length === 0 ? (
+                <div className="py-10 text-center text-sm text-muted-foreground">{t("当前档位没有账号。")}</div>
+              ) : (
+                rows.map((row) => {
+                  const badge = statusBadge(row);
+                  const isExpanded = expanded.has(row.accountId);
+                  const hasPackages = row.packages.length > 0;
+                  return (
+                    <div key={row.accountId} className="min-w-0 overflow-hidden rounded-lg border">
+                      <button
+                        type="button"
+                        className="grid w-full min-w-0 grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-x-2 gap-y-1 px-3 py-2.5 text-left hover:bg-accent/60 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring disabled:hover:bg-transparent sm:flex"
+                        onClick={() => hasPackages && toggle(row.accountId)}
+                        aria-expanded={isExpanded}
+                        disabled={!hasPackages}
+                      >
+                        {hasPackages ? (
+                          isExpanded ? <ChevronDown className="size-4 shrink-0 text-muted-foreground" /> : <ChevronRight className="size-4 shrink-0 text-muted-foreground" />
+                        ) : (
+                          <span className="w-4 shrink-0" />
+                        )}
+                        <span className="min-w-0 truncate text-sm font-medium" title={row.accountName}>{row.accountName}</span>
+                        {badge && <Badge variant={badge.variant} className="col-start-2 row-start-2 shrink-0 text-[10px]">{badge.label}</Badge>}
+                        {creditUpdatedAtMap?.[row.accountId] && (
+                          <span className={cn("col-start-2 shrink-0 text-[11px] text-muted-foreground", badge ? "row-start-3" : "row-start-2")}>
+                            {updatedAtLabel(creditUpdatedAtMap[row.accountId])}
+                          </span>
+                        )}
+                        <span className="col-start-3 row-start-1 ml-auto shrink-0 text-sm font-semibold tabular-nums">
+                          {formatCreditAmount(row.total)} {t("积分")}
+                        </span>
+                        {hasPackages && <span className="col-start-3 row-start-2 shrink-0 text-right text-[11px] tabular-nums text-muted-foreground sm:min-w-14">
+                          {t("{p0} 个包", { p0: row.packages.length })}
+                        </span>}
+                      </button>
+                      {row.message && !isExpanded && (
+                        <div className="px-3 pb-2.5 pl-9 text-xs text-muted-foreground">{row.message}</div>
+                      )}
+                      {isExpanded && hasPackages && (
+                        <div className="divide-y divide-border/60 border-t">
+                          {row.packages.map((item) => (
+                            <div key={item.key} className="flex min-w-0 items-center gap-3 px-3 py-2 pl-9">
+                              <div className="min-w-0 flex-1">
+                                <div className="truncate text-[13px] font-medium">{item.name}</div>
+                                <div
+                                  className={cn(
+                                    "mt-0.5 text-[11px]",
+                                    item.expired ? "text-destructive" : "text-muted-foreground",
+                                  )}
+                                >
+                                  {item.expired ? t("已到期") : t("到期")} {formatExpiryDateTime(item.expireAt)}
+                                </div>
+                              </div>
+                              <div className="shrink-0 text-[13px] font-medium tabular-nums">
+                                {formatCreditAmount(item.remaining)} {t("积分")}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })
+              )}
+            </div>
+          </>
+        )}
+
+        <DialogFooter>
+          <Button variant="outline" onClick={() => onOpenChange(false)}>{t("关闭")}</Button>
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>
+  );
+}

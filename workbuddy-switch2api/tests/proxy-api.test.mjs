@@ -1,1 +1,116 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBkZWZlcnJlZCwgZW5kcG9pbnQsIGxvYWRQcm94eUFwaSB9IGZyb20gIi4vaGVscGVycy9wcm94eS1maXh0dXJlLm1qcyI7Cgp0ZXN0KCJXZWJVSTogcmVqZWN0ZWQgc2V0dGluZ3Mgc2F2ZSBuZXZlciBwYXNzZXMgYW4gZXJyb3IgZW52ZWxvcGUgaW50byBjb21wb25lbnQgY29uZmlnIiwgYXN5bmMgKHQpID0+IHsKICBjb25zdCBmID0gYXdhaXQgbG9hZFByb3h5QXBpKHQsIGZhbHNlKTsKICBmLnJlc3BvbmQoYXN5bmMgKCkgPT4gKHsgb2s6IGZhbHNlLCBlcnJvcjogInBlcnNpc3QgZmFpbGVkIiB9KSk7CiAgYXdhaXQgYXNzZXJ0LnJlamVjdHMoZi5hcGkuc2F2ZUF1dG9Sb3RhdGVDb25maWcoeyBlbmFibGVkOiB0cnVlIH0pLCAvcGVyc2lzdCBmYWlsZWQvKTsKICBhd2FpdCBhc3NlcnQucmVqZWN0cyhmLmFwaS5zYXZlR2l0aHViQ29uZmlnKHsgZW5hYmxlZDogdHJ1ZSB9KSwgL3BlcnNpc3QgZmFpbGVkLyk7Cn0pOwoKZm9yIChjb25zdCB0YXVyaSBvZiBbZmFsc2UsIHRydWVdKSB7CiAgY29uc3QgY2hhbm5lbCA9IHRhdXJpID8gIlRhdXJpIiA6ICJXZWJVSSI7CiAgY29uc3Qgcm91dGUgPSAoaHR0cCwgY29tbWFuZCkgPT4gdGF1cmkgPyBjb21tYW5kIDogaHR0cDsKCiAgdGVzdChgJHtjaGFubmVsfTogZ3VhcmQgcmVhZHMgYWx3YXlzIHJlc2Nhbiwgc2luZ2xlLWVkaXRpb24gd3JpdGVzIHNwYXJlIHNoYXJlZCBwYWNrYWdlcyBhbmQgb25seSBkZXNrdG9wIG1hbmFnZXMgZm9sZGVyc2AsIGFzeW5jICh0KSA9PiB7CiAgICBjb25zdCBmID0gYXdhaXQgbG9hZFByb3h5QXBpKHQsIHRhdXJpKTsKICAgIGYucmVzcG9uZChhc3luYyAoKSA9PiBudWxsKTsKICAgIGF3YWl0IGYuYXBpLnVwZGF0ZUd1YXJkU3RhdHVzKCk7CiAgICBhd2FpdCBmLmFwaS51cGRhdGVHdWFyZFN0YXR1cygpOwogICAgYXdhaXQgZi5hcGkudXBkYXRlR3VhcmRTZXQodHJ1ZSwgdHJ1ZSk7CiAgICBhd2FpdCBmLmFwaS51cGRhdGVHdWFyZFNldCh0cnVlLCBmYWxzZSwgImludGVybmF0aW9uYWwiKTsKICAgIGF3YWl0IGYuYXBpLnVwZGF0ZUd1YXJkU2V0KGZhbHNlLCBmYWxzZSk7CiAgICBjb25zdCBzdGF0dXMgPSByb3V0ZSgiL3VwZGF0ZS1ndWFyZC9zdGF0dXMiLCAidXBkYXRlX2d1YXJkX3N0YXR1cyIpOwogICAgY29uc3Qgc2V0ID0gcm91dGUoIi91cGRhdGUtZ3VhcmQvc2V0IiwgInVwZGF0ZV9ndWFyZF9zZXQiKTsKICAgIGFzc2VydC5kZWVwRXF1YWwoZi5jYWxscy5zcGxpY2UoMCksIFsKICAgICAgeyB0YXJnZXQ6IHN0YXR1cywgYXJnczogdGF1cmkgPyB7fSA6IHVuZGVmaW5lZCB9LCB7IHRhcmdldDogc3RhdHVzLCBhcmdzOiB0YXVyaSA/IHt9IDogdW5kZWZpbmVkIH0sCiAgICAgIHsgdGFyZ2V0OiBzZXQsIGFyZ3M6IHsgZGlzYWJsZWQ6IHRydWUsIGNsZWFyQ2FjaGU6IHRydWUgfSB9LAogICAgICB7IHRhcmdldDogc2V0LCBhcmdzOiB7IGRpc2FibGVkOiB0cnVlLCBjbGVhckNhY2hlOiBmYWxzZSwgZWRpdGlvbjogImludGVybmF0aW9uYWwiIH0gfSwKICAgICAgeyB0YXJnZXQ6IHNldCwgYXJnczogeyBkaXNhYmxlZDogZmFsc2UsIGNsZWFyQ2FjaGU6IGZhbHNlIH0gfSwKICAgIF0pOwogICAgY29uc3QgZGlyID0gIkM6L0FwcHMvV29ya0J1ZGR5IjsKICAgIGlmICh0YXVyaSkgewogICAgICBhc3NlcnQuZXF1YWwoYXdhaXQgZi5hcGkudXBkYXRlR3VhcmRQaWNrRGlyKCksIG51bGwpOwogICAgICBhd2FpdCBmLmFwaS51cGRhdGVHdWFyZFJlbW92ZURpcihkaXIpOwogICAgICBhc3NlcnQuZGVlcEVxdWFsKGYuY2FsbHMsIFsKICAgICAgICB7IHRhcmdldDogInVwZGF0ZV9ndWFyZF9waWNrX2RpciIsIGFyZ3M6IHt9IH0sCiAgICAgICAgeyB0YXJnZXQ6ICJ1cGRhdGVfZ3VhcmRfcmVtb3ZlX2RpciIsIGFyZ3M6IHsgZGlyIH0gfSwKICAgICAgXSk7CiAgICB9IGVsc2UgewogICAgICBhd2FpdCBhc3NlcnQucmVqZWN0cyhmLmFwaS51cGRhdGVHdWFyZFBpY2tEaXIoKSwgL+ahjOmdouerry8pOwogICAgICBhd2FpdCBhc3NlcnQucmVqZWN0cyhmLmFwaS51cGRhdGVHdWFyZFJlbW92ZURpcihkaXIpLCAv5qGM6Z2i56uvLyk7CiAgICAgIGFzc2VydC5kZWVwRXF1YWwoZi5jYWxscywgW10pOwogICAgfQogIH0pOwoKICBpZiAodGF1cmkpIHRlc3QoYCR7Y2hhbm5lbH06IGV4cGxpY2l0IG1haW50ZW5hbmNlIHJlZnJlc2ggYnlwYXNzZXMgc25hcHNob3RzIHdpdGhvdXQgZm9yd2FyZGluZyBjbGllbnQgb3B0aW9uc2AsIGFzeW5jICh0KSA9PiB7CiAgICBjb25zdCBmID0gYXdhaXQgbG9hZFByb3h5QXBpKHQsIHRhdXJpKTsKICAgIGxldCByZWFkcyA9IDA7CiAgICBmLnJlc3BvbmQoYXN5bmMgKCkgPT4gKHsgdmVyc2lvbjogKytyZWFkcyB9KSk7CiAgICBhc3NlcnQuZXF1YWwoKGF3YWl0IGYuYXBpLmNhY2hlTW92ZVBsYW4oKSkudmVyc2lvbiwgMSk7CiAgICBhc3NlcnQuZXF1YWwoKGF3YWl0IGYuYXBpLmNhY2hlTW92ZVBsYW4odW5kZWZpbmVkLCB7IGZyZXNoOiB0cnVlIH0pKS52ZXJzaW9uLCAyKTsKICAgIGFzc2VydC5lcXVhbCgoYXdhaXQgZi5hcGkuY2FjaGVNb3ZlVmVyaWZ5KCkpLnZlcnNpb24sIDMpOwogICAgYXNzZXJ0LmVxdWFsKChhd2FpdCBmLmFwaS5jYWNoZU1vdmVWZXJpZnkoeyBmcmVzaDogdHJ1ZSB9KSkudmVyc2lvbiwgNCk7CiAgICBhc3NlcnQuZGVlcEVxdWFsKGYuY2FsbHMubWFwKChjKSA9PiBjLnRhcmdldCksIFtyb3V0ZSgiL2NhY2hlL21vdmUvcGxhbiIsICJjYWNoZV9tb3ZlX3BsYW4iKSwgcm91dGUoIi9jYWNoZS9tb3ZlL3BsYW4iLCAiY2FjaGVfbW92ZV9wbGFuIiksIHJvdXRlKCIvY2FjaGUvbW92ZS92ZXJpZnkiLCAiY2FjaGVfbW92ZV92ZXJpZnkiKSwgcm91dGUoIi9jYWNoZS9tb3ZlL3ZlcmlmeSIsICJjYWNoZV9tb3ZlX3ZlcmlmeSIpXSk7CiAgICBhc3NlcnQub2soZi5jYWxscy5ldmVyeSgoYykgPT4gIWMuYXJncz8uZnJlc2gpKTsKICB9KTsKCiAgdGVzdChgJHtjaGFubmVsfTogZWRpdGlvbiBzYXZlIHNlbmRzIG9ubHkgdGhlIHRhcmdldGVkIGVuZHBvaW50LCBwcmVzZXJ2aW5nIHRoZSBmdWxsLWNvbmZpZyBjb21wYXRpYmlsaXR5IEFQSWAsIGFzeW5jICh0KSA9PiB7CiAgICBjb25zdCBmID0gYXdhaXQgbG9hZFByb3h5QXBpKHQsIHRhdXJpKTsKICAgIGYucmVzcG9uZChhc3luYyAoKSA9PiAoeyBvazogdHJ1ZSwgZW5kcG9pbnRzOiBbeyBlZGl0aW9uOiAiZG9tZXN0aWMiLCBvazogdHJ1ZSB9XSB9KSk7CiAgICBjb25zdCBlcCA9IGVuZHBvaW50KCk7CiAgICBhd2FpdCBmLmFwaS5zYXZlUHJveHlFZGl0aW9uQ29uZmlnKCJkb21lc3RpYyIsIGVwKTsKICAgIGFzc2VydC5kZWVwRXF1YWwoZi5jYWxsc1swXSwgeyB0YXJnZXQ6IHJvdXRlKCIvcHJveHkvY29uZmlnL2VkaXRpb24iLCAic2F2ZV9wcm94eV9lZGl0aW9uX2NvbmZpZyIpLCBhcmdzOiB7IGVkaXRpb246ICJkb21lc3RpYyIsIGVuZHBvaW50OiBlcCB9IH0pOwogICAgYXNzZXJ0LmVxdWFsKHR5cGVvZiBmLmFwaS5zYXZlUHJveHlDb25maWcsICJmdW5jdGlvbiIpOwogIH0pOwoKICB0ZXN0KGAke2NoYW5uZWx9OiBhIHJlYWQgc3RhcnRlZCBiZWZvcmUgYSB3cml0ZSBjYW5ub3QgcmVmaWxsIHRoZSByZWFkIGNhY2hlIG9yIGJlIHJldXNlZCBhZnRlciB0aGUgd3JpdGVgLCBhc3luYyAodCkgPT4gewogICAgY29uc3QgZiA9IGF3YWl0IGxvYWRQcm94eUFwaSh0LCB0YXVyaSk7CiAgICBjb25zdCBwZW5kaW5nID0gZGVmZXJyZWQoKTsKICAgIGxldCByZWFkcyA9IDA7CiAgICBmLnJlc3BvbmQoKHsgdGFyZ2V0LCBhcmdzIH0pID0+IHsKICAgICAgaWYgKHRhcmdldCA9PT0gcm91dGUoIi9wcm94eS9jb25maWciLCAiZ2V0X3Byb3h5X2NvbmZpZyIpICYmICFhcmdzPy5jb25maWcpIHJldHVybiArK3JlYWRzID09PSAxID8gcGVuZGluZy5wcm9taXNlIDogeyBrZXk6ICJuZXciIH07CiAgICAgIHJldHVybiB7IG9rOiB0cnVlIH07CiAgICB9KTsKICAgIGNvbnN0IG9sZFJlYWQgPSBmLmFwaS5nZXRQcm94eUNvbmZpZygpOwogICAgYXdhaXQgZi5hcGkuc2F2ZVByb3h5Q29uZmlnKHsgZG9tZXN0aWM6IGVuZHBvaW50KCkgfSk7CiAgICBwZW5kaW5nLnJlc29sdmUoeyBrZXk6ICJvbGQiIH0pOwogICAgYXdhaXQgb2xkUmVhZDsKICAgIGFzc2VydC5kZWVwRXF1YWwoYXdhaXQgZi5hcGkuZ2V0UHJveHlDb25maWcoKSwgeyBrZXk6ICJuZXciIH0pOwogICAgYXNzZXJ0LmVxdWFsKHJlYWRzLCAyKTsKICB9KTsKCiAgdGVzdChgJHtjaGFubmVsfTogcmVhZHMgY29tcGxldGVkIHdoaWxlIGEgd3JpdGUgd2FzIHBlbmRpbmcgYXJlIGludmFsaWRhdGVkIGFnYWluIGFmdGVyIHRoZSB3cml0ZWAsIGFzeW5jICh0KSA9PiB7CiAgICBjb25zdCBmID0gYXdhaXQgbG9hZFByb3h5QXBpKHQsIHRhdXJpKTsKICAgIGNvbnN0IHdyaXRlID0gZGVmZXJyZWQoKTsKICAgIGxldCByZWFkcyA9IDA7CiAgICBmLnJlc3BvbmQoKHsgdGFyZ2V0LCBhcmdzIH0pID0+IHRhcmdldCA9PT0gcm91dGUoIi9wcm94eS9jb25maWciLCAiZ2V0X3Byb3h5X2NvbmZpZyIpICYmICFhcmdzPy5jb25maWcgPyB7IGtleTogKytyZWFkcyA9PT0gMSA/ICJiZWZvcmUtY29tbWl0IiA6ICJjb21taXR0ZWQiIH0gOiB3cml0ZS5wcm9taXNlKTsKICAgIGNvbnN0IHNhdmluZyA9IGYuYXBpLnNhdmVQcm94eUNvbmZpZyh7IGRvbWVzdGljOiBlbmRwb2ludCgpIH0pOwogICAgYXNzZXJ0LmRlZXBFcXVhbChhd2FpdCBmLmFwaS5nZXRQcm94eUNvbmZpZygpLCB7IGtleTogImJlZm9yZS1jb21taXQiIH0pOwogICAgd3JpdGUucmVzb2x2ZSh7IG9rOiB0cnVlIH0pOwogICAgYXdhaXQgc2F2aW5nOwogICAgYXNzZXJ0LmRlZXBFcXVhbChhd2FpdCBmLmFwaS5nZXRQcm94eUNvbmZpZygpLCB7IGtleTogImNvbW1pdHRlZCIgfSk7CiAgfSk7CgogIHRlc3QoYCR7Y2hhbm5lbH06IHNldHRpbmdzIHNhdmVzIGV4cG9zZSB0aGUgYXV0aG9yaXRhdGl2ZSBmbGF0IGNvbmZpZyBmb3IgdGhlaXIgdHJhbnNwb3J0YCwgYXN5bmMgKHQpID0+IHsKICAgIGNvbnN0IGYgPSBhd2FpdCBsb2FkUHJveHlBcGkodCwgdGF1cmkpOwogICAgZm9yIChjb25zdCBbbWV0aG9kLCBjb21tYW5kLCBwYXRoXSBvZiBbWyJzYXZlQXV0b1JvdGF0ZUNvbmZpZyIsICJzYXZlX2F1dG9fcm90YXRlX2NvbmZpZyIsICIvcm90YXRlL2NvbmZpZyJdLCBbInNhdmVHaXRodWJDb25maWciLCAic2F2ZV9naXRodWJfY29uZmlnIiwgIi91cGRhdGUvY29uZmlnIl1dKSB7CiAgICAgIGNvbnN0IHJlcXVlc3QgPSB7IGVuYWJsZWQ6IHRydWUsIHN5bnRoZXRpYzogImRyYWZ0IiB9LCBhdXRob3JpdGF0aXZlID0geyBlbmFibGVkOiB0cnVlLCBzeW50aGV0aWM6ICJzdG9yZWQiIH07CiAgICAgIGYucmVzcG9uZChhc3luYyAoKSA9PiB0YXVyaSA/IGF1dGhvcml0YXRpdmUgOiB7IG9rOiB0cnVlLCBjb25maWc6IGF1dGhvcml0YXRpdmUgfSk7CiAgICAgIGFzc2VydC5kZWVwRXF1YWwoYXdhaXQgZi5hcGlbbWV0aG9kXShyZXF1ZXN0KSwgYXV0aG9yaXRhdGl2ZSk7CiAgICAgIGFzc2VydC5kZWVwRXF1YWwoZi5jYWxscy5hdCgtMSksIHsgdGFyZ2V0OiByb3V0ZShwYXRoLCBjb21tYW5kKSwgYXJnczogeyBjb25maWc6IHJlcXVlc3QgfSB9KTsKICAgICAgZi5yZXNwb25kKGFzeW5jICgpID0+IGF1dGhvcml0YXRpdmUpOwogICAgICBhc3NlcnQuZGVlcEVxdWFsKGF3YWl0IGYuYXBpW21ldGhvZF0ocmVxdWVzdCksIGF1dGhvcml0YXRpdmUsICJsZWdhY3kgZmxhdCByZXNwb25zZXMgcmVtYWluIGNvbXBhdGlibGUiKTsKICAgIH0KICB9KTsKCiAgdGVzdChgJHtjaGFubmVsfTogcnVubmluZyBzdGF0dXMgaXMgbm90IHJldGFpbmVkIGFzIGEgc3RhbGUgdW5vYnNlcnZlZCBTV1Igc25hcHNob3RgLCBhc3luYyAodCkgPT4gewogICAgY29uc3QgZiA9IGF3YWl0IGxvYWRQcm94eUFwaSh0LCB0YXVyaSk7CiAgICBsZXQgcmVhZHMgPSAwOwogICAgZi5yZXNwb25kKGFzeW5jICgpID0+ICh7IHJ1bm5pbmc6ICsrcmVhZHMgPiAxIH0pKTsKICAgIGFzc2VydC5lcXVhbCgoYXdhaXQgZi5hcGkuZ2V0UHJveHlTdGF0dXMoKSkucnVubmluZywgZmFsc2UpOwogICAgYXNzZXJ0LmVxdWFsKChhd2FpdCBmLmFwaS5nZXRQcm94eVN0YXR1cygpKS5ydW5uaW5nLCB0cnVlKTsKICAgIGFzc2VydC5lcXVhbChyZWFkcywgMik7CiAgfSk7Cn0K
+import assert from "node:assert/strict";
+import test from "node:test";
+import { deferred, endpoint, loadProxyApi } from "./helpers/proxy-fixture.mjs";
+
+test("WebUI: rejected settings save never passes an error envelope into component config", async (t) => {
+  const f = await loadProxyApi(t, false);
+  f.respond(async () => ({ ok: false, error: "persist failed" }));
+  await assert.rejects(f.api.saveAutoRotateConfig({ enabled: true }), /persist failed/);
+  await assert.rejects(f.api.saveGithubConfig({ enabled: true }), /persist failed/);
+});
+
+for (const tauri of [false, true]) {
+  const channel = tauri ? "Tauri" : "WebUI";
+  const route = (http, command) => tauri ? command : http;
+
+  test(`${channel}: guard reads always rescan, single-edition writes spare shared packages and only desktop manages folders`, async (t) => {
+    const f = await loadProxyApi(t, tauri);
+    f.respond(async () => null);
+    await f.api.updateGuardStatus();
+    await f.api.updateGuardStatus();
+    await f.api.updateGuardSet(true, true);
+    await f.api.updateGuardSet(true, false, "international");
+    await f.api.updateGuardSet(false, false);
+    const status = route("/update-guard/status", "update_guard_status");
+    const set = route("/update-guard/set", "update_guard_set");
+    assert.deepEqual(f.calls.splice(0), [
+      { target: status, args: tauri ? {} : undefined }, { target: status, args: tauri ? {} : undefined },
+      { target: set, args: { disabled: true, clearCache: true } },
+      { target: set, args: { disabled: true, clearCache: false, edition: "international" } },
+      { target: set, args: { disabled: false, clearCache: false } },
+    ]);
+    const dir = "C:/Apps/WorkBuddy";
+    if (tauri) {
+      assert.equal(await f.api.updateGuardPickDir(), null);
+      await f.api.updateGuardRemoveDir(dir);
+      assert.deepEqual(f.calls, [
+        { target: "update_guard_pick_dir", args: {} },
+        { target: "update_guard_remove_dir", args: { dir } },
+      ]);
+    } else {
+      await assert.rejects(f.api.updateGuardPickDir(), /桌面端/);
+      await assert.rejects(f.api.updateGuardRemoveDir(dir), /桌面端/);
+      assert.deepEqual(f.calls, []);
+    }
+  });
+
+  if (tauri) test(`${channel}: explicit maintenance refresh bypasses snapshots without forwarding client options`, async (t) => {
+    const f = await loadProxyApi(t, tauri);
+    let reads = 0;
+    f.respond(async () => ({ version: ++reads }));
+    assert.equal((await f.api.cacheMovePlan()).version, 1);
+    assert.equal((await f.api.cacheMovePlan(undefined, { fresh: true })).version, 2);
+    assert.equal((await f.api.cacheMoveVerify()).version, 3);
+    assert.equal((await f.api.cacheMoveVerify({ fresh: true })).version, 4);
+    assert.deepEqual(f.calls.map((c) => c.target), [route("/cache/move/plan", "cache_move_plan"), route("/cache/move/plan", "cache_move_plan"), route("/cache/move/verify", "cache_move_verify"), route("/cache/move/verify", "cache_move_verify")]);
+    assert.ok(f.calls.every((c) => !c.args?.fresh));
+  });
+
+  test(`${channel}: edition save sends only the targeted endpoint, preserving the full-config compatibility API`, async (t) => {
+    const f = await loadProxyApi(t, tauri);
+    f.respond(async () => ({ ok: true, endpoints: [{ edition: "domestic", ok: true }] }));
+    const ep = endpoint();
+    await f.api.saveProxyEditionConfig("domestic", ep);
+    assert.deepEqual(f.calls[0], { target: route("/proxy/config/edition", "save_proxy_edition_config"), args: { edition: "domestic", endpoint: ep } });
+    assert.equal(typeof f.api.saveProxyConfig, "function");
+  });
+
+  test(`${channel}: a read started before a write cannot refill the read cache or be reused after the write`, async (t) => {
+    const f = await loadProxyApi(t, tauri);
+    const pending = deferred();
+    let reads = 0;
+    f.respond(({ target, args }) => {
+      if (target === route("/proxy/config", "get_proxy_config") && !args?.config) return ++reads === 1 ? pending.promise : { key: "new" };
+      return { ok: true };
+    });
+    const oldRead = f.api.getProxyConfig();
+    await f.api.saveProxyConfig({ domestic: endpoint() });
+    pending.resolve({ key: "old" });
+    await oldRead;
+    assert.deepEqual(await f.api.getProxyConfig(), { key: "new" });
+    assert.equal(reads, 2);
+  });
+
+  test(`${channel}: reads completed while a write was pending are invalidated again after the write`, async (t) => {
+    const f = await loadProxyApi(t, tauri);
+    const write = deferred();
+    let reads = 0;
+    f.respond(({ target, args }) => target === route("/proxy/config", "get_proxy_config") && !args?.config ? { key: ++reads === 1 ? "before-commit" : "committed" } : write.promise);
+    const saving = f.api.saveProxyConfig({ domestic: endpoint() });
+    assert.deepEqual(await f.api.getProxyConfig(), { key: "before-commit" });
+    write.resolve({ ok: true });
+    await saving;
+    assert.deepEqual(await f.api.getProxyConfig(), { key: "committed" });
+  });
+
+  test(`${channel}: settings saves expose the authoritative flat config for their transport`, async (t) => {
+    const f = await loadProxyApi(t, tauri);
+    for (const [method, command, path] of [["saveAutoRotateConfig", "save_auto_rotate_config", "/rotate/config"], ["saveGithubConfig", "save_github_config", "/update/config"]]) {
+      const request = { enabled: true, synthetic: "draft" }, authoritative = { enabled: true, synthetic: "stored" };
+      f.respond(async () => tauri ? authoritative : { ok: true, config: authoritative });
+      assert.deepEqual(await f.api[method](request), authoritative);
+      assert.deepEqual(f.calls.at(-1), { target: route(path, command), args: { config: request } });
+      f.respond(async () => authoritative);
+      assert.deepEqual(await f.api[method](request), authoritative, "legacy flat responses remain compatible");
+    }
+  });
+
+  test(`${channel}: running status is not retained as a stale unobserved SWR snapshot`, async (t) => {
+    const f = await loadProxyApi(t, tauri);
+    let reads = 0;
+    f.respond(async () => ({ running: ++reads > 1 }));
+    assert.equal((await f.api.getProxyStatus()).running, false);
+    assert.equal((await f.api.getProxyStatus()).running, true);
+    assert.equal(reads, 2);
+  });
+}

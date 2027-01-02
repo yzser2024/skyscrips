@@ -1,1 +1,10 @@
-IyEvYmluL2Jhc2gKIyDnu5/kuIAgYnVtcCDniYjmnKzvvJp1c2FnZTogc2ggc2NyaXB0cy9idW1wLXZlcnNpb24uc2ggMC4xLjUKIwojIOecn+ato+eahOmAu+i+keWcqCBzY3JpcHRzL3ZlcnNpb24ubWpz77yI6Leo5bmz5Y+w44CB5Lya5Yi35pawIENhcmdvLmxvY2vjgIHmlLnlrozoh6rmoKHpqozvvInjgIIKIyDov5nph4zlj6rkv53nlZnml6flhaXlj6PvvIzmlrnkvr/msr/nlKjku6XliY3mlbLnmoTlkb3ku6TjgIIKc2V0IC1lClY9JDEKWyAteiAiJFYiIF0gJiYgZWNobyAi55So5rOVOiBzaCBzY3JpcHRzL2J1bXAtdmVyc2lvbi5zaCA85paw54mI5pysPiIgJiYgZXhpdCAxCmNkICIkKGRpcm5hbWUgIiQwIikvLi4iCmV4ZWMgbm9kZSBzY3JpcHRzL3ZlcnNpb24ubWpzIHNldCAiJFYiCg==
+#!/bin/bash
+# 统一 bump 版本：usage: sh scripts/bump-version.sh 0.1.5
+#
+# 真正的逻辑在 scripts/version.mjs（跨平台、会刷新 Cargo.lock、改完自校验）。
+# 这里只保留旧入口，方便沿用以前敲的命令。
+set -e
+V=$1
+[ -z "$V" ] && echo "用法: sh scripts/bump-version.sh <新版本>" && exit 1
+cd "$(dirname "$0")/.."
+exec node scripts/version.mjs set "$V"

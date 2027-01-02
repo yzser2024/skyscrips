@@ -1,1 +1,55 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHsgbW9kdWxlOiB7IGNyZWF0ZUdpdGh1YkJyb3dzZXJMb2dpbiB9IH0gPSBhd2FpdCBydW5uZXJJbXBvcnQoIi4vc3JjL2xpYi9naXRodWItYnJvd3Nlci1sb2dpbi50cyIsIHsgY29uZmlnRmlsZTogZmFsc2UgfSk7CmNvbnN0IHNldHRsZSA9ICgpID0+IG5ldyBQcm9taXNlKHJlc29sdmUgPT4gc2V0SW1tZWRpYXRlKHJlc29sdmUpKTsKY29uc3Qgc3RhdGUgPSAocGhhc2UsIGlkID0gInNlc3Npb24iKSA9PiAoeyBpZCwgcGhhc2UsIHVzZXJDb2RlOiBwaGFzZSA9PT0gImF1dGhvcml6aW5nIiA/ICJBQkNELTEyMzQiIDogbnVsbCwgYnJvd3Nlck9wZW5lZDogdHJ1ZSB9KTsKCnRlc3QoImJyb3dzZXIgYXV0aG9yaXphdGlvbiBwb2xscyBzZXJpYWxseSwgc2hhcmVzIHJlcGVhdGVkIGNsaWNrcyBhbmQgdmVyaWZpZXMgb25seSBhZnRlciBjb21wbGV0aW9uIiwgYXN5bmMgKCkgPT4gewogIGNvbnN0IHRhc2tzID0gW107IGNvbnN0IHVwZGF0ZXMgPSBbXTsgY29uc3QgY29tbWFuZHMgPSBbXTsgbGV0IHZlcmlmaWVkID0gMDsgbGV0IHBvbGw7CiAgY29uc3QgY29udHJvbGxlciA9IGNyZWF0ZUdpdGh1YkJyb3dzZXJMb2dpbih7CiAgICBpbnZva2U6IGFzeW5jIChuYW1lLCBhcmdzKSA9PiB7CiAgICAgIGNvbW1hbmRzLnB1c2goeyBuYW1lLCBhcmdzIH0pOwogICAgICBpZiAobmFtZSA9PT0gInN0YXJ0X2NvbXBhbmlvbl9naXRodWJfbG9naW4iKSByZXR1cm4gc3RhdGUoInN0YXJ0aW5nIik7CiAgICAgIHJldHVybiBuZXcgUHJvbWlzZShyZXNvbHZlID0+IHsgcG9sbCA9IHJlc29sdmU7IH0pOwogICAgfSwKICAgIHNjaGVkdWxlOiB0YXNrID0+IHsgdGFza3MucHVzaCh0YXNrKTsgcmV0dXJuIHRhc2tzLmxlbmd0aDsgfSwgdW5zY2hlZHVsZSgpIHt9LAogICAgb25VcGRhdGU6IG5leHQgPT4gdXBkYXRlcy5wdXNoKG5leHQpLCBvbkNvbXBsZXRlOiAoKSA9PiB2ZXJpZmllZCsrLAogIH0pOwogIGF3YWl0IFByb21pc2UuYWxsKFtjb250cm9sbGVyLnN0YXJ0KCksIGNvbnRyb2xsZXIuc3RhcnQoKV0pOwogIGFzc2VydC5lcXVhbChjb21tYW5kcy5sZW5ndGgsIDEpOwogIHRhc2tzLnNoaWZ0KCkoKTsgYXdhaXQgc2V0dGxlKCk7CiAgYXNzZXJ0LmVxdWFsKGNvbW1hbmRzLmxlbmd0aCwgMik7CiAgYXNzZXJ0LmVxdWFsKHRhc2tzLmxlbmd0aCwgMCwgImEgcGVuZGluZyBwb2xsIG11c3Qgbm90IHNjaGVkdWxlIG92ZXJsYXBwaW5nIHJlYWRzIik7CiAgcG9sbChzdGF0ZSgiYXV0aG9yaXppbmciKSk7IGF3YWl0IHNldHRsZSgpOwogIGFzc2VydC5lcXVhbCh1cGRhdGVzLmF0KC0xKS51c2VyQ29kZSwgIkFCQ0QtMTIzNCIpOwogIGFzc2VydC5lcXVhbCh2ZXJpZmllZCwgMCk7CiAgdGFza3Muc2hpZnQoKSgpOyBhd2FpdCBzZXR0bGUoKTsgcG9sbChzdGF0ZSgiY29tcGxldGUiKSk7IGF3YWl0IHNldHRsZSgpOwogIGFzc2VydC5lcXVhbCh2ZXJpZmllZCwgMSk7CiAgYXNzZXJ0LmVxdWFsKHRhc2tzLmxlbmd0aCwgMCk7Cn0pOwoKdGVzdCgiY2xvc2luZyBkdXJpbmcgYSBzbG93IGF1dGhvcml6YXRpb24gc3RhcnQgY2FuY2VscyBpdHMgbmF0aXZlIHByb2Nlc3MgYW5kIGlnbm9yZXMgdGhlIGxhdGUgcmVzdWx0IiwgYXN5bmMgKCkgPT4gewogIGxldCBmaW5pc2g7IGNvbnN0IHVwZGF0ZXMgPSBbXTsgY29uc3QgY2FuY2VsbGVkID0gW107IGxldCB2ZXJpZmllZCA9IDA7CiAgY29uc3QgY29udHJvbGxlciA9IGNyZWF0ZUdpdGh1YkJyb3dzZXJMb2dpbih7CiAgICBpbnZva2U6IChuYW1lLCBhcmdzKSA9PiBuYW1lID09PSAic3RhcnRfY29tcGFuaW9uX2dpdGh1Yl9sb2dpbiIgPyBuZXcgUHJvbWlzZShyZXNvbHZlID0+IHsgZmluaXNoID0gcmVzb2x2ZTsgfSkgOiAoY2FuY2VsbGVkLnB1c2goYXJncy5pZCksIFByb21pc2UucmVzb2x2ZSgpKSwKICAgIG9uVXBkYXRlOiBzdGF0ZSA9PiB1cGRhdGVzLnB1c2goc3RhdGUpLCBvbkNvbXBsZXRlOiAoKSA9PiB2ZXJpZmllZCsrLAogIH0pOwogIGNvbnN0IHBlbmRpbmcgPSBjb250cm9sbGVyLnN0YXJ0KCk7IGNvbnRyb2xsZXIuY2FuY2VsKCk7IGZpbmlzaChzdGF0ZSgiY29tcGxldGUiLCAib2xkIikpOyBhd2FpdCBwZW5kaW5nOwogIGFzc2VydC5lcXVhbCh2ZXJpZmllZCwgMCk7IGFzc2VydC5lcXVhbCh1cGRhdGVzLmxlbmd0aCwgMSk7IGFzc2VydC5kZWVwRXF1YWwoY2FuY2VsbGVkLCBbIm9sZCJdKTsKfSk7Cgp0ZXN0KCJhIGNhbmNlbGxlZCBpbi1mbGlnaHQgcG9sbCBjYW5ub3QgdW5sb2NrIHRoZSBwZXQgYW5kIGZhaWx1cmVzIGNhbiBiZSByZXRyaWVkIiwgYXN5bmMgKCkgPT4gewogIGxldCBmaW5pc2g7IGxldCBhdHRlbXB0ID0gMDsgbGV0IHZlcmlmaWVkID0gMDsgY29uc3QgdGFza3MgPSBbXTsgY29uc3QgdXBkYXRlcyA9IFtdOwogIGNvbnN0IGNvbnRyb2xsZXIgPSBjcmVhdGVHaXRodWJCcm93c2VyTG9naW4oewogICAgaW52b2tlOiBhc3luYyBuYW1lID0+IHsKICAgICAgaWYgKG5hbWUgPT09ICJzdGFydF9jb21wYW5pb25fZ2l0aHViX2xvZ2luIikgeyBpZiAoKythdHRlbXB0ID09PSAxKSB0aHJvdyBuZXcgRXJyb3IoIm9mZmxpbmUiKTsgcmV0dXJuIHN0YXRlKCJhdXRob3JpemluZyIpOyB9CiAgICAgIGlmIChuYW1lID09PSAiZ2V0X2NvbXBhbmlvbl9naXRodWJfbG9naW4iKSByZXR1cm4gbmV3IFByb21pc2UocmVzb2x2ZSA9PiB7IGZpbmlzaCA9IHJlc29sdmU7IH0pOwogICAgfSwgc2NoZWR1bGU6IHRhc2sgPT4geyB0YXNrcy5wdXNoKHRhc2spOyByZXR1cm4gdGFza3MubGVuZ3RoOyB9LCB1bnNjaGVkdWxlKCkge30sCiAgICBvblVwZGF0ZTogbmV4dCA9PiB1cGRhdGVzLnB1c2gobmV4dCksIG9uQ29tcGxldGU6ICgpID0+IHZlcmlmaWVkKyssCiAgfSk7CiAgYXdhaXQgY29udHJvbGxlci5zdGFydCgpOyBhc3NlcnQuZXF1YWwodXBkYXRlcy5hdCgtMSkucGhhc2UsICJmYWlsZWQiKTsKICBhd2FpdCBjb250cm9sbGVyLnN0YXJ0KCk7IHRhc2tzLnNoaWZ0KCkoKTsgYXdhaXQgc2V0dGxlKCk7IGNvbnRyb2xsZXIuY2FuY2VsKCk7IGZpbmlzaChzdGF0ZSgiY29tcGxldGUiKSk7IGF3YWl0IHNldHRsZSgpOwogIGFzc2VydC5lcXVhbCh2ZXJpZmllZCwgMCk7IGFzc2VydC5lcXVhbCh0YXNrcy5sZW5ndGgsIDApOwp9KTsK
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const { module: { createGithubBrowserLogin } } = await runnerImport("./src/lib/github-browser-login.ts", { configFile: false });
+const settle = () => new Promise(resolve => setImmediate(resolve));
+const state = (phase, id = "session") => ({ id, phase, userCode: phase === "authorizing" ? "ABCD-1234" : null, browserOpened: true });
+
+test("browser authorization polls serially, shares repeated clicks and verifies only after completion", async () => {
+  const tasks = []; const updates = []; const commands = []; let verified = 0; let poll;
+  const controller = createGithubBrowserLogin({
+    invoke: async (name, args) => {
+      commands.push({ name, args });
+      if (name === "start_companion_github_login") return state("starting");
+      return new Promise(resolve => { poll = resolve; });
+    },
+    schedule: task => { tasks.push(task); return tasks.length; }, unschedule() {},
+    onUpdate: next => updates.push(next), onComplete: () => verified++,
+  });
+  await Promise.all([controller.start(), controller.start()]);
+  assert.equal(commands.length, 1);
+  tasks.shift()(); await settle();
+  assert.equal(commands.length, 2);
+  assert.equal(tasks.length, 0, "a pending poll must not schedule overlapping reads");
+  poll(state("authorizing")); await settle();
+  assert.equal(updates.at(-1).userCode, "ABCD-1234");
+  assert.equal(verified, 0);
+  tasks.shift()(); await settle(); poll(state("complete")); await settle();
+  assert.equal(verified, 1);
+  assert.equal(tasks.length, 0);
+});
+
+test("closing during a slow authorization start cancels its native process and ignores the late result", async () => {
+  let finish; const updates = []; const cancelled = []; let verified = 0;
+  const controller = createGithubBrowserLogin({
+    invoke: (name, args) => name === "start_companion_github_login" ? new Promise(resolve => { finish = resolve; }) : (cancelled.push(args.id), Promise.resolve()),
+    onUpdate: state => updates.push(state), onComplete: () => verified++,
+  });
+  const pending = controller.start(); controller.cancel(); finish(state("complete", "old")); await pending;
+  assert.equal(verified, 0); assert.equal(updates.length, 1); assert.deepEqual(cancelled, ["old"]);
+});
+
+test("a cancelled in-flight poll cannot unlock the pet and failures can be retried", async () => {
+  let finish; let attempt = 0; let verified = 0; const tasks = []; const updates = [];
+  const controller = createGithubBrowserLogin({
+    invoke: async name => {
+      if (name === "start_companion_github_login") { if (++attempt === 1) throw new Error("offline"); return state("authorizing"); }
+      if (name === "get_companion_github_login") return new Promise(resolve => { finish = resolve; });
+    }, schedule: task => { tasks.push(task); return tasks.length; }, unschedule() {},
+    onUpdate: next => updates.push(next), onComplete: () => verified++,
+  });
+  await controller.start(); assert.equal(updates.at(-1).phase, "failed");
+  await controller.start(); tasks.shift()(); await settle(); controller.cancel(); finish(state("complete")); await settle();
+  assert.equal(verified, 0); assert.equal(tasks.length, 0);
+});

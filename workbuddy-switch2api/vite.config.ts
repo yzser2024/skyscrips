@@ -1,1 +1,51 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnLCBsb2FkRW52IH0gZnJvbSAidml0ZSI7CmltcG9ydCByZWFjdCBmcm9tICJAdml0ZWpzL3BsdWdpbi1yZWFjdCI7CmltcG9ydCB0YWlsd2luZGNzcyBmcm9tICJAdGFpbHdpbmRjc3Mvdml0ZSI7CmltcG9ydCBwYXRoIGZyb20gIm5vZGU6cGF0aCI7Cgpjb25zdCBob3N0ID0gcHJvY2Vzcy5lbnYuVEFVUklfREVWX0hPU1Q7Ci8vIGh0dHBzOi8vdml0ZS5kZXYvY29uZmlnLwpleHBvcnQgZGVmYXVsdCBkZWZpbmVDb25maWcoYXN5bmMgKHsgbW9kZSB9KSA9PiB7CiAgY29uc3QgZW52ID0gbG9hZEVudihtb2RlLCBwcm9jZXNzLmN3ZCgpLCAiVklURV8iKTsKICAvLyBHaXRIdWIgUGFnZXMgc2VydmVzIG9ubHkgdGhlIHB1YmxpYyBkZW1vIGZyb20gdGhlIHJlcG9zaXRvcnkgc3VicGF0aC4KICAvLyBOb3JtYWwgV2ViVUkgYW5kIFRhdXJpIGJ1aWxkcyBpbnRlbnRpb25hbGx5IGtlZXAgVml0ZSdzIHJvb3QgYmFzZS4KICAvLwogIC8vIOKaoO+4jyDov5nkuKrlrZDot6/lvoQqKuW/hemhu+S4jiBHaXRIdWIg5LuT5bqT5ZCN5LiA6Ie0KirvvIhQYWdlcyDlnLDlnYDmmK8KICAvLyBodHRwczovLzxvd25lcj4uZ2l0aHViLmlvLzxyZXBvPi/vvInjgILku5PlupPmlLnlkI3lkI7lv5jkuobmlLnov5nph4zvvIzpobXpnaLkvJrnmb3lsY/vvJoKICAvLyBpbmRleC5odG1sIOiDveaJk+W8gO+8jOS9huWug+W8leeUqOeahOaYr+aXp+i3r+W+hOS4i+eahCBhc3NldHPvvIzlhajpg6ggNDA044CCCiAgLy8g6ZyA6KaB5Li05pe26KaG55uW5pe255SoIFZJVEVfUEFHRVNfQkFTRSDnjq/looPlj5jph4/jgIIKICBjb25zdCBwYWdlc0RlbW9CYXNlID0gZW52LlZJVEVfUEFHRVNfQkFTRSB8fCAiL1dvcmtCdWRkeS1Td2l0Y2gyYXBpLyI7CiAgY29uc3QgYmFzZSA9IGVudi5WSVRFX1BBR0VTX0RFTU8gPT09ICIxIiA/IHBhZ2VzRGVtb0Jhc2UgOiAiLyI7CgogIHJldHVybiB7CiAgICBiYXNlLAogICAgcGx1Z2luczogW3JlYWN0KCksIHRhaWx3aW5kY3NzKCldLAogICAgcmVzb2x2ZTogewogICAgICBhbGlhczogewogICAgICAgICJAIjogcGF0aC5yZXNvbHZlKF9fZGlybmFtZSwgIi4vc3JjIiksCiAgICAgIH0sCiAgICB9LAoKICAgIC8vIFZpdGUgb3B0aW9ucyB0YWlsb3JlZCBmb3IgVGF1cmkgZGV2ZWxvcG1lbnQgYW5kIG9ubHkgYXBwbGllZCBpbiBgdGF1cmkgZGV2YCBvciBgdGF1cmkgYnVpbGRgCiAgICAvLwogICAgLy8gMS4gcHJldmVudCBWaXRlIGZyb20gb2JzY3VyaW5nIHJ1c3QgZXJyb3JzCiAgICBjbGVhclNjcmVlbjogZmFsc2UsCiAgICAvLyAyLiB0YXVyaSBleHBlY3RzIGEgZml4ZWQgcG9ydCwgZmFpbCBpZiB0aGF0IHBvcnQgaXMgbm90IGF2YWlsYWJsZQogICAgc2VydmVyOiB7CiAgICAgIHBvcnQ6IDE0MjAsCiAgICAgIHN0cmljdFBvcnQ6IHRydWUsCiAgICAgIGhvc3Q6IGhvc3QgfHwgZmFsc2UsCiAgICAgIGhtcjogaG9zdAogICAgICAgID8gewogICAgICAgICAgICBwcm90b2NvbDogIndzIiwKICAgICAgICAgICAgaG9zdCwKICAgICAgICAgICAgcG9ydDogMTQyMSwKICAgICAgICAgIH0KICAgICAgICA6IHVuZGVmaW5lZCwKICAgICAgd2F0Y2g6IHsKICAgICAgICAvLyAzLiB0ZWxsIFZpdGUgdG8gaWdub3JlIHdhdGNoaW5nIGBzcmMtdGF1cmlgCiAgICAgICAgaWdub3JlZDogWyIqKi9zcmMtdGF1cmkvKioiXSwKICAgICAgfSwKICAgIH0sCiAgfTsKfSk7Cg==
+import { defineConfig, loadEnv } from "vite";
+import react from "@vitejs/plugin-react";
+import tailwindcss from "@tailwindcss/vite";
+import path from "node:path";
+
+const host = process.env.TAURI_DEV_HOST;
+// https://vite.dev/config/
+export default defineConfig(async ({ mode }) => {
+  const env = loadEnv(mode, process.cwd(), "VITE_");
+  // GitHub Pages serves only the public demo from the repository subpath.
+  // Normal WebUI and Tauri builds intentionally keep Vite's root base.
+  //
+  // ⚠️ 这个子路径**必须与 GitHub 仓库名一致**（Pages 地址是
+  // https://<owner>.github.io/<repo>/）。仓库改名后忘了改这里，页面会白屏：
+  // index.html 能打开，但它引用的是旧路径下的 assets，全部 404。
+  // 需要临时覆盖时用 VITE_PAGES_BASE 环境变量。
+  const pagesDemoBase = env.VITE_PAGES_BASE || "/WorkBuddy-Switch2api/";
+  const base = env.VITE_PAGES_DEMO === "1" ? pagesDemoBase : "/";
+
+  return {
+    base,
+    plugins: [react(), tailwindcss()],
+    resolve: {
+      alias: {
+        "@": path.resolve(__dirname, "./src"),
+      },
+    },
+
+    // Vite options tailored for Tauri development and only applied in `tauri dev` or `tauri build`
+    //
+    // 1. prevent Vite from obscuring rust errors
+    clearScreen: false,
+    // 2. tauri expects a fixed port, fail if that port is not available
+    server: {
+      port: 1420,
+      strictPort: true,
+      host: host || false,
+      hmr: host
+        ? {
+            protocol: "ws",
+            host,
+            port: 1421,
+          }
+        : undefined,
+      watch: {
+        // 3. tell Vite to ignore watching `src-tauri`
+        ignored: ["**/src-tauri/**"],
+      },
+    },
+  };
+});

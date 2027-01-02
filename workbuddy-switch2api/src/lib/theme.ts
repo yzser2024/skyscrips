@@ -1,1 +1,78 @@
-ZXhwb3J0IHR5cGUgVGhlbWVQcmVmZXJlbmNlID0gInN5c3RlbSIgfCAibGlnaHQiIHwgImRhcmsiOwoKY29uc3QgVEhFTUVfU1RPUkFHRV9LRVkgPSAid2Itc3dpdGNoLnRoZW1lIjsKY29uc3QgTEVHQUNZX0RBUktfU1RPUkFHRV9LRVkgPSAid2Itc3dpdGNoLmRhcmsiOwoKZnVuY3Rpb24gaXNUaGVtZVByZWZlcmVuY2UodmFsdWU6IHN0cmluZyB8IG51bGwpOiB2YWx1ZSBpcyBUaGVtZVByZWZlcmVuY2UgewogIHJldHVybiB2YWx1ZSA9PT0gInN5c3RlbSIgfHwgdmFsdWUgPT09ICJsaWdodCIgfHwgdmFsdWUgPT09ICJkYXJrIjsKfQoKZnVuY3Rpb24gcmVhZFRoZW1lUHJlZmVyZW5jZSgpOiBUaGVtZVByZWZlcmVuY2UgewogIHRyeSB7CiAgICBjb25zdCBzdG9yZWQgPSBsb2NhbFN0b3JhZ2UuZ2V0SXRlbShUSEVNRV9TVE9SQUdFX0tFWSk7CiAgICBpZiAoaXNUaGVtZVByZWZlcmVuY2Uoc3RvcmVkKSkgcmV0dXJuIHN0b3JlZDsKCiAgICBjb25zdCBsZWdhY3lEYXJrID0gbG9jYWxTdG9yYWdlLmdldEl0ZW0oTEVHQUNZX0RBUktfU1RPUkFHRV9LRVkpOwogICAgaWYgKGxlZ2FjeURhcmsgPT09ICIxIikgcmV0dXJuICJkYXJrIjsKICAgIGlmIChsZWdhY3lEYXJrID09PSAiMCIpIHJldHVybiAibGlnaHQiOwogIH0gY2F0Y2ggewogICAgLy8g5a2Y5YKo5LiN5Y+v55So5pe25LuN5Y+v6Lef6ZqP57O757uf5Li76aKY44CCCiAgfQoKICByZXR1cm4gInN5c3RlbSI7Cn0KCmxldCBjdXJyZW50ID0gcmVhZFRoZW1lUHJlZmVyZW5jZSgpOwpjb25zdCBsaXN0ZW5lcnMgPSBuZXcgU2V0PCgpID0+IHZvaWQ+KCk7CgpleHBvcnQgZnVuY3Rpb24gZ2V0VGhlbWVQcmVmZXJlbmNlKCk6IFRoZW1lUHJlZmVyZW5jZSB7CiAgcmV0dXJuIGN1cnJlbnQ7Cn0KCmV4cG9ydCBmdW5jdGlvbiBzdWJzY3JpYmVUaGVtZShsaXN0ZW5lcjogKCkgPT4gdm9pZCkgewogIGxpc3RlbmVycy5hZGQobGlzdGVuZXIpOwogIHJldHVybiAoKSA9PiBsaXN0ZW5lcnMuZGVsZXRlKGxpc3RlbmVyKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGFwcGx5VGhlbWUocHJlZmVyZW5jZTogVGhlbWVQcmVmZXJlbmNlKSB7CiAgY29uc3QgZGFyayA9CiAgICBwcmVmZXJlbmNlID09PSAiZGFyayIgfHwKICAgIChwcmVmZXJlbmNlID09PSAic3lzdGVtIiAmJiB3aW5kb3cubWF0Y2hNZWRpYSgiKHByZWZlcnMtY29sb3Itc2NoZW1lOiBkYXJrKSIpLm1hdGNoZXMpOwogIGRvY3VtZW50LmRvY3VtZW50RWxlbWVudC5jbGFzc0xpc3QudG9nZ2xlKCJkYXJrIiwgZGFyayk7Cn0KCmZ1bmN0aW9uIHVwZGF0ZVRoZW1lKHByZWZlcmVuY2U6IFRoZW1lUHJlZmVyZW5jZSkgewogIGNvbnN0IGNoYW5nZWQgPSBjdXJyZW50ICE9PSBwcmVmZXJlbmNlOwogIGN1cnJlbnQgPSBwcmVmZXJlbmNlOwogIGFwcGx5VGhlbWUoY3VycmVudCk7CiAgaWYgKGNoYW5nZWQpIGxpc3RlbmVycy5mb3JFYWNoKChsaXN0ZW5lcikgPT4gbGlzdGVuZXIoKSk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBzZXRUaGVtZVByZWZlcmVuY2UocHJlZmVyZW5jZTogVGhlbWVQcmVmZXJlbmNlKSB7CiAgdHJ5IHsKICAgIGxvY2FsU3RvcmFnZS5zZXRJdGVtKFRIRU1FX1NUT1JBR0VfS0VZLCBwcmVmZXJlbmNlKTsKICAgIGxvY2FsU3RvcmFnZS5yZW1vdmVJdGVtKExFR0FDWV9EQVJLX1NUT1JBR0VfS0VZKTsKICB9IGNhdGNoIHsKICAgIC8vIOWtmOWCqOS4jeWPr+eUqOaXtu+8jOacrOasoeS8muivneS7jeS/neeVmeaJi+WKqOmAieaLqeOAggogIH0KICB1cGRhdGVUaGVtZShwcmVmZXJlbmNlKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHdhdGNoU3lzdGVtVGhlbWUoKSB7CiAgY29uc3QgbWVkaWEgPSB3aW5kb3cubWF0Y2hNZWRpYSgiKHByZWZlcnMtY29sb3Itc2NoZW1lOiBkYXJrKSIpOwogIGNvbnN0IG9uQ2hhbmdlID0gKCkgPT4gewogICAgaWYgKGN1cnJlbnQgPT09ICJzeXN0ZW0iKSBhcHBseVRoZW1lKGN1cnJlbnQpOwogIH07CiAgY29uc3Qgb25TdG9yYWdlID0gKGV2ZW50OiBTdG9yYWdlRXZlbnQpID0+IHsKICAgIGlmIChldmVudC5rZXkgIT09IG51bGwgJiYgZXZlbnQua2V5ICE9PSBUSEVNRV9TVE9SQUdFX0tFWSAmJiBldmVudC5rZXkgIT09IExFR0FDWV9EQVJLX1NUT1JBR0VfS0VZKSByZXR1cm47CiAgICBpZiAoZXZlbnQuc3RvcmFnZUFyZWEgIT09IGxvY2FsU3RvcmFnZSkgcmV0dXJuOwogICAgdXBkYXRlVGhlbWUocmVhZFRoZW1lUHJlZmVyZW5jZSgpKTsKICB9OwoKICBtZWRpYS5hZGRFdmVudExpc3RlbmVyKCJjaGFuZ2UiLCBvbkNoYW5nZSk7CiAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoInN0b3JhZ2UiLCBvblN0b3JhZ2UpOwogIHJldHVybiAoKSA9PiB7CiAgICBtZWRpYS5yZW1vdmVFdmVudExpc3RlbmVyKCJjaGFuZ2UiLCBvbkNoYW5nZSk7CiAgICB3aW5kb3cucmVtb3ZlRXZlbnRMaXN0ZW5lcigic3RvcmFnZSIsIG9uU3RvcmFnZSk7CiAgfTsKfQo=
+export type ThemePreference = "system" | "light" | "dark";
+
+const THEME_STORAGE_KEY = "wb-switch.theme";
+const LEGACY_DARK_STORAGE_KEY = "wb-switch.dark";
+
+function isThemePreference(value: string | null): value is ThemePreference {
+  return value === "system" || value === "light" || value === "dark";
+}
+
+function readThemePreference(): ThemePreference {
+  try {
+    const stored = localStorage.getItem(THEME_STORAGE_KEY);
+    if (isThemePreference(stored)) return stored;
+
+    const legacyDark = localStorage.getItem(LEGACY_DARK_STORAGE_KEY);
+    if (legacyDark === "1") return "dark";
+    if (legacyDark === "0") return "light";
+  } catch {
+    // 存储不可用时仍可跟随系统主题。
+  }
+
+  return "system";
+}
+
+let current = readThemePreference();
+const listeners = new Set<() => void>();
+
+export function getThemePreference(): ThemePreference {
+  return current;
+}
+
+export function subscribeTheme(listener: () => void) {
+  listeners.add(listener);
+  return () => listeners.delete(listener);
+}
+
+export function applyTheme(preference: ThemePreference) {
+  const dark =
+    preference === "dark" ||
+    (preference === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  document.documentElement.classList.toggle("dark", dark);
+}
+
+function updateTheme(preference: ThemePreference) {
+  const changed = current !== preference;
+  current = preference;
+  applyTheme(current);
+  if (changed) listeners.forEach((listener) => listener());
+}
+
+export function setThemePreference(preference: ThemePreference) {
+  try {
+    localStorage.setItem(THEME_STORAGE_KEY, preference);
+    localStorage.removeItem(LEGACY_DARK_STORAGE_KEY);
+  } catch {
+    // 存储不可用时，本次会话仍保留手动选择。
+  }
+  updateTheme(preference);
+}
+
+export function watchSystemTheme() {
+  const media = window.matchMedia("(prefers-color-scheme: dark)");
+  const onChange = () => {
+    if (current === "system") applyTheme(current);
+  };
+  const onStorage = (event: StorageEvent) => {
+    if (event.key !== null && event.key !== THEME_STORAGE_KEY && event.key !== LEGACY_DARK_STORAGE_KEY) return;
+    if (event.storageArea !== localStorage) return;
+    updateTheme(readThemePreference());
+  };
+
+  media.addEventListener("change", onChange);
+  window.addEventListener("storage", onStorage);
+  return () => {
+    media.removeEventListener("change", onChange);
+    window.removeEventListener("storage", onStorage);
+  };
+}

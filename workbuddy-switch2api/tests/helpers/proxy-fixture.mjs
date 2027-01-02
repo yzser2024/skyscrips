@@ -1,1 +1,204 @@
-aW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gIm5vZGU6dXJsIjsKaW1wb3J0IHsgcnVubmVySW1wb3J0IH0gZnJvbSAidml0ZSI7CmltcG9ydCB0cyBmcm9tICJ0eXBlc2NyaXB0IjsKCmNvbnN0IHJvb3QgPSBmaWxlVVJMVG9QYXRoKG5ldyBVUkwoIi4uLy4uLyIsIGltcG9ydC5tZXRhLnVybCkpLnJlcGxhY2VBbGwoIlxcIiwgIi8iKS5yZXBsYWNlKC9cLyQvLCAiIik7CmNvbnN0IGhvb2tzID0gYCR7cm9vdH0vdGVzdHMvaGVscGVycy9mcm9udGVuZC1ob29rcy5tanNgOwpjb25zdCBzb3VyY2UgPSBgJHtyb290fS9zcmNgOwoKZXhwb3J0IGZ1bmN0aW9uIGRlZmVycmVkKCkgewogIGxldCByZXNvbHZlLCByZWplY3Q7CiAgY29uc3QgcHJvbWlzZSA9IG5ldyBQcm9taXNlKCh5ZXMsIG5vKSA9PiB7IHJlc29sdmUgPSB5ZXM7IHJlamVjdCA9IG5vOyB9KTsKICByZXR1cm4geyBwcm9taXNlLCByZXNvbHZlLCByZWplY3QgfTsKfQpleHBvcnQgY29uc3Qgc2V0dGxlID0gKCkgPT4gbmV3IFByb21pc2UoKHJlc29sdmUpID0+IHNldEltbWVkaWF0ZShyZXNvbHZlKSk7CmV4cG9ydCBjb25zdCBlbmRwb2ludCA9IChwYXRjaCA9IHt9KSA9PiAoewogIGVuYWJsZWQ6IGZhbHNlLCBsaXN0ZW46ICIxMjcuMC4wLjE6MTgwODAiLCBhcGlfa2V5OiAiZG9tZXN0aWMta2V5IiwgYWNjb3VudHM6IFtdLAogIGV4dHJhX21vZGVsczogW10sIGFsaWFzZXM6IHt9LCBhcGlfa2V5czogW10sIC4uLnBhdGNoLAp9KTsKZXhwb3J0IGNvbnN0IGNvbmZpZyA9ICgpID0+ICh7CiAgZG9tZXN0aWM6IGVuZHBvaW50KHsgaW1wb3J0UmV2aXNpb246ICJkb21lc3RpYy1yMSIgfSksCiAgaW50ZXJuYXRpb25hbDogZW5kcG9pbnQoeyBsaXN0ZW46ICIxMjcuMC4wLjE6MTgwODEiLCBhcGlfa2V5OiAiaW50ZXJuYXRpb25hbC1vbGQiLCBpbXBvcnRSZXZpc2lvbjogImludGVybmF0aW9uYWwtcjEiIH0pLAp9KTsKZXhwb3J0IGNvbnN0IHVzYWdlID0geyB0b3RhbDogeyByZXF1ZXN0czogMCwgZXJyb3JzOiAwLCBwcm9tcHRUb2tlbnM6IDAsIGNvbXBsZXRpb25Ub2tlbnM6IDAgfSwgYnlBY2NvdW50OiB7fSwgYnlNb2RlbDoge30sIHJlY2VudDogW10gfTsKZXhwb3J0IGNvbnN0IHN0YXR1cyA9IHsgcnVubmluZzogZmFsc2UsIGVsaWdpYmxlQWNjb3VudHM6IDEsIGVuZHBvaW50czogWwogIHsgZWRpdGlvbjogImRvbWVzdGljIiwgbGFiZWw6ICLlm73lhoXniYgiLCBlbmFibGVkOiBmYWxzZSwgbGlzdGVuOiAiMTI3LjAuMC4xOjE4MDgwIiwgYWNjb3VudENvdW50OiAwLCBlbGlnaWJsZUFjY291bnRzOiAxLCBydW5uaW5nOiBmYWxzZSB9LAogIHsgZWRpdGlvbjogImludGVybmF0aW9uYWwiLCBsYWJlbDogIuWbvemZheeJiCIsIGVuYWJsZWQ6IGZhbHNlLCBsaXN0ZW46ICIxMjcuMC4wLjE6MTgwODEiLCBhY2NvdW50Q291bnQ6IDAsIGVsaWdpYmxlQWNjb3VudHM6IDEsIHJ1bm5pbmc6IGZhbHNlIH0sCl0gfTsKCmZ1bmN0aW9uIGdsb2JhbHModCwgdmFsdWVzKSB7CiAgZm9yIChjb25zdCBba2V5LCB2YWx1ZV0gb2YgT2JqZWN0LmVudHJpZXModmFsdWVzKSkgewogICAgY29uc3Qgb3JpZ2luYWwgPSBPYmplY3QuZ2V0T3duUHJvcGVydHlEZXNjcmlwdG9yKGdsb2JhbFRoaXMsIGtleSk7CiAgICBPYmplY3QuZGVmaW5lUHJvcGVydHkoZ2xvYmFsVGhpcywga2V5LCB7IGNvbmZpZ3VyYWJsZTogdHJ1ZSwgdmFsdWUsIHdyaXRhYmxlOiB0cnVlIH0pOwogICAgdC5hZnRlcigoKSA9PiBvcmlnaW5hbCA/IE9iamVjdC5kZWZpbmVQcm9wZXJ0eShnbG9iYWxUaGlzLCBrZXksIG9yaWdpbmFsKSA6IGRlbGV0ZSBnbG9iYWxUaGlzW2tleV0pOwogIH0KfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGxvYWRQcm94eVBhZ2UodCwgb3ZlcnJpZGVzID0ge30sIGVkaXRpb24gPSAiZG9tZXN0aWMiKSB7CiAgY29uc3QgY2xpcGJvYXJkV3JpdGVzID0gW107CiAgY29uc3QgY2hpbGRyZW4gPSBuZXcgTWFwKCk7CiAgbGV0IGZpeHR1cmU7CiAgLy8gVW5tb3VudCB3aGlsZSB0aGUgbW9ja2VkIHdpbmRvdyBhbmQgaXRzIHRpbWVyIEFQSXMgc3RpbGwgZXhpc3QuCiAgdC5hZnRlcigoKSA9PiB7IGZpeHR1cmU/LmRyaXZlcj8udW5tb3VudCgpOyBmb3IgKGNvbnN0IGNoaWxkIG9mIGNoaWxkcmVuLnZhbHVlcygpKSBjaGlsZC5kcml2ZXIudW5tb3VudCgpOyB9KTsKICBnbG9iYWxzKHQsIHsKICAgIGZldGNoOiAoKSA9PiB7IHRocm93IG5ldyBFcnJvcigiTm8gbmV0d29yayBpbiBwcm94eSBwYWdlIHRlc3RzIik7IH0sCiAgICB3aW5kb3c6IHsgc2V0SW50ZXJ2YWw6ICgpID0+IDEsIGNsZWFySW50ZXJ2YWwoKSB7fSwgc2V0VGltZW91dDogKCkgPT4gMSwgY2xlYXJUaW1lb3V0KCkge30gfSwKICAgIG5hdmlnYXRvcjogeyBjbGlwYm9hcmQ6IHsgd3JpdGVUZXh0OiBhc3luYyAodmFsdWUpID0+IGNsaXBib2FyZFdyaXRlcy5wdXNoKHZhbHVlKSB9IH0sCiAgfSk7CiAgY29uc3QgbWV0aG9kcyA9IFsiZ2V0UHJveHlDb25maWciLCAiZ2V0UHJveHlTdGF0dXMiLCAiZ2V0UHJveHlVc2FnZSIsICJnZXRBY2NvdW50cyIsICJzYXZlUHJveHlDb25maWciLCAic2F2ZVByb3h5RWRpdGlvbkNvbmZpZyIsICJyZXNldFByb3h5VXNhZ2UiLCAiZ2V0UHJveHlNb2RlbHMiLCAiaW1wb3J0QWdlbnRNb2RlbCIsICJpc0Rlc2t0b3AiLCAiaXNEZW1vTW9kZSIsICJnZXRQcm94eUV4cGlyeVByaW9yaXR5UHJldmlldyIsICJnZXRQcm94eUV4cGlyeVByaW9yaXR5U25hcHNob3QiLCAic2NhblByb3h5RXhwaXJ5UHJpb3JpdHkiXTsKICBjb25zdCBtb2R1bGVzID0gbmV3IE1hcChbCiAgICBbInByb3h5OmVudHJ5IiwgYAogICAgICBleHBvcnQgeyBkZWZhdWx0IGFzIFBhZ2UgfSBmcm9tICR7SlNPTi5zdHJpbmdpZnkoYCR7c291cmNlfS9wYWdlcy9BcGlQcm94eVBhZ2UudHN4YCl9OwogICAgICBleHBvcnQgKiBhcyBob29rcyBmcm9tICR7SlNPTi5zdHJpbmdpZnkoaG9va3MpfTsKICAgICAgZXhwb3J0ICogYXMgYXBpIGZyb20gInByb3h5OmFwaSI7CiAgICAgIGV4cG9ydCB7IG1lc3NhZ2VzIH0gZnJvbSAicHJveHk6dG9hc3QiOwogICAgYF0sCiAgICBbInByb3h5OmFwaSIsIGAKICAgICAgZXhwb3J0IGNvbnN0IGhhbmRsZXJzID0ge30sIGNhbGxzID0gW107CiAgICAgIGV4cG9ydCBjb25zdCBhc0Vycm9yID0gKGVycm9yKSA9PiBTdHJpbmcoZXJyb3I/Lm1lc3NhZ2UgPz8gZXJyb3IpOwogICAgICAke21ldGhvZHMubWFwKChuYW1lKSA9PiBgZXhwb3J0IGNvbnN0ICR7bmFtZX0gPSAoLi4uYXJncykgPT4geyBjYWxscy5wdXNoKHsgbmFtZTogJHtKU09OLnN0cmluZ2lmeShuYW1lKX0sIGFyZ3MgfSk7IHJldHVybiBoYW5kbGVyc1ske0pTT04uc3RyaW5naWZ5KG5hbWUpfV0oLi4uYXJncyk7IH07YCkuam9pbigiXG4iKX0KICAgIGBdLAogICAgWyJwcm94eTp1aSIsIGBleHBvcnQgY29uc3QgJHtbIkFsZXJ0IiwgIkFsZXJ0RGVzY3JpcHRpb24iLCAiQmFkZ2UiLCAiQnV0dG9uIiwgIkNhcmQiLCAiQ2FyZENvbnRlbnQiLCAiRGlhbG9nIiwgIkRpYWxvZ0NvbnRlbnQiLCAiRGlhbG9nRGVzY3JpcHRpb24iLCAiRGlhbG9nRm9vdGVyIiwgIkRpYWxvZ0hlYWRlciIsICJEaWFsb2dUaXRsZSIsICJJbnB1dCIsICJMYWJlbCIsICJTd2l0Y2giLCAiVGFicyIsICJUYWJzTGlzdCIsICJUYWJzVHJpZ2dlciIsICJUYWJzQ29udGVudCJdLm1hcCgobmFtZSkgPT4gYCR7bmFtZX0gPSAke0pTT04uc3RyaW5naWZ5KG5hbWUpfWApLmpvaW4oIiwiKX07YF0sCiAgICBbInByb3h5Omljb25zIiwgYGV4cG9ydCBjb25zdCAke1siQXJyb3dSaWdodCIsICJDYWxlbmRhckNsb2NrIiwgIkNoZWNrIiwgIkNvcHkiLCAiTGlzdFBsdXMiLCAiTG9hZGVyMiIsICJQbHVzIiwgIlJlZnJlc2hDdyIsICJTYXZlIiwgIlRyYXNoMiIsICJVc2VycyJdLm1hcCgobmFtZSkgPT4gYCR7bmFtZX0gPSAke0pTT04uc3RyaW5naWZ5KGBpY29uOiR7bmFtZX1gKX1gKS5qb2luKCIsIil9O2BdLAogICAgWyJwcm94eTp0b2FzdCIsIGBleHBvcnQgY29uc3QgbWVzc2FnZXMgPSBbXTsgZXhwb3J0IGNvbnN0IHRvYXN0ID0geyBzdWNjZXNzOiAoLi4uYXJncykgPT4gbWVzc2FnZXMucHVzaCh7IGtpbmQ6ICJzdWNjZXNzIiwgYXJncyB9KSwgZXJyb3I6ICguLi5hcmdzKSA9PiBtZXNzYWdlcy5wdXNoKHsga2luZDogImVycm9yIiwgYXJncyB9KSB9O2BdLAogICAgWyJwcm94eTppMThuIiwgImV4cG9ydCBjb25zdCBnZXRMYW5nID0gKCkgPT4gJ3poLUNOJzsgZXhwb3J0IGNvbnN0IHQgPSAocywgdmFsdWVzID0ge30pID0+IHMucmVwbGFjZSgvXFx7KFxcdyspXFx9L2csIChhbGwsIGtleSkgPT4gU3RyaW5nKHZhbHVlc1trZXldID8/IGFsbCkpOyJdLAogICAgWyJwcm94eTp1dGlscyIsICJleHBvcnQgY29uc3QgY24gPSAoLi4ucykgPT4gcy5maWx0ZXIoQm9vbGVhbikuam9pbignICcpOyJdLAogIF0pOwogIGNvbnN0IGxvYWRlZCA9IGF3YWl0IHJ1bm5lckltcG9ydCgicHJveHk6ZW50cnkiLCB7CiAgICBjb25maWdGaWxlOiBmYWxzZSwgZW52RmlsZTogZmFsc2UsCiAgICBwbHVnaW5zOiBbewogICAgICBuYW1lOiAicHJveHktcGFnZS1maXh0dXJlIiwgZW5mb3JjZTogInByZSIsCiAgICAgIHJlc29sdmVJZChpZCkgewogICAgICAgIGlmIChtb2R1bGVzLmhhcyhpZCkpIHJldHVybiBgXDAke2lkfWA7CiAgICAgICAgaWYgKGlkID09PSAicmVhY3QiIHx8IGlkID09PSAicmVhY3Qtcm91dGVyLWRvbSIpIHJldHVybiBob29rczsKICAgICAgICBpZiAoaWQgPT09ICJAL2xpYi9hcGkiKSByZXR1cm4gIlwwcHJveHk6YXBpIjsKICAgICAgICBpZiAoaWQgPT09ICJAL2xpYi9pMThuIikgcmV0dXJuICJcMHByb3h5OmkxOG4iOwogICAgICAgIGlmIChpZCA9PT0gIkAvbGliL3V0aWxzIikgcmV0dXJuICJcMHByb3h5OnV0aWxzIjsKICAgICAgICBpZiAoaWQgPT09ICJAL2NvbXBvbmVudHMvYWdlbnQtaW1wb3J0IikgcmV0dXJuIHNvdXJjZSArICIvY29tcG9uZW50cy9hZ2VudC1pbXBvcnQudHN4IjsKICAgICAgICBpZiAoaWQgPT09ICJAL2NvbXBvbmVudHMvbW9kZWwtY2VudGVyIikgcmV0dXJuIHNvdXJjZSArICIvY29tcG9uZW50cy9tb2RlbC1jZW50ZXIudHN4IjsKICAgICAgICBpZiAoaWQgPT09ICJAL2NvbXBvbmVudHMvbW9kZWwtYnVkZ2V0IikgcmV0dXJuIHNvdXJjZSArICIvY29tcG9uZW50cy9tb2RlbC1idWRnZXQudHN4IjsKICAgICAgICBpZiAoaWQuc3RhcnRzV2l0aCgiQC9jb21wb25lbnRzL3VpLyIpKSByZXR1cm4gIlwwcHJveHk6dWkiOwogICAgICAgIGlmIChpZCA9PT0gImx1Y2lkZS1yZWFjdCIpIHJldHVybiAiXDBwcm94eTppY29ucyI7CiAgICAgICAgaWYgKGlkID09PSAic29ubmVyIikgcmV0dXJuICJcMHByb3h5OnRvYXN0IjsKICAgICAgICBpZiAoaWQuc3RhcnRzV2l0aCgiQC8iKSkgcmV0dXJuIGAke3NvdXJjZX0vJHtpZC5zbGljZSgyKX0udHNgOwogICAgICB9LAogICAgICBsb2FkKGlkKSB7IHJldHVybiBtb2R1bGVzLmdldChpZC5zbGljZSgxKSk7IH0sCiAgICAgIHRyYW5zZm9ybShjb2RlLCBpZCkgewogICAgICAgIGlmICghaWQuc3RhcnRzV2l0aChzb3VyY2UpIHx8ICEvXC5bY21dP3RzeD8kLy50ZXN0KGlkKSkgcmV0dXJuOwogICAgICAgIGZvciAoY29uc3QgW2Zyb20sIHRvXSBvZiBbWyJyZWFjdCIsIGhvb2tzXSwgWyJyZWFjdC1yb3V0ZXItZG9tIiwgaG9va3NdLCBbInNvbm5lciIsICJwcm94eTp0b2FzdCJdLCBbImx1Y2lkZS1yZWFjdCIsICJwcm94eTppY29ucyJdXSkgY29kZSA9IGNvZGUucmVwbGFjZUFsbChKU09OLnN0cmluZ2lmeShmcm9tKSwgSlNPTi5zdHJpbmdpZnkodG8pKTsKICAgICAgICByZXR1cm4geyBjb2RlOiB0cy50cmFuc3BpbGVNb2R1bGUoY29kZSwgeyBjb21waWxlck9wdGlvbnM6IHsgdGFyZ2V0OiB0cy5TY3JpcHRUYXJnZXQuRVMyMDIyLCBtb2R1bGU6IHRzLk1vZHVsZUtpbmQuRVNOZXh0LCBqc3g6IHRzLkpzeEVtaXQuUmVhY3RKU1ggfSB9KS5vdXRwdXRUZXh0LCBtYXA6IG51bGwgfTsKICAgICAgfSwKICAgIH1dLAogIH0pOwogIGZpeHR1cmUgPSB7IC4uLmxvYWRlZC5tb2R1bGUsIGNsaXBib2FyZFdyaXRlcyB9OwogIE9iamVjdC5hc3NpZ24oZml4dHVyZS5hcGkuaGFuZGxlcnMsIHsKICAgIGlzRGVza3RvcDogKCkgPT4gdHJ1ZSwgaXNEZW1vTW9kZTogKCkgPT4gZmFsc2UsCiAgICBnZXRQcm94eUNvbmZpZzogYXN5bmMgKCkgPT4gY29uZmlnKCksIGdldFByb3h5U3RhdHVzOiBhc3luYyAoKSA9PiBzdHJ1Y3R1cmVkQ2xvbmUoc3RhdHVzKSwKICAgIGdldFByb3h5VXNhZ2U6IGFzeW5jICgpID0+IHN0cnVjdHVyZWRDbG9uZSh1c2FnZSksCiAgICBnZXRBY2NvdW50czogYXN5bmMgKCkgPT4gKHsgYWNjb3VudHM6IFt7IGlkOiAiZDEiLCB1aWQ6ICJkMSIsIG5pY2tuYW1lOiAiRG9tZXN0aWMgYWNjb3VudCIsIGVkaXRpb246ICJkb21lc3RpYyIsIGdyb3VwOiAicHJveHkiIH1dIH0pLAogICAgc2F2ZVByb3h5Q29uZmlnOiBhc3luYyAoKSA9PiAoeyBvazogdHJ1ZSwgZW5kcG9pbnRzOiBbeyBlZGl0aW9uOiAiZG9tZXN0aWMiLCBvazogdHJ1ZSB9XSB9KSwKICAgIHNhdmVQcm94eUVkaXRpb25Db25maWc6IGFzeW5jIChlZGl0aW9uKSA9PiAoeyBvazogdHJ1ZSwgaW1wb3J0UmV2aXNpb246IGVkaXRpb24gKyAiLXIyIiwgZW5kcG9pbnRzOiBbeyBlZGl0aW9uLCBvazogdHJ1ZSB9XSB9KSwKICAgIGltcG9ydEFnZW50TW9kZWw6IGFzeW5jICgpID0+ICh7IHBhdGg6ICJmaXh0dXJlL2FnZW50Lmpzb24iLCBiYWNrdXA6IG51bGwgfSksCiAgICByZXNldFByb3h5VXNhZ2U6IGFzeW5jICgpID0+ICh7IG9rOiB0cnVlIH0pLCBnZXRQcm94eU1vZGVsczogYXN5bmMgKCkgPT4gKHsgZWRpdGlvbnM6IFtdLCBtb2RlbHM6IFtdIH0pLAogICAgZ2V0UHJveHlFeHBpcnlQcmlvcml0eVByZXZpZXc6IGFzeW5jIChlZGl0aW9uKSA9PiAoeyBvazogdHJ1ZSwgZWRpdGlvbiwgZW5hYmxlZDogZmFsc2UsIGRlYWRsaW5lOiAiIiwgc2VsZWN0ZWRfdWlkczogW10sIGxvd19jcmVkaXRfdGhyZXNob2xkOiA1MCwgYWN0aXZlOiBbXSwgZnJvemVuOiB7fSwgY3VycmVudF91aWQ6IG51bGwsIG5leHRfdWlkOiBudWxsLCBvcmRlcjogW10sIGFjdGl2ZV93aW5kb3dfbXM6IDkwMDAwIH0pLAogICAgZ2V0UHJveHlFeHBpcnlQcmlvcml0eVNuYXBzaG90OiBhc3luYyAoKSA9PiBudWxsLAogICAgc2NhblByb3h5RXhwaXJ5UHJpb3JpdHk6IGFzeW5jIChlZGl0aW9uLCBkZWFkbGluZSwgc2VsZWN0ZWRfdWlkcywgbG93X2NyZWRpdF90aHJlc2hvbGQpID0+ICh7IG9rOiB0cnVlLCBrZXk6IGVkaXRpb24gKyAiOiIgKyBkZWFkbGluZSwgZGVhZGxpbmUsIHNlbGVjdGVkX3VpZHMsIGxvd19jcmVkaXRfdGhyZXNob2xkLCBzY2FubmVkX2F0OiBEYXRlLm5vdygpLCBhY2NvdW50czogW10gfSksCiAgICAuLi5vdmVycmlkZXMsCiAgfSk7CiAgZml4dHVyZS5ob29rcy5zZXRMb2NhdGlvbih7IHNlYXJjaDogIj90YWI9ZG9tZXN0aWMiIH0pOwogIGZpeHR1cmUuZHJpdmVyID0gZml4dHVyZS5ob29rcy5jcmVhdGVIb29rRHJpdmVyKCgpID0+IGZpeHR1cmUuUGFnZSh7IGVkaXRpb24gfSkpOwogIGxldCBhY3RpdmVUYWI7CiAgY29uc3QgZXhwYW5kID0gKG5vZGUsIHBhdGggPSAicm9vdCIpID0+IHsKICAgIGlmICghbm9kZSB8fCB0eXBlb2Ygbm9kZSAhPT0gIm9iamVjdCIpIHJldHVybiBub2RlOwogICAgaWYgKGZpeHR1cmUuc2ltdWxhdGVUYWJzICYmIG5vZGUudHlwZSA9PT0gIlRhYnMiKSBhY3RpdmVUYWIgPSBub2RlLnByb3BzLnZhbHVlOwogICAgLy8gUmFkaXggdW5tb3VudHMgYW4gaW5hY3RpdmUgcGFuZWwgdW5sZXNzIGl0IGlzIGV4cGxpY2l0bHkga2VwdCBtb3VudGVkLgogICAgaWYgKGZpeHR1cmUuc2ltdWxhdGVUYWJzICYmIG5vZGUudHlwZSA9PT0gIlRhYnNDb250ZW50IiAmJiBub2RlLnByb3BzLnZhbHVlICE9PSBhY3RpdmVUYWIgJiYgIW5vZGUucHJvcHMuZm9yY2VNb3VudCkgewogICAgICBmb3IgKGNvbnN0IFtjaGlsZFBhdGgsIGNoaWxkXSBvZiBjaGlsZHJlbikgewogICAgICAgIGlmIChjaGlsZFBhdGguc3RhcnRzV2l0aChwYXRoICsgIi5jaGlsZHJlbiIpKSB7CiAgICAgICAgICBjaGlsZC5kcml2ZXIudW5tb3VudCgpOwogICAgICAgICAgY2hpbGRyZW4uZGVsZXRlKGNoaWxkUGF0aCk7CiAgICAgICAgfQogICAgICB9CiAgICAgIHJldHVybiBudWxsOwogICAgfQogICAgaWYgKEFycmF5LmlzQXJyYXkobm9kZSkpIHJldHVybiBub2RlLm1hcCgoY2hpbGQsIGluZGV4KSA9PiBleHBhbmQoY2hpbGQsIGAke3BhdGh9LiR7aW5kZXh9YCkpOwogICAgaWYgKHR5cGVvZiBub2RlLnR5cGUgPT09ICJmdW5jdGlvbiIpIHsKICAgICAgbGV0IGNoaWxkID0gY2hpbGRyZW4uZ2V0KHBhdGgpOwogICAgICBpZiAoIWNoaWxkIHx8IGNoaWxkLnR5cGUgIT09IG5vZGUudHlwZSB8fCBjaGlsZC5rZXkgIT09IG5vZGUua2V5KSB7CiAgICAgICAgY2hpbGQ/LmRyaXZlci51bm1vdW50KCk7CiAgICAgICAgY2hpbGQgPSB7IHR5cGU6IG5vZGUudHlwZSwga2V5OiBub2RlLmtleSwgcHJvcHM6IG5vZGUucHJvcHMgfTsKICAgICAgICBjaGlsZC5kcml2ZXIgPSBmaXh0dXJlLmhvb2tzLmNyZWF0ZUhvb2tEcml2ZXIoKCkgPT4gY2hpbGQudHlwZShjaGlsZC5wcm9wcykpOwogICAgICAgIGNoaWxkcmVuLnNldChwYXRoLCBjaGlsZCk7CiAgICAgIH0KICAgICAgY2hpbGQucHJvcHMgPSBub2RlLnByb3BzOwogICAgICBjb25zdCByZW5kZXJlZCA9IGNoaWxkLmRyaXZlci5yZW5kZXIoKTsgY2hpbGQuZHJpdmVyLmNvbW1pdCgpOwogICAgICByZXR1cm4gZXhwYW5kKHJlbmRlcmVkLCBgJHtwYXRofS5jb21wb25lbnRgKTsKICAgIH0KICAgIHJldHVybiB7IC4uLm5vZGUsIHByb3BzOiB7IC4uLm5vZGUucHJvcHMsIGNoaWxkcmVuOiBleHBhbmQobm9kZS5wcm9wcz8uY2hpbGRyZW4sIGAke3BhdGh9LmNoaWxkcmVuYCkgfSB9OwogIH07CiAgZml4dHVyZS5yZW5kZXIgPSAoKSA9PiB7IGNvbnN0IHRyZWUgPSBmaXh0dXJlLmRyaXZlci5yZW5kZXIoKTsgZml4dHVyZS5kcml2ZXIuY29tbWl0KCk7IGZpeHR1cmUudHJlZSA9IGV4cGFuZCh0cmVlKTsgcmV0dXJuIGZpeHR1cmUudHJlZTsgfTsKICBmaXh0dXJlLnNldEVkaXRpb24gPSAobmV4dCkgPT4geyBlZGl0aW9uID0gbmV4dDsgZml4dHVyZS5yZW5kZXIoKTsgfTsKICBmaXh0dXJlLnJlbmRlcigpOwogIGF3YWl0IHNldHRsZSgpOwogIGZpeHR1cmUucmVuZGVyKCk7CiAgcmV0dXJuIGZpeHR1cmU7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBsb2FkUHJveHlBcGkodCwgdGF1cmkpIHsKICBjb25zdCBjYWxscyA9IFtdOwogIGxldCBoYW5kbGVyID0gYXN5bmMgKCkgPT4gKHt9KTsKICBnbG9iYWxzKHQsIHsKICAgIHdpbmRvdzogeyBsb2NhdGlvbjogeyBwcm90b2NvbDogImh0dHA6IiwgaG9zdG5hbWU6ICIxMjcuMC4wLjEiLCBvcmlnaW46ICJodHRwOi8vMTI3LjAuMC4xOjk5OTkiIH0sIC4uLih0YXVyaSA/IHsgX19UQVVSSV9JTlRFUk5BTFNfXzogeyBpbnZva2U6IGFzeW5jICh0YXJnZXQsIGFyZ3MpID0+IHsgY2FsbHMucHVzaCh7IHRhcmdldCwgYXJncyB9KTsgcmV0dXJuIGhhbmRsZXIoY2FsbHMuYXQoLTEpKTsgfSB9IH0gOiB7fSkgfSwKICAgIGZldGNoOiBhc3luYyAodXJsLCBpbml0KSA9PiB7CiAgICAgIGNhbGxzLnB1c2goeyB0YXJnZXQ6IHVybC5yZXBsYWNlKCJodHRwOi8vMTI3LjAuMC4xOjk5OTkvYXBpIiwgIiIpLCBhcmdzOiBpbml0Py5ib2R5ID8gSlNPTi5wYXJzZShpbml0LmJvZHkpIDogdW5kZWZpbmVkIH0pOwogICAgICBjb25zdCB2YWx1ZSA9IGF3YWl0IGhhbmRsZXIoY2FsbHMuYXQoLTEpKTsKICAgICAgcmV0dXJuIHsgb2s6IHRydWUsIGpzb246IGFzeW5jICgpID0+IHZhbHVlIH07CiAgICB9LAogIH0pOwogIGNvbnN0IHsgbW9kdWxlIH0gPSBhd2FpdCBydW5uZXJJbXBvcnQoYCR7c291cmNlfS9saWIvYXBpLnRzYCwgewogICAgY29uZmlnRmlsZTogZmFsc2UsIGVudkZpbGU6IGZhbHNlLAogICAgcGx1Z2luczogW3sKICAgICAgbmFtZTogInByb3h5LWFwaS10cmFuc3BvcnQiLCBlbmZvcmNlOiAicHJlIiwKICAgICAgcmVzb2x2ZUlkKGlkLCBpbXBvcnRlcikgewogICAgICAgIGlmIChpZCA9PT0gIkB0YXVyaS1hcHBzL2FwaS9jb3JlIikgcmV0dXJuICJcMHByb3h5Omludm9rZSI7CiAgICAgICAgaWYgKGlkID09PSAiQC9saWIvaTE4biIpIHJldHVybiAiXDBwcm94eTppMThuIjsKICAgICAgICBpZiAoaW1wb3J0ZXI/LmVuZHNXaXRoKCIvbGliL2FwaS50cyIpICYmIChpZCA9PT0gIi4vZGVtby1tb2RlIiB8fCBpZCA9PT0gIi4vc2NyZWVuc2hvdC1kZW1vIikpIHJldHVybiAiXDBwcm94eTpkZW1vIjsKICAgICAgfSwKICAgICAgbG9hZChpZCkgewogICAgICAgIGlmIChpZCA9PT0gIlwwcHJveHk6aW52b2tlIikgcmV0dXJuIGBleHBvcnQgY29uc3QgaW52b2tlID0gKC4uLmFyZ3MpID0+IGdsb2JhbFRoaXMuX19wcm94eUludm9rZSguLi5hcmdzKTtgOwogICAgICAgIGlmIChpZCA9PT0gIlwwcHJveHk6aTE4biIpIHJldHVybiAiZXhwb3J0IGNvbnN0IHQgPSAocykgPT4gczsiOwogICAgICAgIGlmIChpZCA9PT0gIlwwcHJveHk6ZGVtbyIpIHJldHVybiAiZXhwb3J0IGNvbnN0IERFTU9fVU5BVkFJTEFCTEVfTUVTU0FHRSA9ICdkZW1vJzsgZXhwb3J0IGNvbnN0IGRlbW9Nb2RlRW5hYmxlZCA9IGZhbHNlOyBleHBvcnQgY29uc3Qgc2NyZWVuc2hvdERlbW9SZXNwb25zZSA9ICgpID0+ICh7IGhpdDogZmFsc2UgfSk7IjsKICAgICAgfSwKICAgIH1dLAogIH0pOwogIGdsb2JhbHModCwgeyBfX3Byb3h5SW52b2tlOiBhc3luYyAodGFyZ2V0LCBhcmdzKSA9PiB7CiAgICBjYWxscy5wdXNoKHsgdGFyZ2V0LCBhcmdzIH0pOwogICAgcmV0dXJuIGhhbmRsZXIoY2FsbHMuYXQoLTEpKTsKICB9IH0pOwogIHJldHVybiB7IGFwaTogbW9kdWxlLCBjYWxscywgcmVzcG9uZDogKG5leHQpID0+IHsgaGFuZGxlciA9IG5leHQ7IH0gfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGFsbChub2RlLCBwcmVkaWNhdGUpIHsKICBpZiAoIW5vZGUgfHwgdHlwZW9mIG5vZGUgIT09ICJvYmplY3QiKSByZXR1cm4gW107CiAgaWYgKEFycmF5LmlzQXJyYXkobm9kZSkpIHJldHVybiBub2RlLmZsYXRNYXAoKGl0ZW0pID0+IGFsbChpdGVtLCBwcmVkaWNhdGUpKTsKICByZXR1cm4gWy4uLihwcmVkaWNhdGUobm9kZSkgPyBbbm9kZV0gOiBbXSksIC4uLmFsbChub2RlLnByb3BzPy5jaGlsZHJlbiwgcHJlZGljYXRlKV07Cn0KZXhwb3J0IGZ1bmN0aW9uIHRleHQobm9kZSkgewogIGlmIChub2RlID09IG51bGwgfHwgdHlwZW9mIG5vZGUgPT09ICJib29sZWFuIikgcmV0dXJuICIiOwogIGlmICh0eXBlb2Ygbm9kZSAhPT0gIm9iamVjdCIpIHJldHVybiBTdHJpbmcobm9kZSk7CiAgcmV0dXJuIEFycmF5LmlzQXJyYXkobm9kZSkgPyBub2RlLm1hcCh0ZXh0KS5qb2luKCIiKSA6IHRleHQobm9kZS5wcm9wcz8uY2hpbGRyZW4pOwp9CmV4cG9ydCBmdW5jdGlvbiBidXR0b24odHJlZSwgbGFiZWwpIHsKICBjb25zdCBidXR0b25zID0gYWxsKHRyZWUsIChuKSA9PiBuLnR5cGUgPT09ICJCdXR0b24iKTsKICBjb25zdCBub2RlID0gYnV0dG9ucy5maW5kKG4gPT4gdGV4dChuKS50cmltKCkgPT09IGxhYmVsKSA/PyBidXR0b25zLmZpbmQobiA9PiB0ZXh0KG4pLmluY2x1ZGVzKGxhYmVsKSk7CiAgYXNzZXJ0Tm9kZShub2RlLCBgQnV0dG9uICR7bGFiZWx9YCk7CiAgcmV0dXJuIG5vZGU7Cn0KZXhwb3J0IGZ1bmN0aW9uIGlucHV0KHRyZWUsIHBsYWNlaG9sZGVyKSB7CiAgY29uc3Qgbm9kZSA9IGFsbCh0cmVlLCAobikgPT4gbi50eXBlID09PSAiSW5wdXQiICYmIChuLnByb3BzLnBsYWNlaG9sZGVyID09PSBwbGFjZWhvbGRlciB8fCBuLnByb3BzLmlkID09PSBwbGFjZWhvbGRlcikpWzBdOwogIGFzc2VydE5vZGUobm9kZSwgYElucHV0ICR7cGxhY2Vob2xkZXJ9YCk7CiAgcmV0dXJuIG5vZGU7Cn0KZnVuY3Rpb24gYXNzZXJ0Tm9kZShub2RlLCBsYWJlbCkgeyBpZiAoIW5vZGUpIHRocm93IG5ldyBFcnJvcihgJHtsYWJlbH0gbm90IGZvdW5kYCk7IH0KZXhwb3J0IGZ1bmN0aW9uIGNhbGxzKGZpeHR1cmUsIG5hbWUpIHsgcmV0dXJuIGZpeHR1cmUuYXBpLmNhbGxzLmZpbHRlcigoY2FsbCkgPT4gY2FsbC5uYW1lID09PSBuYW1lKTsgfQpleHBvcnQgY29uc3QgY2hhbmdlID0gKG5vZGUsIHZhbHVlKSA9PiBub2RlLnByb3BzLm9uQ2hhbmdlKHsgdGFyZ2V0OiB7IHZhbHVlIH0gfSk7Cg==
+import { fileURLToPath } from "node:url";
+import { runnerImport } from "vite";
+import ts from "typescript";
+
+const root = fileURLToPath(new URL("../../", import.meta.url)).replaceAll("\\", "/").replace(/\/$/, "");
+const hooks = `${root}/tests/helpers/frontend-hooks.mjs`;
+const source = `${root}/src`;
+
+export function deferred() {
+  let resolve, reject;
+  const promise = new Promise((yes, no) => { resolve = yes; reject = no; });
+  return { promise, resolve, reject };
+}
+export const settle = () => new Promise((resolve) => setImmediate(resolve));
+export const endpoint = (patch = {}) => ({
+  enabled: false, listen: "127.0.0.1:18080", api_key: "domestic-key", accounts: [],
+  extra_models: [], aliases: {}, api_keys: [], ...patch,
+});
+export const config = () => ({
+  domestic: endpoint({ importRevision: "domestic-r1" }),
+  international: endpoint({ listen: "127.0.0.1:18081", api_key: "international-old", importRevision: "international-r1" }),
+});
+export const usage = { total: { requests: 0, errors: 0, promptTokens: 0, completionTokens: 0 }, byAccount: {}, byModel: {}, recent: [] };
+export const status = { running: false, eligibleAccounts: 1, endpoints: [
+  { edition: "domestic", label: "国内版", enabled: false, listen: "127.0.0.1:18080", accountCount: 0, eligibleAccounts: 1, running: false },
+  { edition: "international", label: "国际版", enabled: false, listen: "127.0.0.1:18081", accountCount: 0, eligibleAccounts: 1, running: false },
+] };
+
+function globals(t, values) {
+  for (const [key, value] of Object.entries(values)) {
+    const original = Object.getOwnPropertyDescriptor(globalThis, key);
+    Object.defineProperty(globalThis, key, { configurable: true, value, writable: true });
+    t.after(() => original ? Object.defineProperty(globalThis, key, original) : delete globalThis[key]);
+  }
+}
+
+export async function loadProxyPage(t, overrides = {}, edition = "domestic") {
+  const clipboardWrites = [];
+  const children = new Map();
+  let fixture;
+  // Unmount while the mocked window and its timer APIs still exist.
+  t.after(() => { fixture?.driver?.unmount(); for (const child of children.values()) child.driver.unmount(); });
+  globals(t, {
+    fetch: () => { throw new Error("No network in proxy page tests"); },
+    window: { setInterval: () => 1, clearInterval() {}, setTimeout: () => 1, clearTimeout() {} },
+    navigator: { clipboard: { writeText: async (value) => clipboardWrites.push(value) } },
+  });
+  const methods = ["getProxyConfig", "getProxyStatus", "getProxyUsage", "getAccounts", "saveProxyConfig", "saveProxyEditionConfig", "resetProxyUsage", "getProxyModels", "importAgentModel", "isDesktop", "isDemoMode", "getProxyExpiryPriorityPreview", "getProxyExpiryPrioritySnapshot", "scanProxyExpiryPriority"];
+  const modules = new Map([
+    ["proxy:entry", `
+      export { default as Page } from ${JSON.stringify(`${source}/pages/ApiProxyPage.tsx`)};
+      export * as hooks from ${JSON.stringify(hooks)};
+      export * as api from "proxy:api";
+      export { messages } from "proxy:toast";
+    `],
+    ["proxy:api", `
+      export const handlers = {}, calls = [];
+      export const asError = (error) => String(error?.message ?? error);
+      ${methods.map((name) => `export const ${name} = (...args) => { calls.push({ name: ${JSON.stringify(name)}, args }); return handlers[${JSON.stringify(name)}](...args); };`).join("\n")}
+    `],
+    ["proxy:ui", `export const ${["Alert", "AlertDescription", "Badge", "Button", "Card", "CardContent", "Dialog", "DialogContent", "DialogDescription", "DialogFooter", "DialogHeader", "DialogTitle", "Input", "Label", "Switch", "Tabs", "TabsList", "TabsTrigger", "TabsContent"].map((name) => `${name} = ${JSON.stringify(name)}`).join(",")};`],
+    ["proxy:icons", `export const ${["ArrowRight", "CalendarClock", "Check", "Copy", "ListPlus", "Loader2", "Plus", "RefreshCw", "Save", "Trash2", "Users"].map((name) => `${name} = ${JSON.stringify(`icon:${name}`)}`).join(",")};`],
+    ["proxy:toast", `export const messages = []; export const toast = { success: (...args) => messages.push({ kind: "success", args }), error: (...args) => messages.push({ kind: "error", args }) };`],
+    ["proxy:i18n", "export const getLang = () => 'zh-CN'; export const t = (s, values = {}) => s.replace(/\\{(\\w+)\\}/g, (all, key) => String(values[key] ?? all));"],
+    ["proxy:utils", "export const cn = (...s) => s.filter(Boolean).join(' ');"],
+  ]);
+  const loaded = await runnerImport("proxy:entry", {
+    configFile: false, envFile: false,
+    plugins: [{
+      name: "proxy-page-fixture", enforce: "pre",
+      resolveId(id) {
+        if (modules.has(id)) return `\0${id}`;
+        if (id === "react" || id === "react-router-dom") return hooks;
+        if (id === "@/lib/api") return "\0proxy:api";
+        if (id === "@/lib/i18n") return "\0proxy:i18n";
+        if (id === "@/lib/utils") return "\0proxy:utils";
+        if (id === "@/components/agent-import") return source + "/components/agent-import.tsx";
+        if (id === "@/components/model-center") return source + "/components/model-center.tsx";
+        if (id === "@/components/model-budget") return source + "/components/model-budget.tsx";
+        if (id.startsWith("@/components/ui/")) return "\0proxy:ui";
+        if (id === "lucide-react") return "\0proxy:icons";
+        if (id === "sonner") return "\0proxy:toast";
+        if (id.startsWith("@/")) return `${source}/${id.slice(2)}.ts`;
+      },
+      load(id) { return modules.get(id.slice(1)); },
+      transform(code, id) {
+        if (!id.startsWith(source) || !/\.[cm]?tsx?$/.test(id)) return;
+        for (const [from, to] of [["react", hooks], ["react-router-dom", hooks], ["sonner", "proxy:toast"], ["lucide-react", "proxy:icons"]]) code = code.replaceAll(JSON.stringify(from), JSON.stringify(to));
+        return { code: ts.transpileModule(code, { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ESNext, jsx: ts.JsxEmit.ReactJSX } }).outputText, map: null };
+      },
+    }],
+  });
+  fixture = { ...loaded.module, clipboardWrites };
+  Object.assign(fixture.api.handlers, {
+    isDesktop: () => true, isDemoMode: () => false,
+    getProxyConfig: async () => config(), getProxyStatus: async () => structuredClone(status),
+    getProxyUsage: async () => structuredClone(usage),
+    getAccounts: async () => ({ accounts: [{ id: "d1", uid: "d1", nickname: "Domestic account", edition: "domestic", group: "proxy" }] }),
+    saveProxyConfig: async () => ({ ok: true, endpoints: [{ edition: "domestic", ok: true }] }),
+    saveProxyEditionConfig: async (edition) => ({ ok: true, importRevision: edition + "-r2", endpoints: [{ edition, ok: true }] }),
+    importAgentModel: async () => ({ path: "fixture/agent.json", backup: null }),
+    resetProxyUsage: async () => ({ ok: true }), getProxyModels: async () => ({ editions: [], models: [] }),
+    getProxyExpiryPriorityPreview: async (edition) => ({ ok: true, edition, enabled: false, deadline: "", selected_uids: [], low_credit_threshold: 50, active: [], frozen: {}, current_uid: null, next_uid: null, order: [], active_window_ms: 90000 }),
+    getProxyExpiryPrioritySnapshot: async () => null,
+    scanProxyExpiryPriority: async (edition, deadline, selected_uids, low_credit_threshold) => ({ ok: true, key: edition + ":" + deadline, deadline, selected_uids, low_credit_threshold, scanned_at: Date.now(), accounts: [] }),
+    ...overrides,
+  });
+  fixture.hooks.setLocation({ search: "?tab=domestic" });
+  fixture.driver = fixture.hooks.createHookDriver(() => fixture.Page({ edition }));
+  let activeTab;
+  const expand = (node, path = "root") => {
+    if (!node || typeof node !== "object") return node;
+    if (fixture.simulateTabs && node.type === "Tabs") activeTab = node.props.value;
+    // Radix unmounts an inactive panel unless it is explicitly kept mounted.
+    if (fixture.simulateTabs && node.type === "TabsContent" && node.props.value !== activeTab && !node.props.forceMount) {
+      for (const [childPath, child] of children) {
+        if (childPath.startsWith(path + ".children")) {
+          child.driver.unmount();
+          children.delete(childPath);
+        }
+      }
+      return null;
+    }
+    if (Array.isArray(node)) return node.map((child, index) => expand(child, `${path}.${index}`));
+    if (typeof node.type === "function") {
+      let child = children.get(path);
+      if (!child || child.type !== node.type || child.key !== node.key) {
+        child?.driver.unmount();
+        child = { type: node.type, key: node.key, props: node.props };
+        child.driver = fixture.hooks.createHookDriver(() => child.type(child.props));
+        children.set(path, child);
+      }
+      child.props = node.props;
+      const rendered = child.driver.render(); child.driver.commit();
+      return expand(rendered, `${path}.component`);
+    }
+    return { ...node, props: { ...node.props, children: expand(node.props?.children, `${path}.children`) } };
+  };
+  fixture.render = () => { const tree = fixture.driver.render(); fixture.driver.commit(); fixture.tree = expand(tree); return fixture.tree; };
+  fixture.setEdition = (next) => { edition = next; fixture.render(); };
+  fixture.render();
+  await settle();
+  fixture.render();
+  return fixture;
+}
+
+export async function loadProxyApi(t, tauri) {
+  const calls = [];
+  let handler = async () => ({});
+  globals(t, {
+    window: { location: { protocol: "http:", hostname: "127.0.0.1", origin: "http://127.0.0.1:9999" }, ...(tauri ? { __TAURI_INTERNALS__: { invoke: async (target, args) => { calls.push({ target, args }); return handler(calls.at(-1)); } } } : {}) },
+    fetch: async (url, init) => {
+      calls.push({ target: url.replace("http://127.0.0.1:9999/api", ""), args: init?.body ? JSON.parse(init.body) : undefined });
+      const value = await handler(calls.at(-1));
+      return { ok: true, json: async () => value };
+    },
+  });
+  const { module } = await runnerImport(`${source}/lib/api.ts`, {
+    configFile: false, envFile: false,
+    plugins: [{
+      name: "proxy-api-transport", enforce: "pre",
+      resolveId(id, importer) {
+        if (id === "@tauri-apps/api/core") return "\0proxy:invoke";
+        if (id === "@/lib/i18n") return "\0proxy:i18n";
+        if (importer?.endsWith("/lib/api.ts") && (id === "./demo-mode" || id === "./screenshot-demo")) return "\0proxy:demo";
+      },
+      load(id) {
+        if (id === "\0proxy:invoke") return `export const invoke = (...args) => globalThis.__proxyInvoke(...args);`;
+        if (id === "\0proxy:i18n") return "export const t = (s) => s;";
+        if (id === "\0proxy:demo") return "export const DEMO_UNAVAILABLE_MESSAGE = 'demo'; export const demoModeEnabled = false; export const screenshotDemoResponse = () => ({ hit: false });";
+      },
+    }],
+  });
+  globals(t, { __proxyInvoke: async (target, args) => {
+    calls.push({ target, args });
+    return handler(calls.at(-1));
+  } });
+  return { api: module, calls, respond: (next) => { handler = next; } };
+}
+
+export function all(node, predicate) {
+  if (!node || typeof node !== "object") return [];
+  if (Array.isArray(node)) return node.flatMap((item) => all(item, predicate));
+  return [...(predicate(node) ? [node] : []), ...all(node.props?.children, predicate)];
+}
+export function text(node) {
+  if (node == null || typeof node === "boolean") return "";
+  if (typeof node !== "object") return String(node);
+  return Array.isArray(node) ? node.map(text).join("") : text(node.props?.children);
+}
+export function button(tree, label) {
+  const buttons = all(tree, (n) => n.type === "Button");
+  const node = buttons.find(n => text(n).trim() === label) ?? buttons.find(n => text(n).includes(label));
+  assertNode(node, `Button ${label}`);
+  return node;
+}
+export function input(tree, placeholder) {
+  const node = all(tree, (n) => n.type === "Input" && (n.props.placeholder === placeholder || n.props.id === placeholder))[0];
+  assertNode(node, `Input ${placeholder}`);
+  return node;
+}
+function assertNode(node, label) { if (!node) throw new Error(`${label} not found`); }
+export function calls(fixture, name) { return fixture.api.calls.filter((call) => call.name === name); }
+export const change = (node, value) => node.props.onChange({ target: { value } });

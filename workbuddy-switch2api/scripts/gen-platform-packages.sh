@@ -1,1 +1,46 @@
-IyEvYmluL2Jhc2gKIyDnlJ/miJDlubPlj7DljIUgcGFja2FnZS5qc29u77yIZXNidWlsZCDmqKHlvI/vvJrmr4/kuKrlubPlj7DkuIDkuKogbnBtIOWMhe+8jHBvc3RpbnN0YWxsIOS7juWug+WkjeWItuS6jOi/m+WItu+8iQojCiMg55So5rOV77yac2ggc2NyaXB0cy9nZW4tcGxhdGZvcm0tcGFja2FnZXMuc2ggPOeJiOacrOWPt++8jOWmgiAwLjYuMD4KIwojIOKaoO+4jyDljIXlkI3liY3nvIDku44gbnBtL3BhY2thZ2UuanNvbiDnmoQgbmFtZSDmjqjlr7zvvIzkuI3lhpnmrbsg4oCU4oCUCiMgICAg5Y+rIHdvcmtidWRkeS1zd2l0Y2gg55qE5YmN57yA5bey6KKr5LiK5ri45L2c6ICF5Y2g55So77yIbnBtIHB1Ymxpc2gg5LyaIDQwM++8ie+8jAojICAgIOWOhuWPsuS4iui/memHjOWGmeatu+i/h+aXp+WJjee8gO+8jOaUueWQjeaXtua8j+S6huWwseS8muaKiuaXp+WQjeWtl+mHjeaWsOW7uuWHuuadpeOAggojCiMg4pqg77iPIOW5s+WPsOa4heWNlSoq5b+F6aG75LiOIC5naXRodWIvd29ya2Zsb3dzL2J1aWxkLnltbCDnmoQgbWF0cml4IOS4gOiHtCoq77yaCiMgICAgQ0kg6YeM5rKh5pyJ55qE5bmz5Y+w5YyF5rC46L+c5LiN5Lya6KKr5Y+R5biD77yM5YiX5Ye65p2l5Y+q5Lya6K6p55So5oi36LWw5YiwIuW5s+WPsOWMheacquWuieijhSLnmoTmiqXplJnliIbmlK/jgIIKc2V0IC1lClY9JDEKWyAteiAiJFYiIF0gJiYgZWNobyAi55So5rOVOiBzaCBzY3JpcHRzL2dlbi1wbGF0Zm9ybS1wYWNrYWdlcy5zaCA854mI5pys5Y+3PiIgJiYgZXhpdCAxCgpjZCAiJChkaXJuYW1lICIkMCIpLy4uIiB8fCBleGl0IDEKUFJFRklYPSQobm9kZSAtcCAicmVxdWlyZSgnLi9ucG0vcGFja2FnZS5qc29uJykubmFtZSIpCmNkIG5wbS9wbGF0Zm9ybSB8fCBleGl0IDEKCmdlbigpIHsKICBsb2NhbCB0YWc9IiQxIiBvcz0iJDIiIGNwdT0iJDMiCiAgbG9jYWwgZGlyPSIkUFJFRklYLSR0YWciCiAgbWtkaXIgLXAgIiRkaXIvYmluIgogIGNhdCA+ICIkZGlyL3BhY2thZ2UuanNvbiIgPDwgSlNPTgp7CiAgIm5hbWUiOiAiJFBSRUZJWC0kdGFnIiwKICAidmVyc2lvbiI6ICIkViIsCiAgImRlc2NyaXB0aW9uIjogIiRQUkVGSVggcGxhdGZvcm0gYmluYXJ5ICgkdGFnKSIsCiAgIm9zIjogWyIkb3MiXSwKICAiY3B1IjogWyIkY3B1Il0sCiAgImZpbGVzIjogWyJiaW4iXSwKICAibGljZW5zZSI6ICJNSVQiCn0KSlNPTgogIGVjaG8gIueUn+aIkCAkZGlyIgp9CgpnZW4gZGFyd2luLWFybTY0IGRhcndpbiBhcm02NApnZW4gZGFyd2luLXg2NCAgIGRhcndpbiB4NjQKZ2VuIHdpbjMyLXg2NCAgICB3aW4zMiAgeDY0CmdlbiBsaW51eC14NjQgICAgbGludXggIHg2NAoKZWNobyAiIgplY2hvICLlubPlj7DljIXnlJ/miJDlrozmiJDvvIgkUFJFRklY77yM54mI5pysICRW77yJ44CCIgplY2hvICLmiorlr7nlupTkuozov5vliLblpI3liLbliLDlkITljIUgYmluLyDlkI7lj68gbnBtIHB1Ymxpc2jvvJtDSSDkvJroh6rliqjlgZrov5nkuIDmraUiCmVjaG8gIu+8iOingSAuZ2l0aHViL3dvcmtmbG93cy9idWlsZC55bWwg55qEIFB1Ymxpc2ggcGxhdGZvcm0gcGFja2FnZe+8ieOAgiIK
+#!/bin/bash
+# 生成平台包 package.json（esbuild 模式：每个平台一个 npm 包，postinstall 从它复制二进制）
+#
+# 用法：sh scripts/gen-platform-packages.sh <版本号，如 0.6.0>
+#
+# ⚠️ 包名前缀从 npm/package.json 的 name 推导，不写死 ——
+#    叫 workbuddy-switch 的前缀已被上游作者占用（npm publish 会 403），
+#    历史上这里写死过旧前缀，改名时漏了就会把旧名字重新建出来。
+#
+# ⚠️ 平台清单**必须与 .github/workflows/build.yml 的 matrix 一致**：
+#    CI 里没有的平台包永远不会被发布，列出来只会让用户走到"平台包未安装"的报错分支。
+set -e
+V=$1
+[ -z "$V" ] && echo "用法: sh scripts/gen-platform-packages.sh <版本号>" && exit 1
+
+cd "$(dirname "$0")/.." || exit 1
+PREFIX=$(node -p "require('./npm/package.json').name")
+cd npm/platform || exit 1
+
+gen() {
+  local tag="$1" os="$2" cpu="$3"
+  local dir="$PREFIX-$tag"
+  mkdir -p "$dir/bin"
+  cat > "$dir/package.json" << JSON
+{
+  "name": "$PREFIX-$tag",
+  "version": "$V",
+  "description": "$PREFIX platform binary ($tag)",
+  "os": ["$os"],
+  "cpu": ["$cpu"],
+  "files": ["bin"],
+  "license": "MIT"
+}
+JSON
+  echo "生成 $dir"
+}
+
+gen darwin-arm64 darwin arm64
+gen darwin-x64   darwin x64
+gen win32-x64    win32  x64
+gen linux-x64    linux  x64
+
+echo ""
+echo "平台包生成完成（$PREFIX，版本 $V）。"
+echo "把对应二进制复制到各包 bin/ 后可 npm publish；CI 会自动做这一步"
+echo "（见 .github/workflows/build.yml 的 Publish platform package）。"

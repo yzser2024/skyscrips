@@ -1,1 +1,6 @@
-Ly8gUHJldmVudHMgYWRkaXRpb25hbCBjb25zb2xlIHdpbmRvdyBvbiBXaW5kb3dzIGluIHJlbGVhc2UsIERPIE5PVCBSRU1PVkUhIQojIVtjZmdfYXR0cihub3QoZGVidWdfYXNzZXJ0aW9ucyksIHdpbmRvd3Nfc3Vic3lzdGVtID0gIndpbmRvd3MiKV0KCmZuIG1haW4oKSB7CiAgICB3Yl9zd2l0Y2hfcnVzdF9saWI6OnJ1bigpCn0K
+// Prevents additional console window on Windows in release, DO NOT REMOVE!!
+#![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
+
+fn main() {
+    wb_switch_rust_lib::run()
+}

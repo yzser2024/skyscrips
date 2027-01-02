@@ -1,1 +1,95 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VSZWYgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IGxpc3RlbiB9IGZyb20gIkB0YXVyaS1hcHBzL2FwaS9ldmVudCI7CgppbXBvcnQgKiBhcyBhcGkgZnJvbSAiQC9saWIvYXBpIjsKaW1wb3J0IHsgdXNlQWNjb3VudHNTdG9yZSB9IGZyb20gIkAvc3RvcmVzL2FjY291bnRzIjsKCi8qKiBLZWVwIGNyZWRpdHMgZnJlc2ggd2hpbGUgdGhlIG1haW4gd2luZG93IGlzIHZpc2libGU7IHBhdXNlIHdoZW4gaXQgaXMgaGlkZGVuLiAqLwpleHBvcnQgY29uc3QgQ1JFRElUX1JFRlJFU0hfSU5URVJWQUxfTVMgPSAzMCAqIDYwICogMTAwMDsKCmZ1bmN0aW9uIGN1cnJlbnRBY2NvdW50SWRzKCk6IHN0cmluZ1tdIHsKICByZXR1cm4gdXNlQWNjb3VudHNTdG9yZS5nZXRTdGF0ZSgpLmFjY291bnRzLm1hcCgoYWNjb3VudCkgPT4gYWNjb3VudC5pZCk7Cn0KCmZ1bmN0aW9uIHJlZnJlc2hPblNob3coKSB7CiAgY29uc3QgaWRzID0gY3VycmVudEFjY291bnRJZHMoKTsKICBpZiAoaWRzLmxlbmd0aCA9PT0gMCkgcmV0dXJuOwogIGNvbnN0IGxhc3QgPSB1c2VBY2NvdW50c1N0b3JlLmdldFN0YXRlKCkubGFzdENyZWRpdFJlZnJlc2hBdDsKICBpZiAobGFzdCA9PT0gMCkgewogICAgdm9pZCB1c2VBY2NvdW50c1N0b3JlLmdldFN0YXRlKCkuZW5zdXJlQ3JlZGl0cyhpZHMpOwogICAgcmV0dXJuOwogIH0KICBpZiAoRGF0ZS5ub3coKSAtIGxhc3QgPj0gQ1JFRElUX1JFRlJFU0hfSU5URVJWQUxfTVMpIHsKICAgIHZvaWQgdXNlQWNjb3VudHNTdG9yZS5nZXRTdGF0ZSgpLnJlZnJlc2hDcmVkaXRzKGlkcywgeyBzaWxlbnQ6IHRydWUgfSk7CiAgfQp9CgpleHBvcnQgZnVuY3Rpb24gdXNlQ3JlZGl0QXV0b1JlZnJlc2goKSB7CiAgY29uc3QgdmlzaWJsZVJlZiA9IHVzZVJlZihkb2N1bWVudC52aXNpYmlsaXR5U3RhdGUgIT09ICJoaWRkZW4iKTsKICBjb25zdCB0aW1lclJlZiA9IHVzZVJlZjxudW1iZXIgfCB1bmRlZmluZWQ+KHVuZGVmaW5lZCk7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBmdW5jdGlvbiBzdG9wVGltZXIoKSB7CiAgICAgIGlmICh0aW1lclJlZi5jdXJyZW50ICE9PSB1bmRlZmluZWQpIHsKICAgICAgICB3aW5kb3cuY2xlYXJJbnRlcnZhbCh0aW1lclJlZi5jdXJyZW50KTsKICAgICAgICB0aW1lclJlZi5jdXJyZW50ID0gdW5kZWZpbmVkOwogICAgICB9CiAgICB9CgogICAgZnVuY3Rpb24gc3RhcnRUaW1lcigpIHsKICAgICAgc3RvcFRpbWVyKCk7CiAgICAgIGlmICghdmlzaWJsZVJlZi5jdXJyZW50KSByZXR1cm47CiAgICAgIHRpbWVyUmVmLmN1cnJlbnQgPSB3aW5kb3cuc2V0SW50ZXJ2YWwoKCkgPT4gewogICAgICAgIGlmICghdmlzaWJsZVJlZi5jdXJyZW50KSByZXR1cm47CiAgICAgICAgY29uc3QgaWRzID0gY3VycmVudEFjY291bnRJZHMoKTsKICAgICAgICBpZiAoaWRzLmxlbmd0aCA9PT0gMCkgcmV0dXJuOwogICAgICAgIHZvaWQgdXNlQWNjb3VudHNTdG9yZS5nZXRTdGF0ZSgpLnJlZnJlc2hDcmVkaXRzKGlkcywgeyBzaWxlbnQ6IHRydWUgfSk7CiAgICAgIH0sIENSRURJVF9SRUZSRVNIX0lOVEVSVkFMX01TKTsKICAgIH0KCiAgICBmdW5jdGlvbiBzZXRWaXNpYmxlKG5leHQ6IGJvb2xlYW4pIHsKICAgICAgdmlzaWJsZVJlZi5jdXJyZW50ID0gbmV4dDsKICAgICAgaWYgKG5leHQpIHsKICAgICAgICByZWZyZXNoT25TaG93KCk7CiAgICAgICAgc3RhcnRUaW1lcigpOwogICAgICB9IGVsc2UgewogICAgICAgIHN0b3BUaW1lcigpOwogICAgICB9CiAgICB9CgogICAgdmlzaWJsZVJlZi5jdXJyZW50ID0gZG9jdW1lbnQudmlzaWJpbGl0eVN0YXRlICE9PSAiaGlkZGVuIjsKICAgIGlmICh2aXNpYmxlUmVmLmN1cnJlbnQpIHsKICAgICAgcmVmcmVzaE9uU2hvdygpOwogICAgICBzdGFydFRpbWVyKCk7CiAgICB9CgogICAgY29uc3Qgb25WaXNpYmlsaXR5ID0gKCkgPT4gewogICAgICBzZXRWaXNpYmxlKGRvY3VtZW50LnZpc2liaWxpdHlTdGF0ZSAhPT0gImhpZGRlbiIpOwogICAgfTsKICAgIGRvY3VtZW50LmFkZEV2ZW50TGlzdGVuZXIoInZpc2liaWxpdHljaGFuZ2UiLCBvblZpc2liaWxpdHkpOwoKICAgIC8vIGxpc3RlbigpIOaYr+W8guatpeeahO+8mue7hOS7tuWPr+iDveWcqOWugyByZXNvbHZlIOS5i+WJjeWwseWNuOi9ve+8jOatpOaXtuW/hemhu+eri+WIu+WPjeazqOWGjO+8jAogICAgLy8g5ZCm5YiZ6L+Z5Liq5YWo5bGA5LqL5Lu255uR5ZCs5Lya6ZqP552A5q+P5qyh5oyC6L295rOE5ryP5LiA5Lu944CCCiAgICBsZXQgZGlzcG9zZWQgPSBmYWxzZTsKICAgIGxldCB1bmxpc3RlbjogKCgpID0+IHZvaWQpIHwgdW5kZWZpbmVkOwogICAgaWYgKCFhcGkuaXNXZWJ1aSgpKSB7CiAgICAgIHZvaWQgbGlzdGVuPGJvb2xlYW4+KCJtYWluLXdpbmRvdy12aXNpYmxlIiwgKGV2ZW50KSA9PiB7CiAgICAgICAgaWYgKCFkaXNwb3NlZCkgc2V0VmlzaWJsZShldmVudC5wYXlsb2FkKTsKICAgICAgfSkKICAgICAgICAudGhlbigoZm4pID0+IHsKICAgICAgICAgIGlmIChkaXNwb3NlZCkgZm4oKTsKICAgICAgICAgIGVsc2UgdW5saXN0ZW4gPSBmbjsKICAgICAgICB9KQogICAgICAgIC5jYXRjaCgoKSA9PiB7CiAgICAgICAgICAvLyDkuovku7bns7vnu5/kuI3lj6/nlKjml7bpgIDljJbkuLrku4XpnaAgdmlzaWJpbGl0eWNoYW5nZeOAggogICAgICAgIH0pOwogICAgfQoKICAgIHJldHVybiAoKSA9PiB7CiAgICAgIGRpc3Bvc2VkID0gdHJ1ZTsKICAgICAgc3RvcFRpbWVyKCk7CiAgICAgIGRvY3VtZW50LnJlbW92ZUV2ZW50TGlzdGVuZXIoInZpc2liaWxpdHljaGFuZ2UiLCBvblZpc2liaWxpdHkpOwogICAgICB1bmxpc3Rlbj8uKCk7CiAgICB9OwogIH0sIFtdKTsKfQo=
+import { useEffect, useRef } from "react";
+import { listen } from "@tauri-apps/api/event";
+
+import * as api from "@/lib/api";
+import { useAccountsStore } from "@/stores/accounts";
+
+/** Keep credits fresh while the main window is visible; pause when it is hidden. */
+export const CREDIT_REFRESH_INTERVAL_MS = 30 * 60 * 1000;
+
+function currentAccountIds(): string[] {
+  return useAccountsStore.getState().accounts.map((account) => account.id);
+}
+
+function refreshOnShow() {
+  const ids = currentAccountIds();
+  if (ids.length === 0) return;
+  const last = useAccountsStore.getState().lastCreditRefreshAt;
+  if (last === 0) {
+    void useAccountsStore.getState().ensureCredits(ids);
+    return;
+  }
+  if (Date.now() - last >= CREDIT_REFRESH_INTERVAL_MS) {
+    void useAccountsStore.getState().refreshCredits(ids, { silent: true });
+  }
+}
+
+export function useCreditAutoRefresh() {
+  const visibleRef = useRef(document.visibilityState !== "hidden");
+  const timerRef = useRef<number | undefined>(undefined);
+
+  useEffect(() => {
+    function stopTimer() {
+      if (timerRef.current !== undefined) {
+        window.clearInterval(timerRef.current);
+        timerRef.current = undefined;
+      }
+    }
+
+    function startTimer() {
+      stopTimer();
+      if (!visibleRef.current) return;
+      timerRef.current = window.setInterval(() => {
+        if (!visibleRef.current) return;
+        const ids = currentAccountIds();
+        if (ids.length === 0) return;
+        void useAccountsStore.getState().refreshCredits(ids, { silent: true });
+      }, CREDIT_REFRESH_INTERVAL_MS);
+    }
+
+    function setVisible(next: boolean) {
+      visibleRef.current = next;
+      if (next) {
+        refreshOnShow();
+        startTimer();
+      } else {
+        stopTimer();
+      }
+    }
+
+    visibleRef.current = document.visibilityState !== "hidden";
+    if (visibleRef.current) {
+      refreshOnShow();
+      startTimer();
+    }
+
+    const onVisibility = () => {
+      setVisible(document.visibilityState !== "hidden");
+    };
+    document.addEventListener("visibilitychange", onVisibility);
+
+    // listen() 是异步的：组件可能在它 resolve 之前就卸载，此时必须立刻反注册，
+    // 否则这个全局事件监听会随着每次挂载泄漏一份。
+    let disposed = false;
+    let unlisten: (() => void) | undefined;
+    if (!api.isWebui()) {
+      void listen<boolean>("main-window-visible", (event) => {
+        if (!disposed) setVisible(event.payload);
+      })
+        .then((fn) => {
+          if (disposed) fn();
+          else unlisten = fn;
+        })
+        .catch(() => {
+          // 事件系统不可用时退化为仅靠 visibilitychange。
+        });
+    }
+
+    return () => {
+      disposed = true;
+      stopTimer();
+      document.removeEventListener("visibilitychange", onVisibility);
+      unlisten?.();
+    };
+  }, []);
+}

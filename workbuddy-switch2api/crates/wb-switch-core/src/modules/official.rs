@@ -1,1 +1,162 @@
-Ly8hIOWumOaWueWuouaIt+err+i6q+S7veWktOeahOWFrOWFseaehOS7tu+8iHRyYWNlIOWktOaXjyAvIOivt+axgiBJRO+8ieOAggovLyEKLy8hIOWPo+W+hOadpeiHqiBXb3JrQnVkZHkgNS4xMy4yIOWGhee9riBgYWdlbnQtaGFybmVzc2Ag55qEIGBpbmplY3RPdGVsU3BhbkhlYWRlcnNg77yaCi8vISBgdHJhY2VwYXJlbnRgIC8gYGIzYCAvIGBYLUIzLSpgIC8gYFgtVHJhY2UtSURgIOaYryoq5q+P5qyh5qih5Z6L6LCD55SoKirpg73kvJrluKbnmoTvvIwKLy8hIOS4jeaYr+WPr+mAieijhemlsOOAguWPjeS7o+WHuuermeivt+axgue8uui/meS4gOaXj+aXtu+8jOivt+axguW9oueKtuS4juWumOaWueahjOmdouerr+S4jeS4gOiHtOOAggovLyEKLy8hIOi/memHjOWPquaUvuaXoOeKtuaAgeeahOe6r+WHveaVsO+8jGNoYXQgLyByZWZyZXNoIC8g55m75b2V6ZO+6Lev5YWx55So77yM6YG/5YWN5LiJ5aSE5ZCE5YaZ5LiA5Lu9Ci8vISDkuYvlkI7lj4jmvILnp7vjgIIKCnVzZSBiYXNlNjQ6OkVuZ2luZTsKdXNlIHN0ZDo6Y29sbGVjdGlvbnM6Okhhc2hNYXA7CgovLy8gMzIg5L2N5Y2B5YWt6L+b5Yi2IHRyYWNlIGlk77yIVzNDIHRyYWNlcGFyZW50IOeahCB0cmFjZS1pZO+8ieOAggpwdWIgZm4gdHJhY2VfaWQoKSAtPiBTdHJpbmcgewogICAgZm9ybWF0ISgiezowMzJ4fSIsIHV1aWQ6OlV1aWQ6Om5ld192NCgpLmFzX3UxMjgoKSkKfQoKLy8vIDE2IOS9jeWNgeWFrei/m+WItiBzcGFuIGlk44CCCnB1YiBmbiBzcGFuX2lkKCkgLT4gU3RyaW5nIHsKICAgIGxldCBieXRlcyA9IHV1aWQ6OlV1aWQ6Om5ld192NCgpOwogICAgbGV0IHJhdyA9IGJ5dGVzLmFzX2J5dGVzKCk7CiAgICBsZXQgbXV0IG91dCA9IFN0cmluZzo6d2l0aF9jYXBhY2l0eSgxNik7CiAgICBmb3IgYiBpbiByYXcuaXRlcigpLnRha2UoOCkgewogICAgICAgIG91dC5wdXNoX3N0cigmZm9ybWF0ISgie2I6MDJ4fSIpKTsKICAgIH0KICAgIG91dAp9CgovLy8g5a6Y5pa5IGBpbmplY3RPdGVsU3BhbkhlYWRlcnNgIOeahOetieS7t+WktOaXj+OAggovLy8KLy8vIC0gYHRyYWNlcGFyZW50OiAwMC08MzJoZXg+LTwxNmhleD4tMDFgCi8vLyAtIGBiMzogPDMyaGV4Pi08MTZoZXg+LTFgCi8vLyAtIGBYLUIzLVRyYWNlSWQgLyBYLUIzLVNwYW5JZCAvIFgtQjMtU2FtcGxlZCAvIFgtVHJhY2UtSURgCnB1YiBmbiB0cmFjZV9oZWFkZXJzKCkgLT4gSGFzaE1hcDxTdHJpbmcsIFN0cmluZz4gewogICAgbGV0IHRyYWNlID0gdHJhY2VfaWQoKTsKICAgIGxldCBzcGFuID0gc3Bhbl9pZCgpOwogICAgbGV0IG11dCBoID0gSGFzaE1hcDo6bmV3KCk7CiAgICBoLmluc2VydCgidHJhY2VwYXJlbnQiLmludG8oKSwgZm9ybWF0ISgiMDAte3RyYWNlfS17c3Bhbn0tMDEiKSk7CiAgICBoLmluc2VydCgiYjMiLmludG8oKSwgZm9ybWF0ISgie3RyYWNlfS17c3Bhbn0tMSIpKTsKICAgIGguaW5zZXJ0KCJYLUIzLVRyYWNlSWQiLmludG8oKSwgdHJhY2UuY2xvbmUoKSk7CiAgICBoLmluc2VydCgiWC1CMy1TcGFuSWQiLmludG8oKSwgc3Bhbik7CiAgICBoLmluc2VydCgiWC1CMy1TYW1wbGVkIi5pbnRvKCksICIxIi5pbnRvKCkpOwogICAgaC5pbnNlcnQoIlgtVHJhY2UtSUQiLmludG8oKSwgdHJhY2UpOwogICAgaAp9CgovLy8g5a6Y5pa5IGBydW5JZGVudGl0eUhlYWRlcnMoKWAg6YeM55qEIGBYLVVzZXJpbmZvYOOAggovLy8KLy8vIOWumOaWueaKiuWug+WumuS5ieS4uiBiYXNlNjQoYHsidWluIjogPHVpZD59YCnvvIzmnInkvIHkuJrkv6Hmga/ml7blho3ooaUgYG93bmVyX3VpbmDjgIIKLy8vIOi/memHjOWPquWGmeehruWunuefpemBk+eahCBgdWluYO+8jOS4jeeMnCBgaWRfc291cmNlYCAvIGB0b2tlbl9zb3VyY2VgIOKAlOKAlCDlrpjmlrnku6PnoIHph4wKLy8vIOi/meS4pOS4quWtl+auteWPquWcqOWvueW6lOadpea6kOWtmOWcqOaXtuaJjeW4puS4iu+8jOe8lumAoOWPjeiAjOS8muaIkOS4uuaWsOeahOWIpOaNruOAggpwdWIgZm4gdXNlcmluZm9faGVhZGVyKHVpZDogJnN0cikgLT4gT3B0aW9uPFN0cmluZz4gewogICAgaWYgdWlkLnRyaW0oKS5pc19lbXB0eSgpIHsKICAgICAgICByZXR1cm4gTm9uZTsKICAgIH0KICAgIGxldCByYXcgPSBzZXJkZV9qc29uOjpqc29uISh7ICJ1aW4iOiB1aWQgfSkudG9fc3RyaW5nKCk7CiAgICBTb21lKGJhc2U2NDo6ZW5naW5lOjpnZW5lcmFsX3B1cnBvc2U6OlNUQU5EQVJELmVuY29kZShyYXcuYXNfYnl0ZXMoKSkpCn0KCi8vLyDlrpjmlrkgTGludXgg5a6i5oi356uv5ZyoIGBYLURldmljZS1Ub2tlbi1FcnJvcmAg6YeM5oql55qE5Y6f5paH44CCCi8vLwovLy8g5a6Y5pa5IFR1cmluZyBTREsg5Y+q57yW6K+R5LqGIGRhcndpbiAvIHdpbjMy77yMTGludXgg5LiKIGByZXF1aXJlQ29uZmlndXJlZEJpbmRpbmcoKWAKLy8vIOaKmyBgVHVyaW5nIFNESyBpcyBvbmx5IHN1cHBvcnRlZCBvbiBkZXNrdG9wIG1hY09TIGFuZCBXaW5kb3dzIChjdXJyZW50Ci8vLyBwbGF0Zm9ybTogbGludXgpYO+8jOWGjee7jyBgZXh0cmFjdEVycm9yQ29kZSgpYCAvIGBzYW5pdGl6ZVR1cmluZ0hlYWRlclZhbHVlKClgCi8vLyDmiKrmiJAgNjQg5Liq5Y+v6KeBIEFTQ0lJIOWtl+espuOAgjIwMjYtMTItMjIg5a+55a6Y5pa5IFdvcmtCdWRkeSA1LjExLjjvvIhVYnVudHXvvIkKLy8vIOecn+acuuaKk+WMhe+8jGNoYXQg5LiO56ys5LiA5pa55o6l5Y+j5LiK5bim55qE5bCx5piv6L+Z5LiA5Liy44CCCnB1YiBjb25zdCBMSU5VWF9ERVZJQ0VfVE9LRU5fRVJST1I6ICZzdHIgPQogICAgIlR1cmluZyBTREsgaXMgb25seSBzdXBwb3J0ZWQgb24gZGVza3RvcCBtYWNPUyBhbmQgV2luZG93cyAoY3VycmUiOwoKLy8vIOWumOaWuSBMaW51eCDlm73lhoXniYjlrqLmiLfnq6/nu5nnrKzkuIDmlrnor7fmsYLnu5/kuIDliqDnmoTkuInkuKrouqvku73lpLTvvIhgY2xpZW50LWlkZW50aXR5LmpzYO+8ieOAggpwdWIgZm4gbGludXhfY2xpZW50X2lkZW50aXR5X2hlYWRlcnMoKSAtPiBIYXNoTWFwPFN0cmluZywgU3RyaW5nPiB7CiAgICBIYXNoTWFwOjpmcm9tKFsKICAgICAgICAoCiAgICAgICAgICAgICJYLUNsaWVudC1WZXJzaW9uIi50b19zdHJpbmcoKSwKICAgICAgICAgICAgY3JhdGU6Om1vZHVsZXM6OmVkaXRpb246OkxJTlVYX0NOX0RFU0tUT1BfVkVSU0lPTi50b19zdHJpbmcoKSwKICAgICAgICApLAogICAgICAgICgiWC1DbGllbnQtUGxhdGZvcm0iLnRvX3N0cmluZygpLCAibGludXgiLnRvX3N0cmluZygpKSwKICAgICAgICAoIlgtQ2xpZW50LVByb2R1Y3QiLnRvX3N0cmluZygpLCAiV29ya0J1ZGR5Ii50b19zdHJpbmcoKSksCiAgICBdKQp9CgovLy8gVVVJRHY3IOW9ouaAgeeahCBpZO+8iDQ4IOS9jeavq+enkuaXtumXtOaIsyArIOmaj+acuuS9je+8ieOAggovLy8KLy8vIOWumOaWuSBhZ2VudC1oYXJuZXNzIOeahCBgYWNwLWNvbm5lY3Rpb24taWRgIC8g6K+35rGCIGlkIOmDveaYryB2N++8muWQjOS4gOaXtuauteeUn+aIkOeahAovLy8gaWQg5YmN57yA55u45ZCM77yI5oqT5YyF6YeM55qEIGAwMWEyOTlmNOKApmDvvInjgIJ2NCDpmo/mnLogaWQg5Zyo5b2i54q25LiK5LiA55y85Y+v6L6o44CCCnB1YiBmbiB1dWlkX3Y3KCkgLT4gdXVpZDo6VXVpZCB7CiAgICBsZXQgbXMgPSBzdGQ6OnRpbWU6OlN5c3RlbVRpbWU6Om5vdygpCiAgICAgICAgLmR1cmF0aW9uX3NpbmNlKHN0ZDo6dGltZTo6VU5JWF9FUE9DSCkKICAgICAgICAubWFwKHxkfCBkLmFzX21pbGxpcygpIGFzIHU2NCkKICAgICAgICAudW53cmFwX29yKDApOwogICAgbGV0IG11dCBieXRlcyA9ICp1dWlkOjpVdWlkOjpuZXdfdjQoKS5hc19ieXRlcygpOwogICAgbGV0IHRzID0gbXMudG9fYmVfYnl0ZXMoKTsKICAgIGJ5dGVzWy4uNl0uY29weV9mcm9tX3NsaWNlKCZ0c1syLi44XSk7CiAgICBieXRlc1s2XSA9IChieXRlc1s2XSAmIDB4MGYpIHwgMHg3MDsgLy8gdmVyc2lvbiA3CiAgICBieXRlc1s4XSA9IChieXRlc1s4XSAmIDB4M2YpIHwgMHg4MDsgLy8gUkZDIDQxMjIgdmFyaWFudAogICAgdXVpZDo6VXVpZDo6ZnJvbV9ieXRlcyhieXRlcykKfQoKLy8vIDMyIOS9jeWNgeWFrei/m+WItueahCB2NyBpZO+8iOWumOaWuSBgWC1SZXF1ZXN0LUlEYCAvIGBYLUNvbnZlcnNhdGlvbi1NZXNzYWdlLUlEYCDnmoTlvaLmgIHvvInjgIIKcHViIGZuIGhleF92NygpIC0+IFN0cmluZyB7CiAgICB1dWlkX3Y3KCkuc2ltcGxlKCkudG9fc3RyaW5nKCkKfQoKLy8vIOWumOaWuSBMaW51eCBDTEnvvIhhZ2VudC1oYXJuZXNzIDIuMTc2LjDvvInmqKHlnovor7fmsYLkuIrnmoQgdHJhY2Ug5aS05peP44CCCi8vLwovLy8g5LiOIFtgdHJhY2VfaGVhZGVyc2BdIOeahOWMuuWIq++8muavj+asoeaooeWei+iwg+eUqOaYr+S8muivnSBzcGFuIOeahOWtkCBzcGFu77yM5bimCi8vLyBgWC1CMy1QYXJlbnRTcGFuSWRg77yMYGIzYCDmmK/lm5vmrrXlvI8gYDx0cmFjZT4tPHNwYW4+LTEtPHBhcmVudD5g44CCCnB1YiBmbiB0cmFjZV9oZWFkZXJzX3dpdGhfcGFyZW50KHRyYWNlOiAmc3RyLCBwYXJlbnQ6ICZzdHIpIC0+IEhhc2hNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgIGxldCBzcGFuID0gc3Bhbl9pZCgpOwogICAgbGV0IG11dCBoID0gSGFzaE1hcDo6bmV3KCk7CiAgICBoLmluc2VydCgidHJhY2VwYXJlbnQiLmludG8oKSwgZm9ybWF0ISgiMDAte3RyYWNlfS17c3Bhbn0tMDEiKSk7CiAgICBoLmluc2VydCgiYjMiLmludG8oKSwgZm9ybWF0ISgie3RyYWNlfS17c3Bhbn0tMS17cGFyZW50fSIpKTsKICAgIGguaW5zZXJ0KCJYLUIzLVRyYWNlSWQiLmludG8oKSwgdHJhY2UudG9fc3RyaW5nKCkpOwogICAgaC5pbnNlcnQoIlgtQjMtUGFyZW50U3BhbklkIi5pbnRvKCksIHBhcmVudC50b19zdHJpbmcoKSk7CiAgICBoLmluc2VydCgiWC1CMy1TcGFuSWQiLmludG8oKSwgc3Bhbik7CiAgICBoLmluc2VydCgiWC1CMy1TYW1wbGVkIi5pbnRvKCksICIxIi5pbnRvKCkpOwogICAgaC5pbnNlcnQoIlgtVHJhY2UtSUQiLmludG8oKSwgdHJhY2UudG9fc3RyaW5nKCkpOwogICAgaAp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBsaW51eF9kZXZpY2VfdG9rZW5fZXJyb3JfbWF0Y2hlc19vZmZpY2lhbF90cnVuY2F0aW9uKCkgewogICAgICAgIGxldCBmdWxsID0gIlR1cmluZyBTREsgaXMgb25seSBzdXBwb3J0ZWQgb24gZGVza3RvcCBtYWNPUyBhbmQgV2luZG93cyAoY3VycmVudCBwbGF0Zm9ybTogbGludXgpIjsKICAgICAgICBsZXQgb2ZmaWNpYWw6IFN0cmluZyA9IGZ1bGwuY2hhcnMoKS50YWtlKDY0KS5jb2xsZWN0KCk7CiAgICAgICAgYXNzZXJ0X2VxIShMSU5VWF9ERVZJQ0VfVE9LRU5fRVJST1IsIG9mZmljaWFsLnRyaW0oKSk7CiAgICAgICAgYXNzZXJ0X2VxIShMSU5VWF9ERVZJQ0VfVE9LRU5fRVJST1IubGVuKCksIDY0KTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB1dWlkX3Y3X2hhc192ZXJzaW9uX3ZhcmlhbnRfYW5kX3RpbWVfcHJlZml4KCkgewogICAgICAgIGxldCBhID0gdXVpZF92NygpOwogICAgICAgIGxldCBiID0gdXVpZF92NygpOwogICAgICAgIGFzc2VydF9lcSEoYS5nZXRfdmVyc2lvbl9udW0oKSwgNyk7CiAgICAgICAgYXNzZXJ0X2VxIShhLmFzX2J5dGVzKClbOF0gJiAweGMwLCAweDgwKTsKICAgICAgICBhc3NlcnRfbmUhKGEsIGIpOwogICAgICAgIC8vIOmrmCA0OCDkvY3mmK/lvZPliY3mr6vnp5Lml7bpl7TmiLPjgIIKICAgICAgICBsZXQgbXV0IHRzID0gWzB1ODsgOF07CiAgICAgICAgdHNbMi4uXS5jb3B5X2Zyb21fc2xpY2UoJmEuYXNfYnl0ZXMoKVsuLjZdKTsKICAgICAgICBsZXQgbm93ID0gc3RkOjp0aW1lOjpTeXN0ZW1UaW1lOjpub3coKQogICAgICAgICAgICAuZHVyYXRpb25fc2luY2Uoc3RkOjp0aW1lOjpVTklYX0VQT0NIKQogICAgICAgICAgICAudW53cmFwKCkKICAgICAgICAgICAgLmFzX21pbGxpcygpIGFzIHU2NDsKICAgICAgICBhc3NlcnQhKG5vdy5hYnNfZGlmZih1NjQ6OmZyb21fYmVfYnl0ZXModHMpKSA8IDVfMDAwKTsKICAgICAgICBhc3NlcnRfZXEhKGhleF92NygpLmxlbigpLCAzMik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcGFyZW50ZWRfdHJhY2VfaGVhZGVyc19mb2xsb3dfYjNfZm91cl9wYXJ0X2Zvcm0oKSB7CiAgICAgICAgbGV0IHRyYWNlID0gdHJhY2VfaWQoKTsKICAgICAgICBsZXQgcGFyZW50ID0gc3Bhbl9pZCgpOwogICAgICAgIGxldCBoID0gdHJhY2VfaGVhZGVyc193aXRoX3BhcmVudCgmdHJhY2UsICZwYXJlbnQpOwogICAgICAgIGxldCBzcGFuID0gJmhbIlgtQjMtU3BhbklkIl07CiAgICAgICAgYXNzZXJ0X2VxIShoWyJiMyJdLCBmb3JtYXQhKCJ7dHJhY2V9LXtzcGFufS0xLXtwYXJlbnR9IikpOwogICAgICAgIGFzc2VydF9lcSEoaFsidHJhY2VwYXJlbnQiXSwgZm9ybWF0ISgiMDAte3RyYWNlfS17c3Bhbn0tMDEiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShoWyJYLUIzLVBhcmVudFNwYW5JZCJdLCBwYXJlbnQpOwogICAgICAgIGFzc2VydF9lcSEoaFsiWC1UcmFjZS1JRCJdLCB0cmFjZSk7CiAgICB9Cn0K
+//! 官方客户端身份头的公共构件（trace 头族 / 请求 ID）。
+//!
+//! 口径来自 WorkBuddy 5.13.2 内置 `agent-harness` 的 `injectOtelSpanHeaders`：
+//! `traceparent` / `b3` / `X-B3-*` / `X-Trace-ID` 是**每次模型调用**都会带的，
+//! 不是可选装饰。反代出站请求缺这一族时，请求形状与官方桌面端不一致。
+//!
+//! 这里只放无状态的纯函数，chat / refresh / 登录链路共用，避免三处各写一份
+//! 之后又漂移。
+
+use base64::Engine;
+use std::collections::HashMap;
+
+/// 32 位十六进制 trace id（W3C traceparent 的 trace-id）。
+pub fn trace_id() -> String {
+    format!("{:032x}", uuid::Uuid::new_v4().as_u128())
+}
+
+/// 16 位十六进制 span id。
+pub fn span_id() -> String {
+    let bytes = uuid::Uuid::new_v4();
+    let raw = bytes.as_bytes();
+    let mut out = String::with_capacity(16);
+    for b in raw.iter().take(8) {
+        out.push_str(&format!("{b:02x}"));
+    }
+    out
+}
+
+/// 官方 `injectOtelSpanHeaders` 的等价头族。
+///
+/// - `traceparent: 00-<32hex>-<16hex>-01`
+/// - `b3: <32hex>-<16hex>-1`
+/// - `X-B3-TraceId / X-B3-SpanId / X-B3-Sampled / X-Trace-ID`
+pub fn trace_headers() -> HashMap<String, String> {
+    let trace = trace_id();
+    let span = span_id();
+    let mut h = HashMap::new();
+    h.insert("traceparent".into(), format!("00-{trace}-{span}-01"));
+    h.insert("b3".into(), format!("{trace}-{span}-1"));
+    h.insert("X-B3-TraceId".into(), trace.clone());
+    h.insert("X-B3-SpanId".into(), span);
+    h.insert("X-B3-Sampled".into(), "1".into());
+    h.insert("X-Trace-ID".into(), trace);
+    h
+}
+
+/// 官方 `runIdentityHeaders()` 里的 `X-Userinfo`。
+///
+/// 官方把它定义为 base64(`{"uin": <uid>}`)，有企业信息时再补 `owner_uin`。
+/// 这里只写确实知道的 `uin`，不猜 `id_source` / `token_source` —— 官方代码里
+/// 这两个字段只在对应来源存在时才带上，编造反而会成为新的判据。
+pub fn userinfo_header(uid: &str) -> Option<String> {
+    if uid.trim().is_empty() {
+        return None;
+    }
+    let raw = serde_json::json!({ "uin": uid }).to_string();
+    Some(base64::engine::general_purpose::STANDARD.encode(raw.as_bytes()))
+}
+
+/// 官方 Linux 客户端在 `X-Device-Token-Error` 里报的原文。
+///
+/// 官方 Turing SDK 只编译了 darwin / win32，Linux 上 `requireConfiguredBinding()`
+/// 抛 `Turing SDK is only supported on desktop macOS and Windows (current
+/// platform: linux)`，再经 `extractErrorCode()` / `sanitizeTuringHeaderValue()`
+/// 截成 64 个可见 ASCII 字符。2026-12-22 对官方 WorkBuddy 5.11.8（Ubuntu）
+/// 真机抓包，chat 与第一方接口上带的就是这一串。
+pub const LINUX_DEVICE_TOKEN_ERROR: &str =
+    "Turing SDK is only supported on desktop macOS and Windows (curre";
+
+/// 官方 Linux 国内版客户端给第一方请求统一加的三个身份头（`client-identity.js`）。
+pub fn linux_client_identity_headers() -> HashMap<String, String> {
+    HashMap::from([
+        (
+            "X-Client-Version".to_string(),
+            crate::modules::edition::LINUX_CN_DESKTOP_VERSION.to_string(),
+        ),
+        ("X-Client-Platform".to_string(), "linux".to_string()),
+        ("X-Client-Product".to_string(), "WorkBuddy".to_string()),
+    ])
+}
+
+/// UUIDv7 形态的 id（48 位毫秒时间戳 + 随机位）。
+///
+/// 官方 agent-harness 的 `acp-connection-id` / 请求 id 都是 v7：同一时段生成的
+/// id 前缀相同（抓包里的 `01a299f4…`）。v4 随机 id 在形状上一眼可辨。
+pub fn uuid_v7() -> uuid::Uuid {
+    let ms = std::time::SystemTime::now()
+        .duration_since(std::time::UNIX_EPOCH)
+        .map(|d| d.as_millis() as u64)
+        .unwrap_or(0);
+    let mut bytes = *uuid::Uuid::new_v4().as_bytes();
+    let ts = ms.to_be_bytes();
+    bytes[..6].copy_from_slice(&ts[2..8]);
+    bytes[6] = (bytes[6] & 0x0f) | 0x70; // version 7
+    bytes[8] = (bytes[8] & 0x3f) | 0x80; // RFC 4122 variant
+    uuid::Uuid::from_bytes(bytes)
+}
+
+/// 32 位十六进制的 v7 id（官方 `X-Request-ID` / `X-Conversation-Message-ID` 的形态）。
+pub fn hex_v7() -> String {
+    uuid_v7().simple().to_string()
+}
+
+/// 官方 Linux CLI（agent-harness 2.176.0）模型请求上的 trace 头族。
+///
+/// 与 [`trace_headers`] 的区别：每次模型调用是会话 span 的子 span，带
+/// `X-B3-ParentSpanId`，`b3` 是四段式 `<trace>-<span>-1-<parent>`。
+pub fn trace_headers_with_parent(trace: &str, parent: &str) -> HashMap<String, String> {
+    let span = span_id();
+    let mut h = HashMap::new();
+    h.insert("traceparent".into(), format!("00-{trace}-{span}-01"));
+    h.insert("b3".into(), format!("{trace}-{span}-1-{parent}"));
+    h.insert("X-B3-TraceId".into(), trace.to_string());
+    h.insert("X-B3-ParentSpanId".into(), parent.to_string());
+    h.insert("X-B3-SpanId".into(), span);
+    h.insert("X-B3-Sampled".into(), "1".into());
+    h.insert("X-Trace-ID".into(), trace.to_string());
+    h
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn linux_device_token_error_matches_official_truncation() {
+        let full = "Turing SDK is only supported on desktop macOS and Windows (current platform: linux)";
+        let official: String = full.chars().take(64).collect();
+        assert_eq!(LINUX_DEVICE_TOKEN_ERROR, official.trim());
+        assert_eq!(LINUX_DEVICE_TOKEN_ERROR.len(), 64);
+    }
+
+    #[test]
+    fn uuid_v7_has_version_variant_and_time_prefix() {
+        let a = uuid_v7();
+        let b = uuid_v7();
+        assert_eq!(a.get_version_num(), 7);
+        assert_eq!(a.as_bytes()[8] & 0xc0, 0x80);
+        assert_ne!(a, b);
+        // 高 48 位是当前毫秒时间戳。
+        let mut ts = [0u8; 8];
+        ts[2..].copy_from_slice(&a.as_bytes()[..6]);
+        let now = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .unwrap()
+            .as_millis() as u64;
+        assert!(now.abs_diff(u64::from_be_bytes(ts)) < 5_000);
+        assert_eq!(hex_v7().len(), 32);
+    }
+
+    #[test]
+    fn parented_trace_headers_follow_b3_four_part_form() {
+        let trace = trace_id();
+        let parent = span_id();
+        let h = trace_headers_with_parent(&trace, &parent);
+        let span = &h["X-B3-SpanId"];
+        assert_eq!(h["b3"], format!("{trace}-{span}-1-{parent}"));
+        assert_eq!(h["traceparent"], format!("00-{trace}-{span}-01"));
+        assert_eq!(h["X-B3-ParentSpanId"], parent);
+        assert_eq!(h["X-Trace-ID"], trace);
+    }
+}

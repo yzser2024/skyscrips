@@ -1,1 +1,59 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCYWtlIG1hY09TLWxpa2Ugcm91bmRlZCBjb3JuZXJzIGludG8gV2luZG93cyBpY29uIGFzc2V0cy4KCm1hY09TIGFwcGxpZXMgYSBzcXVpcmNsZSBtYXNrIHRvIHNxdWFyZSBhcHAgaWNvbnMuIFdpbmRvd3Mgc2hvd3MgdGhlIGJpdG1hcCBhcy1pcywKc28gaWNvbi5pY28gYW5kIHRoZSBTdG9yZS9TdGFydC1tZW51IFNxdWFyZSoucG5nIGZpbGVzIG5lZWQgdHJhbnNwYXJlbnQgY29ybmVycy4KCkRvZXMgbm90IHRvdWNoIGljb24ucG5nIC8gaWNvbi5pY25zIC8gMzJ4MzIucG5nIC8gMTI4eDEyOC5wbmcgKG1hY09TICsgTGludXgpLgoiIiIKCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKZnJvbSBQSUwgaW1wb3J0IEltYWdlLCBJbWFnZURyYXcKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXSAvICJzcmMtdGF1cmkiIC8gImljb25zIgpSQURJVVNfUkFUSU8gPSAwLjIyMzcKV0lORE9XU19QTkdTID0gewogICAgIlNxdWFyZTMweDMwTG9nby5wbmciOiAzMCwKICAgICJTcXVhcmU0NHg0NExvZ28ucG5nIjogNDQsCiAgICAiU3F1YXJlNzF4NzFMb2dvLnBuZyI6IDcxLAogICAgIlNxdWFyZTg5eDg5TG9nby5wbmciOiA4OSwKICAgICJTcXVhcmUxMDd4MTA3TG9nby5wbmciOiAxMDcsCiAgICAiU3F1YXJlMTQyeDE0MkxvZ28ucG5nIjogMTQyLAogICAgIlNxdWFyZTE1MHgxNTBMb2dvLnBuZyI6IDE1MCwKICAgICJTcXVhcmUyODR4Mjg0TG9nby5wbmciOiAyODQsCiAgICAiU3F1YXJlMzEweDMxMExvZ28ucG5nIjogMzEwLAogICAgIlN0b3JlTG9nby5wbmciOiA1MCwKfQoKCmRlZiByb3VuZGVkKGltOiBJbWFnZS5JbWFnZSwgcmFkaXVzX3JhdGlvOiBmbG9hdCA9IFJBRElVU19SQVRJTykgLT4gSW1hZ2UuSW1hZ2U6CiAgICBpbSA9IGltLmNvbnZlcnQoIlJHQkEiKQogICAgdywgaCA9IGltLnNpemUKICAgIHNjYWxlID0gNAogICAgYmlnID0gaW0ucmVzaXplKCh3ICogc2NhbGUsIGggKiBzY2FsZSksIEltYWdlLlJlc2FtcGxpbmcuTEFOQ1pPUykKICAgIGJ3LCBiaCA9IGJpZy5zaXplCiAgICByYWRpdXMgPSBpbnQobWluKGJ3LCBiaCkgKiByYWRpdXNfcmF0aW8pCiAgICBtYXNrID0gSW1hZ2UubmV3KCJMIiwgKGJ3LCBiaCksIDApCiAgICBJbWFnZURyYXcuRHJhdyhtYXNrKS5yb3VuZGVkX3JlY3RhbmdsZSgoMCwgMCwgYncgLSAxLCBiaCAtIDEpLCByYWRpdXM9cmFkaXVzLCBmaWxsPTI1NSkKICAgIG1hc2sgPSBtYXNrLnJlc2l6ZSgodywgaCksIEltYWdlLlJlc2FtcGxpbmcuTEFOQ1pPUykKICAgIG91dCA9IGltLmNvcHkoKQogICAgb3V0LnB1dGFscGhhKG1hc2spCiAgICByZXR1cm4gb3V0CgoKZGVmIG1haW4oKSAtPiBOb25lOgogICAgc3JjID0gSW1hZ2Uub3BlbihST09UIC8gImljb24ucG5nIikuY29udmVydCgiUkdCQSIpCiAgICByb3VuZGVkX3NyYyA9IHJvdW5kZWQoc3JjKQogICAgcm91bmRlZF9zcmMuc2F2ZShST09UIC8gImljb24td2luZG93cy5wbmciLCAiUE5HIikKICAgIHJvdW5kZWRfc3JjLnNhdmUoCiAgICAgICAgUk9PVCAvICJpY29uLmljbyIsCiAgICAgICAgZm9ybWF0PSJJQ08iLAogICAgICAgIHNpemVzPVsoMTYsIDE2KSwgKDI0LCAyNCksICgzMiwgMzIpLCAoNDgsIDQ4KSwgKDY0LCA2NCksICgxMjgsIDEyOCksICgyNTYsIDI1NildLAogICAgKQogICAgZm9yIG5hbWUsIHNpemUgaW4gV0lORE9XU19QTkdTLml0ZW1zKCk6CiAgICAgICAgcm91bmRlZF9zcmMucmVzaXplKChzaXplLCBzaXplKSwgSW1hZ2UuUmVzYW1wbGluZy5MQU5DWk9TKS5zYXZlKFJPT1QgLyBuYW1lLCAiUE5HIikKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+"""Bake macOS-like rounded corners into Windows icon assets.
+
+macOS applies a squircle mask to square app icons. Windows shows the bitmap as-is,
+so icon.ico and the Store/Start-menu Square*.png files need transparent corners.
+
+Does not touch icon.png / icon.icns / 32x32.png / 128x128.png (macOS + Linux).
+"""
+
+from pathlib import Path
+
+from PIL import Image, ImageDraw
+
+ROOT = Path(__file__).resolve().parents[1] / "src-tauri" / "icons"
+RADIUS_RATIO = 0.2237
+WINDOWS_PNGS = {
+    "Square30x30Logo.png": 30,
+    "Square44x44Logo.png": 44,
+    "Square71x71Logo.png": 71,
+    "Square89x89Logo.png": 89,
+    "Square107x107Logo.png": 107,
+    "Square142x142Logo.png": 142,
+    "Square150x150Logo.png": 150,
+    "Square284x284Logo.png": 284,
+    "Square310x310Logo.png": 310,
+    "StoreLogo.png": 50,
+}
+
+
+def rounded(im: Image.Image, radius_ratio: float = RADIUS_RATIO) -> Image.Image:
+    im = im.convert("RGBA")
+    w, h = im.size
+    scale = 4
+    big = im.resize((w * scale, h * scale), Image.Resampling.LANCZOS)
+    bw, bh = big.size
+    radius = int(min(bw, bh) * radius_ratio)
+    mask = Image.new("L", (bw, bh), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, bw - 1, bh - 1), radius=radius, fill=255)
+    mask = mask.resize((w, h), Image.Resampling.LANCZOS)
+    out = im.copy()
+    out.putalpha(mask)
+    return out
+
+
+def main() -> None:
+    src = Image.open(ROOT / "icon.png").convert("RGBA")
+    rounded_src = rounded(src)
+    rounded_src.save(ROOT / "icon-windows.png", "PNG")
+    rounded_src.save(
+        ROOT / "icon.ico",
+        format="ICO",
+        sizes=[(16, 16), (24, 24), (32, 32), (48, 48), (64, 64), (128, 128), (256, 256)],
+    )
+    for name, size in WINDOWS_PNGS.items():
+        rounded_src.resize((size, size), Image.Resampling.LANCZOS).save(ROOT / name, "PNG")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,1 +1,40 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHsgbW9kdWxlOiB7IGZyZWVUb2tlbk1vZGVsQ2F0ZWdvcnksIGZyZWVUb2tlbkNhdGVnb3JpZXMgfSB9ID0gYXdhaXQgcnVubmVySW1wb3J0KCIuL3NyYy9saWIvZnJlZS10b2tlbi1jYXRlZ29yaWVzLnRzIiwgeyBjb25maWdGaWxlOiBmYWxzZSB9KTsKY29uc3QgbW9kZWwgPSAocHJvdmlkZXIsIHVwc3RyZWFtSWQsIG5hbWUgPSB1cHN0cmVhbUlkKSA9PiAoeyBpZDogYCR7cHJvdmlkZXJ9LyR7dXBzdHJlYW1JZH1gLCBwcm92aWRlciwgdXBzdHJlYW1JZCwgbmFtZSB9KTsKCnRlc3QoIm1vZGVsIGZhbWlsaWVzIGZvbGxvdyB0aGUgdXBzdHJlYW0gaWRlbnRpdHkgYWNyb3NzIGdhdGV3YXkgY2hhbm5lbHMiLCAoKSA9PiB7CiAgZm9yIChjb25zdCBwcm92aWRlciBvZiBbImtpbG8iLCAib3BlbnJvdXRlciIsICJudmlkaWEiLCAiZ3JvcSIsICJjZXJlYnJhcyJdKSB7CiAgICBhc3NlcnQuZXF1YWwoZnJlZVRva2VuTW9kZWxDYXRlZ29yeShtb2RlbChwcm92aWRlciwgImRlZXBzZWVrLWFpL2RlZXBzZWVrLXIxIikpLCAiZGVlcHNlZWsiKTsKICAgIGFzc2VydC5lcXVhbChmcmVlVG9rZW5Nb2RlbENhdGVnb3J5KG1vZGVsKHByb3ZpZGVyLCAicXdlbi9xd2VuMy1jb2RlciIpKSwgInF3ZW4iKTsKICAgIGFzc2VydC5lcXVhbChmcmVlVG9rZW5Nb2RlbENhdGVnb3J5KG1vZGVsKHByb3ZpZGVyLCAibWV0YS9sbGFtYS0zLjMtNzBiLWluc3RydWN0IikpLCAibGxhbWEiKTsKICB9CiAgYXNzZXJ0LmVxdWFsKGZyZWVUb2tlbk1vZGVsQ2F0ZWdvcnkobW9kZWwoIm52aWRpYSIsICJtZXRhL2xsYW1hLTMuMyIsICJOVklESUEgaG9zdGVkIExsYW1hIikpLCAibGxhbWEiKTsKICBhc3NlcnQuZXF1YWwoZnJlZVRva2VuTW9kZWxDYXRlZ29yeShtb2RlbCgia2lsbyIsICJxd2VuL3F3ZW4zIiwgIk5lbW90cm9uIGRpc3RpbGxhdGlvbiIpKSwgInF3ZW4iKTsKfSk7Cgp0ZXN0KCJyb3V0aW5nLCBmYW1pbHkgYWxpYXNlcywgYW5kIG9wYXF1ZSBtb2RlbCBJRHMgcmV0YWluIHVzYWJsZSBjYXRlZ29yaWVzIiwgKCkgPT4gewogIGZvciAoY29uc3QgW2lkLCBjYXRlZ29yeV0gb2YgWwogICAgWyJraWxvLWF1dG8vZnJlZSIsICJhdXRvIl0sIFsib3BlbnJvdXRlci9mcmVlIiwgImF1dG8iXSwKICAgIFsiei1haS9nbG0tNC43IiwgImdsbSJdLCBbIm1vb25zaG90YWkva2ltaS1rMiIsICJraW1pIl0sCiAgICBbIm1pc3RyYWxhaS9kZXZzdHJhbC1zbWFsbCIsICJtaXN0cmFsIl0sIFsibGlxdWlkL2xmbS0zIiwgImxpcXVpZCJdLAogICAgWyJudmlkaWEvbmVtb3Ryb24tMyIsICJudmlkaWEiXSwgWyJuZXctbGFiL25ldy1tb2RlbCIsICJvdGhlciJdLAogIF0pIGFzc2VydC5lcXVhbChmcmVlVG9rZW5Nb2RlbENhdGVnb3J5KG1vZGVsKCJraWxvIiwgaWQpKSwgY2F0ZWdvcnkpOwogIGFzc2VydC5lcXVhbChmcmVlVG9rZW5Nb2RlbENhdGVnb3J5KG1vZGVsKCJraWxvIiwgIm9wYXF1ZS0xMjMiLCAiRGVlcFNlZWs6IHJlYXNvbmluZyIpKSwgImRlZXBzZWVrIik7CiAgYXNzZXJ0LmVxdWFsKGZyZWVUb2tlbk1vZGVsQ2F0ZWdvcnkoeyAuLi5tb2RlbCgibnZpZGlhIiwgIm1ldGEvbGxhbWEtMy4zIiksIHVwc3RyZWFtSWQ6ICIiIH0pLCAibGxhbWEiKTsKfSk7Cgp0ZXN0KCJjYXRlZ29yeSBjb3VudHMgaW5jbHVkZSB1bmNvbmZpZ3VyZWQgY2hhbm5lbHMgYW5kIGFjY291bnQgZm9yIGV2ZXJ5IG1vZGVsIiwgKCkgPT4gewogIGNvbnN0IG1vZGVscyA9IFttb2RlbCgia2lsbyIsICJxd2VuL3F3ZW4zIiksIG1vZGVsKCJvcGVucm91dGVyIiwgInF3ZW4vcXdlbjMiKSwgbW9kZWwoIm52aWRpYSIsICJtZXRhL2xsYW1hLTMuMyIpLCBtb2RlbCgia2lsbyIsICJzdGVhbHRoL21vZGVsIildOwogIGNvbnN0IGJlZm9yZSA9IHN0cnVjdHVyZWRDbG9uZShtb2RlbHMpOwogIGNvbnN0IGNhdGVnb3JpZXMgPSBmcmVlVG9rZW5DYXRlZ29yaWVzKG1vZGVscyk7CiAgYXNzZXJ0LmVxdWFsKGNhdGVnb3JpZXMuZmluZChpdGVtID0+IGl0ZW0uaWQgPT09ICJxd2VuIikuY291bnQsIDIpOwogIGFzc2VydC5lcXVhbChjYXRlZ29yaWVzLmZpbmQoaXRlbSA9PiBpdGVtLmlkID09PSAibGxhbWEiKS5jb3VudCwgMSk7CiAgYXNzZXJ0LmVxdWFsKGNhdGVnb3JpZXMuZmluZChpdGVtID0+IGl0ZW0uaWQgPT09ICJvdGhlciIpLmNvdW50LCAxKTsKICBhc3NlcnQuZXF1YWwoY2F0ZWdvcmllcy5yZWR1Y2UoKHN1bSwgaXRlbSkgPT4gc3VtICsgaXRlbS5jb3VudCwgMCksIG1vZGVscy5sZW5ndGgpOwogIGFzc2VydC5kZWVwRXF1YWwoZnJlZVRva2VuQ2F0ZWdvcmllcyhbLi4ubW9kZWxzXS5yZXZlcnNlKCkpLCBjYXRlZ29yaWVzKTsKICBhc3NlcnQuZGVlcEVxdWFsKG1vZGVscywgYmVmb3JlKTsKICBhc3NlcnQuZGVlcEVxdWFsKGZyZWVUb2tlbkNhdGVnb3JpZXMoW10pLCBbXSk7Cn0pOwo=
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const { module: { freeTokenModelCategory, freeTokenCategories } } = await runnerImport("./src/lib/free-token-categories.ts", { configFile: false });
+const model = (provider, upstreamId, name = upstreamId) => ({ id: `${provider}/${upstreamId}`, provider, upstreamId, name });
+
+test("model families follow the upstream identity across gateway channels", () => {
+  for (const provider of ["kilo", "openrouter", "nvidia", "groq", "cerebras"]) {
+    assert.equal(freeTokenModelCategory(model(provider, "deepseek-ai/deepseek-r1")), "deepseek");
+    assert.equal(freeTokenModelCategory(model(provider, "qwen/qwen3-coder")), "qwen");
+    assert.equal(freeTokenModelCategory(model(provider, "meta/llama-3.3-70b-instruct")), "llama");
+  }
+  assert.equal(freeTokenModelCategory(model("nvidia", "meta/llama-3.3", "NVIDIA hosted Llama")), "llama");
+  assert.equal(freeTokenModelCategory(model("kilo", "qwen/qwen3", "Nemotron distillation")), "qwen");
+});
+
+test("routing, family aliases, and opaque model IDs retain usable categories", () => {
+  for (const [id, category] of [
+    ["kilo-auto/free", "auto"], ["openrouter/free", "auto"],
+    ["z-ai/glm-4.7", "glm"], ["moonshotai/kimi-k2", "kimi"],
+    ["mistralai/devstral-small", "mistral"], ["liquid/lfm-3", "liquid"],
+    ["nvidia/nemotron-3", "nvidia"], ["new-lab/new-model", "other"],
+  ]) assert.equal(freeTokenModelCategory(model("kilo", id)), category);
+  assert.equal(freeTokenModelCategory(model("kilo", "opaque-123", "DeepSeek: reasoning")), "deepseek");
+  assert.equal(freeTokenModelCategory({ ...model("nvidia", "meta/llama-3.3"), upstreamId: "" }), "llama");
+});
+
+test("category counts include unconfigured channels and account for every model", () => {
+  const models = [model("kilo", "qwen/qwen3"), model("openrouter", "qwen/qwen3"), model("nvidia", "meta/llama-3.3"), model("kilo", "stealth/model")];
+  const before = structuredClone(models);
+  const categories = freeTokenCategories(models);
+  assert.equal(categories.find(item => item.id === "qwen").count, 2);
+  assert.equal(categories.find(item => item.id === "llama").count, 1);
+  assert.equal(categories.find(item => item.id === "other").count, 1);
+  assert.equal(categories.reduce((sum, item) => sum + item.count, 0), models.length);
+  assert.deepEqual(freeTokenCategories([...models].reverse()), categories);
+  assert.deepEqual(models, before);
+  assert.deepEqual(freeTokenCategories([]), []);
+});

@@ -1,1 +1,41 @@
-aHRtbFtkYXRhLWRlc2t0b3AtcGV0XSwgaHRtbFtkYXRhLWRlc2t0b3AtcGV0XSBib2R5IHsKICBiYWNrZ3JvdW5kOiB0cmFuc3BhcmVudDsKICBtaW4td2lkdGg6IDA7Cn0KaHRtbFtkYXRhLWRlc2t0b3AtcGV0XSB7IG92ZXJmbG93OiBoaWRkZW47IH0KLmNvbWV0LWRhc2hib2FyZCB7IGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWJvcmRlcik7IGJvcmRlci1yYWRpdXM6IDIycHg7IGJhY2tncm91bmQ6IHZhcigtLWNhcmQpOyBjb2xvcjogdmFyKC0tY2FyZC1mb3JlZ3JvdW5kKTsgb3ZlcmZsb3c6IGhpZGRlbjsgfQouY29tZXQtcGV0LWhlYWRpbmcgeyBwb3NpdGlvbjogYWJzb2x1dGU7IHotaW5kZXg6IDI7IHRvcDogMTBweDsgbGVmdDogMTRweDsgcmlnaHQ6IDEwcHg7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGp1c3RpZnktY29udGVudDogc3BhY2UtYmV0d2VlbjsgZm9udC1zaXplOiAxMnB4OyBmb250LXdlaWdodDogNjAwOyBwb2ludGVyLWV2ZW50czogbm9uZTsgfQouY29tZXQtcGV0LWhlYWRpbmcgc21hbGwgeyBtYXJnaW4tbGVmdDogNHB4OyBjb2xvcjogdmFyKC0tbXV0ZWQtZm9yZWdyb3VuZCk7IGZvbnQtc2l6ZTogMTBweDsgZm9udC13ZWlnaHQ6IDQwMDsgfQouY29tZXQtcGV0LWhlYWRpbmcgYnV0dG9uIHsgcG9pbnRlci1ldmVudHM6IGF1dG87IHBhZGRpbmc6IDVweDsgYm9yZGVyLXJhZGl1czogOHB4OyBiYWNrZ3JvdW5kOiB2YXIoLS1tdXRlZCk7IGN1cnNvcjogcG9pbnRlcjsgfQouY29tZXQtdXNhZ2UgeyBoZWlnaHQ6IDIyNHB4OyBib3JkZXItdG9wOiAxcHggc29saWQgdmFyKC0tYm9yZGVyKTsgcGFkZGluZzogMTBweCAxNHB4OyB9Ci5jb21ldC1hZ2VudC1ub3RpY2UgeyBwb3NpdGlvbjogYWJzb2x1dGU7IHotaW5kZXg6IDM7IGJvdHRvbTogNHB4OyBsZWZ0OiA2cHg7IHJpZ2h0OiA2cHg7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBzdGFydDsganVzdGlmeS1jb250ZW50OiBzcGFjZS1iZXR3ZWVuOyBnYXA6IDRweDsgcGFkZGluZzogOHB4OyBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1ib3JkZXIpOyBib3JkZXItcmFkaXVzOiAxMnB4OyBiYWNrZ3JvdW5kOiB2YXIoLS1wb3BvdmVyKTsgY29sb3I6IHZhcigtLXBvcG92ZXItZm9yZWdyb3VuZCk7IGJveC1zaGFkb3c6IDAgM3B4IDEycHggIzAwMDE7IGZvbnQtc2l6ZTogMTBweDsgbGluZS1oZWlnaHQ6IDEuNTsgfQouY29tZXQtYWdlbnQtbm90aWNlIHN0cm9uZyB7IGZvbnQtd2VpZ2h0OiA2MDA7IG92ZXJmbG93LXdyYXA6IGFueXdoZXJlOyB9Ci5jb21ldC1hZ2VudC1ub3RpY2UgcCB7IGNvbG9yOiB2YXIoLS1tdXRlZC1mb3JlZ3JvdW5kKTsgfQouY29tZXQtYWdlbnQtbm90aWNlIGJ1dHRvbiB7IGN1cnNvcjogcG9pbnRlcjsgcGFkZGluZzogM3B4OyB9Ci5jb21ldC1hZ2VudC1lcnJvciB7IGJvcmRlci1jb2xvcjogdmFyKC0tZGVzdHJ1Y3RpdmUpOyB9Ci5jb21ldC1kYXNoYm9hcmQgYnV0dG9uOmZvY3VzLXZpc2libGUsIC5jb21ldC1hZ2VudC1ub3RpY2UgYnV0dG9uOmZvY3VzLXZpc2libGUgeyBvdXRsaW5lOiAycHggc29saWQgdmFyKC0tcmluZyk7IG91dGxpbmUtb2Zmc2V0OiAtMnB4OyB9CkBtZWRpYSAocHJlZmVycy1yZWR1Y2VkLW1vdGlvbjogcmVkdWNlKSB7IGh0bWxbZGF0YS1kZXNrdG9wLXBldF0gOmlzKC5jb21ldC1sb3ZlLCAuY29tZXQtaG9wLCAuY29tZXQtdGFpbCkgeyBhbmltYXRpb246IG5vbmU7IH0gfQoKLnBldC1hY3Rpb25zIGJ1dHRvbiB7CiAgZGlzcGxheTogZmxleDsKICB3aWR0aDogMTAwJTsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGdhcDogNnB4OwogIHBhZGRpbmc6IDdweCA2cHg7CiAgYm9yZGVyLXJhZGl1czogN3B4OwogIGN1cnNvcjogcG9pbnRlcjsKfQoucGV0LWFjdGlvbnMgYnV0dG9uIHN2ZyB7IHdpZHRoOiAxNHB4OyBoZWlnaHQ6IDE0cHg7IGZsZXgtc2hyaW5rOiAwOyB9Ci5wZXQtYWN0aW9ucyBidXR0b246Zm9jdXMtdmlzaWJsZSB7IG91dGxpbmU6IDJweCBzb2xpZCB2YXIoLS1yaW5nKTsgfQouY29tZXQtbWVudS1jb21wYWN0IHsgZGlzcGxheTogZ3JpZDsgZ3JpZC10ZW1wbGF0ZS1jb2x1bW5zOiByZXBlYXQoMiwgbWlubWF4KDAsIDFmcikpOyBnYXA6IDJweDsgfQouY29tZXQtbWVudS1jb21wYWN0ID4gcCB7IGdyaWQtY29sdW1uOiAxIC8gLTE7IHBhZGRpbmc6IDJweDsgZm9udC1zaXplOiAxMHB4OyB9Ci5jb21ldC1tZW51LWNvbXBhY3QgPiBwID4gc3BhbiB7IG1pbi13aWR0aDogMDsgb3ZlcmZsb3c6IGhpZGRlbjsgdGV4dC1vdmVyZmxvdzogZWxsaXBzaXM7IHdoaXRlLXNwYWNlOiBub3dyYXA7IH0KLmNvbWV0LW1lbnUtY29tcGFjdCBidXR0b24geyBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsgbWluLWhlaWdodDogMjZweDsgcGFkZGluZzogNXB4OyB9Ci5wZXQtYWN0aW9ucyAuY29tZXQtbWVudS1zbGVlcCB7IHdpZHRoOiAyNHB4OyBtaW4taGVpZ2h0OiAyMnB4OyBwYWRkaW5nOiAzcHg7IGp1c3RpZnktY29udGVudDogY2VudGVyOyBmbGV4LXNocmluazogMDsgfQpbZGF0YS1yZWR1Y2VkLW1vdGlvbl0gOmlzKC5jb21ldC1sb3ZlLCAuY29tZXQtYWdlbnQtbm90aWNlKSB7IGFuaW1hdGlvbjogbm9uZTsgfQpAbWVkaWEgKGhvdmVyOiBob3ZlcikgYW5kIChwb2ludGVyOiBmaW5lKSB7CiAgLnBldC1hY3Rpb25zIGJ1dHRvbjpob3ZlciB7IGJhY2tncm91bmQ6IHZhcigtLWFjY2VudCk7IH0KfQpodG1sW2RhdGEtZGVza3RvcC1wZXRdW2RhdGEtdWktaW5wdXQ9ImtleWJvYXJkIl0gOmlzKC5jb21ldC1sb3ZlLCAuY29tZXQtaG9wLCAuY29tZXQtdGFpbCkgewogIGFuaW1hdGlvbjogbm9uZTsKfQo=
+html[data-desktop-pet], html[data-desktop-pet] body {
+  background: transparent;
+  min-width: 0;
+}
+html[data-desktop-pet] { overflow: hidden; }
+.comet-dashboard { border: 1px solid var(--border); border-radius: 22px; background: var(--card); color: var(--card-foreground); overflow: hidden; }
+.comet-pet-heading { position: absolute; z-index: 2; top: 10px; left: 14px; right: 10px; display: flex; align-items: center; justify-content: space-between; font-size: 12px; font-weight: 600; pointer-events: none; }
+.comet-pet-heading small { margin-left: 4px; color: var(--muted-foreground); font-size: 10px; font-weight: 400; }
+.comet-pet-heading button { pointer-events: auto; padding: 5px; border-radius: 8px; background: var(--muted); cursor: pointer; }
+.comet-usage { height: 224px; border-top: 1px solid var(--border); padding: 10px 14px; }
+.comet-agent-notice { position: absolute; z-index: 3; bottom: 4px; left: 6px; right: 6px; display: flex; align-items: start; justify-content: space-between; gap: 4px; padding: 8px; border: 1px solid var(--border); border-radius: 12px; background: var(--popover); color: var(--popover-foreground); box-shadow: 0 3px 12px #0001; font-size: 10px; line-height: 1.5; }
+.comet-agent-notice strong { font-weight: 600; overflow-wrap: anywhere; }
+.comet-agent-notice p { color: var(--muted-foreground); }
+.comet-agent-notice button { cursor: pointer; padding: 3px; }
+.comet-agent-error { border-color: var(--destructive); }
+.comet-dashboard button:focus-visible, .comet-agent-notice button:focus-visible { outline: 2px solid var(--ring); outline-offset: -2px; }
+@media (prefers-reduced-motion: reduce) { html[data-desktop-pet] :is(.comet-love, .comet-hop, .comet-tail) { animation: none; } }
+
+.pet-actions button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 6px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.pet-actions button svg { width: 14px; height: 14px; flex-shrink: 0; }
+.pet-actions button:focus-visible { outline: 2px solid var(--ring); }
+.comet-menu-compact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; }
+.comet-menu-compact > p { grid-column: 1 / -1; padding: 2px; font-size: 10px; }
+.comet-menu-compact > p > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.comet-menu-compact button { justify-content: center; min-height: 26px; padding: 5px; }
+.pet-actions .comet-menu-sleep { width: 24px; min-height: 22px; padding: 3px; justify-content: center; flex-shrink: 0; }
+[data-reduced-motion] :is(.comet-love, .comet-agent-notice) { animation: none; }
+@media (hover: hover) and (pointer: fine) {
+  .pet-actions button:hover { background: var(--accent); }
+}
+html[data-desktop-pet][data-ui-input="keyboard"] :is(.comet-love, .comet-hop, .comet-tail) {
+  animation: none;
+}

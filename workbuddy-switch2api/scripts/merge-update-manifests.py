@@ -1,1 +1,278 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJNZXJnZSBwZXItcGxhdGZvcm0gdXBkYXRlciBKU09OIGZpbGVzIGludG8gbGF0ZXN0Lmpzb24uCgpBbHNvOgotIGZpbGxzIGV2ZXJ5IG1hbmlmZXN0J3Mgbm90ZXMgZnJvbSBkb2NzL3JlbGVhc2VzLzx2ZXJzaW9uPi5tZAotIGNvcGllcyBsYXRlc3QtbWFjb3MtKi5qc29uIHRvIGxhdGVzdC1kYXJ3aW4tKi5qc29uIChUYXVyaSB7e3RhcmdldH19PWRhcndpbikKLSBpbmplY3RzIHdpbmRvd3MtKiBwbGF0Zm9ybSBlbnRyaWVzIGludG8gbGF0ZXN0LW1hY29zLXg4Nl82NC5qc29uIHNvIGFscmVhZHkKICBpbnN0YWxsZWQgV2luZG93cyBhcHBzICh3aGljaCBzdGlsbCByZXF1ZXN0IHRoZSBtYWNPUyBJbnRlbCBtYW5pZmVzdCkgY2FuCiAgZmluZCB3aW5kb3dzLXg4Nl82NC1uc2lzIC8gd2luZG93cy14ODZfNjQuCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBqc29uCmltcG9ydCBzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgoKZGVmIGxvYWRfbWFuaWZlc3RzKGRpcmVjdG9yeTogUGF0aCkgLT4gbGlzdFt0dXBsZVtQYXRoLCBkaWN0XV06CiAgICBpdGVtczogbGlzdFt0dXBsZVtQYXRoLCBkaWN0XV0gPSBbXQogICAgZm9yIHBhdGggaW4gc29ydGVkKGRpcmVjdG9yeS5nbG9iKCJsYXRlc3QqLmpzb24iKSk6CiAgICAgICAgaWYgcGF0aC5uYW1lID09ICJsYXRlc3QuanNvbiI6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgdHJ5OgogICAgICAgICAgICBkYXRhID0ganNvbi5sb2FkcyhwYXRoLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgICAgICBleGNlcHQgKE9TRXJyb3IsIGpzb24uSlNPTkRlY29kZUVycm9yKSBhcyBleGM6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiLml6Dms5Xor7vlj5bmm7TmlrDmuIXljZUge3BhdGh9OiB7ZXhjfSIpIGZyb20gZXhjCiAgICAgICAgaWYgbm90IGlzaW5zdGFuY2UoZGF0YSwgZGljdCk6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiLmm7TmlrDmuIXljZXlv4XpobvkuLogSlNPTiDlr7nosaE6IHtwYXRofSIpCiAgICAgICAgaXRlbXMuYXBwZW5kKChwYXRoLCBkYXRhKSkKICAgIHJldHVybiBpdGVtcwoKCmRlZiBtZXJnZV9tYW5pZmVzdHMoaXRlbXM6IGxpc3RbdHVwbGVbUGF0aCwgZGljdF1dKSAtPiBkaWN0IHwgTm9uZToKICAgIGlmIG5vdCBpdGVtczoKICAgICAgICByZXR1cm4gTm9uZQogICAgbWVyZ2VkOiBkaWN0ID0gewogICAgICAgICJ2ZXJzaW9uIjogIiIsCiAgICAgICAgIm5vdGVzIjogIiIsCiAgICAgICAgInB1Yl9kYXRlIjogIiIsCiAgICAgICAgInBsYXRmb3JtcyI6IHt9LAogICAgfQogICAgZm9yIF8sIGRhdGEgaW4gaXRlbXM6CiAgICAgICAgdmVyc2lvbiA9IHN0cihkYXRhLmdldCgidmVyc2lvbiIpIG9yICIiKS5zdHJpcCgpCiAgICAgICAgaWYgdmVyc2lvbjoKICAgICAgICAgICAgbWVyZ2VkWyJ2ZXJzaW9uIl0gPSB2ZXJzaW9uCiAgICAgICAgbm90ZXMgPSBkYXRhLmdldCgibm90ZXMiKQogICAgICAgIGlmIGlzaW5zdGFuY2Uobm90ZXMsIHN0cikgYW5kIG5vdGVzOgogICAgICAgICAgICBtZXJnZWRbIm5vdGVzIl0gPSBub3RlcwogICAgICAgIHB1Yl9kYXRlID0gc3RyKGRhdGEuZ2V0KCJwdWJfZGF0ZSIpIG9yICIiKQogICAgICAgIGlmIHB1Yl9kYXRlID4gc3RyKG1lcmdlZC5nZXQoInB1Yl9kYXRlIikgb3IgIiIpOgogICAgICAgICAgICBtZXJnZWRbInB1Yl9kYXRlIl0gPSBwdWJfZGF0ZQogICAgICAgIHBsYXRmb3JtcyA9IGRhdGEuZ2V0KCJwbGF0Zm9ybXMiKQogICAgICAgIGlmIGlzaW5zdGFuY2UocGxhdGZvcm1zLCBkaWN0KToKICAgICAgICAgICAgbWVyZ2VkWyJwbGF0Zm9ybXMiXS51cGRhdGUocGxhdGZvcm1zKQogICAgaWYgbm90IG1lcmdlZFsidmVyc2lvbiJdIG9yIG5vdCBtZXJnZWRbInBsYXRmb3JtcyJdOgogICAgICAgIHJldHVybiBOb25lCiAgICByZXR1cm4gbWVyZ2VkCgoKZGVmIGluamVjdF93aW5kb3dzX2ludG9fbWFjb3NfaW50ZWwoZGlyZWN0b3J5OiBQYXRoLCBtZXJnZWQ6IGRpY3QpIC0+IE5vbmU6CiAgICBtYWNvc19pbnRlbCA9IGRpcmVjdG9yeSAvICJsYXRlc3QtbWFjb3MteDg2XzY0Lmpzb24iCiAgICBpZiBub3QgbWFjb3NfaW50ZWwuaXNfZmlsZSgpOgogICAgICAgIHJldHVybgogICAgdHJ5OgogICAgICAgIGRhdGEgPSBqc29uLmxvYWRzKG1hY29zX2ludGVsLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgIGV4Y2VwdCAoT1NFcnJvciwganNvbi5KU09ORGVjb2RlRXJyb3IpOgogICAgICAgIHJldHVybgogICAgaWYgbm90IGlzaW5zdGFuY2UoZGF0YSwgZGljdCk6CiAgICAgICAgcmV0dXJuCiAgICBwbGF0Zm9ybXMgPSBkYXRhLnNldGRlZmF1bHQoInBsYXRmb3JtcyIsIHt9KQogICAgaWYgbm90IGlzaW5zdGFuY2UocGxhdGZvcm1zLCBkaWN0KToKICAgICAgICByZXR1cm4KICAgIGNoYW5nZWQgPSBGYWxzZQogICAgZm9yIGtleSwgdmFsdWUgaW4gbWVyZ2VkLmdldCgicGxhdGZvcm1zIiwge30pLml0ZW1zKCk6CiAgICAgICAgaWYgc3RyKGtleSkuc3RhcnRzd2l0aCgid2luZG93cy0iKSBhbmQgcGxhdGZvcm1zLmdldChrZXkpICE9IHZhbHVlOgogICAgICAgICAgICBwbGF0Zm9ybXNba2V5XSA9IHZhbHVlCiAgICAgICAgICAgIGNoYW5nZWQgPSBUcnVlCiAgICBpZiBjaGFuZ2VkOgogICAgICAgIG1hY29zX2ludGVsLndyaXRlX3RleHQoanNvbi5kdW1wcyhkYXRhLCBpbmRlbnQ9MiwgZW5zdXJlX2FzY2lpPUZhbHNlKSArICJcbiIsIGVuY29kaW5nPSJ1dGYtOCIpCgoKZGVmIGNvcHlfbWFjb3NfdG9fZGFyd2luKGRpcmVjdG9yeTogUGF0aCkgLT4gTm9uZToKICAgIGZvciBtYWNvc19wYXRoIGluIGRpcmVjdG9yeS5nbG9iKCJsYXRlc3QtbWFjb3MtKi5qc29uIik6CiAgICAgICAgc3VmZml4ID0gbWFjb3NfcGF0aC5uYW1lW2xlbigibGF0ZXN0LW1hY29zLSIpIDpdCiAgICAgICAgZGFyd2luX3BhdGggPSBkaXJlY3RvcnkgLyBmImxhdGVzdC1kYXJ3aW4te3N1ZmZpeH0iCiAgICAgICAgZGFyd2luX3BhdGgud3JpdGVfYnl0ZXMobWFjb3NfcGF0aC5yZWFkX2J5dGVzKCkpCgoKZGVmIHJlYWRfcmVsZWFzZV9ub3Rlcyh2ZXJzaW9uOiBzdHIsIG5vdGVzX2RpcmVjdG9yeTogUGF0aCB8IE5vbmUgPSBOb25lKSAtPiBzdHI6CiAgICBpZiBub3QgdmVyc2lvbiBvciBhbnkoY2hhciBpbiB2ZXJzaW9uIGZvciBjaGFyIGluICgiLyIsICJcXCIsICJcMCIpKToKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYi5peg5pWI5Y+R5biD54mI5pysOiB7dmVyc2lvbiFyfSIpCiAgICBpZiBub3Rlc19kaXJlY3RvcnkgaXMgTm9uZToKICAgICAgICBub3Rlc19kaXJlY3RvcnkgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXSAvICJkb2NzIiAvICJyZWxlYXNlcyIKICAgIHBhdGggPSBub3Rlc19kaXJlY3RvcnkgLyBmInt2ZXJzaW9ufS5tZCIKICAgIG5vdGVzID0gcGF0aC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikKICAgIGlmIG5vdCBub3Rlcy5zdHJpcCgpOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiLlj5HluIPor7TmmI7kuI3og73kuLrnqbo6IHtwYXRofSIpCiAgICByZXR1cm4gbm90ZXMKCgpkZWYgbWVyZ2VfZGlyZWN0b3J5KAogICAgZGlyZWN0b3J5OiBQYXRoLAogICAgbm90ZXNfZGlyZWN0b3J5OiBQYXRoIHwgTm9uZSA9IE5vbmUsCiAgICBleHBlY3RlZF92ZXJzaW9uOiBzdHIgfCBOb25lID0gTm9uZSwKKSAtPiBQYXRoIHwgTm9uZToKICAgIGl0ZW1zID0gbG9hZF9tYW5pZmVzdHMoZGlyZWN0b3J5KQogICAgaWYgbm90IGl0ZW1zOgogICAgICAgIHJldHVybiBOb25lCiAgICB2ZXJzaW9ucyA9IHtzdHIoZGF0YS5nZXQoInZlcnNpb24iKSBvciAiIikuc3RyaXAoKSBmb3IgXywgZGF0YSBpbiBpdGVtc30KICAgIGlmIGxlbih2ZXJzaW9ucykgIT0gMSBvciAiIiBpbiB2ZXJzaW9uczoKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYi5pu05paw5riF5Y2V54mI5pys5LiN5LiA6Ie05oiW5Li656m6OiB7c29ydGVkKHZlcnNpb25zKX0iKQogICAgbWVyZ2VkID0gbWVyZ2VfbWFuaWZlc3RzKGl0ZW1zKQogICAgaWYgbWVyZ2VkIGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHZlcnNpb24gPSBtZXJnZWRbInZlcnNpb24iXQogICAgaWYgZXhwZWN0ZWRfdmVyc2lvbiBpcyBub3QgTm9uZSBhbmQgdmVyc2lvbiAhPSBleHBlY3RlZF92ZXJzaW9uOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiLmm7TmlrDmuIXljZXniYjmnKwge3ZlcnNpb259IOS4juWPkeW4g+eJiOacrCB7ZXhwZWN0ZWRfdmVyc2lvbn0g5LiN5LiA6Ie0IikKICAgIG5vdGVzID0gcmVhZF9yZWxlYXNlX25vdGVzKHZlcnNpb24sIG5vdGVzX2RpcmVjdG9yeSkKICAgICMg5YWI5a6M5oiQ5qCh6aqM77yM5YaN5ZCM5pe25pu05paw5bmz5Y+w5riF5Y2V44CB5YW85a655Yir5ZCN5ZKM6IGa5ZCI5riF5Y2V44CCCiAgICBmb3IgcGF0aCwgZGF0YSBpbiBpdGVtczoKICAgICAgICBkYXRhWyJub3RlcyJdID0gbm90ZXMKICAgICAgICBwYXRoLndyaXRlX3RleHQoanNvbi5kdW1wcyhkYXRhLCBpbmRlbnQ9MiwgZW5zdXJlX2FzY2lpPUZhbHNlKSArICJcbiIsIGVuY29kaW5nPSJ1dGYtOCIpCiAgICBtZXJnZWRbIm5vdGVzIl0gPSBub3RlcwogICAgbGF0ZXN0ID0gZGlyZWN0b3J5IC8gImxhdGVzdC5qc29uIgogICAgbGF0ZXN0LndyaXRlX3RleHQoanNvbi5kdW1wcyhtZXJnZWQsIGluZGVudD0yLCBlbnN1cmVfYXNjaWk9RmFsc2UpICsgIlxuIiwgZW5jb2Rpbmc9InV0Zi04IikKICAgIGluamVjdF93aW5kb3dzX2ludG9fbWFjb3NfaW50ZWwoZGlyZWN0b3J5LCBtZXJnZWQpCiAgICBjb3B5X21hY29zX3RvX2RhcndpbihkaXJlY3RvcnkpCiAgICByZXR1cm4gbGF0ZXN0CgoKZGVmIF9zZWxmX3Rlc3QoKSAtPiBOb25lOgogICAgaW1wb3J0IHRlbXBmaWxlCgogICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyByYXc6CiAgICAgICAgcm9vdCA9IFBhdGgocmF3KQogICAgICAgIG5vdGVzX2RpcmVjdG9yeSA9IHJvb3QgLyAicmVsZWFzZS1ub3RlcyIKICAgICAgICBub3Rlc19kaXJlY3RvcnkubWtkaXIoKQogICAgICAgIG5vdGVzX2ZpbGUgPSBub3Rlc19kaXJlY3RvcnkgLyAiMC4xLjE5Lm1kIgogICAgICAgIG5vdGVzID0gIiMjIOabtOaWsOWGheWuuVxuXG4tIOaUr+aMgeafpeeci+eJiOacrOivtOaYjuOAglxuIgogICAgICAgIG5vdGVzX2ZpbGUud3JpdGVfdGV4dChub3RlcywgZW5jb2Rpbmc9InV0Zi04IikKICAgICAgICAocm9vdCAvICJsYXRlc3QtbWFjb3MtYWFyY2g2NC5qc29uIikud3JpdGVfdGV4dCgKICAgICAgICAgICAganNvbi5kdW1wcygKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAidmVyc2lvbiI6ICIwLjEuMTkiLAogICAgICAgICAgICAgICAgICAgICJub3RlcyI6ICIiLAogICAgICAgICAgICAgICAgICAgICJwdWJfZGF0ZSI6ICIyMDI2LTA4LTIxVDAwOjAwOjAwWiIsCiAgICAgICAgICAgICAgICAgICAgInBsYXRmb3JtcyI6IHsKICAgICAgICAgICAgICAgICAgICAgICAgImRhcndpbi1hYXJjaDY0IjogewogICAgICAgICAgICAgICAgICAgICAgICAgICAgInNpZ25hdHVyZSI6ICJtYWMtYXJtIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJ1cmwiOiAiaHR0cHM6Ly9leGFtcGxlL21hYy1hcm0uYXBwLnRhci5neiIsCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApLAogICAgICAgICAgICBlbmNvZGluZz0idXRmLTgiLAogICAgICAgICkKICAgICAgICAocm9vdCAvICJsYXRlc3QtbWFjb3MteDg2XzY0Lmpzb24iKS53cml0ZV90ZXh0KAogICAgICAgICAgICBqc29uLmR1bXBzKAogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICJ2ZXJzaW9uIjogIjAuMS4xOSIsCiAgICAgICAgICAgICAgICAgICAgIm5vdGVzIjogInN0YWxlIGdlbmVyYXRlZCBub3RlcyIsCiAgICAgICAgICAgICAgICAgICAgInB1Yl9kYXRlIjogIjIwMjYtMDgtMjFUMDA6MDA6MDFaIiwKICAgICAgICAgICAgICAgICAgICAicGxhdGZvcm1zIjogewogICAgICAgICAgICAgICAgICAgICAgICAiZGFyd2luLXg4Nl82NCI6IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJzaWduYXR1cmUiOiAibWFjLWludGVsIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJ1cmwiOiAiaHR0cHM6Ly9leGFtcGxlL21hYy1pbnRlbC5hcHAudGFyLmd6IiwKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICksCiAgICAgICAgICAgIGVuY29kaW5nPSJ1dGYtOCIsCiAgICAgICAgKQogICAgICAgIChyb290IC8gImxhdGVzdC13aW5kb3dzLXg4Nl82NC5qc29uIikud3JpdGVfdGV4dCgKICAgICAgICAgICAganNvbi5kdW1wcygKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAidmVyc2lvbiI6ICIwLjEuMTkiLAogICAgICAgICAgICAgICAgICAgICJub3RlcyI6ICIiLAogICAgICAgICAgICAgICAgICAgICJwdWJfZGF0ZSI6ICIyMDI2LTA4LTIxVDAwOjAwOjAyWiIsCiAgICAgICAgICAgICAgICAgICAgInBsYXRmb3JtcyI6IHsKICAgICAgICAgICAgICAgICAgICAgICAgIndpbmRvd3MteDg2XzY0LW5zaXMiOiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAic2lnbmF0dXJlIjogIndpbiIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAidXJsIjogImh0dHBzOi8vZXhhbXBsZS93aW4tc2V0dXAuZXhlIiwKICAgICAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICAgICAgIndpbmRvd3MteDg2XzY0IjogewogICAgICAgICAgICAgICAgICAgICAgICAgICAgInNpZ25hdHVyZSI6ICJ3aW4iLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgInVybCI6ICJodHRwczovL2V4YW1wbGUvd2luLXNldHVwLmV4ZSIsCiAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKSwKICAgICAgICAgICAgZW5jb2Rpbmc9InV0Zi04IiwKICAgICAgICApCiAgICAgICAgbGF0ZXN0ID0gbWVyZ2VfZGlyZWN0b3J5KHJvb3QsIG5vdGVzX2RpcmVjdG9yeSwgZXhwZWN0ZWRfdmVyc2lvbj0iMC4xLjE5IikKICAgICAgICBhc3NlcnQgbGF0ZXN0IGlzIG5vdCBOb25lCiAgICAgICAgbWVyZ2VkID0ganNvbi5sb2FkcyhsYXRlc3QucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQogICAgICAgIGFzc2VydCBtZXJnZWRbInZlcnNpb24iXSA9PSAiMC4xLjE5IgogICAgICAgIGFzc2VydCBzZXQobWVyZ2VkWyJwbGF0Zm9ybXMiXSkgPT0gewogICAgICAgICAgICAiZGFyd2luLWFhcmNoNjQiLAogICAgICAgICAgICAiZGFyd2luLXg4Nl82NCIsCiAgICAgICAgICAgICJ3aW5kb3dzLXg4Nl82NC1uc2lzIiwKICAgICAgICAgICAgIndpbmRvd3MteDg2XzY0IiwKICAgICAgICB9CiAgICAgICAgbWFjb3NfaW50ZWwgPSBqc29uLmxvYWRzKChyb290IC8gImxhdGVzdC1tYWNvcy14ODZfNjQuanNvbiIpLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgICAgICBhc3NlcnQgIndpbmRvd3MteDg2XzY0LW5zaXMiIGluIG1hY29zX2ludGVsWyJwbGF0Zm9ybXMiXQogICAgICAgIGFzc2VydCAid2luZG93cy14ODZfNjQiIGluIG1hY29zX2ludGVsWyJwbGF0Zm9ybXMiXQogICAgICAgIGFzc2VydCAiZGFyd2luLXg4Nl82NCIgaW4gbWFjb3NfaW50ZWxbInBsYXRmb3JtcyJdCiAgICAgICAgZGFyd2luID0ganNvbi5sb2Fkcygocm9vdCAvICJsYXRlc3QtZGFyd2luLXg4Nl82NC5qc29uIikucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQogICAgICAgIGFzc2VydCBkYXJ3aW4gPT0gbWFjb3NfaW50ZWwKICAgICAgICBmb3IgcGF0aCBpbiByb290Lmdsb2IoImxhdGVzdCouanNvbiIpOgogICAgICAgICAgICBhc3NlcnQganNvbi5sb2FkcyhwYXRoLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSlbIm5vdGVzIl0gPT0gbm90ZXMsIHBhdGgKICAgICAgICAjIOmHjeWkjeWQiOW5tuS5n+W6lOS/neeVmeWFqOmDqOW5s+WPsOOAgeivtOaYjuWPiuWFvOWuueWIq+WQjeOAggogICAgICAgIG1lcmdlX2RpcmVjdG9yeShyb290LCBub3Rlc19kaXJlY3RvcnksIGV4cGVjdGVkX3ZlcnNpb249IjAuMS4xOSIpCiAgICAgICAgYXNzZXJ0IGpzb24ubG9hZHMobGF0ZXN0LnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkgPT0gbWVyZ2VkCgogICAgICAgIGRlZiBleHBlY3RfZmFpbHVyZShhY3Rpb24sIGVycm9yX3R5cGUsIHRleHQpOgogICAgICAgICAgICBiZWZvcmUgPSB7cGF0aDogcGF0aC5yZWFkX2J5dGVzKCkgZm9yIHBhdGggaW4gcm9vdC5nbG9iKCJsYXRlc3QqLmpzb24iKX0KICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgYWN0aW9uKCkKICAgICAgICAgICAgZXhjZXB0IGVycm9yX3R5cGUgYXMgZXhjOgogICAgICAgICAgICAgICAgYXNzZXJ0IHRleHQgaW4gc3RyKGV4YyksIHN0cihleGMpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICByYWlzZSBBc3NlcnRpb25FcnJvcihmImV4cGVjdGVkIHtlcnJvcl90eXBlLl9fbmFtZV9ffToge3RleHR9IikKICAgICAgICAgICAgYXNzZXJ0IHtwYXRoOiBwYXRoLnJlYWRfYnl0ZXMoKSBmb3IgcGF0aCBpbiByb290Lmdsb2IoImxhdGVzdCouanNvbiIpfSA9PSBiZWZvcmUKCiAgICAgICAgZXhwZWN0X2ZhaWx1cmUoCiAgICAgICAgICAgIGxhbWJkYTogbWVyZ2VfZGlyZWN0b3J5KHJvb3QsIG5vdGVzX2RpcmVjdG9yeSwgZXhwZWN0ZWRfdmVyc2lvbj0iMC4xLjIwIiksCiAgICAgICAgICAgIFZhbHVlRXJyb3IsCiAgICAgICAgICAgICLkuI7lj5HluIPniYjmnKwiLAogICAgICAgICkKICAgICAgICBub3Rlc19maWxlLndyaXRlX3RleHQoIiBcbiIsIGVuY29kaW5nPSJ1dGYtOCIpCiAgICAgICAgZXhwZWN0X2ZhaWx1cmUobGFtYmRhOiBtZXJnZV9kaXJlY3Rvcnkocm9vdCwgbm90ZXNfZGlyZWN0b3J5KSwgVmFsdWVFcnJvciwgIuS4jeiDveS4uuepuiIpCiAgICAgICAgbm90ZXNfZmlsZS51bmxpbmsoKQogICAgICAgIGV4cGVjdF9mYWlsdXJlKGxhbWJkYTogbWVyZ2VfZGlyZWN0b3J5KHJvb3QsIG5vdGVzX2RpcmVjdG9yeSksIEZpbGVOb3RGb3VuZEVycm9yLCAiMC4xLjE5Lm1kIikKICAgICAgICBub3Rlc19maWxlLndyaXRlX3RleHQobm90ZXMsIGVuY29kaW5nPSJ1dGYtOCIpCiAgICAgICAgd2luZG93cyA9IHJvb3QgLyAibGF0ZXN0LXdpbmRvd3MteDg2XzY0Lmpzb24iCiAgICAgICAgZGF0YSA9IGpzb24ubG9hZHMod2luZG93cy5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICAgICAgZGF0YVsidmVyc2lvbiJdID0gIjAuMS4yMCIKICAgICAgICB3aW5kb3dzLndyaXRlX3RleHQoanNvbi5kdW1wcyhkYXRhKSwgZW5jb2Rpbmc9InV0Zi04IikKICAgICAgICBleHBlY3RfZmFpbHVyZShsYW1iZGE6IG1lcmdlX2RpcmVjdG9yeShyb290LCBub3Rlc19kaXJlY3RvcnkpLCBWYWx1ZUVycm9yLCAi54mI5pys5LiN5LiA6Ie0IikKICAgICAgICB3aW5kb3dzLndyaXRlX3RleHQoInsiLCBlbmNvZGluZz0idXRmLTgiKQogICAgICAgIGV4cGVjdF9mYWlsdXJlKGxhbWJkYTogbWVyZ2VfZGlyZWN0b3J5KHJvb3QsIG5vdGVzX2RpcmVjdG9yeSksIFZhbHVlRXJyb3IsICLml6Dms5Xor7vlj5bmm7TmlrDmuIXljZUiKQogICAgICAgIHByaW50KCJtZXJnZS11cGRhdGUtbWFuaWZlc3RzOiBzZWxmLXRlc3Qgb2siKQoKCmRlZiBtYWluKCkgLT4gaW50OgogICAgIyBXaW5kb3dzIENJIG1heSBkZWZhdWx0IHRvIGNwMTI1MiBldmVuIHdoZW4gcmVsZWFzZSBub3RlcyBhcmUgVVRGLTguCiAgICBmb3Igc3RyZWFtIGluIChzeXMuc3Rkb3V0LCBzeXMuc3RkZXJyKToKICAgICAgICBpZiBoYXNhdHRyKHN0cmVhbSwgInJlY29uZmlndXJlIik6CiAgICAgICAgICAgIHN0cmVhbS5yZWNvbmZpZ3VyZShlbmNvZGluZz0idXRmLTgiLCBlcnJvcnM9ImJhY2tzbGFzaHJlcGxhY2UiKQogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoImRpcmVjdG9yeSIsIG5hcmdzPSI/IiwgdHlwZT1QYXRoLCBkZWZhdWx0PVBhdGgoIi4iKSkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tdmVyc2lvbiIsIGhlbHA9IlJlcXVpcmUgdGhpcyByZWxlYXNlIHZlcnNpb24gaW4gZXZlcnkgbWFuaWZlc3QiKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1jaGVjay1ub3RlcyIsIG1ldGF2YXI9IlZFUlNJT04iLCBoZWxwPSJWYWxpZGF0ZSB0aGUgcmVsZWFzZSBub3RlcyBvbmx5IikKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tc2VsZi10ZXN0IiwgYWN0aW9uPSJzdG9yZV90cnVlIikKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICBpZiBhcmdzLnNlbGZfdGVzdDoKICAgICAgICBfc2VsZl90ZXN0KCkKICAgICAgICByZXR1cm4gMAogICAgdHJ5OgogICAgICAgIGlmIGFyZ3MuY2hlY2tfbm90ZXM6CiAgICAgICAgICAgIHJlYWRfcmVsZWFzZV9ub3RlcyhhcmdzLmNoZWNrX25vdGVzKQogICAgICAgICAgICBwcmludChmIm1lcmdlLXVwZGF0ZS1tYW5pZmVzdHM6IOWPkeW4g+ivtOaYjuacieaViCB7YXJncy5jaGVja19ub3Rlc30iKQogICAgICAgICAgICByZXR1cm4gMAogICAgICAgIGxhdGVzdCA9IG1lcmdlX2RpcmVjdG9yeShhcmdzLmRpcmVjdG9yeSwgZXhwZWN0ZWRfdmVyc2lvbj1hcmdzLnZlcnNpb24pCiAgICBleGNlcHQgKE9TRXJyb3IsIFZhbHVlRXJyb3IpIGFzIGV4YzoKICAgICAgICBwcmludChmIm1lcmdlLXVwZGF0ZS1tYW5pZmVzdHM6IHtleGN9IiwgZmlsZT1zeXMuc3RkZXJyKQogICAgICAgIHJldHVybiAxCiAgICBpZiBsYXRlc3QgaXMgTm9uZToKICAgICAgICBwcmludCgibWVyZ2UtdXBkYXRlLW1hbmlmZXN0czog5pyq5om+5Yiw5Y+v5ZCI5bm255qEIGxhdGVzdC0qLmpzb24iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIDEKICAgIHByaW50KGYibWVyZ2UtdXBkYXRlLW1hbmlmZXN0czog5bey55Sf5oiQIHtsYXRlc3R9IikKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHJhaXNlIFN5c3RlbUV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+"""Merge per-platform updater JSON files into latest.json.
+
+Also:
+- fills every manifest's notes from docs/releases/<version>.md
+- copies latest-macos-*.json to latest-darwin-*.json (Tauri {{target}}=darwin)
+- injects windows-* platform entries into latest-macos-x86_64.json so already
+  installed Windows apps (which still request the macOS Intel manifest) can
+  find windows-x86_64-nsis / windows-x86_64.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+
+def load_manifests(directory: Path) -> list[tuple[Path, dict]]:
+    items: list[tuple[Path, dict]] = []
+    for path in sorted(directory.glob("latest*.json")):
+        if path.name == "latest.json":
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise ValueError(f"无法读取更新清单 {path}: {exc}") from exc
+        if not isinstance(data, dict):
+            raise ValueError(f"更新清单必须为 JSON 对象: {path}")
+        items.append((path, data))
+    return items
+
+
+def merge_manifests(items: list[tuple[Path, dict]]) -> dict | None:
+    if not items:
+        return None
+    merged: dict = {
+        "version": "",
+        "notes": "",
+        "pub_date": "",
+        "platforms": {},
+    }
+    for _, data in items:
+        version = str(data.get("version") or "").strip()
+        if version:
+            merged["version"] = version
+        notes = data.get("notes")
+        if isinstance(notes, str) and notes:
+            merged["notes"] = notes
+        pub_date = str(data.get("pub_date") or "")
+        if pub_date > str(merged.get("pub_date") or ""):
+            merged["pub_date"] = pub_date
+        platforms = data.get("platforms")
+        if isinstance(platforms, dict):
+            merged["platforms"].update(platforms)
+    if not merged["version"] or not merged["platforms"]:
+        return None
+    return merged
+
+
+def inject_windows_into_macos_intel(directory: Path, merged: dict) -> None:
+    macos_intel = directory / "latest-macos-x86_64.json"
+    if not macos_intel.is_file():
+        return
+    try:
+        data = json.loads(macos_intel.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return
+    if not isinstance(data, dict):
+        return
+    platforms = data.setdefault("platforms", {})
+    if not isinstance(platforms, dict):
+        return
+    changed = False
+    for key, value in merged.get("platforms", {}).items():
+        if str(key).startswith("windows-") and platforms.get(key) != value:
+            platforms[key] = value
+            changed = True
+    if changed:
+        macos_intel.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def copy_macos_to_darwin(directory: Path) -> None:
+    for macos_path in directory.glob("latest-macos-*.json"):
+        suffix = macos_path.name[len("latest-macos-") :]
+        darwin_path = directory / f"latest-darwin-{suffix}"
+        darwin_path.write_bytes(macos_path.read_bytes())
+
+
+def read_release_notes(version: str, notes_directory: Path | None = None) -> str:
+    if not version or any(char in version for char in ("/", "\\", "\0")):
+        raise ValueError(f"无效发布版本: {version!r}")
+    if notes_directory is None:
+        notes_directory = Path(__file__).resolve().parents[1] / "docs" / "releases"
+    path = notes_directory / f"{version}.md"
+    notes = path.read_text(encoding="utf-8")
+    if not notes.strip():
+        raise ValueError(f"发布说明不能为空: {path}")
+    return notes
+
+
+def merge_directory(
+    directory: Path,
+    notes_directory: Path | None = None,
+    expected_version: str | None = None,
+) -> Path | None:
+    items = load_manifests(directory)
+    if not items:
+        return None
+    versions = {str(data.get("version") or "").strip() for _, data in items}
+    if len(versions) != 1 or "" in versions:
+        raise ValueError(f"更新清单版本不一致或为空: {sorted(versions)}")
+    merged = merge_manifests(items)
+    if merged is None:
+        return None
+    version = merged["version"]
+    if expected_version is not None and version != expected_version:
+        raise ValueError(f"更新清单版本 {version} 与发布版本 {expected_version} 不一致")
+    notes = read_release_notes(version, notes_directory)
+    # 先完成校验，再同时更新平台清单、兼容别名和聚合清单。
+    for path, data in items:
+        data["notes"] = notes
+        path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    merged["notes"] = notes
+    latest = directory / "latest.json"
+    latest.write_text(json.dumps(merged, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    inject_windows_into_macos_intel(directory, merged)
+    copy_macos_to_darwin(directory)
+    return latest
+
+
+def _self_test() -> None:
+    import tempfile
+
+    with tempfile.TemporaryDirectory() as raw:
+        root = Path(raw)
+        notes_directory = root / "release-notes"
+        notes_directory.mkdir()
+        notes_file = notes_directory / "0.1.19.md"
+        notes = "## 更新内容\n\n- 支持查看版本说明。\n"
+        notes_file.write_text(notes, encoding="utf-8")
+        (root / "latest-macos-aarch64.json").write_text(
+            json.dumps(
+                {
+                    "version": "0.1.19",
+                    "notes": "",
+                    "pub_date": "2026-08-21T00:00:00Z",
+                    "platforms": {
+                        "darwin-aarch64": {
+                            "signature": "mac-arm",
+                            "url": "https://example/mac-arm.app.tar.gz",
+                        }
+                    },
+                }
+            ),
+            encoding="utf-8",
+        )
+        (root / "latest-macos-x86_64.json").write_text(
+            json.dumps(
+                {
+                    "version": "0.1.19",
+                    "notes": "stale generated notes",
+                    "pub_date": "2026-08-21T00:00:01Z",
+                    "platforms": {
+                        "darwin-x86_64": {
+                            "signature": "mac-intel",
+                            "url": "https://example/mac-intel.app.tar.gz",
+                        }
+                    },
+                }
+            ),
+            encoding="utf-8",
+        )
+        (root / "latest-windows-x86_64.json").write_text(
+            json.dumps(
+                {
+                    "version": "0.1.19",
+                    "notes": "",
+                    "pub_date": "2026-08-21T00:00:02Z",
+                    "platforms": {
+                        "windows-x86_64-nsis": {
+                            "signature": "win",
+                            "url": "https://example/win-setup.exe",
+                        },
+                        "windows-x86_64": {
+                            "signature": "win",
+                            "url": "https://example/win-setup.exe",
+                        },
+                    },
+                }
+            ),
+            encoding="utf-8",
+        )
+        latest = merge_directory(root, notes_directory, expected_version="0.1.19")
+        assert latest is not None
+        merged = json.loads(latest.read_text(encoding="utf-8"))
+        assert merged["version"] == "0.1.19"
+        assert set(merged["platforms"]) == {
+            "darwin-aarch64",
+            "darwin-x86_64",
+            "windows-x86_64-nsis",
+            "windows-x86_64",
+        }
+        macos_intel = json.loads((root / "latest-macos-x86_64.json").read_text(encoding="utf-8"))
+        assert "windows-x86_64-nsis" in macos_intel["platforms"]
+        assert "windows-x86_64" in macos_intel["platforms"]
+        assert "darwin-x86_64" in macos_intel["platforms"]
+        darwin = json.loads((root / "latest-darwin-x86_64.json").read_text(encoding="utf-8"))
+        assert darwin == macos_intel
+        for path in root.glob("latest*.json"):
+            assert json.loads(path.read_text(encoding="utf-8"))["notes"] == notes, path
+        # 重复合并也应保留全部平台、说明及兼容别名。
+        merge_directory(root, notes_directory, expected_version="0.1.19")
+        assert json.loads(latest.read_text(encoding="utf-8")) == merged
+
+        def expect_failure(action, error_type, text):
+            before = {path: path.read_bytes() for path in root.glob("latest*.json")}
+            try:
+                action()
+            except error_type as exc:
+                assert text in str(exc), str(exc)
+            else:
+                raise AssertionError(f"expected {error_type.__name__}: {text}")
+            assert {path: path.read_bytes() for path in root.glob("latest*.json")} == before
+
+        expect_failure(
+            lambda: merge_directory(root, notes_directory, expected_version="0.1.20"),
+            ValueError,
+            "与发布版本",
+        )
+        notes_file.write_text(" \n", encoding="utf-8")
+        expect_failure(lambda: merge_directory(root, notes_directory), ValueError, "不能为空")
+        notes_file.unlink()
+        expect_failure(lambda: merge_directory(root, notes_directory), FileNotFoundError, "0.1.19.md")
+        notes_file.write_text(notes, encoding="utf-8")
+        windows = root / "latest-windows-x86_64.json"
+        data = json.loads(windows.read_text(encoding="utf-8"))
+        data["version"] = "0.1.20"
+        windows.write_text(json.dumps(data), encoding="utf-8")
+        expect_failure(lambda: merge_directory(root, notes_directory), ValueError, "版本不一致")
+        windows.write_text("{", encoding="utf-8")
+        expect_failure(lambda: merge_directory(root, notes_directory), ValueError, "无法读取更新清单")
+        print("merge-update-manifests: self-test ok")
+
+
+def main() -> int:
+    # Windows CI may default to cp1252 even when release notes are UTF-8.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="backslashreplace")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("directory", nargs="?", type=Path, default=Path("."))
+    parser.add_argument("--version", help="Require this release version in every manifest")
+    parser.add_argument("--check-notes", metavar="VERSION", help="Validate the release notes only")
+    parser.add_argument("--self-test", action="store_true")
+    args = parser.parse_args()
+    if args.self_test:
+        _self_test()
+        return 0
+    try:
+        if args.check_notes:
+            read_release_notes(args.check_notes)
+            print(f"merge-update-manifests: 发布说明有效 {args.check_notes}")
+            return 0
+        latest = merge_directory(args.directory, expected_version=args.version)
+    except (OSError, ValueError) as exc:
+        print(f"merge-update-manifests: {exc}", file=sys.stderr)
+        return 1
+    if latest is None:
+        print("merge-update-manifests: 未找到可合并的 latest-*.json", file=sys.stderr)
+        return 1
+    print(f"merge-update-manifests: 已生成 {latest}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

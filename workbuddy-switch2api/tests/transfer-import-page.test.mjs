@@ -1,1 +1,184 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBDaGlsZHJlbiwgaXNWYWxpZEVsZW1lbnQgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IGRlZmVycmVkLCBsb2FkRnJvbnRlbmQsIHNldHRsZSB9IGZyb20gIi4vaGVscGVycy9mcm9udGVuZC1maXh0dXJlLm1qcyI7CgpmdW5jdGlvbiBlbGVtZW50cyhub2RlLCBwcmVkaWNhdGUpIHsKICBpZiAoIWlzVmFsaWRFbGVtZW50KG5vZGUpKSByZXR1cm4gW107CiAgcmV0dXJuIFsKICAgIC4uLihwcmVkaWNhdGUobm9kZSkgPyBbbm9kZV0gOiBbXSksCiAgICAuLi5DaGlsZHJlbi50b0FycmF5KG5vZGUucHJvcHMuY2hpbGRyZW4pLmZsYXRNYXAoKGNoaWxkKSA9PiBlbGVtZW50cyhjaGlsZCwgcHJlZGljYXRlKSksCiAgXTsKfQoKZnVuY3Rpb24gdGV4dChub2RlKSB7CiAgaWYgKHR5cGVvZiBub2RlID09PSAic3RyaW5nIiB8fCB0eXBlb2Ygbm9kZSA9PT0gIm51bWJlciIpIHJldHVybiBTdHJpbmcobm9kZSk7CiAgaWYgKCFpc1ZhbGlkRWxlbWVudChub2RlKSkgcmV0dXJuICIiOwogIHJldHVybiBDaGlsZHJlbi50b0FycmF5KG5vZGUucHJvcHMuY2hpbGRyZW4pLm1hcCh0ZXh0KS5qb2luKCIgIik7Cn0KCmZ1bmN0aW9uIHByZXZpZXcocGF0aCwgZWRpdGlvbiwgdGl0bGUgPSBlZGl0aW9uKSB7CiAgcmV0dXJuIHsKICAgIG9rOiB0cnVlLCBwYXRoLCBtYW5pZmVzdDoge30sIHNvdXJjZTogeyBlZGl0aW9uOiAiZG9tZXN0aWMiLCBob3N0bmFtZTogImZpeHR1cmUiIH0sCiAgICB0YXJnZXQ6IHsgZWRpdGlvbiwgZWRpdGlvbkxhYmVsOiBlZGl0aW9uLCBkYXRhRGlyOiBgL2ZpeHR1cmUvJHtlZGl0aW9ufWAsIHVpZDogbnVsbCB9LAogICAgc2Vzc2lvbnM6IFt7IHNpZDogdGl0bGUsIHRpdGxlLCBzbHVnOiB0aXRsZSwgZmlsZXM6IDEsIGJ5dGVzOiAxLCB1cGRhdGVkQXQ6IDEsIGV4aXN0czogZmFsc2UgfV0sCiAgICBzdW1tYXJ5OiB7CiAgICAgIHNlc3Npb25zOiB7IHRvdGFsOiAxLCBuZXc6IDEsIGV4aXN0aW5nOiAwIH0sCiAgICAgIGJsb2JzOiB7IHRvdGFsOiAwLCBtaXNzaW5nOiAwLCBieXRlc1RvdGFsOiAwLCBieXRlc01pc3Npbmc6IDAgfSwKICAgICAgY29uZmlnOiBbXSwgZGI6IHt9LCBkYk5ldzogMCwgY3JlZGVudGlhbHM6IG51bGwsCiAgICB9LAogICAgd2FybmluZ3M6IFtdLAogIH07Cn0KCmZ1bmN0aW9uIGJ1dHRvbih0cmVlLCBsYWJlbCkgewogIHJldHVybiBlbGVtZW50cyh0cmVlLCAobm9kZSkgPT4gdHlwZW9mIG5vZGUucHJvcHMub25DbGljayA9PT0gImZ1bmN0aW9uIiAmJiB0ZXh0KG5vZGUpLnRyaW0oKSA9PT0gbGFiZWwpWzBdOwp9Cgphc3luYyBmdW5jdGlvbiBzZXR1cCh0KSB7CiAgY29uc3QgZml4dHVyZSA9IGF3YWl0IGxvYWRGcm9udGVuZCh0KTsKICBjb25zdCBwcmV2aWV3cyA9IFtdOwogIGNvbnN0IGltcG9ydHMgPSBbXTsKICBsZXQgY2hvc2VuID0gIi9maXh0dXJlL2EuemlwIjsKICBmaXh0dXJlLm1vY2tBcGkoInRyYW5zZmVyUGlja09wZW4iLCAoKSA9PiBQcm9taXNlLnJlc29sdmUoY2hvc2VuKSk7CiAgZml4dHVyZS5tb2NrQXBpKCJ0cmFuc2ZlclByZXZpZXciLCAocGF0aCwgZWRpdGlvbikgPT4gewogICAgY29uc3QgcGVuZGluZyA9IGRlZmVycmVkKCk7CiAgICBwcmV2aWV3cy5wdXNoKHsgcGF0aCwgZWRpdGlvbiwgLi4ucGVuZGluZyB9KTsKICAgIHJldHVybiBwZW5kaW5nLnByb21pc2U7CiAgfSk7CiAgZml4dHVyZS5tb2NrQXBpKCJ0cmFuc2ZlckltcG9ydCIsICguLi5hcmdzKSA9PiB7CiAgICBjb25zdCBwZW5kaW5nID0gZGVmZXJyZWQoKTsKICAgIGltcG9ydHMucHVzaCh7IGFyZ3MsIC4uLnBlbmRpbmcgfSk7CiAgICByZXR1cm4gcGVuZGluZy5wcm9taXNlOwogIH0pOwogIGNvbnN0IGRyaXZlciA9IGZpeHR1cmUuY3JlYXRlSG9va0RyaXZlcihmaXh0dXJlLkltcG9ydFBhbmVsKTsKICBjb25zdCByZW5kZXIgPSAoKSA9PiB7IGNvbnN0IHRyZWUgPSBkcml2ZXIucmVuZGVyKCk7IGRyaXZlci5jb21taXQoKTsgcmV0dXJuIHRyZWU7IH07CiAgY29uc3QgY2hvb3NlID0gYXN5bmMgKHBhdGgpID0+IHsKICAgIGNob3NlbiA9IHBhdGg7CiAgICBjb25zdCBleHBlY3RlZCA9IHByZXZpZXdzLmxlbmd0aCArIDE7CiAgICBidXR0b24ocmVuZGVyKCksICLpgInmi6nov4Hnp7vljIUiKS5wcm9wcy5vbkNsaWNrKCk7CiAgICBjb25zdCBkZWFkbGluZSA9IERhdGUubm93KCkgKyAyXzAwMDsKICAgIHdoaWxlIChwcmV2aWV3cy5sZW5ndGggPCBleHBlY3RlZCAmJiBEYXRlLm5vdygpIDwgZGVhZGxpbmUpIGF3YWl0IHNldHRsZSgpOwogICAgYXNzZXJ0LmVxdWFsKHByZXZpZXdzLmxlbmd0aCwgZXhwZWN0ZWQsIGB0aGUgZmlsZSBkaWFsb2cgbXVzdCByZWFjaCB0aGUgbW9ja2VkIHByZXZpZXcgQVBJOiAke3RleHQocmVuZGVyKCkpfWApOwogICAgcmV0dXJuIHJlbmRlcigpOwogIH07CiAgY29uc3QgY2hhbmdlRWRpdGlvbiA9IChlZGl0aW9uKSA9PiB7CiAgICBjb25zdCBwaWNrZXIgPSBlbGVtZW50cyhyZW5kZXIoKSwgKG5vZGUpID0+IHR5cGVvZiBub2RlLnByb3BzLm9uQ2hhbmdlID09PSAiZnVuY3Rpb24iICYmIHR5cGVvZiBub2RlLnByb3BzLnZhbHVlID09PSAic3RyaW5nIilbMF07CiAgICBwaWNrZXIucHJvcHMub25DaGFuZ2UoZWRpdGlvbik7CiAgICByZXR1cm4gcmVuZGVyKCk7CiAgfTsKICBjb25zdCByZWFkeSA9IGFzeW5jICgpID0+IHsKICAgIGF3YWl0IGNob29zZSgiL2ZpeHR1cmUvYS56aXAiKTsKICAgIHByZXZpZXdzWzBdLnJlc29sdmUocHJldmlldygiL2ZpeHR1cmUvYS56aXAiLCAiZG9tZXN0aWMiLCAiT3JpZ2luYWwgc2Vzc2lvbiIpKTsKICAgIGF3YWl0IHNldHRsZSgpOwogICAgcmV0dXJuIHJlbmRlcigpOwogIH07CiAgcmV0dXJuIHsgLi4uZml4dHVyZSwgZHJpdmVyLCByZW5kZXIsIHByZXZpZXdzLCBpbXBvcnRzLCBjaG9vc2UsIGNoYW5nZUVkaXRpb24sIHJlYWR5IH07Cn0KCnRlc3QoImNob29zaW5nIGFub3RoZXIgbWlncmF0aW9uIHBhY2thZ2UgaW52YWxpZGF0ZXMgdGhlIG9sZCBwcmV2aWV3IGFuZCBjYW5ub3QgaW1wb3J0IGl0IHdoaWxlIGxvYWRpbmciLCBhc3luYyAodCkgPT4gewogIGNvbnN0IHZpZXcgPSBhd2FpdCBzZXR1cCh0KTsKICBjb25zdCBvbGRTdWJtaXQgPSBidXR0b24oYXdhaXQgdmlldy5yZWFkeSgpLCAi5byA5aeL5a+85YWlIik7CiAgYXNzZXJ0Lm9rKG9sZFN1Ym1pdCk7CiAgY29uc3QgbG9hZGluZyA9IGF3YWl0IHZpZXcuY2hvb3NlKCIvZml4dHVyZS9iLnppcCIpOwogIGFzc2VydC5vayghdGV4dChsb2FkaW5nKS5pbmNsdWRlcygiT3JpZ2luYWwgc2Vzc2lvbiIpLCAib2xkIHNlbGVjdGlvbnMgbXVzdCBub3QgYmUgc2hvd24gZm9yIGEgbmV3IHBhY2thZ2UiKTsKICBjb25zdCBzdWJtaXQgPSBidXR0b24obG9hZGluZywgIuW8gOWni+WvvOWFpSIpOwogIGFzc2VydC5vayghc3VibWl0IHx8IHN1Ym1pdC5wcm9wcy5kaXNhYmxlZCk7CiAgb2xkU3VibWl0LnByb3BzLm9uQ2xpY2soKTsKICBhc3NlcnQuZXF1YWwodmlldy5pbXBvcnRzLmxlbmd0aCwgMCwgImEgcXVldWVkIGNsaWNrIGZyb20gdGhlIHByZXZpb3VzIHByZXZpZXcgbXVzdCBub3QgaW1wb3J0IGFuIHVudmVyaWZpZWQgcGFja2FnZSIpOwogIHZpZXcucHJldmlld3NbMV0ucmVzb2x2ZShwcmV2aWV3KCIvZml4dHVyZS9iLnppcCIsICJkb21lc3RpYyIsICJOZXcgc2Vzc2lvbiIpKTsKICBhd2FpdCBzZXR0bGUoKTsKICBidXR0b24odmlldy5yZW5kZXIoKSwgIuW8gOWni+WvvOWFpSIpLnByb3BzLm9uQ2xpY2soKTsKICBhc3NlcnQuZXF1YWwodmlldy5pbXBvcnRzLmxlbmd0aCwgMSk7CiAgYXNzZXJ0LmVxdWFsKHZpZXcuaW1wb3J0c1swXS5hcmdzWzBdLCAiL2ZpeHR1cmUvYi56aXAiKTsKICBhc3NlcnQuZGVlcEVxdWFsKHZpZXcuaW1wb3J0c1swXS5hcmdzWzFdLnNlc3Npb25JZHMsIFsiTmV3IHNlc3Npb24iXSk7Cn0pOwoKdGVzdCgiY2hhbmdpbmcgdGhlIG1pZ3JhdGlvbiB0YXJnZXQgcmUtcHJldmlld3MgdGhlIHNhbWUgcGFja2FnZSBiZWZvcmUgcGVybWl0dGluZyBpbXBvcnQiLCBhc3luYyAodCkgPT4gewogIGNvbnN0IHZpZXcgPSBhd2FpdCBzZXR1cCh0KTsKICBhd2FpdCB2aWV3LnJlYWR5KCk7CiAgY29uc3QgY2hhbmdpbmcgPSB2aWV3LmNoYW5nZUVkaXRpb24oImludGVybmF0aW9uYWwiKTsKICBhc3NlcnQub2soIXRleHQoY2hhbmdpbmcpLmluY2x1ZGVzKCJPcmlnaW5hbCBzZXNzaW9uIikpOwogIGFzc2VydC5lcXVhbCh2aWV3LnByZXZpZXdzLmxlbmd0aCwgMik7CiAgYXNzZXJ0LmVxdWFsKHZpZXcucHJldmlld3NbMV0ucGF0aCwgIi9maXh0dXJlL2EuemlwIik7CiAgYXNzZXJ0LmVxdWFsKHZpZXcucHJldmlld3NbMV0uZWRpdGlvbiwgImludGVybmF0aW9uYWwiKTsKICB2aWV3LnByZXZpZXdzWzFdLnJlc29sdmUocHJldmlldygiL2ZpeHR1cmUvYS56aXAiLCAiaW50ZXJuYXRpb25hbCIsICJJbnRlcm5hdGlvbmFsIHNlc3Npb24iKSk7CiAgYXdhaXQgc2V0dGxlKCk7CiAgYnV0dG9uKHZpZXcucmVuZGVyKCksICLlvIDlp4vlr7zlhaUiKS5wcm9wcy5vbkNsaWNrKCk7CiAgYXNzZXJ0LmVxdWFsKHZpZXcuaW1wb3J0c1swXS5hcmdzWzJdLCAiaW50ZXJuYXRpb25hbCIpOwogIGFzc2VydC5kZWVwRXF1YWwodmlldy5pbXBvcnRzWzBdLmFyZ3NbMV0uc2Vzc2lvbklkcywgWyJJbnRlcm5hdGlvbmFsIHNlc3Npb24iXSk7Cn0pOwoKdGVzdCgiYW4gb2xkIHRhcmdldCBwcmV2aWV3IGFycml2aW5nIGxhdGUgY2Fubm90IHJlcGxhY2UgdGhlIG5ldyB0YXJnZXQncyBzZXNzaW9ucyIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgdmlldyA9IGF3YWl0IHNldHVwKHQpOwogIGF3YWl0IHZpZXcuY2hvb3NlKCIvZml4dHVyZS9hLnppcCIpOwogIHZpZXcuY2hhbmdlRWRpdGlvbigiaW50ZXJuYXRpb25hbCIpOwogIGFzc2VydC5lcXVhbCh2aWV3LnByZXZpZXdzLmxlbmd0aCwgMik7CiAgdmlldy5wcmV2aWV3c1sxXS5yZXNvbHZlKHByZXZpZXcoIi9maXh0dXJlL2EuemlwIiwgImludGVybmF0aW9uYWwiLCAiQ29ycmVjdCBzZXNzaW9uIikpOwogIGF3YWl0IHNldHRsZSgpOwogIHZpZXcucHJldmlld3NbMF0ucmVzb2x2ZShwcmV2aWV3KCIvZml4dHVyZS9hLnppcCIsICJkb21lc3RpYyIsICJXcm9uZyBzZXNzaW9uIikpOwogIGF3YWl0IHNldHRsZSgpOwogIGNvbnN0IHRyZWUgPSB2aWV3LnJlbmRlcigpOwogIGFzc2VydC5vayh0ZXh0KHRyZWUpLmluY2x1ZGVzKCJDb3JyZWN0IHNlc3Npb24iKSk7CiAgYXNzZXJ0Lm9rKCF0ZXh0KHRyZWUpLmluY2x1ZGVzKCJXcm9uZyBzZXNzaW9uIikpOwp9KTsKCnRlc3QoImFuIG9sZCB0YXJnZXQncyByZWplY3RlZCBwcmV2aWV3IGNhbm5vdCBjbGVhciB0aGUgY3VycmVudCB0YXJnZXQncyBzdWNjZXNzZnVsIHByZXZpZXciLCBhc3luYyAodCkgPT4gewogIGNvbnN0IHZpZXcgPSBhd2FpdCBzZXR1cCh0KTsKICBhd2FpdCB2aWV3LmNob29zZSgiL2ZpeHR1cmUvYS56aXAiKTsKICB2aWV3LmNoYW5nZUVkaXRpb24oImludGVybmF0aW9uYWwiKTsKICBhc3NlcnQuZXF1YWwodmlldy5wcmV2aWV3cy5sZW5ndGgsIDIpOwogIHZpZXcucHJldmlld3NbMV0ucmVzb2x2ZShwcmV2aWV3KCIvZml4dHVyZS9hLnppcCIsICJpbnRlcm5hdGlvbmFsIiwgIkNvcnJlY3Qgc2Vzc2lvbiIpKTsKICBhd2FpdCBzZXR0bGUoKTsKICB2aWV3LnByZXZpZXdzWzBdLnJlamVjdChuZXcgRXJyb3IoIm9sZCB0YXJnZXQgZmFpbGVkIikpOwogIGF3YWl0IHNldHRsZSgpOwogIGNvbnN0IHRyZWUgPSB2aWV3LnJlbmRlcigpOwogIGFzc2VydC5vayh0ZXh0KHRyZWUpLmluY2x1ZGVzKCJDb3JyZWN0IHNlc3Npb24iKSk7CiAgYXNzZXJ0Lm9rKCF0ZXh0KHRyZWUpLmluY2x1ZGVzKCJvbGQgdGFyZ2V0IGZhaWxlZCIpKTsKfSk7Cgp0ZXN0KCJhIGZhaWxlZCByZXBsYWNlbWVudCBwcmV2aWV3IGxlYXZlcyBubyBpbXBvcnQgYWN0aW9uIGZvciB0aGUgcHJldmlvdXMgcGFja2FnZSIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgdmlldyA9IGF3YWl0IHNldHVwKHQpOwogIGF3YWl0IHZpZXcucmVhZHkoKTsKICBhd2FpdCB2aWV3LmNob29zZSgiL2ZpeHR1cmUvYi56aXAiKTsKICB2aWV3LnByZXZpZXdzWzFdLnJlamVjdChuZXcgRXJyb3IoImludmFsaWQgcGFja2FnZSIpKTsKICBhd2FpdCBzZXR0bGUoKTsKICBjb25zdCB0cmVlID0gdmlldy5yZW5kZXIoKTsKICBhc3NlcnQub2sodGV4dCh0cmVlKS5pbmNsdWRlcygiaW52YWxpZCBwYWNrYWdlIikpOwogIGFzc2VydC5vayghdGV4dCh0cmVlKS5pbmNsdWRlcygiT3JpZ2luYWwgc2Vzc2lvbiIpKTsKICBhc3NlcnQuZXF1YWwoYnV0dG9uKHRyZWUsICLlvIDlp4vlr7zlhaUiKSwgdW5kZWZpbmVkKTsKfSk7Cgp0ZXN0KCJkZXNlbGVjdGluZyBhbGwgc2Vzc2lvbnMgaW1wb3J0cyBjb25maWd1cmF0aW9uIHdpdGhvdXQgaW1wbGljaXRseSBzZWxlY3RpbmcgZXZlcnkgc2Vzc2lvbiIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgdmlldyA9IGF3YWl0IHNldHVwKHQpOwogIGNvbnN0IHRyZWUgPSBhd2FpdCB2aWV3LnJlYWR5KCk7CiAgYnV0dG9uKHRyZWUsICLlhajkuI3pgIkiKS5wcm9wcy5vbkNsaWNrKCk7CiAgYnV0dG9uKHZpZXcucmVuZGVyKCksICLlvIDlp4vlr7zlhaUiKS5wcm9wcy5vbkNsaWNrKCk7CiAgYXNzZXJ0LmVxdWFsKHZpZXcuaW1wb3J0cy5sZW5ndGgsIDEpOwogIGNvbnN0IG9wdGlvbnMgPSB2aWV3LmltcG9ydHNbMF0uYXJnc1sxXTsKICBhc3NlcnQuZGVlcEVxdWFsKG9wdGlvbnMuc2Vzc2lvbklkcywgW10pOwogIGFzc2VydC5lcXVhbChvcHRpb25zLmFwcGx5U2Vzc2lvbnMsIGZhbHNlLCAiYW4gZW1wdHkgc2VsZWN0aW9uIG11c3Qgbm90IG1lYW4gYWxsIHNlc3Npb25zIik7CiAgYXNzZXJ0LmVxdWFsKG9wdGlvbnMuYXBwbHlCbG9icywgZmFsc2UsICJ1bnNlbGVjdGVkIHNlc3Npb25zIG11c3Qgbm90IGJyaW5nIHRoZWlyIGF0dGFjaG1lbnRzIik7CiAgYXNzZXJ0LmVxdWFsKG9wdGlvbnMuYXBwbHlDb25maWcsIHRydWUpOwp9KTsKCnRlc3QoImEgbWlncmF0aW9uIGltcG9ydCBsb2NrcyBpdHMgcGFja2FnZSwgdGFyZ2V0LCBvcHRpb25zLCBhbmQgc2Vzc2lvbiBzZWxlY3Rpb24gYW5kIHN1Ym1pdHMgb25jZSIsIGFzeW5jICh0KSA9PiB7CiAgY29uc3QgdmlldyA9IGF3YWl0IHNldHVwKHQpOwogIGNvbnN0IHRyZWUgPSBhd2FpdCB2aWV3LnJlYWR5KCk7CiAgY29uc3Qgc3VibWl0ID0gYnV0dG9uKHRyZWUsICLlvIDlp4vlr7zlhaUiKTsKICBzdWJtaXQucHJvcHMub25DbGljaygpOwogIHN1Ym1pdC5wcm9wcy5vbkNsaWNrKCk7CiAgYXNzZXJ0LmVxdWFsKHZpZXcuaW1wb3J0cy5sZW5ndGgsIDEsICJyZXBlYXRlZCBjbGlja3MgaW4gb25lIHJlbmRlciBtdXN0IG5vdCBleGVjdXRlIHR3byBpbXBvcnRzIik7CiAgY29uc3Qgc2F2aW5nID0gdmlldy5yZW5kZXIoKTsKICBhc3NlcnQuZXF1YWwoYnV0dG9uKHNhdmluZywgIumAieaLqei/geenu+WMhSIpLnByb3BzLmRpc2FibGVkLCB0cnVlKTsKICBhc3NlcnQuZXF1YWwoYnV0dG9uKHNhdmluZywgIuWFqOS4jemAiSIpLnByb3BzLmRpc2FibGVkLCB0cnVlKTsKICBhc3NlcnQuZXF1YWwoZWxlbWVudHMoc2F2aW5nLCAobm9kZSkgPT4gdHlwZW9mIG5vZGUucHJvcHMub25Ub2dnbGUgPT09ICJmdW5jdGlvbiIpWzBdLnByb3BzLmRpc2FibGVkLCB0cnVlKTsKICBjb25zdCBwaWNrZXIgPSBlbGVtZW50cyhzYXZpbmcsIChub2RlKSA9PiB0eXBlb2Ygbm9kZS5wcm9wcy5vbkNoYW5nZSA9PT0gImZ1bmN0aW9uIiAmJiB0eXBlb2Ygbm9kZS5wcm9wcy52YWx1ZSA9PT0gInN0cmluZyIpWzBdOwogIGFzc2VydC5lcXVhbChwaWNrZXIucHJvcHMuZGlzYWJsZWQsIHRydWUpOwogIGZvciAoY29uc3QgZmllbGQgb2YgZWxlbWVudHMoc2F2aW5nLCAobm9kZSkgPT4gdHlwZW9mIG5vZGUucHJvcHMuY2hlY2tlZCA9PT0gImJvb2xlYW4iICYmIHR5cGVvZiBub2RlLnByb3BzLm9uQ2hhbmdlID09PSAiZnVuY3Rpb24iKSkgewogICAgYXNzZXJ0LmVxdWFsKGZpZWxkLnByb3BzLmRpc2FibGVkLCB0cnVlLCAiaW1wb3J0IG9wdGlvbiBtdXN0IHJlbWFpbiBmaXhlZCBkdXJpbmcgdGhlIHdyaXRlIik7CiAgfQogIHZpZXcuY2hhbmdlRWRpdGlvbigiaW50ZXJuYXRpb25hbCIpOwogIGNvbnN0IHVuY2hhbmdlZCA9IGVsZW1lbnRzKHZpZXcucmVuZGVyKCksIChub2RlKSA9PiB0eXBlb2Ygbm9kZS5wcm9wcy52YWx1ZSA9PT0gInN0cmluZyIgJiYgdHlwZW9mIG5vZGUucHJvcHMub25DaGFuZ2UgPT09ICJmdW5jdGlvbiIpWzBdOwogIGFzc2VydC5lcXVhbCh1bmNoYW5nZWQucHJvcHMudmFsdWUsICJkb21lc3RpYyIpOwp9KTsK
+import assert from "node:assert/strict";
+import test from "node:test";
+import { Children, isValidElement } from "react";
+import { deferred, loadFrontend, settle } from "./helpers/frontend-fixture.mjs";
+
+function elements(node, predicate) {
+  if (!isValidElement(node)) return [];
+  return [
+    ...(predicate(node) ? [node] : []),
+    ...Children.toArray(node.props.children).flatMap((child) => elements(child, predicate)),
+  ];
+}
+
+function text(node) {
+  if (typeof node === "string" || typeof node === "number") return String(node);
+  if (!isValidElement(node)) return "";
+  return Children.toArray(node.props.children).map(text).join(" ");
+}
+
+function preview(path, edition, title = edition) {
+  return {
+    ok: true, path, manifest: {}, source: { edition: "domestic", hostname: "fixture" },
+    target: { edition, editionLabel: edition, dataDir: `/fixture/${edition}`, uid: null },
+    sessions: [{ sid: title, title, slug: title, files: 1, bytes: 1, updatedAt: 1, exists: false }],
+    summary: {
+      sessions: { total: 1, new: 1, existing: 0 },
+      blobs: { total: 0, missing: 0, bytesTotal: 0, bytesMissing: 0 },
+      config: [], db: {}, dbNew: 0, credentials: null,
+    },
+    warnings: [],
+  };
+}
+
+function button(tree, label) {
+  return elements(tree, (node) => typeof node.props.onClick === "function" && text(node).trim() === label)[0];
+}
+
+async function setup(t) {
+  const fixture = await loadFrontend(t);
+  const previews = [];
+  const imports = [];
+  let chosen = "/fixture/a.zip";
+  fixture.mockApi("transferPickOpen", () => Promise.resolve(chosen));
+  fixture.mockApi("transferPreview", (path, edition) => {
+    const pending = deferred();
+    previews.push({ path, edition, ...pending });
+    return pending.promise;
+  });
+  fixture.mockApi("transferImport", (...args) => {
+    const pending = deferred();
+    imports.push({ args, ...pending });
+    return pending.promise;
+  });
+  const driver = fixture.createHookDriver(fixture.ImportPanel);
+  const render = () => { const tree = driver.render(); driver.commit(); return tree; };
+  const choose = async (path) => {
+    chosen = path;
+    const expected = previews.length + 1;
+    button(render(), "选择迁移包").props.onClick();
+    const deadline = Date.now() + 2_000;
+    while (previews.length < expected && Date.now() < deadline) await settle();
+    assert.equal(previews.length, expected, `the file dialog must reach the mocked preview API: ${text(render())}`);
+    return render();
+  };
+  const changeEdition = (edition) => {
+    const picker = elements(render(), (node) => typeof node.props.onChange === "function" && typeof node.props.value === "string")[0];
+    picker.props.onChange(edition);
+    return render();
+  };
+  const ready = async () => {
+    await choose("/fixture/a.zip");
+    previews[0].resolve(preview("/fixture/a.zip", "domestic", "Original session"));
+    await settle();
+    return render();
+  };
+  return { ...fixture, driver, render, previews, imports, choose, changeEdition, ready };
+}
+
+test("choosing another migration package invalidates the old preview and cannot import it while loading", async (t) => {
+  const view = await setup(t);
+  const oldSubmit = button(await view.ready(), "开始导入");
+  assert.ok(oldSubmit);
+  const loading = await view.choose("/fixture/b.zip");
+  assert.ok(!text(loading).includes("Original session"), "old selections must not be shown for a new package");
+  const submit = button(loading, "开始导入");
+  assert.ok(!submit || submit.props.disabled);
+  oldSubmit.props.onClick();
+  assert.equal(view.imports.length, 0, "a queued click from the previous preview must not import an unverified package");
+  view.previews[1].resolve(preview("/fixture/b.zip", "domestic", "New session"));
+  await settle();
+  button(view.render(), "开始导入").props.onClick();
+  assert.equal(view.imports.length, 1);
+  assert.equal(view.imports[0].args[0], "/fixture/b.zip");
+  assert.deepEqual(view.imports[0].args[1].sessionIds, ["New session"]);
+});
+
+test("changing the migration target re-previews the same package before permitting import", async (t) => {
+  const view = await setup(t);
+  await view.ready();
+  const changing = view.changeEdition("international");
+  assert.ok(!text(changing).includes("Original session"));
+  assert.equal(view.previews.length, 2);
+  assert.equal(view.previews[1].path, "/fixture/a.zip");
+  assert.equal(view.previews[1].edition, "international");
+  view.previews[1].resolve(preview("/fixture/a.zip", "international", "International session"));
+  await settle();
+  button(view.render(), "开始导入").props.onClick();
+  assert.equal(view.imports[0].args[2], "international");
+  assert.deepEqual(view.imports[0].args[1].sessionIds, ["International session"]);
+});
+
+test("an old target preview arriving late cannot replace the new target's sessions", async (t) => {
+  const view = await setup(t);
+  await view.choose("/fixture/a.zip");
+  view.changeEdition("international");
+  assert.equal(view.previews.length, 2);
+  view.previews[1].resolve(preview("/fixture/a.zip", "international", "Correct session"));
+  await settle();
+  view.previews[0].resolve(preview("/fixture/a.zip", "domestic", "Wrong session"));
+  await settle();
+  const tree = view.render();
+  assert.ok(text(tree).includes("Correct session"));
+  assert.ok(!text(tree).includes("Wrong session"));
+});
+
+test("an old target's rejected preview cannot clear the current target's successful preview", async (t) => {
+  const view = await setup(t);
+  await view.choose("/fixture/a.zip");
+  view.changeEdition("international");
+  assert.equal(view.previews.length, 2);
+  view.previews[1].resolve(preview("/fixture/a.zip", "international", "Correct session"));
+  await settle();
+  view.previews[0].reject(new Error("old target failed"));
+  await settle();
+  const tree = view.render();
+  assert.ok(text(tree).includes("Correct session"));
+  assert.ok(!text(tree).includes("old target failed"));
+});
+
+test("a failed replacement preview leaves no import action for the previous package", async (t) => {
+  const view = await setup(t);
+  await view.ready();
+  await view.choose("/fixture/b.zip");
+  view.previews[1].reject(new Error("invalid package"));
+  await settle();
+  const tree = view.render();
+  assert.ok(text(tree).includes("invalid package"));
+  assert.ok(!text(tree).includes("Original session"));
+  assert.equal(button(tree, "开始导入"), undefined);
+});
+
+test("deselecting all sessions imports configuration without implicitly selecting every session", async (t) => {
+  const view = await setup(t);
+  const tree = await view.ready();
+  button(tree, "全不选").props.onClick();
+  button(view.render(), "开始导入").props.onClick();
+  assert.equal(view.imports.length, 1);
+  const options = view.imports[0].args[1];
+  assert.deepEqual(options.sessionIds, []);
+  assert.equal(options.applySessions, false, "an empty selection must not mean all sessions");
+  assert.equal(options.applyBlobs, false, "unselected sessions must not bring their attachments");
+  assert.equal(options.applyConfig, true);
+});
+
+test("a migration import locks its package, target, options, and session selection and submits once", async (t) => {
+  const view = await setup(t);
+  const tree = await view.ready();
+  const submit = button(tree, "开始导入");
+  submit.props.onClick();
+  submit.props.onClick();
+  assert.equal(view.imports.length, 1, "repeated clicks in one render must not execute two imports");
+  const saving = view.render();
+  assert.equal(button(saving, "选择迁移包").props.disabled, true);
+  assert.equal(button(saving, "全不选").props.disabled, true);
+  assert.equal(elements(saving, (node) => typeof node.props.onToggle === "function")[0].props.disabled, true);
+  const picker = elements(saving, (node) => typeof node.props.onChange === "function" && typeof node.props.value === "string")[0];
+  assert.equal(picker.props.disabled, true);
+  for (const field of elements(saving, (node) => typeof node.props.checked === "boolean" && typeof node.props.onChange === "function")) {
+    assert.equal(field.props.disabled, true, "import option must remain fixed during the write");
+  }
+  view.changeEdition("international");
+  const unchanged = elements(view.render(), (node) => typeof node.props.value === "string" && typeof node.props.onChange === "function")[0];
+  assert.equal(unchanged.props.value, "domestic");
+});

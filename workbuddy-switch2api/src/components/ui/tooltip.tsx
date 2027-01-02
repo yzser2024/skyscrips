@@ -1,1 +1,35 @@
-aW1wb3J0ICogYXMgVG9vbHRpcFByaW1pdGl2ZSBmcm9tICJAcmFkaXgtdWkvcmVhY3QtdG9vbHRpcCI7CmltcG9ydCB7IGNuIH0gZnJvbSAiQC9saWIvdXRpbHMiOwppbXBvcnQgeyB1c2VQcml2YWN5T3ZlcmxheSwgdHlwZSBQcml2YWN5T3ZlcmxheVByb3BzIH0gZnJvbSAiQC9saWIvcHJpdmFjeS1vdmVybGF5IjsKCmZ1bmN0aW9uIFRvb2x0aXBQcm92aWRlcih7IGRlbGF5RHVyYXRpb24gPSAwLCAuLi5wcm9wcyB9OiBSZWFjdC5Db21wb25lbnRQcm9wczx0eXBlb2YgVG9vbHRpcFByaW1pdGl2ZS5Qcm92aWRlcj4pIHsKICByZXR1cm4gPFRvb2x0aXBQcmltaXRpdmUuUHJvdmlkZXIgZGF0YS1zbG90PSJ0b29sdGlwLXByb3ZpZGVyIiBkZWxheUR1cmF0aW9uPXtkZWxheUR1cmF0aW9ufSB7Li4ucHJvcHN9IC8+Owp9CgpmdW5jdGlvbiBUb29sdGlwKHsgb3BlbiwgZGVmYXVsdE9wZW4sIG9uT3BlbkNoYW5nZSwgcHJpdmFjeVNhZmUsIC4uLnByb3BzCn06IFJlYWN0LkNvbXBvbmVudFByb3BzPHR5cGVvZiBUb29sdGlwUHJpbWl0aXZlLlJvb3Q+ICYgUGljazxQcml2YWN5T3ZlcmxheVByb3BzLCAicHJpdmFjeVNhZmUiPikgewogIGNvbnN0IHZpc2liaWxpdHkgPSB1c2VQcml2YWN5T3ZlcmxheSh7IG9wZW4sIGRlZmF1bHRPcGVuLCBvbk9wZW5DaGFuZ2UsIHByaXZhY3lTYWZlIH0pOwogIHJldHVybiA8VG9vbHRpcFByaW1pdGl2ZS5Sb290IGRhdGEtc2xvdD0idG9vbHRpcCIgey4uLnByb3BzfSB7Li4udmlzaWJpbGl0eX0gLz47Cn0KCmZ1bmN0aW9uIFRvb2x0aXBUcmlnZ2VyKHsgLi4ucHJvcHMgfTogUmVhY3QuQ29tcG9uZW50UHJvcHM8dHlwZW9mIFRvb2x0aXBQcmltaXRpdmUuVHJpZ2dlcj4pIHsKICByZXR1cm4gPFRvb2x0aXBQcmltaXRpdmUuVHJpZ2dlciBkYXRhLXNsb3Q9InRvb2x0aXAtdHJpZ2dlciIgey4uLnByb3BzfSAvPjsKfQoKZnVuY3Rpb24gVG9vbHRpcENvbnRlbnQoeyBjbGFzc05hbWUsIHNpZGVPZmZzZXQgPSA0LCAuLi5wcm9wcyB9OiBSZWFjdC5Db21wb25lbnRQcm9wczx0eXBlb2YgVG9vbHRpcFByaW1pdGl2ZS5Db250ZW50PikgewogIHJldHVybiAoCiAgICA8VG9vbHRpcFByaW1pdGl2ZS5Qb3J0YWw+CiAgICAgIDxUb29sdGlwUHJpbWl0aXZlLkNvbnRlbnQKICAgICAgICBkYXRhLXNsb3Q9InRvb2x0aXAtY29udGVudCIKICAgICAgICBzaWRlT2Zmc2V0PXtzaWRlT2Zmc2V0fQogICAgICAgIGNsYXNzTmFtZT17Y24oCiAgICAgICAgICAiei01MCB3LWZpdCByb3VuZGVkLW1kIGJnLXBvcG92ZXIgcHgtMyBweS0yIHRleHQteHMgbGVhZGluZy01IHRleHQtcG9wb3Zlci1mb3JlZ3JvdW5kIHNoYWRvdy1sZyByaW5nLTEgcmluZy1ibGFjay81IiwKICAgICAgICAgIGNsYXNzTmFtZSwKICAgICAgICApfQogICAgICAgIHsuLi5wcm9wc30KICAgICAgLz4KICAgIDwvVG9vbHRpcFByaW1pdGl2ZS5Qb3J0YWw+CiAgKTsKfQoKZXhwb3J0IHsgVG9vbHRpcCwgVG9vbHRpcFRyaWdnZXIsIFRvb2x0aXBDb250ZW50LCBUb29sdGlwUHJvdmlkZXIgfTsK
+import * as TooltipPrimitive from "@radix-ui/react-tooltip";
+import { cn } from "@/lib/utils";
+import { usePrivacyOverlay, type PrivacyOverlayProps } from "@/lib/privacy-overlay";
+
+function TooltipProvider({ delayDuration = 0, ...props }: React.ComponentProps<typeof TooltipPrimitive.Provider>) {
+  return <TooltipPrimitive.Provider data-slot="tooltip-provider" delayDuration={delayDuration} {...props} />;
+}
+
+function Tooltip({ open, defaultOpen, onOpenChange, privacySafe, ...props
+}: React.ComponentProps<typeof TooltipPrimitive.Root> & Pick<PrivacyOverlayProps, "privacySafe">) {
+  const visibility = usePrivacyOverlay({ open, defaultOpen, onOpenChange, privacySafe });
+  return <TooltipPrimitive.Root data-slot="tooltip" {...props} {...visibility} />;
+}
+
+function TooltipTrigger({ ...props }: React.ComponentProps<typeof TooltipPrimitive.Trigger>) {
+  return <TooltipPrimitive.Trigger data-slot="tooltip-trigger" {...props} />;
+}
+
+function TooltipContent({ className, sideOffset = 4, ...props }: React.ComponentProps<typeof TooltipPrimitive.Content>) {
+  return (
+    <TooltipPrimitive.Portal>
+      <TooltipPrimitive.Content
+        data-slot="tooltip-content"
+        sideOffset={sideOffset}
+        className={cn(
+          "z-50 w-fit rounded-md bg-popover px-3 py-2 text-xs leading-5 text-popover-foreground shadow-lg ring-1 ring-black/5",
+          className,
+        )}
+        {...props}
+      />
+    </TooltipPrimitive.Portal>
+  );
+}
+
+export { Tooltip, TooltipTrigger, TooltipContent, TooltipProvider };

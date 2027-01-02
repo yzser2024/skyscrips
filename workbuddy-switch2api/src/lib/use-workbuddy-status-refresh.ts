@@ -1,1 +1,119 @@
-aW1wb3J0IHsgdXNlRWZmZWN0IH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBsaXN0ZW4gfSBmcm9tICJAdGF1cmktYXBwcy9hcGkvZXZlbnQiOwppbXBvcnQgeyBnZXRDdXJyZW50V2luZG93IH0gZnJvbSAiQHRhdXJpLWFwcHMvYXBpL3dpbmRvdyI7CgppbXBvcnQgKiBhcyBhcGkgZnJvbSAiQC9saWIvYXBpIjsKaW1wb3J0IHsgdXNlQWNjb3VudHNTdG9yZSB9IGZyb20gIkAvc3RvcmVzL2FjY291bnRzIjsKCmV4cG9ydCBjb25zdCBXT1JLQlVERFlfU1RBVFVTX1JFRlJFU0hfSU5URVJWQUxfTVMgPSA2MCAqIDEwMDA7CgovLyBUaGUgbGF5b3V0IG93bnMgdGhlIG9ubHkgdGltZXIuIFBhZ2VzIG1vdW50ZWQgYmV0d2VlbiB0aWNrcyBhbHNvIG5lZWQgYW4gaW5pdGlhbCByZWZyZXNoLgpjb25zdCBzdWJzY3JpYmVycyA9IG5ldyBTZXQ8KHNpZ25hbDogQWJvcnRTaWduYWwpID0+IHZvaWQ+KCk7CmxldCBhY3RpdmVTaWduYWw6IEFib3J0U2lnbmFsIHwgdW5kZWZpbmVkOwoKZXhwb3J0IGZ1bmN0aW9uIHN1YnNjcmliZVdvcmtidWRkeVJlZnJlc2gocmVmcmVzaDogKHNpZ25hbDogQWJvcnRTaWduYWwpID0+IHZvaWQpIHsKICBzdWJzY3JpYmVycy5hZGQocmVmcmVzaCk7CiAgaWYgKGFjdGl2ZVNpZ25hbCkgcmVmcmVzaChhY3RpdmVTaWduYWwpOwogIHJldHVybiAoKSA9PiB7IHN1YnNjcmliZXJzLmRlbGV0ZShyZWZyZXNoKTsgfTsKfQoKLyoqIFJlZnJlc2ggV29ya0J1ZGR5IHN0YXR1cyBvbmx5IHdoaWxlIHRoZSBtYWluIHdpbmRvdyBpcyB2aXNpYmxlIGFuZCBmb2N1c2VkLiAqLwpleHBvcnQgZnVuY3Rpb24gdXNlV29ya2J1ZGR5U3RhdHVzUmVmcmVzaCgpIHsKICB1c2VFZmZlY3QoKCkgPT4gewogICAgbGV0IGRpc3Bvc2VkID0gZmFsc2U7CiAgICBsZXQgY29udHJvbGxlcjogQWJvcnRDb250cm9sbGVyIHwgdW5kZWZpbmVkOwogICAgbGV0IHRpbWVyOiBudW1iZXIgfCB1bmRlZmluZWQ7CiAgICBsZXQgZG9jdW1lbnRWaXNpYmxlID0gZG9jdW1lbnQudmlzaWJpbGl0eVN0YXRlICE9PSAiaGlkZGVuIjsKICAgIGNvbnN0IHdlYnVpID0gYXBpLmlzV2VidWkoKTsKICAgIC8vIFRhdXJpIGVtaXRzIHRoZSBzdGFydHVwIHZpc2liaWxpdHkgZGVjaXNpb24gYmVmb3JlIHRoZSBXZWJWaWV3IG1heSBoYXZlCiAgICAvLyBpbnN0YWxsZWQgdGhpcyBsaXN0ZW5lci4gS2VlcCBkZXNrdG9wIGluYWN0aXZlIHVudGlsIGlzVmlzaWJsZSgpIHN1cHBsaWVzCiAgICAvLyB0aGUgYXV0aG9yaXRhdGl2ZSBpbml0aWFsIHZhbHVlOyBsYXRlciB0cmFuc2l0aW9ucyBhcnJpdmUgdmlhIHRoZSBldmVudC4KICAgIGxldCBtYWluV2luZG93VmlzaWJsZSA9IHdlYnVpOwogICAgbGV0IHdpbmRvd0ZvY3VzZWQgPSBkb2N1bWVudC5oYXNGb2N1cygpOwogICAgbGV0IHJlY2VpdmVkVmlzaWJpbGl0eSA9IGZhbHNlOwoKICAgIGZ1bmN0aW9uIHN0b3AoKSB7CiAgICAgIGlmICghY29udHJvbGxlcikgcmV0dXJuOwogICAgICBhY3RpdmVTaWduYWwgPSB1bmRlZmluZWQ7CiAgICAgIGNvbnRyb2xsZXIuYWJvcnQoKTsKICAgICAgY29udHJvbGxlciA9IHVuZGVmaW5lZDsKICAgICAgd2luZG93LmNsZWFySW50ZXJ2YWwodGltZXIpOwogICAgICB0aW1lciA9IHVuZGVmaW5lZDsKICAgIH0KCiAgICBmdW5jdGlvbiBzeW5jQWN0aXZlU3RhdGUoKSB7CiAgICAgIGlmIChkaXNwb3NlZCkgcmV0dXJuOwogICAgICBpZiAoIWRvY3VtZW50VmlzaWJsZSB8fCAhbWFpbldpbmRvd1Zpc2libGUgfHwgIXdpbmRvd0ZvY3VzZWQpIHJldHVybiBzdG9wKCk7CiAgICAgIGlmIChjb250cm9sbGVyKSByZXR1cm47CiAgICAgIGNvbnRyb2xsZXIgPSBuZXcgQWJvcnRDb250cm9sbGVyKCk7CiAgICAgIGNvbnN0IHsgc2lnbmFsIH0gPSBjb250cm9sbGVyOwogICAgICBhY3RpdmVTaWduYWwgPSBzaWduYWw7CiAgICAgIGNvbnN0IHJlZnJlc2ggPSAoKSA9PiB7CiAgICAgICAgaWYgKHNpZ25hbC5hYm9ydGVkKSByZXR1cm47CiAgICAgICAgdm9pZCB1c2VBY2NvdW50c1N0b3JlLmdldFN0YXRlKCkucmVmcmVzaFN0YXR1cyhzaWduYWwpOwogICAgICAgIGZvciAoY29uc3Qgc3Vic2NyaWJlciBvZiBzdWJzY3JpYmVycykgc3Vic2NyaWJlcihzaWduYWwpOwogICAgICB9OwogICAgICB0aW1lciA9IHdpbmRvdy5zZXRJbnRlcnZhbChyZWZyZXNoLCBXT1JLQlVERFlfU1RBVFVTX1JFRlJFU0hfSU5URVJWQUxfTVMpOwogICAgICByZWZyZXNoKCk7CiAgICB9CgogICAgY29uc3Qgb25WaXNpYmlsaXR5Q2hhbmdlID0gKCkgPT4gewogICAgICBkb2N1bWVudFZpc2libGUgPSBkb2N1bWVudC52aXNpYmlsaXR5U3RhdGUgIT09ICJoaWRkZW4iOwogICAgICBzeW5jQWN0aXZlU3RhdGUoKTsKICAgIH07CiAgICBjb25zdCBvbkZvY3VzID0gKCkgPT4gewogICAgICB3aW5kb3dGb2N1c2VkID0gdHJ1ZTsKICAgICAgc3luY0FjdGl2ZVN0YXRlKCk7CiAgICB9OwogICAgY29uc3Qgb25CbHVyID0gKCkgPT4gewogICAgICB3aW5kb3dGb2N1c2VkID0gZmFsc2U7CiAgICAgIHN5bmNBY3RpdmVTdGF0ZSgpOwogICAgfTsKCiAgICBkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCJ2aXNpYmlsaXR5Y2hhbmdlIiwgb25WaXNpYmlsaXR5Q2hhbmdlKTsKICAgIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCJmb2N1cyIsIG9uRm9jdXMpOwogICAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoImJsdXIiLCBvbkJsdXIpOwogICAgc3luY0FjdGl2ZVN0YXRlKCk7CgogICAgbGV0IHVubGlzdGVuOiAoKCkgPT4gdm9pZCkgfCB1bmRlZmluZWQ7CiAgICBpZiAoIXdlYnVpKSB7CiAgICAgIHZvaWQgKGFzeW5jICgpID0+IHsKICAgICAgICB0cnkgewogICAgICAgICAgY29uc3QgZm4gPSBhd2FpdCBsaXN0ZW48Ym9vbGVhbj4oIm1haW4td2luZG93LXZpc2libGUiLCAoZXZlbnQpID0+IHsKICAgICAgICAgICAgaWYgKGRpc3Bvc2VkKSByZXR1cm47CiAgICAgICAgICAgIHJlY2VpdmVkVmlzaWJpbGl0eSA9IHRydWU7CiAgICAgICAgICAgIG1haW5XaW5kb3dWaXNpYmxlID0gZXZlbnQucGF5bG9hZDsKICAgICAgICAgICAgc3luY0FjdGl2ZVN0YXRlKCk7CiAgICAgICAgICB9KTsKICAgICAgICAgIGlmIChkaXNwb3NlZCkgewogICAgICAgICAgICBmbigpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgICB9CiAgICAgICAgICB1bmxpc3RlbiA9IGZuOwoKICAgICAgICAgIGlmIChyZWNlaXZlZFZpc2liaWxpdHkpIHJldHVybjsKICAgICAgICAgIGNvbnN0IHZpc2libGUgPSBhd2FpdCBnZXRDdXJyZW50V2luZG93KCkuaXNWaXNpYmxlKCk7CiAgICAgICAgICAvLyBUaGUgYXN5bmMgc25hcHNob3QgbWF5IHByZWRhdGUgYSBoaWRlL3Nob3cgZXZlbnQgcmVjZWl2ZWQgZHVyaW5nIHRoZSBxdWVyeS4KICAgICAgICAgIGlmIChkaXNwb3NlZCB8fCByZWNlaXZlZFZpc2liaWxpdHkpIHJldHVybjsKICAgICAgICAgIG1haW5XaW5kb3dWaXNpYmxlID0gdmlzaWJsZTsKICAgICAgICAgIHN5bmNBY3RpdmVTdGF0ZSgpOwogICAgICAgIH0gY2F0Y2ggewogICAgICAgICAgaWYgKCFkaXNwb3NlZCAmJiAhcmVjZWl2ZWRWaXNpYmlsaXR5KSB7CiAgICAgICAgICAgIC8vIFdpdGggbm8gbmF0aXZlIHZpc2liaWxpdHkgaW5mb3JtYXRpb24sIGtlZXAgZm9sbG93aW5nIERPTSB2aXNpYmlsaXR5IGFuZCBmb2N1cy4KICAgICAgICAgICAgbWFpbldpbmRvd1Zpc2libGUgPSB0cnVlOwogICAgICAgICAgICBzeW5jQWN0aXZlU3RhdGUoKTsKICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIH0pKCk7CiAgICB9CgogICAgcmV0dXJuICgpID0+IHsKICAgICAgZGlzcG9zZWQgPSB0cnVlOwogICAgICBzdG9wKCk7CiAgICAgIGRvY3VtZW50LnJlbW92ZUV2ZW50TGlzdGVuZXIoInZpc2liaWxpdHljaGFuZ2UiLCBvblZpc2liaWxpdHlDaGFuZ2UpOwogICAgICB3aW5kb3cucmVtb3ZlRXZlbnRMaXN0ZW5lcigiZm9jdXMiLCBvbkZvY3VzKTsKICAgICAgd2luZG93LnJlbW92ZUV2ZW50TGlzdGVuZXIoImJsdXIiLCBvbkJsdXIpOwogICAgICB1bmxpc3Rlbj8uKCk7CiAgICB9OwogIH0sIFtdKTsKfQo=
+import { useEffect } from "react";
+import { listen } from "@tauri-apps/api/event";
+import { getCurrentWindow } from "@tauri-apps/api/window";
+
+import * as api from "@/lib/api";
+import { useAccountsStore } from "@/stores/accounts";
+
+export const WORKBUDDY_STATUS_REFRESH_INTERVAL_MS = 60 * 1000;
+
+// The layout owns the only timer. Pages mounted between ticks also need an initial refresh.
+const subscribers = new Set<(signal: AbortSignal) => void>();
+let activeSignal: AbortSignal | undefined;
+
+export function subscribeWorkbuddyRefresh(refresh: (signal: AbortSignal) => void) {
+  subscribers.add(refresh);
+  if (activeSignal) refresh(activeSignal);
+  return () => { subscribers.delete(refresh); };
+}
+
+/** Refresh WorkBuddy status only while the main window is visible and focused. */
+export function useWorkbuddyStatusRefresh() {
+  useEffect(() => {
+    let disposed = false;
+    let controller: AbortController | undefined;
+    let timer: number | undefined;
+    let documentVisible = document.visibilityState !== "hidden";
+    const webui = api.isWebui();
+    // Tauri emits the startup visibility decision before the WebView may have
+    // installed this listener. Keep desktop inactive until isVisible() supplies
+    // the authoritative initial value; later transitions arrive via the event.
+    let mainWindowVisible = webui;
+    let windowFocused = document.hasFocus();
+    let receivedVisibility = false;
+
+    function stop() {
+      if (!controller) return;
+      activeSignal = undefined;
+      controller.abort();
+      controller = undefined;
+      window.clearInterval(timer);
+      timer = undefined;
+    }
+
+    function syncActiveState() {
+      if (disposed) return;
+      if (!documentVisible || !mainWindowVisible || !windowFocused) return stop();
+      if (controller) return;
+      controller = new AbortController();
+      const { signal } = controller;
+      activeSignal = signal;
+      const refresh = () => {
+        if (signal.aborted) return;
+        void useAccountsStore.getState().refreshStatus(signal);
+        for (const subscriber of subscribers) subscriber(signal);
+      };
+      timer = window.setInterval(refresh, WORKBUDDY_STATUS_REFRESH_INTERVAL_MS);
+      refresh();
+    }
+
+    const onVisibilityChange = () => {
+      documentVisible = document.visibilityState !== "hidden";
+      syncActiveState();
+    };
+    const onFocus = () => {
+      windowFocused = true;
+      syncActiveState();
+    };
+    const onBlur = () => {
+      windowFocused = false;
+      syncActiveState();
+    };
+
+    document.addEventListener("visibilitychange", onVisibilityChange);
+    window.addEventListener("focus", onFocus);
+    window.addEventListener("blur", onBlur);
+    syncActiveState();
+
+    let unlisten: (() => void) | undefined;
+    if (!webui) {
+      void (async () => {
+        try {
+          const fn = await listen<boolean>("main-window-visible", (event) => {
+            if (disposed) return;
+            receivedVisibility = true;
+            mainWindowVisible = event.payload;
+            syncActiveState();
+          });
+          if (disposed) {
+            fn();
+            return;
+          }
+          unlisten = fn;
+
+          if (receivedVisibility) return;
+          const visible = await getCurrentWindow().isVisible();
+          // The async snapshot may predate a hide/show event received during the query.
+          if (disposed || receivedVisibility) return;
+          mainWindowVisible = visible;
+          syncActiveState();
+        } catch {
+          if (!disposed && !receivedVisibility) {
+            // With no native visibility information, keep following DOM visibility and focus.
+            mainWindowVisible = true;
+            syncActiveState();
+          }
+        }
+      })();
+    }
+
+    return () => {
+      disposed = true;
+      stop();
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+      window.removeEventListener("focus", onFocus);
+      window.removeEventListener("blur", onBlur);
+      unlisten?.();
+    };
+  }, []);
+}

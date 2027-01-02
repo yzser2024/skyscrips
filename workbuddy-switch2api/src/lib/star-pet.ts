@@ -1,1 +1,59 @@
-Ly8gUHJldmlvdXMgcmVsZWFzZXMgc3RvcmVkIGEga2VlcHNha2UgaGVyZS4gT25seSByZWFkIGV4aXN0aW5nIGNhcmRzLgpleHBvcnQgY29uc3QgU1RBUl9QRVRfU1RPUkFHRV9LRVkgPSAid2Itc3dpdGNoOnN0YXItcGV0OnYxIjsKCmV4cG9ydCBpbnRlcmZhY2UgU3RhclBldCB7CiAgaWQ6IHN0cmluZzsKICBlbW9qaTogc3RyaW5nOwogIG5hbWU6IHN0cmluZzsKfQoKZXhwb3J0IGludGVyZmFjZSBTdGFyUGV0Q2xhaW0gewogIGNsYWltZWRBdDogc3RyaW5nOwogIHN0YXJzQXRDbGFpbTogbnVtYmVyOwogIHBldElkOiBzdHJpbmc7Cn0KCmV4cG9ydCBjb25zdCBTVEFSX1BFVFM6IHJlYWRvbmx5IFN0YXJQZXRbXSA9IFsKICB7IGlkOiAiY29tZXQtY2F0IiwgZW1vamk6ICLwn5CxIiwgbmFtZTogIuW9l+aYn+eMqyIgfSwKICB7IGlkOiAibmVidWxhLXB1cCIsIGVtb2ppOiAi8J+QtiIsIG5hbWU6ICLmmJ/kupHlsI/ni5ciIH0sCiAgeyBpZDogIm1vb24tcmFiYml0IiwgZW1vamk6ICLwn5CwIiwgbmFtZTogIuaciOWFieWFlCIgfSwKICB7IGlkOiAib3JiaXQtZm94IiwgZW1vamk6ICLwn6aKIiwgbmFtZTogIui9qOmBk+eLkCIgfSwKICB7IGlkOiAic3RhcmxpZ2h0LWRyYWdvbiIsIGVtb2ppOiAi8J+QsiIsIG5hbWU6ICLmmJ/lhYnpvpkiIH0sCl07CgppbnRlcmZhY2UgU3RvcmFnZUxpa2UgewogIGdldEl0ZW0oa2V5OiBzdHJpbmcpOiBzdHJpbmcgfCBudWxsOwp9CgpmdW5jdGlvbiBzdG9yYWdlKCk6IFN0b3JhZ2VMaWtlIHwgbnVsbCB7CiAgdHJ5IHsKICAgIHJldHVybiB0eXBlb2YgbG9jYWxTdG9yYWdlID09PSAidW5kZWZpbmVkIiA/IG51bGwgOiBsb2NhbFN0b3JhZ2U7CiAgfSBjYXRjaCB7CiAgICByZXR1cm4gbnVsbDsKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiByZWFkU3RhclBldENsYWltKHN0b3JlOiBTdG9yYWdlTGlrZSB8IG51bGwgPSBzdG9yYWdlKCkpOiBTdGFyUGV0Q2xhaW0gfCBudWxsIHsKICBpZiAoIXN0b3JlKSByZXR1cm4gbnVsbDsKICB0cnkgewogICAgY29uc3QgdmFsdWU6IHVua25vd24gPSBKU09OLnBhcnNlKHN0b3JlLmdldEl0ZW0oU1RBUl9QRVRfU1RPUkFHRV9LRVkpID8/ICJudWxsIik7CiAgICBpZiAoIXZhbHVlIHx8IHR5cGVvZiB2YWx1ZSAhPT0gIm9iamVjdCIpIHJldHVybiBudWxsOwogICAgY29uc3QgY2xhaW0gPSB2YWx1ZSBhcyBQYXJ0aWFsPFN0YXJQZXRDbGFpbT47CiAgICBjb25zdCBjbGFpbWVkQXQgPSBjbGFpbS5jbGFpbWVkQXQ7CiAgICBjb25zdCBzdGFyc0F0Q2xhaW0gPSBjbGFpbS5zdGFyc0F0Q2xhaW07CiAgICBjb25zdCBwZXRJZCA9IGNsYWltLnBldElkOwogICAgaWYgKAogICAgICB0eXBlb2YgY2xhaW1lZEF0ICE9PSAic3RyaW5nIiB8fAogICAgICB0eXBlb2Ygc3RhcnNBdENsYWltICE9PSAibnVtYmVyIiB8fAogICAgICAhTnVtYmVyLmlzSW50ZWdlcihzdGFyc0F0Q2xhaW0pIHx8CiAgICAgIHN0YXJzQXRDbGFpbSA8IDAgfHwKICAgICAgdHlwZW9mIHBldElkICE9PSAic3RyaW5nIiB8fAogICAgICAhU1RBUl9QRVRTLnNvbWUoKHBldCkgPT4gcGV0LmlkID09PSBwZXRJZCkKICAgICkgewogICAgICByZXR1cm4gbnVsbDsKICAgIH0KICAgIHJldHVybiB7IGNsYWltZWRBdCwgc3RhcnNBdENsYWltLCBwZXRJZCB9OwogIH0gY2F0Y2ggewogICAgcmV0dXJuIG51bGw7CiAgfQp9Cg==
+// Previous releases stored a keepsake here. Only read existing cards.
+export const STAR_PET_STORAGE_KEY = "wb-switch:star-pet:v1";
+
+export interface StarPet {
+  id: string;
+  emoji: string;
+  name: string;
+}
+
+export interface StarPetClaim {
+  claimedAt: string;
+  starsAtClaim: number;
+  petId: string;
+}
+
+export const STAR_PETS: readonly StarPet[] = [
+  { id: "comet-cat", emoji: "🐱", name: "彗星猫" },
+  { id: "nebula-pup", emoji: "🐶", name: "星云小狗" },
+  { id: "moon-rabbit", emoji: "🐰", name: "月光兔" },
+  { id: "orbit-fox", emoji: "🦊", name: "轨道狐" },
+  { id: "starlight-dragon", emoji: "🐲", name: "星光龙" },
+];
+
+interface StorageLike {
+  getItem(key: string): string | null;
+}
+
+function storage(): StorageLike | null {
+  try {
+    return typeof localStorage === "undefined" ? null : localStorage;
+  } catch {
+    return null;
+  }
+}
+
+export function readStarPetClaim(store: StorageLike | null = storage()): StarPetClaim | null {
+  if (!store) return null;
+  try {
+    const value: unknown = JSON.parse(store.getItem(STAR_PET_STORAGE_KEY) ?? "null");
+    if (!value || typeof value !== "object") return null;
+    const claim = value as Partial<StarPetClaim>;
+    const claimedAt = claim.claimedAt;
+    const starsAtClaim = claim.starsAtClaim;
+    const petId = claim.petId;
+    if (
+      typeof claimedAt !== "string" ||
+      typeof starsAtClaim !== "number" ||
+      !Number.isInteger(starsAtClaim) ||
+      starsAtClaim < 0 ||
+      typeof petId !== "string" ||
+      !STAR_PETS.some((pet) => pet.id === petId)
+    ) {
+      return null;
+    }
+    return { claimedAt, starsAtClaim, petId };
+  } catch {
+    return null;
+  }
+}

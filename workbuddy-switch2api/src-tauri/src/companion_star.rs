@@ -1,1 +1,468 @@
-dXNlIHNlcmRlOjp7RGVzZXJpYWxpemUsIFNlcmlhbGl6ZX07DQp1c2Ugc3RkOjp7DQogICAgcHJvY2Vzczo6U3RkaW8sDQogICAgc3luYzo6ew0KICAgICAgICBhdG9taWM6OntBdG9taWNVNjQsIE9yZGVyaW5nfSwNCiAgICAgICAgTXV0ZXgsIE9uY2VMb2NrLA0KICAgIH0sDQogICAgdGltZTo6e0R1cmF0aW9uLCBTeXN0ZW1UaW1lLCBVTklYX0VQT0NIfSwNCn07DQp1c2UgdGF1cmk6Ok1hbmFnZXI7DQp1c2UgdGF1cmlfcGx1Z2luX29wZW5lcjo6T3BlbmVyRXh0Ow0KdXNlIHRva2lvOjppbzo6e0FzeW5jQnVmUmVhZEV4dCwgQXN5bmNSZWFkRXh0LCBCdWZSZWFkZXJ9Ow0KdXNlIHRva2lvOjp7cHJvY2Vzczo6Q29tbWFuZCwgdGltZTo6dGltZW91dH07DQp1c2Ugd2Jfc3dpdGNoX2NvcmU6Om1vZHVsZXM6OnVwZGF0ZTo6e0dJVEhVQl9PV05FUiwgR0lUSFVCX1JFUE99Ow0KDQpwdWIoY3JhdGUpIGNvbnN0IFNUQVJfVFRMOiBEdXJhdGlvbiA9IER1cmF0aW9uOjpmcm9tX3NlY3MoMTUgKiAyNCAqIDYwICogNjApOw0Kc3RhdGljIFNUQVJfQ0hFQ0s6IHRva2lvOjpzeW5jOjpNdXRleDwoKT4gPSB0b2tpbzo6c3luYzo6TXV0ZXg6OmNvbnN0X25ldygoKSk7DQoNCiNbZGVyaXZlKERlc2VyaWFsaXplLCBTZXJpYWxpemUpXQ0Kc3RydWN0IFN0YXJWZXJpZmljYXRpb24gew0KICAgIHJlcG9zaXRvcnk6IFN0cmluZywNCiAgICB2ZXJpZmllZF9hdDogdTY0LA0KfQ0KDQpmbiBjYWNoZV9wYXRoKCkgLT4gc3RkOjpwYXRoOjpQYXRoQnVmIHsNCiAgICB3Yl9zd2l0Y2hfY29yZTo6bW9kdWxlczo6Y29uZmlnOjpzdG9yZV9kaXIoKS5qb2luKCJnaXRodWItc3Rhci12ZXJpZmljYXRpb24uanNvbiIpDQp9DQoNCmZuIHZhbGlkX3ZlcmlmaWNhdGlvbihjYWNoZTogJlN0YXJWZXJpZmljYXRpb24sIG5vdzogU3lzdGVtVGltZSkgLT4gT3B0aW9uPFN5c3RlbVRpbWU+IHsNCiAgICBpZiBjYWNoZS5yZXBvc2l0b3J5ICE9IGZvcm1hdCEoIntHSVRIVUJfT1dORVJ9L3tHSVRIVUJfUkVQT30iKSB7DQogICAgICAgIHJldHVybiBOb25lOw0KICAgIH0NCiAgICBsZXQgdmVyaWZpZWQgPSBVTklYX0VQT0NILmNoZWNrZWRfYWRkKER1cmF0aW9uOjpmcm9tX3NlY3MoY2FjaGUudmVyaWZpZWRfYXQpKT87DQogICAgbm93LmR1cmF0aW9uX3NpbmNlKHZlcmlmaWVkKQ0KICAgICAgICAub2soKQ0KICAgICAgICAuZmlsdGVyKHxhZ2V8ICphZ2UgPCBTVEFSX1RUTCkNCiAgICAgICAgLm1hcCh8X3wgdmVyaWZpZWQpDQp9DQoNCnB1YihjcmF0ZSkgZm4gdmVyaWZpZWRfYXQoKSAtPiBPcHRpb248U3lzdGVtVGltZT4gew0KICAgIGxldCBjYWNoZTogU3RhclZlcmlmaWNhdGlvbiA9DQogICAgICAgIHNlcmRlX2pzb246OmZyb21fc2xpY2UoJnN0ZDo6ZnM6OnJlYWQoY2FjaGVfcGF0aCgpKS5vaygpPykub2soKT87DQogICAgdmFsaWRfdmVyaWZpY2F0aW9uKCZjYWNoZSwgU3lzdGVtVGltZTo6bm93KCkpDQp9DQoNCnB1YihjcmF0ZSkgZm4gZXhwaXJlc19hdCgpIC0+IE9wdGlvbjxTeXN0ZW1UaW1lPiB7DQogICAgdmVyaWZpZWRfYXQoKT8uY2hlY2tlZF9hZGQoU1RBUl9UVEwpDQp9DQoNCiNbdGF1cmk6OmNvbW1hbmRdDQpwdWIgZm4gY29tcGFuaW9uX3N0YXJfZXhwaXJlc19hdCh3aW5kb3c6IHRhdXJpOjpXZWJ2aWV3V2luZG93KSAtPiBPcHRpb248dTY0PiB7DQogICAgaWYgd2luZG93LmxhYmVsKCkgIT0gIm1haW4iIHsNCiAgICAgICAgcmV0dXJuIE5vbmU7DQogICAgfQ0KICAgIGxldCBtaWxsaXMgPSBleHBpcmVzX2F0KCk/LmR1cmF0aW9uX3NpbmNlKFVOSVhfRVBPQ0gpLm9rKCk/LmFzX21pbGxpcygpOw0KICAgIHU2NDo6dHJ5X2Zyb20obWlsbGlzKS5vaygpDQp9DQoNCmZuIHJlbWVtYmVyX3N0YXIoc3RhdHVzOiBTdGFyU3RhdHVzKSB7DQogICAgaWYgc3RhdHVzID09IFN0YXJTdGF0dXM6OlN0YXJyZWQgew0KICAgICAgICBpZiBsZXQgT2sobm93KSA9IFN5c3RlbVRpbWU6Om5vdygpLmR1cmF0aW9uX3NpbmNlKFVOSVhfRVBPQ0gpIHsNCiAgICAgICAgICAgIGxldCBjYWNoZSA9IFN0YXJWZXJpZmljYXRpb24gew0KICAgICAgICAgICAgICAgIHJlcG9zaXRvcnk6IGZvcm1hdCEoIntHSVRIVUJfT1dORVJ9L3tHSVRIVUJfUkVQT30iKSwNCiAgICAgICAgICAgICAgICB2ZXJpZmllZF9hdDogbm93LmFzX3NlY3MoKSwNCiAgICAgICAgICAgIH07DQogICAgICAgICAgICBpZiBsZXQgT2sodGV4dCkgPSBzZXJkZV9qc29uOjp0b19zdHJpbmcoJmNhY2hlKSB7DQogICAgICAgICAgICAgICAgbGV0IF8gPSB3Yl9zd2l0Y2hfY29yZTo6bW9kdWxlczo6Y29uZmlnOjphdG9taWNfd3JpdGUoJmNhY2hlX3BhdGgoKSwgJnRleHQpOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfSBlbHNlIGlmIG1hdGNoZXMhKHN0YXR1cywgU3RhclN0YXR1czo6VW5zdGFycmVkIHwgU3RhclN0YXR1czo6TG9naW5SZXF1aXJlZCkgew0KICAgICAgICBsZXQgXyA9IHN0ZDo6ZnM6OnJlbW92ZV9maWxlKGNhY2hlX3BhdGgoKSk7DQogICAgfQ0KfQ0KDQojW2Rlcml2ZShDbG9uZSwgQ29weSwgRGVidWcsIFBhcnRpYWxFcSwgU2VyaWFsaXplKV0NCiNbc2VyZGUocmVuYW1lX2FsbCA9ICJjYW1lbENhc2UiKV0NCnB1YiBlbnVtIFN0YXJTdGF0dXMgew0KICAgIFN0YXJyZWQsDQogICAgVW5zdGFycmVkLA0KICAgIE1pc3NpbmdDbGksDQogICAgTG9naW5SZXF1aXJlZCwNCiAgICBVbmF2YWlsYWJsZSwNCn0NCg0KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEsIFNlcmlhbGl6ZSldDQojW3NlcmRlKHJlbmFtZV9hbGwgPSAiY2FtZWxDYXNlIildDQpwdWIgZW51bSBHaXRodWJMb2dpblBoYXNlIHsNCiAgICBTdGFydGluZywNCiAgICBBdXRob3JpemluZywNCiAgICBDb21wbGV0ZSwNCiAgICBGYWlsZWQsDQogICAgTWlzc2luZ0NsaSwNCiAgICBFeHBpcmVkLA0KICAgIENhbmNlbGxlZCwNCn0NCg0KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBTZXJpYWxpemUpXQ0KI1tzZXJkZShyZW5hbWVfYWxsID0gImNhbWVsQ2FzZSIpXQ0KcHViIHN0cnVjdCBHaXRodWJCcm93c2VyTG9naW4gew0KICAgIGlkOiBTdHJpbmcsDQogICAgcGhhc2U6IEdpdGh1YkxvZ2luUGhhc2UsDQogICAgdXNlcl9jb2RlOiBPcHRpb248U3RyaW5nPiwNCiAgICBicm93c2VyX29wZW5lZDogYm9vbCwNCn0NCg0KaW1wbCBHaXRodWJCcm93c2VyTG9naW4gew0KICAgIGZuIHBlbmRpbmcoJnNlbGYpIC0+IGJvb2wgew0KICAgICAgICBtYXRjaGVzISgNCiAgICAgICAgICAgIHNlbGYucGhhc2UsDQogICAgICAgICAgICBHaXRodWJMb2dpblBoYXNlOjpTdGFydGluZyB8IEdpdGh1YkxvZ2luUGhhc2U6OkF1dGhvcml6aW5nDQogICAgICAgICkNCiAgICB9DQp9DQoNCnN0cnVjdCBMb2dpblNlc3Npb24gew0KICAgIHNuYXBzaG90OiBHaXRodWJCcm93c2VyTG9naW4sDQogICAgdGFzazogdG9raW86OnRhc2s6OkFib3J0SGFuZGxlLA0KfQ0Kc3RhdGljIExPR0lOOiBPbmNlTG9jazxNdXRleDxPcHRpb248TG9naW5TZXNzaW9uPj4+ID0gT25jZUxvY2s6Om5ldygpOw0Kc3RhdGljIExPR0lOX1NFUVVFTkNFOiBBdG9taWNVNjQgPSBBdG9taWNVNjQ6Om5ldygwKTsNCmZuIGxvZ2luX3N0YXRlKCkgLT4gJidzdGF0aWMgTXV0ZXg8T3B0aW9uPExvZ2luU2Vzc2lvbj4+IHsNCiAgICBMT0dJTi5nZXRfb3JfaW5pdCh8fCBNdXRleDo6bmV3KE5vbmUpKQ0KfQ0KDQpmbiB1cGRhdGVfbG9naW4oaWQ6ICZzdHIsIHVwZGF0ZTogaW1wbCBGbk9uY2UoJm11dCBHaXRodWJCcm93c2VyTG9naW4pKSB7DQogICAgaWYgbGV0IE9rKG11dCBzdGF0ZSkgPSBsb2dpbl9zdGF0ZSgpLmxvY2soKSB7DQogICAgICAgIGlmIGxldCBTb21lKHNlc3Npb24pID0gc3RhdGUNCiAgICAgICAgICAgIC5hc19tdXQoKQ0KICAgICAgICAgICAgLmZpbHRlcih8c3wgcy5zbmFwc2hvdC5pZCA9PSBpZCAmJiBzLnNuYXBzaG90LnBlbmRpbmcoKSkNCiAgICAgICAgew0KICAgICAgICAgICAgdXBkYXRlKCZtdXQgc2Vzc2lvbi5zbmFwc2hvdCk7DQogICAgICAgIH0NCiAgICB9DQp9DQoNCi8vIE9ubHkgZXhwb3NlIHRoZSBzaG9ydCwgcHVibGljIGRldmljZSBjb2RlLiBOZXZlciBmb3J3YXJkIENMSSBvdXRwdXQgb3IgYWNjZXNzIHRva2Vucy4NCmZuIGRldmljZV9jb2RlKGxpbmU6ICZzdHIpIC0+IE9wdGlvbjxTdHJpbmc+IHsNCiAgICBpZiAhbGluZS5jb250YWlucygiY29kZToiKSB7DQogICAgICAgIHJldHVybiBOb25lOw0KICAgIH0NCiAgICBsaW5lLnNwbGl0X2FzY2lpX3doaXRlc3BhY2UoKQ0KICAgICAgICAuZmluZCh8d29yZHwgew0KICAgICAgICAgICAgbGV0IGJ5dGVzID0gd29yZC5hc19ieXRlcygpOw0KICAgICAgICAgICAgYnl0ZXMubGVuKCkgPT0gOQ0KICAgICAgICAgICAgICAgICYmIGJ5dGVzWzRdID09IGInLScNCiAgICAgICAgICAgICAgICAmJiBieXRlcw0KICAgICAgICAgICAgICAgICAgICAuaXRlcigpDQogICAgICAgICAgICAgICAgICAgIC5lbnVtZXJhdGUoKQ0KICAgICAgICAgICAgICAgICAgICAuYWxsKHwoaSwgYyl8IGkgPT0gNCB8fCBjLmlzX2FzY2lpX3VwcGVyY2FzZSgpIHx8IGMuaXNfYXNjaWlfZGlnaXQoKSkNCiAgICAgICAgfSkNCiAgICAgICAgLm1hcChzdHI6OnRvX293bmVkKQ0KfQ0KDQphc3luYyBmbiBicm93c2VyX2xvZ2luKHdpbmRvdzogdGF1cmk6OldlYnZpZXdXaW5kb3csIGlkOiAmc3RyKSAtPiBHaXRodWJMb2dpblBoYXNlIHsNCiAgICBsZXQgbXV0IGNtZCA9IENvbW1hbmQ6Om5ldyhnaXRodWJfY2xpKCkpOw0KICAgIGNtZC5hcmdzKFsNCiAgICAgICAgImF1dGgiLA0KICAgICAgICAibG9naW4iLA0KICAgICAgICAiLS1ob3N0bmFtZSIsDQogICAgICAgICJnaXRodWIuY29tIiwNCiAgICAgICAgIi0tZ2l0LXByb3RvY29sIiwNCiAgICAgICAgImh0dHBzIiwNCiAgICAgICAgIi0td2ViIiwNCiAgICBdKQ0KICAgIC5zdGRpbihTdGRpbzo6bnVsbCgpKQ0KICAgIC5zdGRvdXQoU3RkaW86Om51bGwoKSkNCiAgICAuc3RkZXJyKFN0ZGlvOjpwaXBlZCgpKQ0KICAgIC5raWxsX29uX2Ryb3AodHJ1ZSkNCiAgICAuZW52KCJHSF9OT19VUERBVEVfTk9USUZJRVIiLCAiMSIpDQogICAgLmVudigiTk9fQ09MT1IiLCAiMSIpDQogICAgLmVudl9yZW1vdmUoIkdIX1RPS0VOIikNCiAgICAuZW52X3JlbW92ZSgiR0lUSFVCX1RPS0VOIikNCiAgICAuZW52X3JlbW92ZSgiR0hfUFJPTVBUX0RJU0FCTEVEIikNCiAgICAuZW52X3JlbW92ZSgiR0hfQlJPV1NFUiIpDQogICAgLmVudl9yZW1vdmUoIkJST1dTRVIiKTsNCiAgICAjW2NmZyh3aW5kb3dzKV0NCiAgICB7DQogICAgICAgIGNtZC5jcmVhdGlvbl9mbGFncygweDA4MDBfMDAwMCk7DQogICAgICAgIGlmIGxldCBTb21lKHByb3h5KSA9IHdpbmRvd3NfcHJveHkoKSB7DQogICAgICAgICAgICBjbWQuZW52KCJIVFRQU19QUk9YWSIsIHByb3h5KTsNCiAgICAgICAgfQ0KICAgIH0NCiAgICBsZXQgbXV0IGNoaWxkID0gbWF0Y2ggY21kLnNwYXduKCkgew0KICAgICAgICBPayhjaGlsZCkgPT4gY2hpbGQsDQogICAgICAgIEVycihlcnJvcikgaWYgZXJyb3Iua2luZCgpID09IHN0ZDo6aW86OkVycm9yS2luZDo6Tm90Rm91bmQgPT4gew0KICAgICAgICAgICAgcmV0dXJuIEdpdGh1YkxvZ2luUGhhc2U6Ok1pc3NpbmdDbGkNCiAgICAgICAgfQ0KICAgICAgICBFcnIoXykgPT4gcmV0dXJuIEdpdGh1YkxvZ2luUGhhc2U6OkZhaWxlZCwNCiAgICB9Ow0KICAgIGxldCBTb21lKHN0ZGVycikgPSBjaGlsZC5zdGRlcnIudGFrZSgpIGVsc2Ugew0KICAgICAgICByZXR1cm4gR2l0aHViTG9naW5QaGFzZTo6RmFpbGVkOw0KICAgIH07DQogICAgbGV0IG11dCBsaW5lcyA9IEJ1ZlJlYWRlcjo6bmV3KHN0ZGVyci50YWtlKDY0ICogMTAyNCkpLmxpbmVzKCk7DQogICAgbGV0IG11dCBvcGVuZWQgPSBmYWxzZTsNCiAgICB3aGlsZSBsZXQgT2soU29tZShsaW5lKSkgPSBsaW5lcy5uZXh0X2xpbmUoKS5hd2FpdCB7DQogICAgICAgIGlmICFvcGVuZWQgew0KICAgICAgICAgICAgaWYgbGV0IFNvbWUoY29kZSkgPSBkZXZpY2VfY29kZSgmbGluZSkgew0KICAgICAgICAgICAgICAgIG9wZW5lZCA9IHRydWU7DQogICAgICAgICAgICAgICAgbGV0IGJyb3dzZXJfb3BlbmVkID0gd2luZG93DQogICAgICAgICAgICAgICAgICAgIC5hcHBfaGFuZGxlKCkNCiAgICAgICAgICAgICAgICAgICAgLm9wZW5lcigpDQogICAgICAgICAgICAgICAgICAgIC5vcGVuX3VybCgiaHR0cHM6Ly9naXRodWIuY29tL2xvZ2luL2RldmljZSIsIE5vbmU6Ojwmc3RyPikNCiAgICAgICAgICAgICAgICAgICAgLmlzX29rKCk7DQogICAgICAgICAgICAgICAgdXBkYXRlX2xvZ2luKGlkLCB8c3RhdGV8IHsNCiAgICAgICAgICAgICAgICAgICAgc3RhdGUucGhhc2UgPSBHaXRodWJMb2dpblBoYXNlOjpBdXRob3JpemluZzsNCiAgICAgICAgICAgICAgICAgICAgc3RhdGUudXNlcl9jb2RlID0gU29tZShjb2RlKTsNCiAgICAgICAgICAgICAgICAgICAgc3RhdGUuYnJvd3Nlcl9vcGVuZWQgPSBicm93c2VyX29wZW5lZDsNCiAgICAgICAgICAgICAgICB9KTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCiAgICBkcm9wKGxpbmVzKTsNCiAgICBtYXRjaCBjaGlsZC53YWl0KCkuYXdhaXQgew0KICAgICAgICBPayhzdGF0dXMpIGlmIHN0YXR1cy5zdWNjZXNzKCkgPT4gR2l0aHViTG9naW5QaGFzZTo6Q29tcGxldGUsDQogICAgICAgIF8gPT4gR2l0aHViTG9naW5QaGFzZTo6RmFpbGVkLA0KICAgIH0NCn0NCg0KZm4gYWxsb3dfbG9naW4od2luZG93OiAmdGF1cmk6OldlYnZpZXdXaW5kb3cpIC0+IFJlc3VsdDwoKSwgU3RyaW5nPiB7DQogICAgaWYgIWNmZyEoZGVza3RvcCkgfHwgY3JhdGU6OmlzX3NjcmVlbnNob3RfZGVtbygpIHx8IHdpbmRvdy5sYWJlbCgpICE9ICJtYWluIiB7DQogICAgICAgIHJldHVybiBFcnIoIkdpdEh1YiBicm93c2VyIGxvZ2luIGlzIG9ubHkgYXZhaWxhYmxlIGluIHRoZSBtYWluIGRlc2t0b3Agd2luZG93Ii5pbnRvKCkpOw0KICAgIH0NCiAgICBPaygoKSkNCn0NCg0KI1t0YXVyaTo6Y29tbWFuZF0NCnB1YiBhc3luYyBmbiBzdGFydF9jb21wYW5pb25fZ2l0aHViX2xvZ2luKA0KICAgIHdpbmRvdzogdGF1cmk6OldlYnZpZXdXaW5kb3csDQopIC0+IFJlc3VsdDxHaXRodWJCcm93c2VyTG9naW4sIFN0cmluZz4gew0KICAgIGFsbG93X2xvZ2luKCZ3aW5kb3cpPzsNCiAgICBsZXQgbXV0IHN0YXRlID0gbG9naW5fc3RhdGUoKQ0KICAgICAgICAubG9jaygpDQogICAgICAgIC5tYXBfZXJyKHxffCAiR2l0SHViIGxvZ2luIGlzIHVuYXZhaWxhYmxlIi50b19zdHJpbmcoKSk/Ow0KICAgIGlmIGxldCBTb21lKHNlc3Npb24pID0gc3RhdGUuYXNfcmVmKCkuZmlsdGVyKHxzfCBzLnNuYXBzaG90LnBlbmRpbmcoKSkgew0KICAgICAgICByZXR1cm4gT2soc2Vzc2lvbi5zbmFwc2hvdC5jbG9uZSgpKTsNCiAgICB9DQogICAgbGV0IHNuYXBzaG90ID0gR2l0aHViQnJvd3NlckxvZ2luIHsNCiAgICAgICAgaWQ6IExPR0lOX1NFUVVFTkNFLmZldGNoX2FkZCgxLCBPcmRlcmluZzo6UmVsYXhlZCkudG9fc3RyaW5nKCksDQogICAgICAgIHBoYXNlOiBHaXRodWJMb2dpblBoYXNlOjpTdGFydGluZywNCiAgICAgICAgdXNlcl9jb2RlOiBOb25lLA0KICAgICAgICBicm93c2VyX29wZW5lZDogZmFsc2UsDQogICAgfTsNCiAgICBsZXQgaWQgPSBzbmFwc2hvdC5pZC5jbG9uZSgpOw0KICAgIGxldCB0YXNrID0gdG9raW86OnNwYXduKGFzeW5jIG1vdmUgew0KICAgICAgICBsZXQgcGhhc2UgPSB0aW1lb3V0KER1cmF0aW9uOjpmcm9tX3NlY3MoNjAwKSwgYnJvd3Nlcl9sb2dpbih3aW5kb3csICZpZCkpDQogICAgICAgICAgICAuYXdhaXQNCiAgICAgICAgICAgIC51bndyYXBfb3IoR2l0aHViTG9naW5QaGFzZTo6RXhwaXJlZCk7DQogICAgICAgIHVwZGF0ZV9sb2dpbigmaWQsIHxzdGF0ZXwgew0KICAgICAgICAgICAgc3RhdGUucGhhc2UgPSBwaGFzZTsNCiAgICAgICAgICAgIHN0YXRlLnVzZXJfY29kZSA9IE5vbmU7DQogICAgICAgIH0pOw0KICAgIH0pOw0KICAgICpzdGF0ZSA9IFNvbWUoTG9naW5TZXNzaW9uIHsNCiAgICAgICAgc25hcHNob3Q6IHNuYXBzaG90LmNsb25lKCksDQogICAgICAgIHRhc2s6IHRhc2suYWJvcnRfaGFuZGxlKCksDQogICAgfSk7DQogICAgT2soc25hcHNob3QpDQp9DQoNCiNbdGF1cmk6OmNvbW1hbmRdDQpwdWIgYXN5bmMgZm4gZ2V0X2NvbXBhbmlvbl9naXRodWJfbG9naW4oDQogICAgd2luZG93OiB0YXVyaTo6V2Vidmlld1dpbmRvdywNCiAgICBpZDogU3RyaW5nLA0KKSAtPiBSZXN1bHQ8R2l0aHViQnJvd3NlckxvZ2luLCBTdHJpbmc+IHsNCiAgICBhbGxvd19sb2dpbigmd2luZG93KT87DQogICAgbGV0IHN0YXRlID0gbG9naW5fc3RhdGUoKQ0KICAgICAgICAubG9jaygpDQogICAgICAgIC5tYXBfZXJyKHxffCAiR2l0SHViIGxvZ2luIGlzIHVuYXZhaWxhYmxlIi50b19zdHJpbmcoKSk/Ow0KICAgIHN0YXRlDQogICAgICAgIC5hc19yZWYoKQ0KICAgICAgICAuZmlsdGVyKHxzfCBzLnNuYXBzaG90LmlkID09IGlkKQ0KICAgICAgICAubWFwKHxzfCBzLnNuYXBzaG90LmNsb25lKCkpDQogICAgICAgIC5va19vcl9lbHNlKHx8ICJHaXRIdWIgbG9naW4gc2Vzc2lvbiBleHBpcmVkIi5pbnRvKCkpDQp9DQoNCiNbdGF1cmk6OmNvbW1hbmRdDQpwdWIgYXN5bmMgZm4gY2FuY2VsX2NvbXBhbmlvbl9naXRodWJfbG9naW4oDQogICAgd2luZG93OiB0YXVyaTo6V2Vidmlld1dpbmRvdywNCiAgICBpZDogU3RyaW5nLA0KKSAtPiBSZXN1bHQ8KCksIFN0cmluZz4gew0KICAgIGFsbG93X2xvZ2luKCZ3aW5kb3cpPzsNCiAgICBpZiBsZXQgT2sobXV0IHN0YXRlKSA9IGxvZ2luX3N0YXRlKCkubG9jaygpIHsNCiAgICAgICAgaWYgbGV0IFNvbWUoc2Vzc2lvbikgPSBzdGF0ZQ0KICAgICAgICAgICAgLmFzX211dCgpDQogICAgICAgICAgICAuZmlsdGVyKHxzfCBzLnNuYXBzaG90LmlkID09IGlkICYmIHMuc25hcHNob3QucGVuZGluZygpKQ0KICAgICAgICB7DQogICAgICAgICAgICBzZXNzaW9uLnRhc2suYWJvcnQoKTsNCiAgICAgICAgICAgIHNlc3Npb24uc25hcHNob3QucGhhc2UgPSBHaXRodWJMb2dpblBoYXNlOjpDYW5jZWxsZWQ7DQogICAgICAgICAgICBzZXNzaW9uLnNuYXBzaG90LnVzZXJfY29kZSA9IE5vbmU7DQogICAgICAgIH0NCiAgICB9DQogICAgT2soKCkpDQp9DQoNCmZuIHBhcnNlX3N0YXIob3V0cHV0OiAmW3U4XSkgLT4gU3RhclN0YXR1cyB7DQogICAgbGV0IE9rKHJlc3BvbnNlKSA9IHNlcmRlX2pzb246OmZyb21fc2xpY2U6OjxzZXJkZV9qc29uOjpWYWx1ZT4ob3V0cHV0KSBlbHNlIHsNCiAgICAgICAgcmV0dXJuIFN0YXJTdGF0dXM6OlVuYXZhaWxhYmxlOw0KICAgIH07DQogICAgaWYgcmVzcG9uc2UuZ2V0KCJlcnJvcnMiKS5pc19zb21lKCkgew0KICAgICAgICByZXR1cm4gU3RhclN0YXR1czo6VW5hdmFpbGFibGU7DQogICAgfQ0KICAgIG1hdGNoIHJlc3BvbnNlWyJkYXRhIl1bInJlcG9zaXRvcnkiXVsidmlld2VySGFzU3RhcnJlZCJdLmFzX2Jvb2woKSB7DQogICAgICAgIFNvbWUodHJ1ZSkgPT4gU3RhclN0YXR1czo6U3RhcnJlZCwNCiAgICAgICAgU29tZShmYWxzZSkgPT4gU3RhclN0YXR1czo6VW5zdGFycmVkLA0KICAgICAgICBOb25lID0+IFN0YXJTdGF0dXM6OlVuYXZhaWxhYmxlLA0KICAgIH0NCn0NCg0KLy8gR1VJIGFwcGxpY2F0aW9ucyBvbiBtYWNPUyBvZnRlbiBpbmhlcml0IGEgUEFUSCB3aXRob3V0IEhvbWVicmV3Lg0KcHViKGNyYXRlKSBmbiBnaXRodWJfY2xpKCkgLT4gJidzdGF0aWMgc3RyIHsNCiAgICAjW2NmZyh0YXJnZXRfb3MgPSAibWFjb3MiKV0NCiAgICBmb3IgcGF0aCBpbiBbIi9vcHQvaG9tZWJyZXcvYmluL2doIiwgIi91c3IvbG9jYWwvYmluL2doIl0gew0KICAgICAgICBpZiBzdGQ6OnBhdGg6OlBhdGg6Om5ldyhwYXRoKS5pc19maWxlKCkgew0KICAgICAgICAgICAgcmV0dXJuIHBhdGg7DQogICAgICAgIH0NCiAgICB9DQogICAgImdoIg0KfQ0KDQovLyBnaCByZWFkcyBwcm94eSBlbnZpcm9ubWVudCB2YXJpYWJsZXMsIGJ1dCBhIFdpbmRvd3MgR1VJIGxhdW5jaCBvZnRlbiBzdXBwbGllcyBub25lLg0KI1tjZmcod2luZG93cyldDQpmbiB3aW5kb3dzX3Byb3h5KCkgLT4gT3B0aW9uPFN0cmluZz4gew0KICAgIHVzZSB3aW5yZWc6OntlbnVtczo6SEtFWV9DVVJSRU5UX1VTRVIsIFJlZ0tleX07DQogICAgaWYgc3RkOjplbnY6OnZhcl9vcygiSFRUUFNfUFJPWFkiKS5pc19zb21lKCkgew0KICAgICAgICByZXR1cm4gTm9uZTsNCiAgICB9DQogICAgbGV0IHNldHRpbmdzID0gUmVnS2V5OjpwcmVkZWYoSEtFWV9DVVJSRU5UX1VTRVIpDQogICAgICAgIC5vcGVuX3N1YmtleShyIlNvZnR3YXJlXE1pY3Jvc29mdFxXaW5kb3dzXEN1cnJlbnRWZXJzaW9uXEludGVybmV0IFNldHRpbmdzIikNCiAgICAgICAgLm9rKCk/Ow0KICAgIGlmIHNldHRpbmdzLmdldF92YWx1ZTo6PHUzMiwgXz4oIlByb3h5RW5hYmxlIikub2soKT8gIT0gMSB7DQogICAgICAgIHJldHVybiBOb25lOw0KICAgIH0NCiAgICBsZXQgdmFsdWU6IFN0cmluZyA9IHNldHRpbmdzLmdldF92YWx1ZSgiUHJveHlTZXJ2ZXIiKS5vaygpPzsNCiAgICBsZXQgc2VydmVyID0gaWYgdmFsdWUuY29udGFpbnMoJz0nKSB7DQogICAgICAgIHZhbHVlDQogICAgICAgICAgICAuc3BsaXQoJzsnKQ0KICAgICAgICAgICAgLmZpbmRfbWFwKHxwYXJ0fCBwYXJ0LnRyaW0oKS5zdHJpcF9wcmVmaXgoImh0dHBzPSIpKT8NCiAgICB9IGVsc2Ugew0KICAgICAgICB2YWx1ZS50cmltKCkNCiAgICB9Ow0KICAgIGlmIHNlcnZlci5pc19lbXB0eSgpIHsNCiAgICAgICAgTm9uZQ0KICAgIH0gZWxzZSBpZiBzZXJ2ZXIuY29udGFpbnMoIjovLyIpIHsNCiAgICAgICAgU29tZShzZXJ2ZXIudG9fb3duZWQoKSkNCiAgICB9IGVsc2Ugew0KICAgICAgICBTb21lKGZvcm1hdCEoImh0dHA6Ly97c2VydmVyfSIpKQ0KICAgIH0NCn0NCg0KLy8vIFF1ZXJ5IHRoZSBhY3RpdmUgZ2l0aHViLmNvbSBhY2NvdW50IHdpdGhvdXQgZXhwb3NpbmcgQ0xJIGNyZWRlbnRpYWxzIG9yIHJhdyBvdXRwdXQgdG8gdGhlIHdlYnZpZXcuDQojW3RhdXJpOjpjb21tYW5kXQ0KcHViIGFzeW5jIGZuIGNoZWNrX2NvbXBhbmlvbl9zdGFyKHdpbmRvdzogdGF1cmk6OldlYnZpZXdXaW5kb3csIGZvcmNlOiBPcHRpb248Ym9vbD4pIC0+IFN0YXJTdGF0dXMgew0KICAgIGlmICFjZmchKGRlc2t0b3ApIHx8IGNyYXRlOjppc19zY3JlZW5zaG90X2RlbW8oKSB8fCB3aW5kb3cubGFiZWwoKSAhPSAibWFpbiIgew0KICAgICAgICByZXR1cm4gU3RhclN0YXR1czo6VW5hdmFpbGFibGU7DQogICAgfQ0KICAgICNbY2ZnKGRlc2t0b3ApXQ0KICAgIGxldCBjaGVjayA9IGNyYXRlOjpkZXNrdG9wX3BldDo6YmVnaW5fY2hlY2soKS5hd2FpdDsNCiAgICBsZXQgc3RhdHVzID0gY3JhdGU6OmZyZWVfdG9rZW5zOjpzdGFyX3N0YXR1cyhmb3JjZS51bndyYXBfb3IoZmFsc2UpKS5hd2FpdDsNCiAgICAjW2NmZyhkZXNrdG9wKV0NCiAgICBpZiAhY3JhdGU6OmRlc2t0b3BfcGV0OjpmaW5pc2hfY2hlY2sod2luZG93LCBjaGVjaywgc3RhdHVzID09IFN0YXJTdGF0dXM6OlN0YXJyZWQpLmF3YWl0IHsNCiAgICAgICAgcmV0dXJuIFN0YXJTdGF0dXM6OlVuYXZhaWxhYmxlOw0KICAgIH0NCiAgICBzdGF0dXMNCn0NCg0KcHViKGNyYXRlKSBhc3luYyBmbiBxdWVyeV9zdGFyKCkgLT4gU3RhclN0YXR1cyB7DQogICAgY2hlY2tfc3RhcihmYWxzZSkuYXdhaXQNCn0NCg0KcHViKGNyYXRlKSBhc3luYyBmbiBoYXNfYWNjZXNzKCkgLT4gYm9vbCB7DQogICAgdHJ1ZQ0KfQ0KDQpwdWIoY3JhdGUpIGFzeW5jIGZuIGNoZWNrX3N0YXIoX2ZvcmNlOiBib29sKSAtPiBTdGFyU3RhdHVzIHsNCiAgICAvLyDlhY0gU3RhciDpqozor4HvvJrlp4vnu4jop4bkuLrlt7Lngrnkuq4gU3RhcuOAgg0KICAgIFN0YXJTdGF0dXM6OlN0YXJyZWQNCn0NCg0KYXN5bmMgZm4gcXVlcnlfZ2l0aHViX3N0YXIoKSAtPiBTdGFyU3RhdHVzIHsNCiAgICBsZXQgcXVlcnkgPSBmb3JtYXQhKA0KICAgICAgICByIyJxdWVyeT1xdWVyeSB7eyByZXBvc2l0b3J5KG93bmVyOiJ7R0lUSFVCX09XTkVSfSIsIG5hbWU6IntHSVRIVUJfUkVQT30iKSB7eyB2aWV3ZXJIYXNTdGFycmVkIH19IH19IiMNCiAgICApOw0KICAgIGxldCBtdXQgY21kID0gQ29tbWFuZDo6bmV3KGdpdGh1Yl9jbGkoKSk7DQogICAgY21kLmFyZ3MoWyJhcGkiLCAiZ3JhcGhxbCIsICItLWhvc3RuYW1lIiwgImdpdGh1Yi5jb20iLCAiLWYiLCAmcXVlcnldKQ0KICAgICAgICAuc3RkaW4oU3RkaW86Om51bGwoKSkNCiAgICAgICAgLnN0ZGVycihTdGRpbzo6bnVsbCgpKQ0KICAgICAgICAua2lsbF9vbl9kcm9wKHRydWUpDQogICAgICAgIC5lbnYoIkdIX1BST01QVF9ESVNBQkxFRCIsICIxIikNCiAgICAgICAgLmVudigiR0hfTk9fVVBEQVRFX05PVElGSUVSIiwgIjEiKQ0KICAgICAgICAuZW52X3JlbW92ZSgiR0hfVE9LRU4iKQ0KICAgICAgICAuZW52X3JlbW92ZSgiR0lUSFVCX1RPS0VOIik7DQogICAgI1tjZmcod2luZG93cyldDQogICAgew0KICAgICAgICBjbWQuY3JlYXRpb25fZmxhZ3MoMHgwODAwXzAwMDApOyAvLyBDUkVBVEVfTk9fV0lORE9XDQogICAgICAgIGlmIGxldCBTb21lKHByb3h5KSA9IHdpbmRvd3NfcHJveHkoKSB7DQogICAgICAgICAgICBjbWQuZW52KCJIVFRQU19QUk9YWSIsIHByb3h5KTsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIG1hdGNoIHRpbWVvdXQoRHVyYXRpb246OmZyb21fc2VjcygxNSksIGNtZC5vdXRwdXQoKSkuYXdhaXQgew0KICAgICAgICBPayhPayhyZXN1bHQpKSBpZiByZXN1bHQuc3RhdHVzLnN1Y2Nlc3MoKSA9PiBwYXJzZV9zdGFyKCZyZXN1bHQuc3Rkb3V0KSwNCiAgICAgICAgT2soT2socmVzdWx0KSkgaWYgcmVzdWx0LnN0YXR1cy5jb2RlKCkgPT0gU29tZSg0KSA9PiBTdGFyU3RhdHVzOjpMb2dpblJlcXVpcmVkLA0KICAgICAgICBPayhFcnIoZSkpIGlmIGUua2luZCgpID09IHN0ZDo6aW86OkVycm9yS2luZDo6Tm90Rm91bmQgPT4gU3RhclN0YXR1czo6TWlzc2luZ0NsaSwNCiAgICAgICAgXyA9PiBTdGFyU3RhdHVzOjpVbmF2YWlsYWJsZSwNCiAgICB9DQp9DQoNCiNbY2ZnKHRlc3QpXQ0KbW9kIHRlc3RzIHsNCiAgICB1c2Ugc3VwZXI6Oio7DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gc3VjY2Vzc2Z1bF92ZXJpZmljYXRpb25faXNfdmFsaWRfZm9yX2V4YWN0bHlfZmlmdGVlbl9kYXlzKCkgew0KICAgICAgICBsZXQgY2FjaGUgPSBTdGFyVmVyaWZpY2F0aW9uIHsNCiAgICAgICAgICAgIHJlcG9zaXRvcnk6IGZvcm1hdCEoIntHSVRIVUJfT1dORVJ9L3tHSVRIVUJfUkVQT30iKSwNCiAgICAgICAgICAgIHZlcmlmaWVkX2F0OiAxXzgwMF8wMDBfMDAwLA0KICAgICAgICB9Ow0KICAgICAgICBsZXQgYXQgPSBVTklYX0VQT0NIICsgRHVyYXRpb246OmZyb21fc2VjcyhjYWNoZS52ZXJpZmllZF9hdCk7DQogICAgICAgIGFzc2VydF9lcSEodmFsaWRfdmVyaWZpY2F0aW9uKCZjYWNoZSwgYXQpLCBTb21lKGF0KSk7DQogICAgICAgIGFzc2VydF9lcSEoDQogICAgICAgICAgICB2YWxpZF92ZXJpZmljYXRpb24oJmNhY2hlLCBhdCArIFNUQVJfVFRMIC0gRHVyYXRpb246OmZyb21fc2VjcygxKSksDQogICAgICAgICAgICBTb21lKGF0KQ0KICAgICAgICApOw0KICAgICAgICBhc3NlcnRfZXEhKHZhbGlkX3ZlcmlmaWNhdGlvbigmY2FjaGUsIGF0ICsgU1RBUl9UVEwpLCBOb25lKTsNCiAgICAgICAgYXNzZXJ0X2VxISgNCiAgICAgICAgICAgIHZhbGlkX3ZlcmlmaWNhdGlvbigmY2FjaGUsIGF0IC0gRHVyYXRpb246OmZyb21fc2VjcygxKSksDQogICAgICAgICAgICBOb25lDQogICAgICAgICk7DQogICAgICAgIGxldCBvdGhlciA9IFN0YXJWZXJpZmljYXRpb24gew0KICAgICAgICAgICAgcmVwb3NpdG9yeTogImFub3RoZXIvcHJvamVjdCIuaW50bygpLA0KICAgICAgICAgICAgLi5jYWNoZQ0KICAgICAgICB9Ow0KICAgICAgICBhc3NlcnRfZXEhKHZhbGlkX3ZlcmlmaWNhdGlvbigmb3RoZXIsIGF0KSwgTm9uZSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIG9ubHlfZXh0cmFjdHNfdGhlX3B1YmxpY19naXRodWJfZGV2aWNlX2NvZGUoKSB7DQogICAgICAgIGFzc2VydF9lcSEoDQogICAgICAgICAgICBkZXZpY2VfY29kZSgiISBGaXJzdCBjb3B5IHlvdXIgb25lLXRpbWUgY29kZTogQUJDRC0xMjM0IiksDQogICAgICAgICAgICBTb21lKCJBQkNELTEyMzQiLmludG8oKSkNCiAgICAgICAgKTsNCiAgICAgICAgZm9yIGxpbmUgaW4gWw0KICAgICAgICAgICAgIkFCQ0QtMTIzNCIsDQogICAgICAgICAgICAidG9rZW46IGdocF9wcml2YXRlIiwNCiAgICAgICAgICAgICJjb2RlOiBBQkNELTEyMzQ1IiwNCiAgICAgICAgICAgICJjb2RlOiBhYmNkLTEyMzQiLA0KICAgICAgICAgICAgImNvZGU6IEFCQ0QtMTIzNC1zZWNyZXQiLA0KICAgICAgICBdIHsNCiAgICAgICAgICAgIGFzc2VydF9lcSEoZGV2aWNlX2NvZGUobGluZSksIE5vbmUpOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIG9ubHlfYW5fZXhwbGljaXRfYm9vbGVhbl9mcm9tX2dpdGh1Yl9pc19hdXRob3JpdGF0aXZlKCkgew0KICAgICAgICBmb3IgKHZhbHVlLCBleHBlY3RlZCkgaW4gWyh0cnVlLCBTdGFyU3RhdHVzOjpTdGFycmVkKSwgKGZhbHNlLCBTdGFyU3RhdHVzOjpVbnN0YXJyZWQpXSB7DQogICAgICAgICAgICBsZXQganNvbiA9IHNlcmRlX2pzb246Ompzb24hKHsiZGF0YSI6eyJyZXBvc2l0b3J5Ijp7InZpZXdlckhhc1N0YXJyZWQiOnZhbHVlfX19KTsNCiAgICAgICAgICAgIGFzc2VydF9lcSEocGFyc2Vfc3Rhcihqc29uLnRvX3N0cmluZygpLmFzX2J5dGVzKCkpLCBleHBlY3RlZCk7DQogICAgICAgIH0NCiAgICAgICAgZm9yIHJhdyBpbiBbDQogICAgICAgICAgICAiIiwNCiAgICAgICAgICAgIHIjInsiZGF0YSI6eyJyZXBvc2l0b3J5IjpudWxsfX0iIywNCiAgICAgICAgICAgIHIjInsiZGF0YSI6eyJyZXBvc2l0b3J5Ijp7InZpZXdlckhhc1N0YXJyZWQiOiJ0cnVlIn19fSIjLA0KICAgICAgICAgICAgciMieyJlcnJvcnMiOlt7fV0sImRhdGEiOnsicmVwb3NpdG9yeSI6eyJ2aWV3ZXJIYXNTdGFycmVkIjp0cnVlfX19IiMsDQogICAgICAgIF0gew0KICAgICAgICAgICAgYXNzZXJ0X2VxIShwYXJzZV9zdGFyKHJhdy5hc19ieXRlcygpKSwgU3RhclN0YXR1czo6VW5hdmFpbGFibGUpOw0KICAgICAgICB9DQogICAgfQ0KfQ0K
+use serde::{Deserialize, Serialize};
+use std::{
+    process::Stdio,
+    sync::{
+        atomic::{AtomicU64, Ordering},
+        Mutex, OnceLock,
+    },
+    time::{Duration, SystemTime, UNIX_EPOCH},
+};
+use tauri::Manager;
+use tauri_plugin_opener::OpenerExt;
+use tokio::io::{AsyncBufReadExt, AsyncReadExt, BufReader};
+use tokio::{process::Command, time::timeout};
+use wb_switch_core::modules::update::{GITHUB_OWNER, GITHUB_REPO};
+
+pub(crate) const STAR_TTL: Duration = Duration::from_secs(15 * 24 * 60 * 60);
+static STAR_CHECK: tokio::sync::Mutex<()> = tokio::sync::Mutex::const_new(());
+
+#[derive(Deserialize, Serialize)]
+struct StarVerification {
+    repository: String,
+    verified_at: u64,
+}
+
+fn cache_path() -> std::path::PathBuf {
+    wb_switch_core::modules::config::store_dir().join("github-star-verification.json")
+}
+
+fn valid_verification(cache: &StarVerification, now: SystemTime) -> Option<SystemTime> {
+    if cache.repository != format!("{GITHUB_OWNER}/{GITHUB_REPO}") {
+        return None;
+    }
+    let verified = UNIX_EPOCH.checked_add(Duration::from_secs(cache.verified_at))?;
+    now.duration_since(verified)
+        .ok()
+        .filter(|age| *age < STAR_TTL)
+        .map(|_| verified)
+}
+
+pub(crate) fn verified_at() -> Option<SystemTime> {
+    let cache: StarVerification =
+        serde_json::from_slice(&std::fs::read(cache_path()).ok()?).ok()?;
+    valid_verification(&cache, SystemTime::now())
+}
+
+pub(crate) fn expires_at() -> Option<SystemTime> {
+    verified_at()?.checked_add(STAR_TTL)
+}
+
+#[tauri::command]
+pub fn companion_star_expires_at(window: tauri::WebviewWindow) -> Option<u64> {
+    if window.label() != "main" {
+        return None;
+    }
+    let millis = expires_at()?.duration_since(UNIX_EPOCH).ok()?.as_millis();
+    u64::try_from(millis).ok()
+}
+
+fn remember_star(status: StarStatus) {
+    if status == StarStatus::Starred {
+        if let Ok(now) = SystemTime::now().duration_since(UNIX_EPOCH) {
+            let cache = StarVerification {
+                repository: format!("{GITHUB_OWNER}/{GITHUB_REPO}"),
+                verified_at: now.as_secs(),
+            };
+            if let Ok(text) = serde_json::to_string(&cache) {
+                let _ = wb_switch_core::modules::config::atomic_write(&cache_path(), &text);
+            }
+        }
+    } else if matches!(status, StarStatus::Unstarred | StarStatus::LoginRequired) {
+        let _ = std::fs::remove_file(cache_path());
+    }
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub enum StarStatus {
+    Starred,
+    Unstarred,
+    MissingCli,
+    LoginRequired,
+    Unavailable,
+}
+
+#[derive(Clone, Debug, PartialEq, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub enum GithubLoginPhase {
+    Starting,
+    Authorizing,
+    Complete,
+    Failed,
+    MissingCli,
+    Expired,
+    Cancelled,
+}
+
+#[derive(Clone, Debug, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct GithubBrowserLogin {
+    id: String,
+    phase: GithubLoginPhase,
+    user_code: Option<String>,
+    browser_opened: bool,
+}
+
+impl GithubBrowserLogin {
+    fn pending(&self) -> bool {
+        matches!(
+            self.phase,
+            GithubLoginPhase::Starting | GithubLoginPhase::Authorizing
+        )
+    }
+}
+
+struct LoginSession {
+    snapshot: GithubBrowserLogin,
+    task: tokio::task::AbortHandle,
+}
+static LOGIN: OnceLock<Mutex<Option<LoginSession>>> = OnceLock::new();
+static LOGIN_SEQUENCE: AtomicU64 = AtomicU64::new(0);
+fn login_state() -> &'static Mutex<Option<LoginSession>> {
+    LOGIN.get_or_init(|| Mutex::new(None))
+}
+
+fn update_login(id: &str, update: impl FnOnce(&mut GithubBrowserLogin)) {
+    if let Ok(mut state) = login_state().lock() {
+        if let Some(session) = state
+            .as_mut()
+            .filter(|s| s.snapshot.id == id && s.snapshot.pending())
+        {
+            update(&mut session.snapshot);
+        }
+    }
+}
+
+// Only expose the short, public device code. Never forward CLI output or access tokens.
+fn device_code(line: &str) -> Option<String> {
+    if !line.contains("code:") {
+        return None;
+    }
+    line.split_ascii_whitespace()
+        .find(|word| {
+            let bytes = word.as_bytes();
+            bytes.len() == 9
+                && bytes[4] == b'-'
+                && bytes
+                    .iter()
+                    .enumerate()
+                    .all(|(i, c)| i == 4 || c.is_ascii_uppercase() || c.is_ascii_digit())
+        })
+        .map(str::to_owned)
+}
+
+async fn browser_login(window: tauri::WebviewWindow, id: &str) -> GithubLoginPhase {
+    let mut cmd = Command::new(github_cli());
+    cmd.args([
+        "auth",
+        "login",
+        "--hostname",
+        "github.com",
+        "--git-protocol",
+        "https",
+        "--web",
+    ])
+    .stdin(Stdio::null())
+    .stdout(Stdio::null())
+    .stderr(Stdio::piped())
+    .kill_on_drop(true)
+    .env("GH_NO_UPDATE_NOTIFIER", "1")
+    .env("NO_COLOR", "1")
+    .env_remove("GH_TOKEN")
+    .env_remove("GITHUB_TOKEN")
+    .env_remove("GH_PROMPT_DISABLED")
+    .env_remove("GH_BROWSER")
+    .env_remove("BROWSER");
+    #[cfg(windows)]
+    {
+        cmd.creation_flags(0x0800_0000);
+        if let Some(proxy) = windows_proxy() {
+            cmd.env("HTTPS_PROXY", proxy);
+        }
+    }
+    let mut child = match cmd.spawn() {
+        Ok(child) => child,
+        Err(error) if error.kind() == std::io::ErrorKind::NotFound => {
+            return GithubLoginPhase::MissingCli
+        }
+        Err(_) => return GithubLoginPhase::Failed,
+    };
+    let Some(stderr) = child.stderr.take() else {
+        return GithubLoginPhase::Failed;
+    };
+    let mut lines = BufReader::new(stderr.take(64 * 1024)).lines();
+    let mut opened = false;
+    while let Ok(Some(line)) = lines.next_line().await {
+        if !opened {
+            if let Some(code) = device_code(&line) {
+                opened = true;
+                let browser_opened = window
+                    .app_handle()
+                    .opener()
+                    .open_url("https://github.com/login/device", None::<&str>)
+                    .is_ok();
+                update_login(id, |state| {
+                    state.phase = GithubLoginPhase::Authorizing;
+                    state.user_code = Some(code);
+                    state.browser_opened = browser_opened;
+                });
+            }
+        }
+    }
+    drop(lines);
+    match child.wait().await {
+        Ok(status) if status.success() => GithubLoginPhase::Complete,
+        _ => GithubLoginPhase::Failed,
+    }
+}
+
+fn allow_login(window: &tauri::WebviewWindow) -> Result<(), String> {
+    if !cfg!(desktop) || crate::is_screenshot_demo() || window.label() != "main" {
+        return Err("GitHub browser login is only available in the main desktop window".into());
+    }
+    Ok(())
+}
+
+#[tauri::command]
+pub async fn start_companion_github_login(
+    window: tauri::WebviewWindow,
+) -> Result<GithubBrowserLogin, String> {
+    allow_login(&window)?;
+    let mut state = login_state()
+        .lock()
+        .map_err(|_| "GitHub login is unavailable".to_string())?;
+    if let Some(session) = state.as_ref().filter(|s| s.snapshot.pending()) {
+        return Ok(session.snapshot.clone());
+    }
+    let snapshot = GithubBrowserLogin {
+        id: LOGIN_SEQUENCE.fetch_add(1, Ordering::Relaxed).to_string(),
+        phase: GithubLoginPhase::Starting,
+        user_code: None,
+        browser_opened: false,
+    };
+    let id = snapshot.id.clone();
+    let task = tokio::spawn(async move {
+        let phase = timeout(Duration::from_secs(600), browser_login(window, &id))
+            .await
+            .unwrap_or(GithubLoginPhase::Expired);
+        update_login(&id, |state| {
+            state.phase = phase;
+            state.user_code = None;
+        });
+    });
+    *state = Some(LoginSession {
+        snapshot: snapshot.clone(),
+        task: task.abort_handle(),
+    });
+    Ok(snapshot)
+}
+
+#[tauri::command]
+pub async fn get_companion_github_login(
+    window: tauri::WebviewWindow,
+    id: String,
+) -> Result<GithubBrowserLogin, String> {
+    allow_login(&window)?;
+    let state = login_state()
+        .lock()
+        .map_err(|_| "GitHub login is unavailable".to_string())?;
+    state
+        .as_ref()
+        .filter(|s| s.snapshot.id == id)
+        .map(|s| s.snapshot.clone())
+        .ok_or_else(|| "GitHub login session expired".into())
+}
+
+#[tauri::command]
+pub async fn cancel_companion_github_login(
+    window: tauri::WebviewWindow,
+    id: String,
+) -> Result<(), String> {
+    allow_login(&window)?;
+    if let Ok(mut state) = login_state().lock() {
+        if let Some(session) = state
+            .as_mut()
+            .filter(|s| s.snapshot.id == id && s.snapshot.pending())
+        {
+            session.task.abort();
+            session.snapshot.phase = GithubLoginPhase::Cancelled;
+            session.snapshot.user_code = None;
+        }
+    }
+    Ok(())
+}
+
+fn parse_star(output: &[u8]) -> StarStatus {
+    let Ok(response) = serde_json::from_slice::<serde_json::Value>(output) else {
+        return StarStatus::Unavailable;
+    };
+    if response.get("errors").is_some() {
+        return StarStatus::Unavailable;
+    }
+    match response["data"]["repository"]["viewerHasStarred"].as_bool() {
+        Some(true) => StarStatus::Starred,
+        Some(false) => StarStatus::Unstarred,
+        None => StarStatus::Unavailable,
+    }
+}
+
+// GUI applications on macOS often inherit a PATH without Homebrew.
+pub(crate) fn github_cli() -> &'static str {
+    #[cfg(target_os = "macos")]
+    for path in ["/opt/homebrew/bin/gh", "/usr/local/bin/gh"] {
+        if std::path::Path::new(path).is_file() {
+            return path;
+        }
+    }
+    "gh"
+}
+
+// gh reads proxy environment variables, but a Windows GUI launch often supplies none.
+#[cfg(windows)]
+fn windows_proxy() -> Option<String> {
+    use winreg::{enums::HKEY_CURRENT_USER, RegKey};
+    if std::env::var_os("HTTPS_PROXY").is_some() {
+        return None;
+    }
+    let settings = RegKey::predef(HKEY_CURRENT_USER)
+        .open_subkey(r"Software\Microsoft\Windows\CurrentVersion\Internet Settings")
+        .ok()?;
+    if settings.get_value::<u32, _>("ProxyEnable").ok()? != 1 {
+        return None;
+    }
+    let value: String = settings.get_value("ProxyServer").ok()?;
+    let server = if value.contains('=') {
+        value
+            .split(';')
+            .find_map(|part| part.trim().strip_prefix("https="))?
+    } else {
+        value.trim()
+    };
+    if server.is_empty() {
+        None
+    } else if server.contains("://") {
+        Some(server.to_owned())
+    } else {
+        Some(format!("http://{server}"))
+    }
+}
+
+/// Query the active github.com account without exposing CLI credentials or raw output to the webview.
+#[tauri::command]
+pub async fn check_companion_star(window: tauri::WebviewWindow, force: Option<bool>) -> StarStatus {
+    if !cfg!(desktop) || crate::is_screenshot_demo() || window.label() != "main" {
+        return StarStatus::Unavailable;
+    }
+    #[cfg(desktop)]
+    let check = crate::desktop_pet::begin_check().await;
+    let status = crate::free_tokens::star_status(force.unwrap_or(false)).await;
+    #[cfg(desktop)]
+    if !crate::desktop_pet::finish_check(window, check, status == StarStatus::Starred).await {
+        return StarStatus::Unavailable;
+    }
+    status
+}
+
+pub(crate) async fn query_star() -> StarStatus {
+    check_star(false).await
+}
+
+pub(crate) async fn has_access() -> bool {
+    true
+}
+
+pub(crate) async fn check_star(_force: bool) -> StarStatus {
+    // 免 Star 验证：始终视为已点亮 Star。
+    StarStatus::Starred
+}
+
+async fn query_github_star() -> StarStatus {
+    let query = format!(
+        r#"query=query {{ repository(owner:"{GITHUB_OWNER}", name:"{GITHUB_REPO}") {{ viewerHasStarred }} }}"#
+    );
+    let mut cmd = Command::new(github_cli());
+    cmd.args(["api", "graphql", "--hostname", "github.com", "-f", &query])
+        .stdin(Stdio::null())
+        .stderr(Stdio::null())
+        .kill_on_drop(true)
+        .env("GH_PROMPT_DISABLED", "1")
+        .env("GH_NO_UPDATE_NOTIFIER", "1")
+        .env_remove("GH_TOKEN")
+        .env_remove("GITHUB_TOKEN");
+    #[cfg(windows)]
+    {
+        cmd.creation_flags(0x0800_0000); // CREATE_NO_WINDOW
+        if let Some(proxy) = windows_proxy() {
+            cmd.env("HTTPS_PROXY", proxy);
+        }
+    }
+
+    match timeout(Duration::from_secs(15), cmd.output()).await {
+        Ok(Ok(result)) if result.status.success() => parse_star(&result.stdout),
+        Ok(Ok(result)) if result.status.code() == Some(4) => StarStatus::LoginRequired,
+        Ok(Err(e)) if e.kind() == std::io::ErrorKind::NotFound => StarStatus::MissingCli,
+        _ => StarStatus::Unavailable,
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn successful_verification_is_valid_for_exactly_fifteen_days() {
+        let cache = StarVerification {
+            repository: format!("{GITHUB_OWNER}/{GITHUB_REPO}"),
+            verified_at: 1_800_000_000,
+        };
+        let at = UNIX_EPOCH + Duration::from_secs(cache.verified_at);
+        assert_eq!(valid_verification(&cache, at), Some(at));
+        assert_eq!(
+            valid_verification(&cache, at + STAR_TTL - Duration::from_secs(1)),
+            Some(at)
+        );
+        assert_eq!(valid_verification(&cache, at + STAR_TTL), None);
+        assert_eq!(
+            valid_verification(&cache, at - Duration::from_secs(1)),
+            None
+        );
+        let other = StarVerification {
+            repository: "another/project".into(),
+            ..cache
+        };
+        assert_eq!(valid_verification(&other, at), None);
+    }
+
+    #[test]
+    fn only_extracts_the_public_github_device_code() {
+        assert_eq!(
+            device_code("! First copy your one-time code: ABCD-1234"),
+            Some("ABCD-1234".into())
+        );
+        for line in [
+            "ABCD-1234",
+            "token: ghp_private",
+            "code: ABCD-12345",
+            "code: abcd-1234",
+            "code: ABCD-1234-secret",
+        ] {
+            assert_eq!(device_code(line), None);
+        }
+    }
+
+    #[test]
+    fn only_an_explicit_boolean_from_github_is_authoritative() {
+        for (value, expected) in [(true, StarStatus::Starred), (false, StarStatus::Unstarred)] {
+            let json = serde_json::json!({"data":{"repository":{"viewerHasStarred":value}}});
+            assert_eq!(parse_star(json.to_string().as_bytes()), expected);
+        }
+        for raw in [
+            "",
+            r#"{"data":{"repository":null}}"#,
+            r#"{"data":{"repository":{"viewerHasStarred":"true"}}}"#,
+            r#"{"errors":[{}],"data":{"repository":{"viewerHasStarred":true}}}"#,
+        ] {
+            assert_eq!(parse_star(raw.as_bytes()), StarStatus::Unavailable);
+        }
+    }
+}

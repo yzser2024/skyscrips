@@ -1,1 +1,24 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHJvb3QgPSBmaWxlVVJMVG9QYXRoKG5ldyBVUkwoIi4uLyIsIGltcG9ydC5tZXRhLnVybCkpLnJlcGxhY2VBbGwoIlxcIiwgIi8iKS5yZXBsYWNlKC9cLyQvLCAiIik7CmNvbnN0IHsgbW9kdWxlOiB7IHJlc29sdmVVcGRhdGVQcm94eSwgdXBkYXRlQ2hlY2tQcm94eUFyZyB9IH0gPSBhd2FpdCBydW5uZXJJbXBvcnQoYCR7cm9vdH0vc3JjL2xpYi91cGRhdGUudHNgLCB7CiAgcm9vdCwKICBjb25maWdGaWxlOiBmYWxzZSwKICBlbnZGaWxlOiBmYWxzZSwKfSk7Cgp0ZXN0KCJtYW51YWwgdXBkYXRlIGNoZWNrIHByZXNlcnZlcyBhbiBleHBsaWNpdGx5IGNsZWFyZWQgcHJveHkiLCAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKHVwZGF0ZUNoZWNrUHJveHlBcmcodW5kZWZpbmVkKSwgbnVsbCk7CiAgYXNzZXJ0LmVxdWFsKHVwZGF0ZUNoZWNrUHJveHlBcmcoIiIpLCAiIik7CiAgYXNzZXJ0LmVxdWFsKHVwZGF0ZUNoZWNrUHJveHlBcmcoIiAgaHR0cDovL3Byb3h5LnRlc3Q6Nzg5NyAgIiksICJodHRwOi8vcHJveHkudGVzdDo3ODk3Iik7Cn0pOwoKdGVzdCgibWFudWFsIHVwZGF0ZSBjaGVjayBhbmQgaW5zdGFsbGF0aW9uIHJlc29sdmUgdGhlIHNhbWUgcHJveHkiLCAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKHJlc29sdmVVcGRhdGVQcm94eSgiIiwgImh0dHA6Ly9zYXZlZC1wcm94eS50ZXN0Ojc4OTciKSwgdW5kZWZpbmVkKTsKICBhc3NlcnQuZXF1YWwocmVzb2x2ZVVwZGF0ZVByb3h5KCJodHRwOi8vbWFudWFsLXByb3h5LnRlc3Q6ODA4MCIsICJodHRwOi8vc2F2ZWQtcHJveHkudGVzdDo3ODk3IiksICJodHRwOi8vbWFudWFsLXByb3h5LnRlc3Q6ODA4MCIpOwogIGFzc2VydC5lcXVhbChyZXNvbHZlVXBkYXRlUHJveHkodW5kZWZpbmVkLCAiIGh0dHA6Ly9zYXZlZC1wcm94eS50ZXN0Ojc4OTcgIiksICJodHRwOi8vc2F2ZWQtcHJveHkudGVzdDo3ODk3Iik7CiAgYXNzZXJ0LmVxdWFsKHJlc29sdmVVcGRhdGVQcm94eSh1bmRlZmluZWQsIHVuZGVmaW5lZCksIHVuZGVmaW5lZCk7Cn0pOwo=
+import assert from "node:assert/strict";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+import { runnerImport } from "vite";
+
+const root = fileURLToPath(new URL("../", import.meta.url)).replaceAll("\\", "/").replace(/\/$/, "");
+const { module: { resolveUpdateProxy, updateCheckProxyArg } } = await runnerImport(`${root}/src/lib/update.ts`, {
+  root,
+  configFile: false,
+  envFile: false,
+});
+
+test("manual update check preserves an explicitly cleared proxy", () => {
+  assert.equal(updateCheckProxyArg(undefined), null);
+  assert.equal(updateCheckProxyArg(""), "");
+  assert.equal(updateCheckProxyArg("  http://proxy.test:7897  "), "http://proxy.test:7897");
+});
+
+test("manual update check and installation resolve the same proxy", () => {
+  assert.equal(resolveUpdateProxy("", "http://saved-proxy.test:7897"), undefined);
+  assert.equal(resolveUpdateProxy("http://manual-proxy.test:8080", "http://saved-proxy.test:7897"), "http://manual-proxy.test:8080");
+  assert.equal(resolveUpdateProxy(undefined, " http://saved-proxy.test:7897 "), "http://saved-proxy.test:7897");
+  assert.equal(resolveUpdateProxy(undefined, undefined), undefined);
+});

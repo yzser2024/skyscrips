@@ -1,1 +1,48 @@
-ZXhwb3J0IGNvbnN0IENBUkVfS0VZID0gIndiLXN3aXRjaDpjb21ldDpjYXJlOnYxIjsKZXhwb3J0IHR5cGUgQ2FyZUFjdGlvbiA9ICJmZWVkIiB8ICJwbGF5IiB8ICJwYXQiOwpleHBvcnQgaW50ZXJmYWNlIENvbXBhbmlvbkNhcmUgeyBib3JuQXQ6IG51bWJlcjsgeHA6IG51bWJlcjsgYm9uZDogbnVtYmVyOyBsYXN0RmVkOiBudW1iZXI7IGxhc3RQbGF5ZWQ6IG51bWJlcjsgbGFzdFBhdHRlZDogbnVtYmVyIH0KY29uc3QgSE9VUiA9IDYwICogNjBfMDAwOwpjb25zdCBBQ1RJT05TID0geyBmZWVkOiB7IGZpZWxkOiAibGFzdEZlZCIsIGNvb2xkb3duOiA0ICogSE9VUiwgeHA6IDEyLCBib25kOiAzIH0sIHBsYXk6IHsgZmllbGQ6ICJsYXN0UGxheWVkIiwgY29vbGRvd246IEhPVVIsIHhwOiAxOCwgYm9uZDogNCB9LCBwYXQ6IHsgZmllbGQ6ICJsYXN0UGF0dGVkIiwgY29vbGRvd246IDMwXzAwMCwgeHA6IDIsIGJvbmQ6IDEgfSB9IGFzIGNvbnN0OwoKZXhwb3J0IGZ1bmN0aW9uIGluaXRpYWxDYXJlKG5vdyA9IERhdGUubm93KCkpOiBDb21wYW5pb25DYXJlIHsKICByZXR1cm4geyBib3JuQXQ6IG5vdywgeHA6IDAsIGJvbmQ6IDAsIGxhc3RGZWQ6IDAsIGxhc3RQbGF5ZWQ6IDAsIGxhc3RQYXR0ZWQ6IDAgfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHBhcnNlQ2FyZShyYXc6IHN0cmluZyB8IG51bGwsIG5vdyA9IERhdGUubm93KCkpOiBDb21wYW5pb25DYXJlIHsKICBjb25zdCBzdGF0ZSA9IGluaXRpYWxDYXJlKG5vdyk7CiAgdHJ5IHsKICAgIGNvbnN0IGRhdGEgPSBKU09OLnBhcnNlKHJhdyA/PyAibnVsbCIpOwogICAgaWYgKCFkYXRhIHx8IHR5cGVvZiBkYXRhICE9PSAib2JqZWN0IikgcmV0dXJuIHN0YXRlOwogICAgZm9yIChjb25zdCBrZXkgb2YgT2JqZWN0LmtleXMoc3RhdGUpIGFzIChrZXlvZiBDb21wYW5pb25DYXJlKVtdKSB7CiAgICAgIGNvbnN0IHZhbHVlID0gZGF0YVtrZXldOwogICAgICBpZiAoTnVtYmVyLmlzU2FmZUludGVnZXIodmFsdWUpICYmIHZhbHVlID49IDAgJiYgKGtleSA9PT0gInhwIiB8fCBrZXkgPT09ICJib25kIiB8fCB2YWx1ZSA8PSBub3cpKSBzdGF0ZVtrZXldID0gdmFsdWU7CiAgICB9CiAgICBzdGF0ZS54cCA9IE1hdGgubWluKHN0YXRlLnhwLCAxXzAwMF8wMDApOwogICAgc3RhdGUuYm9uZCA9IE1hdGgubWluKHN0YXRlLmJvbmQsIDEwMCk7CiAgfSBjYXRjaCB7IC8qIFN0YXJ0IHdpdGggYSBoZWFsdGh5IHBldCBpZiBsb2NhbCBkYXRhIGlzIGRhbWFnZWQuICovIH0KICByZXR1cm4gc3RhdGU7Cn0KCmV4cG9ydCBmdW5jdGlvbiBjYXJlV2FpdChzdGF0ZTogQ29tcGFuaW9uQ2FyZSwgYWN0aW9uOiBDYXJlQWN0aW9uLCBub3cgPSBEYXRlLm5vdygpKSB7CiAgY29uc3QgeyBmaWVsZCwgY29vbGRvd24gfSA9IEFDVElPTlNbYWN0aW9uXTsKICByZXR1cm4gc3RhdGVbZmllbGRdID8gTWF0aC5tYXgoMCwgY29vbGRvd24gLSAobm93IC0gc3RhdGVbZmllbGRdKSkgOiAwOwp9CgpleHBvcnQgZnVuY3Rpb24gY2FyZUZvcihzdGF0ZTogQ29tcGFuaW9uQ2FyZSwgYWN0aW9uOiBDYXJlQWN0aW9uLCBub3cgPSBEYXRlLm5vdygpKTogQ29tcGFuaW9uQ2FyZSB7CiAgaWYgKGNhcmVXYWl0KHN0YXRlLCBhY3Rpb24sIG5vdykpIHJldHVybiBzdGF0ZTsKICBjb25zdCB7IGZpZWxkLCB4cCwgYm9uZCB9ID0gQUNUSU9OU1thY3Rpb25dOwogIHJldHVybiB7IC4uLnN0YXRlLCBbZmllbGRdOiBub3csIHhwOiBNYXRoLm1pbigxXzAwMF8wMDAsIHN0YXRlLnhwICsgeHApLCBib25kOiBNYXRoLm1pbigxMDAsIHN0YXRlLmJvbmQgKyBib25kKSB9Owp9CgpleHBvcnQgZnVuY3Rpb24gY2FyZVN0YXRzKHN0YXRlOiBDb21wYW5pb25DYXJlLCBub3cgPSBEYXRlLm5vdygpKSB7CiAgY29uc3QgbGV2ZWwgPSBNYXRoLm1pbigyMCwgTWF0aC5mbG9vcihNYXRoLnNxcnQoc3RhdGUueHAgLyA2MCkpICsgMSk7CiAgY29uc3Qgc3RhcnQgPSA2MCAqIChsZXZlbCAtIDEpICoqIDI7CiAgY29uc3QgbmV4dCA9IDYwICogbGV2ZWwgKiogMjsKICByZXR1cm4gewogICAgbGV2ZWwsIHByb2dyZXNzOiBsZXZlbCA9PT0gMjAgPyAxMDAgOiBNYXRoLm1pbigxMDAsIChzdGF0ZS54cCAtIHN0YXJ0KSAvIChuZXh0IC0gc3RhcnQpICogMTAwKSwKICAgIG5leHRYcDogbGV2ZWwgPT09IDIwID8gMCA6IG5leHQgLSBzdGF0ZS54cCwKICAgIGRheXM6IE1hdGgubWF4KDEsIE1hdGguZmxvb3IoKG5vdyAtIHN0YXRlLmJvcm5BdCkgLyAoMjQgKiBIT1VSKSkgKyAxKSwKICAgIGZ1bGxuZXNzOiBNYXRoLm1heCgwLCBNYXRoLnJvdW5kKChzdGF0ZS5sYXN0RmVkID8gMTAwIDogNjUpIC0gTWF0aC5tYXgoMCwgbm93IC0gKHN0YXRlLmxhc3RGZWQgfHwgc3RhdGUuYm9ybkF0KSkgLyBIT1VSICogNCkpLAogICAgaGFwcGluZXNzOiBNYXRoLm1heCgwLCBNYXRoLnJvdW5kKChzdGF0ZS5sYXN0UGxheWVkID8gMTAwIDogNzUpIC0gTWF0aC5tYXgoMCwgbm93IC0gKHN0YXRlLmxhc3RQbGF5ZWQgfHwgc3RhdGUuYm9ybkF0KSkgLyBIT1VSICogMykpLAogIH07Cn0K
+export const CARE_KEY = "wb-switch:comet:care:v1";
+export type CareAction = "feed" | "play" | "pat";
+export interface CompanionCare { bornAt: number; xp: number; bond: number; lastFed: number; lastPlayed: number; lastPatted: number }
+const HOUR = 60 * 60_000;
+const ACTIONS = { feed: { field: "lastFed", cooldown: 4 * HOUR, xp: 12, bond: 3 }, play: { field: "lastPlayed", cooldown: HOUR, xp: 18, bond: 4 }, pat: { field: "lastPatted", cooldown: 30_000, xp: 2, bond: 1 } } as const;
+
+export function initialCare(now = Date.now()): CompanionCare {
+  return { bornAt: now, xp: 0, bond: 0, lastFed: 0, lastPlayed: 0, lastPatted: 0 };
+}
+
+export function parseCare(raw: string | null, now = Date.now()): CompanionCare {
+  const state = initialCare(now);
+  try {
+    const data = JSON.parse(raw ?? "null");
+    if (!data || typeof data !== "object") return state;
+    for (const key of Object.keys(state) as (keyof CompanionCare)[]) {
+      const value = data[key];
+      if (Number.isSafeInteger(value) && value >= 0 && (key === "xp" || key === "bond" || value <= now)) state[key] = value;
+    }
+    state.xp = Math.min(state.xp, 1_000_000);
+    state.bond = Math.min(state.bond, 100);
+  } catch { /* Start with a healthy pet if local data is damaged. */ }
+  return state;
+}
+
+export function careWait(state: CompanionCare, action: CareAction, now = Date.now()) {
+  const { field, cooldown } = ACTIONS[action];
+  return state[field] ? Math.max(0, cooldown - (now - state[field])) : 0;
+}
+
+export function careFor(state: CompanionCare, action: CareAction, now = Date.now()): CompanionCare {
+  if (careWait(state, action, now)) return state;
+  const { field, xp, bond } = ACTIONS[action];
+  return { ...state, [field]: now, xp: Math.min(1_000_000, state.xp + xp), bond: Math.min(100, state.bond + bond) };
+}
+
+export function careStats(state: CompanionCare, now = Date.now()) {
+  const level = Math.min(20, Math.floor(Math.sqrt(state.xp / 60)) + 1);
+  const start = 60 * (level - 1) ** 2;
+  const next = 60 * level ** 2;
+  return {
+    level, progress: level === 20 ? 100 : Math.min(100, (state.xp - start) / (next - start) * 100),
+    nextXp: level === 20 ? 0 : next - state.xp,
+    days: Math.max(1, Math.floor((now - state.bornAt) / (24 * HOUR)) + 1),
+    fullness: Math.max(0, Math.round((state.lastFed ? 100 : 65) - Math.max(0, now - (state.lastFed || state.bornAt)) / HOUR * 4)),
+    happiness: Math.max(0, Math.round((state.lastPlayed ? 100 : 75) - Math.max(0, now - (state.lastPlayed || state.bornAt)) / HOUR * 3)),
+  };
+}

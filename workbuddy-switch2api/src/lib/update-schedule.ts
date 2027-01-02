@@ -1,1 +1,26 @@
-ZXhwb3J0IGNvbnN0IFVQREFURV9TQ0hFRFVMRV9LRVkgPSAid2Itc3dpdGNoOnVwZGF0ZS1zY2hlZHVsZSI7CmV4cG9ydCBjb25zdCBVUERBVEVfQ0hFQ0tFRF9LRVkgPSAid2Itc3dpdGNoOnVwZGF0ZS1sYXN0LWNoZWNrZWQiOwpleHBvcnQgY29uc3QgVVBEQVRFX1NDSEVEVUxFX0VWRU5UID0gIndiLXN3aXRjaDp1cGRhdGUtc2NoZWR1bGUtY2hhbmdlIjsKZXhwb3J0IGNvbnN0IFVQREFURV9TQ0hFRFVMRVMgPSBbInN0YXJ0dXAiLCAiZGFpbHkiLCAid2Vla2x5IiwgIm9mZiJdIGFzIGNvbnN0OwpleHBvcnQgdHlwZSBVcGRhdGVTY2hlZHVsZSA9IHR5cGVvZiBVUERBVEVfU0NIRURVTEVTW251bWJlcl07CgpleHBvcnQgZnVuY3Rpb24gcmVhZFVwZGF0ZVNjaGVkdWxlKCk6IFVwZGF0ZVNjaGVkdWxlIHsKICB0cnkgewogICAgY29uc3QgdmFsdWUgPSBsb2NhbFN0b3JhZ2UuZ2V0SXRlbShVUERBVEVfU0NIRURVTEVfS0VZKTsKICAgIHJldHVybiBVUERBVEVfU0NIRURVTEVTLmZpbmQoc2NoZWR1bGUgPT4gc2NoZWR1bGUgPT09IHZhbHVlKSA/PyAic3RhcnR1cCI7CiAgfSBjYXRjaCB7IHJldHVybiAic3RhcnR1cCI7IH0KfQoKZXhwb3J0IGZ1bmN0aW9uIHJlYWRMYXN0VXBkYXRlQ2hlY2soKTogbnVtYmVyIHsKICB0cnkgewogICAgY29uc3QgdmFsdWUgPSBOdW1iZXIobG9jYWxTdG9yYWdlLmdldEl0ZW0oVVBEQVRFX0NIRUNLRURfS0VZKSk7CiAgICByZXR1cm4gTnVtYmVyLmlzRmluaXRlKHZhbHVlKSAmJiB2YWx1ZSA+IDAgPyB2YWx1ZSA6IDA7CiAgfSBjYXRjaCB7IHJldHVybiAwOyB9Cn0KCmV4cG9ydCBmdW5jdGlvbiB1cGRhdGVDaGVja0R1ZShzY2hlZHVsZTogVXBkYXRlU2NoZWR1bGUsIGxhc3RDaGVja2VkOiBudW1iZXIsIGNoZWNrZWRUaGlzUnVuOiBib29sZWFuLCBub3cgPSBEYXRlLm5vdygpKSB7CiAgaWYgKHNjaGVkdWxlID09PSAib2ZmIikgcmV0dXJuIGZhbHNlOwogIGlmIChzY2hlZHVsZSA9PT0gInN0YXJ0dXAiKSByZXR1cm4gIWNoZWNrZWRUaGlzUnVuOwogIGNvbnN0IGludGVydmFsID0gKHNjaGVkdWxlID09PSAid2Vla2x5IiA/IDcgOiAxKSAqIDI0ICogNjAgKiA2MF8wMDA7CiAgcmV0dXJuICFsYXN0Q2hlY2tlZCB8fCBsYXN0Q2hlY2tlZCA+IG5vdyB8fCBub3cgLSBsYXN0Q2hlY2tlZCA+PSBpbnRlcnZhbDsKfQo=
+export const UPDATE_SCHEDULE_KEY = "wb-switch:update-schedule";
+export const UPDATE_CHECKED_KEY = "wb-switch:update-last-checked";
+export const UPDATE_SCHEDULE_EVENT = "wb-switch:update-schedule-change";
+export const UPDATE_SCHEDULES = ["startup", "daily", "weekly", "off"] as const;
+export type UpdateSchedule = typeof UPDATE_SCHEDULES[number];
+
+export function readUpdateSchedule(): UpdateSchedule {
+  try {
+    const value = localStorage.getItem(UPDATE_SCHEDULE_KEY);
+    return UPDATE_SCHEDULES.find(schedule => schedule === value) ?? "startup";
+  } catch { return "startup"; }
+}
+
+export function readLastUpdateCheck(): number {
+  try {
+    const value = Number(localStorage.getItem(UPDATE_CHECKED_KEY));
+    return Number.isFinite(value) && value > 0 ? value : 0;
+  } catch { return 0; }
+}
+
+export function updateCheckDue(schedule: UpdateSchedule, lastChecked: number, checkedThisRun: boolean, now = Date.now()) {
+  if (schedule === "off") return false;
+  if (schedule === "startup") return !checkedThisRun;
+  const interval = (schedule === "weekly" ? 7 : 1) * 24 * 60 * 60_000;
+  return !lastChecked || lastChecked > now || now - lastChecked >= interval;
+}

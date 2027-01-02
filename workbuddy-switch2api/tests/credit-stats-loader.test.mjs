@@ -1,1 +1,100 @@
-aW1wb3J0IGFzc2VydCBmcm9tICJub2RlOmFzc2VydC9zdHJpY3QiOwppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgeyBydW5uZXJJbXBvcnQgfSBmcm9tICJ2aXRlIjsKCmNvbnN0IHsgbW9kdWxlOiB7IGNyZWF0ZUNyZWRpdFN0YXRzTG9hZGVyLCBpc0NyZWRpdFNjYW5DdXJyZW50LCBvZmZpY2lhbFVzYWdlRm9yU2NhbiB9IH0gPQogIGF3YWl0IHJ1bm5lckltcG9ydCgiLi9zcmMvbGliL2NyZWRpdC1zdGF0cy1sb2FkZXIudHMiLCB7IGNvbmZpZ0ZpbGU6IGZhbHNlLCBlbnZGaWxlOiBmYWxzZSB9KTsKCnRlc3QoInJldHJ5IGFmdGVyIGEgZmFpbGVkIHJlZnJlc2ggcmVxdWVzdHMgbmV3IGRhdGEgYW5kIGtlZXBzIHRoZSBwcmV2aW91cyByZXN1bHQgdW50aWwgc3VjY2VzcyIsIGFzeW5jICh0KSA9PiB7CiAgdC5tb2NrLm1ldGhvZChEYXRlLCAibm93IiwgKCkgPT4gMSk7CiAgY29uc3QgcmVxdWVzdHMgPSBbXTsKICBjb25zdCBsb2FkZXIgPSBjcmVhdGVDcmVkaXRTdGF0c0xvYWRlcihhc3luYyAocmVmcmVzaCkgPT4gewogICAgcmVxdWVzdHMucHVzaChyZWZyZXNoKTsKICAgIGlmIChyZXF1ZXN0cy5sZW5ndGggPT09IDIpIHRocm93IG5ldyBFcnJvcigib2ZmbGluZSIpOwogICAgcmV0dXJuIHsgZ2VuZXJhdGVkQXQ6IHJlcXVlc3RzLmxlbmd0aCB9OwogIH0pOwogIGNvbnN0IG9yaWdpbmFsID0gYXdhaXQgbG9hZGVyLmxvYWQoIm9wZW4iKTsKICBhc3NlcnQuZXF1YWwoYXdhaXQgbG9hZGVyLmxvYWQoIm9wZW4iKSwgb3JpZ2luYWwpOwogIGF3YWl0IGFzc2VydC5yZWplY3RzKGxvYWRlci5sb2FkKCJyZWZyZXNoIiksIC9vZmZsaW5lLyk7CiAgYXNzZXJ0LmVxdWFsKGxvYWRlci5jdXJyZW50LCBvcmlnaW5hbCk7CiAgYXNzZXJ0LmRlZXBFcXVhbChhd2FpdCBsb2FkZXIubG9hZCgicmV0cnkiKSwgeyBnZW5lcmF0ZWRBdDogMyB9KTsKICBhc3NlcnQuZGVlcEVxdWFsKHJlcXVlc3RzLCBbZmFsc2UsIHRydWUsIHRydWVdKTsKfSk7Cgp0ZXN0KCJvcGVuaW5nIHRoZSBwYWdlIHJldXNlcyBmcmVzaCBkYXRhIGFuZCByZXJlYWRzIGxvY2FsIGRhdGEgYXQgdGhlIGNhY2hlIGJvdW5kYXJ5IiwgYXN5bmMgKHQpID0+IHsKICBsZXQgbm93ID0gbmV3IERhdGUoMjAyNiwgMCwgMSwgMTIpLmdldFRpbWUoKTsKICB0Lm1vY2subWV0aG9kKERhdGUsICJub3ciLCAoKSA9PiBub3cpOwogIGNvbnN0IHJlcXVlc3RzID0gW107CiAgY29uc3QgdHRsID0gMzAgKiA2MCAqIDEwMDA7CiAgY29uc3QgbG9hZGVyID0gY3JlYXRlQ3JlZGl0U3RhdHNMb2FkZXIoYXN5bmMgKHJlZnJlc2gpID0+IHsKICAgIHJlcXVlc3RzLnB1c2gocmVmcmVzaCk7CiAgICByZXR1cm4geyBnZW5lcmF0ZWRBdDogbm93IH07CiAgfSwgdHRsKTsKICBjb25zdCBvcmlnaW5hbCA9IGF3YWl0IGxvYWRlci5sb2FkKCJvcGVuIik7CiAgbm93ICs9IHR0bCAtIDE7CiAgYXNzZXJ0LmVxdWFsKGF3YWl0IGxvYWRlci5sb2FkKCJvcGVuIiksIG9yaWdpbmFsKTsKICBub3cgKz0gMTsKICBjb25zdCByZWZyZXNoZWQgPSBhd2FpdCBsb2FkZXIubG9hZCgib3BlbiIpOwogIGFzc2VydC5lcXVhbChyZWZyZXNoZWQuZ2VuZXJhdGVkQXQsIG5vdyk7CiAgYXNzZXJ0LmVxdWFsKGF3YWl0IGxvYWRlci5sb2FkKCJvcGVuIiksIHJlZnJlc2hlZCk7CiAgYXNzZXJ0LmRlZXBFcXVhbChyZXF1ZXN0cywgW2ZhbHNlLCBmYWxzZV0pOwp9KTsKCnRlc3QoImNhY2hlZCBvZmZpY2lhbCB0b3RhbHMgYXJlIG9ubHkgdmFsaWQgb24gdGhlIHN0YXRpc3RpY3Mgc2VydmVyJ3Mgc2NhbiBkYXRlIiwgKCkgPT4gewogIGNvbnN0IHN0YXRzID0geyBnZW5lcmF0ZWRBdDogRGF0ZS5wYXJzZSgiMjAyNS0xMi0zMVQxNjowMVoiKSwgZ2VuZXJhdGVkRGF0ZTogIjIwMjYtMDEtMDEiLCB1dGNPZmZzZXRNaW51dGVzOiA0ODAgfTsKICBmb3IgKGNvbnN0IHN0YXR1cyBvZiBbImNvbXBsZXRlIiwgInBhcnRpYWwiXSkgewogICAgY29uc3Qgc3RhbGUgPSB7IHN0YXR1cywgcmFuZ2VFbmQ6ICIyMDI1LTEyLTMxIiwgc3VtbWFyeTogeyB1c2FnZVRvZGF5OiA4OCB9IH07CiAgICBhc3NlcnQuZXF1YWwob2ZmaWNpYWxVc2FnZUZvclNjYW4oeyAuLi5zdGF0cywgb2ZmaWNpYWxVc2FnZTogc3RhbGUgfSksIHVuZGVmaW5lZCk7CiAgICBjb25zdCBmcmVzaCA9IHsgLi4uc3RhbGUsIHJhbmdlRW5kOiAiMjAyNi0wMS0wMSIsIHN1bW1hcnk6IHsgdXNhZ2VUb2RheTogMCB9IH07CiAgICBhc3NlcnQuZXF1YWwob2ZmaWNpYWxVc2FnZUZvclNjYW4oeyAuLi5zdGF0cywgb2ZmaWNpYWxVc2FnZTogZnJlc2ggfSksIGZyZXNoKTsKICB9CiAgYXNzZXJ0LmVxdWFsKG9mZmljaWFsVXNhZ2VGb3JTY2FuKHN0YXRzKSwgdW5kZWZpbmVkKTsKfSk7Cgp0ZXN0KCJzZXJ2ZXIgbWlkbmlnaHQgaW52YWxpZGF0ZXMgZXZlbiBhIDQwLXNlY29uZC1vbGQgc2NhbiB3aXRob3V0IHJlcXVlc3Rpbmcgb2ZmaWNpYWwgdXNhZ2UiLCBhc3luYyAodCkgPT4gewogIGxldCBub3cgPSBEYXRlLnBhcnNlKCIyMDI1LTEyLTMxVDE1OjU5OjQwWiIpOwogIHQubW9jay5tZXRob2QoRGF0ZSwgIm5vdyIsICgpID0+IG5vdyk7CiAgY29uc3QgcmVxdWVzdHMgPSBbXTsKICBjb25zdCBsb2FkZXIgPSBjcmVhdGVDcmVkaXRTdGF0c0xvYWRlcihhc3luYyByZWZyZXNoID0+IHsKICAgIHJlcXVlc3RzLnB1c2gocmVmcmVzaCk7CiAgICByZXR1cm4geyBnZW5lcmF0ZWRBdDogbm93LCB1dGNPZmZzZXRNaW51dGVzOiA0ODAgfTsKICB9LCAzMCAqIDYwICogMTAwMCk7CiAgY29uc3Qgb3JpZ2luYWwgPSBhd2FpdCBsb2FkZXIubG9hZCgib3BlbiIpOwogIG5vdyArPSA0MF8wMDA7CiAgYXNzZXJ0LmVxdWFsKGlzQ3JlZGl0U2NhbkN1cnJlbnQob3JpZ2luYWwpLCBmYWxzZSk7CiAgYXNzZXJ0LmVxdWFsKGxvYWRlci5jdXJyZW50LCBudWxsKTsKICBjb25zdCBbdG9kYXksIGNvbmN1cnJlbnRdID0gYXdhaXQgUHJvbWlzZS5hbGwoW2xvYWRlci5sb2FkKCJvcGVuIiksIGxvYWRlci5sb2FkKCJvcGVuIildKTsKICBhc3NlcnQuZXF1YWwodG9kYXksIGNvbmN1cnJlbnQpOwogIGFzc2VydC5lcXVhbCh0b2RheS5nZW5lcmF0ZWRBdCwgbm93KTsKICBhc3NlcnQuZXF1YWwobG9hZGVyLmN1cnJlbnQsIHRvZGF5KTsKICBhc3NlcnQuZGVlcEVxdWFsKHJlcXVlc3RzLCBbZmFsc2UsIGZhbHNlXSk7Cn0pOwoKdGVzdCgid2hlbiBhIG1hbnVhbCByZWZyZXNoIHNwYW5zIG1pZG5pZ2h0LCBhIHNpbmdsZSByZWFkIHVwZGF0ZXMgdGhlIGxvY2FsIGRheSIsIGFzeW5jICh0KSA9PiB7CiAgbGV0IG5vdyA9IERhdGUucGFyc2UoIjIwMjYtMDItMDFUMDQ6NTk6NTlaIik7CiAgdC5tb2NrLm1ldGhvZChEYXRlLCAibm93IiwgKCkgPT4gbm93KTsKICBjb25zdCByZXF1ZXN0cyA9IFtdOwogIGNvbnN0IGxvYWRlciA9IGNyZWF0ZUNyZWRpdFN0YXRzTG9hZGVyKGFzeW5jIHJlZnJlc2ggPT4gewogICAgcmVxdWVzdHMucHVzaChyZWZyZXNoKTsKICAgIGNvbnN0IGdlbmVyYXRlZEF0ID0gbm93OwogICAgaWYgKHJlZnJlc2gpIG5vdyArPSAyXzAwMDsKICAgIHJldHVybiB7IGdlbmVyYXRlZEF0LCB1dGNPZmZzZXRNaW51dGVzOiAtMzAwLCBvZmZpY2lhbFVzYWdlOiB7IHN0YXR1czogImNvbXBsZXRlIiwgcmFuZ2VFbmQ6ICIyMDI2LTAxLTMxIiB9IH07CiAgfSk7CiAgY29uc3QgdG9kYXkgPSBhd2FpdCBsb2FkZXIubG9hZCgicmVmcmVzaCIpOwogIGFzc2VydC5lcXVhbCh0b2RheS5nZW5lcmF0ZWRBdCwgbm93KTsKICBhc3NlcnQuZXF1YWwob2ZmaWNpYWxVc2FnZUZvclNjYW4odG9kYXkpLCB1bmRlZmluZWQpOwogIGFzc2VydC5kZWVwRXF1YWwocmVxdWVzdHMsIFt0cnVlLCBmYWxzZV0pOwp9KTsKCnRlc3QoInJldHJ5IGFmdGVyIGFuIGluaXRpYWwgZmFpbHVyZSBzdGF5cyBhIHJlYWQgYW5kIGNvbmN1cnJlbnQgcmVhZHMgc2hhcmUgdGhlIHJlc3VsdCIsIGFzeW5jICgpID0+IHsKICBjb25zdCByZXF1ZXN0cyA9IFtdOwogIGNvbnN0IGxvYWRlciA9IGNyZWF0ZUNyZWRpdFN0YXRzTG9hZGVyKGFzeW5jIChyZWZyZXNoKSA9PiB7CiAgICByZXF1ZXN0cy5wdXNoKHJlZnJlc2gpOwogICAgaWYgKHJlcXVlc3RzLmxlbmd0aCA9PT0gMSkgdGhyb3cgbmV3IEVycm9yKCJvZmZsaW5lIik7CiAgICByZXR1cm4geyBnZW5lcmF0ZWRBdDogMiB9OwogIH0pOwogIGF3YWl0IGFzc2VydC5yZWplY3RzKGxvYWRlci5sb2FkKCJvcGVuIiksIC9vZmZsaW5lLyk7CiAgY29uc3QgW3JlYWQsIHJldHJ5XSA9IGF3YWl0IFByb21pc2UuYWxsKFtsb2FkZXIubG9hZCgicmV0cnkiKSwgbG9hZGVyLmxvYWQoIm9wZW4iKV0pOwogIGFzc2VydC5lcXVhbChyZWFkLCByZXRyeSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChyZXF1ZXN0cywgW2ZhbHNlLCBmYWxzZV0pOwp9KTsK
+import assert from "node:assert/strict";
+import test from "node:test";
+import { runnerImport } from "vite";
+
+const { module: { createCreditStatsLoader, isCreditScanCurrent, officialUsageForScan } } =
+  await runnerImport("./src/lib/credit-stats-loader.ts", { configFile: false, envFile: false });
+
+test("retry after a failed refresh requests new data and keeps the previous result until success", async (t) => {
+  t.mock.method(Date, "now", () => 1);
+  const requests = [];
+  const loader = createCreditStatsLoader(async (refresh) => {
+    requests.push(refresh);
+    if (requests.length === 2) throw new Error("offline");
+    return { generatedAt: requests.length };
+  });
+  const original = await loader.load("open");
+  assert.equal(await loader.load("open"), original);
+  await assert.rejects(loader.load("refresh"), /offline/);
+  assert.equal(loader.current, original);
+  assert.deepEqual(await loader.load("retry"), { generatedAt: 3 });
+  assert.deepEqual(requests, [false, true, true]);
+});
+
+test("opening the page reuses fresh data and rereads local data at the cache boundary", async (t) => {
+  let now = new Date(2026, 0, 1, 12).getTime();
+  t.mock.method(Date, "now", () => now);
+  const requests = [];
+  const ttl = 30 * 60 * 1000;
+  const loader = createCreditStatsLoader(async (refresh) => {
+    requests.push(refresh);
+    return { generatedAt: now };
+  }, ttl);
+  const original = await loader.load("open");
+  now += ttl - 1;
+  assert.equal(await loader.load("open"), original);
+  now += 1;
+  const refreshed = await loader.load("open");
+  assert.equal(refreshed.generatedAt, now);
+  assert.equal(await loader.load("open"), refreshed);
+  assert.deepEqual(requests, [false, false]);
+});
+
+test("cached official totals are only valid on the statistics server's scan date", () => {
+  const stats = { generatedAt: Date.parse("2025-12-31T16:01Z"), generatedDate: "2026-01-01", utcOffsetMinutes: 480 };
+  for (const status of ["complete", "partial"]) {
+    const stale = { status, rangeEnd: "2025-12-31", summary: { usageToday: 88 } };
+    assert.equal(officialUsageForScan({ ...stats, officialUsage: stale }), undefined);
+    const fresh = { ...stale, rangeEnd: "2026-01-01", summary: { usageToday: 0 } };
+    assert.equal(officialUsageForScan({ ...stats, officialUsage: fresh }), fresh);
+  }
+  assert.equal(officialUsageForScan(stats), undefined);
+});
+
+test("server midnight invalidates even a 40-second-old scan without requesting official usage", async (t) => {
+  let now = Date.parse("2025-12-31T15:59:40Z");
+  t.mock.method(Date, "now", () => now);
+  const requests = [];
+  const loader = createCreditStatsLoader(async refresh => {
+    requests.push(refresh);
+    return { generatedAt: now, utcOffsetMinutes: 480 };
+  }, 30 * 60 * 1000);
+  const original = await loader.load("open");
+  now += 40_000;
+  assert.equal(isCreditScanCurrent(original), false);
+  assert.equal(loader.current, null);
+  const [today, concurrent] = await Promise.all([loader.load("open"), loader.load("open")]);
+  assert.equal(today, concurrent);
+  assert.equal(today.generatedAt, now);
+  assert.equal(loader.current, today);
+  assert.deepEqual(requests, [false, false]);
+});
+
+test("when a manual refresh spans midnight, a single read updates the local day", async (t) => {
+  let now = Date.parse("2026-02-01T04:59:59Z");
+  t.mock.method(Date, "now", () => now);
+  const requests = [];
+  const loader = createCreditStatsLoader(async refresh => {
+    requests.push(refresh);
+    const generatedAt = now;
+    if (refresh) now += 2_000;
+    return { generatedAt, utcOffsetMinutes: -300, officialUsage: { status: "complete", rangeEnd: "2026-01-31" } };
+  });
+  const today = await loader.load("refresh");
+  assert.equal(today.generatedAt, now);
+  assert.equal(officialUsageForScan(today), undefined);
+  assert.deepEqual(requests, [true, false]);
+});
+
+test("retry after an initial failure stays a read and concurrent reads share the result", async () => {
+  const requests = [];
+  const loader = createCreditStatsLoader(async (refresh) => {
+    requests.push(refresh);
+    if (requests.length === 1) throw new Error("offline");
+    return { generatedAt: 2 };
+  });
+  await assert.rejects(loader.load("open"), /offline/);
+  const [read, retry] = await Promise.all([loader.load("retry"), loader.load("open")]);
+  assert.equal(read, retry);
+  assert.deepEqual(requests, [false, false]);
+});

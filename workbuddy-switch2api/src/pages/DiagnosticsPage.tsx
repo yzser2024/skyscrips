@@ -1,1 +1,177 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VSZWYsIHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBMaW5rIH0gZnJvbSAicmVhY3Qtcm91dGVyLWRvbSI7CmltcG9ydCB7IGludm9rZSB9IGZyb20gIkB0YXVyaS1hcHBzL2FwaS9jb3JlIjsKaW1wb3J0IHsKICBBbGVydFRyaWFuZ2xlLCBDaGVja0NpcmNsZTIsIENpcmNsZURhc2hlZCwgQ2lyY2xlSGVscCwgQ29weSwgRGF0YWJhc2UsCiAgRXh0ZXJuYWxMaW5rLCBGaWxlVGV4dCwgRm9sZGVyLCBUZXJtaW5hbCwgSW5mbywgTGFwdG9wLCBNb25pdG9yLCBOZXR3b3JrLAogIFBhY2thZ2UsIFJlZnJlc2hDdywgU2hpZWxkQ2hlY2ssIFN0ZXRob3Njb3BlLCBVc2Vyc1JvdW5kLCB0eXBlIEx1Y2lkZUljb24sCn0gZnJvbSAibHVjaWRlLXJlYWN0IjsKaW1wb3J0IHsgQnV0dG9uIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2J1dHRvbiI7CmltcG9ydCB7IENhcmQgfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvY2FyZCI7CmltcG9ydCB7IERpYWxvZywgRGlhbG9nQ29udGVudCwgRGlhbG9nRGVzY3JpcHRpb24sIERpYWxvZ0Zvb3RlciwgRGlhbG9nSGVhZGVyLCBEaWFsb2dUaXRsZSwgRGlhbG9nVHJpZ2dlciB9IGZyb20gIkAvY29tcG9uZW50cy91aS9kaWFsb2ciOwppbXBvcnQgeyBTd2l0Y2ggfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvc3dpdGNoIjsKaW1wb3J0IHsgaXNEZW1vTW9kZSwgaXNEZXNrdG9wLCBpc1dlYnVpIH0gZnJvbSAiQC9saWIvYXBpIjsKaW1wb3J0IHsgY29weVRvQ2xpcGJvYXJkIH0gZnJvbSAiQC9saWIvY2xpcGJvYXJkIjsKaW1wb3J0IHsKICBjaGVja0lkcywgY2hlY2tOYW1lcywgZGlhZ25vc3RpY1JlcG9ydCwgcnVuRGlhZ25vc3RpY3MsIHN0YXR1c05hbWVzLAogIHR5cGUgQ2hlY2ssIHR5cGUgQ2hlY2tJZCwgdHlwZSBDaGVja3MsIHR5cGUgRGlhZ25vc3RpY0hvc3QsCn0gZnJvbSAiQC9saWIvZGlhZ25vc3RpY3MiOwppbXBvcnQgeyB0IH0gZnJvbSAiQC9saWIvaTE4biI7CmltcG9ydCB7IEdJVEhVQl9SRVBPU0lUT1JZX1VSTCwgb3BlblJlbGVhc2VVcmwgfSBmcm9tICJAL2xpYi91cGRhdGUiOwppbXBvcnQgeyBjbiB9IGZyb20gIkAvbGliL3V0aWxzIjsKaW1wb3J0IHsgdXNlQWNjb3VudHNTdG9yZSB9IGZyb20gIkAvc3RvcmVzL2FjY291bnRzIjsKCmNvbnN0IGljb25zOiBSZWNvcmQ8Q2hlY2tJZCwgTHVjaWRlSWNvbj4gPSB7CiAgc3lzdGVtOiBMYXB0b3AsIGFwcDogUGFja2FnZSwgY2xpZW50OiBNb25pdG9yLCBhY2NvdW50czogVXNlcnNSb3VuZCwgc3RvcmU6IEZvbGRlciwKICBkb21lc3RpY0RiOiBEYXRhYmFzZSwgaW50ZXJuYXRpb25hbERiOiBEYXRhYmFzZSwgZ2l0aHViQ2xpOiBUZXJtaW5hbCwgZ2l0aHViQXBpOiBOZXR3b3JrLAp9Owpjb25zdCB0b25lcyA9IHsKICBvazogW0NoZWNrQ2lyY2xlMiwgInRleHQtcHJpbWFyeSJdLAogIGF0dGVudGlvbjogW0FsZXJ0VHJpYW5nbGUsICJ0ZXh0LWFtYmVyLTcwMCBkYXJrOnRleHQtYW1iZXItNDAwIl0sCiAgaW5mbzogW0luZm8sICJ0ZXh0LW11dGVkLWZvcmVncm91bmQiXSwKICB1bmtub3duOiBbQ2lyY2xlSGVscCwgInRleHQtbXV0ZWQtZm9yZWdyb3VuZCJdLAp9IGFzIGNvbnN0OwoKZnVuY3Rpb24gQ2hlY2tSb3coeyBpZCwgY2hlY2ssIGJ1c3kgfTogeyBpZDogQ2hlY2tJZDsgY2hlY2s/OiBDaGVjazsgYnVzeTogYm9vbGVhbiB9KSB7CiAgY29uc3QgSWNvbiA9IGljb25zW2lkXTsKICBjb25zdCBbU3RhdHVzLCBjb2xvcl0gPSBjaGVjayA/IHRvbmVzW2NoZWNrLnN0YXR1c10gOiBbQ2lyY2xlRGFzaGVkLCAidGV4dC1tdXRlZC1mb3JlZ3JvdW5kIl07CiAgcmV0dXJuICgKICAgIDxsaSBjbGFzc05hbWU9ImdyaWQgZ3JpZC1jb2xzLVthdXRvXzFmcl9hdXRvXSBpdGVtcy1jZW50ZXIgZ2FwLXgtMyBnYXAteS0xIHB4LTQgcHktMyBzbTpweC01IGxnOmdyaWQtY29scy1bYXV0b18xM3JlbV8xZnJfYXV0b10iPgogICAgICA8SWNvbiBhcmlhLWhpZGRlbiBjbGFzc05hbWU9InNpemUtNCB0ZXh0LW11dGVkLWZvcmVncm91bmQiIC8+CiAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1zbSBmb250LW1lZGl1bSI+e3QoY2hlY2tOYW1lc1tpZF0pfTwvc3Bhbj4KICAgICAge2NoZWNrICYmICgKICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImNvbC1zcGFuLTIgY29sLXN0YXJ0LTIgcm93LXN0YXJ0LTIgdGV4dC1bMTNweF0gbGVhZGluZy01IHRleHQtbXV0ZWQtZm9yZWdyb3VuZCBsZzpjb2wtc3Bhbi0xIGxnOmNvbC1zdGFydC0zIGxnOnJvdy1zdGFydC0xIj4KICAgICAgICAgIHt0KGNoZWNrLmRldGFpbCl9IHtjaGVjay52YWx1ZSAmJiA8c3Ryb25nIGNsYXNzTmFtZT0iZm9udC1tZWRpdW0gdGFidWxhci1udW1zIHRleHQtZm9yZWdyb3VuZCI+e2NoZWNrLnZhbHVlfTwvc3Ryb25nPn0KICAgICAgICAgIHtpZCA9PT0gImFjY291bnRzIiAmJiAoY2hlY2suc3RhdHVzID09PSAiYXR0ZW50aW9uIiB8fCBjaGVjay5zdGF0dXMgPT09ICJ1bmtub3duIikgJiYgIWlzRGVtb01vZGUoKSAmJiAoCiAgICAgICAgICAgIDxMaW5rIGNsYXNzTmFtZT0idGV4dC1wcmltYXJ5IHVuZGVybGluZSB1bmRlcmxpbmUtb2Zmc2V0LTQiIHRvPSIvYWNjb3VudHMiPnt0KCJuYXYuYWNjb3VudHMiKX08L0xpbms+CiAgICAgICAgICApfQogICAgICAgIDwvc3Bhbj4KICAgICAgKX0KICAgICAgPHNwYW4gY2xhc3NOYW1lPXtjbigiY29sLXN0YXJ0LTMgcm93LXN0YXJ0LTEgZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1lbmQgZ2FwLTEuNSB0ZXh0LXhzIGZvbnQtbWVkaXVtIGxnOmNvbC1zdGFydC00IiwgY29sb3IpfT4KICAgICAgICA8U3RhdHVzIGNsYXNzTmFtZT0ic2l6ZS0zLjUgc2hyaW5rLTAiIGFyaWEtaGlkZGVuIC8+CiAgICAgICAge2NoZWNrID8gdChzdGF0dXNOYW1lc1tjaGVjay5zdGF0dXNdKSA6IGJ1c3kgPyB0KCLmo4Dmn6XkuK0iKSA6IHQoIuW+heajgOafpSIpfQogICAgICA8L3NwYW4+CiAgICA8L2xpPgogICk7Cn0KCmZ1bmN0aW9uIFJlcG9ydFByZXZpZXcoeyBjaGVja3MgfTogeyBjaGVja3M6IENoZWNrcyB9KSB7CiAgY29uc3QgcmVwb3J0ID0gZGlhZ25vc3RpY1JlcG9ydChjaGVja3MpOwogIGNvbnN0IFtmZWVkYmFjaywgc2V0RmVlZGJhY2tdID0gdXNlU3RhdGU8ImNvcGllZCIgfCAiY29weUZhaWxlZCIgfCAib3BlbkZhaWxlZCI+KCk7CiAgY29uc3QgcmV2aXNpb24gPSB1c2VSZWYoMCk7CiAgYXN5bmMgZnVuY3Rpb24gcGVyZm9ybShhY3Rpb246ICJjb3B5IiB8ICJvcGVuIikgewogICAgY29uc3QgaWQgPSArK3JldmlzaW9uLmN1cnJlbnQ7CiAgICBzZXRGZWVkYmFjayh1bmRlZmluZWQpOwogICAgdHJ5IHsKICAgICAgaWYgKGFjdGlvbiA9PT0gIm9wZW4iKSB7CiAgICAgICAgYXdhaXQgb3BlblJlbGVhc2VVcmwoR0lUSFVCX1JFUE9TSVRPUllfVVJMICsgIi9pc3N1ZXMvbmV3Iik7CiAgICAgIH0gZWxzZSB7CiAgICAgICAgYXdhaXQgY29weVRvQ2xpcGJvYXJkKHJlcG9ydCk7CiAgICAgICAgaWYgKGlkID09PSByZXZpc2lvbi5jdXJyZW50KSBzZXRGZWVkYmFjaygiY29waWVkIik7CiAgICAgIH0KICAgIH0gY2F0Y2ggewogICAgICBpZiAoaWQgPT09IHJldmlzaW9uLmN1cnJlbnQpIHNldEZlZWRiYWNrKGFjdGlvbiA9PT0gImNvcHkiID8gImNvcHlGYWlsZWQiIDogIm9wZW5GYWlsZWQiKTsKICAgIH0KICB9CiAgcmV0dXJuICgKICAgIDxEaWFsb2cgcHJpdmFjeVNhZmUgb25PcGVuQ2hhbmdlPXsoKSA9PiB7IHJldmlzaW9uLmN1cnJlbnQrKzsgc2V0RmVlZGJhY2sodW5kZWZpbmVkKTsgfX0+CiAgICAgIDxEaWFsb2dUcmlnZ2VyIGFzQ2hpbGQ+CiAgICAgICAgPEJ1dHRvbiB2YXJpYW50PSJvdXRsaW5lIj48RmlsZVRleHQgYXJpYS1oaWRkZW4gLz57dCgi6aKE6KeI5oql5ZGKIil9PC9CdXR0b24+CiAgICAgIDwvRGlhbG9nVHJpZ2dlcj4KICAgICAgPERpYWxvZ0NvbnRlbnQgY2xhc3NOYW1lPSJtYXgtaC1bOTBkdmhdIG92ZXJmbG93LXktYXV0byBzbTptYXgtdy1bNjIwcHhdIj4KICAgICAgICA8RGlhbG9nSGVhZGVyPgogICAgICAgICAgPERpYWxvZ1RpdGxlPnt0KCLor4rmlq3miqXlkYrpooTop4giKX08L0RpYWxvZ1RpdGxlPgogICAgICAgICAgPERpYWxvZ0Rlc2NyaXB0aW9uPnt0KCLmiqXlkYrkuI3lkKvotKblj7fmoIfor4bjgIHmlofku7bot6/lvoTmiJbml6Xlv5fjgILlj43ppojml7bor7fmiYvliqjnspjotLTpnIDopoHnmoTlhoXlrrnjgIIiKX08L0RpYWxvZ0Rlc2NyaXB0aW9uPgogICAgICAgIDwvRGlhbG9nSGVhZGVyPgogICAgICAgIDxwcmUgdGFiSW5kZXg9ezB9IGNsYXNzTmFtZT0ibWF4LWgtWzQ1ZHZoXSBtaW4tdy0wIG92ZXJmbG93LXktYXV0byByb3VuZGVkLWxnIGJnLW11dGVkIHAtNCBmb250LXNhbnMgdGV4dC1zbSBsZWFkaW5nLTYgYnJlYWstd29yZHMgd2hpdGVzcGFjZS1wcmUtd3JhcCBzZWxlY3QtdGV4dCI+e3JlcG9ydH08L3ByZT4KICAgICAgICB7ZmVlZGJhY2sgJiYgPHAgcm9sZT17ZmVlZGJhY2sgPT09ICJjb3BpZWQiID8gInN0YXR1cyIgOiAiYWxlcnQifSBjbGFzc05hbWU9e2NuKCJ0ZXh0LXNtIiwgZmVlZGJhY2sgPT09ICJjb3BpZWQiID8gInRleHQtcHJpbWFyeSIgOiAidGV4dC1kZXN0cnVjdGl2ZSIpfT4KICAgICAgICAgIHt0KGZlZWRiYWNrID09PSAiY29waWVkIiA/ICLlt7LlpI3liLbor4rmlq3miqXlkYoiIDogZmVlZGJhY2sgPT09ICJjb3B5RmFpbGVkIiA/ICLml6Dms5XlhpnlhaXliarotLTmnb/vvIzor7fmiYvliqjpgInlj5bmiqXlkYrlhoXlrrnjgIIiIDogIuaXoOazleaJk+W8gCBHaXRIdWIg5Y+N6aaI6aG1Iil9CiAgICAgICAgPC9wPn0KICAgICAgICA8RGlhbG9nRm9vdGVyIGNsYXNzTmFtZT0iZmxleC13cmFwIj4KICAgICAgICAgIDxCdXR0b24gdmFyaWFudD0ib3V0bGluZSIgb25DbGljaz17KCkgPT4gdm9pZCBwZXJmb3JtKCJvcGVuIil9PgogICAgICAgICAgICA8RXh0ZXJuYWxMaW5rIGFyaWEtaGlkZGVuIC8+e3QoIuWJjeW+gCBHaXRIdWIg5Y+N6aaIIil9CiAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICAgIDxCdXR0b24gb25DbGljaz17KCkgPT4gdm9pZCBwZXJmb3JtKCJjb3B5Iil9PjxDb3B5IGFyaWEtaGlkZGVuIC8+e3QoIuWkjeWItuaKpeWRiiIpfTwvQnV0dG9uPgogICAgICAgIDwvRGlhbG9nRm9vdGVyPgogICAgICA8L0RpYWxvZ0NvbnRlbnQ+CiAgICA8L0RpYWxvZz4KICApOwp9CgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBEaWFnbm9zdGljc1BhZ2UoKSB7CiAgY29uc3QgaG9zdDogRGlhZ25vc3RpY0hvc3QgPSBpc0RlbW9Nb2RlKCkgPyAiZGVtbyIgOiBpc0Rlc2t0b3AoKSA/ICJkZXNrdG9wIiA6IGlzV2VidWkoKSA/ICJ3ZWIiIDogIm1vYmlsZSI7CiAgY29uc3QgW2NoZWNrcywgc2V0Q2hlY2tzXSA9IHVzZVN0YXRlPENoZWNrcz4oKTsKICBjb25zdCBbYnVzeSwgc2V0QnVzeV0gPSB1c2VTdGF0ZShmYWxzZSk7CiAgY29uc3QgW2ZhaWxlZCwgc2V0RmFpbGVkXSA9IHVzZVN0YXRlKGZhbHNlKTsKICBjb25zdCBbbmV0d29yaywgc2V0TmV0d29ya10gPSB1c2VTdGF0ZShmYWxzZSk7CiAgY29uc3QgYWN0aXZlID0gdXNlUmVmPEFib3J0Q29udHJvbGxlciB8IG51bGw+KG51bGwpOwogIHVzZUVmZmVjdCgoKSA9PiAoKSA9PiB7CiAgICBhY3RpdmUuY3VycmVudD8uYWJvcnQoKTsKICAgIGFjdGl2ZS5jdXJyZW50ID0gbnVsbDsKICB9LCBbXSk7CgogIGFzeW5jIGZ1bmN0aW9uIHJ1bigpIHsKICAgIGlmIChhY3RpdmUuY3VycmVudCkgcmV0dXJuOwogICAgY29uc3QgY29udHJvbGxlciA9IG5ldyBBYm9ydENvbnRyb2xsZXIoKTsKICAgIGFjdGl2ZS5jdXJyZW50ID0gY29udHJvbGxlcjsKICAgIHNldEJ1c3kodHJ1ZSk7CiAgICBzZXRGYWlsZWQoZmFsc2UpOwogICAgc2V0Q2hlY2tzKHVuZGVmaW5lZCk7CiAgICB0cnkgewogICAgICBjb25zdCByZXN1bHQgPSBhd2FpdCBydW5EaWFnbm9zdGljcyhob3N0LCBuZXR3b3JrLCBjb250cm9sbGVyLAogICAgICAgICgpID0+IGludm9rZSgiZ2V0X2Vudmlyb25tZW50X2RpYWdub3N0aWNzIiksIHVzZUFjY291bnRzU3RvcmUuZ2V0U3RhdGUpOwogICAgICBpZiAoYWN0aXZlLmN1cnJlbnQgPT09IGNvbnRyb2xsZXIpIHNldENoZWNrcyhyZXN1bHQpOwogICAgfSBjYXRjaCB7CiAgICAgIGlmIChhY3RpdmUuY3VycmVudCA9PT0gY29udHJvbGxlcikgc2V0RmFpbGVkKHRydWUpOwogICAgfSBmaW5hbGx5IHsKICAgICAgaWYgKGFjdGl2ZS5jdXJyZW50ID09PSBjb250cm9sbGVyKSB7CiAgICAgICAgYWN0aXZlLmN1cnJlbnQgPSBudWxsOwogICAgICAgIHNldEJ1c3koZmFsc2UpOwogICAgICB9CiAgICB9CiAgfQoKICBjb25zdCBhbGwgPSBPYmplY3QudmFsdWVzKGNoZWNrcyA/PyB7fSk7CiAgY29uc3QgY291bnQgPSAoc3RhdHVzOiBDaGVja1sic3RhdHVzIl0pID0+IGFsbC5maWx0ZXIoaXRlbSA9PiBpdGVtLnN0YXR1cyA9PT0gc3RhdHVzKS5sZW5ndGg7CiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPSJteC1hdXRvIHctZnVsbCBtaW4tdy0wIG1heC13LVsxMTgwcHhdIHNwYWNlLXktNSBweC00IHB5LTYgc206cHgtOCBzbTpweS05Ij4KICAgICAgPGhlYWRlcj4KICAgICAgICA8aDEgY2xhc3NOYW1lPSJ0ZXh0LVsyOHB4XSBmb250LXNlbWlib2xkIHRyYWNraW5nLXRpZ2h0Ij57dCgi546v5aKD6K+K5patIil9PC9oMT4KICAgICAgICA8cCBjbGFzc05hbWU9Im10LTIgdGV4dC1zbSBsZWFkaW5nLTYgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57dCgi5qOA5p+l5bqU55So44CB6LSm5Y+35LiO5pys5Zyw5pWw5o2u77yM5biu5Yqp5a6a5L2N5L2/55So6Zeu6aKY44CC6K+K5pat5LiN5Lya5L+u5pS56K6+572u5oiW5LiK5Lyg5oql5ZGK44CCIil9PC9wPgogICAgICA8L2hlYWRlcj4KICAgICAgPENhcmQgY2xhc3NOYW1lPSJnYXAtMCBweS0wIj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LXdyYXAgaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBnYXAtNCBib3JkZXItYiBiZy1wcmltYXJ5L1swLjAzNV0gcC00IHNtOnAtNSI+CiAgICAgICAgICA8ZGl2IHJvbGU9InN0YXR1cyIgY2xhc3NOYW1lPSJmbGV4IG1pbi13LTAgaXRlbXMtY2VudGVyIGdhcC0zIj4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImdyaWQgc2l6ZS0xMCBzaHJpbmstMCBwbGFjZS1pdGVtcy1jZW50ZXIgcm91bmRlZC14bCBiZy1wcmltYXJ5LzEwIHRleHQtcHJpbWFyeSI+PFN0ZXRob3Njb3BlIGNsYXNzTmFtZT0ic2l6ZS01IiBhcmlhLWhpZGRlbiAvPjwvZGl2PgogICAgICAgICAgICA8ZGl2PgogICAgICAgICAgICAgIDxoMiBjbGFzc05hbWU9ImZvbnQtc2VtaWJvbGQiPntidXN5ID8gdCgi5q2j5Zyo5qOA5p+l546v5aKD4oCmIikgOiBjaGVja3MgPyB0KCLmo4Dmn6XlrozmiJAiKSA6IHQoIuWHhuWkh+ajgOafpSB7Y291bnR9IOmhuSIsIHsgY291bnQ6IGNoZWNrSWRzLmxlbmd0aCB9KX08L2gyPgogICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtMC41IHRleHQtWzEzcHhdIGxlYWRpbmctNSB0ZXh0LW11dGVkLWZvcmVncm91bmQgdGFidWxhci1udW1zIj4KICAgICAgICAgICAgICAgIHtob3N0ID09PSAiZGVtbyIgPyB0KCLmvJTnpLrmqKHlvI/ku4XpooTop4jmtYHnqIvvvIzkuI3or7vlj5bmnKzmnLrmlbDmja7vvIzkuZ/kuI3ogZTnvZHjgIIiKQogICAgICAgICAgICAgICAgICA6IGNoZWNrcyAmJiAhYnVzeSA/IHQoIumAmui/hyB7b2t9IMK3IOmcgOWFs+azqCB7YXR0ZW50aW9ufSDCtyDmj5DnpLoge2luZm99IMK3IOacquehruiupCB7dW5rbm93bn0iLCB7IG9rOiBjb3VudCgib2siKSwgYXR0ZW50aW9uOiBjb3VudCgiYXR0ZW50aW9uIiksIGluZm86IGNvdW50KCJpbmZvIiksIHVua25vd246IGNvdW50KCJ1bmtub3duIikgfSkKICAgICAgICAgICAgICAgICAgOiB0KCLotKblj7fkuI7lrqLmiLfnq6/kvb/nlKjmnIDov5HkuIDmrKHmnKzlnLDnirbmgIHjgIIiKX0KICAgICAgICAgICAgICA8L3A+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LXdyYXAgZ2FwLTIiPgogICAgICAgICAgICB7Y2hlY2tzICYmICFidXN5ICYmIDxSZXBvcnRQcmV2aWV3IGNoZWNrcz17Y2hlY2tzfSAvPn0KICAgICAgICAgICAgPEJ1dHRvbiBkaXNhYmxlZD17YnVzeX0gb25DbGljaz17KCkgPT4gdm9pZCBydW4oKX0+CiAgICAgICAgICAgICAge2J1c3kgfHwgY2hlY2tzID8gPFJlZnJlc2hDdyBhcmlhLWhpZGRlbiBjbGFzc05hbWU9e2J1c3kgPyAibW90aW9uLXNhZmU6YW5pbWF0ZS1zcGluIiA6IHVuZGVmaW5lZH0gLz4gOiA8U2hpZWxkQ2hlY2sgYXJpYS1oaWRkZW4gLz59CiAgICAgICAgICAgICAge2J1c3kgPyB0KCLmo4Dmn6XkuK0iKSA6IGNoZWNrcyA/IHQoIumHjeaWsOajgOafpSIpIDogdCgi5LiA6ZSu6K+K5patIil9CiAgICAgICAgICAgIDwvQnV0dG9uPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgICAge2ZhaWxlZCAmJiA8cCByb2xlPSJhbGVydCIgY2xhc3NOYW1lPSJib3JkZXItYiBweC00IHB5LTMgdGV4dC1zbSB0ZXh0LWRlc3RydWN0aXZlIHNtOnB4LTUiPnt0KCLmo4Dmn6XmnKrlrozmiJDvvIzor7fnqI3lkI7ph43or5XjgIIiKX08L3A+fQogICAgICAgIHtob3N0ICE9PSAiZGVtbyIgJiYgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBnYXAtNCBib3JkZXItYiBweC00IHB5LTMgc206cHgtNSI+CiAgICAgICAgICA8bGFiZWwgaHRtbEZvcj0iZGlhZ25vc3RpYy1uZXR3b3JrIiBjbGFzc05hbWU9ImN1cnNvci1wb2ludGVyIHRleHQtc20gZm9udC1tZWRpdW0iPgogICAgICAgICAgICB7dCgi5ZCM5pe25qOA5p+l572R57uc6L+e5o6lIil9CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0ibXQtMC41IGJsb2NrIHRleHQtWzEzcHhdIGZvbnQtbm9ybWFsIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+e3QoIuajgOafpeaXtuWQkSBhcGkuZ2l0aHViLmNvbSDlj5HpgIHkuIDmrKHljL/lkI3or7fmsYLvvIzkuI3mkLrluKbotKblj7fkv6Hmga/jgIIiKX08L3NwYW4+CiAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgPFN3aXRjaCBpZD0iZGlhZ25vc3RpYy1uZXR3b3JrIiBjaGVja2VkPXtuZXR3b3JrfSBvbkNoZWNrZWRDaGFuZ2U9e3NldE5ldHdvcmt9IGRpc2FibGVkPXtidXN5fSAvPgogICAgICAgIDwvZGl2Pn0KICAgICAgICA8dWwgYXJpYS1idXN5PXtidXN5fSBjbGFzc05hbWU9ImRpdmlkZS15Ij4KICAgICAgICAgIHtjaGVja0lkcy5tYXAoaWQgPT4gPENoZWNrUm93IGtleT17aWR9IGlkPXtpZH0gY2hlY2s9e2J1c3kgPyB1bmRlZmluZWQgOiBjaGVja3M/LltpZF19IGJ1c3k9e2J1c3l9IC8+KX0KICAgICAgICA8L3VsPgogICAgICA8L0NhcmQ+CiAgICA8L2Rpdj4KICApOwp9Cg==
+import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
+import { invoke } from "@tauri-apps/api/core";
+import {
+  AlertTriangle, CheckCircle2, CircleDashed, CircleHelp, Copy, Database,
+  ExternalLink, FileText, Folder, Terminal, Info, Laptop, Monitor, Network,
+  Package, RefreshCw, ShieldCheck, Stethoscope, UsersRound, type LucideIcon,
+} from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
+import { Switch } from "@/components/ui/switch";
+import { isDemoMode, isDesktop, isWebui } from "@/lib/api";
+import { copyToClipboard } from "@/lib/clipboard";
+import {
+  checkIds, checkNames, diagnosticReport, runDiagnostics, statusNames,
+  type Check, type CheckId, type Checks, type DiagnosticHost,
+} from "@/lib/diagnostics";
+import { t } from "@/lib/i18n";
+import { GITHUB_REPOSITORY_URL, openReleaseUrl } from "@/lib/update";
+import { cn } from "@/lib/utils";
+import { useAccountsStore } from "@/stores/accounts";
+
+const icons: Record<CheckId, LucideIcon> = {
+  system: Laptop, app: Package, client: Monitor, accounts: UsersRound, store: Folder,
+  domesticDb: Database, internationalDb: Database, githubCli: Terminal, githubApi: Network,
+};
+const tones = {
+  ok: [CheckCircle2, "text-primary"],
+  attention: [AlertTriangle, "text-amber-700 dark:text-amber-400"],
+  info: [Info, "text-muted-foreground"],
+  unknown: [CircleHelp, "text-muted-foreground"],
+} as const;
+
+function CheckRow({ id, check, busy }: { id: CheckId; check?: Check; busy: boolean }) {
+  const Icon = icons[id];
+  const [Status, color] = check ? tones[check.status] : [CircleDashed, "text-muted-foreground"];
+  return (
+    <li className="grid grid-cols-[auto_1fr_auto] items-center gap-x-3 gap-y-1 px-4 py-3 sm:px-5 lg:grid-cols-[auto_13rem_1fr_auto]">
+      <Icon aria-hidden className="size-4 text-muted-foreground" />
+      <span className="text-sm font-medium">{t(checkNames[id])}</span>
+      {check && (
+        <span className="col-span-2 col-start-2 row-start-2 text-[13px] leading-5 text-muted-foreground lg:col-span-1 lg:col-start-3 lg:row-start-1">
+          {t(check.detail)} {check.value && <strong className="font-medium tabular-nums text-foreground">{check.value}</strong>}
+          {id === "accounts" && (check.status === "attention" || check.status === "unknown") && !isDemoMode() && (
+            <Link className="text-primary underline underline-offset-4" to="/accounts">{t("nav.accounts")}</Link>
+          )}
+        </span>
+      )}
+      <span className={cn("col-start-3 row-start-1 flex items-center justify-end gap-1.5 text-xs font-medium lg:col-start-4", color)}>
+        <Status className="size-3.5 shrink-0" aria-hidden />
+        {check ? t(statusNames[check.status]) : busy ? t("检查中") : t("待检查")}
+      </span>
+    </li>
+  );
+}
+
+function ReportPreview({ checks }: { checks: Checks }) {
+  const report = diagnosticReport(checks);
+  const [feedback, setFeedback] = useState<"copied" | "copyFailed" | "openFailed">();
+  const revision = useRef(0);
+  async function perform(action: "copy" | "open") {
+    const id = ++revision.current;
+    setFeedback(undefined);
+    try {
+      if (action === "open") {
+        await openReleaseUrl(GITHUB_REPOSITORY_URL + "/issues/new");
+      } else {
+        await copyToClipboard(report);
+        if (id === revision.current) setFeedback("copied");
+      }
+    } catch {
+      if (id === revision.current) setFeedback(action === "copy" ? "copyFailed" : "openFailed");
+    }
+  }
+  return (
+    <Dialog privacySafe onOpenChange={() => { revision.current++; setFeedback(undefined); }}>
+      <DialogTrigger asChild>
+        <Button variant="outline"><FileText aria-hidden />{t("预览报告")}</Button>
+      </DialogTrigger>
+      <DialogContent className="max-h-[90dvh] overflow-y-auto sm:max-w-[620px]">
+        <DialogHeader>
+          <DialogTitle>{t("诊断报告预览")}</DialogTitle>
+          <DialogDescription>{t("报告不含账号标识、文件路径或日志。反馈时请手动粘贴需要的内容。")}</DialogDescription>
+        </DialogHeader>
+        <pre tabIndex={0} className="max-h-[45dvh] min-w-0 overflow-y-auto rounded-lg bg-muted p-4 font-sans text-sm leading-6 break-words whitespace-pre-wrap select-text">{report}</pre>
+        {feedback && <p role={feedback === "copied" ? "status" : "alert"} className={cn("text-sm", feedback === "copied" ? "text-primary" : "text-destructive")}>
+          {t(feedback === "copied" ? "已复制诊断报告" : feedback === "copyFailed" ? "无法写入剪贴板，请手动选取报告内容。" : "无法打开 GitHub 反馈页")}
+        </p>}
+        <DialogFooter className="flex-wrap">
+          <Button variant="outline" onClick={() => void perform("open")}>
+            <ExternalLink aria-hidden />{t("前往 GitHub 反馈")}
+          </Button>
+          <Button onClick={() => void perform("copy")}><Copy aria-hidden />{t("复制报告")}</Button>
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>
+  );
+}
+
+export default function DiagnosticsPage() {
+  const host: DiagnosticHost = isDemoMode() ? "demo" : isDesktop() ? "desktop" : isWebui() ? "web" : "mobile";
+  const [checks, setChecks] = useState<Checks>();
+  const [busy, setBusy] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const [network, setNetwork] = useState(false);
+  const active = useRef<AbortController | null>(null);
+  useEffect(() => () => {
+    active.current?.abort();
+    active.current = null;
+  }, []);
+
+  async function run() {
+    if (active.current) return;
+    const controller = new AbortController();
+    active.current = controller;
+    setBusy(true);
+    setFailed(false);
+    setChecks(undefined);
+    try {
+      const result = await runDiagnostics(host, network, controller,
+        () => invoke("get_environment_diagnostics"), useAccountsStore.getState);
+      if (active.current === controller) setChecks(result);
+    } catch {
+      if (active.current === controller) setFailed(true);
+    } finally {
+      if (active.current === controller) {
+        active.current = null;
+        setBusy(false);
+      }
+    }
+  }
+
+  const all = Object.values(checks ?? {});
+  const count = (status: Check["status"]) => all.filter(item => item.status === status).length;
+  return (
+    <div className="mx-auto w-full min-w-0 max-w-[1180px] space-y-5 px-4 py-6 sm:px-8 sm:py-9">
+      <header>
+        <h1 className="text-[28px] font-semibold tracking-tight">{t("环境诊断")}</h1>
+        <p className="mt-2 text-sm leading-6 text-muted-foreground">{t("检查应用、账号与本地数据，帮助定位使用问题。诊断不会修改设置或上传报告。")}</p>
+      </header>
+      <Card className="gap-0 py-0">
+        <div className="flex flex-wrap items-center justify-between gap-4 border-b bg-primary/[0.035] p-4 sm:p-5">
+          <div role="status" className="flex min-w-0 items-center gap-3">
+            <div className="grid size-10 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary"><Stethoscope className="size-5" aria-hidden /></div>
+            <div>
+              <h2 className="font-semibold">{busy ? t("正在检查环境…") : checks ? t("检查完成") : t("准备检查 {count} 项", { count: checkIds.length })}</h2>
+              <p className="mt-0.5 text-[13px] leading-5 text-muted-foreground tabular-nums">
+                {host === "demo" ? t("演示模式仅预览流程，不读取本机数据，也不联网。")
+                  : checks && !busy ? t("通过 {ok} · 需关注 {attention} · 提示 {info} · 未确认 {unknown}", { ok: count("ok"), attention: count("attention"), info: count("info"), unknown: count("unknown") })
+                  : t("账号与客户端使用最近一次本地状态。")}
+              </p>
+            </div>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {checks && !busy && <ReportPreview checks={checks} />}
+            <Button disabled={busy} onClick={() => void run()}>
+              {busy || checks ? <RefreshCw aria-hidden className={busy ? "motion-safe:animate-spin" : undefined} /> : <ShieldCheck aria-hidden />}
+              {busy ? t("检查中") : checks ? t("重新检查") : t("一键诊断")}
+            </Button>
+          </div>
+        </div>
+        {failed && <p role="alert" className="border-b px-4 py-3 text-sm text-destructive sm:px-5">{t("检查未完成，请稍后重试。")}</p>}
+        {host !== "demo" && <div className="flex items-center justify-between gap-4 border-b px-4 py-3 sm:px-5">
+          <label htmlFor="diagnostic-network" className="cursor-pointer text-sm font-medium">
+            {t("同时检查网络连接")}
+            <span className="mt-0.5 block text-[13px] font-normal text-muted-foreground">{t("检查时向 api.github.com 发送一次匿名请求，不携带账号信息。")}</span>
+          </label>
+          <Switch id="diagnostic-network" checked={network} onCheckedChange={setNetwork} disabled={busy} />
+        </div>}
+        <ul aria-busy={busy} className="divide-y">
+          {checkIds.map(id => <CheckRow key={id} id={id} check={busy ? undefined : checks?.[id]} busy={busy} />)}
+        </ul>
+      </Card>
+    </div>
+  );
+}

@@ -1,1 +1,53 @@
-aW1wb3J0IHsgdCB9IGZyb20gIi4vaTE4biI7CmltcG9ydCB0eXBlIHsgQWNjb3VudE1ldGEsIEFjY291bnRSZWZyZXNoUmVzdWx0IH0gZnJvbSAiLi90eXBlcyI7CgpleHBvcnQgdHlwZSBBY2NvdW50QWNjZXNzID0gUGFydGlhbDxQaWNrPEFjY291bnRNZXRhLAogICJzZXNzaW9uUmV2b2tlZCIgfCAibmVlZHNSZWxvZ2luIiB8ICJuZWVkc1JlbG9naW5SZWFzb24iIHwgImNyZWRlbnRpYWxzRW5jcnlwdGVkIiB8ICJhcGlSZWZyZXNoUmVqZWN0ZWQiCj4+OwoKLyoqIOWFvOWuueaXp+eJiOiviuaWreaWh+ahiO+8jOWPquWxleekuuW3suivhuWIq+eahOWOn+WboOWSjOS4muWKoeegge+8jOmBv+WFjemAj+S8oOe9keWFs+WOn+aWh+OAgiAqLwpmdW5jdGlvbiByZWxvZ2luTWVzc2FnZShhY2NvdW50OiBBY2NvdW50QWNjZXNzKSB7CiAgY29uc3QgcmVhc29uID0gdHlwZW9mIGFjY291bnQubmVlZHNSZWxvZ2luUmVhc29uID09PSAic3RyaW5nIiA/IGFjY291bnQubmVlZHNSZWxvZ2luUmVhc29uIDogIiI7CiAgY29uc3QgY29kZSA9IC9cYmNvZGVccyo9XHMqKFxkezEsMTB9KVxiL2kuZXhlYyhyZWFzb24pPy5bMV07CiAgbGV0IG1lc3NhZ2UgPSB0KCLnmbvlvZXlt7LlpLHmlYjvvIzor7flnKjmnKzlt6Xlhbfph43mlrDmiavnoIHnmbvlvZUiKTsKICBpZiAoYWNjb3VudC5zZXNzaW9uUmV2b2tlZCkgbWVzc2FnZSA9IHQoIuS4iua4uOW3suWQiumUgOatpOS8muivne+8jOivt+WcqOacrOW3peWFt+mHjeaWsOaJq+eggeeZu+W9leOAgiIpOwogIGVsc2UgaWYgKC9pbnZhbGlkX2dyYW50L2kudGVzdChyZWFzb24pKSBtZXNzYWdlID0gdCgi5LiK5ri45ouS57ud5LqG5Yi35paw5Yet5o2u77yIaW52YWxpZF9ncmFudO+8ie+8jOivt+WcqOacrOW3peWFt+mHjeaWsOaJq+eggeeZu+W9leOAgiIpOwogIGVsc2UgaWYgKC/nvLrlsJEgcmVmcmVzaCB0b2tlbi9pLnRlc3QocmVhc29uKSkgbWVzc2FnZSA9IHQoIue8uuWwkSByZWZyZXNoIHRva2Vu77yM6K+35Zyo5pys5bel5YW36YeN5paw5omr56CB55m75b2V44CCIik7CiAgcmV0dXJuIGNvZGUgPyBgJHttZXNzYWdlfSAoY29kZT0ke2NvZGV9KWAgOiBtZXNzYWdlOwp9CgovKiog6LSm5Y+35Y2h54mH44CB56ev5YiG5Yiw5pyf5p+l6K+i5ZKM5Yi35paw57uT5p6c5bGV56S65ZCM5LiA5Lu954q25oCB77yM5piO56Gu5ZCK6ZSA5LyY5YWI5LqO5a+G5paH44CCICovCmV4cG9ydCBmdW5jdGlvbiBhY2NvdW50QWNjZXNzTm90aWNlKGFjY291bnQ6IEFjY291bnRBY2Nlc3MpIHsKICBpZiAoYWNjb3VudC5zZXNzaW9uUmV2b2tlZCkgcmV0dXJuIHsKICAgIGtpbmQ6ICJyZXZva2VkIiBhcyBjb25zdCwKICAgIGxhYmVsOiB0KCLkvJror53lt7LooqvkuIrmuLjlkIrplIAiKSwKICAgIG1lc3NhZ2U6IHJlbG9naW5NZXNzYWdlKGFjY291bnQpLAogIH07CiAgaWYgKGFjY291bnQubmVlZHNSZWxvZ2luKSByZXR1cm4gewogICAga2luZDogInJlbG9naW4iIGFzIGNvbnN0LAogICAgbGFiZWw6IHQoIumcgOmHjeaWsOeZu+W9lSIpLAogICAgbWVzc2FnZTogcmVsb2dpbk1lc3NhZ2UoYWNjb3VudCksCiAgfTsKICBpZiAoYWNjb3VudC5jcmVkZW50aWFsc0VuY3J5cHRlZCkgcmV0dXJuIHsKICAgIGtpbmQ6ICJlbmNyeXB0ZWQiIGFzIGNvbnN0LAogICAgbGFiZWw6IHQoIuWuouaIt+err+WvhuaWhyDCtyDku4Xlj6/liIfmjaIiKSwKICAgIG1lc3NhZ2U6IHQoIuS7heS/neWtmOS6huWuouaIt+err+WvhuaWh++8jOWPr+WIh+aNouahjOmdoui0puWPt+OAguimgeafpeivouenr+WIhuOAgeetvuWIsOaIluWIt+aWsO+8jOivt+WcqOacrOW3peWFt+aJq+eggeaOiOadg+OAgiIpLAogIH07CiAgaWYgKGFjY291bnQuYXBpUmVmcmVzaFJlamVjdGVkKSByZXR1cm4gewogICAga2luZDogImFwaSIgYXMgY29uc3QsCiAgICBsYWJlbDogdCgiQVBJIOmcgOmHjeaWsOaOiOadgyIpLAogICAgbWVzc2FnZTogdCgi5LiK5ri45ouS57ud5LqGIEFQSSDliLfmlrDvvIzlt7LlgZzmraLph43or5XjgILmoYzpnaLlv6vnhaflt7Lkv53nlZnvvIzor7flnKjmnKzlt6XlhbfmiavnoIHmgaLlpI0gQVBJIOaOiOadg+OAgiIpLAogIH07CiAgcmV0dXJuIG51bGw7Cn0KCmV4cG9ydCBmdW5jdGlvbiByZWZyZXNoTm90aWNlKHJlc3VsdDogQWNjb3VudFJlZnJlc2hSZXN1bHQpIHsKICBjb25zdCBub3RpY2UgPSBhY2NvdW50QWNjZXNzTm90aWNlKHJlc3VsdCk7CiAgaWYgKG5vdGljZSkgcmV0dXJuIHsgbGV2ZWw6ICJlcnJvciIgYXMgY29uc3QsIHRpdGxlOiBub3RpY2UubGFiZWwsIG1lc3NhZ2U6IG5vdGljZS5tZXNzYWdlIH07CiAgaWYgKHJlc3VsdC5yZWZyZXNoVXBkYXRlZCA9PT0gdHJ1ZSkgcmV0dXJuIHsgbGV2ZWw6ICJzdWNjZXNzIiBhcyBjb25zdCwgdGl0bGU6IHQoIlRva2VuIOW3suWIt+aWsCIpIH07CiAgcmV0dXJuIHsKICAgIGxldmVsOiAiaW5mbyIgYXMgY29uc3QsCiAgICB0aXRsZTogdCgi5pyq56Gu6K6kIFRva2VuIOabtOaWsCIpLAogICAgbWVzc2FnZTogdCgi5a6i5oi356uv5q2j5Zyo566h55CG55m75b2V5oiW5pyN5Yqh5pqC5pe25LiN5Y+v55So5pe277yM5Yi35paw5Y+v6IO96Lez6L+H44CC6K+35Yu/6L+e57ut6YeN6K+V44CCIiksCiAgfTsKfQo=
+import { t } from "./i18n";
+import type { AccountMeta, AccountRefreshResult } from "./types";
+
+export type AccountAccess = Partial<Pick<AccountMeta,
+  "sessionRevoked" | "needsRelogin" | "needsReloginReason" | "credentialsEncrypted" | "apiRefreshRejected"
+>>;
+
+/** 兼容旧版诊断文案，只展示已识别的原因和业务码，避免透传网关原文。 */
+function reloginMessage(account: AccountAccess) {
+  const reason = typeof account.needsReloginReason === "string" ? account.needsReloginReason : "";
+  const code = /\bcode\s*=\s*(\d{1,10})\b/i.exec(reason)?.[1];
+  let message = t("登录已失效，请在本工具重新扫码登录");
+  if (account.sessionRevoked) message = t("上游已吊销此会话，请在本工具重新扫码登录。");
+  else if (/invalid_grant/i.test(reason)) message = t("上游拒绝了刷新凭据（invalid_grant），请在本工具重新扫码登录。");
+  else if (/缺少 refresh token/i.test(reason)) message = t("缺少 refresh token，请在本工具重新扫码登录。");
+  return code ? `${message} (code=${code})` : message;
+}
+
+/** 账号卡片、积分到期查询和刷新结果展示同一份状态，明确吊销优先于密文。 */
+export function accountAccessNotice(account: AccountAccess) {
+  if (account.sessionRevoked) return {
+    kind: "revoked" as const,
+    label: t("会话已被上游吊销"),
+    message: reloginMessage(account),
+  };
+  if (account.needsRelogin) return {
+    kind: "relogin" as const,
+    label: t("需重新登录"),
+    message: reloginMessage(account),
+  };
+  if (account.credentialsEncrypted) return {
+    kind: "encrypted" as const,
+    label: t("客户端密文 · 仅可切换"),
+    message: t("仅保存了客户端密文，可切换桌面账号。要查询积分、签到或刷新，请在本工具扫码授权。"),
+  };
+  if (account.apiRefreshRejected) return {
+    kind: "api" as const,
+    label: t("API 需重新授权"),
+    message: t("上游拒绝了 API 刷新，已停止重试。桌面快照已保留，请在本工具扫码恢复 API 授权。"),
+  };
+  return null;
+}
+
+export function refreshNotice(result: AccountRefreshResult) {
+  const notice = accountAccessNotice(result);
+  if (notice) return { level: "error" as const, title: notice.label, message: notice.message };
+  if (result.refreshUpdated === true) return { level: "success" as const, title: t("Token 已刷新") };
+  return {
+    level: "info" as const,
+    title: t("未确认 Token 更新"),
+    message: t("客户端正在管理登录或服务暂时不可用时，刷新可能跳过。请勿连续重试。"),
+  };
+}

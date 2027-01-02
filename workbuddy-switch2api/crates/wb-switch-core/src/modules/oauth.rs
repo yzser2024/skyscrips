@@ -1,1 +1,396 @@
-Ly8hIE9BdXRoIOaJq+eggeeZu+W9lemHh+mbhu+8iOWkjeWIuyBjb2NrcGl0IOa1geeoi++8ieOAggovLyEKLy8hIOWvueeFpyBzZXJ2ZXIucHkgYG9hdXRoX3N0YXJ0YCAvIGBvYXV0aF9wb2xsYOOAggovLyEKLy8hICMjIOaho+S9je+8iOWbveWGheeJiCAvIOWbvemZheeJiO+8iQovLyEKLy8hIOS4pOS4queJiOacrOeahOeZu+W9lSoq6LWw5LiN5ZCM5Z+f5ZCN44CB5LiN5ZCMIGBwbGF0Zm9ybWAg5Y+C5pWwKirvvIzlv4XpobvmjInmoaPkvY3lj5HotbfvvJoKLy8hCi8vISB8IOmhuSB8IOWbveWGheeJiCB8IOWbvemZheeJiCB8Ci8vISB8LS0tfC0tLXwtLS18Ci8vISB8IEFQSSDln7rlnYAgfCBgaHR0cHM6Ly93d3cuY29kZWJ1ZGR5LmNuYCB8IGBodHRwczovL3d3dy53b3JrYnVkZHkuYWlgIHwKLy8hIHwgYHBsYXRmb3JtYCDmn6Xor6Llj4LmlbAgfCBgd29ya2J1ZGR5YCB8IGB3b3JrYnVkZHktYWlgIHwKLy8hCi8vISDnlKjplJnmoaPkvY3nmoTlj4LmlbDkvJrmi7/liLDkuI3lsZ7kuo7or6XmoaPkvY3nmoTnmbvlvZXmgIHjgILlr7nnhafkuIrmuLgKLy8hIGBjaGFuZ2V4YmMvd29ya2J1ZGR5LXN3aXRjaGAg55qEIGBXYlZhcmlhbnQ6OmFwaV9lbmRwb2ludGAgLyBgb2F1dGhfcGxhdGZvcm1g44CCCgp1c2Ugc2VyZGVfanNvbjo6e2pzb24sIFZhbHVlfTsKdXNlIHN0ZDo6Y29sbGVjdGlvbnM6Okhhc2hNYXA7CnVzZSBzdGQ6OnN5bmM6OntNdXRleCwgT25jZUxvY2t9OwoKdXNlIGNyYXRlOjptb2R1bGVzOjphY2NvdW50Owp1c2UgY3JhdGU6Om1vZHVsZXM6OmNvbmZpZzo6e2h0dHBfcmVxdWVzdCwgbm9ybV90cywgbm93X21zLCBub3dfc2VjcywgT0FVVEhfVElNRU9VVF9TRUNPTkRTfTsKdXNlIGNyYXRlOjptb2R1bGVzOjplZGl0aW9uOjp7ZGVza3RvcF91c2VyX2FnZW50X2ZvciwgQ2xpZW50UGxhdGZvcm0sIEVkaXRpb259Owp1c2UgY3JhdGU6Om1vZHVsZXM6OntkZXZpY2VfdG9rZW4sIG9mZmljaWFsfTsKCi8vLyDlrpjmlrnmoYzpnaLnq6/nmbvlvZUv5o2iIHRva2VuIOmTvui3r+eahOWFrOWFseWktOOAggovLy8KLy8vIGBhZ2VudC1oYXJuZXNzYCDnmoQgYGZldGNoQXV0aFN0YXRlKClgIC8gYGxvb3BHZXRUb2tlbigpYCDlnKjmnKrmjojmnYPpmLbmrrXlm7rlrprluKYKLy8vIGBYLU5vLUF1dGhvcml6YXRpb25gIOetiSA1IOS4qiBgWC1Oby0qYCDlpLQgKyB0cmFjZSDlpLTml4/vvJvmoYzpnaLnq6/kuLvov5vnqIvov5jkvJrlnKgKLy8vIGAvYXV0aC90b2tlbmAg6L2u6K+i5LiK5oyCIFR1cmluZyBgWC1EZXZpY2UtVG9rZW5g77yIYGRldmljZS10b2tlbi5qc2Ag5oqKCi8vLyBgdG9rZW4taXNzdWVgIOWIl+S4uuiuvuWkh+S7pOeJjOWcuuaZr++8ieOAguWPjeS7o+atpOWJjeeahOaJq+eggeeZu+W9leaYr+OAjOijuOivt+axguOAje+8jOetvuWPkeeahAovLy8g5Lya6K+d5Zyo56ys5LiA5qyh5a+56K+d5ZCO5bCx5Lya6KKr5LiK5ri45oyJ6Z2e5a6Y5pa55a6i5oi356uv5ZCK6ZSA44CCCmFzeW5jIGZuIGxvZ2luX2hlYWRlcnMoZWRpdGlvbjogRWRpdGlvbiwgYXV0aG9yaXplZDogYm9vbCkgLT4gSGFzaE1hcDxTdHJpbmcsIFN0cmluZz4gewogICAgbGV0IGRldmljZV90b2tlbiA9IGlmIGVkaXRpb24gPT0gRWRpdGlvbjo6RG9tZXN0aWMgewogICAgICAgIGRldmljZV90b2tlbjo6Y3VycmVudCgpLmF3YWl0CiAgICB9IGVsc2UgewogICAgICAgIE5vbmUKICAgIH07CiAgICBsb2dpbl9oZWFkZXJzX2ZvcihDbGllbnRQbGF0Zm9ybTo6Y3VycmVudCgpLCBlZGl0aW9uLCBhdXRob3JpemVkLCBkZXZpY2VfdG9rZW4pCn0KCmZuIGxvZ2luX2hlYWRlcnNfZm9yKAogICAgcGxhdGZvcm06IENsaWVudFBsYXRmb3JtLAogICAgZWRpdGlvbjogRWRpdGlvbiwKICAgIGF1dGhvcml6ZWQ6IGJvb2wsCiAgICBkZXZpY2VfdG9rZW46IE9wdGlvbjxTdHJpbmc+LAopIC0+IEhhc2hNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgIGxldCBsaW51eF9kb21lc3RpYyA9IHBsYXRmb3JtLmlzX2xpbnV4X2RvbWVzdGljKGVkaXRpb24pOwogICAgbGV0IG11dCBoID0gSGFzaE1hcDo6bmV3KCk7CiAgICBoLmluc2VydCgiQWNjZXB0Ii50b19zdHJpbmcoKSwgImFwcGxpY2F0aW9uL2pzb24iLnRvX3N0cmluZygpKTsKICAgIGguaW5zZXJ0KCJVc2VyLUFnZW50Ii50b19zdHJpbmcoKSwgZGVza3RvcF91c2VyX2FnZW50X2ZvcihwbGF0Zm9ybSwgZWRpdGlvbikpOwogICAgaC5pbnNlcnQoIlgtUHJvZHVjdCIudG9fc3RyaW5nKCksICJTYWFTIi50b19zdHJpbmcoKSk7CiAgICBoLmluc2VydCgiWC1Eb21haW4iLnRvX3N0cmluZygpLCBlZGl0aW9uLmFwaV9kb21haW4oKS50b19zdHJpbmcoKSk7CiAgICBpZiBlZGl0aW9uID09IEVkaXRpb246OkRvbWVzdGljIHsKICAgICAgICBtYXRjaCBkZXZpY2VfdG9rZW4gewogICAgICAgICAgICBTb21lKHRva2VuKSA9PiB7CiAgICAgICAgICAgICAgICBoLmluc2VydCgiWC1EZXZpY2UtVG9rZW4iLnRvX3N0cmluZygpLCB0b2tlbik7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgTm9uZSA9PiB7CiAgICAgICAgICAgICAgICBsZXQgZXJyb3IgPSBpZiBsaW51eF9kb21lc3RpYyB7CiAgICAgICAgICAgICAgICAgICAgb2ZmaWNpYWw6OkxJTlVYX0RFVklDRV9UT0tFTl9FUlJPUgogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAiVFVSSU5HX1VOQVZBSUxBQkxFIgogICAgICAgICAgICAgICAgfTsKICAgICAgICAgICAgICAgIGguaW5zZXJ0KCJYLURldmljZS1Ub2tlbi1FcnJvciIudG9fc3RyaW5nKCksIGVycm9yLnRvX3N0cmluZygpKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIC8vIOWumOaWuSBMaW51eCDlrqLmiLfnq6/nmoTnrKzkuIDmlrnor7fmsYLnu5/kuIDluKbov5nkuInkuKrlpLTjgILnmbvlvZXor7fmsYLmnKzouqvmsqHmnInmipPliLDljIXvvIwKICAgIC8vIOi/memHjOaMieWFtuWug+esrOS4gOaWueivt+axgueahOW9ouaAgeWvuem9kOOAggogICAgaWYgbGludXhfZG9tZXN0aWMgewogICAgICAgIGguZXh0ZW5kKG9mZmljaWFsOjpsaW51eF9jbGllbnRfaWRlbnRpdHlfaGVhZGVycygpKTsKICAgIH0KICAgIGlmICFhdXRob3JpemVkIHsKICAgICAgICBmb3Iga2V5IGluIFsKICAgICAgICAgICAgIlgtTm8tQXV0aG9yaXphdGlvbiIsCiAgICAgICAgICAgICJYLU5vLVVzZXItSWQiLAogICAgICAgICAgICAiWC1Oby1FbnRlcnByaXNlLUlkIiwKICAgICAgICAgICAgIlgtTm8tRGVwYXJ0bWVudC1JbmZvIiwKICAgICAgICAgICAgIlgtTm8tVGVuYW50LUlkIiwKICAgICAgICBdIHsKICAgICAgICAgICAgaC5pbnNlcnQoa2V5LnRvX3N0cmluZygpLCAidHJ1ZSIudG9fc3RyaW5nKCkpOwogICAgICAgIH0KICAgIH0KICAgIGZvciAoaywgdikgaW4gb2ZmaWNpYWw6OnRyYWNlX2hlYWRlcnMoKSB7CiAgICAgICAgaC5pbnNlcnQoaywgdik7CiAgICB9CiAgICBoCn0KCiNbZGVyaXZlKERlZmF1bHQpXQpzdHJ1Y3QgT0F1dGhJbmZvIHsKICAgIHN0YXRlOiBTdHJpbmcsCiAgICAvLy8g5Y+R6LW35pys5qyh55m75b2V55So55qE5qGj5L2N77yb6L2u6K+i5b+F6aG75rK/55So5ZCM5LiA5qGj5L2N77yM5ZCm5YiZ5Z+f5ZCNL3BsYXRmb3JtIOWvueS4jeS4iuOAggogICAgZWRpdGlvbjogRWRpdGlvbiwKICAgIGV4cGlyZXNfYXQ6IGk2NCwKICAgIGRvbmU6IGJvb2wsCiAgICByZXN1bHQ6IE9wdGlvbjxWYWx1ZT4sCiAgICBlcnJvcjogT3B0aW9uPFN0cmluZz4sCn0KCnN0YXRpYyBPQVVUSF9TVEFURVM6IE9uY2VMb2NrPE11dGV4PEhhc2hNYXA8U3RyaW5nLCBPQXV0aEluZm8+Pj4gPSBPbmNlTG9jazo6bmV3KCk7CgpmbiBvYXV0aF9zdGF0ZXMoKSAtPiAmJ3N0YXRpYyBNdXRleDxIYXNoTWFwPFN0cmluZywgT0F1dGhJbmZvPj4gewogICAgT0FVVEhfU1RBVEVTLmdldF9vcl9pbml0KHx8IE11dGV4OjpuZXcoSGFzaE1hcDo6bmV3KCkpKQp9CgovLy8g5Y+R6LW355m75b2V77yI5Zu95YaF54mI77yJ44CC5L+d55WZ5pen562+5ZCN77yM6ICB6LCD55So54K56KGM5Li65LiN5Y+Y44CCCnB1YiBhc3luYyBmbiBvYXV0aF9zdGFydCgpIC0+IFJlc3VsdDxWYWx1ZSwgU3RyaW5nPiB7CiAgICBvYXV0aF9zdGFydF9mb3IoRWRpdGlvbjo6RG9tZXN0aWMpLmF3YWl0Cn0KCi8vLyDmjInmoaPkvY3lj5HotbfnmbvlvZXvvJrlkJHlrpjmlrnnlLPor7cgc3RhdGXvvIzov5Tlm54gbG9naW5JZCAvIHZlcmlmaWNhdGlvblVyaSAvIGV4cGlyZXNJbuOAggovLy8KLy8vICoq5Zu96ZmF54mI5b+F6aG755SoIGBwbGF0Zm9ybT13b3JrYnVkZHktYWlgICsgYHd3dy53b3JrYnVkZHkuYWlgKirvvIzlkKbliJnmi7/liLDnmoTmmK8KLy8vIOWbveWGheeJiOeZu+W9leaAgeOAggpwdWIgYXN5bmMgZm4gb2F1dGhfc3RhcnRfZm9yKGVkaXRpb246IEVkaXRpb24pIC0+IFJlc3VsdDxWYWx1ZSwgU3RyaW5nPiB7CiAgICBsZXQgbG9naW5faWQgPSBmb3JtYXQhKCJ3Yl97fSIsIHV1aWQ6OlV1aWQ6Om5ld192NCgpLnNpbXBsZSgpKTsKICAgIGxldCB1cmwgPSBmb3JtYXQhKAogICAgICAgICJ7fXt9L2F1dGgvc3RhdGU/cGxhdGZvcm09e30iLAogICAgICAgIGVkaXRpb24uYXBpX2VuZHBvaW50KCksCiAgICAgICAgZWRpdGlvbi5hcGlfcHJlZml4KCksCiAgICAgICAgZWRpdGlvbi5vYXV0aF9wbGF0Zm9ybSgpCiAgICApOwogICAgbGV0IGhlYWRlcnMgPSBsb2dpbl9oZWFkZXJzKGVkaXRpb24sIGZhbHNlKS5hd2FpdDsKICAgIGxldCByZXNwID0gaHR0cF9yZXF1ZXN0KCZ1cmwsICJQT1NUIiwgU29tZShqc29uISh7fSkpLCBTb21lKCZoZWFkZXJzKSkuYXdhaXQ7CiAgICBsZXQgZGF0YSA9IHJlc3AuZ2V0KCJkYXRhIikuY2xvbmVkKCkudW53cmFwX29yX2Vsc2UofHwganNvbiEoe30pKTsKICAgIGxldCBzdGF0ZSA9IGRhdGEKICAgICAgICAuZ2V0KCJzdGF0ZSIpCiAgICAgICAgLmFuZF90aGVuKHx2fCB2LmFzX3N0cigpKQogICAgICAgIC51bndyYXBfb3IoIiIpCiAgICAgICAgLnRvX3N0cmluZygpOwogICAgaWYgc3RhdGUuaXNfZW1wdHkoKSB7CiAgICAgICAgbGV0IHNuaXBwZXQgPSBzZXJkZV9qc29uOjp0b19zdHJpbmcoJnJlc3ApCiAgICAgICAgICAgIC51bndyYXBfb3JfZGVmYXVsdCgpCiAgICAgICAgICAgIC5jaGFycygpCiAgICAgICAgICAgIC50YWtlKDMwMCkKICAgICAgICAgICAgLmNvbGxlY3Q6OjxTdHJpbmc+KCk7CiAgICAgICAgcmV0dXJuIEVycihmb3JtYXQhKCJhdXRoL3N0YXRlIOWTjeW6lOe8uuWwkSBzdGF0ZToge3NuaXBwZXR9IikpOwogICAgfQogICAgbGV0IGF1dGhfdXJsID0gZGF0YQogICAgICAgIC5nZXQoImF1dGhVcmwiKQogICAgICAgIC5hbmRfdGhlbih8dnwgdi5hc19zdHIoKSkKICAgICAgICAub3JfZWxzZSh8fCBkYXRhLmdldCgiYXV0aF91cmwiKS5hbmRfdGhlbih8dnwgdi5hc19zdHIoKSkpCiAgICAgICAgLm9yX2Vsc2UofHwgZGF0YS5nZXQoInVybCIpLmFuZF90aGVuKHx2fCB2LmFzX3N0cigpKSkKICAgICAgICAubWFwKHxzfCBzLnRvX3N0cmluZygpKQogICAgICAgIC51bndyYXBfb3JfZWxzZSh8fCBmb3JtYXQhKCJ7fS9sb2dpbj9zdGF0ZT17c3RhdGV9IiwgZWRpdGlvbi5hcGlfZW5kcG9pbnQoKSkpOwoKICAgIGxldCBtdXQgbWFwID0gb2F1dGhfc3RhdGVzKCkubG9jaygpLnVud3JhcCgpOwogICAgbWFwLmluc2VydCgKICAgICAgICBsb2dpbl9pZC5jbG9uZSgpLAogICAgICAgIE9BdXRoSW5mbyB7CiAgICAgICAgICAgIHN0YXRlLAogICAgICAgICAgICBlZGl0aW9uLAogICAgICAgICAgICBleHBpcmVzX2F0OiBub3dfc2VjcygpICsgT0FVVEhfVElNRU9VVF9TRUNPTkRTLAogICAgICAgICAgICAuLkRlZmF1bHQ6OmRlZmF1bHQoKQogICAgICAgIH0sCiAgICApOwogICAgZHJvcChtYXApOwoKICAgIE9rKGpzb24hKHsKICAgICAgICAibG9naW5JZCI6IGxvZ2luX2lkLAogICAgICAgICJ2ZXJpZmljYXRpb25VcmkiOiBhdXRoX3VybCwKICAgICAgICAiZXhwaXJlc0luIjogT0FVVEhfVElNRU9VVF9TRUNPTkRTLAogICAgICAgICJlZGl0aW9uIjogZWRpdGlvbi5rZXkoKSwKICAgIH0pKQp9CgovLy8g6L2u6K+i5LiA5qyh5a6Y5pa5IHRva2VuIOaOpeWPo+OAguaIkOWKn+WImeaLieWPlui0puWPt+S/oeaBr+W5tuWFpeW6k+OAggpwdWIgYXN5bmMgZm4gb2F1dGhfcG9sbChsb2dpbl9pZDogJnN0cikgLT4gVmFsdWUgewogICAgbGV0IChzdGF0ZSwgZW5kcG9pbnQpID0gewogICAgICAgIGxldCBtdXQgbWFwID0gb2F1dGhfc3RhdGVzKCkubG9jaygpLnVud3JhcCgpOwogICAgICAgIGxldCBTb21lKGluZm8pID0gbWFwLmdldF9tdXQobG9naW5faWQpIGVsc2UgewogICAgICAgICAgICByZXR1cm4ganNvbiEoeyJkb25lIjogdHJ1ZSwgImVycm9yIjogIueZu+W9leivt+axguS4jeWtmOWcqCJ9KTsKICAgICAgICB9OwogICAgICAgIGlmIGluZm8uZG9uZSB7CiAgICAgICAgICAgIHJldHVybiBqc29uISh7ImRvbmUiOiB0cnVlLCAicmVzdWx0IjogaW5mby5yZXN1bHQuY2xvbmUoKSwgImVycm9yIjogaW5mby5lcnJvci5jbG9uZSgpfSk7CiAgICAgICAgfQogICAgICAgIGlmIG5vd19zZWNzKCkgPiBpbmZvLmV4cGlyZXNfYXQgewogICAgICAgICAgICBpbmZvLmRvbmUgPSB0cnVlOwogICAgICAgICAgICBpbmZvLmVycm9yID0gU29tZSgi55m75b2V6LaF5pe2Ii50b19zdHJpbmcoKSk7CiAgICAgICAgICAgIHJldHVybiBqc29uISh7ImRvbmUiOiB0cnVlLCAiZXJyb3IiOiAi55m75b2V6LaF5pe2In0pOwogICAgICAgIH0KICAgICAgICAvLyDova7or6Llv4Xpobvmsr/nlKjlj5Hotbfml7bpgqPkuKrmoaPkvY3vvIzlkKbliJnln5/lkI3lr7nkuI3kuIoKICAgICAgICAoaW5mby5zdGF0ZS5jbG9uZSgpLCBpbmZvLmVkaXRpb24pCiAgICB9OwogICAgbGV0IHVybCA9IGZvcm1hdCEoCiAgICAgICAgInt9e30vYXV0aC90b2tlbj9zdGF0ZT17c3RhdGV9IiwKICAgICAgICBlbmRwb2ludC5hcGlfZW5kcG9pbnQoKSwKICAgICAgICBlbmRwb2ludC5hcGlfcHJlZml4KCkKICAgICk7CiAgICBsZXQgcG9sbF9oZWFkZXJzID0gbG9naW5faGVhZGVycyhlbmRwb2ludCwgZmFsc2UpLmF3YWl0OwogICAgbGV0IHJlc3AgPSBodHRwX3JlcXVlc3QoJnVybCwgIkdFVCIsIE5vbmUsIFNvbWUoJnBvbGxfaGVhZGVycykpLmF3YWl0OwogICAgbGV0IGNvZGUgPSByZXNwLmdldCgiY29kZSIpLmFuZF90aGVuKHx2fCB2LmFzX2k2NCgpKS51bndyYXBfb3IoLTEpOwogICAgaWYgY29kZSAhPSAwICYmIGNvZGUgIT0gMjAwIHsKICAgICAgICByZXR1cm4ganNvbiEoeyJkb25lIjogZmFsc2V9KTsKICAgIH0KICAgIGxldCBkYXRhID0gcmVzcC5nZXQoImRhdGEiKS5jbG9uZWQoKS51bndyYXBfb3JfZWxzZSh8fCBqc29uISh7fSkpOwogICAgbGV0IGFjY2Vzc190b2tlbiA9IGRhdGEKICAgICAgICAuZ2V0KCJhY2Nlc3NUb2tlbiIpCiAgICAgICAgLmFuZF90aGVuKHx2fCB2LmFzX3N0cigpKQogICAgICAgIC5vcl9lbHNlKHx8IGRhdGEuZ2V0KCJhY2Nlc3NfdG9rZW4iKS5hbmRfdGhlbih8dnwgdi5hc19zdHIoKSkpCiAgICAgICAgLnVud3JhcF9vcigiIikKICAgICAgICAudG9fc3RyaW5nKCk7CiAgICBpZiBhY2Nlc3NfdG9rZW4uaXNfZW1wdHkoKSB7CiAgICAgICAgcmV0dXJuIGpzb24hKHsiZG9uZSI6IGZhbHNlfSk7CiAgICB9CgogICAgLy8g5ouJ5Y+W6LSm5Y+35L+h5oGv77yI5ZCM5LiA5qGj5L2N5Z+f5ZCN77yJCiAgICBsZXQgYWNjb3VudF91cmwgPSBmb3JtYXQhKAogICAgICAgICJ7fXt9L2xvZ2luL2FjY291bnQ/c3RhdGU9e3N0YXRlfSIsCiAgICAgICAgZW5kcG9pbnQuYXBpX2VuZHBvaW50KCksCiAgICAgICAgZW5kcG9pbnQuYXBpX3ByZWZpeCgpCiAgICApOwogICAgbGV0IG11dCBoZWFkZXJzID0gbG9naW5faGVhZGVycyhlbmRwb2ludCwgdHJ1ZSkuYXdhaXQ7CiAgICBoZWFkZXJzLmluc2VydCgKICAgICAgICAiQXV0aG9yaXphdGlvbiIudG9fc3RyaW5nKCksCiAgICAgICAgZm9ybWF0ISgiQmVhcmVyIHthY2Nlc3NfdG9rZW59IiksCiAgICApOwogICAgbGV0IGRvbWFpbiA9IGRhdGEuZ2V0KCJkb21haW4iKS5hbmRfdGhlbih8dnwgdi5hc19zdHIoKSkudW53cmFwX29yKCIiKTsKICAgIGlmICFkb21haW4uaXNfZW1wdHkoKSB7CiAgICAgICAgaGVhZGVycy5pbnNlcnQoIlgtRG9tYWluIi50b19zdHJpbmcoKSwgZG9tYWluLnRvX3N0cmluZygpKTsKICAgIH0KICAgIGxldCBhY2NfcmVzcCA9IGh0dHBfcmVxdWVzdCgmYWNjb3VudF91cmwsICJHRVQiLCBOb25lLCBTb21lKCZoZWFkZXJzKSkuYXdhaXQ7CiAgICBsZXQgYWNjX2RhdGEgPSBhY2NfcmVzcC5nZXQoImRhdGEiKS5jbG9uZWQoKS51bndyYXBfb3JfZWxzZSh8fCBqc29uISh7fSkpOwoKICAgIGxldCB1aWQgPSBhY2NfZGF0YQogICAgICAgIC5nZXQoInVpZCIpCiAgICAgICAgLmFuZF90aGVuKHx2fCB2LmFzX3N0cigpKQogICAgICAgIC5tYXAofHN8IHMudG9fc3RyaW5nKCkpOwogICAgbGV0IG5pY2tuYW1lID0gYWNjX2RhdGEKICAgICAgICAuZ2V0KCJuaWNrbmFtZSIpCiAgICAgICAgLmFuZF90aGVuKHx2fCB2LmFzX3N0cigpKQogICAgICAgIC5tYXAofHN8IHMudG9fc3RyaW5nKCkpOwogICAgbGV0IGVtYWlsID0gb2F1dGhfcHJvZmlsZV9lbWFpbCgmYWNjX2RhdGEpOwoKICAgIGxldCBleHBpcmVzX2F0ID0gbm9ybV90cyhkYXRhLmdldCgiZXhwaXJlc0F0Iikub3JfZWxzZSh8fCBkYXRhLmdldCgiZXhwaXJlc19hdCIpKSk7CiAgICBsZXQgZXhwaXJlc19hdCA9IG1hdGNoIGV4cGlyZXNfYXQgewogICAgICAgIFNvbWUodikgPT4gU29tZSh2KSwKICAgICAgICBOb25lID0+IGRhdGEKICAgICAgICAgICAgLmdldCgiZXhwaXJlc0luIikKICAgICAgICAgICAgLmFuZF90aGVuKHx2fCB2LmFzX2k2NCgpKQogICAgICAgICAgICAubWFwKHxlfCBub3dfbXMoKSArIGUgKiAxMDAwKSwKICAgIH07CiAgICBsZXQgcmVmcmVzaF9leHBpcmVzX2F0ID0gbm9ybV90cygKICAgICAgICBkYXRhLmdldCgicmVmcmVzaEV4cGlyZXNBdCIpCiAgICAgICAgICAgIC5vcl9lbHNlKHx8IGRhdGEuZ2V0KCJyZWZyZXNoX2V4cGlyZXNfYXQiKSksCiAgICApOwogICAgbGV0IHJlZnJlc2hfZXhwaXJlc19hdCA9IG1hdGNoIHJlZnJlc2hfZXhwaXJlc19hdCB7CiAgICAgICAgU29tZSh2KSA9PiBTb21lKHYpLAogICAgICAgIE5vbmUgPT4gZGF0YQogICAgICAgICAgICAuZ2V0KCJyZWZyZXNoRXhwaXJlc0luIikKICAgICAgICAgICAgLmFuZF90aGVuKHx2fCB2LmFzX2k2NCgpKQogICAgICAgICAgICAubWFwKHxlfCBub3dfbXMoKSArIGUgKiAxMDAwKSwKICAgIH07CgogICAgbGV0IGFjY291bnQgPSBqc29uISh7CiAgICAgICAgImlkIjogdXVpZDo6VXVpZDo6bmV3X3Y0KCkudG9fc3RyaW5nKCksCiAgICAgICAgInVpZCI6IHVpZCwKICAgICAgICAibmlja25hbWUiOiBuaWNrbmFtZSwKICAgICAgICAiZW1haWwiOiBlbWFpbCwKICAgICAgICAiZW50ZXJwcmlzZU5hbWUiOiBhY2NfZGF0YS5nZXQoImVudGVycHJpc2VOYW1lIiksCiAgICAgICAgImVudGVycHJpc2VJZCI6IGFjY19kYXRhLmdldCgiZW50ZXJwcmlzZUlkIiksCiAgICAgICAgImFjY2Vzc190b2tlbiI6IGFjY2Vzc190b2tlbiwKICAgICAgICAicmVmcmVzaF90b2tlbiI6IGRhdGEuZ2V0KCJyZWZyZXNoVG9rZW4iKS5hbmRfdGhlbih8dnwgdi5hc19zdHIoKSkKICAgICAgICAgICAgLm9yX2Vsc2UofHwgZGF0YS5nZXQoInJlZnJlc2hfdG9rZW4iKS5hbmRfdGhlbih8dnwgdi5hc19zdHIoKSkpCiAgICAgICAgICAgIC5tYXAofHN8IHMudG9fc3RyaW5nKCkpLAogICAgICAgICJ0b2tlbl90eXBlIjogZGF0YS5nZXQoInRva2VuVHlwZSIpLmFuZF90aGVuKHx2fCB2LmFzX3N0cigpKQogICAgICAgICAgICAub3JfZWxzZSh8fCBkYXRhLmdldCgidG9rZW5fdHlwZSIpLmFuZF90aGVuKHx2fCB2LmFzX3N0cigpKSkKICAgICAgICAgICAgLnVud3JhcF9vcigiQmVhcmVyIikKICAgICAgICAgICAgLnRvX3N0cmluZygpLAogICAgICAgICJkb21haW4iOiBkb21haW4udG9fc3RyaW5nKCksCiAgICAgICAgLy8g5qCH6K6w5p2l5rqQ5qGj5L2N77ya5ZCO57ut5Yi35pawL+WIh+aNoumDveaNruatpOmAieWfn+WQjeS4juiupOivgeaWh+S7tgogICAgICAgICJlZGl0aW9uIjogZW5kcG9pbnQua2V5KCksCiAgICAgICAgImV4cGlyZXNBdCI6IGV4cGlyZXNfYXQsCiAgICAgICAgInJlZnJlc2hFeHBpcmVzQXQiOiByZWZyZXNoX2V4cGlyZXNfYXQsCiAgICAgICAgImF1dGhfcmF3IjogZGF0YSwKICAgICAgICAicHJvZmlsZV9yYXciOiBhY2NfZGF0YSwKICAgICAgICAiY3JlYXRlZEF0Ijogbm93X21zKCksCiAgICAgICAgLy8g5Yia5ou/5Yiw55qEIHRva2VuIOS4jemcgOimgeeri+WIu+i9ruaNou+8m+S4jeWGmei/meS4quWtl+auteeahOivne+8jOS4i+S4gOasoeWQr+WKqOeahOS/nea0u+S8mgogICAgICAgIC8vIOmprOS4iuWGjeWIt+aWsOS4gOasoe+8jOeZveeZveWkmuS4gOi9riByZWZyZXNoIHRva2VuIOi9ruaNou+8iOS4iua4uOS8muWIpOmHjeeUqOW5tuWQiumUgO+8ieOAggogICAgICAgICJyZWZyZXNoZWRBdCI6IG5vd19tcygpLAogICAgfSk7CgogICAgbGV0IGFjY291bnQgPSBtYXRjaCBhY2NvdW50OjpzYXZlX2NvbGxlY3RlZF9hY2NvdW50KGFjY291bnQpIHsKICAgICAgICBPayhzYXZlZCkgPT4gc2F2ZWQsCiAgICAgICAgRXJyKGVycm9yKSA9PiB7CiAgICAgICAgICAgIGxldCBlcnJvciA9IGZvcm1hdCEoIuS/neWtmOi0puWPt+Wksei0pToge2Vycm9yfSIpOwogICAgICAgICAgICBsZXQgbXV0IG1hcCA9IG9hdXRoX3N0YXRlcygpLmxvY2soKS51bndyYXAoKTsKICAgICAgICAgICAgaWYgbGV0IFNvbWUoaW5mbykgPSBtYXAuZ2V0X211dChsb2dpbl9pZCkgewogICAgICAgICAgICAgICAgaW5mby5kb25lID0gdHJ1ZTsKICAgICAgICAgICAgICAgIGluZm8uZXJyb3IgPSBTb21lKGVycm9yLmNsb25lKCkpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBqc29uISh7ImRvbmUiOiB0cnVlLCAiZXJyb3IiOiBlcnJvcn0pOwogICAgICAgIH0KICAgIH07CgogICAgbGV0IHJlc3VsdCA9IGFjY291bnQ6OmFjY291bnRfbWV0YSgmYWNjb3VudCk7CiAgICBsZXQgbXV0IG1hcCA9IG9hdXRoX3N0YXRlcygpLmxvY2soKS51bndyYXAoKTsKICAgIGlmIGxldCBTb21lKGluZm8pID0gbWFwLmdldF9tdXQobG9naW5faWQpIHsKICAgICAgICBpbmZvLmRvbmUgPSB0cnVlOwogICAgICAgIGluZm8ucmVzdWx0ID0gU29tZShyZXN1bHQuY2xvbmUoKSk7CiAgICB9CiAgICBkcm9wKG1hcCk7CgogICAganNvbiEoeyJkb25lIjogdHJ1ZSwgInJlc3VsdCI6IHJlc3VsdH0pCn0KCmZuIG9hdXRoX3Byb2ZpbGVfZW1haWwocHJvZmlsZTogJlZhbHVlKSAtPiBPcHRpb248U3RyaW5nPiB7CiAgICBwcm9maWxlCiAgICAgICAgLmdldCgiZW1haWwiKQogICAgICAgIC5hbmRfdGhlbih8dmFsdWV8IHZhbHVlLmFzX3N0cigpKQogICAgICAgIC5tYXAoc3RyOjp0cmltKQogICAgICAgIC5maWx0ZXIofHZhbHVlfCAhdmFsdWUuaXNfZW1wdHkoKSkKICAgICAgICAubWFwKHN0cjo6dG9fc3RyaW5nKQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICBmbiBzdGF0aWNfaGVhZGVycyhtdXQgaDogSGFzaE1hcDxTdHJpbmcsIFN0cmluZz4pIC0+IEhhc2hNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgICAgICBmb3Iga2V5IGluIG9mZmljaWFsOjp0cmFjZV9oZWFkZXJzKCkua2V5cygpIHsKICAgICAgICAgICAgaC5yZW1vdmUoa2V5KTsKICAgICAgICB9CiAgICAgICAgaAogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGxpbnV4X2xvZ2luX2lkZW50aXR5X2FwcGxpZXNfb25seV90b190aGVfZG9tZXN0aWNfZWRpdGlvbigpIHsKICAgICAgICBsZXQgY24gPSBsb2dpbl9oZWFkZXJzX2ZvcihDbGllbnRQbGF0Zm9ybTo6TGludXgsIEVkaXRpb246OkRvbWVzdGljLCBmYWxzZSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxIShjblsiVXNlci1BZ2VudCJdLCAiV29ya0J1ZGR5LzUuMTEuOCBXb3JrQnVkZHkvNS4xMS44IENMSS8yLjE3Ni4wIik7CiAgICAgICAgYXNzZXJ0X2VxIShjblsiWC1DbGllbnQtUGxhdGZvcm0iXSwgImxpbnV4Iik7CiAgICAgICAgYXNzZXJ0X2VxIShjblsiWC1DbGllbnQtVmVyc2lvbiJdLCAiNS4xMS44Iik7CiAgICAgICAgYXNzZXJ0X2VxIShjblsiWC1EZXZpY2UtVG9rZW4tRXJyb3IiXSwgb2ZmaWNpYWw6OkxJTlVYX0RFVklDRV9UT0tFTl9FUlJPUik7CgogICAgICAgIGZvciBhdXRob3JpemVkIGluIFtmYWxzZSwgdHJ1ZV0gewogICAgICAgICAgICBsZXQgbGludXggPSBsb2dpbl9oZWFkZXJzX2ZvcigKICAgICAgICAgICAgICAgIENsaWVudFBsYXRmb3JtOjpMaW51eCwgRWRpdGlvbjo6SW50ZXJuYXRpb25hbCwgYXV0aG9yaXplZCwgTm9uZSwKICAgICAgICAgICAgKTsKICAgICAgICAgICAgYXNzZXJ0ISghbGludXgua2V5cygpLmFueSh8a3wgay5zdGFydHNfd2l0aCgiWC1DbGllbnQtIikpKTsKICAgICAgICAgICAgYXNzZXJ0ISghbGludXguY29udGFpbnNfa2V5KCJYLURldmljZS1Ub2tlbi1FcnJvciIpKTsKICAgICAgICAgICAgbGV0IHdpbmRvd3MgPSBsb2dpbl9oZWFkZXJzX2ZvcigKICAgICAgICAgICAgICAgIENsaWVudFBsYXRmb3JtOjpXaW5kb3dzLCBFZGl0aW9uOjpJbnRlcm5hdGlvbmFsLCBhdXRob3JpemVkLCBOb25lLAogICAgICAgICAgICApOwogICAgICAgICAgICBhc3NlcnRfZXEhKHN0YXRpY19oZWFkZXJzKGxpbnV4KSwgc3RhdGljX2hlYWRlcnMod2luZG93cykpOwogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvYXV0aF9wcm9maWxlX3dpdGhvdXRfZW1haWxfZG9lc19ub3RfdXNlX25pY2tuYW1lX29yX3VpZCgpIHsKICAgICAgICBsZXQgcHJvZmlsZSA9IGpzb24hKHsidWlkIjogInUtMSIsICJuaWNrbmFtZSI6ICLlkIzlkI3nlKjmiLcifSk7CiAgICAgICAgYXNzZXJ0X2VxIShvYXV0aF9wcm9maWxlX2VtYWlsKCZwcm9maWxlKSwgTm9uZSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gbG9naW5fYXV0aG9yaXphdGlvbl9oZWFkZXJzX2FyZV9jb25zaXN0ZW50X2Fjcm9zc19wbGF0Zm9ybXNfYW5kX2VkaXRpb25zKCkgewogICAgICAgIGZvciBwbGF0Zm9ybSBpbiBbQ2xpZW50UGxhdGZvcm06OldpbmRvd3MsIENsaWVudFBsYXRmb3JtOjpNYWNPcywgQ2xpZW50UGxhdGZvcm06OkxpbnV4XSB7CiAgICAgICAgICAgIGZvciBlZGl0aW9uIGluIFtFZGl0aW9uOjpEb21lc3RpYywgRWRpdGlvbjo6SW50ZXJuYXRpb25hbF0gewogICAgICAgICAgICAgICAgZm9yIGF1dGhvcml6ZWQgaW4gW2ZhbHNlLCB0cnVlXSB7CiAgICAgICAgICAgICAgICAgICAgbGV0IGhlYWRlcnMgPSBsb2dpbl9oZWFkZXJzX2ZvcihwbGF0Zm9ybSwgZWRpdGlvbiwgYXV0aG9yaXplZCwgTm9uZSk7CiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0X2VxIShoZWFkZXJzWyJYLURvbWFpbiJdLCBlZGl0aW9uLmFwaV9kb21haW4oKSk7CiAgICAgICAgICAgICAgICAgICAgZm9yIGtleSBpbiBbCiAgICAgICAgICAgICAgICAgICAgICAgICJYLU5vLUF1dGhvcml6YXRpb24iLAogICAgICAgICAgICAgICAgICAgICAgICAiWC1Oby1Vc2VyLUlkIiwKICAgICAgICAgICAgICAgICAgICAgICAgIlgtTm8tRW50ZXJwcmlzZS1JZCIsCiAgICAgICAgICAgICAgICAgICAgICAgICJYLU5vLURlcGFydG1lbnQtSW5mbyIsCiAgICAgICAgICAgICAgICAgICAgICAgICJYLU5vLVRlbmFudC1JZCIsCiAgICAgICAgICAgICAgICAgICAgXSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGFzc2VydF9lcSEoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBoZWFkZXJzLmdldChrZXkpLm1hcChTdHJpbmc6OmFzX3N0ciksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAoIWF1dGhvcml6ZWQpLnRoZW5fc29tZSgidHJ1ZSIpLAogICAgICAgICAgICAgICAgICAgICAgICApOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICAgICAgICAgICAgICBoZWFkZXJzLmNvbnRhaW5zX2tleSgiWC1EZXZpY2UtVG9rZW4tRXJyb3IiKSwKICAgICAgICAgICAgICAgICAgICAgICAgZWRpdGlvbiA9PSBFZGl0aW9uOjpEb21lc3RpYywKICAgICAgICAgICAgICAgICAgICApOwogICAgICAgICAgICAgICAgICAgIGFzc2VydF9lcSEoCiAgICAgICAgICAgICAgICAgICAgICAgIGhlYWRlcnMua2V5cygpLmFueSh8a2V5fCBrZXkuc3RhcnRzX3dpdGgoIlgtQ2xpZW50LSIpKSwKICAgICAgICAgICAgICAgICAgICAgICAgcGxhdGZvcm0uaXNfbGludXhfZG9tZXN0aWMoZWRpdGlvbiksCiAgICAgICAgICAgICAgICAgICAgKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvYXV0aF9wcm9maWxlX2tlZXBzX2ZhY3R1YWxfZW1haWwoKSB7CiAgICAgICAgbGV0IHByb2ZpbGUgPSBqc29uISh7ImVtYWlsIjogIiB1c2VyQGV4YW1wbGUuY29tICJ9KTsKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBvYXV0aF9wcm9maWxlX2VtYWlsKCZwcm9maWxlKS5hc19kZXJlZigpLAogICAgICAgICAgICBTb21lKCJ1c2VyQGV4YW1wbGUuY29tIikKICAgICAgICApOwogICAgfQp9Cg==
+//! OAuth 扫码登录采集（复刻 cockpit 流程）。
+//!
+//! 对照 server.py `oauth_start` / `oauth_poll`。
+//!
+//! ## 档位（国内版 / 国际版）
+//!
+//! 两个版本的登录**走不同域名、不同 `platform` 参数**，必须按档位发起：
+//!
+//! | 项 | 国内版 | 国际版 |
+//! |---|---|---|
+//! | API 基址 | `https://www.codebuddy.cn` | `https://www.workbuddy.ai` |
+//! | `platform` 查询参数 | `workbuddy` | `workbuddy-ai` |
+//!
+//! 用错档位的参数会拿到不属于该档位的登录态。对照上游
+//! `changexbc/workbuddy-switch` 的 `WbVariant::api_endpoint` / `oauth_platform`。
+
+use serde_json::{json, Value};
+use std::collections::HashMap;
+use std::sync::{Mutex, OnceLock};
+
+use crate::modules::account;
+use crate::modules::config::{http_request, norm_ts, now_ms, now_secs, OAUTH_TIMEOUT_SECONDS};
+use crate::modules::edition::{desktop_user_agent_for, ClientPlatform, Edition};
+use crate::modules::{device_token, official};
+
+/// 官方桌面端登录/换 token 链路的公共头。
+///
+/// `agent-harness` 的 `fetchAuthState()` / `loopGetToken()` 在未授权阶段固定带
+/// `X-No-Authorization` 等 5 个 `X-No-*` 头 + trace 头族；桌面端主进程还会在
+/// `/auth/token` 轮询上挂 Turing `X-Device-Token`（`device-token.js` 把
+/// `token-issue` 列为设备令牌场景）。反代此前的扫码登录是「裸请求」，签发的
+/// 会话在第一次对话后就会被上游按非官方客户端吊销。
+async fn login_headers(edition: Edition, authorized: bool) -> HashMap<String, String> {
+    let device_token = if edition == Edition::Domestic {
+        device_token::current().await
+    } else {
+        None
+    };
+    login_headers_for(ClientPlatform::current(), edition, authorized, device_token)
+}
+
+fn login_headers_for(
+    platform: ClientPlatform,
+    edition: Edition,
+    authorized: bool,
+    device_token: Option<String>,
+) -> HashMap<String, String> {
+    let linux_domestic = platform.is_linux_domestic(edition);
+    let mut h = HashMap::new();
+    h.insert("Accept".to_string(), "application/json".to_string());
+    h.insert("User-Agent".to_string(), desktop_user_agent_for(platform, edition));
+    h.insert("X-Product".to_string(), "SaaS".to_string());
+    h.insert("X-Domain".to_string(), edition.api_domain().to_string());
+    if edition == Edition::Domestic {
+        match device_token {
+            Some(token) => {
+                h.insert("X-Device-Token".to_string(), token);
+            }
+            None => {
+                let error = if linux_domestic {
+                    official::LINUX_DEVICE_TOKEN_ERROR
+                } else {
+                    "TURING_UNAVAILABLE"
+                };
+                h.insert("X-Device-Token-Error".to_string(), error.to_string());
+            }
+        }
+    }
+    // 官方 Linux 客户端的第一方请求统一带这三个头。登录请求本身没有抓到包，
+    // 这里按其它第一方请求的形态对齐。
+    if linux_domestic {
+        h.extend(official::linux_client_identity_headers());
+    }
+    if !authorized {
+        for key in [
+            "X-No-Authorization",
+            "X-No-User-Id",
+            "X-No-Enterprise-Id",
+            "X-No-Department-Info",
+            "X-No-Tenant-Id",
+        ] {
+            h.insert(key.to_string(), "true".to_string());
+        }
+    }
+    for (k, v) in official::trace_headers() {
+        h.insert(k, v);
+    }
+    h
+}
+
+#[derive(Default)]
+struct OAuthInfo {
+    state: String,
+    /// 发起本次登录用的档位；轮询必须沿用同一档位，否则域名/platform 对不上。
+    edition: Edition,
+    expires_at: i64,
+    done: bool,
+    result: Option<Value>,
+    error: Option<String>,
+}
+
+static OAUTH_STATES: OnceLock<Mutex<HashMap<String, OAuthInfo>>> = OnceLock::new();
+
+fn oauth_states() -> &'static Mutex<HashMap<String, OAuthInfo>> {
+    OAUTH_STATES.get_or_init(|| Mutex::new(HashMap::new()))
+}
+
+/// 发起登录（国内版）。保留旧签名，老调用点行为不变。
+pub async fn oauth_start() -> Result<Value, String> {
+    oauth_start_for(Edition::Domestic).await
+}
+
+/// 按档位发起登录：向官方申请 state，返回 loginId / verificationUri / expiresIn。
+///
+/// **国际版必须用 `platform=workbuddy-ai` + `www.workbuddy.ai`**，否则拿到的是
+/// 国内版登录态。
+pub async fn oauth_start_for(edition: Edition) -> Result<Value, String> {
+    let login_id = format!("wb_{}", uuid::Uuid::new_v4().simple());
+    let url = format!(
+        "{}{}/auth/state?platform={}",
+        edition.api_endpoint(),
+        edition.api_prefix(),
+        edition.oauth_platform()
+    );
+    let headers = login_headers(edition, false).await;
+    let resp = http_request(&url, "POST", Some(json!({})), Some(&headers)).await;
+    let data = resp.get("data").cloned().unwrap_or_else(|| json!({}));
+    let state = data
+        .get("state")
+        .and_then(|v| v.as_str())
+        .unwrap_or("")
+        .to_string();
+    if state.is_empty() {
+        let snippet = serde_json::to_string(&resp)
+            .unwrap_or_default()
+            .chars()
+            .take(300)
+            .collect::<String>();
+        return Err(format!("auth/state 响应缺少 state: {snippet}"));
+    }
+    let auth_url = data
+        .get("authUrl")
+        .and_then(|v| v.as_str())
+        .or_else(|| data.get("auth_url").and_then(|v| v.as_str()))
+        .or_else(|| data.get("url").and_then(|v| v.as_str()))
+        .map(|s| s.to_string())
+        .unwrap_or_else(|| format!("{}/login?state={state}", edition.api_endpoint()));
+
+    let mut map = oauth_states().lock().unwrap();
+    map.insert(
+        login_id.clone(),
+        OAuthInfo {
+            state,
+            edition,
+            expires_at: now_secs() + OAUTH_TIMEOUT_SECONDS,
+            ..Default::default()
+        },
+    );
+    drop(map);
+
+    Ok(json!({
+        "loginId": login_id,
+        "verificationUri": auth_url,
+        "expiresIn": OAUTH_TIMEOUT_SECONDS,
+        "edition": edition.key(),
+    }))
+}
+
+/// 轮询一次官方 token 接口。成功则拉取账号信息并入库。
+pub async fn oauth_poll(login_id: &str) -> Value {
+    let (state, endpoint) = {
+        let mut map = oauth_states().lock().unwrap();
+        let Some(info) = map.get_mut(login_id) else {
+            return json!({"done": true, "error": "登录请求不存在"});
+        };
+        if info.done {
+            return json!({"done": true, "result": info.result.clone(), "error": info.error.clone()});
+        }
+        if now_secs() > info.expires_at {
+            info.done = true;
+            info.error = Some("登录超时".to_string());
+            return json!({"done": true, "error": "登录超时"});
+        }
+        // 轮询必须沿用发起时那个档位，否则域名对不上
+        (info.state.clone(), info.edition)
+    };
+    let url = format!(
+        "{}{}/auth/token?state={state}",
+        endpoint.api_endpoint(),
+        endpoint.api_prefix()
+    );
+    let poll_headers = login_headers(endpoint, false).await;
+    let resp = http_request(&url, "GET", None, Some(&poll_headers)).await;
+    let code = resp.get("code").and_then(|v| v.as_i64()).unwrap_or(-1);
+    if code != 0 && code != 200 {
+        return json!({"done": false});
+    }
+    let data = resp.get("data").cloned().unwrap_or_else(|| json!({}));
+    let access_token = data
+        .get("accessToken")
+        .and_then(|v| v.as_str())
+        .or_else(|| data.get("access_token").and_then(|v| v.as_str()))
+        .unwrap_or("")
+        .to_string();
+    if access_token.is_empty() {
+        return json!({"done": false});
+    }
+
+    // 拉取账号信息（同一档位域名）
+    let account_url = format!(
+        "{}{}/login/account?state={state}",
+        endpoint.api_endpoint(),
+        endpoint.api_prefix()
+    );
+    let mut headers = login_headers(endpoint, true).await;
+    headers.insert(
+        "Authorization".to_string(),
+        format!("Bearer {access_token}"),
+    );
+    let domain = data.get("domain").and_then(|v| v.as_str()).unwrap_or("");
+    if !domain.is_empty() {
+        headers.insert("X-Domain".to_string(), domain.to_string());
+    }
+    let acc_resp = http_request(&account_url, "GET", None, Some(&headers)).await;
+    let acc_data = acc_resp.get("data").cloned().unwrap_or_else(|| json!({}));
+
+    let uid = acc_data
+        .get("uid")
+        .and_then(|v| v.as_str())
+        .map(|s| s.to_string());
+    let nickname = acc_data
+        .get("nickname")
+        .and_then(|v| v.as_str())
+        .map(|s| s.to_string());
+    let email = oauth_profile_email(&acc_data);
+
+    let expires_at = norm_ts(data.get("expiresAt").or_else(|| data.get("expires_at")));
+    let expires_at = match expires_at {
+        Some(v) => Some(v),
+        None => data
+            .get("expiresIn")
+            .and_then(|v| v.as_i64())
+            .map(|e| now_ms() + e * 1000),
+    };
+    let refresh_expires_at = norm_ts(
+        data.get("refreshExpiresAt")
+            .or_else(|| data.get("refresh_expires_at")),
+    );
+    let refresh_expires_at = match refresh_expires_at {
+        Some(v) => Some(v),
+        None => data
+            .get("refreshExpiresIn")
+            .and_then(|v| v.as_i64())
+            .map(|e| now_ms() + e * 1000),
+    };
+
+    let account = json!({
+        "id": uuid::Uuid::new_v4().to_string(),
+        "uid": uid,
+        "nickname": nickname,
+        "email": email,
+        "enterpriseName": acc_data.get("enterpriseName"),
+        "enterpriseId": acc_data.get("enterpriseId"),
+        "access_token": access_token,
+        "refresh_token": data.get("refreshToken").and_then(|v| v.as_str())
+            .or_else(|| data.get("refresh_token").and_then(|v| v.as_str()))
+            .map(|s| s.to_string()),
+        "token_type": data.get("tokenType").and_then(|v| v.as_str())
+            .or_else(|| data.get("token_type").and_then(|v| v.as_str()))
+            .unwrap_or("Bearer")
+            .to_string(),
+        "domain": domain.to_string(),
+        // 标记来源档位：后续刷新/切换都据此选域名与认证文件
+        "edition": endpoint.key(),
+        "expiresAt": expires_at,
+        "refreshExpiresAt": refresh_expires_at,
+        "auth_raw": data,
+        "profile_raw": acc_data,
+        "createdAt": now_ms(),
+        // 刚拿到的 token 不需要立刻轮换；不写这个字段的话，下一次启动的保活会
+        // 马上再刷新一次，白白多一轮 refresh token 轮换（上游会判重用并吊销）。
+        "refreshedAt": now_ms(),
+    });
+
+    let account = match account::save_collected_account(account) {
+        Ok(saved) => saved,
+        Err(error) => {
+            let error = format!("保存账号失败: {error}");
+            let mut map = oauth_states().lock().unwrap();
+            if let Some(info) = map.get_mut(login_id) {
+                info.done = true;
+                info.error = Some(error.clone());
+            }
+            return json!({"done": true, "error": error});
+        }
+    };
+
+    let result = account::account_meta(&account);
+    let mut map = oauth_states().lock().unwrap();
+    if let Some(info) = map.get_mut(login_id) {
+        info.done = true;
+        info.result = Some(result.clone());
+    }
+    drop(map);
+
+    json!({"done": true, "result": result})
+}
+
+fn oauth_profile_email(profile: &Value) -> Option<String> {
+    profile
+        .get("email")
+        .and_then(|value| value.as_str())
+        .map(str::trim)
+        .filter(|value| !value.is_empty())
+        .map(str::to_string)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn static_headers(mut h: HashMap<String, String>) -> HashMap<String, String> {
+        for key in official::trace_headers().keys() {
+            h.remove(key);
+        }
+        h
+    }
+
+    #[test]
+    fn linux_login_identity_applies_only_to_the_domestic_edition() {
+        let cn = login_headers_for(ClientPlatform::Linux, Edition::Domestic, false, None);
+        assert_eq!(cn["User-Agent"], "WorkBuddy/5.11.8 WorkBuddy/5.11.8 CLI/2.176.0");
+        assert_eq!(cn["X-Client-Platform"], "linux");
+        assert_eq!(cn["X-Client-Version"], "5.11.8");
+        assert_eq!(cn["X-Device-Token-Error"], official::LINUX_DEVICE_TOKEN_ERROR);
+
+        for authorized in [false, true] {
+            let linux = login_headers_for(
+                ClientPlatform::Linux, Edition::International, authorized, None,
+            );
+            assert!(!linux.keys().any(|k| k.starts_with("X-Client-")));
+            assert!(!linux.contains_key("X-Device-Token-Error"));
+            let windows = login_headers_for(
+                ClientPlatform::Windows, Edition::International, authorized, None,
+            );
+            assert_eq!(static_headers(linux), static_headers(windows));
+        }
+    }
+
+    #[test]
+    fn oauth_profile_without_email_does_not_use_nickname_or_uid() {
+        let profile = json!({"uid": "u-1", "nickname": "同名用户"});
+        assert_eq!(oauth_profile_email(&profile), None);
+    }
+
+    #[test]
+    fn login_authorization_headers_are_consistent_across_platforms_and_editions() {
+        for platform in [ClientPlatform::Windows, ClientPlatform::MacOs, ClientPlatform::Linux] {
+            for edition in [Edition::Domestic, Edition::International] {
+                for authorized in [false, true] {
+                    let headers = login_headers_for(platform, edition, authorized, None);
+                    assert_eq!(headers["X-Domain"], edition.api_domain());
+                    for key in [
+                        "X-No-Authorization",
+                        "X-No-User-Id",
+                        "X-No-Enterprise-Id",
+                        "X-No-Department-Info",
+                        "X-No-Tenant-Id",
+                    ] {
+                        assert_eq!(
+                            headers.get(key).map(String::as_str),
+                            (!authorized).then_some("true"),
+                        );
+                    }
+                    assert_eq!(
+                        headers.contains_key("X-Device-Token-Error"),
+                        edition == Edition::Domestic,
+                    );
+                    assert_eq!(
+                        headers.keys().any(|key| key.starts_with("X-Client-")),
+                        platform.is_linux_domestic(edition),
+                    );
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn oauth_profile_keeps_factual_email() {
+        let profile = json!({"email": " user@example.com "});
+        assert_eq!(
+            oauth_profile_email(&profile).as_deref(),
+            Some("user@example.com")
+        );
+    }
+}
