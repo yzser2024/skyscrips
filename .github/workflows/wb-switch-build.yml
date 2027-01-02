@@ -1,1 +1,67 @@
-bmFtZTogd2Itc3dpdGNoLWJ1aWxkCgpvbjoKICB3b3JrZmxvd19kaXNwYXRjaDoKICAgIGlucHV0czoKICAgICAgcGxhdGZvcm06CiAgICAgICAgZGVzY3JpcHRpb246ICJidWlsZCB0YXJnZXQiCiAgICAgICAgdHlwZTogY2hvaWNlCiAgICAgICAgZGVmYXVsdDogd2luLXg2NAogICAgICAgIG9wdGlvbnM6IFt3aW4teDY0XQoKcGVybWlzc2lvbnM6CiAgY29udGVudHM6IHJlYWQKCmpvYnM6CiAgYnVpbGQ6CiAgICBydW5zLW9uOiB3aW5kb3dzLWxhdGVzdAogICAgZGVmYXVsdHM6CiAgICAgIHJ1bjoKICAgICAgICB3b3JraW5nLWRpcmVjdG9yeTogd29ya2J1ZGR5LXN3aXRjaDJhcGkKICAgIHN0ZXBzOgogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjQKCiAgICAgIC0gdXNlczogYWN0aW9ucy9zZXR1cC1ub2RlQHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIG5vZGUtdmVyc2lvbjogMjAKCiAgICAgIC0gdXNlczogYWN0aW9ucy1ydXN0LWxhbmcvc2V0dXAtcnVzdC10b29sY2hhaW5AdjEKICAgICAgICB3aXRoOgogICAgICAgICAgdGFyZ2V0OiB4ODZfNjQtcGMtd2luZG93cy1tc3ZjCgogICAgICAtIG5hbWU6IENhY2hlIGNhcmdvCiAgICAgICAgdXNlczogYWN0aW9ucy9jYWNoZUB2NAogICAgICAgIHdpdGg6CiAgICAgICAgICBwYXRoOiB8CiAgICAgICAgICAgIH4vLmNhcmdvL3JlZ2lzdHJ5CiAgICAgICAgICAgIH4vLmNhcmdvL2dpdAogICAgICAgICAgICB3b3JrYnVkZHktc3dpdGNoMmFwaS90YXJnZXQKICAgICAgICAgIGtleTogJHt7IHJ1bm5lci5vcyB9fS13YnMtY2FyZ28tJHt7IGhhc2hGaWxlcygnd29ya2J1ZGR5LXN3aXRjaDJhcGkvQ2FyZ28ubG9jaycpIH19CiAgICAgICAgICByZXN0b3JlLWtleXM6ICR7eyBydW5uZXIub3MgfX0td2JzLWNhcmdvLQoKICAgICAgLSBuYW1lOiBJbnN0YWxsIGRlcHMKICAgICAgICBydW46IG5wbSBjaQoKICAgICAgLSBuYW1lOiBCdWlsZCBmcm9udGVuZAogICAgICAgIHJ1bjogbnBtIHJ1biBidWlsZAoKICAgICAgLSBuYW1lOiBCdWlsZCBzZXJ2ZXIgYmluYXJ5CiAgICAgICAgcnVuOiBjYXJnbyBidWlsZCAtcCB3Yi1zd2l0Y2gtc2VydmVyIC0tcmVsZWFzZSAtLXRhcmdldCB4ODZfNjQtcGMtd2luZG93cy1tc3ZjCgogICAgICAtIG5hbWU6IEJ1aWxkIGRlc2t0b3AgYXBwIChuc2lzKQogICAgICAgIHJ1bjogbnBtIHJ1biB0YXVyaSAtLSBidWlsZCAtLXRhcmdldCB4ODZfNjQtcGMtd2luZG93cy1tc3ZjIC0tYnVuZGxlcyBuc2lzCgogICAgICAtIG5hbWU6IENvbGxlY3QgYXJ0aWZhY3RzCiAgICAgICAgc2hlbGw6IHB3c2gKICAgICAgICBydW46IHwKICAgICAgICAgIE5ldy1JdGVtIC1JdGVtVHlwZSBEaXJlY3RvcnkgLUZvcmNlIC1QYXRoIGRpc3QtYmluIHwgT3V0LU51bGwKICAgICAgICAgIENvcHktSXRlbSB0YXJnZXQveDg2XzY0LXBjLXdpbmRvd3MtbXN2Yy9yZWxlYXNlL2J1bmRsZS9uc2lzLyouZXhlIGRpc3QtYmluLyAtRXJyb3JBY3Rpb24gU2lsZW50bHlDb250aW51ZQogICAgICAgICAgQ29weS1JdGVtIHRhcmdldC94ODZfNjQtcGMtd2luZG93cy1tc3ZjL3JlbGVhc2Uvd2Itc3dpdGNoLmV4ZSBkaXN0LWJpbi8gLUVycm9yQWN0aW9uIFNpbGVudGx5Q29udGludWUKICAgICAgICAgIENvcHktSXRlbSB0YXJnZXQveDg2XzY0LXBjLXdpbmRvd3MtbXN2Yy9yZWxlYXNlL3diLXN3aXRjaC1zZXJ2ZXIuZXhlIGRpc3QtYmluLyAtRXJyb3JBY3Rpb24gU2lsZW50bHlDb250aW51ZQogICAgICAgICAgR2V0LUNoaWxkSXRlbSBkaXN0LWJpbiB8IEZvcm1hdC1UYWJsZSBOYW1lLExlbmd0aAoKICAgICAgLSB1c2VzOiBhY3Rpb25zL3VwbG9hZC1hcnRpZmFjdEB2NAogICAgICAgIHdpdGg6CiAgICAgICAgICBuYW1lOiB3Yi1zd2l0Y2gtd2luLXg2NAogICAgICAgICAgcGF0aDogd29ya2J1ZGR5LXN3aXRjaDJhcGkvZGlzdC1iaW4vCiAgICAgICAgICBpZi1uby1maWxlcy1mb3VuZDogd2Fybgo=
+name: wb-switch-build
+
+on:
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: "build target"
+        type: choice
+        default: win-x64
+        options: [win-x64]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: workbuddy-switch2api
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - uses: actions-rust-lang/setup-rust-toolchain@v1
+        with:
+          target: x86_64-pc-windows-msvc
+
+      - name: Cache cargo
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            workbuddy-switch2api/target
+          key: ${{ runner.os }}-wbs-cargo-${{ hashFiles('workbuddy-switch2api/Cargo.lock') }}
+          restore-keys: ${{ runner.os }}-wbs-cargo-
+
+      - name: Install deps
+        run: npm ci
+
+      - name: Build frontend
+        run: npm run build
+
+      - name: Build server binary
+        run: cargo build -p wb-switch-server --release --target x86_64-pc-windows-msvc
+
+      - name: Build desktop app (nsis)
+        run: npm run tauri -- build --target x86_64-pc-windows-msvc --bundles nsis
+
+      - name: Collect artifacts
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist-bin | Out-Null
+          Copy-Item target/x86_64-pc-windows-msvc/release/bundle/nsis/*.exe dist-bin/ -ErrorAction SilentlyContinue
+          Copy-Item target/x86_64-pc-windows-msvc/release/wb-switch.exe dist-bin/ -ErrorAction SilentlyContinue
+          Copy-Item target/x86_64-pc-windows-msvc/release/wb-switch-server.exe dist-bin/ -ErrorAction SilentlyContinue
+          Get-ChildItem dist-bin | Format-Table Name,Length
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wb-switch-win-x64
+          path: workbuddy-switch2api/dist-bin/
+          if-no-files-found: warn
