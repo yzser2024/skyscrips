@@ -9,7 +9,7 @@ use std::{
 };
 use tauri::Manager;
 use tauri_plugin_opener::OpenerExt;
-use tokio::io::{AsyncBufReadExt, AsyncReadExt, BufReader};
+use tokio::io::{AsyncBufReadExt, BufReader};
 use tokio::{process::Command, time::timeout};
 use wb_switch_core::modules::update::{GITHUB_OWNER, GITHUB_REPO};
 
