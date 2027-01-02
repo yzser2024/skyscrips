@@ -1,21 +1,9 @@
-use crate::companion_star::{query_star, StarStatus};
-use std::{
-    sync::OnceLock,
-    time::{Duration, Instant},
-};
-use tokio::sync::Mutex;
+use crate::companion_star::StarStatus;
 use wb_switch_core::modules::free_tokens::{self, Catalog, Settings, TestResult};
-
-static STAR_LEASE: OnceLock<Mutex<Option<(Instant, StarStatus)>>> = OnceLock::new();
 
 pub(crate) async fn star_status(_force: bool) -> StarStatus {
     // 免 Star 验证：始终视为已点亮 Star。
     StarStatus::Starred
-}
-
-pub(crate) fn access_checker(_force: bool) -> free_tokens::AccessFuture {
-    // 免 Star 验证：始终放行。
-    Box::pin(async move { true })
 }
 
 #[tauri::command]

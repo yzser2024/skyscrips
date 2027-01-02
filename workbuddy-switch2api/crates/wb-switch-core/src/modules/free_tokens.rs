@@ -16,17 +16,6 @@ use tokio::sync::{oneshot, Mutex};
 const IDS: [&str; 6] = ["kilo", "openrouter", "nvidia", "mistral", "groq", "cerebras"];
 const DEFAULT_LISTEN: &str = "127.0.0.1:7898";
 
-pub type AccessFuture = std::pin::Pin<Box<dyn std::future::Future<Output = bool> + Send>>;
-pub type AccessChecker = fn(bool) -> AccessFuture;
-static ACCESS_CHECKER: OnceLock<AccessChecker> = OnceLock::new();
-const ACCESS_ERROR: &str =
-    "请登录 GitHub 并为本项目保留 Star，以解锁无限 Token；验证失败时服务会暂停";
-
-/// Installed by the desktop host. Direct core/API calls fail closed without it.
-pub fn set_access_checker(checker: AccessChecker) {
-    let _ = ACCESS_CHECKER.set(checker);
-}
-
 async fn require_access(_force: bool) -> Result<(), String> {
     // 免 Star 验证：无限 Token 始终可用。
     Ok(())

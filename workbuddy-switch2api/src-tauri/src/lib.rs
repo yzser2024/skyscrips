@@ -137,7 +137,6 @@ pub fn run() {
 
     let app = builder
         .setup(|app| {
-            wb_switch_core::modules::free_tokens::set_access_checker(free_tokens::access_checker);
             // 更新防护自愈：只要用户之前开过防护（更新源还指在黑洞上），
             // 每次启动就把该补的层补一遍并隔离新下载的包。
             // 需要它是因为**重装/升级会覆盖 `resources/`**、把 product.json 那层抹掉

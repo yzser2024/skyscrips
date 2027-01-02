@@ -33,6 +33,7 @@ impl Lease {
         self.enabled &= starred;
         true
     }
+    #[allow(dead_code)]
     fn revoke(&mut self, revision: u64) -> bool {
         if self.revision != revision {
             return false;

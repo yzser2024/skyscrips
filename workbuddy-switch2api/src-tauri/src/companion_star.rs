@@ -14,7 +14,6 @@ use tokio::{process::Command, time::timeout};
 use wb_switch_core::modules::update::{GITHUB_OWNER, GITHUB_REPO};
 
 pub(crate) const STAR_TTL: Duration = Duration::from_secs(15 * 24 * 60 * 60);
-static STAR_CHECK: tokio::sync::Mutex<()> = tokio::sync::Mutex::const_new(());
 
 #[derive(Deserialize, Serialize)]
 struct StarVerification {
@@ -56,21 +55,6 @@ pub fn companion_star_expires_at(window: tauri::WebviewWindow) -> Option<u64> {
     u64::try_from(millis).ok()
 }
 
-fn remember_star(status: StarStatus) {
-    if status == StarStatus::Starred {
-        if let Ok(now) = SystemTime::now().duration_since(UNIX_EPOCH) {
-            let cache = StarVerification {
-                repository: format!("{GITHUB_OWNER}/{GITHUB_REPO}"),
-                verified_at: now.as_secs(),
-            };
-            if let Ok(text) = serde_json::to_string(&cache) {
-                let _ = wb_switch_core::modules::config::atomic_write(&cache_path(), &text);
-            }
-        }
-    } else if matches!(status, StarStatus::Unstarred | StarStatus::LoginRequired) {
-        let _ = std::fs::remove_file(cache_path());
-    }
-}
 
 #[derive(Clone, Copy, Debug, PartialEq, Serialize)]
 #[serde(rename_all = "camelCase")]
@@ -292,6 +276,7 @@ pub async fn cancel_companion_github_login(
     Ok(())
 }
 
+#[allow(dead_code)]
 fn parse_star(output: &[u8]) -> StarStatus {
     let Ok(response) = serde_json::from_slice::<serde_json::Value>(output) else {
         return StarStatus::Unavailable;
@@ -363,47 +348,6 @@ pub async fn check_companion_star(window: tauri::WebviewWindow, force: Option<bo
     status
 }
 
-pub(crate) async fn query_star() -> StarStatus {
-    check_star(false).await
-}
-
-pub(crate) async fn has_access() -> bool {
-    true
-}
-
-pub(crate) async fn check_star(_force: bool) -> StarStatus {
-    // 免 Star 验证：始终视为已点亮 Star。
-    StarStatus::Starred
-}
-
-async fn query_github_star() -> StarStatus {
-    let query = format!(
-        r#"query=query {{ repository(owner:"{GITHUB_OWNER}", name:"{GITHUB_REPO}") {{ viewerHasStarred }} }}"#
-    );
-    let mut cmd = Command::new(github_cli());
-    cmd.args(["api", "graphql", "--hostname", "github.com", "-f", &query])
-        .stdin(Stdio::null())
-        .stderr(Stdio::null())
-        .kill_on_drop(true)
-        .env("GH_PROMPT_DISABLED", "1")
-        .env("GH_NO_UPDATE_NOTIFIER", "1")
-        .env_remove("GH_TOKEN")
-        .env_remove("GITHUB_TOKEN");
-    #[cfg(windows)]
-    {
-        cmd.creation_flags(0x0800_0000); // CREATE_NO_WINDOW
-        if let Some(proxy) = windows_proxy() {
-            cmd.env("HTTPS_PROXY", proxy);
-        }
-    }
-
-    match timeout(Duration::from_secs(15), cmd.output()).await {
-        Ok(Ok(result)) if result.status.success() => parse_star(&result.stdout),
-        Ok(Ok(result)) if result.status.code() == Some(4) => StarStatus::LoginRequired,
-        Ok(Err(e)) if e.kind() == std::io::ErrorKind::NotFound => StarStatus::MissingCli,
-        _ => StarStatus::Unavailable,
-    }
-}
 
 #[cfg(test)]
 mod tests {
