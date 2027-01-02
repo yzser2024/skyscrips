@@ -58,6 +58,7 @@ pub fn companion_star_expires_at(window: tauri::WebviewWindow) -> Option<u64> {
 
 #[derive(Clone, Copy, Debug, PartialEq, Serialize)]
 #[serde(rename_all = "camelCase")]
+#[allow(dead_code)]
 pub enum StarStatus {
     Starred,
     Unstarred,
