@@ -1,0 +1,67 @@
+name: wb-switch-build
+
+on:
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: "build target"
+        type: choice
+        default: win-x64
+        options: [win-x64]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: workbuddy-switch2api
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - uses: actions-rust-lang/setup-rust-toolchain@v1
+        with:
+          target: x86_64-pc-windows-msvc
+
+      - name: Cache cargo
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            workbuddy-switch2api/target
+          key: ${{ runner.os }}-wbs-cargo-${{ hashFiles('workbuddy-switch2api/Cargo.lock') }}
+          restore-keys: ${{ runner.os }}-wbs-cargo-
+
+      - name: Install deps
+        run: npm ci
+
+      - name: Build frontend
+        run: npm run build
+
+      - name: Build server binary
+        run: cargo build -p wb-switch-server --release --target x86_64-pc-windows-msvc
+
+      - name: Build desktop app (nsis)
+        run: npm run tauri -- build --target x86_64-pc-windows-msvc --bundles nsis
+
+      - name: Collect artifacts
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist-bin | Out-Null
+          Copy-Item target/x86_64-pc-windows-msvc/release/bundle/nsis/*.exe dist-bin/ -ErrorAction SilentlyContinue
+          Copy-Item target/x86_64-pc-windows-msvc/release/wb-switch.exe dist-bin/ -ErrorAction SilentlyContinue
+          Copy-Item target/x86_64-pc-windows-msvc/release/wb-switch-server.exe dist-bin/ -ErrorAction SilentlyContinue
+          Get-ChildItem dist-bin | Format-Table Name,Length
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wb-switch-win-x64
+          path: workbuddy-switch2api/dist-bin/
+          if-no-files-found: warn
